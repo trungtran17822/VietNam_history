@@ -294,18 +294,77 @@ type PlayerLesson = TimelineLesson & Pick<Lesson, 'baseline' | 'simulation' | 'f
 type PlayerProps = Omit<ScenePlayerProps, 'lesson' | 'onScene'> & { lesson: PlayerLesson; onScene?: (scene: SceneHandle | null) => void };
 
 /** Every surface uses this one: the 3D table, or the timeline player for timeline-mode lessons. */
-export function Player({ lesson, ...rest }: PlayerProps) {
-  if (isTimelineMode(lesson) || !lesson.simulation || !lesson.factions) return <TimelinePlayer lesson={lesson} {...rest} />;
+function InteractiveShowcaseFrame({ src, title, subtitle }: { src: string; title: string; subtitle: string }) {
+  const iframeRef = useRef<HTMLIFrameElement>(null);
+
+  const openFullscreen = () => {
+    const el = iframeRef.current;
+    if (el?.requestFullscreen) {
+      el.requestFullscreen().catch(() => window.open(src, '_blank', 'noopener,noreferrer'));
+    } else {
+      window.open(src, '_blank', 'noopener,noreferrer');
+    }
+  };
+
   return (
-    <ScenePlayer
-      lesson={{
-        baseline: lesson.baseline,
-        simulation: lesson.simulation,
-        factions: lesson.factions,
-        sections: lesson.sections,
-        simulationDisclaimer: lesson.simulationDisclaimer
-      }}
-      {...rest}
-    />
+    <div className="mb-4 flex flex-col gap-2">
+      <div className="relative w-full max-w-full overflow-hidden rounded-xl border border-[var(--color-rule)] bg-[#080a0e]" style={{ height: 'min(72vh, 640px)', minHeight: '440px' }}>
+        <iframe
+          ref={iframeRef}
+          src={src}
+          title={title}
+          className="h-full w-full border-0"
+          allowFullScreen
+          allow="fullscreen"
+        />
+      </div>
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span className="muted">{subtitle}</span>
+        <button type="button" className="btn btn-secondary btn-sm" onClick={openFullscreen}>
+          Mở toàn màn hình
+        </button>
+      </div>
+    </div>
+  );
+}
+
+export function Player({ lesson, ...rest }: PlayerProps) {
+  const showcase =
+    lesson.id === 'bai-4-chien-tranh-the-gioi-2' && rest.prefix !== 'custom' ? (
+      <InteractiveShowcaseFrame
+        src="./dioramas/ww2-diorama.html"
+        title="Sa bàn 3D Chiến tranh thế giới thứ hai (1939–1945)"
+        subtitle="Sa bàn 3D Bảo tàng (Three.js PBR · U-47 & SS-212 · Lược đồ 4.4 Xta-lin-grát)"
+      />
+    ) : lesson.id === 'bai-1-lien-xo' && rest.prefix !== 'custom' ? (
+      <InteractiveShowcaseFrame
+        src="./storytime/bai-1-nuoc-nga-va-lien-xo/index.html"
+        title="Storytime POV — Bài 1: Nước Nga và Liên Xô (1918–1945)"
+        subtitle="Hoạt hình kể chuyện POV (Nhân vật A-lếch-xây · 5 Chương × 3 Nhịp · Giọng kể vi-VN)"
+      />
+    ) : null;
+
+  if (isTimelineMode(lesson) || !lesson.simulation || !lesson.factions) {
+    return (
+      <>
+        {showcase}
+        <TimelinePlayer lesson={lesson} {...rest} />
+      </>
+    );
+  }
+  return (
+    <>
+      {showcase}
+      <ScenePlayer
+        lesson={{
+          baseline: lesson.baseline,
+          simulation: lesson.simulation,
+          factions: lesson.factions,
+          sections: lesson.sections,
+          simulationDisclaimer: lesson.simulationDisclaimer
+        }}
+        {...rest}
+      />
+    </>
   );
 }
