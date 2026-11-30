@@ -295,6 +295,7 @@ type PlayerProps = Omit<ScenePlayerProps, 'lesson' | 'onScene'> & { lesson: Play
 
 /** Every surface uses this one: the 3D table, or the timeline player for timeline-mode lessons. */
 function InteractiveShowcaseFrame({ src, title, subtitle }: { src: string; title: string; subtitle: string }) {
+  const [expanded, setExpanded] = useState(false);
   const iframeRef = useRef<HTMLIFrameElement>(null);
 
   const openFullscreen = () => {
@@ -305,6 +306,25 @@ function InteractiveShowcaseFrame({ src, title, subtitle }: { src: string; title
       window.open(src, '_blank', 'noopener,noreferrer');
     }
   };
+
+  if (!expanded) {
+    return (
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#c8a96a]/45 bg-[#0c0e12] px-4 py-3 text-[#f4f1ea]">
+        <div className="min-w-0">
+          <p className="font-serif text-base font-semibold text-[#f4f1ea]">{title}</p>
+          <p className="mt-0.5 text-xs text-[#f4f1ea]/75">{subtitle}</p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <button type="button" className="btn btn-primary btn-sm" onClick={() => setExpanded(true)}>
+            <Icon name="play" /> Khởi chạy tại đây
+          </button>
+          <a href={src} target="_blank" rel="noopener noreferrer" className="btn btn-secondary btn-sm no-underline">
+            Mở toàn màn hình ↗
+          </a>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="mb-4 flex flex-col gap-2">
@@ -320,9 +340,14 @@ function InteractiveShowcaseFrame({ src, title, subtitle }: { src: string; title
       </div>
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
         <span className="muted">{subtitle}</span>
-        <button type="button" className="btn btn-secondary btn-sm" onClick={openFullscreen}>
-          Mở toàn màn hình
-        </button>
+        <div className="flex items-center gap-2">
+          <button type="button" className="btn btn-quiet btn-sm" onClick={() => setExpanded(false)}>
+            Thu gọn
+          </button>
+          <button type="button" className="btn btn-secondary btn-sm" onClick={openFullscreen}>
+            Mở toàn màn hình
+          </button>
+        </div>
       </div>
     </div>
   );
