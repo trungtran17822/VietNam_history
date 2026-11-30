@@ -294,7 +294,7 @@
   /* A label with an `info` text is clickable and opens a small card (scene/silk-map.ts). */
   .lesson-scene-label-info { pointer-events: auto; cursor: pointer; }
   .lesson-scene-label-info:hover, .lesson-scene-label-info:focus-visible { outline: 2px solid var(--color-action); outline-offset: 1px; }
-  .lesson-scene-popover { position: absolute; z-index: 5; top: 12px; right: 12px; width: min(15rem, calc(100% - 24px)); padding: 10px 12px 12px; border: 1px solid var(--color-rule); border-radius: 8px; background: var(--color-card); color: var(--color-ink); box-shadow: 0 6px 20px color-mix(in srgb, var(--color-ink) 25%, transparent); font-size: 0.8125rem; line-height: 1.45; transform-origin: top right; animation: pop-in 180ms var(--ease) backwards; }
+  .lesson-scene-popover { position: absolute; z-index: 30; top: 12px; right: 12px; width: min(15rem, calc(100% - 24px)); padding: 10px 12px 12px; border: 1px solid var(--color-rule); border-radius: 8px; background: var(--color-card); color: var(--color-ink); box-shadow: 0 6px 20px color-mix(in srgb, var(--color-ink) 25%, transparent); font-size: 0.8125rem; line-height: 1.45; transform-origin: top right; animation: pop-in 180ms var(--ease) backwards; }
   .lesson-scene-popover-title { display: block; margin: 0 28px 6px 0; font-family: var(--font-serif); font-size: 0.9375rem; }
   .lesson-scene-popover p { margin: 0; }
   .lesson-scene-popover-close { position: absolute; top: 2px; right: 2px; width: 32px; height: 32px; border: 0; background: transparent; color: inherit; font-size: 1.4rem; line-height: 1; cursor: pointer; border-radius: 6px; }
@@ -310,14 +310,14 @@
   .player-slider { width: 100%; accent-color: var(--color-action); min-height: 28px; }
   .time-readout { font-variant-numeric: tabular-nums; font-size: 0.875rem; font-weight: 600; min-width: 3.5rem; text-align: right; }
 
-  .chapter-item-card, .lesson-chapter-item { display: block; width: 100%; text-align: left; padding: 12px 14px; border-radius: 10px; border: 1px solid transparent; transition-property: background-color, border-color, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
+  .chapter-item-card, .lesson-chapter-item { display: block; width: 100%; text-align: left; padding: 12px 14px; border-radius: 10px; border: 1px solid transparent; scroll-margin-top: 5.5rem; transition-property: background-color, border-color, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
   .chapter-item-card:hover, .lesson-chapter-item:hover { background: var(--color-silk); }
   .lesson-chapter-item.active, .chapter-item-card.active { background: var(--color-card); border-color: var(--color-rule); }
   .chapter-time-tag { font-size: 0.8125rem; font-weight: 600; color: var(--sepia); font-variant-numeric: tabular-nums; }
 
   /* 6-stage stepper */
   .lesson-stepper { display: flex; gap: 6px; overflow-x: auto; padding: 6px; scrollbar-width: none; scroll-snap-type: x proximity; counter-reset: step; }
-  .step-node { flex: 1 0 auto; min-width: 8.75rem; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 6px 12px; border-radius: 10px; text-align: left; font-size: 0.875rem; font-weight: 600; color: var(--color-muted); background: transparent; border: 1px solid transparent; white-space: nowrap; scroll-snap-align: center; transition-property: background-color, border-color, color, scale; transition-duration: 200ms; transition-timing-function: var(--ease); }
+  .step-node { flex: 1 0 auto; min-width: 8.75rem; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 6px 12px; border-radius: 10px; text-align: left; font-size: 0.875rem; font-weight: 600; color: var(--color-muted); background: transparent; border: 1px solid transparent; white-space: nowrap; scroll-snap-align: center; scroll-margin-top: 5.5rem; transition-property: background-color, border-color, color, scale; transition-duration: 200ms; transition-timing-function: var(--ease); }
   .step-node:hover:not(:disabled):not(.active) { background: color-mix(in srgb, var(--color-silk) 60%, transparent); }
   .step-node .step-num { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid currentColor; font-size: 0.8125rem; flex: none; transition-property: background-color, border-color, color; transition-duration: 200ms; transition-timing-function: var(--ease); }
   .step-node.complete { color: var(--color-ok); }

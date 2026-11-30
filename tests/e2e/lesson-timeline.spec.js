@@ -20,7 +20,7 @@ test('a teacher opens Bài 1 and steps the timeline player (no 3D table)', async
   await expect(page.locator('canvas')).toHaveCount(0);
   await expect(player.locator('.timeline-mode-label')).toContainText('Biểu đồ tăng trưởng kinh tế');
   await expect(player.locator('.timeline-year')).toHaveText('1918');
-  await expect(player).toContainText('Mốc 1 / 8');
+  await expect(player).toContainText('Cảnh 1 / 8');
   await expect(player.locator('.timeline-dot')).toHaveCount(8);
 
   // Buttons, slider, keyboard and the chapter list all move the same step.
@@ -34,9 +34,9 @@ test('a teacher opens Bài 1 and steps the timeline player (no 3D table)', async
   await expect(player.locator('.timeline-year')).toHaveText('1928');
   await expect(player.locator('.timeline-dot.active')).toBeFocused();
   await page.keyboard.press('End');
-  await expect(player).toContainText('Mốc 8 / 8');
+  await expect(player).toContainText('Cảnh 8 / 8');
   await page.keyboard.press('Home');
-  await expect(player).toContainText('Mốc 1 / 8');
+  await expect(player).toContainText('Cảnh 1 / 8');
 
   // The chapter list follows the player and seeks it.
   await page.locator('.lesson-chapter-item').nth(1).click();
@@ -46,7 +46,7 @@ test('a teacher opens Bài 1 and steps the timeline player (no 3D table)', async
   // Play advances on its own and stops at the end.
   await page.click('#btn-rewind-lesson');
   await page.click('#btn-play-lesson');
-  await expect(player).toContainText('Mốc 2 / 8', { timeout: 6_000 });
+  await expect(player).toContainText('Cảnh 2 / 8', { timeout: 6_000 });
   await page.click('#btn-play-lesson'); // pause
 
   // The phone layout does not scroll sideways.
