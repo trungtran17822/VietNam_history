@@ -146,7 +146,7 @@
   .global-notice-strip { background: var(--color-notice); color: var(--color-notice-ink); text-align: center; font-size: 0.8125rem; font-weight: 600; padding: 4px 16px; border-bottom: 1px solid var(--color-rule); }
   .app-footer { border-top: 1px solid var(--color-rule); color: var(--color-muted); font-size: 0.8125rem; text-align: center; padding: 20px 16px 28px; }
 
-  .app-header { --focus: var(--color-page); background: var(--color-lacquer); color: var(--color-page); position: sticky; top: 0; z-index: 30; border-bottom: 1px solid var(--bronze-line); }
+  .app-header { --focus: var(--color-page); background: var(--color-lacquer); color: var(--color-page); position: relative; z-index: 30; border-bottom: 1px solid var(--bronze-line); }
   .app-header a, .app-header button { color: inherit; }
   .nav-link { padding: 8px 12px; border-radius: 8px; font-weight: 600; font-size: 0.9375rem; text-decoration: none; opacity: 0.85; transition-property: background-color, opacity, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
   .nav-link:hover { opacity: 1; background: color-mix(in srgb, var(--color-page) 8%, transparent); }

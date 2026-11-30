@@ -329,7 +329,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
       ) : (
         <aside
           aria-label="Tra cứu và lọc địa danh"
-          className="absolute left-4 top-4 z-20 flex max-h-[calc(100vh-110px)] w-80 max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-xl border-2 border-[#C59B47] bg-[#F7F2E7]/95 shadow-2xl ring-1 ring-[#C59B47]/40 backdrop-blur-md sm:w-96"
+          className="absolute left-4 top-4 z-30 flex max-h-[calc(100vh-110px)] w-80 max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-xl border-2 border-[#C59B47] bg-[#F7F2E7]/95 shadow-2xl ring-1 ring-[#C59B47]/40 backdrop-blur-md sm:w-96"
         >
           <div className="flex-none px-3.5 pb-3 pt-3">
             <div className="flex items-center justify-between gap-2">

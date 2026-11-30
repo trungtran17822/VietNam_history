@@ -574,7 +574,7 @@ export function AtlasDetailModal({
 
         {/* Fixed Footer */}
         <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-[#C59B47]/45 bg-[#EFE6D5]/85 px-5 py-3">
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="atlas-lessons flex flex-wrap items-center gap-2">
             {lessons.map((x) => (
               <Link key={x.id} to="/lesson/$id" params={{ id: x.id }} className="btn btn-primary btn-sm shadow-xs ring-1 ring-[#C59B47]/50">
                 <Icon name="book" /> Mở bài giảng: {x.title}

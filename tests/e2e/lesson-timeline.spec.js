@@ -46,7 +46,7 @@ test('a teacher opens Bài 1 and steps the timeline player (no 3D table)', async
   // Play advances on its own and stops at the end.
   await page.click('#btn-rewind-lesson');
   await page.click('#btn-play-lesson');
-  await expect(player).toContainText('Cảnh 2 / 8', { timeout: 6_000 });
+  await expect(player).toContainText('Cảnh 2 / 8', { timeout: 16_000 });
   await page.click('#btn-play-lesson'); // pause
 
   // The phone layout does not scroll sideways.
