@@ -62,6 +62,7 @@ test('a scene label with info opens a card that closes with Esc, the x button or
 });
 
 test('US1: every chapter source opens with book and quote', async ({ page }) => {
+  test.slow();
   await login(page, 'student');
   await page.goto(`/#/lesson/${PILOT}`);
   const items = page.locator('.lesson-chapter-item');

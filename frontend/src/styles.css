@@ -324,6 +324,10 @@
   .step-node.active { color: var(--color-page); background: var(--color-lacquer); border-color: var(--bronze); }
   .step-node.active .step-num { background: var(--color-action); border-color: var(--bronze); color: var(--color-card); }
   .step-node:disabled { opacity: 0.45; cursor: not-allowed; }
+  @media (max-width: 640px) {
+    .lesson-stepper { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; overflow-x: visible; }
+    .step-node { min-width: 0; width: 100%; padding: 6px 8px; white-space: normal; }
+  }
 
   .variable-card { border: 1px solid var(--color-rule); background: var(--color-card); border-radius: 12px; padding: 16px; }
   .variable-option { display: flex; gap: 12px; align-items: flex-start; min-height: 48px; padding: 12px 14px; border: 1px solid var(--color-rule); border-radius: 10px; background: var(--color-paper); transition-property: border-color, background-color, box-shadow, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }

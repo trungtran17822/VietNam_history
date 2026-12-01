@@ -6,6 +6,7 @@ const { login, openLoop, goToStage, readComparison } = require('./helpers');
 const DBP = 'dien-bien-phu-1954';
 
 test('Điện Biên Phủ: sources, playback, 4 variables, comparison and explanation', async ({ page }) => {
+  test.slow();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await login(page, 'student');

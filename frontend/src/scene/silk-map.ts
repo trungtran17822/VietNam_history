@@ -118,6 +118,8 @@ export class SilkMapScene {
   private orbit = { on: false, angle: 0 };
   private destroyed = false;
   private labelsDirty = true;
+  private needsRender = true;
+  private isSoftwareRenderer = false;
   private pointer: { x: number; y: number } | null = null;
   private routeLayer?: { context: CanvasRenderingContext2D; texture: Texture; drawn: string };
   currentTime = 0;
@@ -139,6 +141,14 @@ export class SilkMapScene {
     const height = container.clientHeight || 360;
     this.aspect = width / height;
     this.renderer = new WebGLRenderer({ antialias: this.options.quality === 'high', powerPreference: 'high-performance' });
+    try {
+      const gl = this.renderer.getContext();
+      const dbg = gl.getExtension('WEBGL_debug_renderer_info');
+      const rendererStr = dbg ? String(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) || '') : '';
+      this.isSoftwareRenderer = /swiftshader|llvmpipe|software/i.test(rendererStr);
+    } catch {
+      this.isSoftwareRenderer = false;
+    }
     this.renderer.outputColorSpace = SRGBColorSpace;
     this.renderer.toneMapping = ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1.15;
@@ -1728,13 +1738,14 @@ export class SilkMapScene {
 
   setQuality(quality: Quality) {
     this.options.quality = quality;
-    const low = quality === 'low';
+    const low = quality === 'low' || this.isSoftwareRenderer;
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, low ? 1 : 1.5));
     this.renderer.shadowMap.enabled = !low;
     this.sunLight.castShadow = !low;
     this.applyCameraAtmosphere(this.activePreset);
     for (const card of this.fogCards) card.visible = !low;
     this.renderer.setSize(this.container.clientWidth || 640, this.container.clientHeight || 360);
+    this.needsRender = true;
   }
 
   play() {
@@ -1749,6 +1760,7 @@ export class SilkMapScene {
 
   seek(progress: number) {
     this.updateTimeline(progress);
+    this.needsRender = true;
   }
 
   setSpeed(speed: number) {
@@ -1860,8 +1872,13 @@ export class SilkMapScene {
       }
     }
 
-    this.camera.lookAt(this.target);
-    this.renderer.render(this.scene, this.camera);
+    const modalOpen = Boolean(document.querySelector('.modal.active, [role="dialog"]'));
+    const activeMotion = this.isPlaying || Boolean(this.transition) || this.orbit.on || this.activePreset === 'first_person' || Boolean(this.pointer);
+    if (!document.hidden && !modalOpen && (activeMotion || this.needsRender)) {
+      this.camera.lookAt(this.target);
+      this.renderer.render(this.scene, this.camera);
+      this.needsRender = false;
+    }
     if (this.isPlaying || this.transition || this.orbit.on || this.pointer || this.labelsDirty) {
       this.updateLabels();
       this.labelsDirty = false;
@@ -1879,6 +1896,7 @@ export class SilkMapScene {
     this.camera.updateProjectionMatrix();
     this.renderer.setSize(width, height);
     this.labelsDirty = true;
+    this.needsRender = true;
   }
 
   destroy() {
