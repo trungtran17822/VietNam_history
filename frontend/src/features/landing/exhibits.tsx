@@ -88,7 +88,7 @@ export function HeritageMap() {
             <button type="button" className="icon-button map-zoom" aria-label={zoom ? "Thu nhỏ bản đồ" : "Phóng to bản đồ"}
               onClick={() => setZoom(!zoom)}>{zoom ? <Minus size={21} /> : <Plus size={21} />}</button>
           </div>
-          <figcaption><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a><span>Vị trí từ atlas Sử Việt</span></figcaption>
+          <figcaption><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a><span>Vị trí từ atlas Chạm Sử</span></figcaption>
         </figure>
         <div className="map-side">
           <div className="place-list" aria-label="Danh sách di tích">
@@ -179,7 +179,7 @@ export function Quiz() {
         animate={{ opacity: 1, y: 0 }} transition={{ duration: .22 }}>
         {state.phase === "start" && <>
           <p className="count">4 câu hỏi · khoảng 2 phút</p>
-          <h3>Thử sức với Sử Việt</h3>
+          <h3>Thử sức với Chạm Sử</h3>
           <p>Bạn sẽ xem giải thích ngay sau mỗi lựa chọn.</p>
           <button className="button gold" type="button" onClick={start}>Bắt đầu trả lời <ArrowRight size={18} aria-hidden="true" /></button>
         </>}

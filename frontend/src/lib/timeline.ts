@@ -23,3 +23,23 @@ export function timelineSteps(lesson: Pick<Lesson, 'timeline' | 'sections' | 'ti
 /** Step i of n as progress 0..1 (the first step is 0, the last is 1). */
 export const stepProgress = (index: number, count: number) => (count > 1 ? index / (count - 1) : 0);
 export const stepAt = (progress: number, count: number) => Math.max(0, Math.min(count - 1, Math.round(progress * (count - 1))));
+
+/**
+ * Dynamic total duration (in seconds) for a 3D sand-table lesson, driven by its stages and text length.
+ * Each stage runs 8–15 s depending on narration/caption length, scaling total playback to ~45–90 s.
+ */
+export function computeLessonDuration(sections: Pick<Section, 'title' | 'narration' | 'caption'>[] = []): number {
+  if (!sections.length) return 36;
+  const total = sections.reduce((sum, sec) => {
+    const chars = (sec.title?.length ?? 0) + (sec.narration?.length ?? 0) + (sec.caption?.length ?? 0);
+    const stageSeconds = Math.min(15, Math.max(8, Math.round(8 + chars / 45)));
+    return sum + stageSeconds;
+  }, 0);
+  return Math.max(24, total);
+}
+
+/** Normalized 0..1 positions for each section's tick on the segmented timeline. */
+export function stageBoundaries(sections: Section[]): number[] {
+  if (!sections.length) return [];
+  return sections.map((s, i) => sectionProgress(s, i, sections.length));
+}

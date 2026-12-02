@@ -11,8 +11,8 @@ err() { echo "FAIL: $*"; fail=1; }
 npx --no-install tsc -p frontend/tsconfig.json || err "TypeScript errors (frontend/tsconfig.json)"
 
 # 2. Every lesson JSON matches the v2 contract (zod schema), its file name is its id, text is NFC.
-npx --no-install vitest run --config frontend/vite.config.ts --reporter=dot -t "lesson contract" >/dev/null 2>&1 \
-  || err "a lesson in frontend/src/content/lessons/ fails the schema (run: npx vitest run --config frontend/vite.config.ts -t 'lesson contract')"
+npx --no-install vitest run --config frontend/vite.config.mts --reporter=dot -t "lesson contract" >/dev/null 2>&1 \
+  || err "a lesson in frontend/src/content/lessons/ fails the schema (run: npx vitest run --config frontend/vite.config.mts -t 'lesson contract')"
 
 # 3. Content labeling (.claude/rules/content-labeling.md): the notices exist verbatim in the code.
 need() { grep -rqF "$2" "$1" || err "missing required label in $1: $2"; }

@@ -1,0 +1,2441 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chạm Sử 3D — Bài 4: Chiến tranh thế giới thứ hai (1939–1945)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-obsidian: rgba(12, 14, 18, 0.72);
+      --bg-obsidian-deep: rgba(10, 12, 16, 0.88);
+      --brass: #c8a96a;
+      --brass-soft: rgba(200, 169, 106, 0.35);
+      --brass-glow: rgba(200, 169, 106, 0.16);
+      --ivory: #f4f1ea;
+      --ivory-muted: rgba(244, 241, 234, 0.72);
+      --ivory-dim: rgba(244, 241, 234, 0.48);
+      --soviet-red: #d9534f;
+      --allied-blue: #5b9bd5;
+      --axis-amber: #d4883a;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #090b0f;
+      color: var(--ivory);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+
+    #canvas-container {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+    }
+
+    /* Cinema Vignette */
+    .cinema-vignette {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      background: radial-gradient(
+        ellipse at center,
+        rgba(9, 11, 15, 0) 56%,
+        rgba(6, 8, 12, 0.48) 85%,
+        rgba(4, 5, 8, 0.82) 100%
+      );
+    }
+
+    /* 3D Projected Landmark Labels */
+    #labels-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 5;
+      overflow: hidden;
+      transition: opacity 0.35s ease;
+    }
+
+    #labels-layer.hidden {
+      opacity: 0;
+    }
+
+    .geo-label {
+      position: absolute;
+      transform: translate(-50%, -100%);
+      padding: 4px 10px;
+      background: rgba(12, 14, 18, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--brass-soft);
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      color: var(--ivory);
+      white-space: nowrap;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+      transition: opacity 0.25s ease;
+    }
+
+    .geo-label::after {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 100%;
+      transform: translateX(-50%);
+      width: 1px;
+      height: 10px;
+      background: var(--brass);
+    }
+
+    .geo-label.tactical {
+      border-color: rgba(217, 83, 79, 0.65);
+      color: #ffd7d4;
+    }
+
+    /* UI Overlay Layer */
+    .ui-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 10;
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+    }
+
+    body.cinema-mode .ui-layer {
+      opacity: 0;
+    }
+
+    body.cinema-mode #labels-layer {
+      opacity: 0;
+    }
+
+    .cinema-exit-hint {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 15;
+      padding: 6px 14px;
+      background: var(--bg-obsidian);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--brass-soft);
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ivory-muted);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    body.cinema-mode .cinema-exit-hint {
+      opacity: 1;
+      pointer-events: auto;
+      cursor: pointer;
+    }
+
+    /* 1. Top-Left Exhibition Title (Unboxed) */
+    .exhibition-header {
+      position: absolute;
+      top: 22px;
+      left: 28px;
+      max-width: 420px;
+      pointer-events: none;
+    }
+
+    .exhibition-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-bottom: 4px;
+    }
+
+    .exhibition-title {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--ivory);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+    }
+
+    .exhibition-subtitle {
+      margin-top: 4px;
+      font-size: 12px;
+      color: var(--ivory-muted);
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8);
+    }
+
+    /* 2. Top-Right Command Pill */
+    .command-pill {
+      position: absolute;
+      top: 22px;
+      right: 28px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 8px;
+      background: var(--bg-obsidian);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--brass-soft);
+      border-radius: 999px;
+      pointer-events: auto;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .cmd-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      color: var(--ivory-muted);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .cmd-btn svg {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      fill: none;
+      flex-shrink: 0;
+    }
+
+    .cmd-btn:hover {
+      color: var(--ivory);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .cmd-btn.active {
+      color: var(--ivory);
+      background: var(--brass-glow);
+      border-color: var(--brass-soft);
+    }
+
+    .cmd-btn.active svg {
+      stroke: var(--brass);
+    }
+
+    .cmd-divider {
+      width: 1px;
+      height: 18px;
+      background: var(--brass-soft);
+      margin: 0 2px;
+    }
+
+    /* 3. Left Editorial Narration Card */
+    .narration-card {
+      position: absolute;
+      left: 28px;
+      top: 118px;
+      width: 340px;
+      max-height: calc(100vh - 235px);
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-obsidian);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--brass-soft);
+      border-radius: 10px;
+      pointer-events: auto;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
+      transition: transform 0.3s ease, width 0.3s ease;
+      overflow: hidden;
+    }
+
+    .narration-card.collapsed {
+      max-height: 50px;
+    }
+
+    .narration-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      border-bottom: 1px solid rgba(200, 169, 106, 0.18);
+      cursor: pointer;
+    }
+
+    .narration-card.collapsed .narration-header {
+      border-bottom-color: transparent;
+    }
+
+    .chapter-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--brass);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .collapse-btn {
+      background: none;
+      border: none;
+      color: var(--ivory-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      padding: 2px;
+      transition: transform 0.25s ease, color 0.2s ease;
+    }
+
+    .collapse-btn:hover {
+      color: var(--ivory);
+    }
+
+    .narration-card.collapsed .collapse-btn {
+      transform: rotate(180deg);
+    }
+
+    .collapse-btn svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      fill: none;
+    }
+
+    .narration-body {
+      padding: 14px 16px 16px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--brass-soft) transparent;
+    }
+
+    .narration-card.collapsed .narration-body {
+      display: none;
+    }
+
+    .chapter-title {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ivory);
+      margin-bottom: 8px;
+    }
+
+    .chapter-summary {
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--ivory-muted);
+      margin-bottom: 12px;
+    }
+
+    .sgk-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(200, 169, 106, 0.24);
+      border-radius: 6px;
+      color: var(--brass);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .sgk-toggle:hover {
+      background: var(--brass-glow);
+    }
+
+    .sgk-toggle svg {
+      width: 14px;
+      height: 14px;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      fill: none;
+      transition: transform 0.2s ease;
+    }
+
+    .sgk-toggle.open svg {
+      transform: rotate(180deg);
+    }
+
+    .sgk-details {
+      display: none;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(200, 169, 106, 0.22);
+      font-size: 12.5px;
+      line-height: 1.58;
+      color: var(--ivory-muted);
+    }
+
+    .sgk-details.open {
+      display: block;
+    }
+
+    .sgk-details ul {
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .sgk-details li strong {
+      color: var(--ivory);
+      font-weight: 600;
+    }
+
+    /* 4. Bottom Interactive Timeline Scrubber */
+    .timeline-dock {
+      position: absolute;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(860px, calc(100vw - 56px));
+      padding: 10px 16px 12px;
+      background: var(--bg-obsidian);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--brass-soft);
+      border-radius: 12px;
+      pointer-events: auto;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+    }
+
+    .timeline-progress-track {
+      position: relative;
+      width: 100%;
+      height: 2px;
+      background: rgba(244, 241, 234, 0.14);
+      border-radius: 2px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+
+    .timeline-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, rgba(200, 169, 106, 0.55), var(--brass));
+      transition: width 0.1s linear;
+    }
+
+    .timeline-steps {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+    }
+
+    .tl-step {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      padding: 6px 4px;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 7px;
+      color: var(--ivory-dim);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tl-step:hover {
+      color: var(--ivory);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .tl-step.active {
+      color: var(--ivory);
+      background: var(--brass-glow);
+      border-color: var(--brass-soft);
+    }
+
+    .tl-code {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--brass);
+    }
+
+    .tl-label {
+      font-size: 11px;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+
+    .tl-tooltip {
+      position: absolute;
+      bottom: calc(100% + 12px);
+      left: 50%;
+      transform: translateX(-50%) translateY(4px);
+      padding: 6px 10px;
+      background: var(--bg-obsidian-deep);
+      border: 1px solid var(--brass-soft);
+      border-radius: 6px;
+      font-size: 11.5px;
+      color: var(--ivory);
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    }
+
+    .tl-step:hover .tl-tooltip {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Slide-over Drawer (Consequences & Quiz) */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 18;
+      background: rgba(4, 5, 8, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .slide-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(440px, 92vw);
+      z-index: 20;
+      background: var(--bg-obsidian-deep);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-left: 1px solid var(--brass-soft);
+      transform: translateX(100%);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -16px 0 44px rgba(0, 0, 0, 0.65);
+    }
+
+    .slide-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 20px;
+      border-bottom: 1px solid rgba(200, 169, 106, 0.2);
+    }
+
+    .drawer-tabs {
+      display: flex;
+      gap: 8px;
+    }
+
+    .drawer-tab {
+      padding: 6px 12px;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      color: var(--ivory-muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .drawer-tab.active {
+      color: var(--ivory);
+      background: var(--brass-glow);
+      border-color: var(--brass-soft);
+    }
+
+    .drawer-close {
+      background: none;
+      border: 1px solid rgba(244, 241, 234, 0.16);
+      border-radius: 6px;
+      width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ivory-muted);
+      cursor: pointer;
+    }
+
+    .drawer-close:hover {
+      color: var(--ivory);
+      border-color: var(--brass);
+    }
+
+    .drawer-close svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      fill: none;
+    }
+
+    .drawer-content {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+      scrollbar-width: thin;
+      scrollbar-color: var(--brass-soft) transparent;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      padding: 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(200, 169, 106, 0.24);
+      border-radius: 8px;
+    }
+
+    .stat-value {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--brass);
+      line-height: 1.15;
+    }
+
+    .stat-label {
+      margin-top: 5px;
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--ivory-muted);
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ivory);
+      margin: 16px 0 8px;
+    }
+
+    .drawer-list {
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--ivory-muted);
+    }
+
+    .memorial-note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      background: rgba(244, 241, 234, 0.04);
+      border-left: 2px solid var(--brass);
+      border-radius: 4px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--ivory-muted);
+    }
+
+    /* Quiz Styling */
+    .quiz-score-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      background: var(--brass-glow);
+      border: 1px solid var(--brass-soft);
+      border-radius: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .quiz-reset-btn {
+      padding: 4px 10px;
+      background: transparent;
+      border: 1px solid var(--brass-soft);
+      border-radius: 4px;
+      color: var(--brass);
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+
+    .quiz-card {
+      padding: 14px;
+      margin-bottom: 14px;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(200, 169, 106, 0.18);
+      border-radius: 8px;
+    }
+
+    .quiz-q {
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.45;
+      margin-bottom: 10px;
+      color: var(--ivory);
+    }
+
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .quiz-opt {
+      text-align: left;
+      padding: 8px 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(244, 241, 234, 0.14);
+      border-radius: 6px;
+      color: var(--ivory-muted);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .quiz-opt:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--ivory);
+    }
+
+    .quiz-opt.correct {
+      background: rgba(72, 168, 104, 0.2);
+      border-color: rgba(72, 168, 104, 0.7);
+      color: #d7f5e0;
+    }
+
+    .quiz-opt.wrong {
+      background: rgba(217, 83, 79, 0.2);
+      border-color: rgba(217, 83, 79, 0.7);
+      color: #ffd7d4;
+    }
+
+    .quiz-explain {
+      margin-top: 8px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--brass);
+      display: none;
+    }
+
+    .quiz-explain.show {
+      display: block;
+    }
+
+    /* WebGL Error Fallback */
+    #error-fallback {
+      position: fixed;
+      inset: 0;
+      z-index: 99;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: #0b0d12;
+      padding: 24px;
+      text-align: center;
+    }
+
+    #error-fallback.show {
+      display: flex;
+    }
+
+    .error-box {
+      max-width: 460px;
+      padding: 24px;
+      background: var(--bg-obsidian-deep);
+      border: 1px solid var(--brass-soft);
+      border-radius: 10px;
+    }
+
+    @media (max-width: 900px) {
+      .narration-card {
+        width: 290px;
+        top: 108px;
+      }
+      .cmd-btn span {
+        display: none;
+      }
+      .tl-label {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-container"></div>
+  <div class="cinema-vignette"></div>
+  <div id="labels-layer"></div>
+
+  <div class="ui-layer">
+    <!-- 1. Top-Left Exhibition Title -->
+    <header class="exhibition-header">
+      <div class="exhibition-eyebrow">CHẠM SỬ 3D · LỊCH SỬ &amp; ĐỊA LÍ 9 · BÀI 4</div>
+      <h1 class="exhibition-title">Chiến tranh thế giới thứ hai (1939–1945)</h1>
+      <p class="exhibition-subtitle">Sa bàn chiến lược liên hoàn &amp; Lược đồ phản công Xta-lin-grát</p>
+    </header>
+
+    <!-- 2. Top-Right Command Pill -->
+    <nav class="command-pill" aria-label="Điều khiển sa bàn">
+      <button id="btn-autoplay" class="cmd-btn active" title="Trình chiếu liền mạch (Space)">
+        <svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        <span>Trình chiếu</span>
+      </button>
+      <button id="btn-labels" class="cmd-btn active" title="Bật/tắt nhãn địa danh">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        <span>Nhãn địa danh</span>
+      </button>
+      <button id="btn-closeup" class="cmd-btn" title="Cận cảnh khí tài / điểm nhấn">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+        <span>Cận cảnh</span>
+      </button>
+      <div class="cmd-divider"></div>
+      <button id="btn-drawer" class="cmd-btn" title="Hậu quả &amp; Trắc nghiệm SGK">
+        <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+        <span>Hậu quả &amp; Trắc nghiệm</span>
+      </button>
+      <button id="btn-cinema" class="cmd-btn" title="Chế độ Rạp chiếu (H)">
+        <svg viewBox="0 0 24 24"><path d="M15 3h6v6"></path><path d="M9 21H3v-6"></path><path d="M21 3l-7 7"></path><path d="M3 21l7-7"></path></svg>
+        <span>Rạp chiếu (H)</span>
+      </button>
+    </nav>
+
+    <!-- 3. Left Editorial Narration Card -->
+    <aside id="narration-card" class="narration-card">
+      <div id="narration-header" class="narration-header">
+        <span id="chapter-badge" class="chapter-badge">CHƯƠNG 01 · 1938 – 9-1939</span>
+        <button class="collapse-btn" aria-label="Thu gọn thẻ thuyết minh">
+          <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </button>
+      </div>
+      <div class="narration-body">
+        <h2 id="chapter-title" class="chapter-title">Nguyên nhân &amp; Bùng nổ</h2>
+        <p id="chapter-summary" class="chapter-summary"></p>
+        <button id="sgk-toggle" class="sgk-toggle">
+          <span>Tư liệu chi tiết SGK</span>
+          <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div id="sgk-details" class="sgk-details"></div>
+      </div>
+    </aside>
+
+    <!-- 4. Bottom Timeline Scrubber -->
+    <footer class="timeline-dock">
+      <div class="timeline-progress-track">
+        <div id="timeline-progress-fill" class="timeline-progress-fill"></div>
+      </div>
+      <div id="timeline-steps" class="timeline-steps"></div>
+    </footer>
+  </div>
+
+  <button id="cinema-exit-hint" class="cinema-exit-hint">Nhấn H hoặc Esc để thoát Chế độ Rạp chiếu</button>
+
+  <!-- Right Slide-over Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="slide-drawer" class="slide-drawer" aria-label="Tư liệu Hậu quả và Trắc nghiệm">
+    <div class="drawer-top">
+      <div class="drawer-tabs">
+        <button class="drawer-tab active" data-tab="consequences">Hậu quả &amp; Ý nghĩa</button>
+        <button class="drawer-tab" data-tab="quiz">Trắc nghiệm SGK</button>
+      </div>
+      <button id="drawer-close" class="drawer-close" aria-label="Đóng ngăn kéo">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+
+    <div class="drawer-content">
+      <section id="tab-consequences" class="tab-panel active">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">~60 triệu</div>
+            <div class="stat-label">Người chết; dân thường chiếm hơn một nửa số người thiệt mạng.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">90 triệu</div>
+            <div class="stat-label">Người bị tàn tật; thiệt hại vật chất gấp khoảng 10 lần Thế chiến I.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">&gt;6 triệu</div>
+            <div class="stat-label">Người Do Thái bị sát hại trong nạn diệt chủng Holocaust.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">~27 triệu</div>
+            <div class="stat-label">Người Xô viết thiệt mạng; Liên Xô là nước chịu nhiều mất mát nhất.</div>
+          </div>
+        </div>
+
+        <h3 class="section-heading">Nguyên nhân thắng lợi</h3>
+        <ul class="drawer-list">
+          <li>Tinh thần chiến đấu vì hoà bình và chính nghĩa của nhân dân thế giới.</li>
+          <li>Sự hi sinh to lớn của Hồng quân Liên Xô và quân đội các nước Đồng minh.</li>
+          <li>Sự phối hợp chặt chẽ giữa khối Đồng minh với phong trào kháng chiến của nhân dân các nước bị phát xít chiếm đóng.</li>
+        </ul>
+
+        <h3 class="section-heading">Ý nghĩa lịch sử &amp; Vai trò trụ cột</h3>
+        <ul class="drawer-list">
+          <li>Cứu nhân loại khỏi thảm hoạ phát xít, có ý nghĩa to lớn với hoà bình, an ninh, tiến bộ và bình đẳng giữa các dân tộc.</li>
+          <li>Sau chiến tranh, một loạt nước xã hội chủ nghĩa ra đời ở Đông Âu và châu Á; nhiều dân tộc giành được độc lập, trong đó có Việt Nam.</li>
+          <li>Liên Xô và Đồng minh (Mỹ, Anh) là lực lượng trụ cột giữ vai trò quyết định. Ngày chiến thắng 9-5 ở Nga được gọi là ngày hội vừa vui vừa có nước mắt.</li>
+        </ul>
+
+        <div class="memorial-note">
+          Cột ánh sáng trắng trên sa bàn tượng trưng cho các công trình tưởng niệm nạn nhân chiến tranh, thảm kịch Holocaust (như khu tưởng niệm rộng 19 000 m² ở trung tâm Béc-lin) và hai thành phố Hi-rô-si-ma, Na-ga-xa-ki — lời nhắc nhở để thảm kịch không bao giờ lặp lại.
+        </div>
+      </section>
+
+      <section id="tab-quiz" class="tab-panel">
+        <div class="quiz-score-bar">
+          <span id="quiz-score-text">ĐÃ TRẢ LỜI: 0 / 8 · ĐÚNG: 0</span>
+          <button id="quiz-reset-btn" class="quiz-reset-btn">Làm lại</button>
+        </div>
+        <div id="quiz-list"></div>
+      </section>
+    </div>
+  </aside>
+
+  <div id="error-fallback">
+    <div class="error-box">
+      <h2 style="font-family: var(--font-display); margin-bottom: 8px;">Không thể khởi tạo sa bàn 3D</h2>
+      <p id="error-message" style="font-size: 13px; color: var(--ivory-muted); line-height: 1.6;"></p>
+    </div>
+  </div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    // =========================================================================
+    // 1. HISTORICAL LESSON DATA (100% Grounded in bai-4-chien-tranh-the-gioi-thu-hai.md)
+    // =========================================================================
+    const CHAPTERS = [
+      {
+        id: 'ch1',
+        code: 'CHƯƠNG 1',
+        shortLabel: '1938–1939',
+        badge: 'CHƯƠNG 01 · 1938 – 9-1939',
+        title: 'Nguyên nhân & Bùng nổ chiến tranh',
+        summary:
+          'Mâu thuẫn đế quốc sâu sắc sau đại suy thoái 1929–1933 cùng chính sách thoả hiệp của Anh – Pháp tại Muy-ních đã tạo điều kiện cho Đức thôn tính Áo, Tiệp Khắc rồi tấn công Ba Lan ngày 1-9-1939.',
+        details: [
+          '<strong>Hai khối đối đầu:</strong> Anh – Pháp – Mỹ và Đức – I-ta-li-a – Nhật; cả hai khối đều có mâu thuẫn với Liên Xô.',
+          '<strong>Chính sách thoả hiệp &amp; biệt lập:</strong> Anh – Pháp thoả hiệp tại Hội nghị Muy-ních (30-9-1938); Mỹ giữ chính sách biệt lập (chịu ảnh hưởng Học thuyết Mon-rô) tới năm 1941.',
+          '<strong>Thôn tính Trung Âu:</strong> Đức sáp nhập Áo (1938), chiếm hoàn toàn Tiệp Khắc (3-1939).',
+          '<strong>Bùng nổ:</strong> Liên Xô kí Hiệp ước không xâm phạm nhau với Đức (23-8-1939). Ngày 1-9-1939 Đức tấn công Ba Lan; 3-9 Anh, Pháp tuyên chiến.'
+        ],
+        cameraPos: new THREE.Vector3(-12.5, 11.5, 14.5),
+        cameraTarget: new THREE.Vector3(-6.5, 1.2, 1.5),
+        closeupPos: new THREE.Vector3(-8.5, 4.2, 5.8),
+        closeupTarget: new THREE.Vector3(-6.5, 1.1, 1.8),
+        atmosphere: {
+          sky: 0x202733,
+          fogColor: 0x1c222d,
+          fogDensity: 0.015,
+          sunColor: 0xc9d4e8,
+          sunIntensity: 1.55,
+          hemiSky: 0x6c7c96,
+          hemiGround: 0x2a241d,
+          hemiIntensity: 0.72,
+          sunPos: new THREE.Vector3(-18, 20, 12)
+        }
+      },
+      {
+        id: 'ch2',
+        code: 'CHƯƠNG 2',
+        shortLabel: '1940–1941',
+        badge: 'CHƯƠNG 02 · 5-1940 – 12-1941',
+        title: 'Chiến tranh lan rộng toàn thế giới',
+        summary:
+          'Tháng 5-1940 Đức tổng tấn công Tây Âu và oanh tạc Luân Đôn (12-1940). Ngày 22-6-1941 Đức tấn công Liên Xô; ngày 7-12-1941 Nhật tập kích Trân Châu Cảng, buộc Mỹ tham chiến.',
+        details: [
+          '<strong>Tây Âu &amp; Luân Đôn:</strong> Tháng 5-1940 Đức chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy; oanh tạc Luân Đôn (29-12-1940 gần nhà thờ Xanh Pôn) nhưng không khuất phục được Anh.',
+          '<strong>Mặt trận Xô – Đức:</strong> 22-6-1941 Đức tấn công Liên Xô; trận chiến khốc liệt nhất diễn ra ở Lê-nin-grát và ngoại ô Mát-xcơ-va.',
+          '<strong>Thái Bình Dương:</strong> Nhật chiếm Đông Nam Á, ngày 7-12-1941 tấn công Trân Châu Cảng (Hawaii), Mỹ từ bỏ biệt lập để tham chiến.'
+        ],
+        cameraPos: new THREE.Vector3(-10.5, 10.5, -13.5),
+        cameraTarget: new THREE.Vector3(-4.5, 1.4, -2.5),
+        closeupPos: new THREE.Vector3(-6.8, 4.4, -5.8),
+        closeupTarget: new THREE.Vector3(-4.5, 1.8, -2.5),
+        atmosphere: {
+          sky: 0x10141f,
+          fogColor: 0x111623,
+          fogDensity: 0.019,
+          sunColor: 0x8ea6d9,
+          sunIntensity: 1.05,
+          hemiSky: 0x3b4d70,
+          hemiGround: 0x1a1718,
+          hemiIntensity: 0.52,
+          sunPos: new THREE.Vector3(-14, 16, -15)
+        }
+      },
+      {
+        id: 'ch3',
+        code: 'CHƯƠNG 3',
+        shortLabel: 'Xta-lin-grát',
+        badge: 'CHƯƠNG 03 · 1-1942 – 2-1943',
+        title: 'Bước ngoặt tại Xta-lin-grát',
+        summary:
+          'Khối Đồng minh 26 quốc gia ra đời (1-1-1942). Sau thắng lợi của Mỹ ở Mít-uây (6-1942), Hồng quân Liên Xô phản công tại Xta-lin-grát (11-1942 đến 2-1943), bao vây Tập đoàn quân số 6 của Đức.',
+        details: [
+          '<strong>Khối Đồng minh:</strong> 1-1-1942, 26 quốc gia (đứng đầu là Liên Xô, Mỹ, Anh) kí Tuyên ngôn Liên hợp quốc tại Oa-sinh-tơn.',
+          '<strong>Đảo Mít-uây (6-1942):</strong> Hải quân Mỹ đánh bại Nhật Bản tại Thái Bình Dương.',
+          '<strong>Lược đồ 4.4 – Xta-lin-grát:</strong> Thể hiện đường mặt trận 19-11-1942 và 30-11-1942, các đạo quân Liên Xô phản công gọng kìm, mũi giải vây của Đức bị chặn và Tập đoàn quân số 6 bị bao vây.'
+        ],
+        cameraPos: new THREE.Vector3(10.5, 11.2, 12.8),
+        cameraTarget: new THREE.Vector3(5.6, 1.3, 1.0),
+        closeupPos: new THREE.Vector3(7.6, 4.8, 5.2),
+        closeupTarget: new THREE.Vector3(5.6, 1.2, 1.0),
+        atmosphere: {
+          sky: 0x2b3646,
+          fogColor: 0x2d3847,
+          fogDensity: 0.014,
+          sunColor: 0xdfe9f7,
+          sunIntensity: 1.75,
+          hemiSky: 0x9bb0cc,
+          hemiGround: 0x383d45,
+          hemiIntensity: 0.82,
+          sunPos: new THREE.Vector3(16, 22, 14)
+        }
+      },
+      {
+        id: 'ch4',
+        code: 'CHƯƠNG 4',
+        shortLabel: 'Noóc-măng-đi',
+        badge: 'CHƯƠNG 04 · GIỮA 1943 – 6-6-1944',
+        title: 'Đổ bộ Noóc-măng-đi mở mặt trận thứ hai',
+        summary:
+          'Giữa năm 1943, Đức và I-ta-li-a thua ở Bắc Phi, Mút-xô-li-ni bị lật đổ. Ngày 6-6-1944, khoảng 160 000 binh lính Anh – Mỹ đổ bộ vào Noóc-măng-đi, giải phóng nước Pháp.',
+        details: [
+          '<strong>Bắc Phi (giữa 1943):</strong> Đức và I-ta-li-a thất bại, Mút-xô-li-ni bị lật đổ.',
+          '<strong>Ngày 6-6-1944:</strong> Cuộc đổ bộ lớn nhất lịch sử nhân loại với khoảng 160 000 binh lính liên quân Anh – Mỹ tại Noóc-măng-đi.',
+          '<strong>Bảo mật chiến dịch:</strong> Mật mã báo hiệu ngày đổ bộ được phát bí mật qua đài BBC, phối hợp cùng Liên Xô kẹp chặt nước Đức từ hai phía.'
+        ],
+        cameraPos: new THREE.Vector3(-13.2, 9.6, 13.5),
+        cameraTarget: new THREE.Vector3(-8.8, 0.9, 5.2),
+        closeupPos: new THREE.Vector3(-10.8, 3.6, 8.2),
+        closeupTarget: new THREE.Vector3(-8.8, 0.8, 5.2),
+        atmosphere: {
+          sky: 0x3b4859,
+          fogColor: 0x455264,
+          fogDensity: 0.013,
+          sunColor: 0xffd7a8,
+          sunIntensity: 1.95,
+          hemiSky: 0x9eb4cc,
+          hemiGround: 0x3c342b,
+          hemiIntensity: 0.85,
+          sunPos: new THREE.Vector3(-22, 14, 18)
+        }
+      },
+      {
+        id: 'ch5',
+        code: 'CHƯƠNG 5',
+        shortLabel: '1945 Kết thúc',
+        badge: 'CHƯƠNG 05 · 4-1945 – 15-8-1945',
+        title: 'Chiến thắng phát xít ở châu Âu &amp; châu Á',
+        summary:
+          'Hồng quân tiến vào Béc-lin (30-4-1945), Đức đầu hàng (9-5-1945). Tháng 8-1945, Mỹ thả bom nguyên tử xuống Hi-rô-si-ma, Na-ga-xa-ki; Liên Xô đánh Nhật ở Đông Bắc Trung Quốc; Nhật đầu hàng ngày 15-8-1945.',
+        details: [
+          '<strong>Châu Âu:</strong> 30-4-1945 Hồng quân Liên Xô tiến vào Béc-lin; 9-5-1945 Đức kí hiệp định đầu hàng không điều kiện.',
+          '<strong>Châu Á – Thái Bình Dương:</strong> Ngày 6 và 9-8-1945 Mỹ thả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki.',
+          '<strong>Kết thúc toàn cầu:</strong> 8-8-1945 Hồng quân Liên Xô tấn công quân Nhật ở Đông Bắc Trung Quốc; 15-8-1945 Nhật chấp nhận đầu hàng không điều kiện.'
+        ],
+        cameraPos: new THREE.Vector3(6.5, 11.0, -14.2),
+        cameraTarget: new THREE.Vector3(2.2, 1.4, -3.5),
+        closeupPos: new THREE.Vector3(3.8, 4.5, -6.8),
+        closeupTarget: new THREE.Vector3(2.2, 1.5, -3.5),
+        atmosphere: {
+          sky: 0x2f2b3a,
+          fogColor: 0x2c2938,
+          fogDensity: 0.013,
+          sunColor: 0xffc694,
+          sunIntensity: 1.85,
+          hemiSky: 0x8f88a8,
+          hemiGround: 0x332b24,
+          hemiIntensity: 0.8,
+          sunPos: new THREE.Vector3(14, 18, -16)
+        }
+      },
+      {
+        id: 'ch6',
+        code: 'CHƯƠNG 6',
+        shortLabel: 'Tưởng niệm',
+        badge: 'CHƯƠNG 06 · HẬU QUẢ &amp; Ý NGHĨA',
+        title: 'Ký ức, Tưởng niệm &amp; Khát vọng Hoà bình',
+        summary:
+          'Cuộc chiến cướp đi gần 60 triệu sinh mạng, 90 triệu người tàn tật và hơn 6 triệu người Do Thái. Chiến thắng chủ nghĩa phát xít mở ra kỷ nguyên độc lập dân tộc, trong đó có Việt Nam.',
+        details: [
+          '<strong>Thương vong:</strong> Gần 60 triệu người chết (hơn một nửa là dân thường), 90 triệu tàn tật; Liên Xô mất khoảng 27 triệu người.',
+          '<strong>Ký ức Holocaust:</strong> Hơn 6 triệu người Do Thái bị sát hại; khu tưởng niệm rộng 19 000 m² tại trung tâm Béc-lin nhắc nhở nhân loại.',
+          '<strong>Ý nghĩa:</strong> Nhiều nước xã hội chủ nghĩa ra đời ở Đông Âu và châu Á; nhiều dân tộc giành độc lập, trong đó có Việt Nam.'
+        ],
+        cameraPos: new THREE.Vector3(0.5, 11.8, 15.8),
+        cameraTarget: new THREE.Vector3(0, 1.6, 0),
+        closeupPos: new THREE.Vector3(0.8, 4.2, 4.6),
+        closeupTarget: new THREE.Vector3(0, 1.8, 0),
+        atmosphere: {
+          sky: 0x1d2530,
+          fogColor: 0x1f2733,
+          fogDensity: 0.011,
+          sunColor: 0xf7f1e1,
+          sunIntensity: 2.05,
+          hemiSky: 0xb8c8de,
+          hemiGround: 0x3b352c,
+          hemiIntensity: 0.92,
+          sunPos: new THREE.Vector3(10, 24, 15)
+        }
+      },
+      {
+        id: 'overview',
+        code: 'TOÀN CẢNH',
+        shortLabel: 'Góc 3/4',
+        badge: 'TOÀN CẢNH 3/4 · SA BÀN BẢO TÀNG',
+        title: 'Toàn cảnh Chiến tranh thế giới thứ hai',
+        summary:
+          'Quan sát tổng thể sa bàn 3D: Mặt trận Tây Âu &amp; eo biển Noóc-măng-đi ở phía Tây, dòng sông và cầu chiến lược ở trung tâm, cùng vòng vây Xta-lin-grát (Lược đồ 4.4) ở phía Đông.',
+        details: [
+          '<strong>Tương tác tự do:</strong> Kéo chuột để xoay góc nhìn, cuộn chuột để phóng to/thu nhỏ, hoặc bấm trực tiếp vào 4 biển đồng trên mặt bàn gỗ.',
+          '<strong>Phím tắt:</strong> Dùng <code>← / →</code> để chuyển chương, <code>Space</code> để bật/tắt trình chiếu, <code>H</code> cho Chế độ Rạp chiếu.'
+        ],
+        cameraPos: new THREE.Vector3(0, 17.5, 22.5),
+        cameraTarget: new THREE.Vector3(0, 0.8, 0),
+        closeupPos: new THREE.Vector3(0, 11.5, 14.5),
+        closeupTarget: new THREE.Vector3(0, 1.0, 0),
+        atmosphere: {
+          sky: 0x1b222e,
+          fogColor: 0x1b222e,
+          fogDensity: 0.01,
+          sunColor: 0xfff0d6,
+          sunIntensity: 2.1,
+          hemiSky: 0xafc2de,
+          hemiGround: 0x3a3228,
+          hemiIntensity: 0.95,
+          sunPos: new THREE.Vector3(16, 25, 16)
+        }
+      }
+    ];
+
+    const QUIZ_QUESTIONS = [
+      {
+        q: '1. Chính sách nào của Anh, Pháp trước chiến tranh góp phần tạo điều kiện cho Đức bành trướng?',
+        options: [
+          'A. Thoả hiệp, nhân nhượng',
+          'B. Tấn công phủ đầu',
+          'C. Liên minh quân sự với Liên Xô',
+          'D. Biệt lập hoàn toàn'
+        ],
+        correct: 0,
+        explain: 'Anh – Pháp theo đường lối thoả hiệp (như Hội nghị Muy-ních 30-9-1938), giúp Hít-le dễ dàng thôn tính Áo và Tiệp Khắc.'
+      },
+      {
+        q: '2. Chính sách của Mỹ đối với châu Âu trước năm 1941 là gì?',
+        options: [
+          'A. Liên minh chặt chẽ với Anh – Pháp',
+          'B. Chính sách biệt lập',
+          'C. Tấn công Đức',
+          'D. Thành lập Quốc tế Cộng sản'
+        ],
+        correct: 1,
+        explain: 'Mỹ giữ chính sách biệt lập (chịu ảnh hưởng Học thuyết Mon-rô) cho đến khi Nhật tấn công Trân Châu Cảng (7-12-1941).'
+      },
+      {
+        q: '3. Ngày 23-8-1939, sự kiện nào diễn ra?',
+        options: [
+          'A. Đức tấn công Ba Lan',
+          'B. Hội nghị Muy-ních',
+          'C. Liên Xô kí Hiệp ước không xâm phạm nhau với Đức',
+          'D. Nhật tấn công Trân Châu Cảng'
+        ],
+        correct: 2,
+        explain: 'Để tránh nguy cơ bị Đức xâm lược, Liên Xô kí Hiệp ước không xâm phạm nhau với Đức ngày 23-8-1939.'
+      },
+      {
+        q: '4. Chiến tranh thế giới thứ hai bùng nổ khi nào?',
+        options: [
+          'A. 1-9-1939, Đức tấn công Ba Lan; 3-9 Anh, Pháp tuyên chiến',
+          'B. 22-6-1941, Đức tấn công Liên Xô',
+          'C. 7-12-1941, Nhật tấn công Trân Châu Cảng',
+          'D. 30-9-1938, Hội nghị Muy-ních'
+        ],
+        correct: 0,
+        explain: 'Ngày 1-9-1939 Đức tấn công Ba Lan; ngày 3-9-1939 Anh và Pháp tuyên chiến với Đức.'
+      },
+      {
+        q: '5. Sự kiện nào buộc Mỹ từ bỏ chính sách biệt lập và tham chiến?',
+        options: [
+          'A. Đức tấn công Liên Xô',
+          'B. Nhật tấn công Trân Châu Cảng (7-12-1941)',
+          'C. Đổ bộ Noóc-măng-đi',
+          'D. Hội nghị Muy-ních'
+        ],
+        correct: 1,
+        explain: 'Cuộc tập kích của Nhật vào Trân Châu Cảng (Hawaii) ngày 7-12-1941 đã buộc Mỹ tham chiến.'
+      },
+      {
+        q: '6. Trận nào được xem là bước ngoặt của chiến tranh thế giới thứ hai?',
+        options: [
+          'A. Trận Xta-lin-grát',
+          'B. Trận Trân Châu Cảng',
+          'C. Cuộc chiếm Ba Lan',
+          'D. Cuộc đổ bộ Hi-rô-si-ma'
+        ],
+        correct: 0,
+        explain: 'Thắng lợi của Hồng quân Liên Xô tại Xta-lin-grát (11-1942 đến 2-1943) là bước ngoặt đưa Đồng minh sang thế tấn công.'
+      },
+      {
+        q: '7. Ngày 6-6-1944 diễn ra sự kiện nào?',
+        options: [
+          'A. Hồng quân vào Béc-lin',
+          'B. Liên quân Anh – Mỹ đổ bộ Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu',
+          'C. Đức đầu hàng',
+          'D. Nhật đầu hàng'
+        ],
+        correct: 1,
+        explain: 'Khoảng 160 000 binh lính Anh – Mỹ đổ bộ vào Noóc-măng-đi ngày 6-6-1944, mở mặt trận thứ hai ở Tây Âu.'
+      },
+      {
+        q: '8. Chiến tranh thế giới thứ hai kết thúc ở châu Á vào ngày nào?',
+        options: [
+          'A. 9-5-1945',
+          'B. 6-8-1945',
+          'C. 15-8-1945',
+          'D. 30-4-1945'
+        ],
+        correct: 2,
+        explain: 'Ngày 15-8-1945, Nhật Bản chấp nhận đầu hàng không điều kiện, chấm dứt Chiến tranh thế giới thứ hai.'
+      }
+    ];
+
+    // =========================================================================
+    // 2. TERRAIN & HYDROLOGY DETERMINISTIC MATH (5 Coordinate Safety Rules)
+    // =========================================================================
+    const TABLE_W = 34;
+    const TABLE_D = 20;
+    const WATER_LEVEL = 0.08;
+    const BRIDGE_Z = 1.2;
+    const BRIDGE_DECK_Y = 0.56;
+
+    function getRiverCenterX(z) {
+      return -1.4 + Math.sin(z * 0.22) * 1.65;
+    }
+
+    function getRiverHalfWidth(z) {
+      return 1.35 + 0.15 * Math.cos(z * 0.3);
+    }
+
+    function getBridgeX() {
+      return getRiverCenterX(BRIDGE_Z);
+    }
+
+    function getTerrainHeight(x, z) {
+      // Western Normandy beach channel (lower left corner)
+      const normandyDist = Math.hypot((x + 11.2) * 0.65, (z - 5.8) * 0.85);
+      if (x < -8.2 && z > 2.2) {
+        const beachSlope = THREE.MathUtils.smoothstep(x, -16.2, -7.8);
+        return -0.22 + beachSlope * 1.05 + Math.sin(x * 0.6) * Math.cos(z * 0.6) * 0.06;
+      }
+
+      // River channel carving
+      const rCx = getRiverCenterX(z);
+      const rHw = getRiverHalfWidth(z);
+      const distRiver = Math.abs(x - rCx);
+
+      let h = 0.72;
+      // Gentle rolling plains in Europe & Eastern Front
+      h += Math.sin(x * 0.28) * Math.cos(z * 0.32) * 0.24;
+      h += Math.sin(x * 0.65 + 1.2) * Math.sin(z * 0.55) * 0.09;
+
+      // Alpine / Carpathian ridge in central-south & north-east rim
+      const ridge1 = Math.exp(-((x + 2.8) ** 2 / 4.5 + (z + 6.4) ** 2 / 3.2)) * 2.15;
+      const ridge2 = Math.exp(-((x - 11.5) ** 2 / 5.5 + (z + 6.8) ** 2 / 3.8)) * 1.95;
+      h += ridge1 + ridge2;
+
+      // Flatten Normandy landing approach & Stalingrad plain
+      const stalingradFlat = Math.exp(-((x - 5.8) ** 2 / 14 + (z - 1.0) ** 2 / 12));
+      h = THREE.MathUtils.lerp(h, 0.76, stalingradFlat * 0.65);
+
+      // Bridge abutment smoothing
+      const bridgeDist = Math.hypot(x - getBridgeX(), z - BRIDGE_Z);
+      if (bridgeDist < 2.8 && distRiver > rHw * 0.8) {
+        h = THREE.MathUtils.lerp(h, BRIDGE_DECK_Y - 0.04, 0.75);
+      }
+
+      // Carve river bed smoothly
+      if (distRiver < rHw + 0.85) {
+        const t = THREE.MathUtils.smoothstep(distRiver, rHw * 0.45, rHw + 0.85);
+        const bed = -0.35 + Math.sin(z * 1.1) * 0.04;
+        h = THREE.MathUtils.lerp(bed, h, t);
+      }
+
+      // Keep Normandy beach transition smooth
+      if (normandyDist < 2.2) {
+        h = Math.min(h, 0.85);
+      }
+
+      return h;
+    }
+
+    function getTerrainNormal(x, z) {
+      const eps = 0.14;
+      const hL = getTerrainHeight(x - eps, z);
+      const hR = getTerrainHeight(x + eps, z);
+      const hD = getTerrainHeight(x, z - eps);
+      const hU = getTerrainHeight(x, z + eps);
+      return new THREE.Vector3(hL - hR, 2 * eps, hD - hU).normalize();
+    }
+
+    // =========================================================================
+    // 3. PROCEDURAL PBR 1024x1024 TEXTURE GENERATORS
+    // =========================================================================
+    function createTerrainPBRTextures() {
+      const size = 1024;
+      const diffCanvas = document.createElement('canvas');
+      const bumpCanvas = document.createElement('canvas');
+      const roughCanvas = document.createElement('canvas');
+      diffCanvas.width = bumpCanvas.width = roughCanvas.width = size;
+      diffCanvas.height = bumpCanvas.height = roughCanvas.height = size;
+
+      const dCtx = diffCanvas.getContext('2d');
+      const bCtx = bumpCanvas.getContext('2d');
+      const rCtx = roughCanvas.getContext('2d');
+
+      // Base grass / steppe
+      dCtx.fillStyle = '#475438';
+      dCtx.fillRect(0, 0, size, size);
+      bCtx.fillStyle = '#787878';
+      bCtx.fillRect(0, 0, size, size);
+      rCtx.fillStyle = '#d4d4d4';
+      rCtx.fillRect(0, 0, size, size);
+
+      // Eastern Front winter snow zone (right 38% of terrain)
+      const snowGrad = dCtx.createLinearGradient(size * 0.54, 0, size * 0.72, 0);
+      snowGrad.addColorStop(0, 'rgba(218, 224, 232, 0)');
+      snowGrad.addColorStop(1, 'rgba(222, 228, 236, 0.92)');
+      dCtx.fillStyle = snowGrad;
+      dCtx.fillRect(size * 0.52, 0, size * 0.48, size);
+
+      // Normandy wet sand beach (bottom-left)
+      const sandGrad = dCtx.createRadialGradient(size * 0.12, size * 0.85, 20, size * 0.16, size * 0.82, size * 0.24);
+      sandGrad.addColorStop(0, 'rgba(182, 158, 118, 0.96)');
+      sandGrad.addColorStop(0.65, 'rgba(148, 128, 96, 0.75)');
+      sandGrad.addColorStop(1, 'rgba(71, 84, 56, 0)');
+      dCtx.fillStyle = sandGrad;
+      dCtx.fillRect(0, size * 0.55, size * 0.42, size * 0.45);
+
+      // Wet sand roughness (smoother/shinier near shoreline)
+      const sandRough = rCtx.createRadialGradient(size * 0.12, size * 0.85, 20, size * 0.14, size * 0.84, size * 0.2);
+      sandRough.addColorStop(0, 'rgba(70, 70, 70, 0.85)');
+      sandRough.addColorStop(1, 'rgba(212, 212, 212, 0)');
+      rCtx.fillStyle = sandRough;
+      rCtx.fillRect(0, size * 0.55, size * 0.4, size * 0.45);
+
+      // Dirt roads & tank track ruts
+      dCtx.strokeStyle = 'rgba(84, 68, 52, 0.55)';
+      dCtx.lineWidth = 14;
+      dCtx.beginPath();
+      dCtx.moveTo(size * 0.16, size * 0.72);
+      dCtx.bezierCurveTo(size * 0.32, size * 0.62, size * 0.42, size * 0.56, size * 0.55, size * 0.56);
+      dCtx.bezierCurveTo(size * 0.68, size * 0.56, size * 0.76, size * 0.52, size * 0.86, size * 0.48);
+      dCtx.stroke();
+
+      bCtx.strokeStyle = 'rgba(42, 42, 42, 0.65)';
+      bCtx.lineWidth = 14;
+      bCtx.beginPath();
+      bCtx.moveTo(size * 0.16, size * 0.72);
+      bCtx.bezierCurveTo(size * 0.32, size * 0.62, size * 0.42, size * 0.56, size * 0.55, size * 0.56);
+      bCtx.stroke();
+
+      // Fine organic noise + shell craters
+      for (let i = 0; i < 6500; i++) {
+        const px = Math.random() * size;
+        const py = Math.random() * size;
+        const rad = 1 + Math.random() * 3.5;
+        const dark = Math.random() > 0.5;
+        dCtx.fillStyle = dark ? 'rgba(24, 28, 20, 0.12)' : 'rgba(235, 235, 225, 0.08)';
+        dCtx.fillRect(px, py, rad, rad);
+
+        bCtx.fillStyle = dark ? 'rgba(40, 40, 40, 0.18)' : 'rgba(185, 185, 185, 0.16)';
+        bCtx.fillRect(px, py, rad, rad);
+      }
+
+      // Shell craters in Stalingrad & Berlin sectors
+      for (let c = 0; c < 42; c++) {
+        const cx = size * (0.56 + Math.random() * 0.36);
+        const cy = size * (0.24 + Math.random() * 0.55);
+        const cr = 5 + Math.random() * 11;
+        dCtx.fillStyle = 'rgba(60, 54, 48, 0.42)';
+        dCtx.beginPath();
+        dCtx.arc(cx, cy, cr, 0, Math.PI * 2);
+        dCtx.fill();
+
+        bCtx.fillStyle = 'rgba(25, 25, 25, 0.55)';
+        bCtx.beginPath();
+        bCtx.arc(cx, cy, cr * 0.75, 0, Math.PI * 2);
+        bCtx.fill();
+      }
+
+      const map = new THREE.CanvasTexture(diffCanvas);
+      const bumpMap = new THREE.CanvasTexture(bumpCanvas);
+      const roughnessMap = new THREE.CanvasTexture(roughCanvas);
+      map.colorSpace = THREE.SRGBColorSpace;
+      map.anisotropy = 8;
+      return { map, bumpMap, roughnessMap };
+    }
+
+    function createWalnutTexture() {
+      const size = 512;
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = size;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#3b2416';
+      ctx.fillRect(0, 0, size, size);
+
+      for (let y = 0; y < size; y += 2) {
+        const shade = Math.sin(y * 0.06) * 12 + (Math.random() - 0.5) * 10;
+        ctx.fillStyle = `rgb(${58 + shade}, ${35 + shade * 0.6}, ${21 + shade * 0.4})`;
+        ctx.fillRect(0, y, size, 2);
+      }
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+      return tex;
+    }
+
+    function createFoliageAlphaTexture() {
+      const size = 256;
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = size;
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, size, size);
+
+      for (let i = 0; i < 65; i++) {
+        const ang = Math.random() * Math.PI * 2;
+        const dist = Math.random() * 82;
+        const lx = 128 + Math.cos(ang) * dist;
+        const ly = 128 + Math.sin(ang) * dist;
+        const r = 14 + Math.random() * 20;
+        const g = 68 + Math.floor(Math.random() * 44);
+        ctx.fillStyle = `rgb(${38 + Math.floor(Math.random() * 22)}, ${g}, ${32 + Math.floor(Math.random() * 18)})`;
+        ctx.beginPath();
+        ctx.arc(lx, ly, r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      return tex;
+    }
+
+    function createPlaqueTexture(title, years) {
+      const canvas = document.createElement('canvas');
+      canvas.width = 512;
+      canvas.height = 160;
+      const ctx = canvas.getContext('2d');
+
+      const grad = ctx.createLinearGradient(0, 0, 512, 160);
+      grad.addColorStop(0, '#a88749');
+      grad.addColorStop(0.5, '#d6b87a');
+      grad.addColorStop(1, '#98773c');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 512, 160);
+
+      for (let i = 0; i < 180; i++) {
+        ctx.fillStyle = `rgba(255,255,255,${Math.random() * 0.06})`;
+        ctx.fillRect(0, Math.random() * 160, 512, 1);
+      }
+
+      ctx.strokeStyle = '#3b2b12';
+      ctx.lineWidth = 6;
+      ctx.strokeRect(10, 10, 492, 140);
+
+      ctx.fillStyle = '#1f1609';
+      ctx.font = 'bold 26px "JetBrains Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(years, 256, 66);
+
+      ctx.font = 'bold 24px "Be Vietnam Pro", sans-serif';
+      ctx.fillText(title, 256, 112);
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      return tex;
+    }
+
+    // =========================================================================
+    // 4. 3D ASSET BUILDERS (Tanks, Aircraft, Ships, Infantry, Monuments)
+    // =========================================================================
+    function createTankMesh(hullColor, turretColor) {
+      const group = new THREE.Group();
+      const hullMat = new THREE.MeshStandardMaterial({ color: hullColor, roughness: 0.62, metalness: 0.35 });
+      const darkMat = new THREE.MeshStandardMaterial({ color: 0x1e2024, roughness: 0.8, metalness: 0.4 });
+      const turretMat = new THREE.MeshStandardMaterial({ color: turretColor, roughness: 0.55, metalness: 0.38 });
+
+      // Hull + Fenders
+      const hull = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.16, 0.72), hullMat);
+      hull.position.y = 0.14;
+      hull.castShadow = true;
+      group.add(hull);
+
+      const fenderL = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.04, 0.74), hullMat);
+      fenderL.position.set(-0.24, 0.18, 0);
+      const fenderR = fenderL.clone();
+      fenderR.position.x = 0.24;
+      group.add(fenderL, fenderR);
+
+      // Track assemblies + road wheels
+      [-0.23, 0.23].forEach((sideX) => {
+        const track = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.13, 0.7), darkMat);
+        track.position.set(sideX, 0.075, 0);
+        track.castShadow = true;
+        group.add(track);
+        for (let w = -0.26; w <= 0.26; w += 0.13) {
+          const wheel = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.1, 10), darkMat);
+          wheel.rotation.z = Math.PI / 2;
+          wheel.position.set(sideX, 0.06, w);
+          group.add(wheel);
+        }
+      });
+
+      // Rotating Turret + Gun Barrel + Muzzle Brake
+      const turretGroup = new THREE.Group();
+      turretGroup.position.set(0, 0.26, -0.02);
+      const turret = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.19, 0.12, 8), turretMat);
+      turret.castShadow = true;
+      turretGroup.add(turret);
+
+      const barrel = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.024, 0.52, 8), turretMat);
+      barrel.rotation.x = Math.PI / 2;
+      barrel.position.set(0, 0.01, 0.32);
+      barrel.castShadow = true;
+      turretGroup.add(barrel);
+
+      const muzzle = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.032, 0.06, 8), darkMat);
+      muzzle.rotation.x = Math.PI / 2;
+      muzzle.position.set(0, 0.01, 0.58);
+      turretGroup.add(muzzle);
+
+      group.add(turretGroup);
+      group.userData.turret = turretGroup;
+      return group;
+    }
+
+    function createAircraftMesh(bodyColor) {
+      const group = new THREE.Group();
+      const bodyMat = new THREE.MeshStandardMaterial({ color: bodyColor, roughness: 0.42, metalness: 0.55 });
+      const glassMat = new THREE.MeshStandardMaterial({ color: 0x8ecae6, roughness: 0.12, metalness: 0.8, transparent: true, opacity: 0.78 });
+      const propMat = new THREE.MeshBasicMaterial({ color: 0xd8dee9, transparent: true, opacity: 0.38, side: THREE.DoubleSide });
+
+      const fuselage = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.09, 0.85, 10), bodyMat);
+      fuselage.rotation.x = Math.PI / 2;
+      fuselage.castShadow = true;
+      group.add(fuselage);
+
+      const wings = new THREE.Mesh(new THREE.BoxGeometry(1.08, 0.022, 0.22), bodyMat);
+      wings.position.set(0, 0, 0.05);
+      wings.castShadow = true;
+      group.add(wings);
+
+      const tail = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.018, 0.11), bodyMat);
+      tail.position.set(0, 0.02, -0.38);
+      const fin = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.16, 0.12), bodyMat);
+      fin.position.set(0, 0.09, -0.38);
+      group.add(tail, fin);
+
+      const canopy = new THREE.Mesh(new THREE.SphereGeometry(0.065, 10, 8), glassMat);
+      canopy.scale.set(0.8, 0.7, 1.8);
+      canopy.position.set(0, 0.06, 0.04);
+      group.add(canopy);
+
+      const propDisc = new THREE.Mesh(new THREE.CircleGeometry(0.18, 16), propMat);
+      propDisc.position.set(0, 0, 0.44);
+      group.add(propDisc);
+      group.userData.propDisc = propDisc;
+
+      return group;
+    }
+
+    function createLandingCraftMesh() {
+      const group = new THREE.Group();
+      const hullMat = new THREE.MeshStandardMaterial({ color: 0x5c6670, roughness: 0.7, metalness: 0.3 });
+      const hull = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.14, 0.88), hullMat);
+      hull.position.y = 0.06;
+      hull.castShadow = true;
+      group.add(hull);
+
+      const ramp = new THREE.Mesh(new THREE.BoxGeometry(0.38, 0.12, 0.04), hullMat);
+      ramp.position.set(0, 0.08, 0.44);
+      ramp.rotation.x = 0.25;
+      group.add(ramp);
+
+      const cabin = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.14, 0.18), hullMat);
+      cabin.position.set(0, 0.15, -0.28);
+      group.add(cabin);
+
+      return group;
+    }
+
+    function createInfantryMesh(uniformColor) {
+      const group = new THREE.Group();
+      const uniMat = new THREE.MeshStandardMaterial({ color: uniformColor, roughness: 0.8 });
+      const skinMat = new THREE.MeshStandardMaterial({ color: 0xd9b398, roughness: 0.7 });
+      const gearMat = new THREE.MeshStandardMaterial({ color: 0x2b2824, roughness: 0.85 });
+
+      const torso = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.16, 0.08), uniMat);
+      torso.position.y = 0.22;
+      torso.castShadow = true;
+      group.add(torso);
+
+      const pack = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.12, 0.05), gearMat);
+      pack.position.set(0, 0.22, -0.06);
+      group.add(pack);
+
+      const head = new THREE.Mesh(new THREE.SphereGeometry(0.05, 8, 8), skinMat);
+      head.position.y = 0.35;
+      const helmet = new THREE.Mesh(new THREE.SphereGeometry(0.056, 8, 6, 0, Math.PI * 2, 0, Math.PI * 0.58), gearMat);
+      helmet.position.y = 0.355;
+      group.add(head, helmet);
+
+      const rifle = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.02, 0.26), gearMat);
+      rifle.position.set(0.07, 0.22, 0.08);
+      group.add(rifle);
+
+      const legL = new THREE.Mesh(new THREE.BoxGeometry(0.045, 0.14, 0.05), uniMat);
+      legL.position.set(-0.032, 0.07, 0);
+      const legR = legL.clone();
+      legR.position.x = 0.032;
+      group.add(legL, legR);
+      group.userData.legL = legL;
+      group.userData.legR = legR;
+
+      return group;
+    }
+
+    function createTacticalArrow(points, color, yOffset = 0.22) {
+      const lifted = points.map((p) => new THREE.Vector3(p.x, getTerrainHeight(p.x, p.z) + yOffset, p.z));
+      const curve = new THREE.CatmullRomCurve3(lifted);
+      const tubeGeo = new THREE.TubeGeometry(curve, 36, 0.075, 8, false);
+      const mat = new THREE.MeshStandardMaterial({
+        color,
+        emissive: color,
+        emissiveIntensity: 0.65,
+        roughness: 0.3,
+        transparent: true,
+        opacity: 0.9
+      });
+      const tube = new THREE.Mesh(tubeGeo, mat);
+
+      const tipPos = curve.getPoint(1);
+      const tangent = curve.getTangent(1);
+      const cone = new THREE.Mesh(new THREE.ConeGeometry(0.22, 0.45, 10), mat);
+      cone.position.copy(tipPos);
+      cone.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), tangent);
+
+      const group = new THREE.Group();
+      group.add(tube, cone);
+      return group;
+    }
+
+    // =========================================================================
+    // 5. MAIN THREE.JS INITIALIZATION & SIMULATION LOOP
+    // =========================================================================
+    try {
+      const container = document.getElementById('canvas-container');
+      const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.08;
+      container.appendChild(renderer.domElement);
+
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(CHAPTERS[0].atmosphere.sky);
+      scene.fog = new THREE.FogExp2(CHAPTERS[0].atmosphere.fogColor, CHAPTERS[0].atmosphere.fogDensity);
+
+      const camera = new THREE.PerspectiveCamera(44, window.innerWidth / window.innerHeight, 0.1, 140);
+      camera.position.copy(CHAPTERS[0].cameraPos);
+
+      const controls = new OrbitControls(camera, renderer.domElement);
+      controls.enableDamping = true;
+      controls.dampingFactor = 0.06;
+      controls.maxPolarAngle = Math.PI * 0.47;
+      controls.minDistance = 4.5;
+      controls.maxDistance = 38;
+      controls.target.copy(CHAPTERS[0].cameraTarget);
+
+      // Lights
+      const hemiLight = new THREE.HemisphereLight(0x6c7c96, 0x2a241d, 0.72);
+      scene.add(hemiLight);
+
+      const sunLight = new THREE.DirectionalLight(0xc9d4e8, 1.55);
+      sunLight.position.set(-18, 20, 12);
+      sunLight.castShadow = true;
+      sunLight.shadow.mapSize.set(2048, 2048);
+      sunLight.shadow.camera.near = 2;
+      sunLight.shadow.camera.far = 65;
+      sunLight.shadow.camera.left = -20;
+      sunLight.shadow.camera.right = 20;
+      sunLight.shadow.camera.top = 14;
+      sunLight.shadow.camera.bottom = -14;
+      sunLight.shadow.bias = -0.0005;
+      scene.add(sunLight);
+
+      // -----------------------------------------------------------------------
+      // Museum Walnut Table + Brushed Brass Trim + 4 Interactive Plaques
+      // -----------------------------------------------------------------------
+      const walnutTex = createWalnutTexture();
+      const walnutMat = new THREE.MeshStandardMaterial({ map: walnutTex, roughness: 0.45, metalness: 0.08 });
+      const brassMat = new THREE.MeshStandardMaterial({ color: 0xc8a96a, roughness: 0.28, metalness: 0.85 });
+
+      const tableGroup = new THREE.Group();
+      const tableBase = new THREE.Mesh(new THREE.BoxGeometry(TABLE_W + 1.4, 1.1, TABLE_D + 1.4), walnutMat);
+      tableBase.position.y = -0.78;
+      tableBase.receiveShadow = true;
+      tableGroup.add(tableBase);
+
+      const brassTrim = new THREE.Mesh(new THREE.BoxGeometry(TABLE_W + 1.48, 0.14, TABLE_D + 1.48), brassMat);
+      brassTrim.position.y = -0.26;
+      tableGroup.add(brassTrim);
+
+      const plaqueConfigs = [
+        { title: 'BÙNG NỔ & LAN RỘNG', years: '1938 – 1941', chapterIdx: 0, x: -10.5 },
+        { title: 'XTA-LIN-GRÁT', years: '1942 – 1943', chapterIdx: 2, x: -3.5 },
+        { title: 'ĐỔ BỘ NOÓC-MĂNG-ĐI', years: '6-6-1944', chapterIdx: 3, x: 3.5 },
+        { title: 'KẾT THÚC & TƯỞNG NIỆM', years: '1945', chapterIdx: 5, x: 10.5 }
+      ];
+      const interactivePlaques = [];
+      plaqueConfigs.forEach((cfg) => {
+        const plaqueMat = new THREE.MeshStandardMaterial({
+          map: createPlaqueTexture(cfg.title, cfg.years),
+          roughness: 0.3,
+          metalness: 0.72
+        });
+        const plaque = new THREE.Mesh(new THREE.BoxGeometry(4.6, 0.72, 0.12), plaqueMat);
+        plaque.position.set(cfg.x, -0.78, TABLE_D / 2 + 0.74);
+        plaque.userData.chapterIdx = cfg.chapterIdx;
+        tableGroup.add(plaque);
+        interactivePlaques.push(plaque);
+      });
+      scene.add(tableGroup);
+
+      // -----------------------------------------------------------------------
+      // Geological Cutaway Terrain (PBR 1024x1024) + 2-Layer Epoxy Resin Water
+      // -----------------------------------------------------------------------
+      const pbr = createTerrainPBRTextures();
+      const segX = 136;
+      const segZ = 80;
+      const terrainGeo = new THREE.PlaneGeometry(TABLE_W, TABLE_D, segX, segZ);
+      terrainGeo.rotateX(-Math.PI / 2);
+      const posAttr = terrainGeo.attributes.position;
+      for (let i = 0; i < posAttr.count; i++) {
+        const vx = posAttr.getX(i);
+        const vz = posAttr.getZ(i);
+        posAttr.setY(i, getTerrainHeight(vx, vz));
+      }
+      terrainGeo.computeVertexNormals();
+
+      const terrainMat = new THREE.MeshStandardMaterial({
+        map: pbr.map,
+        bumpMap: pbr.bumpMap,
+        bumpScale: 0.18,
+        roughnessMap: pbr.roughnessMap,
+        roughness: 0.88,
+        metalness: 0.04
+      });
+      const terrainMesh = new THREE.Mesh(terrainGeo, terrainMat);
+      terrainMesh.receiveShadow = true;
+      terrainMesh.castShadow = true;
+      scene.add(terrainMesh);
+
+      // 4 Geological Cross-Section Walls
+      const strataMat = new THREE.MeshStandardMaterial({ color: 0x3f362d, roughness: 0.92 });
+      const wallSkirts = new THREE.BoxGeometry(TABLE_W - 0.02, 0.55, TABLE_D - 0.02);
+      const strataBlock = new THREE.Mesh(wallSkirts, strataMat);
+      strataBlock.position.y = -0.35;
+      scene.add(strataBlock);
+
+      // Epoxy Resin Layer 1: Riverbed / Seabed Pebbles
+      const bedMat = new THREE.MeshStandardMaterial({ color: 0x3b4036, roughness: 0.9 });
+      const waterBed = new THREE.Mesh(new THREE.PlaneGeometry(TABLE_W - 0.1, TABLE_D - 0.1), bedMat);
+      waterBed.rotation.x = -Math.PI / 2;
+      waterBed.position.y = -0.22;
+      scene.add(waterBed);
+
+      // Epoxy Resin Layer 2: Animated Transparent Water Surface + Shoreline Foam
+      const waterGeo = new THREE.PlaneGeometry(TABLE_W - 0.1, TABLE_D - 0.1, 72, 48);
+      waterGeo.rotateX(-Math.PI / 2);
+      const waterMat = new THREE.MeshPhysicalMaterial({
+        color: 0x225a6e,
+        roughness: 0.12,
+        metalness: 0.08,
+        transmission: 0.45,
+        transparent: true,
+        opacity: 0.78
+      });
+      const waterMesh = new THREE.Mesh(waterGeo, waterMat);
+      waterMesh.position.y = WATER_LEVEL;
+      waterMesh.receiveShadow = true;
+      scene.add(waterMesh);
+
+      // Bridge over the River at BRIDGE_Z using dynamic bridgeX = getRiverCenterX(BRIDGE_Z)
+      const bridgeX = getBridgeX();
+      const bridgeGroup = new THREE.Group();
+      const bridgeMat = new THREE.MeshStandardMaterial({ color: 0x6e6a63, roughness: 0.82 });
+      const bridgeDeck = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.16, 1.35), bridgeMat);
+      bridgeDeck.position.set(bridgeX, BRIDGE_DECK_Y - 0.08, BRIDGE_Z);
+      bridgeDeck.castShadow = true;
+      bridgeDeck.receiveShadow = true;
+      bridgeGroup.add(bridgeDeck);
+
+      [-1.3, 0, 1.3].forEach((px) => {
+        const pier = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.85, 1.1), bridgeMat);
+        pier.position.set(bridgeX + px, 0.12, BRIDGE_Z);
+        bridgeGroup.add(pier);
+      });
+      scene.add(bridgeGroup);
+
+      // -----------------------------------------------------------------------
+      // Soft Alpha-Cutout Vegetation (InstancedMesh, No Flat Cross-Planes)
+      // -----------------------------------------------------------------------
+      const leafTex = createFoliageAlphaTexture();
+      const canopyMat = new THREE.MeshStandardMaterial({
+        map: leafTex,
+        alphaTest: 0.42,
+        roughness: 0.85,
+        side: THREE.DoubleSide
+      });
+      const trunkMat = new THREE.MeshStandardMaterial({ color: 0x4a3525, roughness: 0.9 });
+
+      const treePositions = [];
+      for (let i = 0; i < 85; i++) {
+        const tx = (Math.random() - 0.5) * (TABLE_W - 3.2);
+        const tz = (Math.random() - 0.5) * (TABLE_D - 2.6);
+        const rDist = Math.abs(tx - getRiverCenterX(tz));
+        const th = getTerrainHeight(tx, tz);
+        // Rule 3: Safe margin >= 1.9 from river center and avoid Normandy beach
+        if (rDist >= getRiverHalfWidth(tz) + 0.9 && th > 0.45 && th < 1.65 && !(tx < -7.5 && tz > 2.2)) {
+          treePositions.push(new THREE.Vector3(tx, th, tz));
+        }
+      }
+
+      const trunkInst = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.05, 0.08, 0.45, 6), trunkMat, treePositions.length);
+      const canopyInst = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.38, 1), canopyMat, treePositions.length);
+      const canopyTopInst = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.28, 1), canopyMat, treePositions.length);
+      trunkInst.castShadow = true;
+      canopyInst.castShadow = true;
+
+      const dummy = new THREE.Object3D();
+      treePositions.forEach((p, idx) => {
+        const s = 0.85 + (idx % 5) * 0.12;
+        dummy.position.set(p.x, p.y + 0.2 * s, p.z);
+        dummy.scale.set(s, s, s);
+        dummy.rotation.set(0, idx * 0.7, 0);
+        dummy.updateMatrix();
+        trunkInst.setMatrixAt(idx, dummy.matrix);
+
+        dummy.position.set(p.x, p.y + 0.52 * s, p.z);
+        dummy.updateMatrix();
+        canopyInst.setMatrixAt(idx, dummy.matrix);
+
+        dummy.position.set(p.x + 0.05, p.y + 0.76 * s, p.z - 0.04);
+        dummy.updateMatrix();
+        canopyTopInst.setMatrixAt(idx, dummy.matrix);
+      });
+      scene.add(trunkInst, canopyInst, canopyTopInst);
+
+      // -----------------------------------------------------------------------
+      // Tactical Diagrams (Lược đồ 4.4 Xta-lin-grát) & Memorial Light Pillars
+      // -----------------------------------------------------------------------
+      const stalingradGroup = new THREE.Group();
+      // Soviet pincer counteroffensive arrows
+      stalingradGroup.add(createTacticalArrow([
+        new THREE.Vector3(3.2, 0, -3.6),
+        new THREE.Vector3(4.6, 0, -1.6),
+        new THREE.Vector3(5.4, 0, 0.4)
+      ], 0xd9534f));
+      stalingradGroup.add(createTacticalArrow([
+        new THREE.Vector3(3.6, 0, 5.2),
+        new THREE.Vector3(4.9, 0, 3.0),
+        new THREE.Vector3(5.6, 0, 1.3)
+      ], 0xd9534f));
+      // German relief attempt arrow
+      stalingradGroup.add(createTacticalArrow([
+        new THREE.Vector3(9.4, 0, 4.4),
+        new THREE.Vector3(7.6, 0, 2.8)
+      ], 0xd4883a));
+
+      // Encircled German 6th Army ring
+      const ringGeo = new THREE.TorusGeometry(1.15, 0.06, 8, 32);
+      ringGeo.rotateX(Math.PI / 2);
+      const ringMesh = new THREE.Mesh(ringGeo, new THREE.MeshStandardMaterial({
+        color: 0xd9534f,
+        emissive: 0xd9534f,
+        emissiveIntensity: 0.5
+      }));
+      ringMesh.position.set(5.7, getTerrainHeight(5.7, 1.0) + 0.16, 1.0);
+      stalingradGroup.add(ringMesh);
+      scene.add(stalingradGroup);
+
+      // Solemn White Memorial Light Pillars (Chapter 6: Holocaust, Hiroshima/Nagasaki, 60M victims)
+      const memorialGroup = new THREE.Group();
+      const pillarMat = new THREE.MeshBasicMaterial({
+        color: 0xf4f1ea,
+        transparent: true,
+        opacity: 0.26,
+        side: THREE.DoubleSide,
+        depthWrite: false
+      });
+      [
+        { x: 0.0, z: -2.2 }, // Berlin Holocaust Memorial
+        { x: 5.7, z: 1.0 },  // Stalingrad / 27M Soviet victims
+        { x: 11.8, z: 4.5 }  // Hiroshima & Nagasaki
+      ].forEach((m) => {
+        const yBase = getTerrainHeight(m.x, m.z);
+        const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.42, 7.5, 16, 1, true), pillarMat);
+        pillar.position.set(m.x, yBase + 3.75, m.z);
+        memorialGroup.add(pillar);
+      });
+      memorialGroup.visible = false;
+      scene.add(memorialGroup);
+
+      // -----------------------------------------------------------------------
+      // Dynamic Moving Units (Strict 5 Coordinate Rules)
+      // -----------------------------------------------------------------------
+      // 1. Bridge-crossing tank column (one-way CatmullRomCurve3 with edgeFade)
+      const bridgePath = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(bridgeX - 4.8, 0, BRIDGE_Z + 1.8),
+        new THREE.Vector3(bridgeX - 2.6, 0, BRIDGE_Z + 0.2),
+        new THREE.Vector3(bridgeX, 0, BRIDGE_Z),
+        new THREE.Vector3(bridgeX + 2.6, 0, BRIDGE_Z - 0.1),
+        new THREE.Vector3(bridgeX + 4.8, 0, BRIDGE_Z - 0.8)
+      ]);
+      const movingTanks = [];
+      for (let i = 0; i < 3; i++) {
+        const tMesh = createTankMesh(0x4b5c43, 0x3e4d37);
+        scene.add(tMesh);
+        movingTanks.push({ mesh: tMesh, offset: i * 0.28, laneOffset: (i - 1) * 0.35 });
+      }
+
+      // 2. Normandy Landing Craft (on water approaching beach)
+      const landingCrafts = [];
+      const craftPaths = [
+        new THREE.CatmullRomCurve3([
+          new THREE.Vector3(-15.5, WATER_LEVEL, 7.8),
+          new THREE.Vector3(-12.6, WATER_LEVEL, 6.4),
+          new THREE.Vector3(-10.2, WATER_LEVEL, 5.2)
+        ]),
+        new THREE.CatmullRomCurve3([
+          new THREE.Vector3(-14.8, WATER_LEVEL, 8.6),
+          new THREE.Vector3(-11.8, WATER_LEVEL, 7.2),
+          new THREE.Vector3(-9.6, WATER_LEVEL, 6.1)
+        ])
+      ];
+      craftPaths.forEach((p, idx) => {
+        const cMesh = createLandingCraftMesh();
+        scene.add(cMesh);
+        landingCrafts.push({ mesh: cMesh, curve: p, offset: idx * 0.4 });
+      });
+
+      // 3. Infantry squads on flat Normandy beachhead & Eastern plain (safe margin >= 1.9 from river)
+      const infantryUnits = [];
+      const squadCurve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(-9.8, 0, 5.1),
+        new THREE.Vector3(-8.4, 0, 4.2),
+        new THREE.Vector3(-7.0, 0, 3.2)
+      ]);
+      for (let i = 0; i < 4; i++) {
+        const inf = createInfantryMesh(0x526149);
+        scene.add(inf);
+        infantryUnits.push({ mesh: inf, offset: i * 0.22, lat: (i % 2 === 0 ? -0.22 : 0.22) });
+      }
+
+      // 4. Static fortified tanks (positioned via getRiverCenterX(z) ± safeMargin >= 2.2)
+      const staticTank1 = createTankMesh(0x5a5852, 0x4b4a45);
+      const st1Z = -2.4;
+      const st1X = getRiverCenterX(st1Z) - (getRiverHalfWidth(st1Z) + 2.4);
+      staticTank1.position.set(st1X, getTerrainHeight(st1X, st1Z), st1Z);
+      staticTank1.rotation.y = 1.2;
+      scene.add(staticTank1);
+
+      // 5. Aircraft flying smooth curved paths with banking
+      const aircraftCurve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(-14, 4.6, -6),
+        new THREE.Vector3(-4, 5.2, -2),
+        new THREE.Vector3(6, 4.8, 2),
+        new THREE.Vector3(14, 5.4, -4),
+        new THREE.Vector3(4, 5.0, -8),
+        new THREE.Vector3(-8, 4.7, -9)
+      ], true);
+      const planes = [];
+      [0x6b7785, 0x4f5d4a].forEach((col, idx) => {
+        const pMesh = createAircraftMesh(col);
+        scene.add(pMesh);
+        planes.push({ mesh: pMesh, offset: idx * 0.5 });
+      });
+
+      // -----------------------------------------------------------------------
+      // 3D Projected Landmark Labels
+      // -----------------------------------------------------------------------
+      const labelsLayer = document.getElementById('labels-layer');
+      const LANDMARKS = [
+        { text: 'Luân Đôn & Tây Âu', pos: new THREE.Vector3(-8.5, 2.2, -3.5), tactical: false },
+        { text: 'Bãi đổ bộ Noóc-măng-đi (6-6-1944)', pos: new THREE.Vector3(-9.6, 1.8, 5.6), tactical: false },
+        { text: 'Cầu chiến lược', pos: new THREE.Vector3(bridgeX, 1.9, BRIDGE_Z), tactical: false },
+        { text: 'Xta-lin-grát · Tập đoàn quân số 6 bị bao vây', pos: new THREE.Vector3(5.7, 2.5, 1.0), tactical: true },
+        { text: 'Béc-lin & Tưởng niệm Holocaust', pos: new THREE.Vector3(0.0, 2.6, -2.2), tactical: false },
+        { text: 'Mặt trận Thái Bình Dương', pos: new THREE.Vector3(11.8, 2.4, 4.5), tactical: false }
+      ].map((lm) => {
+        const el = document.createElement('div');
+        el.className = lm.tactical ? 'geo-label tactical' : 'geo-label';
+        el.textContent = lm.text;
+        labelsLayer.appendChild(el);
+        return { ...lm, el };
+      });
+
+      // -----------------------------------------------------------------------
+      // UI State, Timeline, Autoplay (13s/chapter), Raycasting & Drawer
+      // -----------------------------------------------------------------------
+      let currentIdx = 0;
+      let isAutoPlay = true;
+      let isCloseup = false;
+      let showLabels = true;
+      let chapterElapsed = 0;
+      const CHAPTER_DURATION = 13.0;
+      let isUserCameraTransition = false;
+      let camTransitionAlpha = 1;
+
+      const camStartPos = new THREE.Vector3();
+      const camStartTarget = new THREE.Vector3();
+      const camGoalPos = new THREE.Vector3().copy(CHAPTERS[0].cameraPos);
+      const camGoalTarget = new THREE.Vector3().copy(CHAPTERS[0].cameraTarget);
+
+      const timelineStepsEl = document.getElementById('timeline-steps');
+      const progressFillEl = document.getElementById('timeline-progress-fill');
+      const badgeEl = document.getElementById('chapter-badge');
+      const titleEl = document.getElementById('chapter-title');
+      const summaryEl = document.getElementById('chapter-summary');
+      const detailsEl = document.getElementById('sgk-details');
+
+      CHAPTERS.forEach((ch, idx) => {
+        const btn = document.createElement('button');
+        btn.className = idx === 0 ? 'tl-step active' : 'tl-step';
+        btn.innerHTML = `
+          <span class="tl-code">${ch.code}</span>
+          <span class="tl-label">${ch.shortLabel}</span>
+          <span class="tl-tooltip">${ch.title}</span>
+        `;
+        btn.addEventListener('click', () => {
+          setAutoPlay(false);
+          selectChapter(idx);
+        });
+        timelineStepsEl.appendChild(btn);
+      });
+
+      function selectChapter(idx) {
+        currentIdx = (idx + CHAPTERS.length) % CHAPTERS.length;
+        chapterElapsed = 0;
+        const ch = CHAPTERS[currentIdx];
+
+        badgeEl.textContent = ch.badge;
+        titleEl.innerHTML = ch.title;
+        summaryEl.innerHTML = ch.summary;
+        detailsEl.innerHTML = `<ul>${ch.details.map((d) => `<li>${d}</li>`).join('')}</ul>`;
+
+        document.querySelectorAll('.tl-step').forEach((el, i) => {
+          el.classList.toggle('active', i === currentIdx);
+        });
+
+        // Show tactical Stalingrad diagram prominently in Ch 3 & Overview, memorial in Ch 6
+        stalingradGroup.visible = currentIdx === 2 || currentIdx === 6;
+        memorialGroup.visible = currentIdx === 5;
+
+        camStartPos.copy(camera.position);
+        camStartTarget.copy(controls.target);
+        camGoalPos.copy(isCloseup ? ch.closeupPos : ch.cameraPos);
+        camGoalTarget.copy(isCloseup ? ch.closeupTarget : ch.cameraTarget);
+        camTransitionAlpha = 0;
+        isUserCameraTransition = true;
+      }
+
+      function setAutoPlay(val) {
+        isAutoPlay = val;
+        document.getElementById('btn-autoplay').classList.toggle('active', val);
+      }
+
+      // Pause autoplay when user orbits manually
+      controls.addEventListener('start', () => {
+        isUserCameraTransition = false;
+        if (isAutoPlay) setAutoPlay(false);
+      });
+
+      // Command Pill Buttons
+      document.getElementById('btn-autoplay').addEventListener('click', () => setAutoPlay(!isAutoPlay));
+
+      document.getElementById('btn-labels').addEventListener('click', (e) => {
+        showLabels = !showLabels;
+        e.currentTarget.classList.toggle('active', showLabels);
+        labelsLayer.classList.toggle('hidden', !showLabels);
+      });
+
+      document.getElementById('btn-closeup').addEventListener('click', (e) => {
+        isCloseup = !isCloseup;
+        e.currentTarget.classList.toggle('active', isCloseup);
+        const ch = CHAPTERS[currentIdx];
+        camStartPos.copy(camera.position);
+        camStartTarget.copy(controls.target);
+        camGoalPos.copy(isCloseup ? ch.closeupPos : ch.cameraPos);
+        camGoalTarget.copy(isCloseup ? ch.closeupTarget : ch.cameraTarget);
+        camTransitionAlpha = 0;
+        isUserCameraTransition = true;
+      });
+
+      const toggleCinemaMode = (forceState) => {
+        const next = typeof forceState === 'boolean' ? forceState : !document.body.classList.contains('cinema-mode');
+        document.body.classList.toggle('cinema-mode', next);
+      };
+      document.getElementById('btn-cinema').addEventListener('click', () => toggleCinemaMode());
+      document.getElementById('cinema-exit-hint').addEventListener('click', () => toggleCinemaMode(false));
+
+      // Narration Card Collapse & SGK Toggle
+      document.getElementById('narration-header').addEventListener('click', () => {
+        document.getElementById('narration-card').classList.toggle('collapsed');
+      });
+      document.getElementById('sgk-toggle').addEventListener('click', (e) => {
+        e.currentTarget.classList.toggle('open');
+        detailsEl.classList.toggle('open');
+      });
+
+      // Slide-over Drawer
+      const drawer = document.getElementById('slide-drawer');
+      const backdrop = document.getElementById('drawer-backdrop');
+      const openDrawer = (open) => {
+        drawer.classList.toggle('open', open);
+        backdrop.classList.toggle('open', open);
+      };
+      document.getElementById('btn-drawer').addEventListener('click', () => openDrawer(true));
+      document.getElementById('drawer-close').addEventListener('click', () => openDrawer(false));
+      backdrop.addEventListener('click', () => openDrawer(false));
+
+      document.querySelectorAll('.drawer-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('.drawer-tab').forEach((t) => t.classList.remove('active'));
+          document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
+          tab.classList.add('active');
+          document.getElementById(`tab-${tab.dataset.tab}`).classList.add('active');
+        });
+      });
+
+      // Quiz Rendering
+      const quizListEl = document.getElementById('quiz-list');
+      const quizScoreEl = document.getElementById('quiz-score-text');
+      let answeredCount = 0;
+      let correctCount = 0;
+
+      function renderQuiz() {
+        answeredCount = 0;
+        correctCount = 0;
+        quizScoreEl.textContent = `ĐÃ TRẢ LỜI: 0 / ${QUIZ_QUESTIONS.length} · ĐÚNG: 0`;
+        quizListEl.innerHTML = '';
+
+        QUIZ_QUESTIONS.forEach((item) => {
+          const card = document.createElement('div');
+          card.className = 'quiz-card';
+          const qEl = document.createElement('div');
+          qEl.className = 'quiz-q';
+          qEl.textContent = item.q;
+          card.appendChild(qEl);
+
+          const optsEl = document.createElement('div');
+          optsEl.className = 'quiz-options';
+          const explainEl = document.createElement('div');
+          explainEl.className = 'quiz-explain';
+          explainEl.textContent = item.explain;
+
+          item.options.forEach((optText, oIdx) => {
+            const optBtn = document.createElement('button');
+            optBtn.className = 'quiz-opt';
+            optBtn.textContent = optText;
+            optBtn.addEventListener('click', () => {
+              const allBtns = optsEl.querySelectorAll('.quiz-opt');
+              allBtns.forEach((b, bIdx) => {
+                b.disabled = true;
+                if (bIdx === item.correct) b.classList.add('correct');
+              });
+              if (oIdx === item.correct) {
+                correctCount++;
+              } else {
+                optBtn.classList.add('wrong');
+              }
+              answeredCount++;
+              explainEl.classList.add('show');
+              quizScoreEl.textContent = `ĐÃ TRẢ LỜI: ${answeredCount} / ${QUIZ_QUESTIONS.length} · ĐÚNG: ${correctCount}`;
+            });
+            optsEl.appendChild(optBtn);
+          });
+
+          card.appendChild(optsEl);
+          card.appendChild(explainEl);
+          quizListEl.appendChild(card);
+        });
+      }
+      document.getElementById('quiz-reset-btn').addEventListener('click', renderQuiz);
+      renderQuiz();
+
+      // Raycasting on the 4 Front Brass Plaques
+      const raycaster = new THREE.Raycaster();
+      const pointer = new THREE.Vector2();
+      renderer.domElement.addEventListener('pointerdown', (e) => {
+        pointer.x = (e.clientX / window.innerWidth) * 2 - 1;
+        pointer.y = -(e.clientY / window.innerHeight) * 2 + 1;
+        raycaster.setFromCamera(pointer, camera);
+        const hits = raycaster.intersectObjects(interactivePlaques);
+        if (hits.length > 0) {
+          setAutoPlay(false);
+          selectChapter(hits[0].object.userData.chapterIdx);
+        }
+      });
+
+      // Keyboard Shortcuts
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') {
+          setAutoPlay(false);
+          selectChapter(currentIdx + 1);
+        } else if (e.key === 'ArrowLeft') {
+          setAutoPlay(false);
+          selectChapter(currentIdx - 1);
+        } else if (e.code === 'Space') {
+          e.preventDefault();
+          setAutoPlay(!isAutoPlay);
+        } else if (e.key === 'h' || e.key === 'H') {
+          toggleCinemaMode();
+        } else if (e.key === 'Escape') {
+          toggleCinemaMode(false);
+          openDrawer(false);
+        }
+      });
+
+      window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+      });
+
+      // Initialize Chapter 1
+      selectChapter(0);
+
+      // -----------------------------------------------------------------------
+      // Animation Loop
+      // -----------------------------------------------------------------------
+      const clock = new THREE.Clock();
+      const targetSkyColor = new THREE.Color();
+      const targetFogColor = new THREE.Color();
+      const targetSunColor = new THREE.Color();
+      const targetHemiSky = new THREE.Color();
+      const targetHemiGround = new THREE.Color();
+      const tempProj = new THREE.Vector3();
+
+      function animate() {
+        requestAnimationFrame(animate);
+        const dt = Math.min(clock.getDelta(), 0.05);
+        const elapsed = clock.getElapsedTime();
+
+        // 1. Autoplay Progression
+        if (isAutoPlay) {
+          chapterElapsed += dt;
+          const pct = Math.min((chapterElapsed / CHAPTER_DURATION) * 100, 100);
+          progressFillEl.style.width = `${pct}%`;
+          if (chapterElapsed >= CHAPTER_DURATION) {
+            selectChapter(currentIdx + 1);
+          }
+        } else {
+          progressFillEl.style.width = '100%';
+        }
+
+        // 2. Smooth Camera Transition
+        if (isUserCameraTransition && camTransitionAlpha < 1) {
+          camTransitionAlpha = Math.min(camTransitionAlpha + dt * 0.9, 1);
+          const ease = 1 - Math.pow(1 - camTransitionAlpha, 3);
+          camera.position.lerpVectors(camStartPos, camGoalPos, ease);
+          controls.target.lerpVectors(camStartTarget, camGoalTarget, ease);
+          if (camTransitionAlpha >= 1) isUserCameraTransition = false;
+        }
+        controls.update();
+
+        // 3. Smooth Atmospheric Lighting Lerp
+        const atm = CHAPTERS[currentIdx].atmosphere;
+        targetSkyColor.setHex(atm.sky);
+        targetFogColor.setHex(atm.fogColor);
+        targetSunColor.setHex(atm.sunColor);
+        targetHemiSky.setHex(atm.hemiSky);
+        targetHemiGround.setHex(atm.hemiGround);
+
+        scene.background.lerp(targetSkyColor, dt * 1.8);
+        scene.fog.color.lerp(targetFogColor, dt * 1.8);
+        scene.fog.density = THREE.MathUtils.lerp(scene.fog.density, atm.fogDensity, dt * 1.8);
+        sunLight.color.lerp(targetSunColor, dt * 1.8);
+        sunLight.intensity = THREE.MathUtils.lerp(sunLight.intensity, atm.sunIntensity, dt * 1.8);
+        sunLight.position.lerp(atm.sunPos, dt * 1.5);
+        hemiLight.color.lerp(targetHemiSky, dt * 1.8);
+        hemiLight.groundColor.lerp(targetHemiGround, dt * 1.8);
+        hemiLight.intensity = THREE.MathUtils.lerp(hemiLight.intensity, atm.hemiIntensity, dt * 1.8);
+
+        // 4. Water Ripples Animation
+        const wPos = waterGeo.attributes.position;
+        for (let i = 0; i < wPos.count; i++) {
+          const wx = wPos.getX(i);
+          const wz = wPos.getZ(i);
+          wPos.setY(i, Math.sin(wx * 1.4 + elapsed * 2.1) * 0.018 + Math.cos(wz * 1.8 + elapsed * 1.6) * 0.015);
+        }
+        wPos.needsUpdate = true;
+
+        // 5. Bridge-Crossing Tanks (Rule 1, 2, 4, 5: terrain height + bridgeDeckY lock + edgeFade)
+        movingTanks.forEach((item) => {
+          const u = ((elapsed * 0.055 + item.offset) % 1);
+          const pt = bridgePath.getPointAt(u);
+          const nextPt = bridgePath.getPointAt(Math.min(u + 0.01, 1));
+          const onBridge = Math.abs(pt.x - bridgeX) < 2.25;
+          const latScale = onBridge ? 0.15 : 1.0;
+          const px = pt.x;
+          const pz = pt.z + item.laneOffset * latScale;
+
+          const y = onBridge ? BRIDGE_DECK_Y : getTerrainHeight(px, pz);
+          item.mesh.position.set(px, y, pz);
+          item.mesh.lookAt(nextPt.x, y, nextPt.z + item.laneOffset * latScale);
+
+          const edgeFade = Math.min(u / 0.12, (1 - u) / 0.12, 1);
+          item.mesh.scale.setScalar(0.85 * Math.max(edgeFade, 0.001));
+          item.mesh.userData.turret.rotation.y = Math.sin(elapsed * 0.6 + item.offset * 6) * 0.25;
+        });
+
+        // 6. Normandy Landing Crafts (One-way CatmullRomCurve3 + edgeFade)
+        landingCrafts.forEach((lc) => {
+          const u = ((elapsed * 0.075 + lc.offset) % 1);
+          const pt = lc.curve.getPointAt(u);
+          const nextPt = lc.curve.getPointAt(Math.min(u + 0.02, 1));
+          lc.mesh.position.set(pt.x, WATER_LEVEL + Math.sin(elapsed * 2.4 + lc.offset * 5) * 0.015, pt.z);
+          lc.mesh.lookAt(nextPt.x, WATER_LEVEL, nextPt.z);
+          const edgeFade = Math.min(u / 0.12, (1 - u) / 0.12, 1);
+          lc.mesh.scale.setScalar(0.95 * Math.max(edgeFade, 0.001));
+        });
+
+        // 7. Infantry Marching Squads (Rule 1, 4, 5: terrain height + walking leg joints + edgeFade)
+        infantryUnits.forEach((inf, idx) => {
+          const u = ((elapsed * 0.08 + inf.offset) % 1);
+          const pt = squadCurve.getPointAt(u);
+          const nextPt = squadCurve.getPointAt(Math.min(u + 0.02, 1));
+          const px = pt.x;
+          const pz = pt.z + inf.lat;
+          const py = getTerrainHeight(px, pz);
+          inf.mesh.position.set(px, py, pz);
+          inf.mesh.lookAt(nextPt.x, getTerrainHeight(nextPt.x, nextPt.z + inf.lat), nextPt.z + inf.lat);
+
+          const stride = Math.sin(elapsed * 7.5 + idx) * 0.45;
+          inf.mesh.userData.legL.rotation.x = stride;
+          inf.mesh.userData.legR.rotation.x = -stride;
+
+          const edgeFade = Math.min(u / 0.12, (1 - u) / 0.12, 1);
+          inf.mesh.scale.setScalar(Math.max(edgeFade, 0.001));
+        });
+
+        // 8. Aircraft Flight with Banking & Spinning Propeller Disc
+        planes.forEach((pl) => {
+          const u = ((elapsed * 0.05 + pl.offset) % 1);
+          const pt = aircraftCurve.getPointAt(u);
+          const nextPt = aircraftCurve.getPointAt((u + 0.015) % 1);
+          pl.mesh.position.copy(pt);
+          pl.mesh.lookAt(nextPt);
+          pl.mesh.rotateZ(0.28); // Banking angle
+          pl.mesh.userData.propDisc.rotation.z += dt * 28;
+        });
+
+        // 9. Project 3D Landmark Labels
+        if (showLabels && !document.body.classList.contains('cinema-mode')) {
+          LANDMARKS.forEach((lm) => {
+            tempProj.copy(lm.pos).project(camera);
+            if (tempProj.z < 1) {
+              const sx = (tempProj.x * 0.5 + 0.5) * window.innerWidth;
+              const sy = (-tempProj.y * 0.5 + 0.5) * window.innerHeight;
+              lm.el.style.left = `${sx}px`;
+              lm.el.style.top = `${sy}px`;
+              lm.el.style.opacity = '1';
+            } else {
+              lm.el.style.opacity = '0';
+            }
+          });
+        }
+
+        renderer.render(scene, camera);
+      }
+
+      animate();
+    } catch (err) {
+      const fallback = document.getElementById('error-fallback');
+      const msgEl = document.getElementById('error-message');
+      msgEl.textContent = `Đã xảy ra lỗi khi khởi tạo trình kết xuất 3D: ${err.message}`;
+      fallback.classList.add('show');
+      console.error(err);
+    }
+  </script>
+</body>
+</html>

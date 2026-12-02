@@ -11,9 +11,9 @@ export const navigation = [
 ];
 
 export function Brand() {
-  return <a href="#dau-trang" className="brand">
-    <img src="./assets/logo/logo-transparent.png" alt="" width="42" height="42" />
-    <span>Sử Việt</span>
+  return <a href="#dau-trang" className="brand flex items-center gap-2.5">
+    <img src="./logo-icon.png" alt="" width="40" height="40" className="h-10 w-10 shrink-0 object-contain" />
+    <span className="font-serif text-xl font-bold whitespace-nowrap text-[#e8c26b]">Chạm Sử</span>
   </a>;
 }
 

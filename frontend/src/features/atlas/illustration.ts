@@ -95,3 +95,19 @@ export function coverStyle(m: IllustrationManifest, id: string, w: number, h: nu
   const top = clamp(h / 2 - ((y0 + y1) / 2) * k, h - m.size[1] * k, 0);
   return { width: px(w), height: px(h), backgroundSize: `${px(m.size[0] * k)} ${px(m.size[1] * k)}`, backgroundPosition: `${px(left)} ${px(top)}`, scale: k };
 }
+
+/**
+ * Computes a clamped CSS `transform: scale(...) translate(...)` string (with transform-origin: center)
+ * to smoothly pan & zoom the map onto a spot without exposing empty borders outside the map.
+ */
+export function zoomTransform(m: IllustrationManifest, id: string, scale = 2.8): string | null {
+  const spot = spotOf(m, id);
+  if (!spot || scale <= 1) return null;
+  const cx = ((spot.box[0] + spot.box[2]) / 2 / m.size[0]) * 100;
+  const cy = ((spot.box[1] + spot.box[3]) / 2 / m.size[1]) * 100;
+  const maxOffset = 50 * (1 - 1 / scale);
+  const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
+  const tx = clamp(50 - cx, -maxOffset, maxOffset);
+  const ty = clamp(50 - cy, -maxOffset, maxOffset);
+  return `scale(${scale}) translate(${tx.toFixed(2)}%, ${ty.toFixed(2)}%)`;
+}

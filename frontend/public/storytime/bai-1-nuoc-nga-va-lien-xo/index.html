@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chạm Sử Storytime POV — Bài 1: Nước Nga và Liên Xô (1918–1945)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --glass-bg: rgba(12, 15, 22, 0.72);
+      --glass-deep: rgba(10, 12, 18, 0.88);
+      --border-brass: rgba(214, 178, 108, 0.42);
+      --brass: #d6b26c;
+      --ivory: #f5f2eb;
+      --ivory-muted: rgba(245, 242, 235, 0.78);
+      --font-sans: 'Be Vietnam Pro', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: #0a0d14;
+      color: var(--ivory);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+
+    #stage-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      display: block;
+      z-index: 1;
+    }
+
+    /* 1. Top Edge Stories Progress Bar (3px, 15 beats) */
+    .stories-bar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      z-index: 20;
+      display: grid;
+      grid-template-columns: repeat(15, 1fr);
+      gap: 2px;
+      padding: 0 2px;
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    .story-seg { height: 100%; background: rgba(255, 255, 255, 0.2); overflow: hidden; border-radius: 1px; }
+    .story-seg-fill { height: 100%; width: 0%; background: var(--brass); transition: width 0.12s linear; }
+    .story-seg.done .story-seg-fill { width: 100%; }
+
+    /* 2. Top-Left Chapter & Beat Badge */
+    .top-badge {
+      position: fixed;
+      top: 16px; left: 20px; z-index: 15;
+      display: flex; align-items: center; gap: 10px;
+      padding: 7px 14px;
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-brass);
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+    }
+
+    .badge-chap { font-family: var(--font-mono); font-size: 11.5px; font-weight: 600; color: var(--ivory); }
+    .badge-beat {
+      font-family: var(--font-mono); font-size: 10.5px; font-weight: 600;
+      padding: 2px 9px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .badge-beat[data-beat="0"] { background: rgba(224, 159, 62, 0.22); color: #ffd085; border: 1px solid rgba(224, 159, 62, 0.55); }
+    .badge-beat[data-beat="1"] { background: rgba(78, 168, 222, 0.22); color: #9ad8ff; border: 1px solid rgba(78, 168, 222, 0.55); }
+    .badge-beat[data-beat="2"] { background: rgba(82, 183, 136, 0.22); color: #9bf0c5; border: 1px solid rgba(82, 183, 136, 0.55); }
+
+    /* 3. Top-Right Floating Glass Pill (3 buttons) */
+    .glass-pill {
+      position: fixed; top: 16px; right: 20px; z-index: 15;
+      display: flex; align-items: center; gap: 4px; padding: 5px 8px;
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-brass);
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+    }
+
+    .pill-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 11px; background: transparent; border: 1px solid transparent;
+      border-radius: 999px; color: var(--ivory-muted);
+      font-family: var(--font-sans); font-size: 12px; font-weight: 500;
+      cursor: pointer; transition: all 0.2s ease; white-space: nowrap;
+    }
+    .pill-btn svg { width: 14px; height: 14px; stroke: currentColor; stroke-width: 1.7; fill: none; flex-shrink: 0; }
+    .pill-btn:hover { color: var(--ivory); background: rgba(255, 255, 255, 0.08); }
+    .pill-btn.active { color: var(--ivory); background: rgba(214, 178, 108, 0.2); border-color: var(--border-brass); }
+    .pill-btn.active svg { stroke: var(--brass); }
+
+    /* TOC Drawer */
+    .toc-drawer {
+      position: fixed; top: 66px; right: 20px;
+      width: min(360px, calc(100vw - 40px));
+      max-height: calc(100vh - 180px);
+      overflow-y: auto; z-index: 18; padding: 12px;
+      background: var(--glass-deep);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-brass);
+      border-radius: 12px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      display: none;
+    }
+    .toc-drawer.open { display: block; }
+    .toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--brass); margin-bottom: 8px; padding: 0 4px; }
+    .toc-item {
+      width: 100%; text-align: left; padding: 9px 10px; margin-bottom: 5px;
+      background: rgba(255, 255, 255, 0.03); border: 1px solid transparent;
+      border-radius: 8px; color: var(--ivory-muted); cursor: pointer; transition: all 0.18s ease;
+    }
+    .toc-item:hover { background: rgba(255, 255, 255, 0.07); color: var(--ivory); }
+    .toc-item.active { background: rgba(214, 178, 108, 0.16); border-color: var(--border-brass); color: var(--ivory); }
+    .toc-item-meta { font-family: var(--font-mono); font-size: 10.5px; color: var(--brass); margin-bottom: 2px; }
+    .toc-item-name { font-size: 12.5px; font-weight: 600; line-height: 1.35; }
+
+    /* 4. Bottom-Center Floating Subtitle Card + SGK Box */
+    .subtitle-dock {
+      position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+      width: min(740px, calc(100vw - 36px)); z-index: 15;
+      display: flex; flex-direction: column; align-items: center; gap: 8px; pointer-events: none;
+    }
+
+    .sgk-box {
+      width: 100%; padding: 12px 16px;
+      background: var(--glass-deep); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-brass); border-radius: 10px;
+      font-size: 12.8px; line-height: 1.55; color: var(--ivory-muted);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5); pointer-events: auto; display: none;
+    }
+    .sgk-box.open { display: block; }
+    .sgk-box strong { color: var(--brass); }
+
+    .subtitle-card {
+      width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center; gap: 10px; padding: 12px 14px;
+      background: var(--glass-bg); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-brass); border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.52); pointer-events: auto;
+    }
+
+    .nav-arrow {
+      width: 34px; height: 34px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(214, 178, 108, 0.3);
+      color: var(--ivory); display: flex; align-items: center; justify-content: center; cursor: pointer;
+    }
+    .nav-arrow:hover:not(:disabled) { background: rgba(214, 178, 108, 0.22); border-color: var(--brass); }
+    .nav-arrow:disabled { opacity: 0.32; cursor: not-allowed; }
+    .nav-arrow svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 1.8; fill: none; }
+
+    .subtitle-center { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+    .subtitle-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .speaker-name { font-family: var(--font-mono); font-size: 11px; font-weight: 600; color: var(--brass); letter-spacing: 0.04em; }
+
+    .sgk-btn {
+      padding: 3px 9px; background: rgba(214, 178, 108, 0.14);
+      border: 1px solid var(--border-brass); border-radius: 999px;
+      color: var(--brass); font-family: var(--font-sans); font-size: 11px; font-weight: 600; cursor: pointer;
+    }
+    .sgk-btn:hover, .sgk-btn.active { background: var(--brass); color: #111318; }
+    .subtitle-text { font-size: 14px; line-height: 1.55; color: var(--ivory); word-wrap: break-word; overflow-wrap: break-word; }
+
+    @media (max-width: 780px) {
+      .pill-btn span { display: none; }
+      .top-badge { padding: 6px 10px; gap: 6px; }
+      .subtitle-dock { width: calc(100vw - 24px); bottom: 12px; }
+      .subtitle-text { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="stage-canvas"></canvas>
+
+  <div id="stories-bar" class="stories-bar" aria-label="Tiến trình bài học"></div>
+
+  <div class="top-badge">
+    <span id="badge-chap" class="badge-chap">Chương 1/5 • 1918–1920</span>
+    <span id="badge-beat" class="badge-beat" data-beat="0">Nguyên nhân</span>
+  </div>
+
+  <nav class="glass-pill" aria-label="Điều khiển Storytime POV">
+    <button id="btn-play" class="pill-btn active" title="Phát / Tạm dừng (Space)">
+      <svg id="icon-play" viewBox="0 0 24 24" style="display:none"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+      <svg id="icon-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+      <span id="label-play">Tạm dừng</span>
+    </button>
+    <button id="btn-tts" class="pill-btn active" title="Bật/Tắt giọng kể tiếng Việt">
+      <svg viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+      <span>Giọng kể</span>
+    </button>
+    <button id="btn-toc" class="pill-btn" title="Mục lục 5 Chương">
+      <svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+      <span>Mục lục</span>
+    </button>
+    <button id="btn-fullscreen" class="pill-btn" title="Toàn màn hình (F)">
+      <svg id="fs-icon-expand" viewBox="0 0 24 24"><path d="M15 3h6v6"></path><path d="M9 21H3v-6"></path><path d="M21 3l-7 7"></path><path d="M3 21l7-7"></path></svg>
+      <svg id="fs-icon-compress" viewBox="0 0 24 24" style="display:none"><path d="M4 14h6v6"></path><path d="M20 10h-6V4"></path><path d="M14 10l7-7"></path><path d="M3 21l7-7"></path></svg>
+      <span>Phóng to</span>
+    </button>
+  </nav>
+
+  <aside id="toc-drawer" class="toc-drawer" aria-label="Mục lục 5 Chương">
+    <div class="toc-title">Mục lục Nước Nga &amp; Liên Xô (1918–1945)</div>
+    <div id="toc-list"></div>
+  </aside>
+
+  <div class="subtitle-dock">
+    <div id="sgk-box" class="sgk-box"></div>
+    <div class="subtitle-card">
+      <button id="btn-prev" class="nav-arrow" title="Nhịp trước (←)">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+      <div class="subtitle-center">
+        <div class="subtitle-head">
+          <span id="speaker-name" class="speaker-name">A-LẾCH-XÂY (KỸ SƯ – PHÓNG VIÊN, 18 TUỔI)</span>
+          <button id="btn-sgk" class="sgk-btn">Chốt kiến thức SGK</button>
+        </div>
+        <p id="subtitle-text" class="subtitle-text"></p>
+      </div>
+      <button id="btn-next" class="nav-arrow" title="Nhịp tiếp theo (→)">
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. LESSON DATA: 5 CHAPTERS x 3 BEATS = 15 BEATS (SGK Chân trời sáng tạo)
+    // =========================================================================
+    const CHAPTERS = [
+      {
+        id: 1,
+        years: '1918–1920',
+        age: 18,
+        title: 'Nước Nga Xô viết chống thù trong, giặc ngoài',
+        sgkNote: '<strong>Chốt kiến thức SGK:</strong> Sau Cách mạng tháng Mười 1917, 14 nước đế quốc câu kết với Bạch vệ tấn công nước Nga Xô viết. Nhà nước thực hiện Chính sách Cộng sản thời chiến và huy động Hồng quân chiến đấu. Cuối 1920 đánh tan thù trong, giặc ngoài nhưng kinh tế kiệt quệ.',
+        beats: [
+          {
+            label: 'Nguyên nhân',
+            mood: 'worried',
+            skyTop: '#192233',
+            skyBot: '#384861',
+            narration: 'Năm 1918, tôi vừa tròn 18 tuổi ở Mát-xcơ-va. Chính quyền Xô viết non trẻ vừa ra đời sau Cách mạng tháng Mười 1917 đã phải đối mặt với vòng vây của quân đội 14 nước đế quốc bên ngoài và lực lượng phản cách mạng Bạch vệ bên trong.',
+            infographic: {
+              title: 'NƯỚC NGA XÔ VIẾT TRONG VÒNG VÂY (1918)',
+              items: [
+                'Giặc ngoài: Quân đội 14 nước đế quốc tấn công',
+                'Thù trong: Lực lượng phản cách mạng Bạch vệ nổi loạn',
+                'Thách thức: Bảo vệ thành quả Cách mạng tháng Mười'
+              ]
+            }
+          },
+          {
+            label: 'Diễn biến',
+            mood: 'serious',
+            skyTop: '#2b181c',
+            skyBot: '#5c2b2f',
+            narration: 'Để dồn toàn lực cho tiền tuyến, Nhà nước Xô viết ban hành Chính sách Cộng sản thời chiến: quốc hữu hóa toàn bộ xí nghiệp, trưng thu lương thực thừa của nông dân, thực hiện lao động cưỡng bức và huy động Hồng quân chiến đấu.',
+            infographic: {
+              title: 'CHÍNH SÁCH CỘNG SẢN THỜI CHIẾN',
+              items: [
+                'Quốc hữu hóa toàn bộ các xí nghiệp lớn nhỏ',
+                'Trưng thu lương thực thừa của nông dân',
+                'Thực hiện chế độ lao động cưỡng bức, huy động Hồng quân'
+              ]
+            }
+          },
+          {
+            label: 'Hậu quả',
+            mood: 'serious',
+            skyTop: '#1f222b',
+            skyBot: '#404554',
+            narration: 'Đến cuối năm 1920, chúng tôi đã đánh tan thù trong, giặc ngoài, giữ vững chính quyền Xô viết. Nhưng cái giá phải trả không nhỏ: đất nước bị tàn phá nặng nề, kinh tế kiệt quệ và đời sống nhân dân vô cùng khó khăn.',
+            infographic: {
+              title: 'KẾT QUẢ CUỐI NĂM 1920',
+              items: [
+                'Đánh tan thù trong, giặc ngoài, bảo vệ chính quyền',
+                'Đất nước bị chiến tranh tàn phá nặng nề',
+                'Kinh tế kiệt quệ, đời sống nhân dân hết sức khó khăn'
+              ]
+            }
+          }
+        ]
+      },
+      {
+        id: 2,
+        years: '1921–1925',
+        age: 22,
+        title: 'Chính sách kinh tế mới (NEP) và sự thành lập Liên Xô',
+        sgkNote: '<strong>Chốt kiến thức SGK:</strong> Tháng 3/1921, V. I. Lê-nin khởi xướng Chính sách kinh tế mới (NEP): thay trưng thu bằng thuế lương thực, tự do buôn bán, cho tư nhân mở xí nghiệp nhỏ, thu hút tư bản nước ngoài. Tháng 12/1922, Liên Xô thành lập. Kinh tế phục hồi nhanh chóng.',
+        beats: [
+          {
+            label: 'Nguyên nhân',
+            mood: 'worried',
+            skyTop: '#26242b',
+            skyBot: '#4d473e',
+            narration: 'Bước sang thời bình năm 1921, Chính sách Cộng sản thời chiến bộc lộ sự gò bó, làm nông dân bất mãn và kìm hãm sản xuất. Nước Nga buộc phải đổi mới để khôi phục kinh tế và củng cố khối liên minh công – nông.',
+            infographic: {
+              title: 'BỐI CẢNH KHỦNG HOẢNG ĐẦU NĂM 1921',
+              items: [
+                'Cộng sản thời chiến không còn phù hợp trong thời bình',
+                'Nông dân bất mãn, sản xuất đình trệ',
+                'Yêu cầu: Khôi phục kinh tế, giữ vững liên minh công – nông'
+              ]
+            }
+          },
+          {
+            label: 'Diễn biến',
+            mood: 'excited',
+            skyTop: '#1c2e3d',
+            skyBot: '#c78842',
+            narration: 'Tháng 3/1921, theo sáng kiến của V. I. Lê-nin, chúng tôi thực hiện Chính sách kinh tế mới (NEP): thay trưng thu bằng thu thuế lương thực, cho tự do buôn bán, tư nhân mở xí nghiệp nhỏ. Tháng 12/1922, Liên bang CHXHCN Xô viết (Liên Xô) chính thức thành lập.',
+            infographic: {
+              title: 'NEP (3/1921) & THÀNH LẬP LIÊN XÔ (12/1922)',
+              items: [
+                'Thay trưng thu bằng thu thuế lương thực, tự do buôn bán',
+                'Cho phép tư nhân mở xí nghiệp nhỏ, gọi vốn nước ngoài',
+                '12/1922: Thành lập Liên bang CHXHCN Xô viết (Liên Xô)'
+              ]
+            }
+          },
+          {
+            label: 'Hậu quả',
+            mood: 'hopeful',
+            skyTop: '#1a303b',
+            skyBot: '#467a73',
+            narration: 'Chợ búa nhộn nhịp trở lại, nhà máy đỏ lửa. Kinh tế Liên Xô phục hồi nhanh chóng, đời sống người dân cải thiện rõ rệt, tạo nền tảng chính trị – xã hội vững chắc để bước vào công cuộc xây dựng chủ nghĩa xã hội.',
+            infographic: {
+              title: 'THÀNH TỰU KHÔI PHỤC KINH TẾ',
+              items: [
+                'Nông nghiệp và công nghiệp phục hồi nhanh chóng',
+                'Đời sống nhân dân cải thiện rõ rệt',
+                'Tạo cơ sở vững chắc xây dựng chủ nghĩa xã hội'
+              ]
+            }
+          }
+        ]
+      },
+      {
+        id: 3,
+        years: '1925–1941',
+        age: 32,
+        title: 'Công cuộc xây dựng chủ nghĩa xã hội ở Liên Xô',
+        sgkNote: '<strong>Chốt kiến thức SGK:</strong> Từ 1928, Liên Xô thực hiện các Kế hoạch 5 năm (1928–1932, 1933–1937) với trọng tâm công nghiệp hóa (ưu tiên công nghiệp nặng), tập thể hóa nông nghiệp và cách mạng văn hóa – giáo dục. Liên Xô đứng đầu châu Âu, thứ hai thế giới (sau Mỹ).',
+        beats: [
+          {
+            label: 'Nguyên nhân',
+            mood: 'serious',
+            skyTop: '#1d2533',
+            skyBot: '#3c4b63',
+            narration: 'Dù đã phục hồi kinh tế, Liên Xô vẫn là một nước nông nghiệp lạc hậu giữa vòng vây thù địch của các nước tư bản. Là một kỹ sư, tôi hiểu chúng tôi phải nhanh chóng xây dựng cơ sở vật chất – kỹ thuật và củng cố quốc phòng.',
+            infographic: {
+              title: 'YÊU CẦU CÔNG NGHIỆP HÓA (1925)',
+              items: [
+                'Xuất phát điểm vẫn là nước nông nghiệp lạc hậu',
+                'Bị các nước tư bản bao vây, cô lập về kinh tế',
+                'Nhiệm vụ: Tự chủ công nghiệp nặng & quốc phòng'
+              ]
+            }
+          },
+          {
+            label: 'Diễn biến',
+            mood: 'excited',
+            skyTop: '#1d2b3b',
+            skyBot: '#b86c35',
+            narration: 'Từ năm 1928, tôi tham gia các công trường Kế hoạch 5 năm (1928–1932 và 1933–1937). Trọng tâm là công nghiệp hóa xã hội chủ nghĩa (ưu tiên công nghiệp nặng), tập thể hóa nông nghiệp và đẩy mạnh cách mạng văn hóa – giáo dục.',
+            infographic: {
+              title: 'CÁC KẾ HOẠCH 5 NĂM (1928–1937)',
+              items: [
+                'Công nghiệp hóa: Ưu tiên phát triển công nghiệp nặng',
+                'Tập thể hóa nông nghiệp, cơ giới hóa đồng ruộng',
+                'Cách mạng văn hóa – giáo dục, xóa nạn mù chữ'
+              ]
+            }
+          },
+          {
+            label: 'Hậu quả',
+            mood: 'hopeful',
+            skyTop: '#1c2b3d',
+            skyBot: '#4b6c8c',
+            narration: 'Kết quả thật kỳ diệu: Liên Xô vươn lên thành cường quốc công nghiệp đứng đầu châu Âu và thứ hai thế giới (chỉ sau Mỹ), xóa xong nạn mù chữ. Tuy nhiên, quá trình này cũng có hạn chế như nóng vội trong tập thể hóa và thiếu dân chủ.',
+            infographic: {
+              title: 'CƯỜNG QUỐC CÔNG NGHIỆP & HẠN CHẾ',
+              items: [
+                'Công nghiệp đứng thứ 1 châu Âu, thứ 2 thế giới (sau Mỹ)',
+                'Xóa nạn mù chữ, nâng cao đời sống nhân dân',
+                'Hạn chế: Nóng vội trong tập thể hóa, thiếu dân chủ'
+              ]
+            }
+          }
+        ]
+      },
+      {
+        id: 4,
+        years: '1941–1945',
+        age: 42,
+        title: 'Liên Xô trong Chiến tranh thế giới thứ hai',
+        sgkNote: '<strong>Chốt kiến thức SGK:</strong> Tháng 6/1941, phát xít Đức bội ước tấn công Liên Xô. Quân dân Liên Xô chặn đứng Đức ở Mát-xcơ-va (cuối 1941), tạo bước ngoặt tại Xta-lin-grát (1942–1943), tiến vào Béc-lin buộc Đức đầu hàng (5/1945) và đánh bại Nhật (8/1945).',
+        beats: [
+          {
+            label: 'Nguyên nhân',
+            mood: 'worried',
+            skyTop: '#24191c',
+            skyBot: '#4d2b2b',
+            narration: 'Tháng 6 năm 1941, phát xít Đức bất ngờ bội ước, dốc toàn lực tấn công lãnh thổ Liên Xô nhằm tiêu diệt nhà nước xã hội chủ nghĩa đầu tiên. Toàn dân chúng tôi bước vào cuộc Chiến tranh Vệ quốc vĩ đại.',
+            infographic: {
+              title: 'ĐỨC TẤN CÔNG LIÊN XÔ (6/1941)',
+              items: [
+                'Phát xít Đức bội ước, mở cuộc tấn công tổng lực',
+                'Âm mưu: Tiêu diệt nhà nước Xô viết',
+                'Nhân dân Liên Xô bước vào Chiến tranh Vệ quốc vĩ đại'
+              ]
+            }
+          },
+          {
+            label: 'Diễn biến',
+            mood: 'serious',
+            skyTop: '#261415',
+            skyBot: '#6e261f',
+            narration: 'Chúng tôi kiên cường chặn đứng quân Đức trước cửa ngõ Mát-xcơ-va (cuối 1941), rồi tạo bước ngoặt lịch sử tại Xta-lin-grát (1942–1943). Từ đó Hồng quân giải phóng đất nước, tiến thẳng vào Béc-lin buộc Đức đầu hàng (5/1945) và đánh bại Nhật (8/1945).',
+            infographic: {
+              title: 'TỪ MÁT-XCƠ-VA ĐẾN BÉC-LIN (1941–1945)',
+              items: [
+                'Cuối 1941: Chặn đứng quân Đức tại Mát-xcơ-va',
+                '1942–1943: Bước ngoặt đại thắng Xta-lin-grát',
+                '5/1945 tiến vào Béc-lin · 8/1945 đánh bại quân phiệt Nhật'
+              ]
+            }
+          },
+          {
+            label: 'Hậu quả',
+            mood: 'hopeful',
+            skyTop: '#1d2b3b',
+            skyBot: '#567596',
+            narration: 'Liên Xô đã giữ vai trò lực lượng nòng cốt quyết định tiêu diệt chủ nghĩa phát xít, cứu nhân loại khỏi thảm họa diệt vong và nâng cao uy tín quốc tế lên tầm cao mới.',
+            infographic: {
+              title: 'VAI TRÒ QUYẾT ĐỊNH CỦA LIÊN XÔ',
+              items: [
+                'Là lực lượng nòng cốt tiêu diệt chủ nghĩa phát xít',
+                'Cứu nhân loại khỏi thảm họa diệt vong',
+                'Uy tín và vị thế quốc tế của Liên Xô tăng vượt bậc'
+              ]
+            }
+          }
+        ]
+      },
+      {
+        id: 5,
+        years: '1945',
+        age: 45,
+        title: 'Tổn thất, Ý nghĩa lịch sử và Bài học kinh nghiệm',
+        sgkNote: '<strong>Chốt kiến thức SGK:</strong> Là chiến trường chính diện 4 năm liền, Liên Xô chịu tổn thất nặng nhất khối Đồng minh: khoảng 27 triệu người thiệt mạng, 1.710 thành phố và hơn 70.000 làng mạc bị phá hủy. Thắng lợi tạo chỗ dựa vững chắc cho phong trào giải phóng dân tộc.',
+        beats: [
+          {
+            label: 'Nguyên nhân',
+            mood: 'serious',
+            skyTop: '#1c212b',
+            skyBot: '#39414f',
+            narration: 'Năm 1945, tôi ở tuổi 45 nhìn lại quê hương. Vì là chiến trường chính diện khốc liệt nhất của Thế chiến II suốt 4 năm liền, Liên Xô đã phải gánh chịu sự tàn phá nặng nề nhất trong khối Đồng minh.',
+            infographic: {
+              title: 'CHIẾN TRƯỜNG KHỐC LIỆT NHẤT (1941–1945)',
+              items: [
+                'Gánh chịu mũi nhọn chủ lực của phát xít Đức suốt 4 năm',
+                'Chiến sự trải dài hàng nghìn cây số từ Bắc xuống Nam',
+                'Chịu tổn thất nặng nề nhất trong các nước Đồng minh'
+              ]
+            }
+          },
+          {
+            label: 'Diễn biến',
+            mood: 'worried',
+            skyTop: '#212736',
+            skyBot: '#4c5970',
+            narration: 'Những con số khiến tim tôi thắt lại: khoảng 27 triệu người dân Liên Xô thiệt mạng, 1.710 thành phố và hơn 70.000 làng mạc bị phá hủy, kinh tế lùi lại nhiều năm. Thế nhưng nhân dân chúng tôi lập tức bắt tay tái thiết.',
+            infographic: {
+              title: 'TỔN THẤT TO LỚN & TÁI THIẾT (1945)',
+              items: [
+                'Khoảng 27 triệu người dân Liên Xô thiệt mạng',
+                '1.710 thành phố & hơn 70.000 làng mạc bị phá hủy',
+                'Nhanh chóng bắt tay khôi phục, tái thiết đất nước'
+              ]
+            }
+          },
+          {
+            label: 'Hậu quả',
+            mood: 'hopeful',
+            skyTop: '#193047',
+            skyBot: '#d99a52',
+            narration: 'Thành tựu và sự hy sinh của Liên Xô giai đoạn 1918–1945 đã khẳng định sức sống mãnh liệt của chế độ mới, trở thành chỗ dựa vững chắc cho phong trào cách mạng và giải phóng dân tộc trên toàn thế giới sau năm 1945.',
+            infographic: {
+              title: 'Ý NGHĨA LỊCH SỬ (1918–1945)',
+              items: [
+                'Khẳng định sức sống và bản lĩnh của chế độ Xô viết',
+                'Chỗ dựa vững chắc cho phong trào cách mạng thế giới',
+                'Cổ vũ mạnh mẽ phong trào giải phóng dân tộc sau 1945'
+              ]
+            }
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. STATE, STORIES BAR, TOC DRAWER, TTS & AUTO-ADVANCE
+    // =========================================================================
+    let chapterIdx = 0;
+    let beatIdx = 0;
+    let isPlaying = true;
+    let isTtsEnabled = true;
+    let beatElapsed = 0;
+    let currentDuration = 12;
+    let speechActive = false;
+
+    const canvas = document.getElementById('stage-canvas');
+    const ctx = canvas.getContext('2d');
+    const storiesBar = document.getElementById('stories-bar');
+    const badgeChap = document.getElementById('badge-chap');
+    const badgeBeat = document.getElementById('badge-beat');
+    const speakerName = document.getElementById('speaker-name');
+    const subtitleText = document.getElementById('subtitle-text');
+    const sgkBox = document.getElementById('sgk-box');
+    const btnSgk = document.getElementById('btn-sgk');
+    const tocDrawer = document.getElementById('toc-drawer');
+    const tocList = document.getElementById('toc-list');
+
+    const segEls = [];
+    for (let i = 0; i < 15; i++) {
+      const seg = document.createElement('div');
+      seg.className = 'story-seg';
+      seg.innerHTML = '<div class="story-seg-fill"></div>';
+      storiesBar.appendChild(seg);
+      segEls.push(seg);
+    }
+
+    CHAPTERS.forEach((ch, idx) => {
+      const item = document.createElement('button');
+      item.className = 'toc-item';
+      item.innerHTML = `<div class="toc-item-meta">CHƯƠNG ${ch.id}/5 • ${ch.years}</div><div class="toc-item-name">${ch.title}</div>`;
+      item.addEventListener('click', () => {
+        tocDrawer.classList.remove('open');
+        document.getElementById('btn-toc').classList.remove('active');
+        goToState(idx, 0);
+      });
+      tocList.appendChild(item);
+    });
+
+    function resizeCanvas() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.floor(window.innerWidth * dpr);
+      canvas.height = Math.floor(window.innerHeight * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function stopSpeech() {
+      speechActive = false;
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    }
+
+    function speakNarration(text, expectedChap, expectedBeat) {
+      stopSpeech();
+      if (!isPlaying || !isTtsEnabled || !('speechSynthesis' in window)) return;
+      try {
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'vi-VN';
+        utter.rate = 1.02;
+        const voices = window.speechSynthesis.getVoices();
+        const viVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('vi'));
+        if (viVoice) utter.voice = viVoice;
+        speechActive = true;
+        utter.onend = () => {
+          speechActive = false;
+          if (isPlaying && chapterIdx === expectedChap && beatIdx === expectedBeat) advanceNext();
+        };
+        utter.onerror = () => { speechActive = false; };
+        window.speechSynthesis.speak(utter);
+      } catch {
+        speechActive = false;
+      }
+    }
+
+    function updateUI() {
+      const ch = CHAPTERS[chapterIdx];
+      const bt = ch.beats[beatIdx];
+      const flatIdx = chapterIdx * 3 + beatIdx;
+
+      badgeChap.textContent = `Chương ${ch.id}/5 • ${ch.years}`;
+      badgeBeat.textContent = bt.label;
+      badgeBeat.setAttribute('data-beat', String(beatIdx));
+      speakerName.textContent = `A-LẾCH-XÂY (KỸ SƯ – PHÓNG VIÊN, ${ch.age} TUỔI)`;
+      subtitleText.textContent = bt.narration;
+      sgkBox.innerHTML = ch.sgkNote;
+
+      segEls.forEach((el, idx) => {
+        el.classList.toggle('done', idx < flatIdx);
+        el.querySelector('.story-seg-fill').style.width = idx < flatIdx ? '100%' : '0%';
+      });
+
+      document.querySelectorAll('.toc-item').forEach((el, i) => el.classList.toggle('active', i === chapterIdx));
+      document.getElementById('btn-prev').disabled = flatIdx === 0;
+      document.getElementById('btn-next').disabled = flatIdx === 14;
+
+      currentDuration = Math.max(8, Math.min(18, bt.narration.length * 0.068));
+      beatElapsed = 0;
+
+      if (isPlaying && isTtsEnabled) speakNarration(bt.narration, chapterIdx, beatIdx);
+      else stopSpeech();
+    }
+
+    function goToState(cIdx, bIdx) {
+      chapterIdx = Math.max(0, Math.min(CHAPTERS.length - 1, cIdx));
+      beatIdx = Math.max(0, Math.min(2, bIdx));
+      updateUI();
+    }
+
+    function advanceNext() {
+      if (beatIdx < 2) goToState(chapterIdx, beatIdx + 1);
+      else if (chapterIdx < CHAPTERS.length - 1) goToState(chapterIdx + 1, 0);
+      else setPlaying(false);
+    }
+
+    function goPrev() {
+      if (beatIdx > 0) goToState(chapterIdx, beatIdx - 1);
+      else if (chapterIdx > 0) goToState(chapterIdx - 1, 2);
+    }
+
+    function setPlaying(val) {
+      isPlaying = val;
+      document.getElementById('btn-play').classList.toggle('active', val);
+      document.getElementById('icon-play').style.display = val ? 'none' : 'block';
+      document.getElementById('icon-pause').style.display = val ? 'block' : 'none';
+      document.getElementById('label-play').textContent = val ? 'Tạm dừng' : 'Phát';
+      if (val && isTtsEnabled) speakNarration(CHAPTERS[chapterIdx].beats[beatIdx].narration, chapterIdx, beatIdx);
+      else if (!val) stopSpeech();
+    }
+
+    document.getElementById('btn-play').addEventListener('click', () => setPlaying(!isPlaying));
+    document.getElementById('btn-tts').addEventListener('click', (e) => {
+      isTtsEnabled = !isTtsEnabled;
+      e.currentTarget.classList.toggle('active', isTtsEnabled);
+      if (isTtsEnabled && isPlaying) speakNarration(CHAPTERS[chapterIdx].beats[beatIdx].narration, chapterIdx, beatIdx);
+      else stopSpeech();
+    });
+    document.getElementById('btn-toc').addEventListener('click', (e) => {
+      const open = tocDrawer.classList.toggle('open');
+      e.currentTarget.classList.toggle('active', open);
+    });
+    btnSgk.addEventListener('click', () => {
+      const open = sgkBox.classList.toggle('open');
+      btnSgk.classList.toggle('active', open);
+    });
+    document.getElementById('btn-prev').addEventListener('click', goPrev);
+    document.getElementById('btn-next').addEventListener('click', advanceNext);
+
+    async function toggleFullscreen() {
+      try {
+        if (!document.fullscreenElement) await document.documentElement.requestFullscreen();
+        else await document.exitFullscreen();
+      } catch (err) {
+        console.warn('Fullscreen unavailable:', err);
+      }
+    }
+
+    const btnFullscreen = document.getElementById('btn-fullscreen');
+    const fsIconExpand = document.getElementById('fs-icon-expand');
+    const fsIconCompress = document.getElementById('fs-icon-compress');
+    btnFullscreen.addEventListener('click', toggleFullscreen);
+
+    document.addEventListener('fullscreenchange', () => {
+      const isFs = Boolean(document.fullscreenElement);
+      btnFullscreen.classList.toggle('active', isFs);
+      fsIconExpand.style.display = isFs ? 'none' : 'block';
+      fsIconCompress.style.display = isFs ? 'block' : 'none';
+      resizeCanvas();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') advanceNext();
+      else if (e.key === 'ArrowLeft') goPrev();
+      else if (e.code === 'Space') { e.preventDefault(); setPlaying(!isPlaying); }
+      else if (e.key === 'f' || e.key === 'F') toggleFullscreen();
+    });
+
+    // =========================================================================
+    // 3. CANVAS 2D TEXT-WRAP ENGINE (Zero Text Overflow) & 2.5D RUSSIA/USSR SCENES
+    // =========================================================================
+    function wrapTextLines(context, text, maxWidth) {
+      const words = text.split(/\s+/);
+      const lines = [];
+      let current = '';
+      for (let i = 0; i < words.length; i++) {
+        const test = current ? `${current} ${words[i]}` : words[i];
+        if (context.measureText(test).width > maxWidth && current) {
+          lines.push(current);
+          current = words[i];
+        } else {
+          current = test;
+        }
+      }
+      if (current) lines.push(current);
+      return lines;
+    }
+
+    function drawMotionInfographic(w, h, info, t) {
+      const boxW = Math.min(450, w * 0.44);
+      const boxX = w - boxW - Math.max(24, w * 0.045);
+      const boxY = Math.max(82, h * 0.14);
+      const pad = 18;
+      const innerW = boxW - pad * 2;
+
+      ctx.save();
+      ctx.font = '600 13px "JetBrains Mono", monospace';
+      const titleLines = wrapTextLines(ctx, info.title, innerW);
+
+      ctx.font = '400 13.5px "Be Vietnam Pro", sans-serif';
+      const itemBlocks = info.items.map((it) => wrapTextLines(ctx, it, innerW - 18));
+
+      const titleH = titleLines.length * 19 + 10;
+      let itemsH = 0;
+      itemBlocks.forEach((lines) => { itemsH += lines.length * 20 + 8; });
+      const boxH = pad * 2 + titleH + itemsH + 4;
+
+      ctx.fillStyle = 'rgba(10, 14, 22, 0.78)';
+      ctx.strokeStyle = 'rgba(214, 178, 108, 0.55)';
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.roundRect(boxX, boxY, boxW, boxH, 12);
+      ctx.fill();
+      ctx.stroke();
+
+      let curY = boxY + pad + 14;
+      ctx.fillStyle = '#d6b26c';
+      ctx.font = '600 13px "JetBrains Mono", monospace';
+      titleLines.forEach((line) => { ctx.fillText(line, boxX + pad, curY); curY += 19; });
+
+      ctx.strokeStyle = 'rgba(214, 178, 108, 0.25)';
+      ctx.beginPath();
+      ctx.moveTo(boxX + pad, curY - 6);
+      ctx.lineTo(boxX + boxW - pad, curY - 6);
+      ctx.stroke();
+      curY += 10;
+
+      ctx.font = '400 13.5px "Be Vietnam Pro", sans-serif';
+      itemBlocks.forEach((lines, idx) => {
+        const dotAlpha = 0.6 + 0.4 * Math.sin(t * 3 + idx);
+        ctx.fillStyle = `rgba(214, 178, 108, ${dotAlpha})`;
+        ctx.beginPath();
+        ctx.arc(boxX + pad + 5, curY - 4, 3.2, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = '#f5f2eb';
+        lines.forEach((ln) => { ctx.fillText(ln, boxX + pad + 18, curY); curY += 20; });
+        curY += 8;
+      });
+      ctx.restore();
+    }
+
+    function drawBackdropScene(w, h, cIdx, bIdx, t) {
+      const bt = CHAPTERS[cIdx].beats[bIdx];
+      const sky = ctx.createLinearGradient(0, 0, 0, h);
+      sky.addColorStop(0, bt.skyTop);
+      sky.addColorStop(1, bt.skyBot);
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, w, h);
+
+      const groundY = h * 0.72;
+      ctx.fillStyle = 'rgba(12, 15, 22, 0.56)';
+      ctx.fillRect(0, groundY, w, h - groundY);
+
+      ctx.save();
+      if (cIdx === 0) {
+        // Ch 1: Winter Red Square & Kremlin Towers + Falling Snow
+        ctx.fillStyle = 'rgba(140, 48, 48, 0.35)';
+        ctx.fillRect(w * 0.08, groundY - 95, w * 0.45, 95);
+        // Kremlin Spasskaya Tower silhouette
+        ctx.fillRect(w * 0.24, groundY - 210, 48, 210);
+        ctx.beginPath();
+        ctx.moveTo(w * 0.24, groundY - 210);
+        ctx.lineTo(w * 0.24 + 24, groundY - 270);
+        ctx.lineTo(w * 0.24 + 48, groundY - 210);
+        ctx.fill();
+        // Snowflakes
+        ctx.fillStyle = 'rgba(240, 244, 255, 0.45)';
+        for (let s = 0; s < 40; s++) {
+          const sx = ((s * 97 + t * 24) % w);
+          const sy = ((s * 61 + t * 42) % groundY);
+          ctx.beginPath(); ctx.arc(sx, sy, 2, 0, Math.PI * 2); ctx.fill();
+        }
+      } else if (cIdx === 1) {
+        // Ch 2: NEP Market Stalls & 1922 USSR Emblem
+        ctx.fillStyle = 'rgba(214, 178, 108, 0.22)';
+        for (let m = 0; m < 3; m++) {
+          const mx = w * (0.1 + m * 0.14);
+          ctx.fillRect(mx, groundY - 90, 95, 90);
+          ctx.fillStyle = 'rgba(200, 95, 65, 0.38)';
+          ctx.fillRect(mx - 6, groundY - 108, 107, 20);
+          ctx.fillStyle = 'rgba(214, 178, 108, 0.22)';
+        }
+      } else if (cIdx === 2) {
+        // Ch 3: Five-Year Plan Hydroelectric Dam & Rising Industrial Bar Chart (#1 Europe, #2 World)
+        ctx.fillStyle = 'rgba(30, 40, 56, 0.65)';
+        ctx.fillRect(w * 0.08, groundY - 140, 220, 140);
+        // Industrial output bars rising
+        const bars = [0.35, 0.58, 0.85, 1.0];
+        bars.forEach((bh, i) => {
+          const bx = w * 0.36 + i * 44;
+          const barH = bh * 170;
+          ctx.fillStyle = i === 3 ? 'rgba(214, 178, 108, 0.65)' : 'rgba(78, 168, 222, 0.45)';
+          ctx.fillRect(bx, groundY - barH, 28, barH);
+        });
+      } else if (cIdx === 3) {
+        // Ch 4: Stalingrad Snow Front & Berlin Brandenburg Gate (1945)
+        ctx.fillStyle = 'rgba(40, 44, 52, 0.65)';
+        // Brandenburg Gate columns
+        for (let c = 0; c < 6; c++) {
+          ctx.fillRect(w * 0.18 + c * 32, groundY - 150, 14, 150);
+        }
+        ctx.fillRect(w * 0.16, groundY - 175, 200, 26);
+        // Counteroffensive pincer arrows
+        ctx.strokeStyle = 'rgba(217, 83, 79, 0.72)';
+        ctx.lineWidth = 5;
+        ctx.beginPath();
+        ctx.moveTo(w * 0.42, groundY - 190);
+        ctx.quadraticCurveTo(w * 0.35, groundY - 110, w * 0.27, groundY - 80);
+        ctx.stroke();
+      } else if (cIdx === 4) {
+        // Ch 5: 1945 Peace Memorial & Reconstruction Cranes
+        ctx.strokeStyle = 'rgba(214, 178, 108, 0.45)';
+        ctx.lineWidth = 3;
+        const cx = w * 0.24;
+        ctx.beginPath(); ctx.moveTo(cx, groundY); ctx.lineTo(cx, groundY - 210); ctx.lineTo(cx + 120, groundY - 190); ctx.stroke();
+        // Eternal flame / memorial light
+        const fl = ctx.createRadialGradient(w * 0.38, groundY - 50, 4, w * 0.38, groundY - 50, 90);
+        fl.addColorStop(0, 'rgba(255, 210, 130, 0.55)');
+        fl.addColorStop(1, 'rgba(255, 210, 130, 0)');
+        ctx.fillStyle = fl;
+        ctx.beginPath(); ctx.arc(w * 0.38, groundY - 50, 90, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    function drawAlexeiPOV(w, h, mood, age, t) {
+      const lx = Math.max(92, w * 0.11);
+      const ly = h - Math.max(135, h * 0.19);
+      const breathe = Math.sin(t * 2.4) * 2.5;
+      const blink = (t % 4.1) > 3.95;
+
+      ctx.save();
+      ctx.translate(lx, ly + breathe);
+
+      // Russian winter coat / engineer jacket
+      ctx.fillStyle = age >= 40 ? '#3b4232' : '#2d343d';
+      ctx.beginPath();
+      ctx.roundRect(-48, -10, 96, 125, 22);
+      ctx.fill();
+
+      // Scarf / collar
+      ctx.fillStyle = '#8f3f39';
+      ctx.beginPath();
+      ctx.roundRect(-22, -14, 44, 18, 6);
+      ctx.fill();
+
+      // Pointing arm toward background infographic
+      ctx.save();
+      ctx.translate(42, 16);
+      ctx.rotate(-0.42 + Math.sin(t * 2.6) * 0.08);
+      ctx.fillStyle = age >= 40 ? '#3b4232' : '#2d343d';
+      ctx.beginPath(); ctx.roundRect(0, -10, 56, 20, 10); ctx.fill();
+      ctx.fillStyle = '#e8c3a5';
+      ctx.beginPath(); ctx.arc(60, 0, 10, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+
+      // Head
+      ctx.fillStyle = '#e8c3a5';
+      ctx.beginPath(); ctx.arc(0, -44, 34, 0, Math.PI * 2); ctx.fill();
+
+      // Fur Ushanka / Engineer Cap
+      ctx.fillStyle = '#473c35';
+      ctx.beginPath(); ctx.roundRect(-36, -92, 72, 32, 12); ctx.fill();
+      ctx.fillStyle = '#63554b';
+      ctx.beginPath(); ctx.roundRect(-26, -78, 52, 16, 6); ctx.fill();
+
+      // Eyes
+      ctx.fillStyle = '#1b1d22';
+      if (blink) {
+        ctx.fillRect(-16, -48, 10, 2);
+        ctx.fillRect(6, -48, 10, 2);
+      } else {
+        ctx.beginPath();
+        ctx.arc(-11, -48, 3.6, 0, Math.PI * 2);
+        ctx.arc(11, -48, 3.6, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Eyebrows
+      ctx.strokeStyle = '#3b2b1d';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      if (mood === 'worried') {
+        ctx.moveTo(-18, -55); ctx.lineTo(-6, -59);
+        ctx.moveTo(6, -59); ctx.lineTo(18, -55);
+      } else if (mood === 'serious') {
+        ctx.moveTo(-18, -57); ctx.lineTo(-5, -55);
+        ctx.moveTo(5, -55); ctx.lineTo(18, -57);
+      } else {
+        ctx.moveTo(-18, -58); ctx.lineTo(-6, -58);
+        ctx.moveTo(6, -58); ctx.lineTo(18, -58);
+      }
+      ctx.stroke();
+
+      // Lip-sync mouth
+      ctx.fillStyle = '#8f3f39';
+      const mouthOpen = isPlaying ? Math.abs(Math.sin(t * 11)) * 6 + 2 : 2;
+      ctx.beginPath();
+      ctx.ellipse(0, -28, 7, mouthOpen, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.restore();
+    }
+
+    // =========================================================================
+    // 4. MAIN ANIMATION LOOP
+    // =========================================================================
+    let lastTime = performance.now();
+    function renderLoop(now) {
+      requestAnimationFrame(renderLoop);
+      const dt = Math.min((now - lastTime) / 1000, 0.05);
+      lastTime = now;
+      const t = now / 1000;
+
+      if (isPlaying) {
+        beatElapsed += dt;
+        const flatIdx = chapterIdx * 3 + beatIdx;
+        const pct = Math.min((beatElapsed / currentDuration) * 100, 100);
+        segEls[flatIdx].querySelector('.story-seg-fill').style.width = `${pct}%`;
+        if ((!speechActive && beatElapsed >= currentDuration) || beatElapsed >= currentDuration + 6) {
+          advanceNext();
+        }
+      }
+
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const ch = CHAPTERS[chapterIdx];
+      const bt = ch.beats[beatIdx];
+
+      drawBackdropScene(w, h, chapterIdx, beatIdx, t);
+      drawMotionInfographic(w, h, bt.infographic, t);
+      drawAlexeiPOV(w, h, bt.mood, ch.age, t);
+    }
+
+    updateUI();
+    requestAnimationFrame(renderLoop);
+  </script>
+</body>
+</html>

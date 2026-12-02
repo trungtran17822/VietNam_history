@@ -37,7 +37,10 @@ const PATHS = {
   up: 'M12 19V5M6 11l6-6 6 6',
   down: 'M12 5v14M6 13l6 6 6-6',
   people: 'M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 6.5M18 14a6.5 6.5 0 013.5 6',
-  sliders: 'M4 7h10M18 7h2M4 17h4M12 17h8M14 4.5v5M8 14.5v5'
+  sliders: 'M4 7h10M18 7h2M4 17h4M12 17h8M14 4.5v5M8 14.5v5',
+  info: 'M12 11v5M12 7.5h.01M12 3a9 9 0 100 18 9 9 0 000-18z',
+  stepPrev: 'M6 5v14M18 6l-8 6 8 6z',
+  stepNext: 'M18 5v14M6 6l8 6-8 6z'
 } as const;
 export type IconName = keyof typeof PATHS;
 
@@ -116,3 +119,49 @@ export const SIMULATION_NOTICE = 'ĐÂY LÀ MÔ PHỎNG DỰA TRÊN Ý KIẾN C�
 // Under the notice on the comparison screen: the indicators are classroom assumptions, not the textbook's conclusion.
 export const SIMULATION_NOTICE_NOTE = '* Chỉ số là giả định sư phạm minh hoạ, không phải kết luận của sách giáo khoa.';
 export const PROTOTYPE_NOTICE = 'Nội dung minh họa, chưa được chuyên gia duyệt';
+
+/** Minimalist Đông Sơn bronze drum sun & Lạc bird watermark (4–5% opacity in bottom-right of lesson cards). */
+export function DongSonWatermark({ className = '' }: { className?: string }) {
+  return (
+    <svg
+      className={`pointer-events-none select-none ${className}`}
+      viewBox="0 0 160 160"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.2}
+      aria-hidden="true"
+    >
+      <circle cx="80" cy="80" r="72" strokeDasharray="3 4" />
+      <circle cx="80" cy="80" r="56" />
+      <circle cx="80" cy="80" r="38" />
+      <circle cx="80" cy="80" r="14" />
+      {/* 12-ray Đông Sơn sun star */}
+      {Array.from({ length: 12 }, (_, i) => {
+        const a = (i * Math.PI) / 6;
+        const x1 = 80 + Math.cos(a) * 16;
+        const y1 = 80 + Math.sin(a) * 16;
+        const x2 = 80 + Math.cos(a) * 35;
+        const y2 = 80 + Math.sin(a) * 35;
+        return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} strokeWidth={1.4} />;
+      })}
+      {/* Stylized Lạc birds orbiting the outer ring */}
+      {[0, 90, 180, 270].map((deg) => (
+        <g key={deg} transform={`rotate(${deg} 80 80)`}>
+          <path d="M68 22 C74 17, 84 17, 94 22 L88 26 L76 26 Z" fill="currentColor" fillOpacity={0.35} />
+          <path d="M94 22 L102 20" strokeWidth={1.3} />
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+/** Minimalist Đông Sơn sun emblem for stepper completion/active indicators. */
+export function DongSonProgressIcon({ className = 'h-3.5 w-3.5' }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="4" fill="currentColor" fillOpacity={0.2} />
+      <circle cx="12" cy="12" r="9.5" />
+      <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1" />
+    </svg>
+  );
+}

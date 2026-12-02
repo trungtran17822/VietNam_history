@@ -12,6 +12,8 @@ export const KINDS: { id: Kind; label: string }[] = [
 ];
 
 export interface Source { title: string; url: string; license: string }
+export interface BattleEvent { period: string; name: string; detail: string }
+export interface GalleryImage { url: string; caption: string; credit?: string }
 
 export interface Landmark {
   id: string;
@@ -24,7 +26,11 @@ export interface Landmark {
   coordsFrom?: string;
   coordsNote?: string;
   era?: string;
+  heritageYear?: string;
   summary: string;
+  battles?: BattleEvent[];
+  gallery?: GalleryImage[];
+  realPhotos?: string[];
   lessonIds?: string[];
   qid?: string;
   sources: Source[];

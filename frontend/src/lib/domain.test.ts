@@ -5,7 +5,7 @@ import pilotJson from '../content/lessons/ngoc-hoi-ha-hoi-1789.json';
 import { calculate, generateExplanation, originalChoices, type Choices } from './engine';
 import { comparisonRows } from './comparison';
 import { MODE_LABELS, isTimelineMode, modeLabel, playabilityIssues, validateLesson, type Lesson } from './lesson-schema';
-import { chapterAt, sectionProgress, stepAt, stepProgress, timelineSteps } from './timeline';
+import { chapterAt, computeLessonDuration, sectionProgress, stageBoundaries, stepAt, stepProgress, timelineSteps } from './timeline';
 import { nfc, today } from './text';
 
 const memory = new Map<string, string>();
@@ -247,6 +247,20 @@ describe('timeline helpers', () => {
     expect(chapterAt(sections, 0.5)).toBe(0);
     expect(chapterAt(sections, 0.9)).toBe(1);
     expect(sectionProgress({ ...sections[0], timelineRange: 0 }, 1, 4)).toBe(0.5);
+  });
+  test('computeLessonDuration scales dynamically with stage count and text length', () => {
+    expect(computeLessonDuration([])).toBe(36);
+    const shortStages = Array.from({ length: 4 }, (_, i) => ({ title: `G${i}`, narration: 'Ngắn', caption: '' }));
+    expect(computeLessonDuration(shortStages)).toBe(32);
+    const richStages = Array.from({ length: 5 }, (_, i) => ({
+      title: `Giai đoạn ${i + 1}`,
+      narration: 'Quân Tây Sơn tiến công thần tốc trong đêm sương mù, sử dụng voi chiến và khiên rơm ướt phá tan tuyến phòng thủ kiên cố của quân địch tại Ngọc Hồi và Đầm Mực.',
+      caption: 'Diễn biến chính'
+    }));
+    const dur = computeLessonDuration(richStages);
+    expect(dur).toBeGreaterThanOrEqual(45);
+    expect(dur).toBeLessThanOrEqual(75);
+    expect(stageBoundaries(sections)).toEqual([0.1, 0.8]);
   });
 });
 

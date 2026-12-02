@@ -3,20 +3,21 @@
 /* Design tokens: DESIGN.md at the repo root. The silk-map scene reads the --scene-* and pigment
    variables below at runtime (src/scene/artwork.ts), so rename them in both places. */
 @theme {
-  --font-serif: "Noto Serif", "Times New Roman", serif;
+  --font-serif: "Playfair Display Variable", "Playfair Display", "Noto Serif", "Times New Roman", serif;
   --font-sans: "Noto Sans", Arial, sans-serif;
-  --color-lacquer: #1f4037;
-  --color-lacquer-deep: #173129;
-  --color-page: #f4eedd;
-  --color-card: #fbf7ec;
-  --color-silk: #efe5cd;
-  --color-ink: #2a2622;
-  --color-muted: #6b6256;
-  --color-rule: #cdbf9f;
-  --color-action: #8e2b22;
-  --color-action-hover: #76241e;
-  --color-faction-a: #a8412f;
-  --color-faction-b: #3e5c76;
+  --color-lacquer: #163A2C;
+  --color-lacquer-deep: #102B20;
+  --color-page: #F7F2E7;
+  --color-card: #FBF7EC;
+  --color-silk: #EFE5CD;
+  --color-ink: #2A2622;
+  --color-muted: #6B6256;
+  --color-rule: #CDBF9F;
+  --color-action: #9E2A22;
+  --color-action-hover: #83211B;
+  --color-bronze: #C59B47;
+  --color-faction-a: #9E2A22;
+  --color-faction-b: #3E5C76;
   --color-ok: #345743;
   --color-warn: #7a4a12;
   /* Tints and inks for chips, notices and selected states (DESIGN.md colors). */
@@ -56,7 +57,9 @@
   --deep-green: #4f6355;
   --muted-indigo: #3e5c76;
   --water-grey-blue: #9db0b3;
-  --vermilion: #a8412f;
+  --vermilion: #9E2A22;
+  --bronze: #C59B47;
+  --bronze-line: rgb(197 155 71 / 0.4);
   --scene-wash-celadon: #9eaa8d;
   --scene-wash-green: #aab19a;
   --scene-wash-ochre: #b89d76;
@@ -114,7 +117,17 @@
     background: url("/assets/decor/drum-watermark.webp") center / contain no-repeat;
     mix-blend-mode: soft-light;
   }
-  @media print { body::before { display: none; } }
+  @media print { body::before, body::after { display: none; } }
+  /* Subtle Giấy Dó paper grain texture (3.5% opacity) */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  }
   h1, h2, h3 { font-family: var(--font-serif); line-height: 1.25; text-wrap: balance; color: var(--color-ink); }
   p { text-wrap: pretty; }
   ::selection { background: var(--color-highlight); color: var(--color-ink); }
@@ -133,7 +146,7 @@
   .global-notice-strip { background: var(--color-notice); color: var(--color-notice-ink); text-align: center; font-size: 0.8125rem; font-weight: 600; padding: 4px 16px; border-bottom: 1px solid var(--color-rule); }
   .app-footer { border-top: 1px solid var(--color-rule); color: var(--color-muted); font-size: 0.8125rem; text-align: center; padding: 20px 16px 28px; }
 
-  .app-header { --focus: var(--color-page); background: var(--color-lacquer); color: var(--color-page); position: sticky; top: 0; z-index: 30; }
+  .app-header { --focus: var(--color-page); background: var(--color-lacquer); color: var(--color-page); position: relative; z-index: 30; border-bottom: 1px solid var(--bronze-line); }
   .app-header a, .app-header button { color: inherit; }
   .nav-link { padding: 8px 12px; border-radius: 8px; font-weight: 600; font-size: 0.9375rem; text-decoration: none; opacity: 0.85; transition-property: background-color, opacity, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
   .nav-link:hover { opacity: 1; background: color-mix(in srgb, var(--color-page) 8%, transparent); }
@@ -190,24 +203,103 @@
   .modal-backdrop.active { animation: fade-in 200ms ease-out backwards; }
   .modal-panel { width: min(640px, 100%); max-height: calc(100dvh - 32px); overflow: auto; background: var(--color-card); border-radius: 12px; box-shadow: var(--shadow-overlay); border: 1px solid var(--color-rule); animation: modal-in var(--dur-enter) var(--ease) backwards; }
 
-  /* Silk-map player */
-  .player-frame { position: relative; overflow: hidden; border-radius: 12px; background: var(--silk-ivory); border: 1px solid var(--color-rule); box-shadow: var(--shadow-frame); }
-  .player-canvas-mount { position: relative; width: 100%; aspect-ratio: 16 / 10; min-height: 240px; touch-action: none; }
+  /* Silk-map player: double bronze border (#C59B47) + clean canvas frame */
+  .player-frame {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    background: var(--color-card);
+    border: 1.5px solid var(--bronze);
+    box-shadow: inset 0 0 0 3px var(--color-card), inset 0 0 0 4px rgb(197 155 71 / 0.55), var(--shadow-frame);
+    padding: 4px;
+  }
+  .player-canvas-mount { position: relative; width: 100%; aspect-ratio: 16 / 10; min-height: 240px; touch-action: none; border-radius: 6px 6px 0 0; overflow: hidden; background: var(--silk-ivory); }
   .player-canvas-mount canvas { display: block; width: 100% !important; height: 100% !important; }
-  .lesson-scene-label { position: absolute; transform: translate(-50%, -50%); pointer-events: none; font-family: var(--font-serif); font-size: 0.875rem; font-weight: 600; color: var(--ink); background: color-mix(in srgb, var(--silk-light) 85%, transparent); padding: 1px 8px; border-radius: 4px; white-space: nowrap; }
+  .seal-stamp {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 9px;
+    border: 1.5px solid var(--color-action);
+    border-radius: 3px;
+    color: var(--color-action);
+    background: rgb(158 42 34 / 0.06);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .cam-segmented {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 4px;
+    padding: 6px;
+    background: color-mix(in srgb, var(--color-silk) 65%, var(--color-card));
+    border-top: 1px solid var(--bronze-line);
+    border-bottom: 1px solid var(--bronze-line);
+  }
+  .btn-cam-pill {
+    flex: 1 0 auto;
+    min-height: 36px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--color-ink);
+    white-space: nowrap;
+    text-align: center;
+    transition-property: background-color, border-color, color, scale;
+    transition-duration: var(--dur-state);
+    transition-timing-function: var(--ease);
+  }
+  .btn-cam-pill:hover:not(.active) { background: color-mix(in srgb, var(--color-card) 80%, transparent); border-color: var(--bronze-line); }
+  .btn-cam-pill.active { background: var(--color-lacquer); color: var(--color-page); border-color: var(--bronze); }
+  .timeline-track-wrap { position: relative; flex: 1 1 auto; display: flex; align-items: center; }
+  .timeline-tick { position: absolute; top: 50%; width: 2px; height: 12px; transform: translate(-50%, -50%); background: var(--bronze); opacity: 0.75; pointer-events: none; border-radius: 1px; }
+  .btn-play-cinnabar { background: var(--color-action) !important; color: var(--color-card) !important; border-color: var(--color-action) !important; }
+  .btn-play-cinnabar:hover:not(:disabled) { background: var(--color-action-hover) !important; }
+  .lesson-scene-label {
+    position: absolute;
+    transform: translate(-50%, calc(-100% - 12px));
+    pointer-events: none;
+    font-family: var(--font-serif);
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--ink);
+    background: rgba(247, 242, 231, 0.92);
+    border: 1px solid #C59B47;
+    padding: 2px 8px;
+    border-radius: 3px;
+    box-shadow: 0 2px 6px rgba(30, 24, 18, 0.22);
+    white-space: nowrap;
+  }
+  .lesson-scene-label::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    width: 1px;
+    height: 12px;
+    background: #C59B47;
+    transform: translateX(-50%);
+  }
   .lesson-scene-caveat { position: absolute; left: 10px; bottom: 8px; pointer-events: none; font-size: 0.8125rem; color: var(--color-notice-ink); background: color-mix(in srgb, var(--silk-light) 90%, transparent); padding: 2px 8px; border-radius: 4px; max-width: calc(100% - 20px); }
   /* A label with an `info` text is clickable and opens a small card (scene/silk-map.ts). */
   .lesson-scene-label-info { pointer-events: auto; cursor: pointer; }
   .lesson-scene-label-info:hover, .lesson-scene-label-info:focus-visible { outline: 2px solid var(--color-action); outline-offset: 1px; }
-  .lesson-scene-popover { position: absolute; z-index: 5; top: 12px; right: 12px; width: min(15rem, calc(100% - 24px)); padding: 10px 12px 12px; border: 1px solid var(--color-rule); border-radius: 8px; background: var(--color-card); color: var(--color-ink); box-shadow: 0 6px 20px color-mix(in srgb, var(--color-ink) 25%, transparent); font-size: 0.8125rem; line-height: 1.45; transform-origin: top right; animation: pop-in 180ms var(--ease) backwards; }
+  .lesson-scene-popover { position: absolute; z-index: 30; top: 12px; right: 12px; width: min(15rem, calc(100% - 24px)); padding: 10px 12px 12px; border: 1px solid var(--color-rule); border-radius: 8px; background: var(--color-card); color: var(--color-ink); box-shadow: 0 6px 20px color-mix(in srgb, var(--color-ink) 25%, transparent); font-size: 0.8125rem; line-height: 1.45; transform-origin: top right; animation: pop-in 180ms var(--ease) backwards; }
   .lesson-scene-popover-title { display: block; margin: 0 28px 6px 0; font-family: var(--font-serif); font-size: 0.9375rem; }
   .lesson-scene-popover p { margin: 0; }
   .lesson-scene-popover-close { position: absolute; top: 2px; right: 2px; width: 32px; height: 32px; border: 0; background: transparent; color: inherit; font-size: 1.4rem; line-height: 1; cursor: pointer; border-radius: 6px; }
   .lesson-scene-popover-close:hover { background: var(--color-action-tint); }
   .scene-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--color-muted); font-size: 0.875rem; }
-  .btn-cam-pill { min-height: 36px; padding: 6px 12px; border-radius: 999px; font-size: 0.8125rem; font-weight: 600; background: color-mix(in srgb, var(--color-card) 92%, transparent); border: 1px solid var(--color-rule); color: var(--color-ink); white-space: nowrap; transition-property: background-color, border-color, color, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
-  .btn-cam-pill:hover:not(.active) { border-color: var(--sepia); }
-  .btn-cam-pill.active { background: var(--color-lacquer); color: var(--color-page); border-color: var(--color-lacquer); }
   /* Timeline player (timeline-mode lessons): one round stop per milestone, the passed ones filled. */
   .timeline-steps { padding: 2px 2px 6px; scroll-snap-type: x proximity; }
   .timeline-dot { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; border: 2px solid var(--color-rule); background: var(--color-card); font-size: 0.8125rem; font-weight: 700; color: var(--color-lacquer); scroll-snap-align: center; transition-property: background-color, border-color, color, transform, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
@@ -218,21 +310,24 @@
   .player-slider { width: 100%; accent-color: var(--color-action); min-height: 28px; }
   .time-readout { font-variant-numeric: tabular-nums; font-size: 0.875rem; font-weight: 600; min-width: 3.5rem; text-align: right; }
 
-  .chapter-item-card, .lesson-chapter-item { display: block; width: 100%; text-align: left; padding: 12px 14px; border-radius: 10px; border: 1px solid transparent; transition-property: background-color, border-color, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
+  .chapter-item-card, .lesson-chapter-item { display: block; width: 100%; text-align: left; padding: 12px 14px; border-radius: 10px; border: 1px solid transparent; scroll-margin-top: 5.5rem; transition-property: background-color, border-color, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
   .chapter-item-card:hover, .lesson-chapter-item:hover { background: var(--color-silk); }
   .lesson-chapter-item.active, .chapter-item-card.active { background: var(--color-card); border-color: var(--color-rule); }
   .chapter-time-tag { font-size: 0.8125rem; font-weight: 600; color: var(--sepia); font-variant-numeric: tabular-nums; }
 
   /* 6-stage stepper */
-  .lesson-stepper { display: flex; gap: 4px; overflow-x: auto; padding: 4px; scrollbar-width: none; counter-reset: step; }
-  .step-node { flex: 1 0 auto; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 6px 12px; border-radius: 10px; text-align: left; font-size: 0.875rem; font-weight: 600; color: var(--color-muted); background: transparent; border: 1px solid transparent; transition-property: background-color, border-color, color, scale; transition-duration: 200ms; transition-timing-function: var(--ease); }
+  .lesson-stepper { display: flex; gap: 6px; overflow-x: auto; padding: 6px; scrollbar-width: none; scroll-snap-type: x proximity; counter-reset: step; }
+  .step-node { flex: 1 0 auto; min-width: 8.75rem; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 6px 12px; border-radius: 10px; text-align: left; font-size: 0.875rem; font-weight: 600; color: var(--color-muted); background: transparent; border: 1px solid transparent; white-space: nowrap; scroll-snap-align: center; scroll-margin-top: 5.5rem; transition-property: background-color, border-color, color, scale; transition-duration: 200ms; transition-timing-function: var(--ease); }
   .step-node:hover:not(:disabled):not(.active) { background: color-mix(in srgb, var(--color-silk) 60%, transparent); }
   .step-node .step-num { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid currentColor; font-size: 0.8125rem; flex: none; transition-property: background-color, border-color, color; transition-duration: 200ms; transition-timing-function: var(--ease); }
   .step-node.complete { color: var(--color-ok); }
-  .step-node.active { color: var(--color-ink); background: var(--color-card); border-color: var(--color-rule); }
-  .step-node.active .step-num { background: var(--color-action); border-color: var(--color-action); color: var(--color-card); }
+  .step-node.active { color: var(--color-page); background: var(--color-lacquer); border-color: var(--bronze); }
+  .step-node.active .step-num { background: var(--color-action); border-color: var(--bronze); color: var(--color-card); }
   .step-node:disabled { opacity: 0.45; cursor: not-allowed; }
-  @media (max-width: 47.99rem) { .step-node:not(.active) .step-name { display: none; } }
+  @media (max-width: 640px) {
+    .lesson-stepper { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; overflow-x: visible; }
+    .step-node { min-width: 0; width: 100%; padding: 6px 8px; white-space: normal; }
+  }
 
   .variable-card { border: 1px solid var(--color-rule); background: var(--color-card); border-radius: 12px; padding: 16px; }
   .variable-option { display: flex; gap: 12px; align-items: flex-start; min-height: 48px; padding: 12px 14px; border: 1px solid var(--color-rule); border-radius: 10px; background: var(--color-paper); transition-property: border-color, background-color, box-shadow, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
@@ -284,29 +379,39 @@
 
   .atlas-card { transition: border-color var(--dur-state) var(--ease); }
 
-  /* Atlas illustration: crops of one AI picture, hotspots in % of the picture (real buttons), the caption under it. */
+  /* Atlas illustration: miniature diorama medallions, smooth 850ms pan/zoom camera & Giấy Dó floating card. */
+  .atlas-picture { transform-origin: center center; transition: transform 850ms cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
   .atlas-crop { background-repeat: no-repeat; background-color: var(--color-silk); border: 1px solid var(--color-rule); border-radius: 8px; }
   .atlas-no-pic { padding: 8px 12px; border: 1px dashed var(--color-rule); border-radius: 10px; background: var(--color-silk); }
   .atlas-guess { display: inline-block; padding: 0 8px; border-radius: 999px; background: var(--color-scheduled-tint); color: var(--color-scheduled-ink); border: 1px solid var(--color-warn-rule); font-weight: 700; }
   .atlas-zoom:focus-visible, .atlas-strip-card:focus-visible { outline: 2px solid var(--color-action); outline-offset: 2px; border-radius: 8px; }
-  .atlas-hot { position: absolute; width: 30px; height: 30px; margin: -15px 0 0 -15px; display: grid; place-items: center; border-radius: 50%; z-index: 1; cursor: pointer; }
-  .atlas-hot:hover, .atlas-hot:focus-visible, .atlas-hot[aria-current="true"] { z-index: 3; }
-  .atlas-hot .dot { position: relative; width: 14px; height: 14px; border-radius: 50%; background: #d1432b; border: 2px solid #fffdf7; box-shadow: 0 0 0 1.5px rgb(23 12 8 / .75), 0 2px 6px rgb(0 0 0 / .6); transition: transform var(--dur-state) var(--ease); }
-  .atlas-hot .dot::after { content: ""; position: absolute; inset: -7px; border-radius: 50%; border: 2px solid rgb(255 253 247 / .85); animation: atlas-pulse 2.4s ease-out infinite; }
-  @keyframes atlas-pulse { 0% { transform: scale(.45); opacity: .95; } 100% { transform: scale(1.35); opacity: 0; } }
-  .atlas-hot:hover .dot, .atlas-hot:focus-visible .dot { transform: scale(1.3); }
-  .atlas-hot:focus-visible { outline: 3px solid #fffdf7; outline-offset: -2px; box-shadow: 0 0 0 5px var(--color-action); }
-  .atlas-hot[aria-current="true"] .dot { background: #fffdf7; border-color: #d1432b; box-shadow: 0 0 0 3px #d1432b, 0 0 14px 4px rgb(255 240 200 / .9); }
-  .atlas-hot[data-conf="doan"] .dot { background: #e6a62e; }
-  .atlas-hot .q { position: absolute; right: -2px; top: -4px; width: 13px; height: 13px; border-radius: 50%; background: #2a1c14; color: #ffe08a; font: 800 9px/13px var(--font-sans); text-align: center; border: 1px solid #ffe08a; }
-  .atlas-hot .tip { position: absolute; bottom: calc(100% - 2px); left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 3px 9px; border-radius: 7px; background: color-mix(in srgb, var(--color-card) 97%, transparent); color: var(--color-ink); font: 700 0.78rem/1.3 var(--font-sans); box-shadow: 0 2px 8px rgb(0 0 0 / .45); pointer-events: none; opacity: 0; visibility: hidden; transition: opacity 120ms; }
+  .atlas-hot { position: absolute; width: 42px; height: 42px; margin: -21px 0 0 -21px; display: grid; place-items: center; border-radius: 50%; z-index: 1; cursor: pointer; transition: opacity 320ms var(--ease); }
+  .atlas-hot:hover, .atlas-hot:focus-visible, .atlas-hot[aria-current="true"] { z-index: 4; }
+  .atlas-hot .diorama-medallion { position: relative; width: 38px; height: 38px; border-radius: 50%; background-color: #3a2b1f; background-repeat: no-repeat; border: 2px solid #c59b47; box-shadow: 0 0 0 1.5px rgb(24 14 8 / .8), 0 6px 14px rgb(0 0 0 / .55); transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms var(--ease); }
+  .atlas-hot:hover .diorama-medallion, .atlas-hot:focus-visible .diorama-medallion { transform: translateY(-4px) scale(1.18); box-shadow: 0 0 0 2px #f7f2e7, 0 0 16px 4px rgba(197, 155, 71, 0.78), 0 10px 20px rgb(0 0 0 / .6); }
+  .atlas-hot:focus-visible { outline: 3px solid #fffdf7; outline-offset: 2px; }
+  .atlas-hot[aria-current="true"] .diorama-medallion { transform: scale(1.22); border-color: #f7f2e7; box-shadow: 0 0 0 3px #c59b47, 0 0 22px 6px rgba(247, 242, 231, 0.9); }
+  .atlas-hot[data-conf="doan"] .diorama-medallion { border-style: dashed; border-color: #e6a62e; }
+  .atlas-hot .q { position: absolute; right: 0; top: -2px; width: 14px; height: 14px; border-radius: 50%; background: #2a1c14; color: #ffe08a; font: 800 9px/14px var(--font-sans); text-align: center; border: 1px solid #ffe08a; z-index: 2; }
+  .atlas-hot .tip { position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 3px 10px; border-radius: 7px; background: rgba(247, 242, 231, 0.96); color: var(--color-ink); border: 1px solid #c59b47; font: 700 0.78rem/1.3 var(--font-serif, Georgia, serif); box-shadow: 0 4px 12px rgb(0 0 0 / .45); pointer-events: none; opacity: 0; visibility: hidden; transition: opacity 140ms; }
   .atlas-hot .tip[data-side="l"] { left: -6px; transform: none; }
   .atlas-hot .tip[data-side="r"] { left: auto; right: -6px; transform: none; }
-  .atlas-hot:hover .tip, .atlas-hot:focus-visible .tip { opacity: 1; visibility: visible; }
-  .atlas-hot.dim { opacity: .28; }
+  .atlas-hot:hover .tip, .atlas-hot:focus-visible .tip, .atlas-hot[aria-current="true"] .tip { opacity: 1; visibility: visible; }
+  .atlas-hot.dim { opacity: .3; }
   .atlas-hot.dim .tip { display: none; }
-  .atlas-hot.match .dot { box-shadow: 0 0 0 3px #fffdf7, 0 0 0 5px #d1432b, 0 2px 8px rgb(0 0 0 / .6); }
-  @media (prefers-reduced-motion: reduce) { .atlas-hot .dot::after { animation: none; } }
+  .atlas-hot.match .diorama-medallion { box-shadow: 0 0 0 2.5px #f7f2e7, 0 0 14px 4px rgba(197, 155, 71, 0.85); }
+  .atlas-floating-card { position: absolute; right: 1rem; bottom: 1rem; z-index: 20; width: min(28rem, calc(100% - 2rem)); gap: 0.85rem; align-items: flex-start; padding: 0.9rem 1rem; border-radius: 12px; background: rgba(247, 242, 231, 0.96); border: 2px solid #c59b47; outline: 1px solid rgba(197, 155, 71, 0.45); outline-offset: -5px; box-shadow: 0 16px 38px rgba(14, 9, 6, 0.55); backdrop-filter: blur(6px); animation: atlas-card-in 280ms cubic-bezier(0.22, 1, 0.36, 1); }
+  @keyframes atlas-card-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  .atlas-floating-close { position: absolute; right: 0.5rem; top: 0.35rem; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: var(--color-ink); font-size: 1.15rem; line-height: 1; cursor: pointer; }
+  .atlas-floating-close:hover { background: rgba(197, 155, 71, 0.22); }
+  @media (max-width: 640px) {
+    .atlas-hot { width: 32px; height: 32px; margin: -16px 0 0 -16px; }
+    .atlas-hot .diorama-medallion { width: 28px; height: 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .atlas-picture { transition: none; }
+    .atlas-floating-card { animation: none; }
+  }
 
   /* Press feedback: the `scale` property, so it composes with any transform a control already has. */
   .btn:active:not(:disabled), .chip:active, .btn-cam-pill:active, .header-tool:active, .nav-link:active,
@@ -346,6 +451,17 @@ html:active-view-transition .cinematic-transition.active { view-transition-name:
 ::view-transition-new(page) { animation: vt-in 300ms var(--ease) 40ms both; }
 @keyframes vt-out { to { opacity: 0; } }
 @keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
+
+/* Interactive Documentary Film Player (Ken Burns + 700ms crossfade + vintage film grain & vignette) */
+.doc-ken-burns { animation: doc-fade-in 700ms ease-out both; will-change: transform, opacity; }
+.doc-ken-burns.ken-a.is-playing { animation: doc-fade-in 700ms ease-out both, ken-burns-a 12s linear forwards; }
+.doc-ken-burns.ken-b.is-playing { animation: doc-fade-in 700ms ease-out both, ken-burns-b 12s linear forwards; }
+.doc-subtitle-fade { animation: doc-fade-in 700ms ease-out both; }
+.doc-film-vignette { background: radial-gradient(ellipse at center, transparent 52%, rgba(12, 8, 5, 0.72) 100%); }
+.doc-film-grain { opacity: 0.08; background-image: repeating-radial-gradient(circle at 17% 32%, rgba(255,255,255,0.22) 0, rgba(0,0,0,0.22) 1px, transparent 2px); background-size: 6px 6px; mix-blend-mode: overlay; }
+@keyframes doc-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ken-burns-a { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.08) translate(-1.8%, -1.2%); } }
+@keyframes ken-burns-b { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.08) translate(1.8%, -1%); } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; scale: none !important; }

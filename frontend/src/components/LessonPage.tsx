@@ -9,7 +9,7 @@ import { getAllLessons, getLessonProgress, getStudentRun, getVisibleForStudent, 
 import { QuizQuestions } from './QuizQuestions';
 import landmarks from '../content/atlas/landmarks.json';
 import { Player, type SceneHandle } from './Player';
-import { Icon, Modal, StatusChip } from './ui';
+import { DongSonWatermark, Icon, Modal, StatusChip } from './ui';
 
 // Stage 2 explores the table, or the timeline for timeline-mode lessons.
 export const lessonStages = (timeline: boolean) => [
@@ -144,7 +144,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
               className={`lesson-stage rounded-lg border border-rule bg-card px-3 py-2 no-underline text-ink ${locked ? 'opacity-45' : 'hover:border-[var(--sepia)]'}`}
               data-stage-index={i}
             >
-              <span className="stage-lesson-meta"><b>{String(i + 1).padStart(2, '0')}</b><span>{stage.minutes} phút</span></span>
+              <span className="stage-lesson-meta"><b>{String(i + 1).padStart(2, '0')}</b><span className="whitespace-nowrap">{stage.minutes}&apos;</span></span>
               <span className="block t-sm font-semibold leading-snug">{stage.title}</span>
             </Link>
           );
@@ -166,7 +166,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
             {lesson.simulationDisclaimer || (timeline ? 'Trục thời gian tóm tắt từ tư liệu; nội dung chưa được chuyên gia thẩm định.' : 'Sa bàn là hình minh họa; vị trí, quân số và trang phục chưa được chuyên gia thẩm định.')}
           </p>
           {lesson.simulation?.schematicNotice && <p className="lesson-schematic-notice mt-1 t-xs font-semibold muted">{lesson.simulation.schematicNotice}</p>}
-          <div className="mt-3 flex items-center justify-between gap-2 t-sm">
+          <div className="mt-3 flex items-center justify-between gap-2 pb-[env(safe-area-inset-bottom)] t-sm">
             {neighbors.map((n, i) =>
               n ? (
                 <Link key={n.id} to="/lesson/$id" params={{ id: n.id }} className="btn btn-quiet btn-sm">
@@ -191,16 +191,17 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
                 data-chapter-index={i}
                 onClick={() => {
                   setChapter(i);
-                  scene.current?.seek(sectionProgress(section, i, sections.length));
+                  scene.current?.seek(i === 0 ? 0 : sectionProgress(section, i, sections.length));
                 }}
               >
-                <span className="chapter-time-tag">{String(i + 1).padStart(2, '0')} · {section.timeLabel}</span>
+                <span className="seal-stamp mb-1">{String(i + 1).padStart(2, '0')} · {section.timeLabel}</span>
                 <strong className="block leading-snug">{section.title}</strong>
               </button>
             ))}
             {!sections.length && <p className="t-sm muted">Bài học chưa có giai đoạn nội dung.</p>}
           </div>
-          <article id="chapter-current" className="chapter-current card p-4" aria-live="polite">
+          <article id="chapter-current" className="chapter-current relative overflow-hidden card p-4" aria-live="polite">
+            <DongSonWatermark className="absolute -bottom-6 -right-6 h-32 w-32 text-[var(--color-lacquer)] opacity-[0.045]" />
             {current ? (
               <>
                 <h3 className="t-sm font-semibold muted">Giai đoạn {chapter + 1} · Lời dẫn</h3>

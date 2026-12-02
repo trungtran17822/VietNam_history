@@ -56,9 +56,8 @@ function Login() {
         <img className="classroom-cover-art" src="./assets/decor/classroom-cover.webp" alt="" width={1560} height={1040} fetchPriority="high" />
         <div className="classroom-cover-shade" />
         <div className="classroom-cover-inner">
-          <a href="./" className="classroom-wordmark" aria-label="Sử Việt, về trang chủ">
-            <img src="./assets/logo/logo-transparent.png" alt="" width={46} height={46} />
-            <span>Sử Việt</span>
+          <a href="./" className="classroom-wordmark" aria-label="Chạm Sử, về trang chủ">
+            <img src="./logo-full.png" alt="Chạm Sử" className="h-[68px] w-auto object-contain" />
           </a>
           <div className="classroom-cover-copy">
             <h2 id="cover-title">Lịch sử,<br />{' '}trên sa bàn.</h2>
