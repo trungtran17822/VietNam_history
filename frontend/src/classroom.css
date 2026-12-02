@@ -1,12 +1,12 @@
 :root {
-  --studio-dark: #172c24;
-  --studio-green: #244438;
-  --studio-hover: #31584a;
-  --studio-ivory: #f6f0e4;
+  --studio-dark: #163A2C;
+  --studio-green: #163A2C;
+  --studio-hover: #1E4D3B;
+  --studio-ivory: #F7F2E7;
   --studio-paper: #fffaf0;
   --studio-stone: #d6c9af;
   --studio-muted: #635b4e;
-  --studio-copper: #d4b37b;
+  --studio-copper: #C59B47;
   --studio-display: var(--font-serif);
   --studio-gutter: clamp(18px, 4.2vw, 64px);
   --studio-radius: 13px;
@@ -17,7 +17,7 @@ body { background-color: var(--studio-ivory); }
 ::selection { color: var(--studio-paper); background: var(--studio-green); }
 .global-notice-strip { background: #e9dfcb; color: #4a3b29; }
 .app-footer { color: var(--studio-muted); border-color: var(--studio-stone); text-wrap: pretty; }
-.app-header { background: var(--studio-dark); box-shadow: 0 1px 0 #8e785744; }
+.app-header { background: var(--studio-dark); border-bottom: 1px solid rgb(197 155 71 / 0.4); box-shadow: 0 1px 0 rgb(197 155 71 / 0.2); }
 .app-header > div { padding-inline: var(--studio-gutter); }
 .header-tool { min-height: 44px; }
 .classroom-user { color: var(--studio-paper); border: 1px solid #dbc79e57; }
@@ -30,7 +30,7 @@ body { background-color: var(--studio-ivory); }
 .classroom-cover-shade { z-index: -1; background: linear-gradient(180deg, #111b15aa, #172c2400 29%, #10191325 52%, #101913f3 100%), linear-gradient(90deg,#131b1769,#131b1700 81%); }
 .classroom-cover-inner { min-height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 44px; padding: clamp(25px,4.4vw,66px); }
 .classroom-wordmark { width: fit-content; color: inherit; text-decoration: none; display: flex; gap: 11px; align-items: center; font: 650 1.55rem/1 var(--studio-display); }
-.classroom-wordmark img { width: 46px; height: 46px; }
+.classroom-wordmark img { height: 68px; width: auto; object-fit: contain; }
 .classroom-cover-copy h2 { color: #fff1d8; font: 580 clamp(3.2rem,7.05vw,7rem)/1.02 var(--studio-display); letter-spacing: -.044em; text-wrap: balance; }
 .classroom-cover-copy p { color: #f3e7d2; max-width: 37ch; margin-top: 16px; font-size: clamp(.95rem,1.35vw,1.125rem); }
 .classroom-art-note { font-size: .8125rem; color: #ebd3a9; display: block; margin-top: 24px; }
@@ -105,12 +105,12 @@ body { background-color: var(--studio-ivory); }
 .lesson-chapters-panel .lesson-chapter-item { min-height: 49px; }
 .lesson-chapters-panel .lesson-chapter-item.active { background-color: #e9eee1; color: var(--studio-dark); }
 .lesson-chapters-panel .chapter-current { border: 0; border-top: 1px solid var(--studio-stone); border-radius: 0; padding: 12px 0 0; color: var(--color-ink); }
-.player-frame { border-color: #c7b89e; box-shadow: none; }
+.player-frame { border-color: #C59B47; }
 .classroom-stage-title { margin: 1px 0 15px; }
 .lesson-stepper { background: #e9e2d4; border-color: var(--studio-stone); scroll-margin-top: 77px; }
 .step-node { font-size: .85rem; min-height: 52px; white-space: nowrap; }
-.step-node.active { background: var(--studio-green); border-color: var(--studio-green); color: var(--studio-paper); }
-.step-node.active .step-num { background: var(--studio-copper); color: #231b0e; border-color: var(--studio-copper); }
+.step-node.active { background: var(--studio-green); border-color: #C59B47; color: var(--studio-paper); }
+.step-node.active .step-num { background: #9E2A22; color: #fffaf0; border-color: #C59B47; }
 .classroom-stage-intro { position: relative; margin-inline: auto; max-width: 940px; border: 1px solid var(--studio-stone); border-radius: var(--studio-radius); background: var(--studio-paper); padding: clamp(22px,4.5vw,60px); overflow: hidden; isolation: isolate; }
 .classroom-stage-intro::before { content: ""; position: absolute; z-index: -1; inset: 0; background: url('/assets/decor/drum-watermark.webp') right -90px top -85px / min(400px,52%) auto no-repeat; opacity: .13; pointer-events: none; }
 .classroom-stage-intro h2 { font: 650 clamp(2rem,4.4vw,3.8rem)/1.12 var(--studio-display); letter-spacing: -.037em; color: var(--studio-dark); }
@@ -149,7 +149,7 @@ body { background-color: var(--studio-ivory); }
   .classroom-cover-inner { gap: 16px; padding: 14px var(--studio-gutter); }
   .classroom-cover-art { object-position: 53% 50%; }
   .classroom-wordmark { font-size: 1.25rem; }
-  .classroom-wordmark img { width: 38px; height: 38px; }
+  .classroom-wordmark img { height: 54px; width: auto; }
   .classroom-cover-copy h2 { font-size: clamp(2.35rem,9.8vw,4.1rem); line-height: 1.04; }
   .classroom-cover-copy h2 br { display: none; }
   .classroom-cover-copy p { display: none; }

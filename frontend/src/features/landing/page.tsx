@@ -45,8 +45,8 @@ export default function Home() {
         <div className="footer-grid">
           <div>
             <Brand />
-            <p>Sử Việt là dự án học lịch sử qua bài giảng, sa bàn tương tác và atlas di sản dành cho lớp học.</p>
-            <a className="text-link" href="./classroom.html">Mở lớp học Sử Việt <ArrowUpRight size={15} aria-hidden="true" /></a>
+            <p>Chạm Sử là dự án học lịch sử qua bài giảng, sa bàn tương tác và atlas di sản dành cho lớp học.</p>
+            <a className="text-link" href="./classroom.html">Mở lớp học Chạm Sử <ArrowUpRight size={15} aria-hidden="true" /></a>
           </div>
           <div>
             <h2>Khám phá</h2>
@@ -65,7 +65,7 @@ export default function Home() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Sử Việt <span>·</span> {notice}</p>
+          <p>© {new Date().getFullYear()} Chạm Sử <span>·</span> {notice}</p>
           <a href="#dau-trang" className="text-link">Về đầu trang <ArrowUp size={15} aria-hidden="true" /></a>
         </div>
       </div>

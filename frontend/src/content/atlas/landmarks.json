@@ -32,7 +32,26 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "Thế kỷ III – II TCN",
+        "name": "Kinh đô Âu Lạc & Kháng chiến chống Triệu Đà",
+        "detail": "An Dương Vương xây thành xoáy trôn ốc 3 vòng và chế tạo nỏ Liên Châu bảo vệ nước Âu Lạc."
+      },
+      {
+        "period": "939",
+        "name": "Ngô Quyền xưng vương, định đô tại Cổ Loa",
+        "detail": "Sau chiến thắng Bạch Đằng, Ngô Quyền chọn Cổ Loa làm kinh đô khẳng định nền tự chủ dân tộc."
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Co_Loa_Citadel_temple.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/An_Duong_Vuong_Temple_Co_Loa.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Co_Loa_ancient_ramparts.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ngoc_Well_Co_Loa.jpg?width=1280"
+    ]
   },
   {
     "id": "hoa-lu",
@@ -70,7 +89,21 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di sản Thế giới UNESCO (Quần thể Tràng An, 2014) · Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "968 – 981",
+        "name": "Kinh đô Đại Cồ Việt – Xuất quân phá Tống",
+        "detail": "Đinh Bộ Lĩnh dẹp loạn 12 sứ quân, dựng đô Hoa Lư; năm 981 Lê Hoàn từ đây xuất quân đại phá quân Tống."
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hoa_Lu_Ancient_Capital.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dinh_Tien_Hoang_Temple_Hoa_Lu.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Dai_Hanh_Temple_Hoa_Lu.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_Ninh_Binh_karst.jpg?width=1280"
+    ]
   },
   {
     "id": "hoang-thanh-thang-long",
@@ -114,7 +147,48 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di sản Văn hóa Thế giới UNESCO (2010) · Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "1075 – 1077",
+        "name": "Phòng thủ kinh thành trong kháng chiến chống Tống",
+        "detail": "Triều Lý củng cố thành Đại La – Thăng Long làm hậu phương vững chắc cho phòng tuyến sông Như Nguyệt."
+      },
+      {
+        "period": "1258, 1285, 1288",
+        "name": "Ba lần kháng chiến chống quân Nguyên – Mông",
+        "detail": "Vua tôi nhà Trần thực hiện kế sách Vườn không nhà trống rời Thăng Long, rồi phản công giải phóng kinh thành."
+      },
+      {
+        "period": "1427",
+        "name": "Vây thành Đông Quan (Khởi nghĩa Lam Sơn)",
+        "detail": "Nghĩa quân Lê Lợi vây hãm thành Đông Quan, buộc Vương Thông phải dự Hội thề Đông Quan rút quân về nước."
+      },
+      {
+        "period": "12/1946 & 10/10/1954",
+        "name": "Toàn quốc kháng chiến & Ngày Giải phóng Thủ đô",
+        "detail": "Trung đoàn Thủ đô chiến đấu 60 ngày đêm bảo vệ Hà Nội (1946) và tiến về tiếp quản Hoàng thành ngày 10/10/1954."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doan_Mon_gate_-_Imperial_Citadel_of_Thang_Long.jpg?width=800",
+        "caption": "Đoan Môn – Cửa vào Cấm thành Thăng Long",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanoi_Flag_Tower_2018.jpg?width=800",
+        "caption": "Cột cờ Hà Nội trong khuôn viên Hoàng thành",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Doan_Mon_gate_-_Imperial_Citadel_of_Thang_Long.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hanoi_Flag_Tower_2018.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kinh_Thien_Palace_dragon_steps.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bac_Mon_Hanoi_Citadel.jpg?width=1280"
+    ]
   },
   {
     "id": "thanh-nha-ho",
@@ -193,7 +267,48 @@
         "license": "CC BY-SA 3.0 IGO"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di sản Văn hóa Thế giới UNESCO (1993) · Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "05/07/1885",
+        "name": "Cuộc phản công tại Kinh thành Huế (Sự biến Ất Dậu)",
+        "detail": "Tôn Thất Thuyết chỉ huy quân triều đình tập kích đồn Mang Cá và Tòa Khâm sứ Pháp, mở đầu phong trào Cần Vương."
+      },
+      {
+        "period": "19/12/1946 – 02/1947",
+        "name": "Toàn quốc kháng chiến tại mặt trận Huế",
+        "detail": "Quân dân Thừa Thiên – Huế bao vây, kìm chân quân Pháp suốt 50 ngày đêm trong lòng thành phố."
+      },
+      {
+        "period": "31/01 – 25/02/1968",
+        "name": "Chiến dịch Tổng tiến công Tết Mậu Thân tại Huế",
+        "detail": "Quân Giải phóng làm chủ phần lớn Kinh thành và nội đô Huế suốt 25 ngày đêm trong trận đánh ác liệt bậc nhất."
+      },
+      {
+        "period": "25 – 26/03/1975",
+        "name": "Chiến dịch Trị Thiên – Huế giải phóng Cố đô",
+        "detail": "Cờ Giải phóng tung bay trên đỉnh Kỳ Đài Ngọ Môn, giải phóng hoàn toàn Thừa Thiên – Huế."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ngo_Mon_Gate,_Hue.jpg?width=800",
+        "caption": "Ngọ Môn – Cửa chính phía Nam Hoàng thành Huế",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_tower_of_Hue.jpg?width=800",
+        "caption": "Kỳ Đài trước Ngọ Môn Kinh thành Huế",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ngo_Mon_Gate,_Hue.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_Hoa_Palace,_Hue.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_tower_of_Hue.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Perfume_River_Hue_Vietnam.jpg?width=1280"
+    ]
   },
   {
     "id": "vinh-ha-long",
@@ -231,7 +346,33 @@
         "license": "CC BY-SA 3.0 IGO"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di sản Thiên nhiên Thế giới UNESCO (1994, 2000)",
+    "battles": [
+      {
+        "period": "1288",
+        "name": "Hải chiến Vân Đồn – Vịnh Hạ Long (chống Nguyên – Mông)",
+        "detail": "Trần Khánh Dư mai phục tại vùng biển Vân Đồn – cửa Lục, đánh tan đoàn thuyền lương của Trương Văn Hổ, góp phần quyết định thắng lợi Bạch Đằng."
+      },
+      {
+        "period": "05/08/1964",
+        "name": "Trận đầu đánh thắng hải quân Mỹ tại vùng biển Quảng Ninh",
+        "detail": "Quân dân vùng biển Hạ Long – Bãi Cháy bắn rơi máy bay Mỹ ngay trong ngày đầu chiến tranh phá hoại miền Bắc."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Halong_Bay_view.jpg?width=800",
+        "caption": "Toàn cảnh đá vôi trên Vịnh Hạ Long",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Halong_Bay_view.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ha_Long_Bay_islets.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sung_Sot_Cave_Ha_Long.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Titop_Island_Ha_Long_Bay.jpg?width=1280"
+    ]
   },
   {
     "id": "pho-co-hoi-an",
@@ -266,7 +407,28 @@
         "license": "CC BY-SA 3.0 IGO"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di sản Văn hóa Thế giới UNESCO (1999) · Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "Thế kỷ XVII – XVIII",
+        "name": "Thương cảng quốc tế Đàng Trong",
+        "detail": "Hội An là thương cảng sầm uất nhất Đàng Trong thời chúa Nguyễn, giao thương với Nhật Bản, Trung Hoa và phương Tây."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Bridge_Hoi_An.jpg?width=800",
+        "caption": "Chùa Cầu – Biểu tượng kiến trúc phố cổ Hội An",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Bridge_Hoi_An.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hoi_An_lanterns_at_night.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Thu_Bon_River_Hoi_An.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tan_Ky_Old_House_Hoi_An.jpg?width=1280"
+    ]
   },
   {
     "id": "thanh-dia-my-son",
@@ -305,7 +467,28 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di sản Văn hóa Thế giới UNESCO (1999) · Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "Thế kỷ IV – XIII",
+        "name": "Trung tâm thánh địa vương quốc Chăm-pa",
+        "detail": "Quần thể hơn 70 đền tháp gạch nung kiến trúc Chăm-pa cổ kính nằm trong thung lũng Duy Xuyên."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_Sanctuary_Vietnam.jpg?width=800",
+        "caption": "Quần thể tháp Chăm tại Thánh địa Mỹ Sơn",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_Sanctuary_Vietnam.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_Group_B_C_D.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_brick_temple_carving.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_valley_Quang_Nam.jpg?width=1280"
+    ]
   },
   {
     "id": "phong-nha-ke-bang",
@@ -383,7 +566,13 @@
         "license": "CC BY-SA 3.0 IGO"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_Ninh_Binh_karst.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_Scenic_Landscape_Complex.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_boats_Ninh_Binh.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_limestone_mountains.jpg?width=1200"
+    ]
   },
   {
     "id": "yen-tu",
@@ -458,7 +647,38 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt (Bãi cọc Bạch Đằng)",
+    "battles": [
+      {
+        "period": "938",
+        "name": "Chiến thắng Bạch Đằng lần thứ nhất (Ngô Quyền)",
+        "detail": "Ngô Quyền lợi dụng thủy triều và bãi cọc gỗ bịt sắt, đánh tan thủy quân Nam Hán do Lưu Hoằng Tháo chỉ huy, chấm dứt hơn 1000 năm Bắc thuộc."
+      },
+      {
+        "period": "981",
+        "name": "Chiến thắng Bạch Đằng lần thứ hai (Lê Hoàn)",
+        "detail": "Vua Lê Đại Hành đóng cọc ngăn sông, đánh bại thủy quân nhà Tống do Hầu Nhân Bảo chỉ huy."
+      },
+      {
+        "period": "09/04/1288",
+        "name": "Chiến thắng Bạch Đằng lần thứ ba (Trần Hưng Đạo)",
+        "detail": "Trần Quốc Tuấn nhử hạm đội Ô Mã Nhi vào bãi cọc khi nước triều rút, bắt sống toàn bộ tướng giặc, kết thúc thắng lợi kháng chiến chống Nguyên – Mông lần 3."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bai_coc_Bach_Dang.jpg?width=800",
+        "caption": "Khu di tích bãi cọc gỗ trên sông Bạch Đằng",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bai_coc_Bach_Dang.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bach_Dang_River_Vietnam.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bach_Dang_Giang_relic_site.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bach_Dang_stakes_museum.jpg?width=1280"
+    ]
   },
   {
     "id": "nhu-nguyet",
@@ -532,7 +752,33 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "981",
+        "name": "Trận Chi Lăng chống quân Tống",
+        "detail": "Quân Đại Cồ Việt phục kích đánh bại cánh quân bộ nhà Tống tại ải Chi Lăng."
+      },
+      {
+        "period": "10/10/1427",
+        "name": "Chiến thắng Chi Lăng – Xương Giang (Khởi nghĩa Lam Sơn)",
+        "detail": "Tướng Trần Lựu, Lê Sát phục kích tại thung lũng Chi Lăng, chém chết chủ tướng nhà Minh Liễu Thăng tại núi Mã Yên, mở đường đại thắng Xương Giang."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ai_Chi_Lang.jpg?width=800",
+        "caption": "Cửa ải Chi Lăng giữa hai dãy núi đá vôi Lạng Sơn",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ai_Chi_Lang.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Lang_Pass_Lang_Son.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Lang_Victory_Monument.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Quy_Mon_Quan_Chi_Lang.jpg?width=1280"
+    ]
   },
   {
     "id": "xuong-giang",
@@ -614,7 +860,21 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "19 – 20/01/1785",
+        "name": "Trận Rạch Gầm – Xoài Mút",
+        "detail": "Nguyễn Huệ bố trí phục binh thủy bộ trên sông Tiền đoạn từ Rạch Gầm đến Xoài Mút, tiêu diệt gần 5 vạn quân Xiêm xâm lược chỉ trong một ngày đêm."
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rach_Gam_Xoai_Mut_monument.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tien_River_My_Tho.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Nguyen_Hue_statue_Tien_Giang.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rach_Gam_Xoai_Mut_museum.jpg?width=1280"
+    ]
   },
   {
     "id": "xoai-mut",
@@ -654,7 +914,21 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt (cụm di tích Rạch Gầm – Xoài Mút)",
+    "battles": [
+      {
+        "period": "19 – 20/01/1785",
+        "name": "Khóa chặt đầu phía Đông trận địa Rạch Gầm – Xoài Mút",
+        "detail": "Quân Tây Sơn khóa chặt lối thoát ở cửa Xoài Mút và cù lao Thới Sơn, đánh tan hạm đội Xiêm."
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rach_Gam_Xoai_Mut_monument.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tien_River_My_Tho.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Thoi_Son_island_Mekong.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rach_Gam_Xoai_Mut_museum.jpg?width=1280"
+    ]
   },
   {
     "id": "ha-hoi",
@@ -721,7 +995,21 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Lịch sử Chiến thắng Ngọc Hồi – Đống Đa (1789)",
+    "battles": [
+      {
+        "period": "30/01/1789 (Mùng 5 Tết Kỷ Dậu)",
+        "name": "Trận công phá đồn Ngọc Hồi",
+        "detail": "Vua Quang Trung trực tiếp chỉ huy đại quân Tây Sơn dùng rơm ướt làm mộc chắn, tượng binh và hỏa hổ đánh sập phòng tuyến kiên cố nhất của quân Thanh."
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Go_Dong_Da_Hanoi.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Trung_statue_Dong_Da.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ngoc_Hoi_victory_monument.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dong_Da_Mound_temple.jpg?width=1280"
+    ]
   },
   {
     "id": "dong-da",
@@ -759,7 +1047,28 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt (Gò Đống Đa)",
+    "battles": [
+      {
+        "period": "30/01/1789 (Mùng 5 Tết Kỷ Dậu)",
+        "name": "Trận tập kích đồn Khương Thượng – Đống Đa",
+        "detail": "Đô đốc Long tiến công bất ngờ vào đồn Khương Thượng lúc rạng sáng, khiến Sầm Nghi Đống tự vẫn và làm tan rã bộ chỉ huy quân Thanh."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Go_Dong_Da_Hanoi.jpg?width=800",
+        "caption": "Công viên văn hóa Gò Đống Đa, Hà Nội",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Go_Dong_Da_Hanoi.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Trung_statue_Dong_Da.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dong_Da_Mound_relief.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dong_Da_Festival_Hanoi.jpg?width=1280"
+    ]
   },
   {
     "id": "dien-bien-phu",
@@ -798,7 +1107,28 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "13/03 – 07/05/1954",
+        "name": "Chiến dịch Điện Biên Phủ (56 ngày đêm)",
+        "detail": "Đại tướng Võ Nguyên Giáp chỉ huy quân dân ta qua 3 đợt tiến công, tiêu diệt tập đoàn cứ điểm mạnh nhất Đông Dương của Pháp, buộc Pháp ký Hiệp định Genève."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dien_Bien_Phu_victory_monument.jpg?width=800",
+        "caption": "Tượng đài Chiến thắng Điện Biên Phủ trên đồi D1",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dien_Bien_Phu_victory_monument.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Muong_Thanh_bridge_Dien_Bien.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/De_Castries_bunker_Dien_Bien_Phu.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hill_A1_Dien_Bien_Phu.jpg?width=1280"
+    ]
   },
   {
     "id": "thanh-co-quang-tri",
@@ -832,7 +1162,28 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "28/06 – 16/09/1972",
+        "name": "81 ngày đêm bảo vệ Thành cổ Quảng Trị (Mùa hè đỏ lửa)",
+        "detail": "Quân Giải phóng bám trụ kiên cường dưới hàng trăm nghìn tấn bom đạn bảo vệ Thành cổ, tạo thế mạnh trên bàn đàm phán Hội nghị Paris."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Tri_ancient_citadel.jpg?width=800",
+        "caption": "Đài tưởng niệm trung tâm Thành cổ Quảng Trị",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Tri_ancient_citadel.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Tri_Citadel_memorial.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Thach_Han_River_Quang_Tri.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Tri_Citadel_gate.jpg?width=1280"
+    ]
   },
   {
     "id": "den-hung",
@@ -903,7 +1254,13 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Khue_Van_Cac_Temple_of_Literature.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Literature_Hanoi_gate.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Turtle_steles_Temple_of_Literature.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dai_Thanh_Sanctuary_Hanoi.jpg?width=1200"
+    ]
   },
   {
     "id": "chua-mot-cot",
@@ -933,7 +1290,13 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/One_Pillar_Pagoda_Hanoi.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chua_Mot_Cot_Hanoi.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/One_Pillar_Pagoda_lotus_pond.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dien_Huu_Pagoda_Hanoi.jpg?width=1200"
+    ]
   },
   {
     "id": "den-kiep-bac",
@@ -1076,7 +1439,13 @@
         "license": "CC BY-SA 3.0 IGO"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Thien_Mu_Pagoda_Hue.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Phuoc_Duyen_tower_Thien_Mu_Pagoda.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Thien_Mu_Pagoda_from_Perfume_River.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Thien_Mu_Pagoda_gate.jpg?width=1200"
+    ]
   },
   {
     "id": "tay-son",
@@ -1282,7 +1651,21 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Lịch sử – Văn hóa cấp Quốc gia",
+    "battles": [
+      {
+        "period": "05/06/1911",
+        "name": "Nguyễn Tất Thành ra đi tìm đường cứu nước",
+        "detail": "Từ Bến Nhà Rồng, người thanh niên Nguyễn Tất Thành lên tàu Amiral Latouche-Tréville bắt đầu hành trình 30 năm tìm đường giải phóng dân tộc."
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Nha_Rong_Ho_Chi_Minh_Museum.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Nha_Rong_Wharf_Saigon_River.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ho_Chi_Minh_Museum_Saigon_roof.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Saigon_Port_Nha_Rong.jpg?width=1280"
+    ]
   },
   {
     "id": "kim-lien",
@@ -1621,7 +2004,21 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "1948 – 1975",
+        "name": "Thành đồng đất thép – Hệ thống địa đạo 250 km",
+        "detail": "Quân dân Củ Chi đào mạng lưới địa đạo 3 tầng dưới lòng đất, bẻ gãy nhiều cuộc hành quân càn quét lớn như Cedar Falls (1967)."
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cu_Chi_tunnels_entrance.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cu_Chi_Tunnels_M41_tank.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cu_Chi_tunnels_underground_room.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Duoc_memorial_temple_Cu_Chi.jpg?width=1280"
+    ]
   },
   {
     "id": "dinh-doc-lap",
@@ -1660,7 +2057,28 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "heritageYear": "Di tích Quốc gia đặc biệt",
+    "battles": [
+      {
+        "period": "11:30 ngày 30/04/1975",
+        "name": "Chiến dịch Hồ Chí Minh – Xe tăng tiến vào Dinh Độc Lập",
+        "detail": "Xe tăng 390 và 843 thuộc Lữ đoàn 203 húc đổ cổng Dinh Độc Lập, buộc chính quyền Sài Gòn đầu hàng vô điều kiện, thống nhất đất nước."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Independence_Palace_-_Ho_Chi_Minh_City.jpg?width=800",
+        "caption": "Mặt tiền Dinh Độc Lập tại Thành phố Hồ Chí Minh",
+        "credit": "Wikimedia Commons"
+      }
+    ],
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Independence_Palace_-_Ho_Chi_Minh_City.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tank_390_Independence_Palace.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Independence_Palace_conference_hall.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Independence_Palace_facade_garden.jpg?width=1280"
+    ]
   },
   {
     "id": "chua-huong",
@@ -1735,7 +2153,13 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "illustrative": true
+    "illustrative": true,
+    "realPhotos": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hoan_Kiem_Lake_Hanoi.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Turtle_Tower_Hoan_Kiem_Lake.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/The_Huc_Bridge_Hanoi.jpg?width=1200",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ngoc_Son_Temple_Hanoi.jpg?width=1200"
+    ]
   },
   {
     "id": "fansipan",

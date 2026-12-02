@@ -1,39 +1,48 @@
-// A painted picture of a lesson's map (no three.js). Purely decorative. Timeline-mode lessons
-// have no map: they get a strip of their milestones instead.
-import { useEffect, useRef } from 'react';
-import { isTimelineMode, type Lesson } from '../lib/lesson-schema';
-import { paintThumbnail } from '../scene/artwork';
-import { timelineSteps } from '../lib/timeline';
+// Realistic oil-painting lesson cover art loaded from public/lessons/<id>.webp,
+// with a default heritage painting fallback for teacher-authored lessons.
+import { useState } from 'react';
+import type { Lesson } from '../lib/lesson-schema';
 
-type ThumbnailLesson = Pick<Lesson, 'simulation' | 'factions' | 'explorationMode' | 'timeline' | 'sections' | 'title' | 'introSummary' | 'era'>;
+type ThumbnailLesson = Pick<Lesson, 'simulation' | 'factions' | 'explorationMode' | 'timeline' | 'sections' | 'title' | 'introSummary' | 'era'> & { id?: string };
+
+const DEFAULT_COVER = './lessons/default-heritage.webp';
 
 export function Thumbnail({ lesson, className = '' }: { lesson: ThumbnailLesson; className?: string }) {
-  const canvas = useRef<HTMLCanvasElement>(null);
-  const scene = lesson.simulation?.scene;
-  const colors = lesson.factions ? { a: lesson.factions.a.color, b: lesson.factions.b.color } : null;
-  const key = JSON.stringify([scene, colors]);
-  const hasMap = Boolean(scene && colors) && !isTimelineMode(lesson);
-  useEffect(() => {
-    if (hasMap && canvas.current) paintThumbnail(canvas.current, scene!, colors!);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [key, hasMap]);
-  if (!hasMap) return <TimelineThumbnail lesson={lesson} className={className} />;
-  return <canvas ref={canvas} className={`block h-full w-full object-cover ${className}`} aria-hidden />;
-}
+  const primarySrc = lesson.id ? `./lessons/${lesson.id}.webp` : DEFAULT_COVER;
+  const [src, setSrc] = useState(primarySrc);
 
-function TimelineThumbnail({ lesson, className }: { lesson: ThumbnailLesson; className: string }) {
-  const steps = timelineSteps(lesson);
   return (
-    <div className={`timeline-thumbnail flex h-full w-full flex-col items-center justify-center gap-3 bg-silk px-4 ${className}`} aria-hidden>
-      <span className="font-serif t-xl font-bold text-lacquer">{lesson.era}</span>
-      <span className="flex w-full max-w-[16rem] items-center">
-        {steps.slice(0, 8).map((_, i, list) => (
-          <span key={i} className="flex flex-1 items-center last:flex-none">
-            <span className="h-2.5 w-2.5 flex-none rounded-full bg-lacquer" />
-            {i < list.length - 1 && <span className="h-px flex-1 bg-rule" />}
-          </span>
-        ))}
-      </span>
+    <div
+      className={`relative h-full w-full overflow-hidden border-b border-[#C59B47] bg-[#2C221A] ${className}`}
+      aria-hidden="true"
+    >
+      <img
+        src={src}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        className="block h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+        onError={() => {
+          if (src !== DEFAULT_COVER) setSrc(DEFAULT_COVER);
+        }}
+      />
+      {/* Subtle dark oil-painting vignette & fine canvas weave */}
+      <div
+        className="pointer-events-none absolute inset-0 shadow-[inset_0_0_32px_rgba(18,14,10,0.58)] ring-1 ring-inset ring-[#C59B47]/55"
+      />
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.06] mix-blend-overlay"
+        style={{
+          backgroundImage:
+            'repeating-linear-gradient(0deg, rgba(255,255,255,0.25) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(0,0,0,0.25) 0 1px, transparent 1px 3px)'
+        }}
+      />
+      {/* Top-left Giấy Dó era seal stamp with Đông Sơn bronze border */}
+      {lesson.era && (
+        <span className="pointer-events-none absolute left-2.5 top-2.5 z-10 rounded-[3px] border border-[#C59B47] bg-[#F7F2E7]/95 px-2.5 py-0.5 font-serif text-xs font-bold tracking-wider text-[#163A2C] shadow-sm">
+          {lesson.era}
+        </span>
+      )}
     </div>
   );
 }

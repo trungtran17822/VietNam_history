@@ -1,51 +1,73 @@
-// Atlas Việt Nam as an AI illustration ("tạm thời": the 3D map, scene.ts, is on hold and not imported here, so three.js is not loaded).
-// The picture has hotspots on the places it shows; a side panel has the search, the kind chips and the place card. URL state lives in
-// the route (`#/atlas?place=&kind=&q=`), the same contract as the 3D view, so lessons' atlasPlaceIds links keep working.
-// ANY atlas id opens a card (71 landmarks, 34 province-level units, Hoàng Sa, Trường Sa): a place the picture shows gets its crop and its
-// hotspot lit, any other place gets the card without a picture and a note (images for those will be added later).
-import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
+// Full-viewport 3D Perspective Atlas Việt Nam: the Vietnam relief map is radially alpha-masked
+// and mounted directly onto the inner face of a 3D Đông Sơn (Ngọc Lũ) Bronze Drum pedestal,
+// with zero rectangular edges, native wheel-to-cursor zoom, floating Giấy Dó search drawer,
+// and a contained real-photo heritage modal.
+import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { Icon, Modal } from '../../components/ui';
 import illustration from '../../content/atlas/illustration-v2.json';
-import { Attribution, KindMark, NOTICE, PlaceCard, ProvinceList, unitTitle } from './AtlasParts';
-import { coverStyle, cropStyle, spotCentre, spotOf, type IllustrationManifest, type IllustrationSpot } from './illustration';
+import { AtlasDetailModal, Attribution, KindMark, NOTICE, ProvinceList, unitTitle } from './AtlasParts';
+import { coverStyle, spotCentre, zoomTransform, type IllustrationManifest } from './illustration';
 import { ARCHIPELAGOS, KIND_LABEL, LANDMARKS, PROVINCES, placeOf, provinceName } from './places';
 import { decodeAtlasState, encodeAtlasState, filterLandmarks, KINDS, searchProvinces, type AtlasSearch, type AtlasState, type Kind } from './search';
 
 const MANIFEST = illustration as unknown as IllustrationManifest;
-const IMAGE = `${import.meta.env.BASE_URL}atlas/illustration-v2.webp`; // frontend/public/atlas/, 1024 × 1535
-const PICTURE_STYLE = {
-  aspectRatio: `${MANIFEST.size[0]} / ${MANIFEST.size[1]}`,
-  '--atlas-picture-fit': `${100 * MANIFEST.size[0] / MANIFEST.size[1]}cqh`,
-} as CSSProperties;
+const IMAGE = `${import.meta.env.BASE_URL}atlas/illustration-v2.webp`;
 const CAPTION = 'Ảnh minh hoạ do AI tạo, chưa kiểm duyệt: hình dạng lãnh thổ và vị trí công trình không theo tỉ lệ địa lý.';
-const NOT_IN_PICTURE = 'Địa danh này chưa có trong ảnh minh hoạ';
-const LOWRES = 'Ảnh gốc độ phân giải thấp.';
-const STRONG = 100; // search score from which a hotspot lights up: name, alias, word or province matches (fuzzy matches only show in the list)
+const STRONG = 100;
 
 type Option = { id: string; name: string; detail: string; kind?: Kind; score: number };
-type Lightbox = { id: string } | 'all' | null;
 
-/** A crop of the illustration as a CSS background: its own aspect (`height` omitted) or a cover tile (`height` given). */
-function Crop({ id, width, height, label }: { id: string; width: number; height?: number; label?: string }) {
-  const c = height ? coverStyle(MANIFEST, id, width, height) : cropStyle(MANIFEST, id, width);
-  if (!c) return null;
-  const { scale: _scale, ...css } = c;
-  return <div role="img" aria-label={label ?? `Ảnh minh hoạ: ${placeOf(id)?.name ?? id}`} className="atlas-crop flex-none" style={{ ...css, backgroundImage: `url(${IMAGE})` }} />;
-}
-const cropWidth = (spot: IllustrationSpot, max: number) => Math.min(max, (spot.box[2] - spot.box[0]) * 3); // never above ~3× the source: it is only 1024 px wide
+/** Raised 3D Đông Sơn (Ngọc Lũ) Bronze Drum Rim SVG (~11% outer ring thickness, 88% hollow center r < 440). */
+function DongSonBronzeDrumRim() {
+  const lacBirds = useMemo(() => Array.from({ length: 14 }, (_, i) => (i * 360) / 14), []);
+  const sawTeeth = useMemo(() => Array.from({ length: 60 }, (_, i) => i * 6), []);
 
-function Picture({ id, onZoom }: { id: string; onZoom: () => void }) {
-  const spot = spotOf(MANIFEST, id);
-  if (!spot) return <p className="atlas-no-pic mt-2 t-sm font-semibold muted">{NOT_IN_PICTURE}</p>;
-  const w = cropWidth(spot, 336);
   return (
-    <figure className="mt-2">
-      <button type="button" className="atlas-zoom block max-w-full cursor-zoom-in" style={{ width: w }} aria-label={`Phóng to ảnh: ${placeOf(id)?.name ?? id}`} onClick={onZoom}><Crop id={id} width={w} /></button>
-      <figcaption className="mt-1 t-xs muted">
-        Ảnh minh hoạ do AI tạo, cắt từ ảnh lớn.{w / (spot.box[2] - spot.box[0]) > 2 ? ` ${LOWRES}` : ''}
-        {spot.confidence === 'doan' && <span className="atlas-guess ml-1">? vị trí trong ảnh là phỏng đoán, chờ xác nhận</span>}
-      </figcaption>
-    </figure>
+    <svg viewBox="0 0 1000 1000" className="pointer-events-none absolute inset-0 z-20 size-full" aria-hidden="true">
+      <defs>
+        <radialGradient id="drum-ring-bezel" cx="50%" cy="50%" r="50%">
+          <stop offset="86%" stopColor="#261B11" />
+          <stop offset="95%" stopColor="#3B2B1B" />
+          <stop offset="100%" stopColor="#1B130B" />
+        </radialGradient>
+        <linearGradient id="bronze-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#E6C276" />
+          <stop offset="50%" stopColor="#B88E42" />
+          <stop offset="100%" stopColor="#7A5822" />
+        </linearGradient>
+        <mask id="hollow-center-mask">
+          <rect width="1000" height="1000" fill="white" />
+          <circle cx="500" cy="500" r="440" fill="black" />
+        </mask>
+      </defs>
+
+      <g mask="url(#hollow-center-mask)">
+        <circle cx="500" cy="500" r="492" fill="url(#drum-ring-bezel)" stroke="url(#bronze-gold)" strokeWidth="10" />
+
+        {/* Outer Comb-tooth Ring (Răng cưa) */}
+        <g stroke="#C59B47" strokeWidth="1.4" strokeOpacity="0.55" fill="none">
+          {sawTeeth.map((deg) => (
+            <polygon key={deg} points="496,16 504,16 500,28" transform={`rotate(${deg} 500 500)`} />
+          ))}
+        </g>
+
+        <circle cx="500" cy="500" r="480" fill="none" stroke="#C59B47" strokeWidth="2" strokeOpacity="0.75" />
+
+        {/* 14 Counter-Clockwise Flying Lạc Birds along the compact 11% rim */}
+        <g fill="url(#bronze-gold)" fillOpacity="0.8">
+          {lacBirds.map((deg) => (
+            <path
+              key={deg}
+              d="M476,40 C488,35 498,38 508,43 L526,38 L513,48 C520,53 524,57 528,59 L509,54 C501,51 495,50 486,53 L496,45 Z"
+              transform={`rotate(${deg} 500 500)`}
+            />
+          ))}
+        </g>
+
+        {/* Crisp 1.5px Inner Gold-Bronze Lip framing the 88% Map Basin */}
+        <circle cx="500" cy="500" r="440" fill="none" stroke="#C59B47" strokeWidth="3" />
+      </g>
+    </svg>
   );
 }
 
@@ -53,22 +75,24 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   const state = useMemo(() => decodeAtlasState({ ...search }), [search]);
   const [draft, setDraft] = useState({ url: state.q, value: state.q });
   const draftQuery = draft.value.trim().normalize('NFC');
-  // Keep the input responsive while typing and pick up URL changes when navigating within the atlas.
   if (draft.url !== state.q) {
     setDraft({ url: state.q, value: draftQuery === state.q ? draft.value : state.q });
   }
   const query = draft.value;
   const [active, setActive] = useState(0);
-  const [lightbox, setLightbox] = useState<Lightbox>(null);
-  const closeLightbox = useCallback(() => setLightbox(null), []);
-  const cardHeading = useRef<HTMLHeadingElement>(null);
-  const panelRef = useRef<HTMLElement>(null);
-  const panelBody = useRef<HTMLDivElement>(null);
-  const requestedCard = useRef<string | undefined>(undefined);
+  const [drawerOpen, setDrawerOpen] = useState(true);
+  const [infoOpen, setInfoOpen] = useState(false);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [pan, setPan] = useState({ x: 0, y: 0, scale: 1 });
+  const stageRef = useRef<HTMLDivElement>(null);
+  const dragRef = useRef<{ startX: number; startY: number; origX: number; origY: number; moved: boolean } | null>(null);
   const place = state.place;
 
-  const update = (patch: Partial<AtlasState>, replace = false) => onSearch(encodeAtlasState({ ...state, q: draftQuery, ...patch }), replace);
-  // Typing replaces the current history entry. Selecting a place also saves the latest draft.
+  const update = useCallback(
+    (patch: Partial<AtlasState>, replace = false) => onSearch(encodeAtlasState({ ...state, q: draftQuery, ...patch }), replace),
+    [state, draftQuery, onSearch]
+  );
+
   useEffect(() => {
     if (draftQuery === state.q) return;
     const t = setTimeout(() => onSearch(encodeAtlasState({ ...state, q: draftQuery }), true), 200);
@@ -78,43 +102,87 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   const kinds = state.kinds;
   const options = useMemo<Option[]>(() => {
     const landmarks = filterLandmarks(LANDMARKS, { kinds, query }, provinceName).map(({ item, score }) => ({
-      score, id: item.id, name: item.name, kind: item.kind, detail: [KIND_LABEL[item.kind], item.era, provinceName(item.provinceId)].filter(Boolean).join(' · '),
+      score,
+      id: item.id,
+      name: item.name,
+      kind: item.kind,
+      detail: [KIND_LABEL[item.kind], item.era, provinceName(item.provinceId)].filter(Boolean).join(' · '),
     }));
-    const arch = (a: (typeof ARCHIPELAGOS)[number], score: number): Option => ({ score, id: a.id, name: a.name, detail: `Quần đảo · thuộc ${provinceName(a.provinceId)}` });
+    const arch = (a: (typeof ARCHIPELAGOS)[number], score: number): Option => ({
+      score,
+      id: a.id,
+      name: a.name,
+      detail: `Quần đảo · thuộc ${provinceName(a.provinceId)}`,
+    });
     if (!query.trim()) return kinds.length ? landmarks : [...ARCHIPELAGOS.map((a) => arch(a, 1)), ...landmarks];
-    const places = searchProvinces([...PROVINCES, ...ARCHIPELAGOS.map((a) => ({ id: a.id, name: a.name, type: 'tinh' as const, region: provinceName(a.provinceId) }))], query)
+    const places = searchProvinces(
+      [...PROVINCES, ...ARCHIPELAGOS.map((a) => ({ id: a.id, name: a.name, type: 'tinh' as const, region: provinceName(a.provinceId) }))],
+      query
+    )
       .slice(0, 4)
-      .map(({ item, score }) => (ARCHIPELAGOS.some((a) => a.id === item.id) ? arch(ARCHIPELAGOS.find((a) => a.id === item.id)!, score) : { score, id: item.id, name: item.name, detail: unitTitle(item.id) }));
-    return [...places, ...landmarks].sort((a, b) => b.score - a.score); // stable: a province wins a tie
+      .map(({ item, score }) =>
+        ARCHIPELAGOS.some((a) => a.id === item.id)
+          ? arch(ARCHIPELAGOS.find((a) => a.id === item.id)!, score)
+          : { score, id: item.id, name: item.name, detail: unitTitle(item.id) }
+      );
+    return [...places, ...landmarks].sort((a, b) => b.score - a.score);
   }, [query, kinds]);
+
   useEffect(() => setActive(0), [options]);
 
-  // The search and the chips light the matching hotspots and dim the others.
   const filtering = Boolean(query.trim()) || state.kinds.length > 0;
   const lit = useMemo(() => new Set(options.filter((o) => !query.trim() || o.score >= STRONG).map((o) => o.id)), [options, query]);
 
-  const focusCard = useCallback(() => {
-    if (matchMedia('(max-width: 767px)').matches) panelRef.current?.scrollIntoView({ block: 'start' });
-    cardHeading.current?.focus({ preventScroll: true });
-  }, []);
-  useEffect(() => {
-    if (panelBody.current) panelBody.current.scrollTop = 0;
-    if (place && requestedCard.current === place) focusCard();
-    requestedCard.current = undefined;
-  }, [place, focusCard]);
+  const choose = (id: string) => update({ place: id });
+  const resetZoom = useCallback(() => {
+    setPan({ x: 0, y: 0, scale: 1 });
+    if (place) update({ place: undefined });
+  }, [place, update]);
 
-  const choose = (id: string) => {
-    if (place === id) {
-      focusCard();
-      return;
-    }
-    requestedCard.current = id;
-    update({ place: id });
-  };
+  // Native non-passive wheel listener: prevents page scrolling and zooms cleanly around the cursor
+  useEffect(() => {
+    const el = stageRef.current;
+    if (!el) return;
+    const onWheel = (e: WheelEvent) => {
+      e.preventDefault();
+      if (place) return;
+      const rect = el.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const dx = e.clientX - cx;
+      const dy = e.clientY - cy;
+      const factor = e.deltaY > 0 ? 0.86 : 1.16;
+
+      setPan((prev) => {
+        const nextScale = Math.max(1, Math.min(4, Number((prev.scale * factor).toFixed(3))));
+        if (nextScale <= 1.05) return { x: 0, y: 0, scale: 1 };
+        const ratio = nextScale / prev.scale;
+        const maxPanX = (rect.width * (nextScale - 1)) / 2 + 60;
+        const maxPanY = (rect.height * (nextScale - 1)) / 2 + 60;
+        const nx = Math.max(-maxPanX, Math.min(maxPanX, dx - (dx - prev.x) * ratio));
+        const ny = Math.max(-maxPanY, Math.min(maxPanY, dy - (dy - prev.y) * ratio));
+        return { x: nx, y: ny, scale: nextScale };
+      });
+    };
+    el.addEventListener('wheel', onWheel, { passive: false });
+    return () => el.removeEventListener('wheel', onWheel);
+  }, [place]);
+
+  useEffect(() => {
+    if (!place && pan.scale === 1 && pan.x === 0 && pan.y === 0) return;
+    const onEsc = (e: globalThis.KeyboardEvent) => {
+      if (e.key === 'Escape' && !lightboxOpen) resetZoom();
+    };
+    window.addEventListener('keydown', onEsc);
+    return () => window.removeEventListener('keydown', onEsc);
+  }, [place, pan, lightboxOpen, resetZoom]);
+
   const changeQuery = (value: string) => {
     setDraft({ url: state.q, value });
+    if (!drawerOpen) setDrawerOpen(true);
     if (place) update({ place: undefined, q: value.normalize('NFC') }, true);
   };
+
   const onKey = (e: KeyboardEvent<HTMLInputElement>) => {
     if (place) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
@@ -125,115 +193,255 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
       choose(options[active].id);
     } else if (e.key === 'Escape' && query) changeQuery('');
   };
+
   const toggleKind = (kind: Kind) => update({ kinds: state.kinds.includes(kind) ? state.kinds.filter((k) => k !== kind) : [...state.kinds, kind] }, true);
 
-  // The picture's places, in strip order: clearly recognised first, then the guessed ones.
-  const strip = useMemo(() => MANIFEST.spots.slice().sort((a, b) => (a.confidence === b.confidence ? 0 : a.confidence === 'ro' ? -1 : 1)).filter((s) => placeOf(s.id)).slice(0, 12), []);
-  const box = lightbox && lightbox !== 'all' ? spotOf(MANIFEST, lightbox.id) : null;
-  const lightboxWidth = box ? cropWidth(box, Math.min(600, Math.floor(innerWidth * 0.8))) : 0;
+  const mapZoom = place ? zoomTransform(MANIFEST, place, 2.8) : null;
+  const tiltDeg = place || pan.scale > 1.25 ? 0 : 18;
+  const discTransform = `perspective(1450px) rotateX(${tiltDeg}deg) translate(${pan.x}px, ${pan.y}px) scale(${pan.scale})`;
 
   return (
-    <main id="view-atlas" className="atlas-view relative flex flex-col md:h-[calc(100dvh-5.5rem)] md:min-h-[560px] md:flex-row">
-      <section ref={panelRef} aria-label="Tìm và chọn địa danh" className="atlas-panel flex min-h-0 scroll-mt-16 flex-col border-t border-rule bg-card md:w-[23rem] md:flex-none md:border-r md:border-t-0">
-        <div className="flex-none px-4 pb-3 pt-4">
-          <h1 className="t-xl font-bold">Atlas Việt Nam</h1>
-          <label htmlFor="atlas-q" className="sr-only">Tìm địa danh, tỉnh, thành phố</label>
-          <div className="relative mt-3">
-            <Icon name="search" className="icon pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 muted" />
-            <input
-              id="atlas-q" type="search" className="field pl-10 placeholder:text-muted" placeholder="Tìm địa danh, tỉnh, thành phố…" autoComplete="off"
-              role="combobox" aria-expanded={!place} aria-controls={place ? undefined : 'atlas-results'} aria-autocomplete="list" aria-activedescendant={!place && options[active] ? `atlas-opt-${options[active].id}` : undefined}
-              maxLength={80} value={query} onChange={(e) => changeQuery(e.target.value)} onKeyDown={onKey}
-            />
+    <main
+      id="view-atlas"
+      className="atlas-view relative h-[calc(100vh-64px)] min-h-[540px] w-full overflow-hidden bg-[radial-gradient(circle_at_50%_46%,#3D2C1E_0%,#21170F_56%,#100A06_100%)] select-none"
+    >
+      {/* Full-Viewport 3D Perspective Stage */}
+      <div
+        ref={stageRef}
+        className="relative flex h-full w-full items-center justify-center overflow-hidden [container-type:size] cursor-grab active:cursor-grabbing"
+        onPointerDown={(e) => {
+          if ((e.target as HTMLElement).closest('button, input, aside, [role="dialog"]')) return;
+          dragRef.current = { startX: e.clientX, startY: e.clientY, origX: pan.x, origY: pan.y, moved: false };
+          (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+        }}
+        onPointerMove={(e) => {
+          if (!dragRef.current || place || !stageRef.current) return;
+          const dx = e.clientX - dragRef.current.startX;
+          const dy = e.clientY - dragRef.current.startY;
+          if (Math.hypot(dx, dy) > 4) dragRef.current.moved = true;
+          const rect = stageRef.current.getBoundingClientRect();
+          const maxPanX = (rect.width * (pan.scale - 1)) / 2 + 80;
+          const maxPanY = (rect.height * (pan.scale - 1)) / 2 + 80;
+          setPan((p) => ({
+            ...p,
+            x: Math.max(-maxPanX, Math.min(maxPanX, dragRef.current!.origX + dx)),
+            y: Math.max(-maxPanY, Math.min(maxPanY, dragRef.current!.origY + dy)),
+          }));
+        }}
+        onPointerUp={() => {
+          dragRef.current = null;
+        }}
+        onPointerCancel={() => {
+          dragRef.current = null;
+        }}
+      >
+        {/* Oversized Full-Viewport Bronze Drum Pedestal (115vh x 115vh) + 88% Bright Inner Sea & Crisp Map */}
+        <div
+          className="relative flex aspect-square h-[115vh] w-[115vh] max-h-[96vw] max-w-[96vw] items-center justify-center rounded-full"
+          style={{
+            transform: discTransform,
+            transition: dragRef.current ? 'none' : 'transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
+            boxShadow: '0 36px 70px rgba(0,0,0,0.85)',
+          }}
+        >
+          {/* Layer 1: Bright Uniform Sea-Blue Basin (88% of drum diameter, thin 1.5px bronze border, zero dark edge shadow) */}
+          <div
+            id="atlas-map-frame"
+            className="relative z-10 flex h-[88%] w-[88%] items-center justify-center overflow-hidden rounded-full border-[1.5px] border-[#C59B47] bg-[#0B3B59]"
+            style={{
+              clipPath: 'circle(50% at 50% 50%)',
+            }}
+          >
+            <div
+              className={`atlas-picture relative mx-auto my-auto${mapZoom ? ' is-zoomed' : ''}`}
+              style={{
+                height: '92%',
+                width: `${((MANIFEST.size[0] / MANIFEST.size[1]) * 92).toFixed(2)}%`,
+                transform: mapZoom ?? 'scale(1) translate(0%, 0%)',
+                transition: 'transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
+              }}
+            >
+              <img
+                src={IMAGE}
+                width={MANIFEST.size[0]}
+                height={MANIFEST.size[1]}
+                alt="Khối bản đồ nổi 3D Việt Nam đúc trong lòng mặt Trống Đồng Đông Sơn"
+                className="pointer-events-none block h-full w-full object-contain"
+                style={{
+                  filter: 'contrast(1.08) saturate(1.12) brightness(1.04)',
+                }}
+                decoding="async"
+                fetchPriority="high"
+                draggable={false}
+              />
+              <div className="absolute inset-0 h-full w-full">
+                {MANIFEST.spots.map((s) => {
+                  const c = spotCentre(MANIFEST, s),
+                    name = placeOf(s.id)?.name ?? s.id;
+                  const thumb = coverStyle(MANIFEST, s.id, 42, 42);
+                  const isSelected = s.id === place;
+                  const dimmed = (filtering && !isSelected && !lit.has(s.id)) || (Boolean(mapZoom) && !isSelected);
+                  return (
+                    <button
+                      key={s.id}
+                      type="button"
+                      aria-label={name}
+                      data-id={s.id}
+                      data-conf={s.confidence}
+                      aria-current={isSelected ? 'true' : undefined}
+                      className={`atlas-hot${dimmed ? ' dim' : filtering && !isSelected && lit.has(s.id) ? ' match' : ''}`}
+                      style={{ left: c.left, top: c.top }}
+                      onClick={() => choose(s.id)}
+                    >
+                      <span
+                        className="diorama-medallion"
+                        style={thumb ? { backgroundImage: `url(${IMAGE})`, backgroundSize: thumb.backgroundSize, backgroundPosition: thumb.backgroundPosition } : undefined}
+                        aria-hidden="true"
+                      />
+                      {s.confidence === 'doan' && <b className="q" aria-hidden="true">?</b>}
+                      <span className="tip" data-side={parseFloat(c.left) < 22 ? 'l' : parseFloat(c.left) > 78 ? 'r' : undefined}>
+                        {name}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           </div>
-          <div className="mt-3 flex gap-2 overflow-x-auto pb-1 [scrollbar-width:none] md:flex-wrap" role="group" aria-label="Lọc theo loại địa danh">
-            {KINDS.map((k) => (
-              <button key={k.id} type="button" className="chip inline-flex flex-none items-center gap-1.5" aria-pressed={state.kinds.includes(k.id)} onClick={() => toggleKind(k.id)}>
-                <KindMark kind={k.id} /> {k.label}
-              </button>
-            ))}
-          </div>
-          <Attribution className="mt-1.5" />
-        </div>
 
-        <div ref={panelBody} className="min-h-0 flex-1 overflow-y-auto border-t border-rule px-4 py-3">
-          {place ? (
-            <PlaceCard id={place} headingRef={cardHeading} onBack={() => update({ place: undefined })} onChoose={choose} picture={placeOf(place) ? <Picture id={place} onZoom={() => setLightbox({ id: place })} /> : undefined} />
-          ) : (
-            <>
-              {!query.trim() && !state.kinds.length && (
-                <section aria-label="Địa danh trong ảnh minh hoạ" className="mb-3">
-                  <h2 className="t-sm font-semibold muted">Địa danh trong ảnh ({MANIFEST.spots.length})</h2>
-                  <ul className="atlas-strip mt-1.5 flex gap-2 overflow-x-auto pb-2">
-                    {strip.map((s) => (
-                      <li key={s.id} className="flex-none">
-                        <button type="button" className="atlas-strip-card block w-[7.5rem] text-left" onClick={() => choose(s.id)}>
-                          <Crop id={s.id} width={120} height={90} />
-                          <span className="mt-1 block t-xs font-semibold leading-tight">{placeOf(s.id)?.name}{s.confidence === 'doan' ? ' ?' : ''}</span>
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-              )}
-              <p className="t-sm muted" aria-live="polite">
-                {query.trim() ? `${options.length} kết quả` : `${options.length} địa danh${state.kinds.length ? ' theo bộ lọc' : ''}`}
-              </p>
-              <ul id="atlas-results" role="listbox" aria-label="Kết quả" className="mt-1">
-                {options.map((o, i) => (
-                  <li
-                    key={o.id} id={`atlas-opt-${o.id}`} role="option" aria-selected={i === active}
-                    className="flex cursor-pointer items-start gap-2.5 rounded-lg px-2.5 py-2 aria-selected:bg-silk hover:bg-silk"
-                    onMouseEnter={() => setActive(i)} onClick={() => choose(o.id)}
-                  >
-                    <span className="mt-1.5">{o.kind ? <KindMark kind={o.kind} /> : <Icon name="map" className="h-3 w-3 text-lacquer" />}</span>
-                    <span>
-                      <span className="block font-semibold leading-snug">{o.name}</span>
-                      <span className="block t-xs muted">{o.detail}</span>
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              {!options.length && <p className="mt-2 t-sm">Không có địa danh nào khớp. Thử bỏ dấu, viết ngắn hơn, hoặc bỏ bớt bộ lọc.</p>}
-              {!query.trim() && <ProvinceList onChoose={choose} />}
-            </>
-          )}
-          <p className="mt-4 t-xs muted">{NOTICE}</p>
-        </div>
-      </section>
-
-      <div className="atlas-stage flex min-h-0 flex-1 flex-col bg-[#1b130e] max-md:order-first">
-        <div className="relative flex min-h-0 flex-1 items-center justify-center md:[container-type:size]">
-          <div className="atlas-picture relative w-full md:w-[min(100%,var(--atlas-picture-fit))]" style={PICTURE_STYLE}>
-            <img src={IMAGE} width={MANIFEST.size[0]} height={MANIFEST.size[1]} alt="Ảnh minh hoạ Việt Nam do AI tạo: đất nước trên bàn gỗ với các công trình và danh thắng, Hoàng Sa và Trường Sa" className="absolute inset-0 size-full object-cover" decoding="async" fetchPriority="high" />
-            {MANIFEST.spots.map((s) => {
-              const c = spotCentre(MANIFEST, s), name = placeOf(s.id)?.name ?? s.id;
-              return (
-                <button
-                  key={s.id} type="button" aria-label={name} data-id={s.id} data-conf={s.confidence} aria-current={s.id === place ? 'true' : undefined}
-                  className={`atlas-hot${filtering && s.id !== place ? (lit.has(s.id) ? ' match' : ' dim') : ''}`} style={{ left: c.left, top: c.top }} onClick={() => choose(s.id)}
-                >
-                  <i className="dot" />
-                  {s.confidence === 'doan' && <b className="q" aria-hidden="true">?</b>}
-                  <span className="tip" data-side={parseFloat(c.left) < 22 ? 'l' : parseFloat(c.left) > 78 ? 'r' : undefined}>{name}</span>
-                </button>
-              );
-            })}
-          </div>
-          <button type="button" className="btn-cam-pill absolute right-3 top-3 z-10 inline-flex items-center gap-1.5" onClick={() => setLightbox('all')}>
-            <Icon name="map" /> Phóng to
-          </button>
-        </div>
-        <div className="flex-none border-t border-warn-rule bg-warn-tint px-3 py-2 text-warn-ink">
-          <p className="atlas-caption t-sm font-semibold">{CAPTION}</p>
-          <p className="t-xs">Chấm đỏ: địa danh nhận ra rõ. Chấm vàng có dấu ?: vị trí phỏng đoán.</p>
+          {/* Layer 2: Raised 3D Đông Sơn Bronze Drum Rim overlapping the outer edge of the circular map */}
+          <DongSonBronzeDrumRim />
         </div>
       </div>
 
-      <Modal id="atlas-lightbox" open={lightbox !== null} title={lightbox && lightbox !== 'all' ? placeOf(lightbox.id)?.name ?? '' : 'Ảnh minh hoạ Việt Nam'} onClose={closeLightbox}>
-        {lightbox === 'all' && <img src={IMAGE} alt="Ảnh minh hoạ Việt Nam do AI tạo" className="mx-auto max-h-[calc(100dvh-14rem)] w-auto rounded-lg" />}
-        {lightbox && lightbox !== 'all' && <div className="mx-auto max-w-full" style={{ width: lightboxWidth }}><Crop id={lightbox.id} width={lightboxWidth} label={`Ảnh minh hoạ phóng to: ${placeOf(lightbox.id)?.name ?? ''}`} /></div>}
-        <p className="mt-3 t-sm">{CAPTION}{box && lightboxWidth / (box.box[2] - box.box[0]) > 2 ? ` ${LOWRES}` : ''}</p>
+      {/* Top-Left Floating Collapsible Giấy Dó Search & Filter Drawer */}
+      {!drawerOpen ? (
+        <button
+          type="button"
+          className="absolute left-4 top-4 z-20 inline-flex items-center gap-2 rounded-full border-2 border-[#C59B47] bg-[#F7F2E7]/95 px-4 py-2.5 text-sm font-bold text-ink shadow-xl ring-1 ring-[#C59B47]/40 backdrop-blur-md transition-transform hover:scale-[1.02]"
+          aria-expanded={false}
+          aria-label="Mở rộng bảng tra cứu địa danh"
+          onClick={() => setDrawerOpen(true)}
+        >
+          <Icon name="search" className="h-4 w-4 text-[#8C6A2E]" />
+          <span>Tra cứu địa danh</span>
+        </button>
+      ) : (
+        <aside
+          aria-label="Tra cứu và lọc địa danh"
+          className="absolute left-4 top-4 z-30 flex max-h-[calc(100vh-110px)] w-80 max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-xl border-2 border-[#C59B47] bg-[#F7F2E7]/95 shadow-2xl ring-1 ring-[#C59B47]/40 backdrop-blur-md sm:w-96"
+        >
+          <div className="flex-none px-3.5 pb-3 pt-3">
+            <div className="flex items-center justify-between gap-2">
+              <h1 className="font-display text-lg font-bold text-ink">Atlas Việt Nam</h1>
+              <button
+                type="button"
+                className="inline-flex items-center gap-1 rounded-lg border border-[#C59B47]/60 bg-card/80 px-2.5 py-1 text-xs font-semibold text-ink hover:bg-card"
+                aria-expanded={true}
+                aria-label="Thu gọn bảng tra cứu"
+                onClick={() => setDrawerOpen(false)}
+              >
+                « Thu gọn
+              </button>
+            </div>
+            <label htmlFor="atlas-q" className="sr-only">
+              Tìm địa danh, tỉnh, thành phố
+            </label>
+            <div className="relative mt-2.5">
+              <Icon name="search" className="icon pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 muted" />
+              <input
+                id="atlas-q"
+                type="search"
+                className="field pl-10 placeholder:text-muted"
+                placeholder="Tìm địa danh, tỉnh, thành phố…"
+                autoComplete="off"
+                role="combobox"
+                aria-expanded={!place && drawerOpen}
+                aria-controls={!place && drawerOpen ? 'atlas-results' : undefined}
+                aria-autocomplete="list"
+                aria-activedescendant={!place && options[active] ? `atlas-opt-${options[active].id}` : undefined}
+                maxLength={80}
+                value={query}
+                onChange={(e) => changeQuery(e.target.value)}
+                onKeyDown={onKey}
+              />
+            </div>
+            <div className="mt-2.5 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] sm:flex-wrap" role="group" aria-label="Lọc theo loại địa danh">
+              {KINDS.map((k) => (
+                <button key={k.id} type="button" className="chip inline-flex flex-none items-center gap-1 text-xs" aria-pressed={state.kinds.includes(k.id)} onClick={() => toggleKind(k.id)}>
+                  <KindMark kind={k.id} /> {k.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="min-h-0 flex-1 overflow-y-auto border-t border-[#C59B47]/35 px-3.5 py-2.5">
+            <p className="text-xs font-medium muted" aria-live="polite">
+              {query.trim() ? `${options.length} kết quả` : `${options.length} địa danh${state.kinds.length ? ' theo bộ lọc' : ''}`}
+            </p>
+            <ul id="atlas-results" role="listbox" aria-label="Kết quả" className="mt-1 space-y-0.5">
+              {options.map((o, i) => (
+                <li
+                  key={o.id}
+                  id={`atlas-opt-${o.id}`}
+                  role="option"
+                  aria-selected={i === active}
+                  className="flex cursor-pointer items-start gap-2.5 rounded-lg px-2.5 py-2 aria-selected:bg-[#EFE6D5] hover:bg-[#EFE6D5]"
+                  onMouseEnter={() => setActive(i)}
+                  onClick={() => choose(o.id)}
+                >
+                  <span className="mt-1">{o.kind ? <KindMark kind={o.kind} /> : <Icon name="map" className="h-3.5 w-3.5 text-lacquer" />}</span>
+                  <span className="min-w-0">
+                    <span className="block truncate text-sm font-semibold text-ink">{o.name}</span>
+                    <span className="block truncate text-xs muted">{o.detail}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            {!options.length && <p className="mt-2 text-xs muted">Không có địa danh nào khớp. Thử bỏ dấu, viết ngắn hơn, hoặc bỏ bớt bộ lọc.</p>}
+            {!query.trim() && <ProvinceList onChoose={choose} />}
+          </div>
+        </aside>
+      )}
+
+      {/* Top-Right Camera Reset & Fullscreen Map Lightbox */}
+      <div className="absolute right-4 top-4 z-20 flex flex-wrap items-center gap-2">
+        {(place || pan.scale > 1 || pan.x !== 0 || pan.y !== 0) && (
+          <button type="button" className="btn-cam-pill active inline-flex items-center gap-1.5 shadow-lg" onClick={resetZoom}>
+            <Icon name="back" /> Thu nhỏ toàn cảnh
+          </button>
+        )}
+        <button type="button" className="btn-cam-pill inline-flex items-center gap-1.5 bg-[#F7F2E7]/90 shadow-md" onClick={() => setLightboxOpen(true)}>
+          <Icon name="map" /> Toàn đồ
+        </button>
+      </div>
+
+      {/* Bottom-Right Compact (i) Attribution & Disclaimer Button */}
+      <div className="absolute bottom-4 right-4 z-30">
+        <button
+          type="button"
+          className="grid h-9 w-9 place-items-center rounded-full border border-[#C59B47] bg-[#F7F2E7]/92 text-ink shadow-lg backdrop-blur-sm hover:bg-[#F7F2E7]"
+          aria-label="Thông tin bản đồ và bản quyền"
+          aria-expanded={infoOpen}
+          onClick={() => setInfoOpen((v) => !v)}
+        >
+          <Icon name="info" className="h-4 w-4" />
+        </button>
+        {infoOpen && (
+          <div className="absolute bottom-11 right-0 w-72 max-w-[calc(100vw-2rem)] rounded-xl border border-[#C59B47] bg-[#F7F2E7]/98 p-3 text-xs text-ink shadow-2xl">
+            <p className="font-semibold">{CAPTION}</p>
+            <p className="mt-1 muted">{NOTICE}</p>
+            <Attribution className="mt-2 border-t border-[#C59B47]/35 pt-1.5" />
+          </div>
+        )}
+      </div>
+
+      {/* Contained Scrollable Real-Photo Heritage Modal */}
+      {place && <AtlasDetailModal id={place} onClose={resetZoom} onChoose={choose} />}
+
+      <Modal id="atlas-lightbox" open={lightboxOpen} title="Bản đồ Atlas Việt Nam" onClose={() => setLightboxOpen(false)}>
+        <img src={IMAGE} alt="Ảnh minh hoạ Việt Nam" className="mx-auto max-h-[calc(100dvh-14rem)] w-auto rounded-lg" />
+        <p className="mt-3 t-sm">{CAPTION}</p>
         <p className="mt-1 t-xs muted">{NOTICE}</p>
       </Modal>
     </main>

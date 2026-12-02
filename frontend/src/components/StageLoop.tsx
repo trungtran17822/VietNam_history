@@ -7,14 +7,15 @@ import { calculate, generateExplanation, originalChoices, type Choices } from '.
 import { isConfigured } from '../lib/class-session';
 import { comparisonRows } from '../lib/comparison';
 import { isTimelineMode, usesOpinionSummary } from '../lib/lesson-schema';
-import { sectionProgress } from '../lib/timeline';
+import { chapterAt, sectionProgress } from '../lib/timeline';
 import { getQuizAnswers, saveStudentRun, type AppLesson } from '../lib/storage';
 import { ClassPanel, Survey, submitChoices, submitQuizAnswers, surveyVisible } from './ClassPanel';
 import { OpinionSummary } from './OpinionSummary';
 import { QuizQuestions } from './QuizQuestions';
 import { Player, type SceneHandle } from './Player';
-import { Icon, Modal, SIMULATION_NOTICE, SIMULATION_NOTICE_NOTE } from './ui';
+import { DongSonProgressIcon, DongSonWatermark, Icon, Modal, SIMULATION_NOTICE, SIMULATION_NOTICE_NOTE } from './ui';
 
+const STEP_MINUTES = [5, 10, 8, 7, 8, 7];
 const stepNames = (timeline: boolean) => ['Khởi động', timeline ? 'Khám phá trục thời gian' : 'Khám phá sa bàn gốc', 'Câu hỏi của nhân vật', 'Thử cách khác', 'So sánh', 'Củng cố & Tổng kết'];
 const SCREENS = ['screen-intro', 'screen-sim-original', 'screen-question', 'screen-sim-custom', 'screen-comparison', 'screen-explanation'];
 
@@ -48,14 +49,16 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
 
   // Bring each stage into view; on the comparison the simulation notice comes first (FR-007).
   useEffect(() => {
+    const activeNode = document.querySelector(`.step-node[data-step="${step}"]`);
     if (firstRender.current) {
       firstRender.current = false;
+      activeNode?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'auto' });
       return;
     }
     heading.current?.focus({ preventScroll: true });
     const anchor = step === 5 && hasVariables ? document.querySelector('#screen-comparison .prominent-simulation-banner') : document.querySelector('.lesson-stepper');
     anchor?.scrollIntoView({ block: 'start' });
-    document.querySelector(`.step-node[data-step="${step}"]`)?.scrollIntoView({ block: 'nearest', inline: 'center' });
+    activeNode?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
   }, [step]);
 
   useEffect(() => {
@@ -93,6 +96,7 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
       <nav className="lesson-stepper mt-3 card" aria-label="Tiến trình 6 bước của bài học">
         {STEPS.map((name, i) => {
           const n = i + 1;
+          const mins = STEP_MINUTES[i] ?? 5;
           return (
             <button
               key={name}
@@ -101,12 +105,15 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
               data-step={n}
               data-screen={i === 4 && !hasVariables ? 'screen-opinion-summary' : SCREENS[i]}
               aria-current={n === step ? 'step' : undefined}
-              aria-label={`Bước ${n}: ${name}`}
+              aria-label={`Bước ${n} (${mins} phút): ${name}`}
               disabled={n > 3 && n !== 5 && !hasVariables}
               onClick={() => goTo(n)}
             >
-              <span className="step-num">{n < step ? <Icon name="check" className="h-3.5 w-3.5" /> : n}</span>
-              <span className="step-name">{name}</span>
+              <span className="step-num">{n < step ? <DongSonProgressIcon className="h-4 w-4" /> : n}</span>
+              <span className="step-name flex flex-col leading-tight">
+                <span className="text-[0.7rem] opacity-80 whitespace-nowrap">Bước {n} ({mins}&apos;)</span>
+                <span className="whitespace-nowrap">{name}</span>
+              </span>
             </button>
           );
         })}
@@ -285,19 +292,26 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
 
 function OriginalStage({ lesson, timeline, onNext }: { lesson: AppLesson; timeline: boolean; onNext: () => void }) {
   const scene = useRef<SceneHandle | null>(null);
-  const [active, setActive] = useState(-1);
+  const [active, setActive] = useState(0);
   const sections = lesson.sections;
   return (
     <>
       <div>
-        <Player lesson={lesson} prefix="original" badge={`${timeline ? 'Trục thời gian diễn biến gốc' : 'Sa bàn diễn biến gốc'}${lesson.era ? ` · ${lesson.era}` : ''}`} onScene={(s) => (scene.current = s)} speed />
-        <div className="mt-3 flex justify-end">
+        <Player
+          lesson={lesson}
+          prefix="original"
+          badge={`${timeline ? 'Trục thời gian diễn biến gốc' : 'Sa bàn diễn biến gốc'}${lesson.era ? ` · ${lesson.era}` : ''}`}
+          onProgress={(p) => setActive(chapterAt(sections, p))}
+          onScene={(s) => (scene.current = s)}
+          speed
+        />
+        <div className="mt-3 flex justify-end pb-[env(safe-area-inset-bottom)]">
           <button id="btn-goto-question" type="button" className="btn btn-primary" onClick={onNext}>
             Tiếp tục: câu hỏi của nhân vật <Icon name="next" />
           </button>
         </div>
       </div>
-      <aside>
+      <aside className="relative overflow-hidden">
         <h3 className="t-lg font-semibold">Các giai đoạn</h3>
         <div id="narration-original-list" className="mt-2 flex flex-col gap-1">
           {sections.map((s, i) => (
@@ -307,10 +321,10 @@ function OriginalStage({ lesson, timeline, onNext }: { lesson: AppLesson; timeli
               className={`chapter-item-card${i === active ? ' active' : ''}`}
               onClick={() => {
                 setActive(i);
-                scene.current?.seek(sectionProgress(s, i, sections.length));
+                scene.current?.seek(i === 0 ? 0 : sectionProgress(s, i, sections.length));
               }}
             >
-              <span className="chapter-time-tag">{s.timeLabel}</span>
+              <span className="seal-stamp mb-1">{s.timeLabel}</span>
               <strong className="block leading-snug">{s.title}</strong>
               <span className="mt-1 line-clamp-3 block t-sm muted">{s.narration}</span>
             </button>
@@ -352,7 +366,8 @@ function Explanation({ lesson, choices, role, startedAt, onRetry, onFinish }: { 
       });
   const name = lesson.question?.character?.name;
   return (
-    <section id="screen-explanation" className="screen-view active mx-auto max-w-3xl card p-6 sm:p-8">
+    <section id="screen-explanation" className="screen-view active relative mx-auto max-w-3xl overflow-hidden card p-6 sm:p-8">
+      <DongSonWatermark className="absolute -bottom-8 -right-8 h-44 w-44 text-[var(--color-lacquer)] opacity-[0.045]" />
       <h2 className="t-2xl font-bold">{name ? `Lời nhận xét của ${name}` : 'Nhận xét và củng cố'}</h2>
       <p id="explanation-intro-quote" className="mt-3 font-serif t-lg italic leading-relaxed">“{explanation.intro}”</p>
       <ul id="explanation-points-list" className="mt-5 flex flex-col gap-3">

@@ -8,7 +8,7 @@ import { Icon, PROTOTYPE_NOTICE } from '../components/ui';
 
 export const Route = createRootRoute({ component: RootLayout, notFoundComponent: NotFound });
 
-const LOGO = './assets/logo/logo-transparent.png';
+const LOGO = './logo-icon.png';
 
 function RootLayout() {
   const path = useRouterState({ select: (s) => s.location.pathname });
@@ -20,7 +20,7 @@ function RootLayout() {
       <Outlet />
       <footer className="app-footer">
         <p>{PROTOTYPE_NOTICE}. Số liệu mô phỏng là giá trị minh họa từ các giả định của bài học, không phải sự thật lịch sử.</p>
-        <p className="mt-1">Sử Việt · bản thử nghiệm dành cho lớp học</p>
+        <p className="mt-1">Chạm Sử · bản thử nghiệm dành cho lớp học</p>
       </footer>
       <CinematicTransition />
       <RouteProgress />
@@ -81,9 +81,9 @@ function Header() {
   return (
     <header id="main-header" className="app-header">
       <div className="mx-auto flex h-16 max-w-[90rem] items-center gap-3 px-4">
-        <Link to={hub} className="flex items-center gap-2.5 no-underline" aria-label="Sử Việt, về trang chính">
-          <img src={LOGO} alt="" width={36} height={36} className="h-9 w-9" />
-          <span className="font-serif t-lg font-bold">Sử Việt</span>
+        <Link to={hub} className="flex shrink-0 items-center gap-3 no-underline" aria-label="Chạm Sử, về trang chính">
+          <img src={LOGO} alt="" width={40} height={40} className="h-10 w-10 shrink-0 object-contain" />
+          <span className="font-serif text-xl font-bold whitespace-nowrap text-[#e8c26b]">Chạm Sử</span>
         </Link>
         <nav className="ml-4 hidden items-center gap-1 md:flex" aria-label="Điều hướng chính">
           {nav.map((item) => (
@@ -159,7 +159,7 @@ function CinematicTransition() {
     <div id="cinematic-transition" className={`cinematic-transition${active ? ' active' : ''}`} aria-hidden={!active} role="presentation">
       {active && (
         <>
-          <img src={LOGO} alt="Sử Việt" />
+          <img src="./logo-full.png" alt="Chạm Sử" className="h-20 w-auto object-contain" />
           <h2 className="t-3xl font-semibold">{title}</h2>
           <span className="transition-rule" />
           <button type="button" id="btn-skip-transition" className="btn btn-quiet mt-4 !text-page underline" onClick={endTransition}>
