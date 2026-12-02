@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 2,
+  "revision": 3,
   "id": "khang-chien-mong-nguyen-vuon-khong",
   "era": "1285-1288",
   "atlasPlaceIds": [
@@ -278,6 +278,7 @@
     ],
     "scene": {
       "terrain": "coast-river",
+      "kit": "premodern",
       "labels": [
         {
           "text": "Sông Bạch Đằng",

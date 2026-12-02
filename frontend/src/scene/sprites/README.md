@@ -1,3 +1,5 @@
+> Not used any more: since S7 the sand table draws procedural models from `scene/kit.ts` and `silk-map.ts` no longer reads this folder. The slots below are kept only as a record of the old sprite names.
+
 # Illustrated Map Sprite Slots
 
 Place transparent PNG artwork here to replace the renderer's procedural silk-map markers. Vite bundles only the files that exist here (`import.meta.glob` in `silk-map.ts`), so absent files cost no request and keep the procedural drawings. Special-unit art (`cannon.png`, `boat.png`, `tank.png`) works the same way.
