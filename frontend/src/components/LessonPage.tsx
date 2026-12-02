@@ -154,6 +154,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       <div className="classroom-media-grid mt-5 grid gap-5 lg:grid-cols-[minmax(0,1fr)_22rem]">
         <section aria-label={timeline ? 'Trục thời gian' : 'Sa bàn'}>
           <Player
+            key={lesson.id} // "Bài trước / Bài tiếp theo" keep this page mounted: rebuild the table for the new lesson
             lesson={lesson}
             prefix="lesson"
             speed

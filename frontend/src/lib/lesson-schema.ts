@@ -89,6 +89,8 @@ const feature = z
 
 export const sceneSchema = z.object({
   terrain: z.enum(TERRAINS),
+  // Which props and units the sand table draws (era). Absent: derived from the lesson's year (scene/era.ts).
+  kit: z.enum(['premodern', 'ww2', 'indochina', 'vietnam']).optional(),
   // `info` (optional): a short, general description shown in a popover when the label is clicked.
   labels: z.array(z.object({ text: text.min(1, 'Nhãn không được để trống'), at: point, info: text.optional() })),
   features: z.array(feature),

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 1,
+  "revision": 2,
   "id": "dien-bien-phu-1954",
   "era": "1953-1954",
   "atlasPlaceIds": [
@@ -255,6 +255,7 @@
     ],
     "scene": {
       "terrain": "basin",
+      "kit": "indochina",
       "labels": [
         {
           "text": "Phân khu Bắc",
