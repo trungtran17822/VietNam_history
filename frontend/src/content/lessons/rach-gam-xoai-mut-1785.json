@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 2,
+  "revision": 3,
   "id": "rach-gam-xoai-mut-1785",
   "era": "1785",
   "atlasPlaceIds": [
@@ -260,6 +260,7 @@
     ],
     "scene": {
       "terrain": "river",
+      "kit": "premodern",
       "labels": [
         {
           "text": "Sông Tiền",

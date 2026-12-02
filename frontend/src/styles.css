@@ -58,33 +58,44 @@
   --muted-indigo: #3e5c76;
   --water-grey-blue: #9db0b3;
   --vermilion: #9E2A22;
+  /* Sand table pigments (read by scene/artwork.ts palette()). */
+  --scene-wood: #916043;
+  --scene-woodDark: #50332c;
+  --scene-bronze: #c29a55;
+  --scene-steel: #73858a;
+  --scene-skin: #cb9875;
+  --scene-cloth: #ad9872;
+  --scene-thatch: #b59a60;
+  --scene-tile: #995641;
+  --scene-brick: #a36650;
+  --scene-plaster: #eadbc3;
+  --scene-stone: #92998c;
+  --scene-earth: #906c47;
+  --scene-canvas: #e4d5b4;
+  --scene-leaf: #63894f;
+  --scene-leafDark: #3e654d;
+  --scene-leafLight: #98b76d;
+  --scene-hide: #7e796b;
+  --scene-ivory: #f6eedb;
+  --scene-black: #343638;
+  --scene-fire: #ed9751;
+  --scene-table: #714537;
+  --scene-frame: #905d42;
+  --scene-backdrop: #70463a;
+  --scene-backdrop-deep: #291e20;
+  --scene-sky-top: #aac8cf;
+  --scene-sky-low: #f4ead4;
+  --scene-land: #b7bd91;
+  --scene-land-dry: #ceb479;
+  --scene-paddy: #98b36c;
+  --scene-bank: #efdcac;
+  --scene-water: #77aaac;
+  --scene-water-deep: #538689;
+  --scene-rock: #949f91;
+  --scene-scorch: #897568;
+  --scene-snow: #f3f1e6;
   --bronze: #C59B47;
   --bronze-line: rgb(197 155 71 / 0.4);
-  --scene-wash-celadon: #9eaa8d;
-  --scene-wash-green: #aab19a;
-  --scene-wash-ochre: #b89d76;
-  --scene-wash-earth: #b9a47a;
-  --scene-mountain-soft: #b5b9ab;
-  --scene-mountain-light: #c6c4b4;
-  --scene-mountain-pale: #d5cebc;
-  --scene-water-glint: #e6e0d0;
-  --scene-paddy-green: #87927a;
-  --scene-paddy-ochre: #b59e6d;
-  --scene-track: #b19b7c;
-  --scene-skin-placeholder: #c7a47d;
-  --scene-headwear-placeholder: #c7b890;
-  --scene-headwear-dark: #a89573;
-  --scene-side-a-muted: #b65f4f;
-  --scene-side-a-light: #c08169;
-  --scene-side-a-dark: #884f43;
-  --scene-side-b-muted: #536c80;
-  --scene-side-b-light: #70808a;
-  --scene-side-b-dark: #46596a;
-  --scene-elephant: #858879;
-  --scene-elephant-light: #909184;
-  --scene-shell-highlight: #e5d9c3;
-  --scene-roof: #9a8064;
-  --scene-structure: #75634d;
 
   --focus: var(--color-action);
   --shadow-overlay: 0 18px 48px rgb(43 41 38 / 0.18);
@@ -291,6 +302,13 @@
     transform: translateX(-50%);
   }
   .lesson-scene-caveat { position: absolute; left: 10px; bottom: 8px; pointer-events: none; font-size: 0.8125rem; color: var(--color-notice-ink); background: color-mix(in srgb, var(--silk-light) 90%, transparent); padding: 2px 8px; border-radius: 4px; max-width: calc(100% - 20px); }
+  /* Bottom-left key of the sand table (scene/silk-map.ts): faction swatches, then the caveat. Flat paper, no pointer events. */
+  .lesson-scene-legend { position: absolute; left: 10px; bottom: 8px; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; max-width: calc(100% - 20px); pointer-events: none; }
+  .lesson-scene-legend .lesson-scene-caveat { position: static; max-width: none; }
+  .lesson-scene-legend-row { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 0.8125rem; font-weight: 600; color: var(--color-ink); background: color-mix(in srgb, var(--silk-light) 90%, transparent); padding: 2px 8px; border-radius: 4px; }
+  .lesson-scene-legend-row > span { display: inline-flex; align-items: center; gap: 6px; }
+  .lesson-scene-swatch { width: 0.75rem; height: 0.75rem; border-radius: 2px; border: 1px solid var(--color-ink); }
+  .lesson-scene-legend.is-narrow .lesson-scene-caveat { display: none; }
   /* A label with an `info` text is clickable and opens a small card (scene/silk-map.ts). */
   .lesson-scene-label-info { pointer-events: auto; cursor: pointer; }
   .lesson-scene-label-info:hover, .lesson-scene-label-info:focus-visible { outline: 2px solid var(--color-action); outline-offset: 1px; }
