@@ -3,7 +3,7 @@
 // the element ids the E2E suite and docs refer to (#btn-play-original, #timeline-slider-custom…).
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { isTimelineMode, type Lesson } from '../lib/lesson-schema';
-import { useQuality } from '../lib/prefs';
+import { useDeviceProfile } from '../lib/prefs';
 import { chapterAt, computeLessonDuration, sectionProgress, stageBoundaries } from '../lib/timeline';
 import type { PresetName, SilkMapScene } from '../scene/silk-map';
 import { TimelinePlayer, type SceneHandle, type TimelineLesson } from './TimelinePlayer';
@@ -26,7 +26,7 @@ type SceneLesson = Pick<Lesson, 'baseline'> &
 /** Mounts a SilkMapScene; destroys it on unmount so renderers never pile up. */
 export function SceneView({ lesson, id, onReady, onProgress }: { lesson: SceneLesson; id: string; onReady?: (scene: SilkMapScene | null) => void; onProgress?: (p: number) => void }) {
   const mount = useRef<HTMLDivElement>(null);
-  const quality = useQuality();
+  const profile = useDeviceProfile();
   const scene = useRef<SilkMapScene | null>(null);
   const [failed, setFailed] = useState(false);
   const [ready, setReady] = useState(false);
@@ -39,7 +39,7 @@ export function SceneView({ lesson, id, onReady, onProgress }: { lesson: SceneLe
       .then(({ SilkMapScene }) => {
         if (cancelled || !mount.current) return;
         try {
-          scene.current = new SilkMapScene(mount.current, { lesson, quality, onProgressUpdate: (p) => progress.current?.(p) });
+          scene.current = new SilkMapScene(mount.current, { lesson, profile, onProgressUpdate: (p) => progress.current?.(p) });
           setReady(true);
           onReady?.(scene.current);
         } catch {
@@ -57,7 +57,7 @@ export function SceneView({ lesson, id, onReady, onProgress }: { lesson: SceneLe
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  useEffect(() => scene.current?.setQuality(quality), [quality]);
+  useEffect(() => scene.current?.setProfile(profile), [profile]);
 
   return (
     <div id={id} ref={mount} className="player-canvas-mount" role="img" aria-label="Sa bàn minh họa diễn biến trận đánh">

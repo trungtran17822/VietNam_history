@@ -2,7 +2,7 @@ import { Link, Outlet, createRootRoute, useNavigate, useRouterState } from '@tan
 import { useEffect, useRef, useState } from 'react';
 import { currentUser, logout } from '../lib/auth';
 import { isAudioOn, toggleAudio } from '../lib/audio';
-import { setQuality, togglePresentation, useQuality } from '../lib/prefs';
+import { deviceSummary, setQuality, togglePresentation, useQuality } from '../lib/prefs';
 import { endTransition, useTransitionState } from '../lib/transition';
 import { Icon, PROTOTYPE_NOTICE } from '../components/ui';
 
@@ -115,6 +115,7 @@ function Header() {
                   <span className="flex items-center gap-2"><Icon name="gauge" /> Đồ hoạ</span>
                   <span className="t-sm muted">{quality === 'high' ? 'Cao' : 'Thấp (máy yếu)'}</span>
                 </button>
+                <p className="px-3 pb-1 t-xs muted" aria-live="polite">Thiết bị: {deviceSummary()}</p>
                 <button type="button" id="btn-toggle-presentation" className="menu-item" role="menuitem" onClick={() => (togglePresentation(), close())}>
                   <span className="flex items-center gap-2"><Icon name="screen" /> Chiếu lên lớp</span>
                   <span className="t-sm muted">Esc để thoát</span>

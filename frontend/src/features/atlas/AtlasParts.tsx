@@ -6,121 +6,29 @@ import { Icon } from '../../components/ui';
 import { currentUser } from '../../lib/auth';
 import { getAllLessons, isVisibleForStudent } from '../../lib/storage';
 import { ARCHIPELAGOS, ARCHIPELAGO_DETAILS, KIND_COLORS, KIND_LABEL, LANDMARKS, PROVINCES, REGIONS } from './places';
-import { fold, type BattleEvent, type Kind, type Source } from './search';
+import type { BattleEvent, Kind, Source } from './search';
 
-const photoCache = new Map<string, string[]>();
-const isRealPhotoUrl = (url: string) =>
-  /\.(jpe?g|png|webp)(\?|$)/i.test(url) && !/(flag|coat|logo|icon|locator|blank|emblem|map_of|province)/i.test(url);
+// CS-06A: the photo set is local (frontend/public/atlas/photos, built by scripts/atlas/photos.mjs) and listed in
+// content/atlas/photos.json with author and licence. Nothing is fetched from Wikimedia at runtime: a place without
+// local photos shows the illustration crop instead, so a weak or offline network never leaves a blank frame.
+import photoManifest from '../../content/atlas/photos.json';
 
-function useRealPhotos(id: string, queryName: string, qid: string | undefined, presetPhotos: string[], retryNonce: number) {
-  const presetKey = presetPhotos.join('|');
-  const [photos, setPhotos] = useState<string[]>(() => photoCache.get(id) ?? presetPhotos);
-  const [loading, setLoading] = useState(false);
+export type LocalPhoto = { src: string; author: string; license: string; source: string };
+const PHOTOS = photoManifest as Record<string, LocalPhoto[]>;
+const BASE = import.meta.env.BASE_URL;
 
-  useEffect(() => {
-    const initial = presetKey ? presetKey.split('|') : [];
-    const cached = photoCache.get(id);
-    if (cached && cached.length >= 4 && retryNonce === 0) {
-      setPhotos(cached);
-      setLoading(false);
-      return;
-    }
-    setPhotos(initial);
-    if (initial.length >= 4 && retryNonce === 0) {
-      setLoading(false);
-      return;
-    }
+/** The local photos of a place (landmark, archipelago or province), with their credit. */
+export function localPhotos(id: string): LocalPhoto[] {
+  return (PHOTOS[id] ?? []).map((p) => ({ ...p, src: `${BASE}${p.src}` }));
+}
 
-    let cancelled = false;
-    const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), 5000);
-
-    const load = async () => {
-      setLoading(true);
-      const found = [...initial];
-      const pushUnique = (u?: string) => {
-        if (!u) return;
-        const normalized = u.startsWith('//') ? `https:${u}` : u;
-        if (isRealPhotoUrl(normalized) && !found.includes(normalized)) found.push(normalized);
-      };
-
-      try {
-        const folded = fold(queryName);
-        const tasks: Promise<void>[] = [];
-
-        // 1. Wikidata Entity Claims P18
-        if (qid) {
-          tasks.push(
-            fetch(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${encodeURIComponent(qid)}&props=claims&format=json&origin=*`, { signal: ctrl.signal })
-              .then((r) => (r.ok ? r.json() : null))
-              .then((d) => {
-                const fileName = d?.entities?.[qid]?.claims?.P18?.[0]?.mainsnak?.datavalue?.value as string | undefined;
-                if (fileName) pushUnique(`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(fileName)}?width=1200`);
-              })
-              .catch(() => {})
-          );
-        }
-
-        // 2. Wikipedia VI REST summary & media-list
-        tasks.push(
-          fetch(`https://vi.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(queryName)}`, { signal: ctrl.signal })
-            .then((r) => (r.ok ? r.json() : null))
-            .then((d) => pushUnique(d?.originalimage?.source ?? d?.thumbnail?.source))
-            .catch(() => {})
-        );
-        tasks.push(
-          fetch(`https://vi.wikipedia.org/api/rest_v1/page/media-list/${encodeURIComponent(queryName)}`, { signal: ctrl.signal })
-            .then((r) => (r.ok ? r.json() : null))
-            .then((d) => {
-              for (const item of d?.items ?? []) {
-                if (item?.type !== 'image') continue;
-                const src = item?.srcset?.[0]?.src;
-                if (src) pushUnique(src);
-              }
-            })
-            .catch(() => {})
-        );
-
-        // 3. Wikimedia Commons Search (both Vietnamese & diacritic-stripped query)
-        for (const q of Array.from(new Set([folded, queryName]))) {
-          tasks.push(
-            fetch(
-              `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(q)}&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url|size&iiurlwidth=1200&format=json&origin=*`,
-              { signal: ctrl.signal }
-            )
-              .then((r) => (r.ok ? r.json() : null))
-              .then((cData) => {
-                const pages = Object.values(cData?.query?.pages ?? {}) as { imageinfo?: { thumburl?: string; url?: string; width?: number }[] }[];
-                for (const p of pages) {
-                  const info = p.imageinfo?.[0];
-                  if (info && (info.width ?? 0) >= 400) pushUnique(info.thumburl ?? info.url);
-                }
-              })
-              .catch(() => {})
-          );
-        }
-
-        await Promise.allSettled(tasks);
-      } finally {
-        clearTimeout(timer);
-        if (!cancelled) {
-          const finalList = found.slice(0, 6);
-          if (finalList.length > 0) photoCache.set(id, finalList);
-          setPhotos(finalList);
-          setLoading(false);
-        }
-      }
-    };
-
-    load();
-    return () => {
-      cancelled = true;
-      clearTimeout(timer);
-      ctrl.abort();
-    };
-  }, [id, queryName, qid, presetKey, retryNonce]);
-
-  return { photos, loading };
+/** Warms the browser cache for a place's photos (hover, focus, or the search list): no layout, no fetch on click. */
+export function preloadPhotos(id: string) {
+  for (const p of localPhotos(id)) {
+    const img = new Image();
+    img.decoding = 'async';
+    img.src = p.src;
+  }
 }
 
 export const NOTICE = 'Nội dung minh họa, chưa được chuyên gia duyệt.';
@@ -308,27 +216,23 @@ export function AtlasDetailModal({
 
   const [selectedIdx, setSelectedIdx] = useState(0);
   const [failedUrls, setFailedUrls] = useState<Record<string, boolean>>({});
-  const [retryNonce, setRetryNonce] = useState(0);
   const [zoomedUrl, setZoomedUrl] = useState<string | null>(null);
 
   useEffect(() => {
     setSelectedIdx(0);
     setFailedUrls({});
-    setRetryNonce(0);
     setZoomedUrl(null);
   }, [id]);
 
   const title = landmark?.name ?? arch?.name ?? unit?.name ?? '';
-  const presetPhotos = useMemo(() => {
-    const raw = [
-      ...(landmark?.realPhotos ?? []),
-      ...(archInfo?.realPhotos ?? []),
-      ...(landmark?.gallery?.map((g) => g.url) ?? [])
-    ];
-    return Array.from(new Set(raw)).filter(isRealPhotoUrl);
-  }, [landmark, archInfo]);
-
-  const { photos: fetchedPhotos, loading: photosLoading } = useRealPhotos(id, title, landmark?.qid, presetPhotos, retryNonce);
+  // Local photos only (CS-06A): the place's own set, else the landmarks of its province, else none.
+  const photos = useMemo(() => {
+    const own = localPhotos(id);
+    if (own.length || !unit) return own;
+    return LANDMARKS.filter((l) => l.provinceId === unit.id).flatMap((l) => localPhotos(l.id)).slice(0, 4);
+  }, [id, unit]);
+  // A photo that fails to load is dropped from the list (a broken file never leaves a blank frame).
+  const validPhotos = photos.filter((p) => !failedUrls[p.src]);
 
   if (!landmark && !unit && !arch) return null;
 
@@ -341,8 +245,9 @@ export function AtlasDetailModal({
   const battles: BattleEvent[] = landmark?.battles ?? archInfo?.battles ?? [];
   const sources: Source[] = landmark?.sources ?? archInfo?.sources ?? [];
   const summary = landmark?.summary ?? archInfo?.summary ?? '';
-  const validPhotos = fetchedPhotos.filter((u) => !failedUrls[u]);
-  const activeUrl = validPhotos[Math.min(selectedIdx, Math.max(0, validPhotos.length - 1))];
+
+  const activePhoto = validPhotos[Math.min(selectedIdx, Math.max(0, validPhotos.length - 1))];
+  const activeUrl = activePhoto?.src;
   const lessons = landmark
     ? lessonsFor([landmark.id], landmark.lessonIds)
     : arch
@@ -473,7 +378,6 @@ export function AtlasDetailModal({
           <section aria-label="Thư viện ảnh chụp thực tế">
             <div className="flex items-center justify-between gap-2">
               <h3 className="text-xs font-bold uppercase tracking-wider text-[#7A5C3E]">Ảnh chụp thực tế &amp; Tư liệu ({validPhotos.length})</h3>
-              {photosLoading && <span className="text-xs muted">Đang tải thêm ảnh…</span>}
             </div>
             <div className="mt-2.5 overflow-hidden rounded-lg border border-[#C59B47]/65 bg-[#EFE6D5] p-2">
               {activeUrl ? (
@@ -492,44 +396,34 @@ export function AtlasDetailModal({
                   >
                     Phóng to toàn màn hình
                   </button>
+                  {/* Credit is part of the licence: author and licence of the photo on show. */}
+                  <p className="mt-1.5 text-xs muted">
+                    Ảnh: {activePhoto.author} · {activePhoto.license} ·{' '}
+                    <a href={activePhoto.source} target="_blank" rel="noreferrer" className="underline underline-offset-2">nguồn</a>
+                  </p>
                 </div>
               ) : (
                 <div className="flex flex-col items-center justify-center gap-2 py-8 text-center">
-                  <p className="text-sm font-medium text-ink/85">
-                    {photosLoading ? 'Đang kết nối Wikimedia Commons để tải ảnh thực địa…' : 'Cần kết nối Internet để tải ảnh chụp thực địa.'}
-                  </p>
-                  {!photosLoading && (
-                    <button
-                      type="button"
-                      className="btn btn-secondary btn-sm"
-                      onClick={() => {
-                        setFailedUrls({});
-                        setRetryNonce((n) => n + 1);
-                      }}
-                    >
-                      Thử tải lại ảnh
-                    </button>
-                  )}
+                  <p className="text-sm font-medium text-ink/85">Địa danh này chưa có ảnh chụp thực tế trong bộ ảnh đã duyệt.</p>
                 </div>
               )}
             </div>
 
             {validPhotos.length > 1 && (
               <div className="mt-2.5 grid grid-cols-4 gap-2">
-                {validPhotos.map((u, idx) => (
+                {validPhotos.map((p, idx) => (
                   <button
-                    key={u}
+                    key={p.src}
                     type="button"
                     className={`overflow-hidden rounded-lg border-2 p-0.5 transition-all ${selectedIdx === idx ? 'border-[#9E2A22] bg-card shadow-sm' : 'border-[#C59B47]/45 bg-card/60 hover:border-[#C59B47]'}`}
                     onClick={() => setSelectedIdx(idx)}
                   >
                     <img
-                      src={u}
+                      src={p.src}
                       alt={`${title} góc chụp ${idx + 1}`}
-                      referrerPolicy="no-referrer"
                       className="aspect-video w-full rounded object-cover"
                       loading="lazy"
-                      onError={() => setFailedUrls((prev) => ({ ...prev, [u]: true }))}
+                      onError={() => setFailedUrls((prev) => ({ ...prev, [p.src]: true }))}
                     />
                   </button>
                 ))}

@@ -399,6 +399,9 @@
 
   /* Atlas illustration: miniature diorama medallions, smooth 850ms pan/zoom camera & Giấy Dó floating card. */
   .atlas-picture { transform-origin: center center; transition: transform 850ms cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
+  /* CS-06C: the drum follows a drag through this GPU transform (no React render per pointermove); it settles with a short ease. */
+  .atlas-disc { transform-origin: center center; transition: transform 800ms cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; backface-visibility: hidden; }
+  .atlas-disc:active { transition: none; }
   .atlas-crop { background-repeat: no-repeat; background-color: var(--color-silk); border: 1px solid var(--color-rule); border-radius: 8px; }
   .atlas-no-pic { padding: 8px 12px; border: 1px dashed var(--color-rule); border-radius: 10px; background: var(--color-silk); }
   .atlas-guess { display: inline-block; padding: 0 8px; border-radius: 999px; background: var(--color-scheduled-tint); color: var(--color-scheduled-ink); border: 1px solid var(--color-warn-rule); font-weight: 700; }
@@ -416,6 +419,14 @@
   .atlas-hot .tip[data-side="r"] { left: auto; right: -6px; transform: none; }
   .atlas-hot:hover .tip, .atlas-hot:focus-visible .tip, .atlas-hot[aria-current="true"] .tip { opacity: 1; visibility: visible; }
   .atlas-hot.dim { opacity: .3; }
+  /* CS-06C: a hotspot that sits under a group marker: still in the DOM (search, links, tests) but not drawn. */
+  .atlas-hot.grouped { opacity: 0; pointer-events: none; }
+  .atlas-hot.grouped.match .diorama-medallion { box-shadow: none; }
+  /* CS-06C: a group of places too close to show apart: one larger marker with the count. */
+  .atlas-cluster .diorama-medallion { display: grid; place-items: center; width: 44px; height: 44px; font: 800 0.85rem/1 var(--font-sans); color: #ffe08a; background-color: #2a1c14; border-width: 3px; }
+  .atlas-cluster-list { position: absolute; z-index: 6; margin: 26px 0 0 -60px; min-width: 9rem; max-width: 14rem; padding: 4px; border-radius: 10px; background: rgba(247, 242, 231, 0.98); border: 1px solid #c59b47; box-shadow: 0 10px 24px rgb(0 0 0 / .45); }
+  .atlas-cluster-list button { display: block; width: 100%; padding: 6px 8px; border-radius: 6px; text-align: left; font: 600 0.8rem/1.3 var(--font-sans); color: var(--color-ink); }
+  .atlas-cluster-list button:hover, .atlas-cluster-list button:focus-visible { background: #efe6d5; }
   .atlas-hot.dim .tip { display: none; }
   .atlas-hot.match .diorama-medallion { box-shadow: 0 0 0 2.5px #f7f2e7, 0 0 14px 4px rgba(197, 155, 71, 0.85); }
   .atlas-floating-card { position: absolute; right: 1rem; bottom: 1rem; z-index: 20; width: min(28rem, calc(100% - 2rem)); gap: 0.85rem; align-items: flex-start; padding: 0.9rem 1rem; border-radius: 12px; background: rgba(247, 242, 231, 0.96); border: 2px solid #c59b47; outline: 1px solid rgba(197, 155, 71, 0.45); outline-offset: -5px; box-shadow: 0 16px 38px rgba(14, 9, 6, 0.55); backdrop-filter: blur(6px); animation: atlas-card-in 280ms cubic-bezier(0.22, 1, 0.36, 1); }
