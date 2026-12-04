@@ -8,6 +8,7 @@ import {
 } from 'three';
 import type { DirectionalLight, Texture } from 'three';
 import type { Lesson, Point } from '../lib/lesson-schema';
+import { degrade, profileFor, type DeviceProfile } from '../lib/device';
 import { computeLessonDuration } from '../lib/timeline';
 import { paintMap, paintTerrainBump, palette, riverWidth, routeReveal, sampleLine } from './artwork';
 import { normalizeCounts } from './counts';
@@ -21,7 +22,7 @@ export type Quality = 'high' | 'low';
 export type PresetName = 'overview' | 'first_person' | 'follow_troops' | 'close_up' | 'top_down';
 export const CAVEAT_TEXT = 'Trang phục và màu sắc chỉ là minh họa, chờ chuyên gia thẩm định';
 type SceneLesson = Required<Pick<Lesson, 'simulation' | 'factions'>> & Partial<Pick<Lesson, 'sections' | 'id' | 'year' | 'era'>>;
-type Options = { quality?: Quality; lesson: SceneLesson; onProgressUpdate?: (progress: number) => void };
+type Options = { profile?: DeviceProfile; lesson: SceneLesson; onProgressUpdate?: (progress: number) => void };
 type Side = 'a' | 'b';
 type Batch = { group: string; meshes: InstancedMesh[]; model: ModelKind; units?: UnitSlot[]; slots?: PropSlot[]; s0: number }; // s0: first contact-shadow index (-1: none)
 type Node = ReturnType<typeof sampleLine>[number];
@@ -64,7 +65,7 @@ export class SilkMapScene {
 
   private container: HTMLElement;
   private options: Options;
-  private quality: Quality;
+  private profile: DeviceProfile;
   private sim: SceneLesson['simulation'];
   private theme = palette();
   private counts: Record<string, number>;
@@ -99,6 +100,8 @@ export class SilkMapScene {
   private farLabels = false;
   private unitXZ: number[] = [];
   private software = false;
+  private slowFrames = 0; // CS-03: consecutive slow frames; a long slow stretch lowers the profile
+  private fps = 0;
   private dummy = new Object3D();
   private overlay: Overlay;
   // camera: the preset gives a target and an offset; the user adds pan, zoom (a multiplier of the offset) and look-around
@@ -129,7 +132,8 @@ export class SilkMapScene {
   private resizeObserver: ResizeObserver;
 
   constructor(container: HTMLElement, options: Options) {
-    [this.container, this.options, this.quality] = [container, options, options.quality ?? 'high'];
+    [this.container, this.options] = [container, options];
+    this.profile = options.profile ?? profileFor('ok', '', 1);
     this.sim = options.lesson.simulation;
     this.durationSeconds = computeLessonDuration(options.lesson.sections);
     this.colors = { a: options.lesson.factions.a.color, b: options.lesson.factions.b.color };
@@ -147,11 +151,14 @@ export class SilkMapScene {
 
     const width = container.clientWidth || 640, height = container.clientHeight || 360;
     this.aspect = width / height;
-    this.renderer = new WebGLRenderer({ antialias: this.quality === 'high', powerPreference: 'high-performance' });
+    this.renderer = new WebGLRenderer({ antialias: this.profile.quality === 'high', powerPreference: 'high-performance' });
     try { // CI and VMs render in software: no shadows there
       const gl = this.renderer.getContext(), info = gl.getExtension('WEBGL_debug_renderer_info');
       this.software = /swiftshader|llvmpipe|software/i.test(info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL) || '') : '');
     } catch { /* keep false */ }
+    // The scene's own context is the authority: a software rasteriser is low whatever the page-level probe said.
+    if (this.software && this.profile.tier !== 'software') this.profile = profileFor('software', this.profile.renderer, window.devicePixelRatio);
+    this.renderer.domElement.dataset.quality = `${this.profile.quality}:${this.profile.density}`;
     this.renderer.outputColorSpace = SRGBColorSpace;
     this.renderer.toneMapping = ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1.15;
@@ -182,6 +189,7 @@ export class SilkMapScene {
     this.world.add(this.shadows.mesh);
     this.buildProps();
     this.buildUnits();
+    this.applyDensity();
     this.applyPropConfig(this.sim.propsConfig ?? {});
     this.overlay = new Overlay(container, this.labelSpecs(), { a: options.lesson.factions.a.name, b: options.lesson.factions.b.name }, this.colors, CAVEAT_TEXT);
     for (const [name, fn, opts] of this.inputEvents()) this.renderer.domElement.addEventListener(name, fn, opts);
@@ -676,19 +684,38 @@ export class SilkMapScene {
   }
 
   setQuality(quality: Quality) {
-    this.quality = quality;
+    this.setProfile({ ...this.profile, quality, density: quality === 'low' ? Math.min(this.profile.density, 0.75) : this.profile.density, shadows: quality === 'high' && !this.software });
+  }
+
+  /** CS-03: the device profile (quality, model density, pixel ratio, shadows) from lib/device.ts. */
+  setProfile(profile: DeviceProfile) {
+    this.profile = profile;
     this.applyQuality();
+    this.applyDensity();
+  }
+
+  /**
+   * Draws only a share of the props and units (density < 1 on weak devices): the first N of each batch stay, the
+   * rest get a zero matrix. Whole formations stay together, so the table still reads as an army.
+   */
+  private applyDensity() {
+    const limit = (n: number) => (this.profile.density >= 1 ? n : Math.max(1, Math.round(n * this.profile.density)));
+    for (const b of this.propBatches) b.slots!.forEach((_, i) => { if (i >= limit(b.slots!.length)) this.put(b, i, 0, -50, 0, 0, 0); });
+    for (const b of this.unitBatches) b.units!.forEach((_, i) => { if (i >= limit(b.units!.length)) this.put(b, i, 0, -50, 0, 0, 0); });
+    for (const b of [...this.propBatches, ...this.unitBatches]) for (const m of b.meshes) m.instanceMatrix.needsUpdate = true;
+    this.placeProps();
+    this.placeUnits(this.currentTime);
   }
 
   private applyQuality() {
-    const low = this.quality === 'low' || this.software;
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, low ? 1 : 1.5));
+    const low = this.profile.quality === 'low' || this.software;
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, this.profile.pixelRatio, low ? 1 : 1.5));
     if (this.renderer.shadowMap.enabled === low) {
       this.renderer.shadowMap.enabled = !low;
       for (const m of this.d.materials) m.needsUpdate = true; // shadows change the shader programs
     }
-    this.key.castShadow = !low;
-    this.air.setVisible(this.quality !== 'low');
+    this.key.castShadow = !low && this.profile.shadows;
+    this.air.setVisible(this.profile.quality !== 'low');
     this.renderer.setSize(this.container.clientWidth || 640, this.container.clientHeight || 360);
     this.needsRender = this.labelsDirty = true;
   }
@@ -726,8 +753,9 @@ export class SilkMapScene {
   private tick = () => {
     if (this.destroyed) return;
     this.frame = requestAnimationFrame(this.tick);
-    const now = performance.now(), dt = Math.min(0.05, (now - this.last) / 1000);
+    const now = performance.now(), raw = (now - this.last) / 1000, dt = Math.min(0.05, raw);
     this.last = now;
+    this.guardFrameRate(raw);
     // Only a blocking modal stops the picture, and then time stops with it. Popovers do not.
     if (document.hidden || document.querySelector('.modal.active')) return;
     if (this.isPlaying) {
@@ -748,6 +776,28 @@ export class SilkMapScene {
       this.labelsDirty = false;
     }
   };
+
+  /**
+   * CS-03: a device that cannot hold ~30 FPS for two seconds gets the next profile down (density, then quality,
+   * then density again), at most once every 6 s and never below the floor. Software rasterisers are already low.
+   */
+  private guardFrameRate(raw: number) {
+    if (raw <= 0 || raw > 0.5 || this.destroyed) return; // a tab switch or a long stall is not a slow GPU
+    this.fps = this.fps ? this.fps * 0.9 + (1 / raw) * 0.1 : 1 / raw;
+    this.slowFrames = this.fps < 30 ? this.slowFrames + 1 : 0;
+    if (this.slowFrames < 40 || performance.now() - this.lastDegrade < 6000) return;
+    const next = degrade(this.profile);
+    if (!next) return;
+    this.lastDegrade = performance.now();
+    this.slowFrames = 0;
+    // Lower the render budget only: the user's quality choice (header menu) is not changed behind their back.
+    this.profile = { ...next, quality: this.profile.quality };
+    this.applyQuality();
+    this.applyDensity();
+    this.renderer.domElement.dataset.quality = `${this.profile.quality}:${this.profile.density}`;
+  }
+
+  private lastDegrade = 0;
 
   private onResize() {
     const { clientWidth: w, clientHeight: h } = this.container;

@@ -131,3 +131,23 @@ test('lessons and places link both ways: every atlasPlaceIds value is a landmark
   }
   // The other direction (landmark.lessonIds → a bundled lesson) is checked in the §4.2 fields test above.
 });
+
+// CS-06A: the atlas photos are local WebP files listed with their credit; nothing is fetched at runtime.
+test('atlas photos are local WebP files under 80 KB, each with author and licence', () => {
+  const manifest = JSON.parse(readFileSync(new URL('photos.json', dir), 'utf8'));
+  const ids = new Set([...landmarks.map((l) => l.id), 'hoang-sa', 'truong-sa']);
+  let count = 0;
+  for (const [id, photos] of Object.entries(manifest)) {
+    assert.ok(ids.has(id), `${id} is a landmark or archipelago`);
+    assert.ok(Array.isArray(photos) && photos.length >= 1 && photos.length <= 4, `${id} has 1-4 photos`);
+    for (const p of photos) {
+      assert.match(p.src, new RegExp(`^atlas/photos/${id}/\\d+\\.webp$`), `${id} src`);
+      const file = new URL(p.src.replace(/^atlas\//, ''), pub);
+      const size = statSync(file).size;
+      assert.ok(size > 0 && size <= 80 * 1024, `${p.src} is ${size} bytes`);
+      assert.ok(p.author && p.license && /^https:\/\//.test(p.source), `${p.src} has author, licence and source`);
+      count++;
+    }
+  }
+  assert.ok(count >= 60, `at least 60 local photos (have ${count})`);
+});

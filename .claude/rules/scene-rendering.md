@@ -12,3 +12,4 @@ paths:
 - Never draw Vietnamese text in canvas or geometry. Use the HTML label overlays (`.lesson-scene-label`).
 - Models are procedural geometry in `kit.ts`; `scene/sprites/` is no longer read.
 - Mount scenes through `SceneView`/`Player` (`components/Player.tsx`); they call `destroy()` on unmount. Anything else that creates a `SilkMapScene` must destroy it too.
+- Weak devices: `lib/device.ts` gives the profile (`setProfile`: quality, density, pixel ratio, shadows) and `silk-map.ts` lowers the render budget itself when it cannot hold 30 FPS. Never raise the user's quality choice behind their back; `applyDensity` keeps whole formations (the first N of each batch).
