@@ -1711,10 +1711,20 @@
     // =========================================================================
     try {
       const container = document.getElementById('canvas-container');
-      const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      // CS-03: a software rasteriser (SwiftShader, llvmpipe) or a weak GPU gets 1x pixels, no shadows and a
+      // lower frame rate; the same profile the main sand table uses (frontend/src/lib/device.ts).
+      const glInfo = (() => {
+        try {
+          const probe = document.createElement('canvas').getContext('webgl2') || document.createElement('canvas').getContext('webgl');
+          const ext = probe && probe.getExtension('WEBGL_debug_renderer_info');
+          return ext ? String(probe.getParameter(ext.UNMASKED_RENDERER_WEBGL) || '') : '';
+        } catch (e) { return ''; }
+      })();
+      const lowPower = /swiftshader|llvmpipe|softpipe|software|basic render|offscreen|mali-[4-9]|mali-t|adreno [2-6]|intel\(r\) hd graphics [2-5]/i.test(glInfo);
+      const renderer = new THREE.WebGLRenderer({ antialias: !lowPower, powerPreference: 'high-performance' });
+      renderer.setPixelRatio(lowPower ? 1 : Math.min(window.devicePixelRatio, 2));
       renderer.setSize(window.innerWidth, window.innerHeight);
-      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.enabled = !lowPower;
       renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.05;
@@ -2483,8 +2493,12 @@
       const cSky = new THREE.Color(), cFog = new THREE.Color(), cSun = new THREE.Color();
       const cHemiS = new THREE.Color(), cHemiG = new THREE.Color(), tempProj = new THREE.Vector3();
 
-      function animate() {
+      // Low-power devices render at ~30 FPS instead of 60: the scenery moves the same, the GPU works half as hard.
+      let lastFrame = 0;
+      function animate(now) {
         requestAnimationFrame(animate);
+        if (lowPower && now - lastFrame < 32) return;
+        lastFrame = now;
         const dt = Math.min(clock.getDelta(), 0.05);
         // With reduced motion the scenery holds still (a fixed instant that has every unit on the table).
         const elapsed = reduceMotion ? 9.7 : clock.getElapsedTime();

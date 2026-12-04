@@ -5,7 +5,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { Icon, Modal } from '../../components/ui';
 import illustration from '../../content/atlas/illustration-v2.json';
-import { AtlasDetailModal, Attribution, KindMark, NOTICE, ProvinceList, unitTitle } from './AtlasParts';
+import { AtlasDetailModal, Attribution, KindMark, NOTICE, preloadPhotos, ProvinceList, unitTitle } from './AtlasParts';
 import { coverStyle, spotCentre, zoomTransform, type IllustrationManifest } from './illustration';
 import { ARCHIPELAGOS, KIND_LABEL, LANDMARKS, PROVINCES, placeOf, provinceName } from './places';
 import { decodeAtlasState, encodeAtlasState, filterLandmarks, KINDS, searchProvinces, type AtlasSearch, type AtlasState, type Kind } from './search';
@@ -14,6 +14,7 @@ const MANIFEST = illustration as unknown as IllustrationManifest;
 const IMAGE = `${import.meta.env.BASE_URL}atlas/illustration-v2.webp`;
 const CAPTION = 'Ảnh minh hoạ do AI tạo, chưa kiểm duyệt: hình dạng lãnh thổ và vị trí công trình không theo tỉ lệ địa lý.';
 const STRONG = 100;
+const CLUSTER_GAP = 34; // px between two 42 px markers below which they are drawn as one group
 
 type Option = { id: string; name: string; detail: string; kind?: Kind; score: number };
 
@@ -84,8 +85,23 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   const [infoOpen, setInfoOpen] = useState(false);
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [pan, setPan] = useState({ x: 0, y: 0, scale: 1 });
+  // CS-06C: hotspots closer than CLUSTER_GAP px on screen are drawn as one group marker (a count), so a small
+  // screen does not turn into a pile of overlapping pins. The group opens its first place; the list has them all.
+  // CS-06C: hotspots closer than CLUSTER_GAP px on screen are drawn as one group marker (a count), so a small
+  // screen does not turn into a pile of overlapping pins. The group opens its list; every place keeps its own
+  // hotspot element (hidden under the group marker), so search, links and tests still reach it.
+  const [clusters, setClusters] = useState<{ id: string; left: string; top: string; ids: string[] }[]>([]);
+
+  const [groupOpen, setGroupOpen] = useState<string | null>(null); // the group marker whose list is open
   const stageRef = useRef<HTMLDivElement>(null);
+  const discRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{ startX: number; startY: number; origX: number; origY: number; moved: boolean } | null>(null);
+  // CS-06C: while a finger or the mouse drags, the disc follows through a GPU transform written straight to the
+  // element (no React render per pointermove); the state is committed once, on release.
+  const liveRef = useRef<{ x: number; y: number; scale: number } | null>(null);
+  const paint = (t: { x: number; y: number; scale: number }) => {
+    if (discRef.current) discRef.current.style.transform = `perspective(1450px) rotateX(${t.scale > 1.25 ? 0 : 18}deg) translate3d(${t.x}px, ${t.y}px, 0) scale(${t.scale})`;
+  };
   const place = state.place;
 
   const update = useCallback(
@@ -129,6 +145,8 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   }, [query, kinds]);
 
   useEffect(() => setActive(0), [options]);
+  // The place a shared link opens is shown at once: warm its photos while the map settles.
+  useEffect(() => { if (place) preloadPhotos(place); }, [place]);
 
   const filtering = Boolean(query.trim()) || state.kinds.length > 0;
   const lit = useMemo(() => new Set(options.filter((o) => !query.trim() || o.score >= STRONG).map((o) => o.id)), [options, query]);
@@ -136,6 +154,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   const choose = (id: string) => update({ place: id });
   const resetZoom = useCallback(() => {
     setPan({ x: 0, y: 0, scale: 1 });
+    setGroupOpen(null);
     if (place) update({ place: undefined });
   }, [place, update]);
 
@@ -196,6 +215,32 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
 
   const toggleKind = (kind: Kind) => update({ kinds: state.kinds.includes(kind) ? state.kinds.filter((k) => k !== kind) : [...state.kinds, kind] }, true);
 
+  // CS-06C: hotspots that would overlap on screen are grouped into one marker (the smallest boxes win, as in
+  // spotAt). Measured in screen space, so the open drawer (which covers the map's left part) counts too.
+  useEffect(() => {
+    const el = stageRef.current;
+    if (!el) return;
+    const group = () => {
+      const box = el.querySelector('.atlas-picture') as HTMLElement | null;
+      if (!box) return;
+      const stage = el.getBoundingClientRect(), picture = box.getBoundingClientRect();
+      const bw = picture.width, bh = picture.height;
+      const gap = CLUSTER_GAP; // two 42 px markers closer than this read as one
+      const placed: { id: string; x: number; y: number; ids: string[] }[] = [];
+      for (const s of [...MANIFEST.spots].sort((a, b) => (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]) - (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]))) {
+        const c = spotCentre(MANIFEST, s);
+        const x = picture.left - stage.left + (parseFloat(c.left) / 100) * bw, y = picture.top - stage.top + (parseFloat(c.top) / 100) * bh;
+        const near = placed.find((p) => Math.hypot(p.x - x, p.y - y) < gap);
+        if (near) near.ids.push(s.id);
+        else placed.push({ id: s.id, x, y, ids: [s.id] });
+      }
+      setClusters(placed.filter((p) => p.ids.length > 1).map((p) => ({ id: p.id, ids: p.ids, left: `${(p.x / bw) * 100}%`, top: `${(p.y / bh) * 100}%` })));
+    };
+    group();
+    const observer = new ResizeObserver(group);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [drawerOpen]);
   const mapZoom = place ? zoomTransform(MANIFEST, place, 2.8) : null;
   const tiltDeg = place || pan.scale > 1.25 ? 0 : 18;
   const discTransform = `perspective(1450px) rotateX(${tiltDeg}deg) translate(${pan.x}px, ${pan.y}px) scale(${pan.scale})`;
@@ -212,6 +257,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
         onPointerDown={(e) => {
           if ((e.target as HTMLElement).closest('button, input, aside, [role="dialog"]')) return;
           dragRef.current = { startX: e.clientX, startY: e.clientY, origX: pan.x, origY: pan.y, moved: false };
+          liveRef.current = { ...pan };
           (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
         }}
         onPointerMove={(e) => {
@@ -222,25 +268,31 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
           const rect = stageRef.current.getBoundingClientRect();
           const maxPanX = (rect.width * (pan.scale - 1)) / 2 + 80;
           const maxPanY = (rect.height * (pan.scale - 1)) / 2 + 80;
-          setPan((p) => ({
-            ...p,
+          const next = {
+            scale: pan.scale,
             x: Math.max(-maxPanX, Math.min(maxPanX, dragRef.current!.origX + dx)),
             y: Math.max(-maxPanY, Math.min(maxPanY, dragRef.current!.origY + dy)),
-          }));
+          };
+          liveRef.current = next;
+          paint(next);
         }}
         onPointerUp={() => {
+          if (liveRef.current) setPan(liveRef.current);
+          liveRef.current = null;
           dragRef.current = null;
         }}
         onPointerCancel={() => {
+          if (liveRef.current) setPan(liveRef.current);
+          liveRef.current = null;
           dragRef.current = null;
         }}
       >
         {/* Oversized Full-Viewport Bronze Drum Pedestal (115vh x 115vh) + 88% Bright Inner Sea & Crisp Map */}
         <div
-          className="relative flex aspect-square h-[115vh] w-[115vh] max-h-[96vw] max-w-[96vw] items-center justify-center rounded-full"
+          ref={discRef}
+          className="atlas-disc relative flex aspect-square h-[115vh] w-[115vh] max-h-[96vw] max-w-[96vw] items-center justify-center rounded-full"
           style={{
             transform: discTransform,
-            transition: dragRef.current ? 'none' : 'transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
             boxShadow: '0 36px 70px rgba(0,0,0,0.85)',
           }}
         >
@@ -289,9 +341,11 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
                       data-id={s.id}
                       data-conf={s.confidence}
                       aria-current={isSelected ? 'true' : undefined}
-                      className={`atlas-hot${dimmed ? ' dim' : filtering && !isSelected && lit.has(s.id) ? ' match' : ''}`}
+                      className={`atlas-hot${clusters.some((c) => c.ids.includes(s.id)) ? ' grouped' : ''}${dimmed ? ' dim' : filtering && !isSelected && lit.has(s.id) ? ' match' : ''}`}
                       style={{ left: c.left, top: c.top }}
                       onClick={() => choose(s.id)}
+                      onPointerEnter={() => preloadPhotos(s.id)}
+                      onFocus={() => preloadPhotos(s.id)}
                     >
                       <span
                         className="diorama-medallion"
@@ -306,6 +360,32 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
                   );
                 })}
               </div>
+              {/* Grouped markers: one button for the places that would overlap at this size. */}
+              {clusters.map((c) => (
+                <button
+                  key={c.id}
+                  type="button"
+                  className="atlas-hot atlas-cluster"
+                  style={{ left: c.left, top: c.top }}
+                  aria-label={`${c.ids.length} địa danh gần nhau: ${c.ids.map((id) => placeOf(id)?.name ?? id).join(', ')}`}
+                  aria-expanded={groupOpen === c.id}
+                  onClick={() => setGroupOpen(groupOpen === c.id ? null : c.id)}
+                >
+                  <span className="diorama-medallion" aria-hidden="true">{c.ids.length}</span>
+                  <span className="tip">{c.ids.map((id) => placeOf(id)?.name ?? id).join(' · ')}</span>
+                </button>
+              ))}
+              {groupOpen && clusters.filter((c) => c.id === groupOpen).map((c) => (
+                <ul key={`${c.id}-list`} className="atlas-cluster-list" role="listbox" aria-label="Các địa danh trong nhóm" style={{ left: c.left, top: c.top }}>
+                  {c.ids.map((id) => (
+                    <li key={id}>
+                      <button type="button" role="option" aria-selected={false} onClick={() => { setGroupOpen(null); choose(id); }}>
+                        {placeOf(id)?.name ?? id}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              ))}
             </div>
           </div>
 
@@ -387,7 +467,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
                   role="option"
                   aria-selected={i === active}
                   className="flex cursor-pointer items-start gap-2.5 rounded-lg px-2.5 py-2 aria-selected:bg-[#EFE6D5] hover:bg-[#EFE6D5]"
-                  onMouseEnter={() => setActive(i)}
+                  onMouseEnter={() => { setActive(i); preloadPhotos(o.id); }}
                   onClick={() => choose(o.id)}
                 >
                   <span className="mt-1">{o.kind ? <KindMark kind={o.kind} /> : <Icon name="map" className="h-3.5 w-3.5 text-lacquer" />}</span>

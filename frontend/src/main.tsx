@@ -63,3 +63,13 @@ async function start() {
   );
 }
 start();
+
+// CS-04: cache the app shell so a second visit (or a whole class opening the same lesson) loads from the device.
+// Only in a production build: the dev server must never serve a stale page.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {
+      /* no service worker (private mode, old browser): the app works without it */
+    });
+  });
+}

@@ -575,8 +575,17 @@
       tocList.appendChild(item);
     });
 
+    // CS-03: a software rasteriser or a weak GPU draws the 2D story at 1x pixels (the same profile as the sand table).
+    const lowPower = (() => {
+      try {
+        const probe = document.createElement('canvas').getContext('webgl2') || document.createElement('canvas').getContext('webgl');
+        const ext = probe && probe.getExtension('WEBGL_debug_renderer_info');
+        const info = ext ? String(probe.getParameter(ext.UNMASKED_RENDERER_WEBGL) || '') : '';
+        return /swiftshader|llvmpipe|softpipe|software|basic render|offscreen|mali-[4-9]|mali-t|adreno [2-6]|intel\(r\) hd graphics [2-5]/i.test(info);
+      } catch (e) { return false; }
+    })();
     function resizeCanvas() {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const dpr = lowPower ? 1 : Math.min(window.devicePixelRatio || 1, 2);
       canvas.width = Math.floor(window.innerWidth * dpr);
       canvas.height = Math.floor(window.innerHeight * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -954,8 +963,12 @@
     // 4. MAIN ANIMATION LOOP
     // =========================================================================
     let lastTime = performance.now();
+    let lastFrame = 0;
     function renderLoop(now) {
       requestAnimationFrame(renderLoop);
+      // Low-power devices draw at ~30 FPS; the story keeps its timing (it uses the clock, not the frame count).
+      if (lowPower && now - lastFrame < 32) return;
+      lastFrame = now;
       const dt = Math.min((now - lastTime) / 1000, 0.05);
       lastTime = now;
       const t = now / 1000;

@@ -32,9 +32,22 @@ test('atlas: the illustration, hotspots, labels and no 3D', async ({ page }) => 
   expect(requests.filter((u) => /three|terrain\.png|scene/.test(u))).toEqual([]);
 
   // 17 hotspots (real buttons with the place's name); Hoàng Sa and Trường Sa are on the picture and in the list.
-  await expect(page.locator('.atlas-hot')).toHaveCount(17);
+  // CS-06C: hotspots that would overlap at this size are drawn as one group marker; their own buttons stay in the
+  // DOM (hidden), so the count is always 17 and every place stays reachable through search and links.
+  await expect(page.locator('.atlas-hot[data-id]')).toHaveCount(17);
   await expect(hot(page, 'hoang-sa')).toHaveAccessibleName('Quần đảo Hoàng Sa');
   await expect(hot(page, 'truong-sa')).toHaveAccessibleName('Quần đảo Trường Sa');
+  // A group marker opens the list of the places it stands for (on a phone the search drawer covers the map:
+  // collapse it first, as a student would).
+  const group = page.locator('.atlas-cluster').first();
+  if (await group.count()) {
+    await page.getByRole('button', { name: 'Thu gọn bảng tra cứu' }).click();
+    await group.click();
+    await expect(page.locator('.atlas-cluster-list [role="option"]').first()).toBeVisible();
+    await group.click();
+    await page.getByRole('button', { name: 'Mở rộng bảng tra cứu địa danh' }).click(); // the list below needs the drawer
+  }
+  // The list scrolls (on a phone the drawer is short): the archipelagos are in it, not necessarily on screen.
   await expect(results(page).filter({ hasText: 'Quần đảo Hoàng Sa' })).toHaveCount(1);
   await expect(results(page).filter({ hasText: 'Quần đảo Trường Sa' })).toHaveCount(1);
 
@@ -49,7 +62,8 @@ test('atlas: a hotspot opens its detail modal, and Toàn đồ opens the full-ma
 
   // Collapse the floating search drawer so hotspots are uncovered on both desktop and 360px phone.
   await page.getByRole('button', { name: 'Thu gọn bảng tra cứu' }).click();
-  await hot(page, 'ho-hoan-kiem').click();
+  // CS-06C: on a small screen Hồ Hoàn Kiếm may sit under a group marker; its own hotspot is still in the DOM.
+  await hot(page, 'ho-hoan-kiem').evaluate((el) => el.click()); // a grouped hotspot is not drawn: click it in the DOM
   await expect(page).toHaveURL(/place=ho-hoan-kiem/);
   await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Hồ Hoàn Kiếm');
   await expect(hot(page, 'ho-hoan-kiem')).toHaveAttribute('aria-current', 'true');
@@ -177,4 +191,22 @@ test('atlas: the picture stays in view and no page scrolls sideways', async ({ p
   expect(box.width).toBeGreaterThan(150);
   expect(box.x + box.width).toBeLessThanOrEqual(vw + 1);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+// CS-06A: photos are local (public/atlas/photos), so the modal shows them with no network at all.
+test('atlas: a place photo is local, credited, and shows with the network blocked', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await login(page, 'teacher');
+  // Everything outside the app's own origin is refused: Wikimedia must not be needed.
+  await page.route('**/*', (route) => (route.request().url().startsWith('http://localhost:') ? route.continue() : route.abort()));
+  await page.goto('/#/atlas?place=co-loa');
+  const dialog = modal(page);
+  await expect(dialog.locator('#atlas-modal-title')).toHaveText('Thành Cổ Loa');
+  const photo = dialog.locator('section[aria-label="Thư viện ảnh chụp thực tế"] img').first();
+  await expect(photo).toBeVisible();
+  await expect(photo).toHaveAttribute('src', /atlas\/photos\/co-loa\/\d+\.webp$/);
+  // The credit (author and licence) is part of the licence.
+  await expect(dialog.getByText(/Ảnh: .+ · .+ ·/)).toBeVisible();
+  expect(errors).toEqual([]);
 });
