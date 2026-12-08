@@ -50,6 +50,36 @@ declare module '@tanstack/react-router' {
 // Only the class session talks to a server; lesson data is local.
 const queryClient = new QueryClient({ defaultOptions: { queries: { refetchOnWindowFocus: true, staleTime: 0 } } });
 
+// CS-00 hotfix: a lazy route chunk can fail to load when the browser holds an old page (a stale service worker
+// cache, or a tab left open across a deploy) and the new deploy has replaced the chunk: "Failed to fetch
+// dynamically imported module". The service worker no longer caches HTML, but a tab opened before the fix, or a
+// flaky network, can still hit it. Reload once (guarded by a session flag, so a real outage never loops) to pick
+// up the current page and its chunks.
+function recoverFromStaleChunk() {
+  const KEY = 'cham_su_chunk_reload';
+  const stale = (reason: unknown) => {
+    const text = reason instanceof Error ? `${reason.name} ${reason.message}` : String(reason);
+    return /Failed to fetch dynamically imported module|Importing a module script failed|error loading dynamically imported module/i.test(text);
+  };
+  const reloadOnce = () => {
+    try {
+      if (sessionStorage.getItem(KEY)) return; // already reloaded once this session: a real failure, not a stale chunk
+      sessionStorage.setItem(KEY, '1');
+    } catch {
+      return; // no sessionStorage: do not risk a reload loop
+    }
+    location.reload();
+  };
+  window.addEventListener('vite:preloadError', (event) => {
+    event.preventDefault();
+    reloadOnce();
+  });
+  window.addEventListener('unhandledrejection', (event) => {
+    if (stale(event.reason)) reloadOnce();
+  });
+}
+recoverFromStaleChunk();
+
 async function start() {
   // v1 links were '#lesson/<id>'.
   if (/^#lesson\//.test(location.hash)) location.replace(`#/${location.hash.slice(1)}`);

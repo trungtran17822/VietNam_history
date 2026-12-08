@@ -1,8 +1,15 @@
 // CS-04: the service worker. It caches the app shell (the built JS/CSS/fonts/atlas art) so a second visit, or a
 // whole class opening the same lesson, is served from the device instead of the network; the lesson JSON is
-// already bundled. Network-first for navigations (a new deploy is picked up at once), cache-first for hashed
-// assets (their name changes when they change), and never for the class API (live data).
-const CACHE = 'cham-su-v1';
+// already bundled. Never for the class API (live data).
+//
+// CS-00 hotfix: the first version cached the HTML of navigations and served /assets/* cache-first. After a new
+// deploy the browser kept the old classroom.html (and its old chunks), so a lazy route asked for a chunk the new
+// deploy had deleted: "Failed to fetch dynamically imported module". Now:
+//   - navigations are network-first and NEVER cached (a new deploy is picked up at once; offline falls back to
+//     the last HTML copy, which is only ever the one the network gave us in this session);
+//   - /assets/* is cache-first but a cache miss goes to the network, and a 404 is never cached;
+//   - a new worker deletes every old cache and claims the clients, so a stale cache cannot outlive a deploy.
+const CACHE = 'cham-su-v2';
 const SHELL = ['./', './classroom.html', './index.html', './logo-icon.png', './atlas/illustration-v2.webp'];
 
 self.addEventListener('install', (event) => {
@@ -27,21 +34,16 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin || isApi(url)) return; // the class API always goes to the network
 
   if (request.mode === 'navigate') {
-    // Network first: a new deploy shows up immediately; offline, the last copy of the page is used.
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, copy));
-          return response;
-        })
-        .catch(() => caches.match(request).then((hit) => hit || caches.match('./classroom.html')))
-    );
+    // Network first, and the HTML is never written to the cache: a new deploy must be seen at once, or the
+    // page would keep asking for chunks the deploy has already replaced. Offline, the browser's own HTTP cache
+    // (or the last copy this session fetched) serves the page.
+    event.respondWith(fetch(request).catch(() => caches.match(request)));
     return;
   }
 
   if (!isHashed(url)) return; // other files: let the browser handle them
-  // Cache first: hashed names never change, so a hit is always the right file.
+  // Cache first: hashed names never change, so a hit is always the right file. A miss goes to the network; a
+  // 404 is never cached (a chunk the deploy removed must fail cleanly, not be remembered as missing).
   event.respondWith(
     caches.match(request).then((hit) =>
       hit ||
