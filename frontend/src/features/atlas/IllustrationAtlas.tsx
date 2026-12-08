@@ -497,24 +497,28 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
         </button>
       </div>
 
-      {/* Bottom-Right Compact (i) Attribution & Disclaimer Button */}
-      <div className="absolute bottom-4 right-4 z-30">
-        <button
-          type="button"
-          className="grid h-9 w-9 place-items-center rounded-full border border-[#C59B47] bg-[#F7F2E7]/92 text-ink shadow-lg backdrop-blur-sm hover:bg-[#F7F2E7]"
-          aria-label="Thông tin bản đồ và bản quyền"
-          aria-expanded={infoOpen}
-          onClick={() => setInfoOpen((v) => !v)}
-        >
-          <Icon name="info" className="h-4 w-4" />
-        </button>
-        {infoOpen && (
-          <div className="absolute bottom-11 right-0 w-72 max-w-[calc(100vw-2rem)] rounded-xl border border-[#C59B47] bg-[#F7F2E7]/98 p-3 text-xs text-ink shadow-2xl">
-            <p className="font-semibold">{CAPTION}</p>
-            <p className="mt-1 muted">{NOTICE}</p>
-            <Attribution className="mt-2 border-t border-[#C59B47]/35 pt-1.5" />
-          </div>
-        )}
+      {/* Bottom-Right Compact (i) Attribution & Disclaimer Button. The OSM credit (ODbL) is shown permanently
+          beside it, not only inside the popover: the borders and islands are an OpenStreetMap derivative. */}
+      <div className="absolute bottom-4 right-4 z-30 flex flex-col items-end gap-1.5">
+        <Attribution className="rounded-full border border-[#C59B47]/50 bg-[#F7F2E7]/92 px-2.5 py-1 shadow-md backdrop-blur-sm" />
+        <div className="relative">
+          <button
+            type="button"
+            className="grid h-9 w-9 place-items-center rounded-full border border-[#C59B47] bg-[#F7F2E7]/92 text-ink shadow-lg backdrop-blur-sm hover:bg-[#F7F2E7]"
+            aria-label="Thông tin bản đồ và bản quyền"
+            aria-expanded={infoOpen}
+            onClick={() => setInfoOpen((v) => !v)}
+          >
+            <Icon name="info" className="h-4 w-4" />
+          </button>
+          {infoOpen && (
+            <div className="absolute bottom-11 right-0 w-72 max-w-[calc(100vw-2rem)] rounded-xl border border-[#C59B47] bg-[#F7F2E7]/98 p-3 text-xs text-ink shadow-2xl">
+              <p className="font-semibold">{CAPTION}</p>
+              <p className="mt-1 muted">{NOTICE}</p>
+              <Attribution className="mt-2 border-t border-[#C59B47]/35 pt-1.5" />
+            </div>
+          )}
+        </div>
       </div>
 
       {/* Contained Scrollable Real-Photo Heritage Modal */}

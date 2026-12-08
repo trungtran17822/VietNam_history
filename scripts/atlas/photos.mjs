@@ -23,19 +23,20 @@ const args = process.argv.slice(2);
 const force = args.includes('--force');
 const only = args.find((a) => a.startsWith('--only='))?.slice(7).split(',').filter(Boolean);
 
-// Archipelago photos live in places.ts (ARCHIPELAGO_DETAILS); keep this list in step with it.
+// Archipelago photos live in places.ts (ARCHIPELAGO_DETAILS); keep this list in step with it. Real photographs
+// only (no maps, no satellite diagrams): the sovereignty content must show the islands themselves.
 const ARCHIPELAGOS = {
   'hoang-sa': [
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Paracel_Islands_NASA.jpg?width=1280',
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Woody_Island_Paracel.jpg?width=1280',
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Pattle_Island_Paracels.jpg?width=1280',
-    'https://commons.wikimedia.org/wiki/Special:FilePath/South_China_Sea_reef.jpg?width=1280',
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Crescent_Group,_Paracel_Islands,_2007-08-11_retouched.jpg?width=1280',
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Paracel_Islands_banner_Triton_Island.jpg?width=1280',
+    'https://commons.wikimedia.org/wiki/Special:FilePath/ISS006-E-49554_-_View_of_the_Paracel_Islands.jpg?width=1280',
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Money_Island_(Paracel_Islands)_2023-04-04.jpg?width=1280',
   ],
   'truong-sa': [
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Truong_Sa_Lon_Island.jpg?width=1280',
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Spratly_Island_lighthouse.jpg?width=1280',
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Sinh_Ton_Island.jpg?width=1280',
-    'https://commons.wikimedia.org/wiki/Special:FilePath/Song_Tu_Tay_Island.jpg?width=1280',
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Truong_Sa_lon.JPG?width=1280',
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Spratly_island_buddhist_pagoda.png?width=1280',
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Spraty_island_the_town_of_Tr%C6%B0%E1%BB%9Dng_Sa.png?width=1280',
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Sand_Cay_island.png?width=1280',
   ],
 };
 
