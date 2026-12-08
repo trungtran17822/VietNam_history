@@ -376,8 +376,14 @@ export function AtlasDetailModal({
 
           {/* 3. High-Res Real-World Photo Gallery (strictly real photos, zero blurred map crops) */}
           <section aria-label="Thư viện ảnh chụp thực tế">
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 className="text-xs font-bold uppercase tracking-wider text-[#7A5C3E]">Ảnh chụp thực tế &amp; Tư liệu ({validPhotos.length})</h3>
+              {/* CS-06B: a place whose photo set a person has checked says so; the rest are fetched from Wikidata/Commons. */}
+              {validPhotos.length > 0 && (
+                <span className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${landmark?.verifiedImage ? 'bg-[#4F6355]/15 text-[#3d4f43]' : 'bg-[#C59B47]/15 text-[#6E4F1D]'}`}>
+                  {landmark?.verifiedImage ? 'Ảnh đã kiểm duyệt' : 'Ảnh chưa kiểm duyệt'}
+                </span>
+              )}
             </div>
             <div className="mt-2.5 overflow-hidden rounded-lg border border-[#C59B47]/65 bg-[#EFE6D5] p-2">
               {activeUrl ? (

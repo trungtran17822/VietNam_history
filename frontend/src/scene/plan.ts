@@ -20,13 +20,13 @@ export type ModelKind =
   | 'infantry' | 'musketeer' | 'rifleman' | 'elephant' | 'boat' | 'cannon' | 'howitzer' | 'tank' | 'banner'
   | 'tent' | 'palisade' | 'watchtower' | 'stake' | 'torch' | 'hut' | 'tileHouse' | 'citadelGate' | 'citadelWall'
   | 'townHouse' | 'factory' | 'bunker' | 'sandbags' | 'hedgehog' | 'trench' | 'airstrip' | 'rubble'
-  | 'bamboo' | 'broadleaf' | 'palm' | 'pine' | 'rock' | 'reed';
+  | 'bamboo' | 'broadleaf' | 'palm' | 'pine' | 'rock' | 'reed' | 'grass';
 export type PropSlot = { model: ModelKind; x: number; z: number; rot: number; scale: number; group: string };
 /** `lane` is the formation a unit marches in (units of one lane share a mean the renderer spreads around); garrisons have none. */
 export type UnitSlot = { model: ModelKind; side: 'a' | 'b'; group: string; offset: Pt; path: Pt[]; from: number; to: number; phase: number; lane?: number };
 /** `sites`: where each camp/fort (by index in `scene.features`) was really laid out: its centre and radius (it may be moved or shrunk to clear a river). */
 export type Site = { c: Pt; R: number };
-export type ScenePlan = { kit: EraKit; props: PropSlot[]; units: UnitSlot[]; sites: Record<number, Site> };
+export type ScenePlan = { kit: EraKit; props: PropSlot[]; units: UnitSlot[]; sites: Record<number, Site>; bridges: Bridge[] };
 export type SceneLesson = { id?: string | undefined; year?: string | undefined; era?: string | undefined; simulation?: { scene: Scene; unitCounts?: Record<string, number> | undefined } | undefined };
 
 /** Editor `propsConfig` switches -> the plan groups they hide. */
@@ -452,7 +452,7 @@ function planProps(id: string, scene: Scene, kit: EraKit): { props: PropSlot[]; 
   const modern = kit !== 'premodern';
   const riverLand = scene.terrain === 'river' || scene.terrain === 'coast-river';
   const TREES: ModelKind[] = kit === 'ww2' ? ['pine'] : ['broadleaf'];
-  const isTree = (m: ModelKind) => m === 'broadleaf' || m === 'pine' || m === 'palm' || m === 'bamboo' || m === 'rock' || m === 'reed';
+  const isTree = (m: ModelKind) => m === 'broadleaf' || m === 'pine' || m === 'palm' || m === 'bamboo' || m === 'rock' || m === 'reed' || m === 'grass';
 
   const clear = (x: number, z: number, model: ModelKind, group: string) => {
     if (Math.abs(x) > X_MAX || Math.abs(z) > Z_MAX) return false;
@@ -749,6 +749,24 @@ function planProps(id: string, scene: Scene, kit: EraKit): { props: PropSlot[]; 
       added++;
     }
   }
+
+  // CS-05: grass tufts over open ground (not on routes, in water, or under a building), so the table reads as a
+  // field. Only the premodern and Vietnam kits: a WW2 or Indochina table is a battlefield, not a meadow.
+  if ((kit === 'premodern' || kit === 'vietnam') && props.length < PROP_CAP) {
+    const grassRand = seeded(`${id}|grass`);
+    const room = Math.min(120, PROP_CAP - props.length);
+    let tufts = 0;
+    for (let tries = 0; tries < 3000 && tufts < room; tries++) {
+      const x = (grassRand() * 2 - 1) * X_MAX;
+      const z = (grassRand() * 2 - 1) * Z_MAX;
+      const p = slot('grass', x, z, grassRand() * TAU, 0.7 + grassRand() * 0.7, 'flora');
+      // grass may sit near a tree, but never on a route, in a river, or under a building
+      if (!clear(x, z, 'grass', 'flora')) continue;
+      if (props.some((q) => !isTree(q.model) && Math.hypot(q.x - p.x, q.z - p.z) < 2.2)) continue;
+      props.push(p);
+      tufts++;
+    }
+  }
   return { props: props.slice(0, PROP_CAP), sites };
 }
 
@@ -756,8 +774,55 @@ function planProps(id: string, scene: Scene, kit: EraKit): { props: PropSlot[]; 
 export function buildPlan(lesson: SceneLesson): ScenePlan {
   const kit = eraKit(lesson);
   const scene = lesson.simulation?.scene;
-  if (!scene) return { kit, props: [], units: [], sites: {} };
+  if (!scene) return { kit, props: [], units: [], sites: {}, bridges: [] };
   const id = lesson.id ?? 'lesson';
   const { props, sites } = planProps(id, scene, kit);
-  return { kit, props, units: planUnits(id, scene, kit, lessonYear(lesson), lesson.simulation?.unitCounts, props, sites), sites };
+  return { kit, props, units: planUnits(id, scene, kit, lessonYear(lesson), lesson.simulation?.unitCounts, props, sites), sites, bridges: bridgesOf(scene) };
 }
+
+// ---------------------------------------------------------------- bridges (CS-05)
+
+/** A river a route crosses: the crossing point, the river's half-width and the unit normal of the bank there. */
+export type Bridge = { x: number; z: number; half: number; nx: number; nz: number; route: number };
+
+/** The unit normal of the river segment nearest to p, and the distance to it. */
+function nearestOnRiver(p: Pt, river: { pts: Pt[]; half: number }) {
+  let best: { d: number; q: Pt; n: Pt } | undefined;
+  for (let i = 0; i + 1 < river.pts.length; i++) {
+    const a = river.pts[i]!, b = river.pts[i + 1]!;
+    const d = segDist(p[0], p[1], a[0], a[1], b[0], b[1]);
+    if (best && d >= best.d) continue;
+    const dx = b[0] - a[0], dz = b[1] - a[1], len = Math.hypot(dx, dz) || 1;
+    const u = clamp(((p[0] - a[0]) * dx + (p[1] - a[1]) * dz) / (len * len), 0, 1);
+    best = { d, q: [a[0] + dx * u, a[1] + dz * u], n: [-dz / len, dx / len] };
+  }
+  return best;
+}
+
+/**
+ * Where each route crosses a river (CS-05, rule 2): the point of the route nearest the river centre, kept when it
+ * is inside the channel. A route that runs along a river without crossing it (its nearest point stays on the
+ * bank) gets no bridge, so troops on the bank are not lifted onto a deck.
+ */
+export function bridgesOf(scene: Scene): Bridge[] {
+  const rivers = riversOf(scene);
+  const out: Bridge[] = [];
+  scene.routes.forEach((route, ri) => {
+    const pts = smoothPoly(route.points as Pt[], 3);
+    let best: { d: number; p: Pt; river: { pts: Pt[]; half: number }; n: Pt } | undefined;
+    for (const river of rivers) {
+      for (const p of pts) {
+        const near = nearestOnRiver(p, river);
+        if (near && (!best || near.d < best.d)) best = { d: near.d, p, river, n: near.n };
+      }
+    }
+    if (!best || best.d >= best.river.half * 0.85) return;
+    // Several routes often cross the same river at the same ford: one deck there, not a pile of them.
+    if (out.some((b) => Math.hypot(b.x - best!.p[0], b.z - best!.p[1]) < 10)) return;
+    out.push({ x: best.p[0], z: best.p[1], half: best.river.half, nx: best.n[0], nz: best.n[1], route: ri });
+  });
+  return out;
+}
+
+/** The deck height of a bridge: a little above the water surface (the terrain is carved to <= 0 in a river). */
+export const BRIDGE_DECK = 0.55;

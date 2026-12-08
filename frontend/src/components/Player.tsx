@@ -89,6 +89,8 @@ export function ScenePlayer({ lesson, prefix, badge, initialProgress = 0, onProg
   const [playing, setPlaying] = useState(false);
   const [preset, setPreset] = useState<PresetName>('overview');
   const [infoOpen, setInfoOpen] = useState(false);
+  const [fullscreen, setFullscreen] = useState(false);
+  const frameRef = useRef<HTMLDivElement>(null);
   const sections = lesson.sections ?? [];
   const totalSeconds = computeLessonDuration(sections);
   const boundaries = stageBoundaries(sections);
@@ -124,9 +126,34 @@ export function ScenePlayer({ lesson, prefix, badge, initialProgress = 0, onProg
     setProgress(target);
   };
 
+  // CS-05: the sand table goes fullscreen on its own (the F key, or the button), so a projector shows the table
+  // alone. The scene resizes itself through its ResizeObserver; the state follows the browser's fullscreenchange.
+  const toggleFullscreen = () => {
+    const el = frameRef.current;
+    if (!el) return;
+    if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+    else el.requestFullscreen?.().catch(() => {});
+  };
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'f' && e.key !== 'F') return;
+      if ((e.target as HTMLElement).closest('input, textarea, select, [contenteditable]')) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      e.preventDefault();
+      toggleFullscreen();
+    };
+    const onChange = () => setFullscreen(Boolean(document.fullscreenElement));
+    document.addEventListener('keydown', onKey);
+    document.addEventListener('fullscreenchange', onChange);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.removeEventListener('fullscreenchange', onChange);
+    };
+  }, []);
+
   return (
     <div className="flex flex-col gap-3">
-      <div className="player-frame @container">
+      <div ref={frameRef} className={`player-frame @container${fullscreen ? ' is-fullscreen' : ''}`}>
         <div className="relative">
           <SceneView
             lesson={lesson}
@@ -146,6 +173,17 @@ export function ScenePlayer({ lesson, prefix, badge, initialProgress = 0, onProg
             onClick={() => setInfoOpen((v) => !v)}
           >
             <Icon name="info" className="h-4 w-4" />
+          </button>
+          <button
+            type="button"
+            id={`btn-fullscreen-${prefix}`}
+            className="absolute right-12 top-2.5 z-10 grid h-8 w-8 place-items-center rounded-full border border-[var(--bronze)] bg-card/90 text-ink shadow-sm transition-colors hover:bg-card"
+            aria-label={fullscreen ? 'Thoát toàn màn hình' : 'Toàn màn hình sa bàn (phím F)'}
+            aria-pressed={fullscreen}
+            title="Toàn màn hình (F)"
+            onClick={toggleFullscreen}
+          >
+            <Icon name="screen" className="h-4 w-4" />
           </button>
           {infoOpen && (
             <div className="lesson-scene-popover" role="dialog" aria-label="Lưu ý mô phỏng">

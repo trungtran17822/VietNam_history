@@ -86,8 +86,6 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [pan, setPan] = useState({ x: 0, y: 0, scale: 1 });
   // CS-06C: hotspots closer than CLUSTER_GAP px on screen are drawn as one group marker (a count), so a small
-  // screen does not turn into a pile of overlapping pins. The group opens its first place; the list has them all.
-  // CS-06C: hotspots closer than CLUSTER_GAP px on screen are drawn as one group marker (a count), so a small
   // screen does not turn into a pile of overlapping pins. The group opens its list; every place keeps its own
   // hotspot element (hidden under the group marker), so search, links and tests still reach it.
   const [clusters, setClusters] = useState<{ id: string; left: string; top: string; ids: string[] }[]>([]);
@@ -261,17 +259,20 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
           (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
         }}
         onPointerMove={(e) => {
-          if (!dragRef.current || place || !stageRef.current) return;
-          const dx = e.clientX - dragRef.current.startX;
-          const dy = e.clientY - dragRef.current.startY;
-          if (Math.hypot(dx, dy) > 4) dragRef.current.moved = true;
+          // CS-00: one local read of the drag state. A pointermove can arrive after pointerup/cancel (or after
+          // the place opened) cleared it; reading `dragRef.current` twice let the second read see null.
+          const drag = dragRef.current;
+          if (!drag || place || !stageRef.current) return;
+          const dx = e.clientX - drag.startX;
+          const dy = e.clientY - drag.startY;
+          if (Math.hypot(dx, dy) > 4) drag.moved = true;
           const rect = stageRef.current.getBoundingClientRect();
           const maxPanX = (rect.width * (pan.scale - 1)) / 2 + 80;
           const maxPanY = (rect.height * (pan.scale - 1)) / 2 + 80;
           const next = {
             scale: pan.scale,
-            x: Math.max(-maxPanX, Math.min(maxPanX, dragRef.current!.origX + dx)),
-            y: Math.max(-maxPanY, Math.min(maxPanY, dragRef.current!.origY + dy)),
+            x: Math.max(-maxPanX, Math.min(maxPanX, drag.origX + dx)),
+            y: Math.max(-maxPanY, Math.min(maxPanY, drag.origY + dy)),
           };
           liveRef.current = next;
           paint(next);
@@ -496,24 +497,28 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
         </button>
       </div>
 
-      {/* Bottom-Right Compact (i) Attribution & Disclaimer Button */}
-      <div className="absolute bottom-4 right-4 z-30">
-        <button
-          type="button"
-          className="grid h-9 w-9 place-items-center rounded-full border border-[#C59B47] bg-[#F7F2E7]/92 text-ink shadow-lg backdrop-blur-sm hover:bg-[#F7F2E7]"
-          aria-label="Thông tin bản đồ và bản quyền"
-          aria-expanded={infoOpen}
-          onClick={() => setInfoOpen((v) => !v)}
-        >
-          <Icon name="info" className="h-4 w-4" />
-        </button>
-        {infoOpen && (
-          <div className="absolute bottom-11 right-0 w-72 max-w-[calc(100vw-2rem)] rounded-xl border border-[#C59B47] bg-[#F7F2E7]/98 p-3 text-xs text-ink shadow-2xl">
-            <p className="font-semibold">{CAPTION}</p>
-            <p className="mt-1 muted">{NOTICE}</p>
-            <Attribution className="mt-2 border-t border-[#C59B47]/35 pt-1.5" />
-          </div>
-        )}
+      {/* Bottom-Right Compact (i) Attribution & Disclaimer Button. The OSM credit (ODbL) is shown permanently
+          beside it, not only inside the popover: the borders and islands are an OpenStreetMap derivative. */}
+      <div className="absolute bottom-4 right-4 z-30 flex flex-col items-end gap-1.5">
+        <Attribution className="rounded-full border border-[#C59B47]/50 bg-[#F7F2E7]/92 px-2.5 py-1 shadow-md backdrop-blur-sm" />
+        <div className="relative">
+          <button
+            type="button"
+            className="grid h-9 w-9 place-items-center rounded-full border border-[#C59B47] bg-[#F7F2E7]/92 text-ink shadow-lg backdrop-blur-sm hover:bg-[#F7F2E7]"
+            aria-label="Thông tin bản đồ và bản quyền"
+            aria-expanded={infoOpen}
+            onClick={() => setInfoOpen((v) => !v)}
+          >
+            <Icon name="info" className="h-4 w-4" />
+          </button>
+          {infoOpen && (
+            <div className="absolute bottom-11 right-0 w-72 max-w-[calc(100vw-2rem)] rounded-xl border border-[#C59B47] bg-[#F7F2E7]/98 p-3 text-xs text-ink shadow-2xl">
+              <p className="font-semibold">{CAPTION}</p>
+              <p className="mt-1 muted">{NOTICE}</p>
+              <Attribution className="mt-2 border-t border-[#C59B47]/35 pt-1.5" />
+            </div>
+          )}
+        </div>
       </div>
 
       {/* Contained Scrollable Real-Photo Heritage Modal */}

@@ -21,11 +21,12 @@ test('atlas: the illustration, hotspots, labels and no 3D', async ({ page }) => 
   const illustration = page.getByRole('img', { name: 'Khối bản đồ nổi 3D Việt Nam đúc trong lòng mặt Trống Đồng Đông Sơn' });
   await expect(illustration).toBeVisible();
 
-  // Mandatory labels in the info popover: AI caption, content notice, OSM credit.
+  // Mandatory labels: the OSM credit (ODbL) is shown permanently on the page, not only in the popover.
+  await expect(page.locator('#view-atlas').getByText('Bản đồ © OpenStreetMap contributors, Natural Earth, SRTM')).toBeVisible();
+  // The AI caption and content notice are in the info popover.
   await page.getByRole('button', { name: 'Thông tin bản đồ và bản quyền' }).click();
   await expect(page.locator('#view-atlas').getByText(CAPTION)).toBeVisible();
   await expect(page.locator('#view-atlas').getByText('Nội dung minh họa, chưa được chuyên gia duyệt.')).toBeVisible();
-  await expect(page.getByText('Bản đồ © OpenStreetMap contributors, Natural Earth, SRTM')).toBeVisible();
 
   // No 3D: no canvas, and three.js / the 3D terrain were never requested.
   await expect(page.locator('canvas')).toHaveCount(0);

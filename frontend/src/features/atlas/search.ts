@@ -35,6 +35,8 @@ export interface Landmark {
   qid?: string;
   sources: Source[];
   illustrative: true;
+  /** CS-06B: a person has checked the place's photo against the real site. Absent or false: not yet reviewed. */
+  verifiedImage?: boolean;
 }
 
 export interface Province { id: string; name: string; type: 'tinh' | 'thanh-pho'; region: string }

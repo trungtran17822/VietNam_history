@@ -162,9 +162,27 @@
   "kinh-thanh-hue": [
     {
       "src": "atlas/photos/kinh-thanh-hue/0.webp",
-      "author": "Lưu Ly",
-      "license": "Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Great_Enclosure.JPG"
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vietnam,_Hue,_Imperial_City_of_Hue,_The_Meridian_Gate.jpg"
+    },
+    {
+      "src": "atlas/photos/kinh-thanh-hue/1.webp",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vietnam,_Hue,_Imperial_City_of_Hue,_Th%E1%BA%BF_Mi%E1%BA%BFu.jpg"
+    },
+    {
+      "src": "atlas/photos/kinh-thanh-hue/2.webp",
+      "author": "Gaodanielbo",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_hoang_thanh_hue.jpg"
+    },
+    {
+      "src": "atlas/photos/kinh-thanh-hue/3.webp",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vietnam,_Hue,_Imperial_City_of_Hue,_Moat.jpg"
     }
   ],
   "vinh-ha-long": [
@@ -226,9 +244,27 @@
   "dien-bien-phu": [
     {
       "src": "atlas/photos/dien-bien-phu/0.webp",
-      "author": "Không rõ tác giả",
+      "author": "[Tycho] talk , http://shansov.net",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Dien_Bien_Phu_map.png"
+      "source": "https://commons.wikimedia.org/wiki/File:M%C6%B0%E1%BB%9Dng_Thanh_Valley.jpg"
+    },
+    {
+      "src": "atlas/photos/dien-bien-phu/1.webp",
+      "author": "Duy Le",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dien_Bien_Phu_-_panoramio.jpg"
+    },
+    {
+      "src": "atlas/photos/dien-bien-phu/2.webp",
+      "author": "Ioe2015",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Museum_of_Dien_Bien_Phu_Victory_(front,_2022).jpg"
+    },
+    {
+      "src": "atlas/photos/dien-bien-phu/3.webp",
+      "author": "Leanh2001",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A0nh_ph%E1%BB%91_%C4%90i%E1%BB%87n_Bi%C3%AAn_Ph%E1%BB%A7.jpg"
     }
   ],
   "thanh-co-quang-tri": [
@@ -486,9 +522,21 @@
   "nhu-nguyet": [
     {
       "src": "atlas/photos/nhu-nguyet/0.webp",
-      "author": "Không rõ tác giả",
-      "license": "Xem trang nguồn",
-      "source": "https://upload.wikimedia.org/wikipedia/commons/9/94/Tr%E1%BA%ADn_Nh%C6%B0_Nguy%E1%BB%87t.png"
+      "author": "NDS at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:S%C3%B4ng_C%E1%BA%A7u,_%C4%91o%E1%BA%A1n_qua_B%E1%BA%AFc_Giang.JPG"
+    },
+    {
+      "src": "atlas/photos/nhu-nguyet/1.webp",
+      "author": "Dominic Nelson",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A1i_Nguy%C3%AAn_-_C%E1%BA%A7u_River_from_B%E1%BA%BFn_T%C6%B0%E1%BB%A3ng_bridge_Feb_2024.jpg"
+    },
+    {
+      "src": "atlas/photos/nhu-nguyet/2.webp",
+      "author": "vi:user:Rungbachduong",
+      "license": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Song_Cau.JPG"
     }
   ],
   "pho-hien": [
@@ -595,6 +643,1094 @@
       "author": "Viethavvh at Vietnamese Wikipedia",
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:ATK_Dinh_Hoa.jpg"
+    }
+  ],
+  "nha-tu-son-la": [
+    {
+      "src": "atlas/photos/nha-tu-son-la/0.webp",
+      "author": "Thái Nhi at vi.wikipedia",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Nhatusonla.jpg"
+    },
+    {
+      "src": "atlas/photos/nha-tu-son-la/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Nhatusonla.jpg"
+    },
+    {
+      "src": "atlas/photos/nha-tu-son-la/2.webp",
+      "author": "ChieuTimViet",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_t%C3%B9_S%C6%A1n_La_-_panoramio.jpg"
+    }
+  ],
+  "deo-o-quy-ho": [
+    {
+      "src": "atlas/photos/deo-o-quy-ho/0.webp",
+      "author": "Kiếm Anh",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:O_Quy_Ho_pass.jpg"
+    },
+    {
+      "src": "atlas/photos/deo-o-quy-ho/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/O_Quy_Ho_pass.jpg"
+    },
+    {
+      "src": "atlas/photos/deo-o-quy-ho/2.webp",
+      "author": "Liftold ( thảo luận )",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A8o_%C3%94_Quy_H%E1%BB%93_1.JPG"
+    },
+    {
+      "src": "atlas/photos/deo-o-quy-ho/3.webp",
+      "author": "Liftold ( thảo luận )",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A8o_%C3%94_Quy_H%E1%BB%93_2.JPG"
+    }
+  ],
+  "nga-ba-dong-loc": [
+    {
+      "src": "atlas/photos/nga-ba-dong-loc/0.webp",
+      "author": "Khoitran1957",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nga_Ba_Dong_Loc.jpg"
+    }
+  ],
+  "van-thanh-mieu-vinh-long": [
+    {
+      "src": "atlas/photos/van-thanh-mieu-vinh-long/0.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/V%C4%83n_Th%C3%A1nh_Mi%E1%BA%BFu_V%C4%A9nh_Long.jpg"
+    },
+    {
+      "src": "atlas/photos/van-thanh-mieu-vinh-long/1.webp",
+      "author": "Bùi Thụy Đào Nguyên",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:V%C4%83n_Th%C3%A1nh_Mi%E1%BA%BFu_V%C4%A9nh_Long.jpg"
+    },
+    {
+      "src": "atlas/photos/van-thanh-mieu-vinh-long/2.webp",
+      "author": "Bùi Thụy Đào Nguyên at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:T%E1%BB%A5y_V%C4%83n_L%C3%A2u_(V%C4%83n_Th%C3%A1nh_Mi%E1%BA%BFu_V%C4%A9nh_Long).jpg"
+    }
+  ],
+  "chua-huong-tich": [
+    {
+      "src": "atlas/photos/chua-huong-tich/0.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ch%C3%B9a_H%C6%B0%C6%A1ng_T%C3%ADch%2C_H%C3%A0_T%C4%A9nh.JPG"
+    },
+    {
+      "src": "atlas/photos/chua-huong-tich/1.webp",
+      "author": "Anh Họ Nguyễn",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_H%C6%B0%C6%A1ng_T%C3%ADch_H%C3%A0_T%C4%A9nh_N%C6%A1i_C%C3%B4ng_Ch%C3%BAa_Di%E1%BB%87u_Thi%E1%BB%87n_H%C3%B3a_Ph%E1%BA%ADt.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-huong-tich/2.webp",
+      "author": "NDS at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Am_Ph%E1%BA%ADt_B%C3%A0,_ch%C3%B9a_H%C6%B0%C6%A1ng_T%C3%ADch,_H%C3%A0_T%C4%A9nh.JPG"
+    }
+  ],
+  "chua-bai-dinh": [
+    {
+      "src": "atlas/photos/chua-bai-dinh/0.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Chua_Bai_Dinh_X8.JPG"
+    },
+    {
+      "src": "atlas/photos/chua-bai-dinh/1.webp",
+      "author": "Nguyễn Thanh Quang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_B%C3%A1i_%C4%90%C3%ADnh,_t%C6%B0%E1%BB%A3ng_c%C3%A1c_A-la-h%C3%A1n.JPG"
+    },
+    {
+      "src": "atlas/photos/chua-bai-dinh/2.webp",
+      "author": "Nguyễn Thanh Quang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_B%C3%A1i_%C4%90%C3%ADnh,_t%C6%B0%E1%BB%A3ng_Quan_%C3%82m.JPG"
+    }
+  ],
+  "lang-bac": [
+    {
+      "src": "atlas/photos/lang-bac/0.webp",
+      "author": "Gregor Dodson",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ho_chi_minh_mausoleum.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-bac/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fd/L%C4%83ng_B%C3%A1c_-_NKS.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-bac/2.webp",
+      "author": "Hoangvantoanajc",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_ch%E1%BB%A7_t%E1%BB%8Bch_H%E1%BB%93_Ch%C3%AD_Minh_v%E1%BB%81_%C4%91%C3%AAm.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-bac/3.webp",
+      "author": "https://www.flickr.com/photos/jlascar/4550322359/sizes/o/in/set-72157625235274706/ Jorge Láscar",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Ch%E1%BB%A7_t%E1%BB%8Bch_H%E1%BB%93_Ch%C3%AD_Minh.jpg"
+    }
+  ],
+  "lang-minh-mang": [
+    {
+      "src": "atlas/photos/lang-minh-mang/0.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Minh_M%E1%BA%A1ng_-_Mausoleum_of_Emperor_Minh_M%E1%BA%A1ng_(2024)_-_img_05.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-minh-mang/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/L%C4%83ng_Minh_M%E1%BA%A1ng_-_Minh_L%C3%A2u_%282024%29_-_img_02.jpg"
+    }
+  ],
+  "lang-tu-duc": [
+    {
+      "src": "atlas/photos/lang-tu-duc/0.webp",
+      "author": "BluesyPete",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TuDucTombeau_06.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-tu-duc/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Annam_-_Hu%C3%A9_-_Pavillons_sur_le_bassin_fleuri_au_Tombeau_de_Tu-Duc.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-tu-duc/2.webp",
+      "author": "Pham hieu 94",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xung_Khi%C3%AAm_t%E1%BA%A1_-_l%C4%83ng_T%E1%BB%B1_%C4%90%E1%BB%A9c(1).jpg"
+    },
+    {
+      "src": "atlas/photos/lang-tu-duc/3.webp",
+      "author": "LÊ TẤN LỘC at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xung_Khi%C3%AAm_T%E1%BA%A1_(L%C4%83ng_T%E1%BB%B1_%C4%90%E1%BB%A9c).JPG"
+    }
+  ],
+  "lang-gia-long": [
+    {
+      "src": "atlas/photos/lang-gia-long/0.webp",
+      "author": "BluesyPete",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tombe_de_Gia_Long.JPG"
+    },
+    {
+      "src": "atlas/photos/lang-gia-long/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/L%C4%83ng_vua_Gia_Long_3.JPG"
+    },
+    {
+      "src": "atlas/photos/lang-gia-long/2.webp",
+      "author": "LÊ TẤN LỘC at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Du_kh%C3%A1ch_picnic_b%C3%AAn_L%C4%83ng_Gia_Long.JPG"
+    },
+    {
+      "src": "atlas/photos/lang-gia-long/3.webp",
+      "author": "LÊ TẤN LỘC at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tr%E1%BB%A5_bi%E1%BB%83u_l%C4%83ng_vua_Gia_Long_2.JPG"
+    }
+  ],
+  "lang-khai-dinh": [
+    {
+      "src": "atlas/photos/lang-khai-dinh/0.webp",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Emperor_Khai_Dinh_in_Hue_(39543600561).jpg"
+    },
+    {
+      "src": "atlas/photos/lang-khai-dinh/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/49/L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh_-_NKS.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-khai-dinh/2.webp",
+      "author": "LÊ TẤN LỘC at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:N%E1%BB%99i_th%E1%BA%A5t_L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh.JPG"
+    },
+    {
+      "src": "atlas/photos/lang-khai-dinh/3.webp",
+      "author": "LÊ TẤN LỘC at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh.JPG"
+    }
+  ],
+  "lang-dong-khanh": [
+    {
+      "src": "atlas/photos/lang-dong-khanh/0.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Emperor_Dong_Khanh_(Hue)_-_L%C4%83ng_%C4%90%E1%BB%93ng_Kh%C3%A1nh_(2024_July)_-_img_20.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-dong-khanh/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Mausoleum_of_Emperor_Dong_Khanh_%28Hue%29_-_L%C4%83ng_%C4%90%E1%BB%93ng_Kh%C3%A1nh_%282024_July%29_-_img_06.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-dong-khanh/2.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Emperor_Dong_Khanh_(Hue)_-_L%C4%83ng_%C4%90%E1%BB%93ng_Kh%C3%A1nh_(2024_July)_-_img_02.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-dong-khanh/3.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Emperor_Dong_Khanh_(Hue)_-_L%C4%83ng_%C4%90%E1%BB%93ng_Kh%C3%A1nh_(2024_July)_-_img_03.jpg"
+    }
+  ],
+  "lang-duc-duc": [
+    {
+      "src": "atlas/photos/lang-duc-duc/0.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c7/An_lang.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-duc-duc/1.webp",
+      "author": "LÊ TẤN LỘC at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xung_Khi%C3%AAm_T%E1%BA%A1_(L%C4%83ng_T%E1%BB%B1_%C4%90%E1%BB%A9c).JPG"
+    },
+    {
+      "src": "atlas/photos/lang-duc-duc/2.webp",
+      "author": "Sema (from Art-Hanoi.com)",
+      "license": "Attribution",
+      "source": "https://commons.wikimedia.org/wiki/File:%C2%BC_Lang_(%E9%8C%A2)_-_T%E1%BB%B1_%C4%90%E1%BB%A9c_02.jpg"
+    }
+  ],
+  "lang-thieu-tri": [
+    {
+      "src": "atlas/photos/lang-thieu-tri/0.webp",
+      "author": "Lưu Ly",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_ThieuTri.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-thieu-tri/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2f/L%C4%83ng_vua_Thi%E1%BB%87u_Tr%E1%BB%8B.JPG"
+    },
+    {
+      "src": "atlas/photos/lang-thieu-tri/2.webp",
+      "author": "LÊ TẤN LỘC at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_vua_Thi%E1%BB%87u_Tr%E1%BB%8B_2.JPG"
+    },
+    {
+      "src": "atlas/photos/lang-thieu-tri/3.webp",
+      "author": "LÊ TẤN LỘC at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_vua_Thi%E1%BB%87u_Tr%E1%BB%8B.JPG"
+    }
+  ],
+  "cat-ba": [
+    {
+      "src": "atlas/photos/cat-ba/0.webp",
+      "author": "Ian Byrne",
+      "license": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Cat_Ba_Vietnam-Feb06.jpg"
+    },
+    {
+      "src": "atlas/photos/cat-ba/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cat_Ba_Town_6.jpg"
+    },
+    {
+      "src": "atlas/photos/cat-ba/2.webp",
+      "author": "HP1992",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:V%E1%BB%8Bnh_Lan_H%E1%BA%A1_-_Qu%E1%BA%A7n_%C4%91%E1%BA%A3o_C%C3%A1t_B%C3%A0.jpg"
+    }
+  ],
+  "vqg-xuan-thuy": [
+    {
+      "src": "atlas/photos/vqg-xuan-thuy/0.webp",
+      "author": "Kristinvafranzi",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Landscape_Xuan_Thuy_National_Park.JPG"
+    }
+  ],
+  "ga-da-lat": [
+    {
+      "src": "atlas/photos/ga-da-lat/0.webp",
+      "author": "Diane Selwyn",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_37.jpg"
+    },
+    {
+      "src": "atlas/photos/ga-da-lat/1.webp",
+      "author": "Huynhdat1909",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ga_%C4%90%C3%A0_L%E1%BA%A1t_2022.jpg"
+    }
+  ],
+  "bai-da-co-sapa": [
+    {
+      "src": "atlas/photos/bai-da-co-sapa/0.webp",
+      "author": "Orrmaster",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:An_ancient_engraved_rock_of_Sapa.JPG"
+    },
+    {
+      "src": "atlas/photos/bai-da-co-sapa/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Da_co_Sa_Pa.jpg"
+    }
+  ],
+  "hang-con-moong": [
+    {
+      "src": "atlas/photos/hang-con-moong/0.webp",
+      "author": "hds",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Forest_in_Cuc_Phuong_National_Park_(15706323528).jpg"
+    },
+    {
+      "src": "atlas/photos/hang-con-moong/1.webp",
+      "author": "No machine-readable author provided. Ravikiran r assumed (based on copyright claims).",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuc.Phuong.National.Park.jpg"
+    },
+    {
+      "src": "atlas/photos/hang-con-moong/2.webp",
+      "author": "Gió Đông",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:C%C3%BAc_ph%C6%B0%C6%A1ng1.jpg"
+    }
+  ],
+  "bia-vinh-lang": [
+    {
+      "src": "atlas/photos/bia-vinh-lang/0.webp",
+      "author": "Đặng Thái Hoàng",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bia_vinh_lang.JPG"
+    },
+    {
+      "src": "atlas/photos/bia-vinh-lang/1.webp",
+      "author": "​ Vietnames Wikipedia user Rungbachduong , the copyright holder of this work, hereby publishes it under the following license:",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bia_Vinh_Lang.JPG"
+    }
+  ],
+  "chua-doi-son": [
+    {
+      "src": "atlas/photos/chua-doi-son/0.webp",
+      "author": "Daderot",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Female_dancer_decorated_brick,_Long_Doi_pagoda,_Duy_Tien,_Ha_Nam,_1118-1121_AD,_terracotta_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04768.JPG"
+    },
+    {
+      "src": "atlas/photos/chua-doi-son/1.webp",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Ph%E1%BB%A5ng_S%C6%A1n,_th%C3%A1ng_01_n%C4%83m_2022_(t%C6%B0%E1%BB%A3ng_r%C3%B9a_s%C6%A1n_v%C3%A0ng_%C4%91%E1%BB%99i_h%E1%BA%A1c)_(15).jpg"
+    },
+    {
+      "src": "atlas/photos/chua-doi-son/2.webp",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Ph%E1%BB%A5ng_S%C6%A1n,_th%C3%A1ng_01_n%C4%83m_2022_(t%C6%B0%E1%BB%A3ng_r%C3%B9a_s%C6%A1n_v%C3%A0ng_%C4%91%E1%BB%99i_h%E1%BA%A1c)_(18).jpg"
+    }
+  ],
+  "chua-tay-phuong": [
+    {
+      "src": "atlas/photos/chua-tay-phuong/0.webp",
+      "author": "Original uploader was Liftold at vi.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_T%C3%A2y_Ph%C6%B0%C6%A1ng_2.JPG"
+    },
+    {
+      "src": "atlas/photos/chua-tay-phuong/1.webp",
+      "author": "Liftold at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_trong_18_La_H%C3%A1n_ch%C3%B9a_T%C3%A2y_Ph%C6%B0%C6%A1ng.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-tay-phuong/2.webp",
+      "author": "Liftold at Vietnamese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_T%C3%A2y_Ph%C6%B0%C6%A1ng.JPG"
+    }
+  ],
+  "thanh-dien-hai": [
+    {
+      "src": "atlas/photos/thanh-dien-hai/0.webp",
+      "author": "Botminh24",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_South_Gate.jpg"
+    },
+    {
+      "src": "atlas/photos/thanh-dien-hai/1.webp",
+      "author": "Linhcandng ( thảo luận )",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A0nh_c%E1%BB%95_%C4%90i%E1%BB%87n_H%E1%BA%A3i_2.jpeg"
+    },
+    {
+      "src": "atlas/photos/thanh-dien-hai/2.webp",
+      "author": "Linhcandng ( thảo luận )",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A0nh_c%E1%BB%95_%C4%90i%E1%BB%87n_H%E1%BA%A3i.jpeg"
+    },
+    {
+      "src": "atlas/photos/thanh-dien-hai/3.webp",
+      "author": "Botminh24",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_Moat_1.jpg"
+    }
+  ],
+  "thap-phu-dien": [
+    {
+      "src": "atlas/photos/thap-phu-dien/0.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_-_Phu_Dien_Tower_(Th%C3%A1p_Ph%C3%BA_Di%C3%AAn)_-_img_16.jpg"
+    },
+    {
+      "src": "atlas/photos/thap-phu-dien/1.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_-_Phu_Dien_Tower_(Th%C3%A1p_Ph%C3%BA_Di%C3%AAn)_-_img_01.jpg"
+    },
+    {
+      "src": "atlas/photos/thap-phu-dien/2.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_-_Phu_Dien_Tower_(Th%C3%A1p_Ph%C3%BA_Di%C3%AAn)_-_img_05.jpg"
+    }
+  ],
+  "dan-nam-giao": [
+    {
+      "src": "atlas/photos/dan-nam-giao/0.webp",
+      "author": "Lưu Ly at vi.wikipedia",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Dan_Nam_Giao_Hue.jpg"
+    },
+    {
+      "src": "atlas/photos/dan-nam-giao/1.webp",
+      "author": "The imperial government of the Nguyễn Dynasty.",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:S%C6%A1_%C4%91%E1%BB%93_%C4%90%C3%A0n_t%E1%BA%BF_Nam_Giao.jpg"
+    }
+  ],
+  "van-mieu-hue": [
+    {
+      "src": "atlas/photos/van-mieu-hue/0.webp",
+      "author": "Lưu Ly",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Temple_Main_gate.jpg"
+    },
+    {
+      "src": "atlas/photos/van-mieu-hue/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Temple_Main_gate.jpg"
+    }
+  ],
+  "thap-vinh-hung": [
+    {
+      "src": "atlas/photos/thap-vinh-hung/0.webp",
+      "author": "Nguyễn Hoàng Nhật Thiên Nam ( talk · contribs )",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vinh_Hung_tower,_Vinh_Loi,_Bac_Lieu.jpg"
+    },
+    {
+      "src": "atlas/photos/thap-vinh-hung/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Vinh_Hung_tower%2C_Vinh_Loi%2C_Bac_Lieu.jpg"
+    }
+  ],
+  "thanh-dia-cat-tien": [
+    {
+      "src": "atlas/photos/thanh-dia-cat-tien/0.webp",
+      "author": "Khương Việt Hà",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Hop_gom_dung_Linga.jpg"
+    },
+    {
+      "src": "atlas/photos/thanh-dia-cat-tien/1.webp",
+      "author": "Khương Việt Hà",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Terracotta_brucks.JPG"
+    },
+    {
+      "src": "atlas/photos/thanh-dia-cat-tien/2.webp",
+      "author": "Khương Việt Hà",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_linga%26linga-yoni.jpg"
+    },
+    {
+      "src": "atlas/photos/thanh-dia-cat-tien/3.webp",
+      "author": "Khương Việt Hà",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_piece_with_lotus_motif.JPG"
+    }
+  ],
+  "indrapura": [
+    {
+      "src": "atlas/photos/indrapura/0.webp",
+      "author": "[Tycho] talk , http://shansov.net",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A1p_%C4%90%E1%BB%93ng_D%C6%B0%C6%A1ng.jpg"
+    },
+    {
+      "src": "atlas/photos/indrapura/1.webp",
+      "author": "Lê Thy at Vietnamese Wikipedia",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93ng_D%C6%B0%C6%A1ng_ruins.jpg"
+    },
+    {
+      "src": "atlas/photos/indrapura/2.webp",
+      "author": "Lê Thy at Vietnamese Wikipedia",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93ng_D%C6%B0%C6%A1ng_2011.jpg"
+    },
+    {
+      "src": "atlas/photos/indrapura/3.webp",
+      "author": "[Tycho] talk , http://shansov.net",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A1p_%C4%90%E1%BB%93ng_D%C6%B0%C6%A1ng_2.jpg"
+    }
+  ],
+  "den-noi-binh-da": [
+    {
+      "src": "atlas/photos/den-noi-binh-da/0.webp",
+      "author": "Lengoctho2207",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_N%E1%BB%99i_B%C3%ACnh_%C4%90%C3%A0,.jpg"
+    },
+    {
+      "src": "atlas/photos/den-noi-binh-da/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/47/%C4%90%E1%BB%81n_N%E1%BB%99i_B%C3%ACnh_%C4%90%C3%A0%2C.jpg"
+    },
+    {
+      "src": "atlas/photos/den-noi-binh-da/2.webp",
+      "author": "Lengoctho2207",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L%E1%BB%85_d%C3%A2ng_h%C6%B0%C6%A1ng_t%E1%BA%A1i_%C4%90%E1%BB%81n_N%E1%BB%99i_B%C3%ACnh_%C4%90%C3%A0.jpg"
+    },
+    {
+      "src": "atlas/photos/den-noi-binh-da/3.webp",
+      "author": "Lengoctho2207",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_N%E1%BB%99i_B%C3%ACnh_%C4%90%C3%A0_.jpg"
+    }
+  ],
+  "dinh-hiep-ninh": [
+    {
+      "src": "atlas/photos/dinh-hiep-ninh/0.webp",
+      "author": "陳劉慧",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E5%AD%90%E5%B0%91%E4%BF%9D%E5%8D%94%E8%BE%A6%E5%A4%A7%E5%AD%B8%E5%A3%AB%E9%A0%98%E5%AE%9A%E5%AF%A7%E7%B8%BD%E7%9D%A3%E9%99%B3%E5%8A%89%E6%85%A7_(Th%C3%A1i_T%E1%BB%AD_Thi%E1%BA%BFu_B%E1%BA%A3o_Hi%E1%BB%87p_bi%E1%BB%87n_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_s%C4%A9_l%C3%A3nh_%C4%90%E1%BB%8Bnh_-_Ninh_T%E1%BB%95ng_%C4%91%E1%BB%91c_Tr%E1%BA%A7n_L%C6%B0u_Tu%E1%BB%87)_01.jpg"
+    },
+    {
+      "src": "atlas/photos/dinh-hiep-ninh/1.webp",
+      "author": "陳劉慧",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E5%AD%90%E5%B0%91%E4%BF%9D%E5%8D%94%E8%BE%A6%E5%A4%A7%E5%AD%B8%E5%A3%AB%E9%A0%98%E5%AE%9A%E5%AF%A7%E7%B8%BD%E7%9D%A3%E9%99%B3%E5%8A%89%E6%85%A7_(Th%C3%A1i_T%E1%BB%AD_Thi%E1%BA%BFu_B%E1%BA%A3o_Hi%E1%BB%87p_bi%E1%BB%87n_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_s%C4%A9_l%C3%A3nh_%C4%90%E1%BB%8Bnh_-_Ninh_T%E1%BB%95ng_%C4%91%E1%BB%91c_Tr%E1%BA%A7n_L%C6%B0u_Tu%E1%BB%87)_03.jpg"
+    }
+  ],
+  "cuu-dinh": [
+    {
+      "src": "atlas/photos/cuu-dinh/0.webp",
+      "author": "Không rõ tác giả",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuudinh.JPG"
+    },
+    {
+      "src": "atlas/photos/cuu-dinh/1.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%ADu_%C4%90%E1%BB%89nh_nh%C3%A0_Nguy%E1%BB%85n_-_Nine_tripod_cauldrons_of_the_Nguy%E1%BB%85n_dynasty_(2024)_03.jpg"
+    },
+    {
+      "src": "atlas/photos/cuu-dinh/2.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%ADu_%C4%90%E1%BB%89nh_nh%C3%A0_Nguy%E1%BB%85n_-_Nine_tripod_cauldrons_of_the_Nguy%E1%BB%85n_dynasty_(2024)_01.jpg"
+    }
+  ],
+  "dien-kinh-thien": [
+    {
+      "src": "atlas/photos/dien-kinh-thien/0.webp",
+      "author": "Charles-Edouard Hocquard",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Dien_Kinh_Thien_001.jpg"
+    },
+    {
+      "src": "atlas/photos/dien-kinh-thien/1.webp",
+      "author": "Charles-Edouard Hocquard",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Dien_Kinh_Thien_002.jpg"
+    }
+  ],
+  "chua-dau": [
+    {
+      "src": "atlas/photos/chua-dau/0.webp",
+      "author": "Chitto",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dau_pagoda.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-dau/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Dau_pagoda.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-dau/2.webp",
+      "author": "Chitto",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phap_Van_chuaDau.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-dau/3.webp",
+      "author": "Bùi Thế Tâm",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ChuaDau_ToanCanh.JPG"
+    }
+  ],
+  "chua-but-thap": [
+    {
+      "src": "atlas/photos/chua-but-thap/0.webp",
+      "author": "Tango7174",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:VN_But_Thap3_tango7174.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-but-thap/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/VN_But_Thap3_tango7174.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-but-thap/2.webp",
+      "author": "Jean-Pierre Dalbéra",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_B%C3%BAt_Th%C3%A1p.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-but-thap/3.webp",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Ph%C3%A1p_Gi%E1%BB%9Bi,_T%C3%A2n_Ph%C3%BA,_th%C3%A1ng_12_n%C4%83m_2021_(th%C3%A1p_b%C3%BAt)_(1).jpg"
+    }
+  ],
+  "chua-bo-da": [
+    {
+      "src": "atlas/photos/chua-bo-da/0.webp",
+      "author": "Suthatthichchanquang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C3%A3o_t%E1%BB%AD_ch%C3%B9a_b%E1%BB%95_%C4%91%C3%A0.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-bo-da/1.webp",
+      "author": "Linhcandng ( thảo luận )",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:B%E1%BB%93_T%C3%A1t_Ph%E1%BB%95_Hi%E1%BB%81n,_ch%C3%B9a_Qu%C3%A1n_Th%E1%BA%BF_%C3%82m,_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg"
+    }
+  ],
+  "chua-vinh-nghiem-bn": [
+    {
+      "src": "atlas/photos/chua-vinh-nghiem-bn/0.webp",
+      "author": "ngocchat1014",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_V%C4%A9nh_Nghi%C3%AAm_-_Y%C3%AAn_D%C5%A9ng_-_B%E1%BA%AFc_Giang_-_panoramio_(24).jpg"
+    }
+  ],
+  "dia-dao-phu-tho-hoa": [
+    {
+      "src": "atlas/photos/dia-dao-phu-tho-hoa/0.webp",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%8Ba_%C4%91%E1%BA%A1o_Ph%C3%BA_Th%E1%BB%8D_H%C3%B2a,_th%C3%A1ng_4_n%C4%83m_2021_(4).jpg"
+    },
+    {
+      "src": "atlas/photos/dia-dao-phu-tho-hoa/1.webp",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%8Ba_%C4%91%E1%BA%A1o_Ph%C3%BA_Th%E1%BB%8D_H%C3%B2a,_th%C3%A1ng_4_n%C4%83m_2021_(5).jpg"
+    }
+  ],
+  "chua-vinh-nghiem-hcm": [
+    {
+      "src": "atlas/photos/chua-vinh-nghiem-hcm/0.webp",
+      "author": "trungydang",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chua_Vinh_nghiem,_tphcm_vietnam_-_panoramio_(1).jpg"
+    }
+  ],
+  "ho-tay": [
+    {
+      "src": "atlas/photos/ho-tay/0.webp",
+      "author": "Rungbachduong",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:West_Lake_(Hanoi).jpg"
+    }
+  ],
+  "ho-truc-bach": [
+    {
+      "src": "atlas/photos/ho-truc-bach/0.webp",
+      "author": "cloud.shepherd",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanoi_skyline_(22813421939).jpg"
+    },
+    {
+      "src": "atlas/photos/ho-truc-bach/1.webp",
+      "author": "Bùi Thế Tâm",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:HoTrucBach.JPG"
+    }
+  ],
+  "den-ngoc-son": [
+    {
+      "src": "atlas/photos/den-ngoc-son/0.webp",
+      "author": "Bùi Thụy Đào Nguyên",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_%C4%91%E1%BB%81n_Ng%E1%BB%8Dc_S%C6%A1n.jpg"
+    },
+    {
+      "src": "atlas/photos/den-ngoc-son/1.webp",
+      "author": "Casablanca1911 at Vietnamese Wikipedia",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:NNU_%C4%91%E1%BB%81n_Ng%E1%BB%8Dc_S%C6%A1n.jpg"
+    }
+  ],
+  "chua-tran-quoc": [
+    {
+      "src": "atlas/photos/chua-tran-quoc/0.webp",
+      "author": "Thang Nguyen",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Tr%E1%BA%A5n_Qu%E1%BB%91c,_H%C3%A0_N%E1%BB%99i.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-tran-quoc/1.webp",
+      "author": "Lưu Ly",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Tr%E1%BA%A5n_Qu%E1%BB%91c.jpg"
+    }
+  ],
+  "cot-co-ha-noi": [
+    {
+      "src": "atlas/photos/cot-co-ha-noi/0.webp",
+      "author": "Chinasaur",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_tower,_Hanoi.jpg"
+    }
+  ],
+  "chua-cau": [
+    {
+      "src": "atlas/photos/chua-cau/0.webp",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_(Ch%C3%B9a_C%E1%BA%A7u)_after_renovation_-_img_11.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-cau/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cau_Nhat_Ban.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-cau/2.webp",
+      "author": "Steffen Schmitz ( more photos )",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-cau/3.webp",
+      "author": "Steffen Schmitz ( more photos )",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-02.jpg"
+    }
+  ],
+  "buu-dien-sai-gon": [
+    {
+      "src": "atlas/photos/buu-dien-sai-gon/0.webp",
+      "author": "Steffen Schmitz ( more photos )",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Central_Post_Office,_2020-01_CN-01.jpg"
+    },
+    {
+      "src": "atlas/photos/buu-dien-sai-gon/1.webp",
+      "author": "Sketyl none This JPG graphic was created with GIMP .",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:B%C6%B0u_%C4%90i%E1%BB%87n,_S%C3%A0i_G%C3%B2n_(40632452613).jpg"
+    },
+    {
+      "src": "atlas/photos/buu-dien-sai-gon/2.webp",
+      "author": "Anne and David from Kent, England UK",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:B%C6%B0u_%C4%91i%E1%BB%87n_Trung_t%C3%A2m_S%C3%A0i_G%C3%B2n,_2018.jpg"
+    }
+  ],
+  "cho-ben-thanh": [
+    {
+      "src": "atlas/photos/cho-ben-thanh/0.webp",
+      "author": "MrTMan from Jyväskylä, Finland",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ben_Thanh_market_in_Vietnam_(340932410).jpg"
+    },
+    {
+      "src": "atlas/photos/cho-ben-thanh/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Ben_Thanh_market_2.jpg"
+    },
+    {
+      "src": "atlas/photos/cho-ben-thanh/2.webp",
+      "author": "trungydang",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%BFn_Th%C3%A0nh_market,_Ph%C6%B0%E1%BB%9Dng_B%E1%BA%BFn_Th%C3%A0nh,_Qu%E1%BA%ADn_1,_TPHCM,_Vi%E1%BB%87t_Nam_Ch%E1%BB%A3_B%E1%BA%BFn_Th%C3%A0nh_-_panoramio.jpg"
+    },
+    {
+      "src": "atlas/photos/cho-ben-thanh/3.webp",
+      "author": "NKSTTSSHNVN",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_B%E1%BA%BFn_Th%C3%A0nh_-_NKS.jpg"
+    }
+  ],
+  "nha-tho-duc-ba-sai-gon": [
+    {
+      "src": "atlas/photos/nha-tho-duc-ba-sai-gon/0.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_09.JPG"
+    },
+    {
+      "src": "atlas/photos/nha-tho-duc-ba-sai-gon/1.webp",
+      "author": "pham xuan nghi",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_Th%E1%BB%9D_%C4%90%E1%BB%A9c_B%C3%A0_S%C3%A0i_G%C3%B2n_002.jpg"
+    },
+    {
+      "src": "atlas/photos/nha-tho-duc-ba-sai-gon/2.webp",
+      "author": "pham xuan nghi",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_Th%E1%BB%9D_%C4%90%E1%BB%A9c_B%C3%A0_S%C3%A0i_G%C3%B2n_003.jpg"
+    }
+  ],
+  "chua-giac-lam": [
+    {
+      "src": "atlas/photos/chua-giac-lam/0.webp",
+      "author": "Phan Ba at vi.wikipedia",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:ChuaGiacLam02.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-giac-lam/1.webp",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Gi%C3%A1c_L%C3%A2m_n%C4%83m_2016_(3).jpg"
+    },
+    {
+      "src": "atlas/photos/chua-giac-lam/2.webp",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Gi%C3%A1c_L%C3%A2m_n%C4%83m_2016_(2).jpg"
+    }
+  ],
+  "chua-ngoc-hoang": [
+    {
+      "src": "atlas/photos/chua-ngoc-hoang/0.webp",
+      "author": "Ymblanter",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jade_Emperor_Pagoda_Saigon.jpg"
+    }
+  ],
+  "lang-ong-ba-chieu": [
+    {
+      "src": "atlas/photos/lang-ong-ba-chieu/0.webp",
+      "author": "Bùi Thụy Đào Nguyên",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mi%E1%BA%BFu_th%E1%BB%9D_L%C3%AA_V%C4%83n_Duy%E1%BB%87t.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-ong-ba-chieu/1.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/vi/0/03/C%E1%BB%95ng_ch%C3%ADnh_L%C4%83ng_%C3%94ng_B%C3%A0_Chi%E1%BB%83u_n%C4%83m_2015.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-ong-ba-chieu/2.webp",
+      "author": "Bùi Thụy Đào Nguyên",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_ch%C3%ADnh_L%C4%83ng_%C3%94ng_B%C3%A0_Chi%E1%BB%83u.jpg"
+    },
+    {
+      "src": "atlas/photos/lang-ong-ba-chieu/3.webp",
+      "author": "Bùi Thụy Đào Nguyên",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phong_c%E1%BA%A3nh_L%C4%83ng_%C3%94ng_B%C3%A0_Chi%E1%BB%83u.jpg"
+    }
+  ],
+  "thao-cam-vien": [
+    {
+      "src": "atlas/photos/thao-cam-vien/0.webp",
+      "author": "Hoangvantoanajc",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_n%C6%B0%E1%BB%9Bc_%E1%BB%9F_Th%E1%BA%A3o_C%E1%BA%A7m_Vi%C3%AAn.JPG"
+    },
+    {
+      "src": "atlas/photos/thao-cam-vien/1.webp",
+      "author": "Bùi Thụy Đào Nguyên",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:M%E1%BB%99t_ph%E1%BA%A7n_Th%E1%BA%A3o_C%E1%BA%A7m_Vi%C3%AAn_S%C3%A0i_G%C3%B2n.jpg"
+    },
+    {
+      "src": "atlas/photos/thao-cam-vien/2.webp",
+      "author": "K1eprongbuon812 ( talk )",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Voi_%E1%BB%9F_Th%E1%BA%A3o_C%E1%BA%A7m_Vi%C3%AAn_S%C3%A0i_G%C3%B2n_(Vi%E1%BB%87t_Nam).jpg"
+    }
+  ],
+  "chua-keo": [
+    {
+      "src": "atlas/photos/chua-keo/0.webp",
+      "author": "Daaé",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Chua_Keo_1.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-keo/1.webp",
+      "author": "Daaé",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Chua_Keo_3.jpg"
+    }
+  ],
+  "chua-chuong": [
+    {
+      "src": "atlas/photos/chua-chuong/0.webp",
+      "author": "Không rõ tác giả",
+      "license": "Xem trang nguồn",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ch%C3%B9a_Chu%C3%B4ng_H%C6%B0ng_Y%C3%AAn.jpg"
+    },
+    {
+      "src": "atlas/photos/chua-chuong/1.webp",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_V%E1%BA%A1n_Ph%C6%B0%E1%BB%9Bc,_B%C3%ACnh_T%C3%A2n_(chu%C3%B4ng_ch%C3%B9a),_th%C3%A1ng_12_n%C4%83m_2021_(2).jpg"
+    },
+    {
+      "src": "atlas/photos/chua-chuong/2.webp",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_V%E1%BA%A1n_Ph%C6%B0%E1%BB%9Bc,_B%C3%ACnh_T%C3%A2n_(chu%C3%B4ng_ch%C3%B9a),_th%C3%A1ng_12_n%C4%83m_2021_(1).jpg"
+    }
+  ],
+  "deo-pha-din": [
+    {
+      "src": "atlas/photos/deo-pha-din/0.webp",
+      "author": "ChieuTimViet",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A8o_Pha_%C4%90in_-_panoramio.jpg"
+    },
+    {
+      "src": "atlas/photos/deo-pha-din/1.webp",
+      "author": "ChieuTimViet",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A8o_Pha_%C4%90in_-_panoramio_(1).jpg"
+    }
+  ],
+  "sa-huynh": [
+    {
+      "src": "atlas/photos/sa-huynh/0.webp",
+      "author": "Hưng Hồ Bá",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sa_Hu%E1%BB%B3nh_-_Qu%E1%BA%A3ng_Ng%C3%A3i.jpg"
+    },
+    {
+      "src": "atlas/photos/sa-huynh/1.webp",
+      "author": "Eternal Dragon",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%A7m_N%C6%B0%E1%BB%9Bc_M%E1%BA%B7n,_Sa_Hu%E1%BB%B3nh.jpg"
+    },
+    {
+      "src": "atlas/photos/sa-huynh/2.webp",
+      "author": "NARA photo 111-CCV-41-CC80851",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Sa_Huynh_Base_under_construction,_November_1967.jpg"
+    }
+  ],
+  "hoang-sa": [
+    {
+      "src": "atlas/photos/hoang-sa/0.webp",
+      "author": "Crescent_Group,_Paracel_Islands,_2007-08-11.jpg : Swaminathan derivative work: Teofilo ( talk )",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Crescent_Group,_Paracel_Islands,_2007-08-11_retouched.jpg"
+    },
+    {
+      "src": "atlas/photos/hoang-sa/1.webp",
+      "author": "markxding",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paracel_Islands_banner_Triton_Island.jpg"
+    },
+    {
+      "src": "atlas/photos/hoang-sa/2.webp",
+      "author": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:ISS006-E-49554_-_View_of_the_Paracel_Islands.jpg"
+    },
+    {
+      "src": "atlas/photos/hoang-sa/3.webp",
+      "author": "ESA sentinel -2 via sentinel hub",
+      "license": "Attribution",
+      "source": "https://commons.wikimedia.org/wiki/File:Money_Island_(Paracel_Islands)_2023-04-04.jpg"
+    }
+  ],
+  "truong-sa": [
+    {
+      "src": "atlas/photos/truong-sa/0.webp",
+      "author": "Chau Ha ( User:Ha petit )",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Truong_Sa_lon.JPG"
+    },
+    {
+      "src": "atlas/photos/truong-sa/1.webp",
+      "author": "Viethavvh",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spratly_island_buddhist_pagoda.png"
+    },
+    {
+      "src": "atlas/photos/truong-sa/2.webp",
+      "author": "Viethavvh",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spraty_island_the_town_of_Tr%C6%B0%E1%BB%9Dng_Sa.png"
+    },
+    {
+      "src": "atlas/photos/truong-sa/3.webp",
+      "author": "Sentinel Hub EO Browser (ESA)",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sand_Cay_island.png"
     }
   ]
 }

@@ -90,6 +90,36 @@ describe('the bundled 3D lessons', () => {
     expect(buildPlan(byId('dien-bien')).props.some((p) => p.model === 'airstrip')).toBe(true);
   });
 
+  // CS-05: grass tufts fill open ground on a premodern or Vietnam table, never on a WW2 or Indochina battlefield.
+  it('scatters grass on the premodern and Vietnam tables only, off routes and out of water', () => {
+    for (const l of LESSONS) {
+      const plan = buildPlan(l);
+      const grass = plan.props.filter((p) => p.model === 'grass');
+      if (plan.kit === 'premodern' || plan.kit === 'vietnam') expect(grass.length, `${l.id} grass`).toBeGreaterThan(40);
+      else expect(grass.length, `${l.id} grass`).toBe(0);
+      const routes = scene(l).routes.map((r) => r.points as Pt[]);
+      for (const p of grass) {
+        expect(Math.min(...routes.map((r) => polyDist(p.x, p.z, r))), `${l.id} grass on a route`).toBeGreaterThanOrEqual(3.99);
+        for (const r of rivers(l)) expect(polyDist(p.x, p.z, r.pts), `${l.id} grass in a river`).toBeGreaterThanOrEqual(r.half + 1.49);
+      }
+    }
+  });
+
+  // CS-05 (rule 2): a route that crosses a river gets a bridge at the crossing; one that runs along the bank does not.
+  it('puts a bridge where a route crosses a river, inside the channel', () => {
+    for (const l of LESSONS) {
+      const plan = buildPlan(l);
+      for (const b of plan.bridges) {
+        const nearest = Math.min(...rivers(l).map((r) => polyDist(b.x, b.z, r.pts) - r.half));
+        expect(nearest, `${l.id} bridge at ${b.x},${b.z} is in the channel`).toBeLessThan(0);
+      }
+      if (rivers(l).length === 0) expect(plan.bridges.length, l.id).toBe(0);
+    }
+    // Rạch Gầm and Mông Nguyên march across water: their routes cross a river, so they get a bridge
+    expect(buildPlan(byId('rach-gam')).bridges.length).toBeGreaterThan(0);
+    expect(buildPlan(byId('khang-chien')).bridges.length).toBeGreaterThan(0);
+  });
+
   it('is deterministic: the same lesson (or a copy) gives an equal plan', () => {
     for (const l of LESSONS) {
       expect(buildPlan(l)).toEqual(buildPlan(l));
