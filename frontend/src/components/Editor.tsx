@@ -3,6 +3,7 @@
 import { Link, useNavigate } from '@tanstack/react-router';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { CAMERA_PRESETS, TERRAINS, isTimelineMode, modeLabel, playabilityIssues, validateLesson, type Section, type Status } from '../lib/lesson-schema';
+import { canPublish, verificationFindings } from '../lib/verification';
 import { exportLessonDocx, exportLessonPdf } from '../lib/docx-export';
 import { saveLesson, type AppLesson } from '../lib/storage';
 import type { SilkMapScene } from '../scene/silk-map';
@@ -47,6 +48,11 @@ export function Editor({ initial, teacher }: { initial: AppLesson; teacher: stri
   const [savedJson, setSavedJson] = useState(() => JSON.stringify(initial));
   const issues = useMemo(() => validateLesson(lesson), [lesson]);
   const hints = useMemo(() => playabilityIssues(lesson), [lesson]);
+  // CS-02: the Verification Gate. An intake draft is checked strictly (its supplied text is the whole corpus);
+  // a bundled lesson's ungrounded years are a warning the teacher reads and confirms.
+  const gate = useMemo(() => verificationFindings(lesson, { strictYears: Boolean(lesson.sourceReview) }), [lesson]);
+  const gateErrors = gate.filter((f) => f.level === 'error');
+  const gateWarnings = gate.filter((f) => f.level === 'warning');
   const dirty = JSON.stringify(lesson) !== savedJson;
   // Timeline-mode lessons have no table: their "scene" tab edits the timeline events instead.
   const timeline = isTimelineMode(lesson) || !lesson.simulation || !lesson.factions;
@@ -78,6 +84,12 @@ export function Editor({ initial, teacher }: { initial: AppLesson; teacher: stri
   const requestPublish = () => {
     if (lesson.sourceReview?.claimStatus === 'pending') {
       window.alert('Bài nháp đang có thông tin chờ đối chiếu. Hãy mở nguồn tham khảo và xác nhận đã kiểm tra trước khi phát hành.');
+      return;
+    }
+    // CS-02: the Verification Gate blocks publishing while a finding is an error.
+    if (!canPublish(gate)) {
+      setMessage({ text: `Chưa phát hành được: ${gateErrors.length} mục cần sửa (xem “Kiểm duyệt nội dung” bên dưới).`, tone: 'warn' });
+      document.getElementById('verification-gate')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
       return;
     }
     setConfirmPublish(true);
@@ -151,6 +163,24 @@ export function Editor({ initial, teacher }: { initial: AppLesson; teacher: stri
 
       <ReviewFlags lesson={lesson} />
 
+      {/* CS-02: the Verification Gate's findings, shown before publishing. */}
+      {(gateErrors.length > 0 || gateWarnings.length > 0) && (
+        <section id="verification-gate" className={`card mt-4 p-4 ${gateErrors.length ? 'bg-warn-tint' : ''}`} aria-label="Kiểm duyệt nội dung" aria-live="polite">
+          <h2 className="font-sans t-base font-semibold">
+            {gateErrors.length ? `Kiểm duyệt nội dung: ${gateErrors.length} mục chặn phát hành` : `Kiểm duyệt nội dung: ${gateWarnings.length} mục cần lưu ý`}
+          </h2>
+          <p className="mt-1 t-sm muted">Đối chiếu nguồn, niên đại và tên địa danh chủ quyền trước khi phát hành cho học sinh.</p>
+          <ul className="mt-2 flex flex-col gap-1.5 t-sm">
+            {[...gateErrors, ...gateWarnings].map((f, i) => (
+              <li key={i} className="flex gap-2">
+                <span className={`mt-0.5 inline-block h-2 w-2 flex-none rounded-full ${f.level === 'error' ? 'bg-[var(--color-action)]' : 'bg-[var(--color-warn)]'}`} aria-hidden="true" />
+                <span><strong>{f.where}:</strong> {f.message}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <div className="tabs mt-5" role="tablist">
         {TABS.map(([id, label]) => (
           <button key={id} type="button" role="tab" className="tab" aria-selected={tab === id} data-editor-tab={id} onClick={() => setTab(id)}>{id === 'scene' && timeline ? 'Trục thời gian' : label}</button>
@@ -177,7 +207,7 @@ export function Editor({ initial, teacher }: { initial: AppLesson; teacher: stri
         footer={
           <>
             <button type="button" className="btn btn-secondary" onClick={() => setConfirmPublish(false)}>Chưa phát hành</button>
-            <button type="button" id="btn-confirm-publish-submit" className="btn btn-primary" onClick={() => save('Đã dạy') && setConfirmPublish(false)}>Đồng ý phát hành</button>
+            <button type="button" id="btn-confirm-publish-submit" className="btn btn-primary" onClick={() => (canPublish(gate) ? save('Đã dạy') && setConfirmPublish(false) : (setConfirmPublish(false), requestPublish()))}>Đồng ý phát hành</button>
           </>
         }
       >

@@ -9,13 +9,13 @@ import {
 import type { DirectionalLight, Texture } from 'three';
 import type { Lesson, Point } from '../lib/lesson-schema';
 import { degrade, profileFor, type DeviceProfile } from '../lib/device';
-import { computeLessonDuration } from '../lib/timeline';
+import { sceneDuration } from '../lib/timeline';
 import { paintMap, paintTerrainBump, palette, riverWidth, routeReveal, sampleLine } from './artwork';
 import { normalizeCounts } from './counts';
 import { Overlay } from './labels';
 import { buildModel, MODEL_SIZE, type Part, type Tone } from './kit';
-import { buildArrows, buildAtmosphere, buildBackdrop, buildContactShadows, buildLights, buildSky, buildTable, buildTerrain, buildWater, type Disposables } from './look';
-import { buildPlan, PROP_SWITCHES, SEGMENT_LEN, type ModelKind, type PropSlot, type UnitSlot } from './plan';
+import { buildArrows, buildAtmosphere, buildBackdrop, buildBridges, buildContactShadows, buildEnvironment, buildLights, buildSky, buildTable, buildTerrain, buildWater, type Disposables } from './look';
+import { buildPlan, BRIDGE_DECK, PROP_SWITCHES, SEGMENT_LEN, type Bridge, type ModelKind, type PropSlot, type UnitSlot } from './plan';
 import { makeTerrain, polyDist, type Pt } from './terrain';
 
 export type Quality = 'high' | 'low';
@@ -42,7 +42,7 @@ const SHADOW: Partial<Record<ModelKind, number>> = {
   infantry: 1.1, musketeer: 1.1, rifleman: 1.1, elephant: 3.2, cannon: 1.7, howitzer: 2, tank: 2.6, tent: 2.6, hut: 2.4, tileHouse: 3.4, townHouse: 3.4,
   factory: 5, bunker: 2.4, watchtower: 2, bamboo: 1.4, broadleaf: 2.6, palm: 1.6, pine: 2, rock: 1.5, citadelGate: 3
 };
-const GROWS = new Set<ModelKind>(['tent', 'bamboo', 'broadleaf', 'palm', 'pine', 'rock']); // props that grow a little with the camera distance
+const GROWS = new Set<ModelKind>(['tent', 'bamboo', 'broadleaf', 'palm', 'pine', 'rock', 'grass']); // props that grow a little with the camera distance
 const MAX_UNITS = 160; // contact-shadow slots kept for units
 const WALKERS = new Set<ModelKind>(['infantry', 'musketeer', 'rifleman', 'elephant']);
 const METAL: Partial<Record<Tone, number>> = { bronze: 0.4, steel: 0.45 };
@@ -88,6 +88,7 @@ export class SilkMapScene {
   private arrows: ReturnType<typeof buildArrows>;
   private air: ReturnType<typeof buildAtmosphere>;
   private plan: ReturnType<typeof buildPlan>;
+  private bridges: Bridge[] = []; // CS-05: where a route crosses a river; units there walk on the deck
   private sky: ReturnType<typeof buildSky>;
   private backdrop: Texture;
   private shadows: ReturnType<typeof buildContactShadows>;
@@ -135,7 +136,7 @@ export class SilkMapScene {
     [this.container, this.options] = [container, options];
     this.profile = options.profile ?? profileFor('ok', '', 1);
     this.sim = options.lesson.simulation;
-    this.durationSeconds = computeLessonDuration(options.lesson.sections);
+    this.durationSeconds = sceneDuration(options.lesson.sections);
     this.colors = { a: options.lesson.factions.a.color, b: options.lesson.factions.b.color };
     this.counts = normalizeCounts(this.sim.unitCounts);
     const scene = this.sim.scene;
@@ -143,6 +144,7 @@ export class SilkMapScene {
     this.height = (x, z) => Math.max(relief(x, z), -0.6); // the table slab (look.ts) tops out at -0.95: never carve below it
     this.rivers = scene.features.filter((f) => f.type === 'river' && (f.points?.length ?? 0) >= 2).map((f) => ({ pts: f.points as Pt[], half: riverWidth(f) * 0.46 }));
     this.plan = buildPlan(options.lesson);
+    this.bridges = this.plan.bridges;
     const routesA = scene.routes.filter((r) => r.faction === 'a').map((route) => ({ route, nodes: sampleLine(route.points, 1) }));
     const base = scene.features.find((f) => (f.type === 'camp' || f.type === 'fort') && f.at);
     this.focus = routesA.length ? mean(routesA.map((r) => r.route.points.at(-1)!)) : base?.at ?? scene.formations?.a?.to ?? [0, 0];
@@ -175,12 +177,16 @@ export class SilkMapScene {
     this.backdrop = buildBackdrop(this.d, this.theme);
     this.world.add(this.sky);
     this.key = buildLights(this.world);
+    // CS-05: soft image-based fill on bronze, steel and lacquer. Skipped on a software rasteriser, where the
+    // PMREM prefilter is pure cost and the low profile already drops the atmosphere.
+    if (!this.software) buildEnvironment(this.d, this.renderer, this.world);
     this.world.add(buildTable(this.d, this.theme));
     const texture = (canvas: HTMLCanvasElement) => new CanvasTexture(canvas);
     const map = texture(paintMap(document.createElement('canvas'), { ...scene, kit: this.plan.kit }, this.theme));
     map.anisotropy = Math.min(8, this.renderer.capabilities.getMaxAnisotropy());
     this.world.add(buildTerrain(this.d, map, texture(paintTerrainBump(scene)), this.height, this.theme));
     this.water = buildWater(this.d, scene, this.height);
+    this.world.add(buildBridges(this.d, this.bridges, BRIDGE_DECK, this.theme)); // CS-05: a deck where a route crosses a river
     this.arrows = buildArrows(this.d, scene.routes, this.ground, this.colors);
     this.air = buildAtmosphere(this.d, scene, this.focus, this.plan.kit !== 'premodern');
     this.world.add(this.water.group, this.arrows.group, this.air.group);
@@ -212,6 +218,20 @@ export class SilkMapScene {
   private ground = (x: number, z: number) => this.height(x, z) - 0.25; // the terrain mesh is built at height - 0.25
   private at = (x: number, z: number, lift: number) => new Vector3(x, this.ground(x, z) + lift, z);
   private wet = (x: number, z: number) => this.rivers.some((r) => polyDist(x, z, r.pts) < r.half);
+
+  /**
+   * CS-05 (rule 2): the deck height at (x, z) when the point is on a bridge, else null. A unit on a bridge walks
+   * level on the deck instead of sinking into the carved river channel; off the bridge it follows the ground.
+   */
+  private deck(x: number, z: number): number | null {
+    for (const b of this.bridges) {
+      // distance along the river's normal (across the channel) and along the river (the bridge's length)
+      const across = Math.abs((x - b.x) * b.nx + (z - b.z) * b.nz);
+      const along = Math.abs((x - b.x) * b.nz - (z - b.z) * b.nx);
+      if (across <= b.half + 1.2 && along <= 3.2) return BRIDGE_DECK;
+    }
+    return null;
+  }
 
   private partsOf(model: ModelKind): Part[] {
     let parts = this.models.get(model);
@@ -352,7 +372,9 @@ export class SilkMapScene {
       const x = m ? m[0] / m[2] + (rx - m[0] / m[2]) * spread : rx, z = m ? m[1] / m[2] + (rz - m[1] / m[2]) * spread : rz;
       const moving = this.isPlaying && time > u.from && time < u.to;
       const bob = moving && WALKERS.has(u.model) ? Math.abs(Math.sin(now * 0.012 + u.phase * 6.283)) * (u.model === 'elephant' ? 0.12 : 0.3) : 0;
-      const g = this.ground(x, z), y = u.model === 'boat' ? g + 0.04 : this.wet(x, z) ? g + 0.06 : g; // boats float, walkers never sink in the river
+      const g = this.ground(x, z), deck = this.deck(x, z);
+      // CS-05: on a bridge the unit walks level on the deck; boats float; walkers never sink in the river.
+      const y = deck !== null ? deck : u.model === 'boat' ? g + 0.04 : this.wet(x, z) ? g + 0.06 : g;
       const sc = u.model === 'banner' ? this.bannerScale : u.model === 'boat' ? 1 + (this.scale - 1) * 0.4 : this.scale; // boats stay short of their neighbours
       this.put(b, i, x, y + bob, z, Math.atan2(-dx, -dz), sc); // models face -Z
       if (SHADOW[u.model] && shadow < this.shadowProps + MAX_UNITS) this.shadows.set(shadow++, x, g + 0.05, z, this.hidden.has(u.group) ? 0 : SHADOW[u.model]! * sc);
@@ -759,7 +781,7 @@ export class SilkMapScene {
     // Only a blocking modal stops the picture, and then time stops with it. Popovers do not.
     if (document.hidden || document.querySelector('.modal.active')) return;
     if (this.isPlaying) {
-      this.updateTimeline(this.currentTime + (dt / this.durationSeconds) * this.playbackSpeed);
+      this.updateTimeline(this.currentTime + (dt / Math.max(1, this.durationSeconds)) * this.playbackSpeed);
       this.water.tick(dt);
       this.air.tick(this.currentTime, now, dt);
       if (this.currentTime >= 1) this.pause();

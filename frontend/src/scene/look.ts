@@ -4,13 +4,15 @@ import {
   CanvasTexture, Color, DirectionalLight, DoubleSide, DynamicDrawUsage,
   Float32BufferAttribute, Group, HemisphereLight, InstancedBufferAttribute,
   InstancedBufferGeometry, InstancedMesh, LinearFilter, Matrix4, Mesh,
-  MeshStandardMaterial, NoColorSpace, PlaneGeometry, ShaderMaterial,
-  SphereGeometry, SRGBColorSpace
+  MeshStandardMaterial, NoColorSpace, PlaneGeometry, PMREMGenerator, ShaderMaterial,
+  SphereGeometry, SRGBColorSpace, Vector2
 } from 'three';
-import type { Material, Scene as ThreeScene, Texture } from 'three';
+import type { Material, Scene as ThreeScene, Texture, WebGLRenderer } from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import type { Scene } from '../lib/lesson-schema';
 import { ARROW, lineSection, palette, riverWidth, routeReveal, sampleLine, seededRandom, TABLE } from './artwork';
 import type { Palette } from './artwork';
+import { sampleHeight, sobelNormals } from './normal';
 
 export type Height = (x: number, z: number) => number;
 export type Disposables = { geometries: BufferGeometry[]; materials: Material[]; textures: Texture[] };
@@ -94,6 +96,27 @@ export function buildLights(scene: ThreeScene): DirectionalLight {
   return key;
 }
 
+/**
+ * CS-05: image-based lighting from a small procedural room (RoomEnvironment + PMREM), so bronze, steel and
+ * lacquer pick up soft reflections instead of reading as flat plastic. One texture per scene; the caller
+ * disposes it in destroy(). Returns null when the renderer cannot build it (never fatal).
+ */
+export function buildEnvironment(d: Disposables, renderer: WebGLRenderer, scene: ThreeScene): Texture | null {
+  try {
+    const pmrem = new PMREMGenerator(renderer);
+    const room = new RoomEnvironment();
+    const texture = pmrem.fromScene(room, 0.04).texture;
+    room.dispose();
+    pmrem.dispose();
+    d.textures.push(texture);
+    scene.environment = texture;
+    scene.environmentIntensity = 0.55; // a gentle fill: the key light still shapes the table
+    return texture;
+  } catch {
+    return null;
+  }
+}
+
 export function buildTable(d: Disposables, colors: Palette): Group {
   const group = new Group(), w = TABLE.width, h = TABLE.depth;
   type Part = [number, number, number, number, number, number, string];
@@ -175,6 +198,33 @@ function terrainSkirt(d: Disposables, surface: PlaneGeometry, colors: Palette): 
   return mesh;
 }
 
+/**
+ * CS-05: the terrain's normal map, from the lesson's own height field (Sobel), so the relief shades like real
+ * ground. `bump` (the old random-grain canvas) is kept as the fallback when the height field is unusable.
+ */
+export function buildNormalMap(d: Disposables, height: Height, bump: Texture): Texture {
+  try {
+    const w = 256, h = 198; // the table's 240 × 186 at ~1 sample per unit
+    const samples = sampleHeight(height, w, h, TABLE.width, TABLE.depth);
+    const px = sobelNormals(samples, w, h, TABLE.width / (w - 1), TABLE.depth / (h - 1));
+    const canvas = document.createElement('canvas');
+    canvas.width = w;
+    canvas.height = h;
+    const g = canvas.getContext('2d');
+    if (!g) return bump;
+    const image = g.createImageData(w, h);
+    image.data.set(px);
+    g.putImageData(image, 0, 0);
+    const texture = new CanvasTexture(canvas);
+    texture.colorSpace = NoColorSpace;
+    texture.needsUpdate = true;
+    d.textures.push(texture);
+    return texture;
+  } catch {
+    return bump;
+  }
+}
+
 export function buildTerrain(d: Disposables, map: Texture, bump: Texture, height: Height, colors: Palette = palette()): Mesh {
   for (const texture of [map, bump]) {
     if (!d.textures.includes(texture)) d.textures.push(texture);
@@ -183,6 +233,7 @@ export function buildTerrain(d: Disposables, map: Texture, bump: Texture, height
   bump.colorSpace = NoColorSpace;
   map.needsUpdate = true;
   bump.needsUpdate = true;
+  const normal = buildNormalMap(d, height, bump);
   const g = geometry(d, new PlaneGeometry(TABLE.width, TABLE.depth, COLS, ROWS));
   g.rotateX(-Math.PI / 2);
   const vertices = g.getAttribute('position');
@@ -194,7 +245,7 @@ export function buildTerrain(d: Disposables, map: Texture, bump: Texture, height
   }
   vertices.needsUpdate = true;
   g.computeVertexNormals();
-  const normal = g.getAttribute('normal');
+  const normals = g.getAttribute('normal');
   const rgb = new Float32Array(vertices.count * 3);
   const forest = new Color(colors.tones.leafDark), rock = new Color(colors.rock), tint = new Color();
   const relief = Math.max(8, peak);
@@ -202,7 +253,7 @@ export function buildTerrain(d: Disposables, map: Texture, bump: Texture, height
     const h = vertices.getY(i) + 0.25;
     const rise = smooth(0.75, relief * 0.56, h);
     const summit = smooth(relief * 0.53, relief * 0.96, h);
-    const slope = smooth(0.025, 0.42, 1 - normal.getY(i));
+    const slope = smooth(0.025, 0.42, 1 - normals.getY(i));
     tint.setRGB(1, 1, 1).lerp(forest, rise * 0.54).lerp(rock, summit * 0.75);
     tint.multiplyScalar(1 - 0.25 * slope * rise);
     rgb[i * 3] = tint.r;
@@ -212,7 +263,7 @@ export function buildTerrain(d: Disposables, map: Texture, bump: Texture, height
   g.setAttribute('color', new BufferAttribute(rgb, 3));
   g.computeBoundingSphere();
   const mesh = new Mesh(g, material(d, new MeshStandardMaterial({
-    map, bumpMap: bump, bumpScale: 0.15, vertexColors: true, roughness: 0.95
+    map, normalMap: normal, normalScale: new Vector2(0.85, 0.85), vertexColors: true, roughness: 0.95
   })));
   mesh.receiveShadow = true;
   mesh.add(terrainSkirt(d, g, colors));
@@ -275,6 +326,38 @@ export function buildContactShadows(d: Disposables, capacity: number): {
       }
     }
   };
+}
+
+/**
+ * CS-05: the bridges a route crosses a river on — a plank deck with two rails, level at `deck` height, laid along
+ * the river's normal so it spans the channel. One merged geometry per bridge, so the cost is one draw call each.
+ */
+export function buildBridges(d: Disposables, bridges: { x: number; z: number; half: number; nx: number; nz: number }[], deck: number, colors: Palette = palette()): Group {
+  const group = new Group();
+  if (!bridges.length) return group;
+  const plank = geometry(d, new BoxGeometry(1, 1, 1));
+  const wood = material(d, new MeshStandardMaterial({ color: colors.tones.wood, roughness: 0.86, metalness: 0.02 }));
+  const dark = material(d, new MeshStandardMaterial({ color: colors.tones.woodDark, roughness: 0.9, metalness: 0.02 }));
+  for (const b of bridges) {
+    const span = (b.half + 1.6) * 2, width = 5.4;
+    const angle = Math.atan2(b.nz, b.nx); // the deck runs along the river's normal (across the channel)
+    const deckMesh = new Mesh(plank, wood);
+    deckMesh.position.set(b.x, deck - 0.12, b.z);
+    deckMesh.rotation.set(0, -angle, 0);
+    deckMesh.scale.set(span, 0.24, width);
+    deckMesh.receiveShadow = true;
+    group.add(deckMesh);
+    // two rails along the deck's edges
+    for (const side of [-1, 1]) {
+      const off = side * (width / 2 - 0.25);
+      const r = new Mesh(plank, dark);
+      r.position.set(b.x - b.nz * off, deck + 0.42, b.z + b.nx * off);
+      r.rotation.set(0, -angle, 0);
+      r.scale.set(span, 0.16, 0.16);
+      group.add(r);
+    }
+  }
+  return group;
 }
 
 export function buildWater(d: Disposables, scene: Scene, height: Height): { group: Group; tick(delta: number): void } {

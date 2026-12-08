@@ -22,7 +22,8 @@
     "audit:mc": "node scripts/stats-mc-distribution.mjs",
     "atlas:test": "node --test tests/atlas/*.test.mjs",
     "atlas:harness": "vite --config scripts/atlas/harness/vite.config.mjs",
-    "atlas:shoot": "node scripts/atlas/harness/shoot.mjs"
+    "atlas:shoot": "node scripts/atlas/harness/shoot.mjs",
+    "atlas:review": "node scripts/atlas/photo-review.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.49.1",

@@ -29,7 +29,7 @@ export const MODEL_SIZE: Record<ModelKind, number> = {
   tileHouse: 4.8, citadelGate: 8, citadelWall: 4, townHouse: 6.5,
   factory: 7, bunker: 2.2, sandbags: 1.4, hedgehog: 1.8, trench: 0.9,
   airstrip: 0.15, rubble: 1, bamboo: 6.5, broadleaf: 5.5, palm: 6.5,
-  pine: 6, rock: 1.8, reed: 1.6,
+  pine: 6, rock: 1.8, reed: 1.6, grass: 1.1,
 };
 
 type P = [number, number, number];
@@ -547,6 +547,16 @@ export function buildModel(kind: ModelKind): Part[] {
           pole('leafDark', [x * 0.12, 0, z * 0.12], [x * 0.45, 1.36, z * 0.45], 0.065, 0.045, 5);
           ball('thatch', [x * 0.46, 1.45, z * 0.46], 0.13, 0.27, 0.13);
         }
+      }
+      break;
+
+    // CS-05: a tuft of grass — three blades fanning out of one root, the middle one tallest. Cheap (one merged
+    // geometry per tone) and scattered by plan.ts over open ground, so the table reads as a field, not a board.
+    case 'grass':
+      for (let i = 0; i < 3; i++) {
+        const a = (i - 1) * 0.5, h = 1.05 - Math.abs(i - 1) * 0.22;
+        leaf(i === 1 ? 'leafLight' : 'leaf', [Math.sin(a) * 0.1, 0, Math.cos(a) * 0.1], a,
+          0.34, 0.075, h, 0.16);
       }
       break;
   }

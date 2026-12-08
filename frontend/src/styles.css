@@ -226,6 +226,10 @@
   }
   .player-canvas-mount { position: relative; width: 100%; aspect-ratio: 16 / 10; min-height: 240px; touch-action: none; border-radius: 6px 6px 0 0; overflow: hidden; background: var(--silk-ivory); }
   .player-canvas-mount canvas { display: block; width: 100% !important; height: 100% !important; }
+  /* CS-05: the sand table alone on a projector (the F key or the button). The canvas fills the screen; the
+     controls stay under it, so a teacher can still pause and step. */
+  .player-frame.is-fullscreen { display: flex; flex-direction: column; height: 100vh; width: 100vw; border-radius: 0; border: 0; padding: 0; background: var(--color-lacquer-deep, #1b130e); }
+  .player-frame.is-fullscreen .player-canvas-mount { flex: 1 1 auto; aspect-ratio: auto; min-height: 0; border-radius: 0; }
   .seal-stamp {
     display: inline-flex;
     align-items: center;
