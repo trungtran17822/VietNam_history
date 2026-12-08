@@ -86,8 +86,6 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [pan, setPan] = useState({ x: 0, y: 0, scale: 1 });
   // CS-06C: hotspots closer than CLUSTER_GAP px on screen are drawn as one group marker (a count), so a small
-  // screen does not turn into a pile of overlapping pins. The group opens its first place; the list has them all.
-  // CS-06C: hotspots closer than CLUSTER_GAP px on screen are drawn as one group marker (a count), so a small
   // screen does not turn into a pile of overlapping pins. The group opens its list; every place keeps its own
   // hotspot element (hidden under the group marker), so search, links and tests still reach it.
   const [clusters, setClusters] = useState<{ id: string; left: string; top: string; ids: string[] }[]>([]);
@@ -261,17 +259,20 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
           (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
         }}
         onPointerMove={(e) => {
-          if (!dragRef.current || place || !stageRef.current) return;
-          const dx = e.clientX - dragRef.current.startX;
-          const dy = e.clientY - dragRef.current.startY;
-          if (Math.hypot(dx, dy) > 4) dragRef.current.moved = true;
+          // CS-00: one local read of the drag state. A pointermove can arrive after pointerup/cancel (or after
+          // the place opened) cleared it; reading `dragRef.current` twice let the second read see null.
+          const drag = dragRef.current;
+          if (!drag || place || !stageRef.current) return;
+          const dx = e.clientX - drag.startX;
+          const dy = e.clientY - drag.startY;
+          if (Math.hypot(dx, dy) > 4) drag.moved = true;
           const rect = stageRef.current.getBoundingClientRect();
           const maxPanX = (rect.width * (pan.scale - 1)) / 2 + 80;
           const maxPanY = (rect.height * (pan.scale - 1)) / 2 + 80;
           const next = {
             scale: pan.scale,
-            x: Math.max(-maxPanX, Math.min(maxPanX, dragRef.current!.origX + dx)),
-            y: Math.max(-maxPanY, Math.min(maxPanY, dragRef.current!.origY + dy)),
+            x: Math.max(-maxPanX, Math.min(maxPanX, drag.origX + dx)),
+            y: Math.max(-maxPanY, Math.min(maxPanY, drag.origY + dy)),
           };
           liveRef.current = next;
           paint(next);

@@ -231,6 +231,7 @@ Outcome tone from `student.positionScore`: identical to original → `perfect`; 
 - The comparison screen always shows the simulation notice (§7, F7).
 - Never present a simulated number as history. Do not invent specific historical figures in lesson content; label illustrative numbers as such.
 - Terrain labels are HTML overlays; never put Vietnamese text in canvas or geometry (glyph and NFC problems).
+- CS-02: the Verification Gate (`frontend/src/lib/verification.ts`) blocks publishing while a stage has no cited source (warning by default, error when sources are required), a source link is not HTTPS, a quote is empty without the "Cần bổ sung trích dẫn nguyên văn" note, a year/date is not in the lesson's own sources (error for an intake draft, warning for a bundled lesson), or a sovereignty name (Hoàng Sa, Trường Sa) is written wrong.
 
 ## 10. Verification
 
@@ -355,20 +356,20 @@ not expert-reviewed, like the lessons; every landmark carries `illustrative: tru
 **Current (S6, 2026-11-21): the atlas page is an AI illustration; the 3D map is on hold ("tạm thời").** By decision of the owner the page shows
 one AI picture of Viet Nam (`public/atlas/illustration-v2.webp`, 1024 × 1535, made by the owner with an AI tool, not expert-reviewed, not to
 geographic scale) instead of the 3D map. `scene.ts`, `AtlasView.tsx` and `public/atlas/terrain.png` stay on disk, unrouted and not imported
-by any route, so three.js is no longer loaded. The data (34 units, 2 archipelagos, 71 landmarks), the search, the URL contract and the lesson
+by any route, so three.js is no longer loaded. The data (34 units, 2 archipelagos, 127 landmarks), the search, the URL contract and the lesson
 links are unchanged.
 
 | Requirement | Status |
 |---|---|
 | The page shows the illustration with a hotspot (a real button, name on hover/focus, `aria-label`) on each of the 17 places the picture shows: 8 clearly recognisable (`ro`) and 9 guessed (`doan`, marked "?" until confirmed); Hoàng Sa and Trường Sa are on the picture and in the list | Built; E2E |
 | Mandatory labels: the caption "Ảnh minh hoạ do AI tạo, chưa kiểm duyệt: hình dạng lãnh thổ và vị trí công trình không theo tỉ lệ địa lý." under the picture, the content notice, the OSM credit (province and landmark data are ODbL) | Built; `scripts/check.sh` (caption and credit); E2E |
-| ANY id opens a card (71 landmarks, 34 units, Hoàng Sa, Trường Sa; `?place=<id>`, search, list, chips, strip, hotspot). A place the picture shows gets its crop (cut from the one image by id, `illustration-v2.json`, never above ~3× the source) and its hotspot lit; any other place gets the card without a picture and the note "Địa danh này chưa có trong ảnh minh hoạ" (images to be added later; no crop is invented for the other 56 landmarks) | Built; Vitest `places.test.ts`; `tests/atlas/illustration.test.mjs`; E2E |
+| ANY id opens a card (127 landmarks, 34 units, Hoàng Sa, Trường Sa; `?place=<id>`, search, list, chips, strip, hotspot). A place the picture shows gets its crop (cut from the one image by id, `illustration-v2.json`, never above ~3× the source) and its hotspot lit; any other place gets the card without a picture and the note "Địa danh này chưa có trong ảnh minh hoạ" (images to be added later; no crop is invented for the other 110 landmarks) | Built; Vitest `places.test.ts`; `tests/atlas/illustration.test.mjs`; E2E |
 | Search and kind chips filter the list and light the matching hotspots (strong matches) and dim the others; "Phóng to" and each crop open in a lightbox (with "Ảnh gốc độ phân giải thấp" when enlarged more than 2×) | Built; E2E |
 | Place card, lesson links both ways, student visibility, province card with its landmarks, keyboard combobox: as in the 3D version (shared `AtlasParts.tsx`) | Built; E2E |
 | Phone layout: the picture full width on top, the panel under it; hotspots 30 px | Built; E2E on phone-360 |
 | No three.js, no canvas on `#/atlas`; initial JS ≤ 200 KB gzip | `npm run budget`; E2E checks no canvas and no three.js request |
 
-**Open (S6)**: the 9 guessed spots need the owner's confirmation (`illustration-v2.json`, `confidence: "doan"`); the source picture is only 1024 px wide, so crops are soft (a ≥ 2048 px original would fix it); images for the 56 landmarks and the provinces the picture does not show will be added by the owner.
+**Open (S6)**: the 9 guessed spots need the owner's confirmation (`illustration-v2.json`, `confidence: "doan"`); the source picture is only 1024 px wide, so crops are soft (a ≥ 2048 px original would fix it); images for the 110 landmarks and the provinces the picture does not show will be added by the owner.
 
 ### 3D map (S3/S4): on hold since S6
 
@@ -378,7 +379,7 @@ links are unchanged.
 |---|---|
 | 34 province-level units in force since 1/7/2025 (25 tỉnh + 9 thành phố as of 20/9/2026), Hoàng Sa in Đà Nẵng, Trường Sa in Khánh Hòa | Built; unit tests |
 | Boundary data ≤ 400 KB gzip; terrain ≤ 2 MB | 37 KB gzip; `terrain.png` 1 MB |
-| Landmarks: UNESCO sites, special national relics, scenic sites, battlefields and capitals, with the 13 lesson-critical ids | 71 landmarks (9 World Heritage sites incl. Yên Tử 2025); unit tests |
+| Landmarks: UNESCO sites, special national relics, scenic sites, battlefields and capitals, with the 13 lesson-critical ids; CS-06B: at least 120 and every province-level unit covered | 127 landmarks in all 34 units (9 World Heritage sites incl. Yên Tử 2025), each with a local WebP photo set (224 photos, ≤ 80 KB each) and `verifiedImage` (false until a person checks it); unit tests |
 | Every landmark inside its province (coastal points within 10 km), ids unique kebab-case and disjoint from province ids, all strings NFC | Unit tests |
 | Diacritic-insensitive search, GeoGnos-style scoring, Levenshtein ≤ 2, kind filter, URL codec | Built; unit tests |
 | Renderer API `VietnamAtlasScene(container, { quality, onSelect })`: `setQuality`, `focusPlace(id \| null)`, `setFilter`, `setViewInsets`, `destroy` | Built |

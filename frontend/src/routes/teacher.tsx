@@ -1,5 +1,5 @@
 import { Link, createFileRoute, useNavigate } from '@tanstack/react-router';
-import { useMemo, useState, type FormEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { requireUser } from '../lib/guards';
 import { assessReferenceUrl, assessmentMessage, blankLesson, intakeLesson, type IntakeForm } from '../lib/intake';
 import { exportLessonDocx, exportLessonPdf } from '../lib/docx-export';
@@ -46,13 +46,13 @@ function TeacherDashboard() {
           <h1>Quản lý bài giảng</h1>
           <p className="mt-1 muted">Soạn, lên lịch và phát hành bài học cho học sinh. Học sinh chỉ thấy bài đã phát hành, đến đúng ngày.</p>
         </div>
-        <div className="flex flex-wrap gap-2">
-          <button id="btn-open-content-intake" type="button" className="btn btn-primary" onClick={() => setIntakeOpen(true)}>
-            <Icon name="book" /> Tạo bài từ tư liệu
+        {/* CS-10: one primary action stands alone; the secondary ways to start a lesson live in a menu, so the
+            toolbar stays calm on a desktop and a tablet alike. */}
+        <div className="flex flex-wrap items-center gap-2">
+          <button id="btn-create-lesson" type="button" className="btn btn-primary" onClick={createBlank}>
+            <Icon name="plus" /> Tạo bài giảng mới
           </button>
-          <button id="btn-create-lesson" type="button" className="btn btn-secondary" onClick={createBlank}>
-            <Icon name="plus" /> Bài giảng trống
-          </button>
+          <CreateMenu onBlank={createBlank} onIntake={() => setIntakeOpen(true)} />
         </div>
       </div>
 
@@ -157,6 +157,48 @@ function TeacherDashboard() {
 
 const EMPTY: IntakeForm = { title: '', content: '', sourceTitle: '', publisher: '', url: '', year: '', claim: '', aiInstruction: '' };
 const REQUIRED: (keyof IntakeForm)[] = ['title', 'content', 'sourceTitle', 'publisher', 'url', 'claim'];
+
+/** CS-10: the secondary ways to start a lesson, behind one button. */
+function CreateMenu({ onBlank, onIntake }: { onBlank: () => void; onIntake: () => void }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: MouseEvent | KeyboardEvent) => {
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !ref.current?.contains(e.target as Node)) setOpen(false);
+    };
+    document.addEventListener('mousedown', close);
+    document.addEventListener('keydown', close);
+    return () => {
+      document.removeEventListener('mousedown', close);
+      document.removeEventListener('keydown', close);
+    };
+  }, [open]);
+  return (
+    <div ref={ref} className="relative">
+      <button
+        type="button"
+        id="btn-open-content-intake"
+        className="btn btn-secondary"
+        aria-haspopup="menu"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <Icon name="book" /> Tạo từ tư liệu <Icon name="chevron" className="icon ml-1" />
+      </button>
+      {open && (
+        <div className="menu-popover absolute right-0 top-full z-30 mt-1 w-64" role="menu">
+          <button type="button" className="menu-item" role="menuitem" onClick={() => { setOpen(false); onIntake(); }}>
+            <span className="flex items-center gap-2"><Icon name="book" /> Tạo bài nháp từ tư liệu</span>
+          </button>
+          <button type="button" className="menu-item" role="menuitem" onClick={() => { setOpen(false); onBlank(); }}>
+            <span className="flex items-center gap-2"><Icon name="plus" /> Bài giảng trống</span>
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
 
 function IntakeModal({ open, onClose, teacher, onCreated }: { open: boolean; onClose: () => void; teacher: string; onCreated: (id: string) => void }) {
   const [form, setForm] = useState(EMPTY);

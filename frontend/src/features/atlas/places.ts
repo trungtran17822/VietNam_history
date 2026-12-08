@@ -1,4 +1,4 @@
-// The atlas's places without any map code: the 71 landmarks, the 34 province-level units and the two archipelagos, read straight from the
+// The atlas's places without any map code: the landmarks, the 34 province-level units and the two archipelagos, read straight from the
 // atlas JSON (no scene.ts, so no three.js). One id space, as in the 3D scene: lessons link to #/atlas?place=<id> and ANY of these ids opens a card.
 import landmarkJson from '../../content/atlas/landmarks.json';
 import topoJson from '../../content/atlas/provinces.topo.json';

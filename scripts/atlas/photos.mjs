@@ -212,6 +212,8 @@ async function main() {
     }
     if (entries.length) manifest[place.id] = entries;
     else delete manifest[place.id];
+    // Write after every place, so a timeout or a crash keeps the photos already fetched (a re-run skips them).
+    writeFileSync(manifestFile, `${JSON.stringify(manifest, null, 2)}\n`);
     console.log(`${place.id}: ${entries.length} ảnh`);
   }
   writeFileSync(manifestFile, `${JSON.stringify(manifest, null, 2)}\n`);

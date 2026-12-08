@@ -57,6 +57,24 @@ test('landmark ids are unique kebab-case and the required ones exist', () => {
     'dien-bien-phu', 'dinh-doc-lap', 'co-loa', 'hoang-thanh-thang-long', 'kinh-thanh-hue']) assert.ok(ids.includes(id), id);
 });
 
+// CS-06B: the atlas covers every province-level unit, and the count is at least the ~120 the backlog asks for.
+test('CS-06B: at least 120 landmarks, and every province-level unit has one', () => {
+  assert.ok(landmarks.length >= 120, `have ${landmarks.length} landmarks`);
+  const covered = new Set(landmarks.map((l) => l.provinceId));
+  const missing = provinces.map((p) => p.properties.id).filter((id) => !covered.has(id));
+  assert.deepEqual(missing, [], `units with no landmark: ${missing.join(', ')}`);
+});
+
+// CS-06B: every landmark carries the description layers the backlog asks for.
+test('CS-06B: every landmark has a summary and a kind', () => {
+  for (const l of landmarks) {
+    assert.ok(l.summary && l.summary.length >= 30, `${l.id} summary`); // recognition + history
+    assert.ok(KINDS.includes(l.kind), `${l.id} kind`); // the classification layer
+    // The detail layer (an era, a heritage line or a battle) is present on the historical sites; a natural
+    // wonder may carry none, so it is not required here.
+  }
+});
+
 test('every landmark has the §4.2 fields, sources with licenses, and the illustrative mark', () => {
   for (const l of landmarks) {
     assert.ok(l.name && l.summary.length >= 30 && l.summary.length <= 400, `${l.id} summary`);
