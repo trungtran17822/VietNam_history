@@ -233,6 +233,7 @@ Sắc thái kết quả theo `student.positionScore`: giống bản gốc → `p
 - Màn hình so sánh luôn hiện thông báo mô phỏng (mục 7, F7).
 - Không bao giờ trình bày số liệu mô phỏng như lịch sử. Không bịa số liệu lịch sử cụ thể trong nội dung bài học; ghi rõ con số nào là minh họa.
 - Nhãn địa hình là lớp phủ HTML; không bao giờ đặt chữ tiếng Việt trong canvas hoặc hình học (lỗi glyph và NFC).
+- CS-02: Cổng kiểm duyệt (`frontend/src/lib/verification.ts`) chặn phát hành khi một giai đoạn thiếu nguồn (cảnh báo mặc định, lỗi khi bắt buộc nguồn), liên kết nguồn không phải HTTPS, trích dẫn để trống mà thiếu ghi chú "Cần bổ sung trích dẫn nguyên văn", một năm/ngày không có trong chính nguồn của bài (lỗi với bài nháp từ tư liệu, cảnh báo với bài có sẵn), hoặc tên chủ quyền (Hoàng Sa, Trường Sa) viết sai.
 
 ## 10. Kiểm tra
 
@@ -243,6 +244,7 @@ Tự động, chạy trong CI ở mọi lần push (`npm test` trên máy):
 - Atlas (`npm run atlas:test`, `node:test`): 34 đơn vị, hai quần đảo, địa danh nằm trong tỉnh, id, NFC, dung lượng, chấm điểm tìm kiếm, mọi `atlasPlaceIds` của bài giảng trỏ tới địa danh có thật, và các điểm của ảnh minh hoạ (`tests/atlas/illustration.test.mjs`: id có thật, khung nằm trong ảnh, con trỏ → id, CSS ảnh cắt). Vitest `features/atlas/places.test.ts`: mọi id mở được thẻ.
 - Kiểm tra căn cứ (`node scripts/check-lesson-grounding.mjs`, cũng là bước 7 của `check.sh`): năm, ngày tháng, tên phiên âm và số thập phân trong bốn bài SGK đều có mặt trong `history_data/*.md`, và không có thuật ngữ nào đã biết là nằm ngoài nguồn.
 - Build + `npm run budget`: JS của lần vào đầu (entry + modulepreload) ≤ 200 KB gzip; three.js và atlas chỉ nằm trong chunk tải lười (từ S6 chunk atlas không còn three.js).
+- Service worker (`public/sw.js`, chỉ bản production): cache khung ứng dụng (cache-first cho tài nguyên có hash, trượt cache thì ra mạng, không bao giờ cache 404); điều hướng network-first và không bao giờ cache HTML, nên bản triển khai mới hiện ra ngay (bản đầu cache HTML rồi phục vụ chunk đã bị xoá, làm hỏng route tải lười: "Failed to fetch dynamically imported module"); worker mới xoá mọi cache cũ. `main.tsx` tải lại một lần khi gặp lỗi chunk cũ, có cờ phiên để không lặp.
 - E2E (`npm run test:e2e`, Playwright, máy tính 1280×720 và điện thoại 360×800): atlas (ảnh minh hoạ, điểm nóng → thẻ có ảnh cắt, lightbox, mọi id gồm cả id không có ảnh và Trường Sa, tìm kiếm và chip làm sáng điểm nóng, chọn bằng bàn phím, trạng thái URL qua tải lại trang, địa danh → bài giảng → địa danh, học sinh chỉ thấy bài đã phát hành, dòng chú thích AI và ghi công OSM, không có canvas và không có three.js), điều khiển giai đoạn 2 và nguồn, chạy trọn vòng hai lần cho cùng số liệu, bài chưa có biến, phiên lớp với một giáo viên và hai học sinh (thanh tỉ lệ, gửi lại thay thế, khảo sát, CSV, xoá), mã sai, máy chủ lớp không chạy, nhập nội dung, form soạn biến số (bài trống được thêm một biến số, phát hành và chạy đủ 6 giai đoạn theo hệ số của nó, hoàn tác/làm lại), không cuộn ngang ở 360 px.
 - Sau CI: Vercel (frontend) và Cloudflare (backend) triển khai từ `Staging` (preview/staging) và `main` (production); mỗi job tự bỏ qua kèm thông báo nếu thiếu secret ([docs/devops/DEPLOY.md](../devops/DEPLOY.md)).
 - Thủ công: `npm run dev:frontend` (Vite, cổng 8080), rồi đi qua 6 giai đoạn ở vai giáo viên và học sinh; kiểm tra `#/fonttest`.
@@ -356,20 +358,20 @@ là minh họa, chưa được chuyên gia duyệt như bài giảng; mỗi đ�
 **Hiện tại (S6, 21/11/2026): trang atlas là một ảnh minh hoạ do AI tạo; bản đồ 3D tạm hoãn.** Theo quyết định của chủ dự án, trang hiện một ảnh
 Việt Nam (`public/atlas/illustration-v2.webp`, 1024 × 1535, do chủ dự án tạo bằng công cụ AI, chưa được chuyên gia duyệt, không theo tỉ lệ
 địa lý) thay cho bản đồ 3D. `scene.ts`, `AtlasView.tsx` và `public/atlas/terrain.png` vẫn nằm trên đĩa, không gắn vào route nào và không
-được route nào import, nên three.js không còn được tải. Dữ liệu (34 đơn vị, 2 quần đảo, 71 địa danh), tìm kiếm, hợp đồng URL và liên kết
+được route nào import, nên three.js không còn được tải. Dữ liệu (34 đơn vị, 2 quần đảo, 127 địa danh), tìm kiếm, hợp đồng URL và liên kết
 bài giảng không đổi.
 
 | Yêu cầu | Trạng thái |
 |---|---|
 | Trang hiện ảnh minh hoạ với một điểm nóng (nút thật, hiện tên khi rê chuột/focus, có `aria-label`) trên mỗi trong 17 địa danh mà ảnh vẽ: 8 điểm nhận ra rõ (`ro`) và 9 điểm đoán (`doan`, đánh dấu "?" cho tới khi được xác nhận); Hoàng Sa và Trường Sa có trên ảnh và trong danh sách | Đã làm; E2E |
 | Nhãn bắt buộc: dòng "Ảnh minh hoạ do AI tạo, chưa kiểm duyệt: hình dạng lãnh thổ và vị trí công trình không theo tỉ lệ địa lý." dưới ảnh, dòng nội dung minh họa, ghi công OSM (dữ liệu tỉnh và địa danh theo ODbL) | Đã làm; `scripts/check.sh` (dòng chú thích và ghi công); E2E |
-| MỌI id đều mở được thẻ (71 địa danh, 34 đơn vị, Hoàng Sa, Trường Sa; `?place=<id>`, tìm kiếm, danh sách, chip, dải nổi bật, điểm nóng). Nơi ảnh có vẽ: thẻ dùng ảnh cắt (cắt từ một ảnh theo id, `illustration-v2.json`, không phóng quá khoảng 3 lần) và sáng điểm nóng; nơi khác: thẻ không ảnh kèm dòng "Địa danh này chưa có trong ảnh minh hoạ" (ảnh sẽ được bổ sung sau; không bịa ảnh cắt cho 56 địa danh còn lại) | Đã làm; Vitest `places.test.ts`; `tests/atlas/illustration.test.mjs`; E2E |
+| MỌI id đều mở được thẻ (127 địa danh, 34 đơn vị, Hoàng Sa, Trường Sa; `?place=<id>`, tìm kiếm, danh sách, chip, dải nổi bật, điểm nóng). Nơi ảnh có vẽ: thẻ dùng ảnh cắt (cắt từ một ảnh theo id, `illustration-v2.json`, không phóng quá khoảng 3 lần) và sáng điểm nóng; nơi khác: thẻ không ảnh kèm dòng "Địa danh này chưa có trong ảnh minh hoạ" (ảnh sẽ được bổ sung sau; không bịa ảnh cắt cho 110 địa danh còn lại) | Đã làm; Vitest `places.test.ts`; `tests/atlas/illustration.test.mjs`; E2E |
 | Tìm kiếm và chip loại lọc danh sách, làm sáng các điểm nóng khớp mạnh và làm mờ các điểm khác; "Phóng to" và từng ảnh cắt mở trong lightbox (kèm "Ảnh gốc độ phân giải thấp" khi phóng quá 2 lần) | Đã làm; E2E |
 | Thẻ địa danh, liên kết bài giảng hai chiều, học sinh chỉ thấy bài đã phát hành, thẻ tỉnh liệt kê địa danh, combobox bàn phím: như bản 3D (dùng chung `AtlasParts.tsx`) | Đã làm; E2E |
 | Bố cục điện thoại: ảnh rộng hết khung ở trên, bảng ở dưới; điểm nóng 30 px | Đã làm; E2E phone-360 |
 | Không có three.js, không có canvas ở `#/atlas`; JS ban đầu ≤ 200 KB gzip | `npm run budget`; E2E kiểm không có canvas và không có request three.js |
 
-**Còn mở (S6)**: chín điểm đoán chờ chủ dự án xác nhận (`illustration-v2.json`, `confidence: "doan"`); ảnh nguồn chỉ rộng 1024 px nên ảnh cắt hơi mềm (bản gốc từ 2048 px trở lên sẽ khắc phục); ảnh cho 56 địa danh và các tỉnh ảnh không vẽ sẽ do chủ dự án bổ sung.
+**Còn mở (S6)**: chín điểm đoán chờ chủ dự án xác nhận (`illustration-v2.json`, `confidence: "doan"`); ảnh nguồn chỉ rộng 1024 px nên ảnh cắt hơi mềm (bản gốc từ 2048 px trở lên sẽ khắc phục); ảnh cho 110 địa danh và các tỉnh ảnh không vẽ sẽ do chủ dự án bổ sung.
 
 ### Bản đồ 3D (S3/S4): tạm hoãn từ S6
 
@@ -379,7 +381,7 @@ bài giảng không đổi.
 |---|---|
 | 34 đơn vị cấp tỉnh từ 1/7/2025 (25 tỉnh + 9 thành phố tính đến 20/9/2026), Hoàng Sa thuộc Đà Nẵng, Trường Sa thuộc Khánh Hòa | Đã làm; unit test |
 | Dữ liệu ranh giới ≤ 400 KB gzip; địa hình ≤ 2 MB | 37 KB gzip; `terrain.png` 1 MB |
-| Địa danh: di sản UNESCO, di tích quốc gia đặc biệt, danh thắng, chiến trường và kinh đô, có đủ 13 id bài giảng cần | 71 địa danh (9 di sản thế giới, có Yên Tử 2025); unit test |
+| Địa danh: di sản UNESCO, di tích quốc gia đặc biệt, danh thắng, chiến trường và kinh đô, có đủ 13 id bài giảng cần; CS-06B: tối thiểu 120 và phủ đủ mọi đơn vị tỉnh/thành | 127 địa danh ở cả 34 đơn vị (9 di sản thế giới, có Yên Tử 2025), mỗi nơi có bộ ảnh WebP cục bộ (224 ảnh, ≤ 80 KB/ảnh) và `verifiedImage` (false cho tới khi có người kiểm duyệt); unit test |
 | Mỗi địa danh nằm trong tỉnh của nó (điểm sát bờ trong 10 km), id kebab-case duy nhất, không trùng id tỉnh, chuỗi NFC | Unit test |
 | Tìm kiếm bỏ dấu, chấm điểm kiểu GeoGnos, Levenshtein ≤ 2, lọc theo loại, mã hoá URL | Đã làm; unit test |
 | API renderer `VietnamAtlasScene(container, { quality, onSelect })`: `setQuality`, `focusPlace(id \| null)`, `setFilter`, `setViewInsets`, `destroy` | Đã làm |

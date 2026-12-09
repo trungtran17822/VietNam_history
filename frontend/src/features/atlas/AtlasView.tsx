@@ -33,8 +33,10 @@ export function AtlasView({ search, onSearch }: { search: AtlasSearch; onSearch:
 
   useEffect(() => {
     let scene: VietnamAtlasScene;
+    const map = mapRef.current;
+    if (!map) return; // CS-00: never construct the scene on a null mount
     try {
-      scene = new VietnamAtlasScene(mapRef.current!, {
+      scene = new VietnamAtlasScene(map, {
         quality,
         onSelect: (id) => {
           focused.current = id;
@@ -57,7 +59,8 @@ export function AtlasView({ search, onSearch }: { search: AtlasSearch; onSearch:
   // On phones the panel is a sheet over the map: the scene centres the camera above it and keeps
   // labels out from under the "Toàn quốc" button.
   useEffect(() => {
-    const panel = panelRef.current!, map = mapRef.current!, home = homeRef.current!;
+    const panel = panelRef.current, map = mapRef.current, home = homeRef.current;
+    if (!panel || !map || !home) return; // CS-00: the insets observer needs all three elements
     const ro = new ResizeObserver(() => {
       const origin = map.getBoundingClientRect(), b = home.getBoundingClientRect();
       sceneRef.current?.setViewInsets({

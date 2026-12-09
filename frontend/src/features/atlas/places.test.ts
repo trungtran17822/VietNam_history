@@ -4,12 +4,12 @@ import { ARCHIPELAGOS, KIND_COLORS, LANDMARKS, PROVINCES, REGIONS, placeOf } fro
 import { KINDS } from './search';
 
 describe('places: one id space for the whole atlas', () => {
-  it('has 71 landmarks, 34 province-level units and the two archipelagos', () => {
-    expect(LANDMARKS).toHaveLength(71);
+  it('has at least 120 landmarks, 34 province-level units and the two archipelagos', () => {
+    expect(LANDMARKS.length).toBeGreaterThanOrEqual(120);
     expect(PROVINCES).toHaveLength(34);
     expect(ARCHIPELAGOS.map((a) => a.id).sort()).toEqual(['hoang-sa', 'truong-sa']);
     expect(PROVINCES.every((p) => REGIONS.includes(p.region))).toBe(true);
-    expect(new Set([...LANDMARKS, ...PROVINCES, ...ARCHIPELAGOS].map((x) => x.id)).size).toBe(107); // no id is used twice
+    expect(new Set([...LANDMARKS, ...PROVINCES, ...ARCHIPELAGOS].map((x) => x.id)).size).toBe(LANDMARKS.length + 34 + 2); // no id is used twice
   });
 
   it('placeOf opens every id (lessons link to #/atlas?place=<id>) and nothing else', () => {

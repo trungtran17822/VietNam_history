@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { webcrypto } from 'node:crypto';
-import { handle, purgeExpired, CODE_ALPHABET, MAX_ANSWERS, SESSION_TTL_MS, RETENTION_MS } from '../src/handlers.js';
+import { handle, overBudget, purgeExpired, CODE_ALPHABET, MAX_ANSWERS, RATE_LIMIT, SESSION_TTL_MS, RETENTION_MS } from '../src/handlers.js';
 import { MemoryStore } from '../src/store.js';
 
 globalThis.crypto ??= webcrypto;
@@ -292,4 +292,28 @@ test('unknown routes and methods', async () => {
   assert.equal((await call('GET', '/nope')).status, 404);
   assert.equal((await call('GET', '/api/sessions')).status, 405);
   assert.equal((await call('POST', '/api/health')).status, 405);
+});
+
+test('CS-04: one client address gets a request budget per minute, and the window slides', async () => {
+  const ip = '203.0.113.7';
+  const req = () => new Request('http://api.test/api/health', { headers: { 'CF-Connecting-IP': ip } });
+  const t0 = Date.UTC(2026, 10, 3, 2, 0, 0);
+  for (let i = 0; i < RATE_LIMIT.max; i++) assert.equal(overBudget(req(), t0 + i), false, `request ${i + 1}`);
+  assert.equal(overBudget(req(), t0 + RATE_LIMIT.max), true, 'one over the budget');
+  // A minute later the first requests have left the window.
+  assert.equal(overBudget(req(), t0 + RATE_LIMIT.windowMs + 1), false);
+  // Another address is unaffected.
+  const other = new Request('http://api.test/api/health', { headers: { 'CF-Connecting-IP': '198.51.100.9' } });
+  assert.equal(overBudget(other, t0 + RATE_LIMIT.max), false);
+});
+
+test('CS-04: a flood gets 429 with a Vietnamese message, and the CORS headers stay', async () => {
+  const { call } = setup();
+  const headers = { 'CF-Connecting-IP': '203.0.113.8' };
+  let last;
+  for (let i = 0; i <= RATE_LIMIT.max; i++) last = await call('GET', '/api/health', { headers, origin: 'http://localhost:8080' });
+  assert.equal(last.status, 429);
+  assert.equal(last.data.error, 'rate_limited');
+  assert.equal(last.data.message, 'Bạn thao tác quá nhanh. Chờ một lát rồi thử lại.');
+  assert.equal(last.headers.get('Access-Control-Allow-Origin'), 'http://localhost:8080');
 });

@@ -57,6 +57,24 @@ test('landmark ids are unique kebab-case and the required ones exist', () => {
     'dien-bien-phu', 'dinh-doc-lap', 'co-loa', 'hoang-thanh-thang-long', 'kinh-thanh-hue']) assert.ok(ids.includes(id), id);
 });
 
+// CS-06B: the atlas covers every province-level unit, and the count is at least the ~120 the backlog asks for.
+test('CS-06B: at least 120 landmarks, and every province-level unit has one', () => {
+  assert.ok(landmarks.length >= 120, `have ${landmarks.length} landmarks`);
+  const covered = new Set(landmarks.map((l) => l.provinceId));
+  const missing = provinces.map((p) => p.properties.id).filter((id) => !covered.has(id));
+  assert.deepEqual(missing, [], `units with no landmark: ${missing.join(', ')}`);
+});
+
+// CS-06B: every landmark carries the description layers the backlog asks for.
+test('CS-06B: every landmark has a summary and a kind', () => {
+  for (const l of landmarks) {
+    assert.ok(l.summary && l.summary.length >= 30, `${l.id} summary`); // recognition + history
+    assert.ok(KINDS.includes(l.kind), `${l.id} kind`); // the classification layer
+    // The detail layer (an era, a heritage line or a battle) is present on the historical sites; a natural
+    // wonder may carry none, so it is not required here.
+  }
+});
+
 test('every landmark has the §4.2 fields, sources with licenses, and the illustrative mark', () => {
   for (const l of landmarks) {
     assert.ok(l.name && l.summary.length >= 30 && l.summary.length <= 400, `${l.id} summary`);
@@ -130,4 +148,24 @@ test('lessons and places link both ways: every atlasPlaceIds value is a landmark
     for (const id of lesson.atlasPlaceIds) assert.ok(places.has(id), `${lesson.id} → unknown atlas place "${id}"`);
   }
   // The other direction (landmark.lessonIds → a bundled lesson) is checked in the §4.2 fields test above.
+});
+
+// CS-06A: the atlas photos are local WebP files listed with their credit; nothing is fetched at runtime.
+test('atlas photos are local WebP files under 80 KB, each with author and licence', () => {
+  const manifest = JSON.parse(readFileSync(new URL('photos.json', dir), 'utf8'));
+  const ids = new Set([...landmarks.map((l) => l.id), 'hoang-sa', 'truong-sa']);
+  let count = 0;
+  for (const [id, photos] of Object.entries(manifest)) {
+    assert.ok(ids.has(id), `${id} is a landmark or archipelago`);
+    assert.ok(Array.isArray(photos) && photos.length >= 1 && photos.length <= 4, `${id} has 1-4 photos`);
+    for (const p of photos) {
+      assert.match(p.src, new RegExp(`^atlas/photos/${id}/\\d+\\.webp$`), `${id} src`);
+      const file = new URL(p.src.replace(/^atlas\//, ''), pub);
+      const size = statSync(file).size;
+      assert.ok(size > 0 && size <= 80 * 1024, `${p.src} is ${size} bytes`);
+      assert.ok(p.author && p.license && /^https:\/\//.test(p.source), `${p.src} has author, licence and source`);
+      count++;
+    }
+  }
+  assert.ok(count >= 60, `at least 60 local photos (have ${count})`);
 });

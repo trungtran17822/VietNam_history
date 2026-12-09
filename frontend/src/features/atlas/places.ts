@@ -1,4 +1,4 @@
-// The atlas's places without any map code: the 71 landmarks, the 34 province-level units and the two archipelagos, read straight from the
+// The atlas's places without any map code: the landmarks, the 34 province-level units and the two archipelagos, read straight from the
 // atlas JSON (no scene.ts, so no three.js). One id space, as in the 3D scene: lessons link to #/atlas?place=<id> and ANY of these ids opens a card.
 import landmarkJson from '../../content/atlas/landmarks.json';
 import topoJson from '../../content/atlas/provinces.topo.json';
@@ -17,10 +17,10 @@ export const ARCHIPELAGO_DETAILS: Record<string, { summary: string; heritageYear
     summary: 'Quần đảo tiền tiêu trên Biển Đông, trực thuộc thành phố Đà Nẵng. Từ thế kỷ XVII, các chúa Nguyễn đã lập Đội Hoàng Sa ra khai thác, dựng bia và xác lập chủ quyền liên tục của Việt Nam.',
     heritageYear: 'Chủ quyền biển đảo thiêng liêng',
     realPhotos: [
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Paracel_Islands_NASA.jpg?width=1280',
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Woody_Island_Paracel.jpg?width=1280',
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Pattle_Island_Paracels.jpg?width=1280',
-      'https://commons.wikimedia.org/wiki/Special:FilePath/South_China_Sea_reef.jpg?width=1280'
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Crescent_Group,_Paracel_Islands,_2007-08-11_retouched.jpg?width=1280',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Paracel_Islands_banner_Triton_Island.jpg?width=1280',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/ISS006-E-49554_-_View_of_the_Paracel_Islands.jpg?width=1280',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Money_Island_(Paracel_Islands)_2023-04-04.jpg?width=1280'
     ],
     battles: [
       { period: 'Thế kỷ XVII – XVIII', name: 'Hoạt động của Đội Hoàng Sa – Bắc Hải', detail: 'Chúa Nguyễn cử dân binh ra đo đạc hải trình, cắm mốc, dựng bia chủ quyền và cứu hộ tàu thuyền.' },
@@ -35,10 +35,10 @@ export const ARCHIPELAGO_DETAILS: Record<string, { summary: string; heritageYear
     summary: 'Quần đảo chiến lược ở phía Nam Biển Đông, trực thuộc tỉnh Khánh Hòa. Nhà nước Việt Nam đã quản lý, thực thi chủ quyền liên tục qua các thời kỳ lịch sử từ triều Nguyễn đến nay.',
     heritageYear: 'Chủ quyền biển đảo thiêng liêng',
     realPhotos: [
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Truong_Sa_Lon_Island.jpg?width=1280',
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Spratly_Island_lighthouse.jpg?width=1280',
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Sinh_Ton_Island.jpg?width=1280',
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Song_Tu_Tay_Island.jpg?width=1280'
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Truong_Sa_lon.JPG?width=1280',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Spratly_island_buddhist_pagoda.png?width=1280',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Spraty_island_the_town_of_Tr%C6%B0%E1%BB%9Dng_Sa.png?width=1280',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Sand_Cay_island.png?width=1280'
     ],
     battles: [
       { period: 'Thế kỷ XIX', name: 'Triều Nguyễn vẽ bản đồ Đại Nam nhất thống toàn đồ', detail: 'Ghi nhận Vạn Lý Trường Sa thuộc lãnh hải Việt Nam cùng hoạt động tuần tra của thủy quân.' },

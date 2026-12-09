@@ -12,6 +12,7 @@ import { getQuizAnswers, saveStudentRun, type AppLesson } from '../lib/storage';
 import { ClassPanel, Survey, submitChoices, submitQuizAnswers, surveyVisible } from './ClassPanel';
 import { OpinionSummary } from './OpinionSummary';
 import { QuizQuestions } from './QuizQuestions';
+import { choicesKey, NO_CHANGE_NOTE, NO_VISIBLE_CHANGE_NOTE, VARIATION_NOTE, variationOf, type VariationLesson } from '../lib/variation';
 import { Player, type SceneHandle } from './Player';
 import { DongSonProgressIcon, DongSonWatermark, Icon, Modal, SIMULATION_NOTICE, SIMULATION_NOTICE_NOTE } from './ui';
 
@@ -43,6 +44,14 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
   const firstRender = useRef(true);
 
   const result = useMemo(() => (step >= 5 && hasVariables ? calculate(lesson, choices) : null), [step, lesson, choices, hasVariables]);
+  // Stage 4: the table follows the choices. Computed only on that stage and only when the choices change,
+  // never per progress tick; the Player is keyed by the choices so its scene is rebuilt when they change.
+  const sandKey = choicesKey(lesson, choices);
+  const variation = useMemo(
+    () => (step === 4 && hasVariables && !timeline ? variationOf(lesson as VariationLesson & AppLesson, choices) : null),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [step === 4, lesson, sandKey, hasVariables, timeline]
+  );
   useEffect(() => {
     if (result && step === 5) saveStudentRun(lesson.id, result);
   }, [result, step, lesson.id]);
@@ -204,7 +213,22 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
         {step === 4 && (
           <section id="screen-sim-custom" className="screen-view active grid grid-cols-1 gap-5 lg:grid-cols-[minmax(0,1fr)_22rem]">
             <div>
-              <Player lesson={lesson} prefix="custom" badge={timeline ? 'Trục thời gian theo lựa chọn của em' : 'Sa bàn theo lựa chọn của em'} />
+              <Player key={timeline ? undefined : sandKey} lesson={variation?.lesson ?? lesson} prefix="custom" badge={timeline ? 'Trục thời gian theo lựa chọn của em' : 'Sa bàn theo lựa chọn của em'} />
+              {variation && (
+                <section id="sand-table-changes" className="card mt-3 p-4" aria-label="Trên sa bàn này khác gì bản gốc">
+                  <h3 className="t-lg font-semibold">Trên sa bàn này khác gì bản gốc</h3>
+                  {variation.changes.length > 0 ? (
+                    <ul className="mt-2 flex list-disc flex-col gap-1 pl-5">
+                      {variation.changes.map((line) => (
+                        <li key={line} className="sand-table-change">{line}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="sand-table-change mt-2">{variation.identical ? NO_CHANGE_NOTE : NO_VISIBLE_CHANGE_NOTE}</p>
+                  )}
+                  <p className="mt-2 t-sm muted">{VARIATION_NOTE}</p>
+                </section>
+              )}
             </div>
             <aside className="flex flex-col gap-3">
               <h3 className="t-lg font-semibold">Phương án của em</h3>

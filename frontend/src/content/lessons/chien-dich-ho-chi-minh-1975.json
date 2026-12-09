@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 1,
+  "revision": 2,
   "id": "chien-dich-ho-chi-minh-1975",
   "era": "1975",
   "atlasPlaceIds": [
@@ -252,6 +252,7 @@
     ],
     "scene": {
       "terrain": "urban",
+      "kit": "vietnam",
       "labels": [
         {
           "text": "Dinh Độc Lập",

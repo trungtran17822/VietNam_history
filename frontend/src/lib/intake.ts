@@ -108,10 +108,12 @@ export function intakeLesson(form: IntakeForm, assessment: Assessment, teacher: 
       source: {
         book: form.sourceTitle,
         chapter: form.year ? `Năm ${form.year}` : '',
+        // CS-02: the teacher's claim is the quote; the supplied content is kept in the note so the Verification
+        // Gate checks the draft's years against everything the teacher actually gave, not only the claim line.
         quote: form.claim,
         url: form.url,
         publisher: form.publisher,
-        note: `${recognition} Tình trạng kiểm chứng nội dung: chờ giáo viên đối chiếu trực tiếp.`
+        note: `${recognition} Nội dung giáo viên cung cấp: ${form.content} Tình trạng kiểm chứng nội dung: chờ giáo viên đối chiếu trực tiếp.`
       }
     }],
     privateNotes: form.aiInstruction ? `YÊU CẦU BIÊN TẬP CHO AI (được lưu để xử lý khi kết nối dịch vụ AI):\n${form.aiInstruction}` : '',

@@ -25,7 +25,9 @@ test('FR-019: class server down, every stage still works and the teacher is told
 
 test('US5: intake validates input, creates a draft, and blocks publishing until the source is checked', async ({ page }) => {
   await login(page, 'teacher');
+  // CS-10: the secondary ways to start a lesson live in a menu behind one button.
   await page.click('#btn-open-content-intake');
+  await page.getByRole('menuitem', { name: 'Tạo bài nháp từ tư liệu' }).click();
   const form = page.locator('#form-content-intake');
   await expect(form).toBeVisible();
 

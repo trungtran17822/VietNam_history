@@ -286,11 +286,11 @@ describe('comparison rows', () => {
 describe('the four SGK lessons (ported from origin/Process)', () => {
   test('there are four, none is the pilot, none points at the Viet Nam atlas', () => {
     expect(sgkLessons.map(([path]) => idOf(path)).sort()).toEqual([...SGK_IDS].sort());
-    for (const [, json] of sgkLessons) {
+    for (const [path, json] of sgkLessons) {
       const l = json as Lesson;
       expect(l.isPilot).toBe(false);
       expect(l.atlasPlaceIds).toBeUndefined();
-      expect(l.revision).toBe(1);
+      expect(l.revision).toBe(idOf(path) === 'bai-4-chien-tranh-the-gioi-2' ? 2 : 1); // bai-4 got a new sand table (revision 2)
     }
   });
 

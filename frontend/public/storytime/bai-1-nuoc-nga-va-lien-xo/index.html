@@ -131,9 +131,21 @@
     .toc-item-meta { font-family: var(--font-mono); font-size: 10.5px; color: var(--brass); margin-bottom: 2px; }
     .toc-item-name { font-size: 12.5px; font-weight: 600; line-height: 1.35; }
 
+    /* 0. Bottom Edge Content Label (prototype notice, always visible) */
+    .content-notice {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 25;
+      height: 22px; display: flex; align-items: center; justify-content: center;
+      padding: 0 12px;
+      background: var(--glass-deep);
+      border-top: 1px solid var(--border-brass);
+      color: var(--ivory);
+      font-family: var(--font-sans); font-size: 11.5px; font-weight: 500;
+      letter-spacing: 0.02em; line-height: 1; white-space: nowrap;
+    }
+
     /* 4. Bottom-Center Floating Subtitle Card + SGK Box */
     .subtitle-dock {
-      position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+      position: fixed; bottom: 34px; left: 50%; transform: translateX(-50%);
       width: min(740px, calc(100vw - 36px)); z-index: 15;
       display: flex; flex-direction: column; align-items: center; gap: 8px; pointer-events: none;
     }
@@ -180,13 +192,15 @@
     @media (max-width: 780px) {
       .pill-btn span { display: none; }
       .top-badge { padding: 6px 10px; gap: 6px; }
-      .subtitle-dock { width: calc(100vw - 24px); bottom: 12px; }
+      .subtitle-dock { width: calc(100vw - 24px); bottom: 34px; }
       .subtitle-text { font-size: 13px; }
     }
   </style>
 </head>
 <body>
   <canvas id="stage-canvas"></canvas>
+
+  <div class="content-notice">Nội dung minh họa, chưa được chuyên gia duyệt</div>
 
   <div id="stories-bar" class="stories-bar" aria-label="Tiến trình bài học"></div>
 
@@ -561,8 +575,17 @@
       tocList.appendChild(item);
     });
 
+    // CS-03: a software rasteriser or a weak GPU draws the 2D story at 1x pixels (the same profile as the sand table).
+    const lowPower = (() => {
+      try {
+        const probe = document.createElement('canvas').getContext('webgl2') || document.createElement('canvas').getContext('webgl');
+        const ext = probe && probe.getExtension('WEBGL_debug_renderer_info');
+        const info = ext ? String(probe.getParameter(ext.UNMASKED_RENDERER_WEBGL) || '') : '';
+        return /swiftshader|llvmpipe|softpipe|software|basic render|offscreen|mali-[4-9]|mali-t|adreno [2-6]|intel\(r\) hd graphics [2-5]/i.test(info);
+      } catch (e) { return false; }
+    })();
     function resizeCanvas() {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const dpr = lowPower ? 1 : Math.min(window.devicePixelRatio || 1, 2);
       canvas.width = Math.floor(window.innerWidth * dpr);
       canvas.height = Math.floor(window.innerHeight * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -940,8 +963,12 @@
     // 4. MAIN ANIMATION LOOP
     // =========================================================================
     let lastTime = performance.now();
+    let lastFrame = 0;
     function renderLoop(now) {
       requestAnimationFrame(renderLoop);
+      // Low-power devices draw at ~30 FPS; the story keeps its timing (it uses the clock, not the frame count).
+      if (lowPower && now - lastFrame < 32) return;
+      lastFrame = now;
       const dt = Math.min((now - lastTime) / 1000, 0.05);
       lastTime = now;
       const t = now / 1000;

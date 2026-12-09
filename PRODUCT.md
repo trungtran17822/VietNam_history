@@ -13,7 +13,7 @@ web
 
 ## Product Purpose
 
-Sử Việt teaches a Vietnamese history lesson through a 2.5D map ("sa bàn") and a fixed 6-stage loop: warm-up, the original battle, the character's question ("what would you have done differently?"), the student's alternative simulated, a transparent comparison with history, and an encouraging explanation. Success is a class that argues about trade-offs using the lesson's sources, not a class that memorises outcomes.
+Chạm Sử teaches a Vietnamese history lesson through a 2.5D map ("sa bàn") and a fixed 6-stage loop: warm-up, the original battle, the character's question ("what would you have done differently?"), the student's alternative simulated, a transparent comparison with history, and an encouraging explanation. Success is a class that argues about trade-offs using the lesson's sources, not a class that memorises outcomes.
 
 ## Positioning
 
@@ -36,7 +36,7 @@ The simulation is deterministic and transparent: every number comes from coeffic
 
 ## Brand Commitments
 
-- Name: **Sử Việt**.
+- Name: **Chạm Sử**.
 - Logo: the round seal in `frontend/public/assets/logo/logo-transparent.png`.
 - Content labels are mandatory and verbatim: "Nội dung minh họa, chưa được chuyên gia duyệt" (header strip and footer) and the comparison screen's simulation notice.
 

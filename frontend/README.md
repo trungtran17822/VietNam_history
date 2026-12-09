@@ -29,14 +29,14 @@ npm run budget         # sau build: JS ban đầu ≤ 200 KB gzip, three.js và 
 
 Một ảnh minh hoạ do AI tạo (`public/atlas/illustration-v2.webp`) có 17 điểm tương tác, gồm cả hai quần đảo. Atlas có
 dữ liệu 34 tỉnh, thành phố (từ 01/7/2025), Hoàng Sa (thuộc TP Đà Nẵng), Trường Sa (thuộc tỉnh Khánh Hòa) và
-71 địa danh (chiến trường, kinh đô, di sản UNESCO, di tích, danh thắng) để tìm kiếm. Vào từ thanh điều hướng
+127 địa danh (chiến trường, kinh đô, di sản UNESCO, di tích, danh thắng) để tìm kiếm. Vào từ thanh điều hướng
 hoặc thẻ "Atlas Việt Nam" trên bảng giáo viên và bảng học sinh. Liên kết Atlas mở trước khi đăng nhập vẫn giữ địa danh
 và bộ lọc. **Bản đồ 3D tạm hoãn** (`scene.ts`,
 `AtlasView.tsx`, `terrain.png` còn trên đĩa, không gắn vào route nào).
 
 - Ảnh do AI tạo nên không theo tỉ lệ địa lý và chưa được chuyên gia duyệt; dòng chú thích dưới ảnh luôn hiện.
   Điểm vàng có dấu "?" là vị trí đoán, chờ xác nhận (`content/atlas/illustration-v2.json`, `confidence`).
-- Mọi id mở được thẻ (71 địa danh, 34 đơn vị, Hoàng Sa, Trường Sa). Nơi ảnh có vẽ: thẻ có ảnh cắt từ ảnh lớn.
+- Mọi id mở được thẻ (127 địa danh, 34 đơn vị, Hoàng Sa, Trường Sa). Nơi ảnh có vẽ: thẻ có ảnh cắt từ ảnh lớn.
   Nơi không có: thẻ không ảnh, ghi "Địa danh này chưa có trong ảnh minh hoạ" (ảnh sẽ bổ sung sau).
 - Tìm kiếm và chip loại lọc danh sách và làm sáng các điểm nóng khớp; "Phóng to" và mỗi ảnh cắt mở lightbox.
 
@@ -86,7 +86,7 @@ Thẻ **Biến số & hệ số**:
 Thẻ **Sa bàn 3D**: tên và màu hai phe, quân số, các lớp hiện trên sa bàn, kiểu địa hình, nhãn địa danh
 (tọa độ x -120..120, z -93..93), mốc camera. Xem trước trực tiếp.
 
-Bài mới tạo từ "Bài giảng trống" hoặc "Tạo bài từ tư liệu" đi được đủ 6 bước ngay khi có một biến số.
+Bài mới tạo từ "Tạo bài giảng mới" (bài trống) hoặc "Tạo bài nháp từ tư liệu" (menu cạnh nút chính) đi được đủ 6 bước ngay khi có một biến số.
 
 ## Kiến trúc
 
@@ -96,7 +96,7 @@ Bài mới tạo từ "Bài giảng trống" hoặc "Tạo bài từ tư liệu"
 | `src/components/` | Màn hình: `LessonPage` (trang bài học, xem trước), `StageLoop` (6 bước), `Editor` + `VariablesEditor` (soạn bài), `Player` (sa bàn 3D + điều khiển, hoặc `TimelinePlayer` cho bài theo trục thời gian), `ClassPanel` (phiên lớp, khảo sát), `ui.tsx` (icon SVG, modal, `PROTOTYPE_NOTICE`, `SIMULATION_NOTICE`). |
 | `src/lib/` | Logic không có UI, có test Vitest (`domain.test.ts`): `lesson-schema` (zod, `isTimelineMode`), `timeline`, `comparison`, `engine` (tính toán xác định), `storage` (localStorage, luật hiển thị), `class-session` (API lớp), `auth`, `audio`, `text` (NFC), `intake`, `prefs`, `guards`, `transition`. |
 | `src/features/atlas/` | Atlas: `IllustrationAtlas.tsx` (ảnh minh hoạ, điểm nóng, bảng tìm, lightbox), `AtlasParts.tsx` (thẻ địa danh, ghi công OSM, dùng chung), `places.ts` (địa danh, tỉnh, quần đảo, `placeOf`), `illustration.ts` (điểm và ảnh cắt), `search.ts` (tìm bỏ dấu, chấm điểm, mã hóa URL; không có DOM). Tạm hoãn, không route nào import: `scene.ts` (`VietnamAtlasScene`, three.js) và `AtlasView.tsx` (bản 3D). Route `src/routes/atlas.tsx`, chunk riêng tải lười. |
-| `src/content/atlas/` | `provinces.topo.json` (34 đơn vị + 2 quần đảo), `landmarks.json` (71 địa danh), `illustration-v2.json` (17 điểm của ảnh minh hoạ), `SOURCES.md`. Id không bao giờ đổi vì bài giảng tham chiếu qua `atlasPlaceIds`. |
+| `src/content/atlas/` | `provinces.topo.json` (34 đơn vị + 2 quần đảo), `landmarks.json` (127 địa danh), `illustration-v2.json` (17 điểm của ảnh minh hoạ), `SOURCES.md`. Id không bao giờ đổi vì bài giảng tham chiếu qua `atlasPlaceIds`. |
 | `src/content/lessons/` | Mỗi bài một file JSON, nạp lười. Mười bài. Sáu bài (bài thí điểm và 5 bài) chạy đủ 6 giai đoạn: Ngọc Hồi, Rạch Gầm, Chi Lăng, Mông – Nguyên, Điện Biên Phủ, Chiến dịch Hồ Chí Minh. Bốn bài SGK của Trung (`bai-1-lien-xo`, `bai-2-chau-au-my`, `bai-3-chau-a` theo trục thời gian; `bai-4-chien-tranh-the-gioi-2` sa bàn 3D) có 1 biến số × 2 phương án, `reviewFlags`, `sourceCitation`, `timeline`, `comparisonMetrics` và không có `atlasPlaceIds`. Trích dẫn chưa đọc được nguyên văn để trống, kèm ghi chú "Cần bổ sung trích dẫn nguyên văn". |
 | `src/scene/` | `silk-map.ts` (lớp `SilkMapScene`, chỉ file này import three, nạp lười), `artwork.ts` (vẽ bản đồ, họa tiết, ảnh thu nhỏ bằng canvas), `counts.ts`, `sprites/` (PNG thay họa tiết). |
 | `public/` | Phông Noto (woff2), logo, `atlas/illustration-v2.webp` (ảnh minh hoạ của atlas) và `atlas/terrain.png` (địa hình của bản 3D tạm hoãn), phục vụ nguyên trạng. |

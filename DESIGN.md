@@ -1,5 +1,5 @@
 ---
-name: Sử Việt
+name: Chạm Sử
 description: History lessons on a silk-painting tabletop map, sized for a classroom projector.
 colors:
   lacquer: "#1f4037"
@@ -141,7 +141,7 @@ components:
     rounded: "{rounded.pill}"
 ---
 
-# Design System: Sử Việt
+# Design System: Chạm Sử
 
 ## Overview
 
@@ -151,7 +151,7 @@ A teacher's lesson plan bound in a lacquered cover: a dark green lacquer band fr
 
 Light only: the page keeps its ivory paper under a dark OS setting (`color-scheme: light` in `styles.css`, so native controls stay light too). It is projected in lit classrooms and the silk map is painted for paper; v2 has no dark theme.
 
-The primary user is a teacher driving a projector, so the system favours large hit areas (44 px minimum), high contrast and a calm hierarchy over decoration. Students use the same screens on phones at 360 px; nothing scrolls sideways. Depth comes from tonal paper layers and 1 px rules, not from shadows. The only brand commitments are the name Sử Việt and the seal logo (PRODUCT.md); the rest of the identity is the silk palette inherited from the v1 renderer.
+The primary user is a teacher driving a projector, so the system favours large hit areas (44 px minimum), high contrast and a calm hierarchy over decoration. Students use the same screens on phones at 360 px; nothing scrolls sideways. Depth comes from tonal paper layers and 1 px rules, not from shadows. The only brand commitments are the name Chạm Sử and the seal logo (PRODUCT.md); the rest of the identity is the silk palette inherited from the v1 renderer.
 
 **Key Characteristics:**
 - Lacquer-green header, ivory paper page, cards one tone lighter, straw rules.

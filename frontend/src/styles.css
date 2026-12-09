@@ -58,33 +58,44 @@
   --muted-indigo: #3e5c76;
   --water-grey-blue: #9db0b3;
   --vermilion: #9E2A22;
+  /* Sand table pigments (read by scene/artwork.ts palette()). */
+  --scene-wood: #916043;
+  --scene-woodDark: #50332c;
+  --scene-bronze: #c29a55;
+  --scene-steel: #73858a;
+  --scene-skin: #cb9875;
+  --scene-cloth: #ad9872;
+  --scene-thatch: #b59a60;
+  --scene-tile: #995641;
+  --scene-brick: #a36650;
+  --scene-plaster: #eadbc3;
+  --scene-stone: #92998c;
+  --scene-earth: #906c47;
+  --scene-canvas: #e4d5b4;
+  --scene-leaf: #63894f;
+  --scene-leafDark: #3e654d;
+  --scene-leafLight: #98b76d;
+  --scene-hide: #7e796b;
+  --scene-ivory: #f6eedb;
+  --scene-black: #343638;
+  --scene-fire: #ed9751;
+  --scene-table: #714537;
+  --scene-frame: #905d42;
+  --scene-backdrop: #70463a;
+  --scene-backdrop-deep: #291e20;
+  --scene-sky-top: #aac8cf;
+  --scene-sky-low: #f4ead4;
+  --scene-land: #b7bd91;
+  --scene-land-dry: #ceb479;
+  --scene-paddy: #98b36c;
+  --scene-bank: #efdcac;
+  --scene-water: #77aaac;
+  --scene-water-deep: #538689;
+  --scene-rock: #949f91;
+  --scene-scorch: #897568;
+  --scene-snow: #f3f1e6;
   --bronze: #C59B47;
   --bronze-line: rgb(197 155 71 / 0.4);
-  --scene-wash-celadon: #9eaa8d;
-  --scene-wash-green: #aab19a;
-  --scene-wash-ochre: #b89d76;
-  --scene-wash-earth: #b9a47a;
-  --scene-mountain-soft: #b5b9ab;
-  --scene-mountain-light: #c6c4b4;
-  --scene-mountain-pale: #d5cebc;
-  --scene-water-glint: #e6e0d0;
-  --scene-paddy-green: #87927a;
-  --scene-paddy-ochre: #b59e6d;
-  --scene-track: #b19b7c;
-  --scene-skin-placeholder: #c7a47d;
-  --scene-headwear-placeholder: #c7b890;
-  --scene-headwear-dark: #a89573;
-  --scene-side-a-muted: #b65f4f;
-  --scene-side-a-light: #c08169;
-  --scene-side-a-dark: #884f43;
-  --scene-side-b-muted: #536c80;
-  --scene-side-b-light: #70808a;
-  --scene-side-b-dark: #46596a;
-  --scene-elephant: #858879;
-  --scene-elephant-light: #909184;
-  --scene-shell-highlight: #e5d9c3;
-  --scene-roof: #9a8064;
-  --scene-structure: #75634d;
 
   --focus: var(--color-action);
   --shadow-overlay: 0 18px 48px rgb(43 41 38 / 0.18);
@@ -215,6 +226,10 @@
   }
   .player-canvas-mount { position: relative; width: 100%; aspect-ratio: 16 / 10; min-height: 240px; touch-action: none; border-radius: 6px 6px 0 0; overflow: hidden; background: var(--silk-ivory); }
   .player-canvas-mount canvas { display: block; width: 100% !important; height: 100% !important; }
+  /* CS-05: the sand table alone on a projector (the F key or the button). The canvas fills the screen; the
+     controls stay under it, so a teacher can still pause and step. */
+  .player-frame.is-fullscreen { display: flex; flex-direction: column; height: 100vh; width: 100vw; border-radius: 0; border: 0; padding: 0; background: var(--color-lacquer-deep, #1b130e); }
+  .player-frame.is-fullscreen .player-canvas-mount { flex: 1 1 auto; aspect-ratio: auto; min-height: 0; border-radius: 0; }
   .seal-stamp {
     display: inline-flex;
     align-items: center;
@@ -291,6 +306,13 @@
     transform: translateX(-50%);
   }
   .lesson-scene-caveat { position: absolute; left: 10px; bottom: 8px; pointer-events: none; font-size: 0.8125rem; color: var(--color-notice-ink); background: color-mix(in srgb, var(--silk-light) 90%, transparent); padding: 2px 8px; border-radius: 4px; max-width: calc(100% - 20px); }
+  /* Bottom-left key of the sand table (scene/silk-map.ts): faction swatches, then the caveat. Flat paper, no pointer events. */
+  .lesson-scene-legend { position: absolute; left: 10px; bottom: 8px; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; max-width: calc(100% - 20px); pointer-events: none; }
+  .lesson-scene-legend .lesson-scene-caveat { position: static; max-width: none; }
+  .lesson-scene-legend-row { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 0.8125rem; font-weight: 600; color: var(--color-ink); background: color-mix(in srgb, var(--silk-light) 90%, transparent); padding: 2px 8px; border-radius: 4px; }
+  .lesson-scene-legend-row > span { display: inline-flex; align-items: center; gap: 6px; }
+  .lesson-scene-swatch { width: 0.75rem; height: 0.75rem; border-radius: 2px; border: 1px solid var(--color-ink); }
+  .lesson-scene-legend.is-narrow .lesson-scene-caveat { display: none; }
   /* A label with an `info` text is clickable and opens a small card (scene/silk-map.ts). */
   .lesson-scene-label-info { pointer-events: auto; cursor: pointer; }
   .lesson-scene-label-info:hover, .lesson-scene-label-info:focus-visible { outline: 2px solid var(--color-action); outline-offset: 1px; }
@@ -381,6 +403,9 @@
 
   /* Atlas illustration: miniature diorama medallions, smooth 850ms pan/zoom camera & Giấy Dó floating card. */
   .atlas-picture { transform-origin: center center; transition: transform 850ms cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
+  /* CS-06C: the drum follows a drag through this GPU transform (no React render per pointermove); it settles with a short ease. */
+  .atlas-disc { transform-origin: center center; transition: transform 800ms cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; backface-visibility: hidden; }
+  .atlas-disc:active { transition: none; }
   .atlas-crop { background-repeat: no-repeat; background-color: var(--color-silk); border: 1px solid var(--color-rule); border-radius: 8px; }
   .atlas-no-pic { padding: 8px 12px; border: 1px dashed var(--color-rule); border-radius: 10px; background: var(--color-silk); }
   .atlas-guess { display: inline-block; padding: 0 8px; border-radius: 999px; background: var(--color-scheduled-tint); color: var(--color-scheduled-ink); border: 1px solid var(--color-warn-rule); font-weight: 700; }
@@ -398,6 +423,14 @@
   .atlas-hot .tip[data-side="r"] { left: auto; right: -6px; transform: none; }
   .atlas-hot:hover .tip, .atlas-hot:focus-visible .tip, .atlas-hot[aria-current="true"] .tip { opacity: 1; visibility: visible; }
   .atlas-hot.dim { opacity: .3; }
+  /* CS-06C: a hotspot that sits under a group marker: still in the DOM (search, links, tests) but not drawn. */
+  .atlas-hot.grouped { opacity: 0; pointer-events: none; }
+  .atlas-hot.grouped.match .diorama-medallion { box-shadow: none; }
+  /* CS-06C: a group of places too close to show apart: one larger marker with the count. */
+  .atlas-cluster .diorama-medallion { display: grid; place-items: center; width: 44px; height: 44px; font: 800 0.85rem/1 var(--font-sans); color: #ffe08a; background-color: #2a1c14; border-width: 3px; }
+  .atlas-cluster-list { position: absolute; z-index: 6; margin: 26px 0 0 -60px; min-width: 9rem; max-width: 14rem; padding: 4px; border-radius: 10px; background: rgba(247, 242, 231, 0.98); border: 1px solid #c59b47; box-shadow: 0 10px 24px rgb(0 0 0 / .45); }
+  .atlas-cluster-list button { display: block; width: 100%; padding: 6px 8px; border-radius: 6px; text-align: left; font: 600 0.8rem/1.3 var(--font-sans); color: var(--color-ink); }
+  .atlas-cluster-list button:hover, .atlas-cluster-list button:focus-visible { background: #efe6d5; }
   .atlas-hot.dim .tip { display: none; }
   .atlas-hot.match .diorama-medallion { box-shadow: 0 0 0 2.5px #f7f2e7, 0 0 14px 4px rgba(197, 155, 71, 0.85); }
   .atlas-floating-card { position: absolute; right: 1rem; bottom: 1rem; z-index: 20; width: min(28rem, calc(100% - 2rem)); gap: 0.85rem; align-items: flex-start; padding: 0.9rem 1rem; border-radius: 12px; background: rgba(247, 242, 231, 0.96); border: 2px solid #c59b47; outline: 1px solid rgba(197, 155, 71, 0.45); outline-offset: -5px; box-shadow: 0 16px 38px rgba(14, 9, 6, 0.55); backdrop-filter: blur(6px); animation: atlas-card-in 280ms cubic-bezier(0.22, 1, 0.36, 1); }

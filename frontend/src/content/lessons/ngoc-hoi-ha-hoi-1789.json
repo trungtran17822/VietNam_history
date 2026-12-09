@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 2,
+  "revision": 3,
   "id": "ngoc-hoi-ha-hoi-1789",
   "era": "1789",
   "atlasPlaceIds": [
@@ -275,6 +275,7 @@
     ],
     "scene": {
       "terrain": "plain",
+      "kit": "premodern",
       "labels": [
         {
           "text": "Vùng bố trí",

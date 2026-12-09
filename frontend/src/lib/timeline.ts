@@ -38,6 +38,15 @@ export function computeLessonDuration(sections: Pick<Section, 'title' | 'narrati
   return Math.max(24, total);
 }
 
+/**
+ * CS-00: the playback length the sand table uses. A lesson with no sections (a blank lesson, or a draft whose
+ * sections were all deleted) has nothing to play, so the scene gets a short floor instead of a 36-second
+ * timeline over an empty table.
+ */
+export function sceneDuration(sections: Pick<Section, 'title' | 'narration' | 'caption'>[] = []): number {
+  return sections.length ? computeLessonDuration(sections) : 12;
+}
+
 /** Normalized 0..1 positions for each section's tick on the segmented timeline. */
 export function stageBoundaries(sections: Section[]): number[] {
   if (!sections.length) return [];

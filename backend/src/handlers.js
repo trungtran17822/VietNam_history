@@ -8,6 +8,11 @@ export const SESSION_TTL_MS = 12 * 60 * 60 * 1000;
 export const RETENTION_MS = 180 * 24 * 60 * 60 * 1000;
 export const MAX_ANSWERS = 60;
 export const MAX_BODY_BYTES = 4096;
+// CS-04: a per-IP request budget, so one client (a script, a stuck tab) cannot flood the Worker or D1.
+// It lives in the Worker isolate's memory: per instance, reset on deploy, and never stored anywhere.
+// A whole class shares one school NAT address, so the budget is generous: 40-45 students polling a summary
+// every 3 s is ~900 requests a minute from one IP.
+export const RATE_LIMIT = { windowMs: 60 * 1000, max: 1200 };
 export const MAX_DURATION_SEC = 7200;
 const RATING_KEYS = ['interest', 'visualize', 'again'];
 
@@ -25,7 +30,8 @@ const MESSAGES = {
   full: 'Phiên đã đủ số lượng.',
   too_large: 'Dữ liệu gửi lên quá lớn.',
   method_not_allowed: 'Phương thức không được hỗ trợ.',
-  server_error: 'Máy chủ lớp học đang gặp sự cố.'
+  server_error: 'Máy chủ lớp học đang gặp sự cố.',
+  rate_limited: 'Bạn thao tác quá nhanh. Chờ một lát rồi thử lại.'
 };
 const STATUS = {
   bad_request: 400,
@@ -35,7 +41,8 @@ const STATUS = {
   full: 409,
   closed: 410,
   too_large: 413,
-  server_error: 500
+  server_error: 500,
+  rate_limited: 429
 };
 
 class ApiError extends Error {
@@ -340,6 +347,7 @@ export async function handle(request, ctx) {
     response = new Response(null, { status: 204 });
   } else {
     try {
+      if (overBudget(request, fullCtx.now())) throw new ApiError('rate_limited');
       response = await route(request, fullCtx);
     } catch (err) {
       if (!(err instanceof ApiError)) console.error('handler error', err && err.message);
@@ -351,6 +359,19 @@ export async function handle(request, ctx) {
   headers.set('Cache-Control', 'no-store');
   headers.set('X-Content-Type-Options', 'nosniff');
   return new Response(response.body, { status: response.status, headers });
+}
+
+// Sliding window per client address: at most RATE_LIMIT.max requests in RATE_LIMIT.windowMs. The map is pruned
+// on every call, so it cannot grow past the number of clients seen in one window.
+const hits = new Map();
+export function overBudget(request, now = Date.now()) {
+  const ip = request.headers.get('CF-Connecting-IP') || request.headers.get('X-Forwarded-For')?.split(',')[0]?.trim() || 'local';
+  const since = now - RATE_LIMIT.windowMs;
+  const recent = (hits.get(ip) || []).filter((t) => t > since);
+  recent.push(now);
+  hits.set(ip, recent);
+  if (hits.size > 5000) for (const [key, times] of hits) if (!times.some((t) => t > since)) hits.delete(key);
+  return recent.length > RATE_LIMIT.max;
 }
 
 export async function purgeExpired(store, now = Date.now()) {

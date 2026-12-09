@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 1,
+  "revision": 2,
   "id": "bai-4-chien-tranh-the-gioi-2",
   "era": "1939–1945",
   "factions": {
@@ -572,6 +572,7 @@
     },
     "scene": {
       "terrain": "plain",
+      "kit": "ww2",
       "labels": [
         {
           "text": "Xta-lin-grát",
@@ -693,6 +694,14 @@
           ],
           "size": 28,
           "faction": "b"
+        },
+        {
+          "type": "fort",
+          "at": [
+            66,
+            14
+          ],
+          "size": 24
         }
       ],
       "routes": [
