@@ -1,6 +1,7 @@
 import type {
   CompiledAtlas,
   CompiledLesson,
+  KnowledgeGraph,
   RubricBank,
   RubricItem
 } from '@schemas/index';
@@ -24,6 +25,7 @@ const pathForId = (id: string): string | undefined =>
 const compiledLessonCache = new Map<string, CompiledLesson>();
 let atlasCache: CompiledAtlas | null = null;
 let rubricsCache: RubricBank | null = null;
+let graphCache: KnowledgeGraph | null = null;
 
 /** List all compiled lesson IDs available in `content/compiled/lessons/`. */
 export function getBundledLessonIds(): string[] {
@@ -77,4 +79,12 @@ export async function loadCompiledRubrics(): Promise<RubricBank> {
 export async function loadLessonRubrics(lessonId: string): Promise<RubricItem[]> {
   const bank = await loadCompiledRubrics();
   return bank.rubrics.filter((r) => r.lessonId === lessonId);
+}
+
+/** Lazily load the compiled Mini Knowledge Graph (< 500 KB) with lesson/atlas deep links. */
+export async function loadCompiledKnowledgeGraph(): Promise<KnowledgeGraph> {
+  if (graphCache) return graphCache;
+  const mod = await import('@content/compiled/knowledge-graph.json');
+  graphCache = mod.default as unknown as KnowledgeGraph;
+  return graphCache;
 }

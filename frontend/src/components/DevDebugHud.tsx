@@ -125,7 +125,13 @@ export function DevDebugHud() {
         </div>
         <div className="flex justify-between gap-2">
           <dt className="text-white/70">Edge-AI Worker:</dt>
-          <dd className="truncate text-right text-sky-200">{telemetry.edgeAiWorkerStatus}</dd>
+          <dd
+            className={`truncate text-right font-semibold ${
+              telemetry.edgeAiWorkerStatus.includes('ACTIVE') ? 'text-emerald-300' : 'text-sky-200'
+            }`}
+          >
+            {telemetry.edgeAiWorkerStatus}
+          </dd>
         </div>
       </dl>
 

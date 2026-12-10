@@ -2,6 +2,7 @@ import { Link, Outlet, createRootRoute, useNavigate, useRouterState } from '@tan
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { currentUser, logout } from '../lib/auth';
 import { isAudioOn, toggleAudio } from '../lib/audio';
+import { isFeatureEnabled } from '../config/featureFlags';
 import { deviceSummary, setQuality, togglePresentation, useQuality } from '../lib/prefs';
 import { endTransition, useTransitionState } from '../lib/transition';
 import { Icon, PROTOTYPE_NOTICE } from '../components/ui';
@@ -94,7 +95,8 @@ function Header() {
   const hub = user.role === 'teacher' ? '/teacher' : '/student';
   const nav = [
     { to: hub, label: user.role === 'teacher' ? 'Quản lý bài giảng' : 'Bài đã học' },
-    { to: '/atlas', label: 'Atlas Việt Nam' }
+    { to: '/atlas', label: 'Atlas Việt Nam' },
+    ...(isFeatureEnabled('enableAdaptiveReview') ? [{ to: '/review' as const, label: 'Ôn tập 5 phút' }] : [])
   ] as const;
 
   return (

@@ -1,8 +1,8 @@
 {
   "project": "cham-su",
   "branch": "feat/scale-architecture-v1",
-  "stage": "2/5",
-  "updatedAt": "2026-12-10T23:29:30+07:00",
+  "stage": "3/5",
+  "updatedAt": "2026-12-10T23:39:00+07:00",
   "baseline": {
     "buildCommand": "npm run build",
     "outputDirectory": "frontend/dist",
@@ -59,8 +59,10 @@
       "completedAt": "2026-12-10T23:29:30+07:00"
     },
     "phase_5": {
-      "name": "Offline PWA & Edge Asset Caching",
-      "status": "pending"
+      "name": "Edge-AI Worker, RAM Time-Multiplexing, Int8 Semantic Index, On-Device TTS & FSRS Review",
+      "status": "done",
+      "commitMessage": "feat(phase-5): add edge-ai worker ram time-multiplexing int8 index on-device tts and fsrs review",
+      "completedAt": "2026-12-10T23:39:00+07:00"
     },
     "phase_6": {
       "name": "Edge AI Worker & On-Device TTS",

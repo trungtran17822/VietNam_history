@@ -1,12 +1,16 @@
 /**
- * Procedural Storytime POV Player (JSON-to-Media).
- * Reads `proceduralPov` directly from `content/compiled/lessons/<id>.json`.
- * Uses ONLY GPU-composited CSS (`transform: translate3d/scale`, `opacity`) — zero layout
- * thrashing, zero heavy MP4 downloads, and full respect for `prefers-reduced-motion`.
+ * Procedural Storytime POV Player (JSON-to-Media) + On-Device Vietnamese TTS (`$0` cost).
+ * - Reads `proceduralPov` directly from `content/compiled/lessons/<id>.json`.
+ * - Uses ONLY GPU-composited CSS (`transform: translate3d/scale`, `opacity`), zero MP4 downloads.
+ * - Acquires RAM Time-Multiplexing slot via `resourceArbiter` (suspends Edge-AI Worker to 0MB).
+ * - Integrates On-Device TTS (`vi-VN` Web Speech API / OfflineVoiceAdapter) synced per scene.
  */
 import { useEffect, useMemo, useState } from 'react';
 import type { ProceduralPov } from '@schemas/index';
+import { isFeatureEnabled } from '../config/featureFlags';
 import { loadCompiledLesson } from '../data/contentLoader';
+import { resourceArbiter } from '@packages/motion-engine/resourceArbiter';
+import { ttsEngine, type TtsPlaybackState } from '@packages/edge-ai/ttsEngine';
 import { Icon } from './ui';
 
 export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; title: string }) {
@@ -14,16 +18,36 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
   const [sceneIdx, setSceneIdx] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [imgFallback, setImgFallback] = useState(false);
+  const ttsEnabled = isFeatureEnabled('enableOnDeviceTts');
+  const [ttsOn, setTtsOn] = useState(false);
+  const [ttsRate, setTtsRate] = useState(1.0);
+  const [ttsState, setTtsState] = useState<TtsPlaybackState>(() => ttsEngine.getState());
 
   const reducedMotion =
     typeof window !== 'undefined' &&
     typeof window.matchMedia === 'function' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Time-Multiplexing RAM: terminate Edge-AI Worker while Procedural POV is active
+  useEffect(() => {
+    const ownerId = `procedural-pov-${lessonId}`;
+    resourceArbiter.acquireMediaSlot(ownerId);
+    return () => {
+      ttsEngine.stop();
+      resourceArbiter.releaseMediaSlot(ownerId);
+    };
+  }, [lessonId]);
+
+  useEffect(() => {
+    if (!ttsEnabled) return;
+    return ttsEngine.subscribe((s) => setTtsState(s));
+  }, [ttsEnabled]);
+
   useEffect(() => {
     let cancelled = false;
     setSceneIdx(0);
     setPlaying(false);
+    ttsEngine.stop();
     loadCompiledLesson(lessonId)
       .then((compiled) => {
         if (!cancelled) setPov(compiled.proceduralPov);
@@ -53,16 +77,27 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
     setImgFallback(false);
   }, [lessonId, sceneIdx]);
 
+  // Sync On-Device Vietnamese TTS to the active scene subtitle
+  useEffect(() => {
+    if (!ttsEnabled || !ttsOn || !activeScene) return;
+    const textToSpeak = `${activeScene.timeLabel}. ${activeSubtitle?.text ?? activeScene.title}`;
+    ttsEngine.setRate(ttsRate);
+    ttsEngine.speak(textToSpeak, { rate: ttsRate });
+    return () => {
+      ttsEngine.stop();
+    };
+  }, [ttsEnabled, ttsOn, ttsRate, activeScene, activeSubtitle]);
+
   useEffect(() => {
     if (!playing || !activeScene || scenes.length <= 1) return;
-    const ms = Math.max(4000, activeScene.durationSec * 1000);
+    const ms = Math.max(4000, Math.round((activeScene.durationSec * 1000) / ttsRate));
     const timer = window.setTimeout(() => {
       if (document.hidden) return;
       if (sceneIdx >= scenes.length - 1) setPlaying(false);
       else setSceneIdx((i) => i + 1);
     }, ms);
     return () => window.clearTimeout(timer);
-  }, [playing, activeScene, sceneIdx, scenes.length]);
+  }, [playing, activeScene, sceneIdx, scenes.length, ttsRate]);
 
   if (!pov || !activeScene) return null;
 
@@ -113,7 +148,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
       </figure>
 
       <div className="flex flex-wrap items-center justify-between gap-2 bg-[#0A2920] px-4 py-2.5 text-xs">
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
             className="rounded-lg border border-white/25 bg-white/10 px-2.5 py-1.5 font-semibold text-white hover:bg-white/20 disabled:opacity-40"
@@ -140,9 +175,65 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
           >
             Sau <Icon name="next" />
           </button>
+
+          {ttsEnabled && ttsState !== 'unsupported' && (
+            <>
+              <button
+                type="button"
+                className={`rounded-lg border px-2.5 py-1.5 font-semibold transition-colors ${
+                  ttsOn
+                    ? 'border-emerald-300 bg-emerald-800/80 text-white'
+                    : 'border-white/25 bg-white/10 text-white hover:bg-white/20'
+                }`}
+                onClick={() => {
+                  if (ttsOn) {
+                    ttsEngine.stop();
+                    setTtsOn(false);
+                  } else {
+                    setTtsOn(true);
+                  }
+                }}
+              >
+                <Icon name={ttsOn ? 'sound' : 'mute'} /> {ttsOn ? 'Tắt giọng đọc vi-VN' : 'Đọc thuyết minh (0đ)'}
+              </button>
+              {ttsOn && ttsState === 'speaking' && (
+                <button
+                  type="button"
+                  className="rounded-lg border border-white/25 bg-white/10 px-2 py-1.5 text-white hover:bg-white/20"
+                  onClick={() => ttsEngine.pause()}
+                >
+                  Tạm nghỉ giọng
+                </button>
+              )}
+              {ttsOn && ttsState === 'paused' && (
+                <button
+                  type="button"
+                  className="rounded-lg border border-white/25 bg-white/10 px-2 py-1.5 text-white hover:bg-white/20"
+                  onClick={() => ttsEngine.resume()}
+                >
+                  Đọc tiếp
+                </button>
+              )}
+              <select
+                aria-label="Tốc độ giọng đọc"
+                value={String(ttsRate)}
+                onChange={(e) => {
+                  const next = Number(e.target.value) || 1;
+                  setTtsRate(next);
+                  ttsEngine.setRate(next);
+                }}
+                className="rounded-lg border border-white/25 bg-[#071D17] px-2 py-1.5 text-xs text-white"
+              >
+                <option value="0.85">0,85×</option>
+                <option value="1">1×</option>
+                <option value="1.25">1,25×</option>
+                <option value="1.5">1,5×</option>
+              </select>
+            </>
+          )}
         </div>
         <span className="text-white/75">
-          {reducedMotion ? 'Đã bật giảm chuyển động (Reduced Motion)' : 'GPU Composited (transform + opacity)'}
+          {reducedMotion ? 'Đã bật giảm chuyển động' : 'GPU Composited (transform + opacity)'}
         </span>
       </div>
     </section>

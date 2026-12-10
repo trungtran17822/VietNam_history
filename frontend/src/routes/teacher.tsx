@@ -6,6 +6,7 @@ import { exportLessonDocx, exportLessonPdf } from '../lib/docx-export';
 import { deleteLesson, duplicateLesson, getAllLessons, saveLesson, type AppLesson } from '../lib/storage';
 import { fold, today } from '../lib/text';
 import { Thumbnail } from '../components/Thumbnail';
+import { TeacherWeaknessCard } from '../components/TeacherWeaknessCard';
 import { AtlasCard, Field, Icon, Modal, StatusChip } from '../components/ui';
 
 export const Route = createFileRoute('/teacher')({ beforeLoad: requireUser('teacher'), component: TeacherDashboard });
@@ -79,6 +80,7 @@ function TeacherDashboard() {
         </section>
       )}
       <AtlasCard />
+      <TeacherWeaknessCard />
 
       <h2 className="classroom-list-title">Thư viện bài giảng</h2>
       <div className="classroom-library-tools flex flex-wrap items-center justify-between gap-3">

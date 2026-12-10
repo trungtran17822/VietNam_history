@@ -31,6 +31,7 @@ const postBuildOnly = process.argv.includes('--post-build');
 const LESSON_WARN_BYTES = 3 * 1024 * 1024; // 3 MB
 const LESSON_FAIL_BYTES = 5 * 1024 * 1024; // 5 MB
 const GRAPH_FAIL_BYTES = 500 * 1024; // 500 KB
+const SEMANTIC_INDEX_FAIL_BYTES = 300 * 1024; // 300 KB
 
 const REQUIRED_SCHEMA_FILES = [
   'lesson.schema.ts',
@@ -427,6 +428,32 @@ if (fs.existsSync(graphPath)) {
   const graphBytes = fs.statSync(graphPath).size;
   if (graphBytes > GRAPH_FAIL_BYTES) {
     fail(`knowledge-graph.json exceeds 500 KB limit: ${formatKB(graphBytes)}`);
+  }
+}
+
+// Validate semantic-index.json (must be <= 300 KB and valid Int8 vectors)
+const semanticIndexPath = path.join(compiledDir, 'semantic-index.json');
+if (fs.existsSync(semanticIndexPath)) {
+  const semBytes = fs.statSync(semanticIndexPath).size;
+  if (semBytes > SEMANTIC_INDEX_FAIL_BYTES) {
+    fail(`semantic-index.json exceeds 300 KB limit: ${formatKB(semBytes)}`);
+  }
+  const sem = readJson(semanticIndexPath, 'semantic-index.json');
+  if (sem) {
+    if (sem.quantization !== 'int8' || typeof sem.dim !== 'number' || sem.dim < 16 || !sem.idf || !sem.synonyms || !Array.isArray(sem.docs) || sem.docs.length === 0) {
+      fail('semantic-index.json: invalid structure (requires quantization="int8", dim, idf, synonyms, docs[])');
+    } else {
+      for (const d of sem.docs) {
+        if (!Array.isArray(d.vec) || d.vec.length !== sem.dim) {
+          fail(`semantic-index.json: doc "${d.id}" vector length mismatch`);
+          break;
+        }
+        if (d.vec.some((v) => typeof v !== 'number' || v < -128 || v > 127)) {
+          fail(`semantic-index.json: doc "${d.id}" contains out-of-range Int8 value`);
+          break;
+        }
+      }
+    }
   }
 }
 

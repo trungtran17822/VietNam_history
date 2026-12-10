@@ -12,6 +12,7 @@ import { degrade, profileFor, type DeviceProfile } from '../lib/device';
 import { sceneDuration } from '../lib/timeline';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { DemandRenderController, reportMotionMetrics } from '@packages/motion-engine/index';
+import { resourceArbiter } from '@packages/motion-engine/resourceArbiter';
 import { paintMap, paintTerrainBump, palette, riverWidth, routeReveal, sampleLine } from './artwork';
 import { normalizeCounts } from './counts';
 import { Overlay } from './labels';
@@ -135,6 +136,7 @@ export class SilkMapScene {
   private resizeObserver: ResizeObserver;
   private demandLoop: DemandRenderController | null = null;
   private adaptiveTier: 1 | 2 = 1;
+  private mediaOwnerId = '';
 
   private get needsRender(): boolean {
     return this._needsRender;
@@ -230,11 +232,13 @@ export class SilkMapScene {
     this.lastSig = '';
     try { this.renderer.compile(this.world, this.camera); } catch { /* best effort: the first Play compiles instead */ }
     this.render();
+    this.mediaOwnerId = `silk-map-${options.lesson.id ?? 'scene'}-${Math.random().toString(36).slice(2, 6)}`;
+    resourceArbiter.acquireMediaSlot(this.mediaOwnerId);
     this.resizeObserver = new ResizeObserver(() => this.onResize());
     this.resizeObserver.observe(container);
     if (isFeatureEnabled('enableMotionOptimization')) {
       this.demandLoop = new DemandRenderController({
-        id: `silk-map-${options.lesson.id ?? 'scene'}-${Math.random().toString(36).slice(2, 6)}`,
+        id: this.mediaOwnerId,
         targetElement: container,
         maxDeltaSeconds: 0.05,
         tier: this.adaptiveTier,
@@ -876,6 +880,7 @@ export class SilkMapScene {
 
   destroy() {
     this.destroyed = true;
+    if (this.mediaOwnerId) resourceArbiter.releaseMediaSlot(this.mediaOwnerId);
     this.demandLoop?.destroy();
     this.demandLoop = null;
     cancelAnimationFrame(this.frame);

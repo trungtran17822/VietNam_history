@@ -21,6 +21,9 @@ function StudentDashboard() {
           <h1>Bài đã học</h1>
           <p className="muted">Xem lại diễn biến, đọc nguồn tư liệu và thử cách làm của em.</p>
         </div>
+        <Link to="/review" className="btn btn-primary no-underline">
+          <Icon name="play" /> Ôn tập nhanh 5 phút
+        </Link>
       </div>
       {featured && (
         <section className="classroom-feature" aria-label="Bài học nổi bật">

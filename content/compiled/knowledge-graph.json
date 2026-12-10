@@ -1,0 +1,3155 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-10T16:35:00Z",
+  "nodes": [
+    {
+      "id": "concept:bai-1-lien-xo",
+      "type": "concept",
+      "label": "Bài 1. Nước Nga và Liên Xô từ năm 1918 đến năm 1945",
+      "summary": "Từ năm 1918 đến năm 1945, nước Nga Xô viết và Liên bang Xô viết đã trải qua những giai đoạn phát triển trọng yếu: vượt qua nội chiến và sự can thiệp của đế quốc, thực hiện Chính sách kinh tế mới (NEP), thành lập Liên Xô năm 1922, hoàn thành hai kế hoạch 5 năm công nghiệp hoá và bước vào cuộc chiến tranh vệ quốc năm 1941.",
+      "year": "1918–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "Khối 9",
+        "sgk-9"
+      ]
+    },
+    {
+      "id": "concept:bai-1-lien-xo:sec-1",
+      "type": "concept",
+      "label": "Giai đoạn 1. Nước Nga Xô viết trước khi Liên Xô thành lập (1918–1922)",
+      "summary": "Nước Nga vượt qua nội chiến, phục hồi kinh tế với NEP và thành lập Liên bang Xô viết cuối năm 1922.",
+      "year": "1918–1922",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-1-lien-xo"
+      ]
+    },
+    {
+      "id": "concept:bai-1-lien-xo:sec-2",
+      "type": "concept",
+      "label": "Giai đoạn 2. Liên Xô từ năm 1922 đến năm 1945",
+      "summary": "Công nghiệp hoá và tập thể hoá đưa Liên Xô thành cường quốc công nghiệp trước khi bước vào Chiến tranh vệ quốc (1941).",
+      "year": "1922–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-1-lien-xo"
+      ]
+    },
+    {
+      "id": "event:bai-1-lien-xo:t1",
+      "type": "event",
+      "label": "1918: Nội chiến bắt đầu; thực hiện chính sách cộng sản thời chiến (triển khai từ năm 1919)",
+      "summary": "Nội chiến bắt đầu; thực hiện chính sách cộng sản thời chiến (triển khai từ năm 1919)",
+      "year": "1918",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-1-lien-xo:t2",
+      "type": "event",
+      "label": "1920: Nội chiến chấm dứt (theo dòng thời gian của bài)",
+      "summary": "Nội chiến chấm dứt (theo dòng thời gian của bài)",
+      "year": "1920",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-1-lien-xo:t3",
+      "type": "event",
+      "label": "1921: Thực hiện Chính sách kinh tế mới (NEP)",
+      "summary": "Thực hiện Chính sách kinh tế mới (NEP)",
+      "year": "1921",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-1-lien-xo:t4",
+      "type": "event",
+      "label": "1922: Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô)",
+      "summary": "Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô)",
+      "year": "1922",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-1-lien-xo:t5",
+      "type": "event",
+      "label": "1928: Bắt đầu công nghiệp hoá (kế hoạch 5 năm lần thứ nhất, 1928–1932)",
+      "summary": "Bắt đầu công nghiệp hoá (kế hoạch 5 năm lần thứ nhất, 1928–1932)",
+      "year": "1928",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-1-lien-xo:t6",
+      "type": "event",
+      "label": "1933–1937: Kế hoạch 5 năm lần thứ hai",
+      "summary": "Kế hoạch 5 năm lần thứ hai",
+      "year": "1933–1937",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-1-lien-xo:t7",
+      "type": "event",
+      "label": "1941: Bắt đầu cuộc chiến tranh vệ quốc (phát xít Đức xâm lược)",
+      "summary": "Bắt đầu cuộc chiến tranh vệ quốc (phát xít Đức xâm lược)",
+      "year": "1941",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-1-lien-xo:t8",
+      "type": "event",
+      "label": "1945: Chiến tranh vệ quốc kết thúc thắng lợi",
+      "summary": "Chiến tranh vệ quốc kết thúc thắng lợi",
+      "year": "1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "timeline"
+      ]
+    },
+    {
+      "id": "metric:bai-1-lien-xo:sec-2",
+      "type": "metric",
+      "label": "Số liệu 1922–1945 (Giai đoạn 2. Liên Xô từ năm 1922 đến năm 1945)",
+      "summary": "Số liệu sản xuất điện năm 1913 là 2,0 tỉ kWh và năm 1940 là 48,3 tỉ kWh; thép từ 4,2 triệu tấn (1913) lên 18,3 triệu tấn (1940).",
+      "year": "1922–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "metric"
+      ]
+    },
+    {
+      "id": "concept:bai-2-chau-au-my",
+      "type": "concept",
+      "label": "Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+      "summary": "Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát đối lập: cải cách dân chủ ở Mỹ (Thoả thuận mới), Anh, Pháp hoặc phát xít hoá gây chiến ở Đức, I-ta-li-a.",
+      "year": "1918–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "Khối 9",
+        "sgk-9"
+      ]
+    },
+    {
+      "id": "concept:bai-2-chau-au-my:sec-1",
+      "type": "concept",
+      "label": "Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919)",
+      "summary": "Cao trào cách mạng 1918–1923 bùng nổ ở châu Âu và Quốc tế Cộng sản thành lập tại Mát-xcơ-va.",
+      "year": "1918–1923",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-2-chau-au-my"
+      ]
+    },
+    {
+      "id": "concept:bai-2-chau-au-my:sec-2",
+      "type": "concept",
+      "label": "Mục 2. Cuộc đại suy thoái kinh tế (1929–1933)",
+      "summary": "Cuộc đại suy thoái kinh tế 1929–1933 làm sụt giảm nghiêm trọng chỉ số sản xuất công nghiệp toàn cầu.",
+      "year": "1929–1933",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-2-chau-au-my"
+      ]
+    },
+    {
+      "id": "concept:bai-2-chau-au-my:sec-3",
+      "type": "concept",
+      "label": "Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu",
+      "summary": "Chủ nghĩa phát xít hình thành ở I-ta-li-a và Đức, tái vũ trang đe doạ hoà bình thế giới.",
+      "year": "1922–1936",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-2-chau-au-my"
+      ]
+    },
+    {
+      "id": "concept:bai-2-chau-au-my:sec-4",
+      "type": "concept",
+      "label": "Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939)",
+      "summary": "Tổng thống Ru-dơ-ven thực hiện chính sách \"Thoả thuận mới\" phục hồi kinh tế và ổn định nước Mỹ.",
+      "year": "1918–1939",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-2-chau-au-my"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t1",
+      "type": "event",
+      "label": "1918 (11): Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ",
+      "summary": "Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ",
+      "year": "1918 (11)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t2",
+      "type": "event",
+      "label": "1918 (12): Đảng Cộng sản Đức thành lập",
+      "summary": "Đảng Cộng sản Đức thành lập",
+      "year": "1918 (12)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t3",
+      "type": "event",
+      "label": "1919 (3): Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiến đấu\" ở I-ta-li-a",
+      "summary": "Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiến đấu\" ở I-ta-li-a",
+      "year": "1919 (3)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t4",
+      "type": "event",
+      "label": "1920: Đảng Cộng sản Pháp và Anh ra đời; Hít-le thành lập Đảng Quốc xã Đức",
+      "summary": "Đảng Cộng sản Pháp và Anh ra đời; Hít-le thành lập Đảng Quốc xã Đức",
+      "year": "1920",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t5",
+      "type": "event",
+      "label": "1921: Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít I-ta-li-a thành lập",
+      "summary": "Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít I-ta-li-a thành lập",
+      "year": "1921",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t6",
+      "type": "event",
+      "label": "1922: Mút-xô-li-ni làm Thủ tướng I-ta-li-a, chế độ phát xít được thiết lập",
+      "summary": "Mút-xô-li-ni làm Thủ tướng I-ta-li-a, chế độ phát xít được thiết lập",
+      "year": "1922",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t7",
+      "type": "event",
+      "label": "1923: Lạm phát nặng ở Đức (đồng tiền mất giá)",
+      "summary": "Lạm phát nặng ở Đức (đồng tiền mất giá)",
+      "year": "1923",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t8",
+      "type": "event",
+      "label": "1929: Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu",
+      "summary": "Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu",
+      "year": "1929",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t9",
+      "type": "event",
+      "label": "1932: Hơn 6 triệu người thất nghiệp ở Đức; Ru-dơ-ven đắc cử Tổng thống Mỹ, chuẩn bị \"Thoả thuận mới\"",
+      "summary": "Hơn 6 triệu người thất nghiệp ở Đức; Ru-dơ-ven đắc cử Tổng thống Mỹ, chuẩn bị \"Thoả thuận mới\"",
+      "year": "1932",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t10",
+      "type": "event",
+      "label": "1933: Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước",
+      "summary": "Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước",
+      "year": "1933",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t11",
+      "type": "event",
+      "label": "1934: Khủng hoảng chính trị ở Pháp",
+      "summary": "Khủng hoảng chính trị ở Pháp",
+      "year": "1934",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-2-chau-au-my:t12",
+      "type": "event",
+      "label": "1936: Liên minh phát xít Đức – I-ta-li-a (Trục Béc-lin – Rô-ma)",
+      "summary": "Liên minh phát xít Đức – I-ta-li-a (Trục Béc-lin – Rô-ma)",
+      "year": "1936",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "timeline"
+      ]
+    },
+    {
+      "id": "concept:bai-3-chau-a",
+      "type": "concept",
+      "label": "Bài 3. Châu Á từ năm 1918 đến năm 1945",
+      "summary": "Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ (phong trào bất bạo động của Gan-đi) và Đông Nam Á.",
+      "year": "1918–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "Khối 9",
+        "sgk-9"
+      ]
+    },
+    {
+      "id": "concept:bai-3-chau-a:sec-1",
+      "type": "concept",
+      "label": "Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới",
+      "summary": "Quân đội Nhật Bản tiến vào Phụng Thiên (1931) và mở rộng xâm lược bành trướng khắp châu Á.",
+      "year": "1918–1940",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-3-chau-a"
+      ]
+    },
+    {
+      "id": "concept:bai-3-chau-a:sec-2",
+      "type": "concept",
+      "label": "Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc",
+      "summary": "Phong trào Ngũ tứ 1919 và Mặt trận dân tộc thống nhất chống phát xít Nhật thành lập năm 1937.",
+      "year": "1919–1937",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-3-chau-a"
+      ]
+    },
+    {
+      "id": "concept:bai-3-chau-a:sec-3",
+      "type": "concept",
+      "label": "Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ",
+      "summary": "Lãnh tụ Gan-đi dẫn đầu cuộc đi bộ \"Muối\" gần 400 km (12-3-1930) đấu tranh bất bạo động.",
+      "year": "1925–1930",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-3-chau-a"
+      ]
+    },
+    {
+      "id": "concept:bai-3-chau-a:sec-4",
+      "type": "concept",
+      "label": "Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á",
+      "summary": "Sự ra đời của các Đảng Cộng sản và phong trào giải phóng dân tộc chống thực dân, phát xít ở Đông Nam Á.",
+      "year": "1920–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-3-chau-a"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t1",
+      "type": "event",
+      "label": "1919 (4-5): Phong trào Ngũ tứ ở Trung Quốc",
+      "summary": "Phong trào Ngũ tứ ở Trung Quốc",
+      "year": "1919 (4-5)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t2",
+      "type": "event",
+      "label": "1920: Đảng Cộng sản In-đô-nê-xi-a thành lập",
+      "summary": "Đảng Cộng sản In-đô-nê-xi-a thành lập",
+      "year": "1920",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t3",
+      "type": "event",
+      "label": "1921: Đảng Cộng sản Trung Quốc ra đời",
+      "summary": "Đảng Cộng sản Trung Quốc ra đời",
+      "year": "1921",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t4",
+      "type": "event",
+      "label": "1922: Đảng Cộng sản Nhật Bản thành lập, hoạt động công khai",
+      "summary": "Đảng Cộng sản Nhật Bản thành lập, hoạt động công khai",
+      "year": "1922",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t5",
+      "type": "event",
+      "label": "1925: Đảng Cộng sản Ấn Độ thành lập",
+      "summary": "Đảng Cộng sản Ấn Độ thành lập",
+      "year": "1925",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t6",
+      "type": "event",
+      "label": "1926–1927: Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a)",
+      "summary": "Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a)",
+      "year": "1926–1927",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t7",
+      "type": "event",
+      "label": "1927: Kinh tế Nhật có dấu hiệu khủng hoảng; liên minh Quốc – Cộng ở Trung Quốc tan vỡ, nội chiến bùng phát",
+      "summary": "Kinh tế Nhật có dấu hiệu khủng hoảng; liên minh Quốc – Cộng ở Trung Quốc tan vỡ, nội chiến bùng phát",
+      "year": "1927",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t8",
+      "type": "event",
+      "label": "1930: Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình \"Muối\" ở Ấn Độ; Đảng Cộng sản thành lập ở Việt Nam và Mã Lai",
+      "summary": "Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình \"Muối\" ở Ấn Độ; Đảng Cộng sản thành lập ở Việt Nam và Mã Lai",
+      "year": "1930",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t9",
+      "type": "event",
+      "label": "1930–1931: Xô viết Nghệ – Tĩnh (Việt Nam)",
+      "summary": "Xô viết Nghệ – Tĩnh (Việt Nam)",
+      "year": "1930–1931",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t10",
+      "type": "event",
+      "label": "1931 (18-9): Quân Nhật chiếm Phụng Thiên, bắt đầu xâm chiếm vùng Đông Bắc Trung Quốc",
+      "summary": "Quân Nhật chiếm Phụng Thiên, bắt đầu xâm chiếm vùng Đông Bắc Trung Quốc",
+      "year": "1931 (18-9)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t11",
+      "type": "event",
+      "label": "1932: Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang quân chủ lập hiến",
+      "summary": "Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang quân chủ lập hiến",
+      "year": "1932",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t12",
+      "type": "event",
+      "label": "1937 (tháng 7): Nhật mở rộng xâm lược toàn Trung Quốc; Quốc – Cộng đình chiến, lập Mặt trận dân tộc thống nhất chống Nhật",
+      "summary": "Nhật mở rộng xâm lược toàn Trung Quốc; Quốc – Cộng đình chiến, lập Mặt trận dân tộc thống nhất chống Nhật",
+      "year": "1937 (tháng 7)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-3-chau-a:t13",
+      "type": "event",
+      "label": "1940: Nhật công bố Thuyết Đại Đông Á; nhân dân Đông Nam Á đấu tranh chống Nhật xâm lược, đô hộ",
+      "summary": "Nhật công bố Thuyết Đại Đông Á; nhân dân Đông Nam Á đấu tranh chống Nhật xâm lược, đô hộ",
+      "year": "1940",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "timeline"
+      ]
+    },
+    {
+      "id": "concept:bai-4-chien-tranh-the-gioi-2",
+      "type": "concept",
+      "label": "Bài 4. Chiến tranh thế giới thứ hai (1939–1945)",
+      "summary": "Chiến tranh thế giới thứ hai (1939–1945) là thảm hoạ đẫm máu nhất trong lịch sử nhân loại, bắt nguồn từ tham vọng phân chia lại thế giới của khối phát xít Đức – I-ta-li-a – Nhật Bản và chính sách dung dưỡng thoả hiệp của các nước phương Tây. Cuộc chiến đã xoay chuyển cục diện sau chiến thắng vĩ đại tại Xta-lin-grát và kết thúc với sự đầu hàng không điều kiện của các thế lực phát xít năm 1945.",
+      "year": "1939–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "Khối 9",
+        "sgk-9"
+      ]
+    },
+    {
+      "id": "concept:bai-4-chien-tranh-the-gioi-2:sec-1",
+      "type": "concept",
+      "label": "Mục 1. Nguyên nhân bùng nổ",
+      "summary": "Chính sách thoả hiệp nhân nhượng của phương Tây tạo cơ hội cho Hít-le phát động chiến tranh thế giới.",
+      "year": "1938–1939",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2"
+      ]
+    },
+    {
+      "id": "concept:bai-4-chien-tranh-the-gioi-2:sec-2",
+      "type": "concept",
+      "label": "Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941)",
+      "summary": "Phát xít Đức tấn công Liên Xô (22-6-1941) và Nhật Bản tập kích Trân Châu Cảng (7-12-1941).",
+      "year": "1939–1941",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2"
+      ]
+    },
+    {
+      "id": "concept:bai-4-chien-tranh-the-gioi-2:sec-3",
+      "type": "concept",
+      "label": "Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945)",
+      "summary": "Trận phản công Xta-lin-grát tạo bước ngoặt xoay chuyển cục diện đưa Khối Đồng minh tới thắng lợi hoàn toàn.",
+      "year": "1942–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2"
+      ]
+    },
+    {
+      "id": "concept:bai-4-chien-tranh-the-gioi-2:sec-4",
+      "type": "concept",
+      "label": "Mục 3. Hậu quả của Chiến tranh thế giới thứ hai",
+      "summary": "Hậu quả tàn khốc của chiến tranh và tội ác diệt chủng Holocaust nhắc nhở trách nhiệm bảo vệ hoà bình.",
+      "year": "1939–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2"
+      ]
+    },
+    {
+      "id": "concept:bai-4-chien-tranh-the-gioi-2:sec-5",
+      "type": "concept",
+      "label": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh",
+      "summary": "Liên Xô và Khối Đồng minh giữ vai trò trụ cột đánh bại chủ nghĩa phát xít, mở ra thời cơ độc lập cho các dân tộc.",
+      "year": "1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-5"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t1",
+      "type": "event",
+      "label": "1938: Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thôn tính một phần Tiệp Khắc",
+      "summary": "Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thôn tính một phần Tiệp Khắc",
+      "year": "1938",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t2",
+      "type": "event",
+      "label": "1939 (3): Đức chiếm hoàn toàn Tiệp Khắc",
+      "summary": "Đức chiếm hoàn toàn Tiệp Khắc",
+      "year": "1939 (3)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t3",
+      "type": "event",
+      "label": "1939 (23-8): Liên Xô kí Hiệp ước không xâm phạm nhau với Đức",
+      "summary": "Liên Xô kí Hiệp ước không xâm phạm nhau với Đức",
+      "year": "1939 (23-8)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t4",
+      "type": "event",
+      "label": "1939 (1-9): Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ hai bùng nổ",
+      "summary": "Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ hai bùng nổ",
+      "year": "1939 (1-9)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t5",
+      "type": "event",
+      "label": "1940 (5): Đức tổng tấn công ở phía tây, chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy; sau đó oanh tạc Anh",
+      "summary": "Đức tổng tấn công ở phía tây, chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy; sau đó oanh tạc Anh",
+      "year": "1940 (5)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t6",
+      "type": "event",
+      "label": "1941 (22-6): Đức tấn công Liên Xô",
+      "summary": "Đức tấn công Liên Xô",
+      "year": "1941 (22-6)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t7",
+      "type": "event",
+      "label": "1941 (7-12): Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến",
+      "summary": "Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến",
+      "year": "1941 (7-12)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t8",
+      "type": "event",
+      "label": "1942 (1-1): 26 quốc gia kí Tuyên ngôn Liên hợp quốc tại Oa-sinh-tơn, Khối Đồng minh ra đời",
+      "summary": "26 quốc gia kí Tuyên ngôn Liên hợp quốc tại Oa-sinh-tơn, Khối Đồng minh ra đời",
+      "year": "1942 (1-1)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t9",
+      "type": "event",
+      "label": "1942 (6): Nhật thất bại trước hải quân Mỹ ở đảo Mít-uây",
+      "summary": "Nhật thất bại trước hải quân Mỹ ở đảo Mít-uây",
+      "year": "1942 (6)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t10",
+      "type": "event",
+      "label": "1942 (11) – 1943 (2): Liên Xô phản công, thắng lợi ở Xta-lin-grát, tạo bước ngoặt cuộc chiến",
+      "summary": "Liên Xô phản công, thắng lợi ở Xta-lin-grát, tạo bước ngoặt cuộc chiến",
+      "year": "1942 (11) – 1943 (2)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t11",
+      "type": "event",
+      "label": "1943 (giữa năm): Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ",
+      "summary": "Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ",
+      "year": "1943 (giữa năm)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t12",
+      "type": "event",
+      "label": "1944 (6-6): Liên quân Anh – Mỹ đổ bộ Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu",
+      "summary": "Liên quân Anh – Mỹ đổ bộ Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu",
+      "year": "1944 (6-6)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t13",
+      "type": "event",
+      "label": "1945 (30-4): Hồng quân Liên Xô tiến vào Béc-lin",
+      "summary": "Hồng quân Liên Xô tiến vào Béc-lin",
+      "year": "1945 (30-4)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t14",
+      "type": "event",
+      "label": "1945 (9-5): Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu",
+      "summary": "Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu",
+      "year": "1945 (9-5)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-4"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t15",
+      "type": "event",
+      "label": "1945 (6 và 9-8): Mỹ thả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki",
+      "summary": "Mỹ thả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki",
+      "year": "1945 (6 và 9-8)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-5"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t16",
+      "type": "event",
+      "label": "1945 (8-8): Hồng quân Liên Xô tấn công quân Nhật ở Đông Bắc Trung Quốc",
+      "summary": "Hồng quân Liên Xô tấn công quân Nhật ở Đông Bắc Trung Quốc",
+      "year": "1945 (8-8)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-5"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "event:bai-4-chien-tranh-the-gioi-2:t17",
+      "type": "event",
+      "label": "1945 (15-8): Nhật chấp nhận đầu hàng không điều kiện, chiến tranh thế giới thứ hai kết thúc",
+      "summary": "Nhật chấp nhận đầu hàng không điều kiện, chiến tranh thế giới thứ hai kết thúc",
+      "year": "1945 (15-8)",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-5"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "timeline"
+      ]
+    },
+    {
+      "id": "person:lenin",
+      "type": "person",
+      "label": "V. I. Lênin",
+      "summary": "Nhân vật lịch sử trong Bài 1. Nước Nga và Liên Xô từ năm 1918 đến năm 1945",
+      "year": "1918–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-1-lien-xo",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "bai-1-lien-xo",
+        "person"
+      ]
+    },
+    {
+      "id": "person:roosevelt",
+      "type": "person",
+      "label": "F. Ru-dơ-ven",
+      "summary": "Nhân vật lịch sử trong Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+      "year": "1918–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "person"
+      ]
+    },
+    {
+      "id": "person:hitler",
+      "type": "person",
+      "label": "A. Hít-le",
+      "summary": "Nhân vật lịch sử trong Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+      "year": "1918–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-2-chau-au-my",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-2-chau-au-my",
+        "person"
+      ]
+    },
+    {
+      "id": "person:mussolini",
+      "type": "person",
+      "label": "Mút-xô-li-ni",
+      "summary": "Nhân vật lịch sử trong Bài 4. Chiến tranh thế giới thứ hai (1939–1945)",
+      "year": "1939–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-4-chien-tranh-the-gioi-2",
+        "sceneId": "sec-2"
+      },
+      "tags": [
+        "bai-4-chien-tranh-the-gioi-2",
+        "person"
+      ]
+    },
+    {
+      "id": "person:gandhi",
+      "type": "person",
+      "label": "M. Gan-đi",
+      "summary": "Nhân vật lịch sử trong Bài 3. Châu Á từ năm 1918 đến năm 1945",
+      "year": "1918–1945",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "bai-3-chau-a",
+        "sceneId": "sec-3"
+      },
+      "tags": [
+        "bai-3-chau-a",
+        "person"
+      ]
+    },
+    {
+      "id": "location:hoang-sa",
+      "type": "location",
+      "label": "Quần đảo Hoàng Sa",
+      "summary": "Quần đảo tiền tiêu trên Biển Đông, trực thuộc thành phố Đà Nẵng. Từ thế kỷ XVII, các chúa Nguyễn đã lập Đội Hoàng Sa ra khai thác, dựng bia và xác lập chủ quyền liên tục của Việt Nam.",
+      "year": "Chủ quyền biển đảo thiêng liêng",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "hoang-sa"
+      },
+      "tags": [
+        "sovereignty",
+        "atlas",
+        "da-nang"
+      ]
+    },
+    {
+      "id": "location:truong-sa",
+      "type": "location",
+      "label": "Quần đảo Trường Sa",
+      "summary": "Quần đảo chiến lược ở phía Nam Biển Đông, trực thuộc tỉnh Khánh Hòa. Nhà nước Việt Nam đã quản lý, thực thi chủ quyền liên tục qua các thời kỳ lịch sử từ triều Nguyễn đến nay.",
+      "year": "Chủ quyền biển đảo thiêng liêng",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "truong-sa"
+      },
+      "tags": [
+        "sovereignty",
+        "atlas",
+        "khanh-hoa"
+      ]
+    },
+    {
+      "id": "metric:atlas:atlas-region-distribution",
+      "type": "metric",
+      "label": "Phân bố đơn vị hành chính và địa danh theo vùng miền (dữ liệu Atlas)",
+      "summary": "Bắc Bộ: 15: 56 | Trung Bộ: 11: 44 | Nam Bộ: 8: 27",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "hoang-sa"
+      },
+      "tags": [
+        "atlas",
+        "metric"
+      ]
+    },
+    {
+      "id": "metric:atlas:atlas-kind-distribution",
+      "type": "metric",
+      "label": "Phân loại 127 địa danh lịch sử – văn hoá trong Atlas",
+      "summary": "chien-truong: 12 | danh-thang: 31 | di-tich: 73 | kinh-do: 5 | unesco: 6",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "hoang-sa"
+      },
+      "tags": [
+        "atlas",
+        "metric"
+      ]
+    },
+    {
+      "id": "location:co-loa",
+      "type": "location",
+      "label": "Thành Cổ Loa",
+      "summary": "Thành cổ nhiều vòng lũy, gắn với kinh đô nước Âu Lạc thời An Dương Vương. Năm 939, Ngô Quyền xưng vương và cũng đóng đô tại đây. Là di tích quốc gia đặc biệt.",
+      "year": "Thế kỷ III TCN",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "co-loa"
+      },
+      "tags": [
+        "atlas",
+        "kinh-do",
+        "ha-noi"
+      ]
+    },
+    {
+      "id": "location:hoa-lu",
+      "type": "location",
+      "label": "Cố đô Hoa Lư",
+      "summary": "Kinh đô nước Đại Cồ Việt dưới các triều Đinh, Tiền Lê và đầu triều Lý (968–1010), trước khi Lý Thái Tổ dời đô ra Thăng Long. Nằm trong Quần thể danh thắng Tràng An và là di tích quốc gia đặc biệt.",
+      "year": "968–1010",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "hoa-lu"
+      },
+      "tags": [
+        "atlas",
+        "kinh-do",
+        "ninh-binh"
+      ]
+    },
+    {
+      "id": "location:hoang-thanh-thang-long",
+      "type": "location",
+      "label": "Hoàng thành Thăng Long",
+      "summary": "Khu trung tâm kinh thành Thăng Long, nơi các triều Lý, Trần, Lê đóng đô từ năm 1010; các lớp khảo cổ còn ghi dấu thời trước Thăng Long và thành Hà Nội thời Nguyễn. UNESCO công nhận là Di sản văn hóa thế giới năm 2010; là di tích quốc gia đặc biệt.",
+      "year": "Từ 1010",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "hoang-thanh-thang-long"
+      },
+      "tags": [
+        "atlas",
+        "kinh-do",
+        "ha-noi"
+      ]
+    },
+    {
+      "id": "location:thanh-nha-ho",
+      "type": "location",
+      "label": "Thành nhà Hồ",
+      "summary": "Kinh đô nước Đại Ngu thời nhà Hồ, xây bằng những khối đá lớn trong khoảng ba tháng đầu năm 1397. UNESCO công nhận là Di sản văn hóa thế giới năm 2011.",
+      "year": "1397",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "thanh-nha-ho"
+      },
+      "tags": [
+        "atlas",
+        "kinh-do",
+        "thanh-hoa"
+      ]
+    },
+    {
+      "id": "location:kinh-thanh-hue",
+      "type": "location",
+      "label": "Kinh thành Huế",
+      "summary": "Kinh thành của triều Nguyễn, nơi đóng đô từ 1802 đến 1945. Thành khởi công năm 1805 và hoàn chỉnh dưới thời Minh Mạng; là một phần của Quần thể di tích Cố đô Huế, được UNESCO công nhận năm 1993.",
+      "year": "1802–1945",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "kinh-thanh-hue"
+      },
+      "tags": [
+        "atlas",
+        "kinh-do",
+        "hue"
+      ]
+    },
+    {
+      "id": "location:vinh-ha-long",
+      "type": "location",
+      "label": "Vịnh Hạ Long",
+      "summary": "Vùng vịnh có gần hai nghìn hòn đảo lớn nhỏ, phần lớn là đảo đá vôi, ở bờ tây vịnh Bắc Bộ. UNESCO công nhận là Di sản thiên nhiên thế giới năm 1994; năm 2023 di sản được mở rộng thành Vịnh Hạ Long – quần đảo Cát Bà.",
+      "year": "UNESCO 1994",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "vinh-ha-long"
+      },
+      "tags": [
+        "atlas",
+        "unesco",
+        "quang-ninh"
+      ]
+    },
+    {
+      "id": "location:pho-co-hoi-an",
+      "type": "location",
+      "label": "Phố cổ Hội An",
+      "summary": "Đô thị cổ ở hạ lưu sông Thu Bồn, từng là thương cảng quốc tế sầm uất, nơi thuyền buôn Nhật Bản, Trung Hoa và phương Tây lui tới trong thế kỷ XVII–XVIII. UNESCO công nhận là Di sản văn hóa thế giới năm 1999.",
+      "year": "Thế kỷ XVII–XVIII",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "pho-co-hoi-an"
+      },
+      "tags": [
+        "atlas",
+        "unesco",
+        "da-nang"
+      ]
+    },
+    {
+      "id": "location:thanh-dia-my-son",
+      "type": "location",
+      "label": "Thánh địa Mỹ Sơn",
+      "summary": "Quần thể đền tháp Chăm Pa trong một thung lũng có núi bao quanh, từng là nơi cúng tế của các vương triều Chăm Pa. UNESCO công nhận là Di sản văn hóa thế giới năm 1999; là di tích quốc gia đặc biệt.",
+      "year": "Chăm Pa",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "thanh-dia-my-son"
+      },
+      "tags": [
+        "atlas",
+        "unesco",
+        "da-nang"
+      ]
+    },
+    {
+      "id": "location:phong-nha-ke-bang",
+      "type": "location",
+      "label": "Vườn quốc gia Phong Nha – Kẻ Bàng",
+      "summary": "Vườn quốc gia trên vùng núi đá vôi rộng lớn giáp biên giới Lào, nổi tiếng với hệ thống hang động. UNESCO công nhận là Di sản thiên nhiên thế giới năm 2003.",
+      "year": "UNESCO 2003",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "phong-nha-ke-bang"
+      },
+      "tags": [
+        "atlas",
+        "unesco",
+        "quang-tri"
+      ]
+    },
+    {
+      "id": "location:trang-an",
+      "type": "location",
+      "label": "Quần thể danh thắng Tràng An",
+      "summary": "Vùng núi đá vôi, hang động, sông và đầm ngập nước ở Ninh Bình, bao gồm cả khu cố đô Hoa Lư. UNESCO công nhận năm 2014; đây là di sản hỗn hợp văn hóa và thiên nhiên đầu tiên của Việt Nam.",
+      "year": "UNESCO 2014",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "trang-an"
+      },
+      "tags": [
+        "atlas",
+        "unesco",
+        "ninh-binh"
+      ]
+    },
+    {
+      "id": "location:yen-tu",
+      "type": "location",
+      "label": "Quần thể Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc",
+      "summary": "Chuỗi di tích và danh thắng ở Quảng Ninh, Hải Phòng và Bắc Ninh, gắn với sự ra đời và lan tỏa của Thiền phái Trúc Lâm thời Trần. UNESCO công nhận là Di sản văn hóa thế giới ngày 12/7/2025.",
+      "year": "Thời Trần",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "yen-tu"
+      },
+      "tags": [
+        "atlas",
+        "unesco",
+        "quang-ninh"
+      ]
+    },
+    {
+      "id": "location:bach-dang",
+      "type": "location",
+      "label": "Sông Bạch Đằng",
+      "summary": "Con sông nay là ranh giới giữa Hải Phòng và Quảng Ninh. Tại đây Ngô Quyền đánh tan quân Nam Hán năm 938, và quân dân nhà Trần đánh bại thủy quân Nguyên năm 1288; cả hai trận đều dựa vào bãi cọc và con nước triều. Di tích Bạch Đằng là di tích quốc gia đặc biệt.",
+      "year": "938 · 1288",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "bach-dang"
+      },
+      "tags": [
+        "atlas",
+        "chien-truong",
+        "hai-phong"
+      ]
+    },
+    {
+      "id": "location:chi-lang",
+      "type": "location",
+      "label": "Ải Chi Lăng",
+      "summary": "Thung lũng hẹp giữa núi đá trên đường từ Lạng Sơn về Thăng Long. Năm 1427 nghĩa quân Lam Sơn phục kích tại đây, tướng Liễu Thăng của quân Minh tử trận. Là di tích quốc gia đặc biệt.",
+      "year": "1427",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "chi-lang"
+      },
+      "tags": [
+        "atlas",
+        "chien-truong",
+        "lang-son"
+      ]
+    },
+    {
+      "id": "location:xuong-giang",
+      "type": "location",
+      "label": "Thành Xương Giang",
+      "summary": "Thành do quân Minh xây đầu thế kỷ XV. Năm 1427 nghĩa quân Lam Sơn hạ thành, rồi tiêu diệt đạo viện binh của quân Minh trên cánh đồng Xương Giang. Địa điểm chiến thắng Xương Giang là di tích quốc gia đặc biệt.",
+      "year": "1427",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "xuong-giang"
+      },
+      "tags": [
+        "atlas",
+        "chien-truong",
+        "bac-ninh"
+      ]
+    },
+    {
+      "id": "location:rach-gam",
+      "type": "location",
+      "label": "Rạch Gầm",
+      "summary": "Con rạch đổ ra sông Tiền, một đầu của trận địa mai phục Nguyễn Huệ bố trí trên khúc sông Rạch Gầm – Xoài Mút, nơi quân Tây Sơn đánh tan quân Xiêm tháng 1 năm 1785. Địa điểm chiến thắng Rạch Gầm – Xoài Mút là di tích quốc gia đặc biệt.",
+      "year": "1785",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "rach-gam"
+      },
+      "tags": [
+        "atlas",
+        "chien-truong",
+        "dong-thap"
+      ]
+    },
+    {
+      "id": "location:xoai-mut",
+      "type": "location",
+      "label": "Rạch Xoài Mút",
+      "summary": "Con rạch nay gọi là rạch Xoài Hột, đổ ra sông Tiền; đầu còn lại của trận địa mai phục Rạch Gầm – Xoài Mút năm 1785.",
+      "year": "1785",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "xoai-mut"
+      },
+      "tags": [
+        "atlas",
+        "chien-truong",
+        "dong-thap"
+      ]
+    },
+    {
+      "id": "location:ha-hoi",
+      "type": "location",
+      "label": "Đồn Hạ Hồi",
+      "summary": "Đồn của quân Thanh ở Thường Tín, phía nam Thăng Long. Đêm mùng 3 Tết Kỷ Dậu (1789), quân Tây Sơn vây đồn và buộc quân giữ đồn đầu hàng.",
+      "year": "1789",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "ha-hoi"
+      },
+      "tags": [
+        "atlas",
+        "chien-truong",
+        "ha-noi"
+      ]
+    },
+    {
+      "id": "location:ngoc-hoi",
+      "type": "location",
+      "label": "Đồn Ngọc Hồi",
+      "summary": "Đồn lũy lớn của quân Thanh ở cửa ngõ phía nam Thăng Long, bị quân Tây Sơn đánh hạ rạng sáng mùng 5 Tết Kỷ Dậu (1789).",
+      "year": "1789",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "ngoc-hoi"
+      },
+      "tags": [
+        "atlas",
+        "chien-truong",
+        "ha-noi"
+      ]
+    },
+    {
+      "id": "location:dong-da",
+      "type": "location",
+      "label": "Gò Đống Đa",
+      "summary": "Gò đất bên phố Tây Sơn, Hà Nội, gắn với chiến thắng của quân Tây Sơn trước quân Thanh dịp Tết Kỷ Dậu 1789. Là di tích quốc gia đặc biệt.",
+      "year": "1789",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "dong-da"
+      },
+      "tags": [
+        "atlas",
+        "chien-truong",
+        "ha-noi"
+      ]
+    },
+    {
+      "id": "location:dien-bien-phu",
+      "type": "location",
+      "label": "Chiến trường Điện Biên Phủ",
+      "summary": "Lòng chảo Mường Thanh, nơi Quân đội nhân dân Việt Nam bao vây và tiêu diệt tập đoàn cứ điểm của quân Pháp, kết thúc ngày 7/5/1954; chiến thắng mở đường cho Hiệp định Genève. Là di tích quốc gia đặc biệt.",
+      "year": "1954",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "dien-bien-phu"
+      },
+      "tags": [
+        "atlas",
+        "chien-truong",
+        "dien-bien"
+      ]
+    },
+    {
+      "id": "location:den-kiep-bac",
+      "type": "location",
+      "label": "Đền Kiếp Bạc",
+      "summary": "Đền thờ Hưng Đạo Đại Vương Trần Quốc Tuấn, người chỉ huy quân dân Đại Việt kháng chiến chống quân Mông – Nguyên. Thuộc cụm Côn Sơn – Kiếp Bạc trong di sản thế giới Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc.",
+      "year": "Thế kỷ XIII",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "den-kiep-bac"
+      },
+      "tags": [
+        "atlas",
+        "di-tich",
+        "hai-phong"
+      ]
+    },
+    {
+      "id": "location:lam-kinh",
+      "type": "location",
+      "label": "Lam Kinh",
+      "summary": "Khu di tích ở quê hương Lam Sơn của Lê Lợi, người lãnh đạo khởi nghĩa Lam Sơn (1418–1428). Sau khi lên ngôi, Lê Thái Tổ cho xây dựng cung điện, lăng miếu tại đây. Là di tích quốc gia đặc biệt.",
+      "year": "Thế kỷ XV",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "lam-kinh"
+      },
+      "tags": [
+        "atlas",
+        "di-tich",
+        "thanh-hoa"
+      ]
+    },
+    {
+      "id": "location:tay-son",
+      "type": "location",
+      "label": "Khu di tích Tây Sơn Tam Kiệt",
+      "summary": "Quê hương của ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ; Bảo tàng Quang Trung được xây trên nền nhà cũ của gia đình. Khu đền thờ Tây Sơn Tam Kiệt là di tích quốc gia đặc biệt.",
+      "year": "Thế kỷ XVIII",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "tay-son"
+      },
+      "tags": [
+        "atlas",
+        "di-tich",
+        "gia-lai"
+      ]
+    },
+    {
+      "id": "location:dinh-doc-lap",
+      "type": "location",
+      "label": "Dinh Độc Lập",
+      "summary": "Dinh thự từng là nơi ở và làm việc của Tổng thống Việt Nam Cộng hòa. Trưa 30/4/1975, xe tăng Quân Giải phóng tiến vào dinh, kết thúc Chiến dịch Hồ Chí Minh. Là di tích quốc gia đặc biệt.",
+      "year": "1975",
+      "deepLink": {
+        "targetType": "atlas",
+        "id": "dinh-doc-lap"
+      },
+      "tags": [
+        "atlas",
+        "di-tich",
+        "ho-chi-minh"
+      ]
+    },
+    {
+      "id": "event:chi-lang-xuong-giang-1427",
+      "type": "event",
+      "label": "Chiến Dịch Chi Lăng - Xương Giang (1427)",
+      "summary": "Năm 1427, quân Minh trong thành Đông Quan bị vây và xin thêm viện binh. Nhà Minh sai Liễu Thăng đem 10 vạn quân sang qua cửa Ba Lụy, Mộc Thạnh sang qua cửa Lê Hoa. Bình Định Vương Lê Lợi không vội đánh thành mà dồn sức chờ đánh viện binh: phục binh ở ải Chi Lăng, chém Liễu Thăng, rồi vây và phá quân Minh ở Xương Giang. Vương Thông trong thành Đông Quan phải xin hòa.",
+      "year": "1427",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "chi-lang-xuong-giang-1427",
+        "sceneId": "cl-1"
+      },
+      "tags": [
+        "vietnam-history",
+        "Khối 11"
+      ]
+    },
+    {
+      "id": "event:chien-dich-ho-chi-minh-1975",
+      "type": "event",
+      "label": "Tổng tiến công và nổi dậy Xuân 1975 - Chiến dịch Hồ Chí Minh",
+      "summary": "Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng. Ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu; trưa 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.",
+      "year": "1975",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "chien-dich-ho-chi-minh-1975",
+        "sceneId": "hcm-1"
+      },
+      "tags": [
+        "vietnam-history",
+        "Khối 9"
+      ]
+    },
+    {
+      "id": "event:dien-bien-phu-1954",
+      "type": "event",
+      "label": "Chiến dịch lịch sử Điện Biên Phủ (1954)",
+      "summary": "Năm 1953, kế hoạch Na-va muốn “kết thúc chiến tranh trong danh dự”. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 buộc quân Pháp phân tán, rồi tập trung về Điện Biên Phủ, một tập đoàn cứ điểm giữa lòng chảo Mường Thanh. Từ ngày 13 – 3 đến ngày 7 – 5 – 1954, qua ba đợt tiến công, Quân đội nhân dân Việt Nam cùng sức người, sức của của toàn dân đã đánh bại tập đoàn cứ điểm này.",
+      "year": "1953-1954",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "dien-bien-phu-1954",
+        "sceneId": "dbp-1"
+      },
+      "tags": [
+        "vietnam-history",
+        "Khối 9"
+      ]
+    },
+    {
+      "id": "event:khang-chien-mong-nguyen-vuon-khong",
+      "type": "event",
+      "label": "Kháng chiến chống Mông – Nguyên (1285 – 1288)",
+      "summary": "Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+      "year": "1285-1288",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "khang-chien-mong-nguyen-vuon-khong",
+        "sceneId": "mn-1"
+      },
+      "tags": [
+        "vietnam-history",
+        "Khối 11"
+      ]
+    },
+    {
+      "id": "event:ngoc-hoi-ha-hoi-1789",
+      "type": "event",
+      "label": "Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789)",
+      "summary": "Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+      "year": "1789",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "ngoc-hoi-ha-hoi-1789",
+        "sceneId": "sec-1"
+      },
+      "tags": [
+        "vietnam-history",
+        "Khối 11"
+      ]
+    },
+    {
+      "id": "event:rach-gam-xoai-mut-1785",
+      "type": "event",
+      "label": "Trận Rạch Gầm - Xoài Mút (1785)",
+      "summary": "Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+      "year": "1785",
+      "deepLink": {
+        "targetType": "lesson",
+        "id": "rach-gam-xoai-mut-1785",
+        "sceneId": "rg-1"
+      },
+      "tags": [
+        "vietnam-history",
+        "Khối 11"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "source": "concept:bai-1-lien-xo:sec-1",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-2",
+      "source": "concept:bai-1-lien-xo:sec-2",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-3",
+      "source": "concept:bai-1-lien-xo:sec-2",
+      "target": "concept:bai-1-lien-xo:sec-1",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-4",
+      "source": "event:bai-1-lien-xo:t1",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-5",
+      "source": "event:bai-1-lien-xo:t1",
+      "target": "concept:bai-1-lien-xo:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-6",
+      "source": "event:bai-1-lien-xo:t2",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-7",
+      "source": "event:bai-1-lien-xo:t2",
+      "target": "concept:bai-1-lien-xo:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-8",
+      "source": "event:bai-1-lien-xo:t2",
+      "target": "event:bai-1-lien-xo:t1",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-9",
+      "source": "event:bai-1-lien-xo:t3",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-10",
+      "source": "event:bai-1-lien-xo:t3",
+      "target": "concept:bai-1-lien-xo:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-11",
+      "source": "event:bai-1-lien-xo:t3",
+      "target": "event:bai-1-lien-xo:t2",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-12",
+      "source": "event:bai-1-lien-xo:t4",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-13",
+      "source": "event:bai-1-lien-xo:t4",
+      "target": "concept:bai-1-lien-xo:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-14",
+      "source": "event:bai-1-lien-xo:t4",
+      "target": "event:bai-1-lien-xo:t3",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-15",
+      "source": "event:bai-1-lien-xo:t5",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-16",
+      "source": "event:bai-1-lien-xo:t5",
+      "target": "concept:bai-1-lien-xo:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-17",
+      "source": "event:bai-1-lien-xo:t5",
+      "target": "event:bai-1-lien-xo:t4",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-18",
+      "source": "event:bai-1-lien-xo:t6",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-19",
+      "source": "event:bai-1-lien-xo:t6",
+      "target": "concept:bai-1-lien-xo:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-20",
+      "source": "event:bai-1-lien-xo:t6",
+      "target": "event:bai-1-lien-xo:t5",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-21",
+      "source": "event:bai-1-lien-xo:t7",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-22",
+      "source": "event:bai-1-lien-xo:t7",
+      "target": "concept:bai-1-lien-xo:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-23",
+      "source": "event:bai-1-lien-xo:t7",
+      "target": "event:bai-1-lien-xo:t6",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-24",
+      "source": "event:bai-1-lien-xo:t8",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-25",
+      "source": "event:bai-1-lien-xo:t8",
+      "target": "concept:bai-1-lien-xo:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-26",
+      "source": "event:bai-1-lien-xo:t8",
+      "target": "event:bai-1-lien-xo:t7",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-27",
+      "source": "metric:bai-1-lien-xo:sec-2",
+      "target": "concept:bai-1-lien-xo:sec-2",
+      "relation": "relates_to",
+      "weight": 0.95
+    },
+    {
+      "id": "edge-28",
+      "source": "concept:bai-2-chau-au-my:sec-1",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-29",
+      "source": "concept:bai-2-chau-au-my:sec-2",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-30",
+      "source": "concept:bai-2-chau-au-my:sec-2",
+      "target": "concept:bai-2-chau-au-my:sec-1",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-31",
+      "source": "concept:bai-2-chau-au-my:sec-3",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-32",
+      "source": "concept:bai-2-chau-au-my:sec-3",
+      "target": "concept:bai-2-chau-au-my:sec-2",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-33",
+      "source": "concept:bai-2-chau-au-my:sec-4",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-34",
+      "source": "concept:bai-2-chau-au-my:sec-4",
+      "target": "concept:bai-2-chau-au-my:sec-3",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-35",
+      "source": "event:bai-2-chau-au-my:t1",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-36",
+      "source": "event:bai-2-chau-au-my:t1",
+      "target": "concept:bai-2-chau-au-my:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-37",
+      "source": "event:bai-2-chau-au-my:t2",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-38",
+      "source": "event:bai-2-chau-au-my:t2",
+      "target": "concept:bai-2-chau-au-my:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-39",
+      "source": "event:bai-2-chau-au-my:t2",
+      "target": "event:bai-2-chau-au-my:t1",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-40",
+      "source": "event:bai-2-chau-au-my:t3",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-41",
+      "source": "event:bai-2-chau-au-my:t3",
+      "target": "concept:bai-2-chau-au-my:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-42",
+      "source": "event:bai-2-chau-au-my:t3",
+      "target": "event:bai-2-chau-au-my:t2",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-43",
+      "source": "event:bai-2-chau-au-my:t4",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-44",
+      "source": "event:bai-2-chau-au-my:t4",
+      "target": "concept:bai-2-chau-au-my:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-45",
+      "source": "event:bai-2-chau-au-my:t4",
+      "target": "event:bai-2-chau-au-my:t3",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-46",
+      "source": "event:bai-2-chau-au-my:t5",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-47",
+      "source": "event:bai-2-chau-au-my:t5",
+      "target": "concept:bai-2-chau-au-my:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-48",
+      "source": "event:bai-2-chau-au-my:t5",
+      "target": "event:bai-2-chau-au-my:t4",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-49",
+      "source": "event:bai-2-chau-au-my:t6",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-50",
+      "source": "event:bai-2-chau-au-my:t6",
+      "target": "concept:bai-2-chau-au-my:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-51",
+      "source": "event:bai-2-chau-au-my:t6",
+      "target": "event:bai-2-chau-au-my:t5",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-52",
+      "source": "event:bai-2-chau-au-my:t7",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-53",
+      "source": "event:bai-2-chau-au-my:t7",
+      "target": "concept:bai-2-chau-au-my:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-54",
+      "source": "event:bai-2-chau-au-my:t7",
+      "target": "event:bai-2-chau-au-my:t6",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-55",
+      "source": "event:bai-2-chau-au-my:t8",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-56",
+      "source": "event:bai-2-chau-au-my:t8",
+      "target": "concept:bai-2-chau-au-my:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-57",
+      "source": "event:bai-2-chau-au-my:t8",
+      "target": "event:bai-2-chau-au-my:t7",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-58",
+      "source": "event:bai-2-chau-au-my:t9",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-59",
+      "source": "event:bai-2-chau-au-my:t9",
+      "target": "concept:bai-2-chau-au-my:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-60",
+      "source": "event:bai-2-chau-au-my:t9",
+      "target": "event:bai-2-chau-au-my:t8",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-61",
+      "source": "event:bai-2-chau-au-my:t10",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-62",
+      "source": "event:bai-2-chau-au-my:t10",
+      "target": "concept:bai-2-chau-au-my:sec-4",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-63",
+      "source": "event:bai-2-chau-au-my:t10",
+      "target": "event:bai-2-chau-au-my:t9",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-64",
+      "source": "event:bai-2-chau-au-my:t11",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-65",
+      "source": "event:bai-2-chau-au-my:t11",
+      "target": "concept:bai-2-chau-au-my:sec-4",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-66",
+      "source": "event:bai-2-chau-au-my:t11",
+      "target": "event:bai-2-chau-au-my:t10",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-67",
+      "source": "event:bai-2-chau-au-my:t12",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-68",
+      "source": "event:bai-2-chau-au-my:t12",
+      "target": "concept:bai-2-chau-au-my:sec-4",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-69",
+      "source": "event:bai-2-chau-au-my:t12",
+      "target": "event:bai-2-chau-au-my:t11",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-70",
+      "source": "concept:bai-3-chau-a:sec-1",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-71",
+      "source": "concept:bai-3-chau-a:sec-2",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-72",
+      "source": "concept:bai-3-chau-a:sec-2",
+      "target": "concept:bai-3-chau-a:sec-1",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-73",
+      "source": "concept:bai-3-chau-a:sec-3",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-74",
+      "source": "concept:bai-3-chau-a:sec-3",
+      "target": "concept:bai-3-chau-a:sec-2",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-75",
+      "source": "concept:bai-3-chau-a:sec-4",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-76",
+      "source": "concept:bai-3-chau-a:sec-4",
+      "target": "concept:bai-3-chau-a:sec-3",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-77",
+      "source": "event:bai-3-chau-a:t1",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-78",
+      "source": "event:bai-3-chau-a:t1",
+      "target": "concept:bai-3-chau-a:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-79",
+      "source": "event:bai-3-chau-a:t2",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-80",
+      "source": "event:bai-3-chau-a:t2",
+      "target": "concept:bai-3-chau-a:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-81",
+      "source": "event:bai-3-chau-a:t2",
+      "target": "event:bai-3-chau-a:t1",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-82",
+      "source": "event:bai-3-chau-a:t3",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-83",
+      "source": "event:bai-3-chau-a:t3",
+      "target": "concept:bai-3-chau-a:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-84",
+      "source": "event:bai-3-chau-a:t3",
+      "target": "event:bai-3-chau-a:t2",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-85",
+      "source": "event:bai-3-chau-a:t4",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-86",
+      "source": "event:bai-3-chau-a:t4",
+      "target": "concept:bai-3-chau-a:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-87",
+      "source": "event:bai-3-chau-a:t4",
+      "target": "event:bai-3-chau-a:t3",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-88",
+      "source": "event:bai-3-chau-a:t5",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-89",
+      "source": "event:bai-3-chau-a:t5",
+      "target": "concept:bai-3-chau-a:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-90",
+      "source": "event:bai-3-chau-a:t5",
+      "target": "event:bai-3-chau-a:t4",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-91",
+      "source": "event:bai-3-chau-a:t6",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-92",
+      "source": "event:bai-3-chau-a:t6",
+      "target": "concept:bai-3-chau-a:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-93",
+      "source": "event:bai-3-chau-a:t6",
+      "target": "event:bai-3-chau-a:t5",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-94",
+      "source": "event:bai-3-chau-a:t7",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-95",
+      "source": "event:bai-3-chau-a:t7",
+      "target": "concept:bai-3-chau-a:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-96",
+      "source": "event:bai-3-chau-a:t7",
+      "target": "event:bai-3-chau-a:t6",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-97",
+      "source": "event:bai-3-chau-a:t8",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-98",
+      "source": "event:bai-3-chau-a:t8",
+      "target": "concept:bai-3-chau-a:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-99",
+      "source": "event:bai-3-chau-a:t8",
+      "target": "event:bai-3-chau-a:t7",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-100",
+      "source": "event:bai-3-chau-a:t9",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-101",
+      "source": "event:bai-3-chau-a:t9",
+      "target": "concept:bai-3-chau-a:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-102",
+      "source": "event:bai-3-chau-a:t9",
+      "target": "event:bai-3-chau-a:t8",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-103",
+      "source": "event:bai-3-chau-a:t10",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-104",
+      "source": "event:bai-3-chau-a:t10",
+      "target": "concept:bai-3-chau-a:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-105",
+      "source": "event:bai-3-chau-a:t10",
+      "target": "event:bai-3-chau-a:t9",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-106",
+      "source": "event:bai-3-chau-a:t11",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-107",
+      "source": "event:bai-3-chau-a:t11",
+      "target": "concept:bai-3-chau-a:sec-4",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-108",
+      "source": "event:bai-3-chau-a:t11",
+      "target": "event:bai-3-chau-a:t10",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-109",
+      "source": "event:bai-3-chau-a:t12",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-110",
+      "source": "event:bai-3-chau-a:t12",
+      "target": "concept:bai-3-chau-a:sec-4",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-111",
+      "source": "event:bai-3-chau-a:t12",
+      "target": "event:bai-3-chau-a:t11",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-112",
+      "source": "event:bai-3-chau-a:t13",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-113",
+      "source": "event:bai-3-chau-a:t13",
+      "target": "concept:bai-3-chau-a:sec-4",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-114",
+      "source": "event:bai-3-chau-a:t13",
+      "target": "event:bai-3-chau-a:t12",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-115",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-1",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-116",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-2",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-117",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-2",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-1",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-118",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-3",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-119",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-3",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-2",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-120",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-4",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-121",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-4",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-3",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-122",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-5",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 1
+    },
+    {
+      "id": "edge-123",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-5",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-4",
+      "relation": "caused_by",
+      "weight": 0.85,
+      "note": "Tiến trình lịch sử liên tiếp trong bài"
+    },
+    {
+      "id": "edge-124",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t1",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-125",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t1",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-126",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t2",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-127",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t2",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-128",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t2",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t1",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-129",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t3",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-130",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t3",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-131",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t3",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t2",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-132",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t4",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-133",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t4",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-1",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-134",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t4",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t3",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-135",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t5",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-136",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t5",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-137",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t5",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t4",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-138",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t6",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-139",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t6",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-140",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t6",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t5",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-141",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t7",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-142",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t7",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-2",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-143",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t7",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t6",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-144",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t8",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-145",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t8",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-146",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t8",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t7",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-147",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t9",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-148",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t9",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-149",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t9",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t8",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-150",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t10",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-151",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t10",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-152",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t10",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t9",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-153",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t11",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-154",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t11",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-3",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-155",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t11",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t10",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-156",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t12",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-157",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t12",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-4",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-158",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t12",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t11",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-159",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t13",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-160",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t13",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-4",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-161",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t13",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t12",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-162",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t14",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-163",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t14",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-4",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-164",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t14",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t13",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-165",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t15",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-166",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t15",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-5",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-167",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t15",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t14",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-168",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t16",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-169",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t16",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-5",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-170",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t16",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t15",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-171",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t17",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2",
+      "relation": "relates_to",
+      "weight": 0.9
+    },
+    {
+      "id": "edge-172",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t17",
+      "target": "concept:bai-4-chien-tranh-the-gioi-2:sec-5",
+      "relation": "involves",
+      "weight": 0.85
+    },
+    {
+      "id": "edge-173",
+      "source": "event:bai-4-chien-tranh-the-gioi-2:t17",
+      "target": "event:bai-4-chien-tranh-the-gioi-2:t16",
+      "relation": "caused_by",
+      "weight": 0.75
+    },
+    {
+      "id": "edge-174",
+      "source": "concept:bai-1-lien-xo",
+      "target": "person:lenin",
+      "relation": "involves",
+      "weight": 1
+    },
+    {
+      "id": "edge-175",
+      "source": "concept:bai-1-lien-xo:sec-1",
+      "target": "person:lenin",
+      "relation": "involves",
+      "weight": 0.95
+    },
+    {
+      "id": "edge-176",
+      "source": "concept:bai-2-chau-au-my",
+      "target": "person:roosevelt",
+      "relation": "involves",
+      "weight": 1
+    },
+    {
+      "id": "edge-177",
+      "source": "concept:bai-2-chau-au-my:sec-3",
+      "target": "person:roosevelt",
+      "relation": "involves",
+      "weight": 0.95
+    },
+    {
+      "id": "edge-178",
+      "source": "concept:bai-2-chau-au-my",
+      "target": "person:hitler",
+      "relation": "involves",
+      "weight": 1
+    },
+    {
+      "id": "edge-179",
+      "source": "concept:bai-2-chau-au-my:sec-2",
+      "target": "person:hitler",
+      "relation": "involves",
+      "weight": 0.95
+    },
+    {
+      "id": "edge-180",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2",
+      "target": "person:mussolini",
+      "relation": "involves",
+      "weight": 1
+    },
+    {
+      "id": "edge-181",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2:sec-2",
+      "target": "person:mussolini",
+      "relation": "involves",
+      "weight": 0.95
+    },
+    {
+      "id": "edge-182",
+      "source": "concept:bai-3-chau-a",
+      "target": "person:gandhi",
+      "relation": "involves",
+      "weight": 1
+    },
+    {
+      "id": "edge-183",
+      "source": "concept:bai-3-chau-a:sec-3",
+      "target": "person:gandhi",
+      "relation": "involves",
+      "weight": 0.95
+    },
+    {
+      "id": "edge-184",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2",
+      "target": "concept:bai-2-chau-au-my",
+      "relation": "caused_by",
+      "weight": 0.95,
+      "note": "Đại suy thoái 1929–1933 và sự lên cầm quyền của chủ nghĩa phát xít ở châu Âu dẫn tới Chiến tranh thế giới thứ hai"
+    },
+    {
+      "id": "edge-185",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2",
+      "target": "concept:bai-1-lien-xo",
+      "relation": "involves",
+      "weight": 0.95,
+      "note": "Liên Xô giữ vai trò trụ cột trong chiến thắng chủ nghĩa phát xít (bước ngoặt Xta-lin-grát)"
+    },
+    {
+      "id": "edge-186",
+      "source": "concept:bai-4-chien-tranh-the-gioi-2",
+      "target": "concept:bai-3-chau-a",
+      "relation": "relates_to",
+      "weight": 0.9,
+      "note": "Mặt trận châu Á – Thái Bình Dương và phong trào giải phóng dân tộc ở châu Á gắn liền với CTTG2"
+    },
+    {
+      "id": "edge-187",
+      "source": "location:hoang-sa",
+      "target": "location:truong-sa",
+      "relation": "relates_to",
+      "weight": 1,
+      "note": "Chủ quyền biển đảo thiêng liêng của Việt Nam trên Biển Đông"
+    },
+    {
+      "id": "edge-188",
+      "source": "metric:atlas:atlas-region-distribution",
+      "target": "location:hoang-sa",
+      "relation": "relates_to",
+      "weight": 0.8
+    },
+    {
+      "id": "edge-189",
+      "source": "metric:atlas:atlas-kind-distribution",
+      "target": "location:hoang-sa",
+      "relation": "relates_to",
+      "weight": 0.8
+    },
+    {
+      "id": "edge-190",
+      "source": "event:chi-lang-xuong-giang-1427",
+      "target": "location:chi-lang",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-191",
+      "source": "event:chi-lang-xuong-giang-1427",
+      "target": "location:xuong-giang",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-192",
+      "source": "event:chi-lang-xuong-giang-1427",
+      "target": "location:hoang-thanh-thang-long",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-193",
+      "source": "event:chien-dich-ho-chi-minh-1975",
+      "target": "location:dinh-doc-lap",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-194",
+      "source": "event:dien-bien-phu-1954",
+      "target": "location:dien-bien-phu",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-195",
+      "source": "event:khang-chien-mong-nguyen-vuon-khong",
+      "target": "location:bach-dang",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-196",
+      "source": "event:khang-chien-mong-nguyen-vuon-khong",
+      "target": "location:den-kiep-bac",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-197",
+      "source": "event:khang-chien-mong-nguyen-vuon-khong",
+      "target": "location:hoang-thanh-thang-long",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-198",
+      "source": "event:ngoc-hoi-ha-hoi-1789",
+      "target": "location:ngoc-hoi",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-199",
+      "source": "event:rach-gam-xoai-mut-1785",
+      "target": "location:rach-gam",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-200",
+      "source": "event:rach-gam-xoai-mut-1785",
+      "target": "location:xoai-mut",
+      "relation": "happened_at",
+      "weight": 1
+    },
+    {
+      "id": "edge-201",
+      "source": "event:rach-gam-xoai-mut-1785",
+      "target": "location:tay-son",
+      "relation": "happened_at",
+      "weight": 1
+    }
+  ]
+}

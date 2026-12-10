@@ -112,3 +112,21 @@
 - **Local Classroom Relay Zero-PII (`tools/lan-relay/`)**:
   - Tạo `tools/lan-relay/server.mjs` (Node thuần, 0 dependency) & `tools/lan-relay/README.md`: phục vụ `frontend/dist/` & `content/compiled/` với `Cache-Control`, `GET /relay-status`, `POST /api/telemetry/batch` (kiểm Zero-PII nghiêm ngặt + snapshot JSON atomic) và `GET /api/teacher/weakness-summary?classCode=...` (Top 3 nút kiến thức hổng nhiều nhất realtime).
 - **Xác minh**: `npm run verify:all` PASS (exit 0), `node --check tools/lan-relay/server.mjs` PASS, Vitest (166 tests) + Backend (21 tests) + Atlas (30 tests) + LAN Relay Zero-PII/Top-3 Weakness PASS, 0 `backdrop-blur` còn lại.
+
+---
+
+## Phase 5 — Edge-AI Worker, RAM Time-Multiplexing, Int8 Semantic Index, On-Device TTS & FSRS Review (Chặng 3/5)
+
+- **Mini Knowledge Graph & Pre-Computed Int8 Semantic Index**:
+  - Tạo `scripts/build-knowledge-graph.mjs` sinh `content/compiled/knowledge-graph.json` (**109 nodes, 201 edges, 97.15 KB** < 500 KB) từ 4 bài SGK Lịch sử lớp 9 và Atlas (kèm Hoàng Sa, Trường Sa & các địa danh trọng điểm), nối đủ 4 trục Thời gian – Không gian – Thực thể – Nhân quả với `deepLink` chuẩn `KnowledgeGraphSchema`.
+  - Tạo `scripts/build-semantic-index.mjs` sinh `content/compiled/semantic-index.json` (**176 docs, 699 từ IDF, vector Int8 64 chiều, 168.33 KB** <= 300 KB), gắn vào `npm run verify:content` & `verify:all`, cập nhật `scripts/validate-content.mjs` kiểm trần `<= 300 KB` và chạy lại `generate-checksums.mjs` (14 tệp, SHA-256 100%).
+- **Edge-AI Worker + RAM Time-Multiplexing chống OOM**:
+  - `packages/edge-ai/hybridScorer.ts` & `packages/edge-ai/semanticWorker.ts`: Dedicated Web Worker tách khỏi Main Thread (`semanticWorker-*.js` chỉ 4.62 KB), chạy Hybrid scoring (BM25 + Bi-gram tiếng Việt + Int8 Cosine < 15ms, 0 MB tải thêm, 100% offline), kèm khung lazy `WebGpuOnnxEmbeddingAdapter` (Cache Storage, chỉ kích hoạt ở Tier 1 khi bật `enableWebGpuEmbeddings`, tự fallback mượt về Hybrid Int8).
+  - `packages/motion-engine/resourceArbiter.ts` & `packages/edge-ai/workerClient.ts`: Time-Multiplexing RAM — khi Sa bàn 3D (`silk-map.ts`) hoặc Storytime POV (`ProceduralPovPlayer.tsx`) active -> lập tức gọi `workerClient.suspendAndTerminate()` đưa RAM Worker về `0 MB`; tự hủy sau 90 giây nhàn rỗi; Dev Debug HUD (`?debug=1`) hiển thị `Worker RAM: TERMINATED (0MB) | ACTIVE`.
+- **On-Device TTS cho Storytime POV (`packages/edge-ai/ttsEngine.ts`)**:
+  - Tích hợp Web Speech API (`vi-VN`, tự chọn giọng tiếng Việt tự nhiên nhất, play/pause/resume/stop, tốc độ 0,85×–1,5× khớp từng phân cảnh `ProceduralPovPlayer.tsx`) kèm interface `OfflineVoiceAdapter` sẵn sàng cắm Piper WASM / OPUS sau này (chi phí TTS = 0đ).
+- **FSRS Adaptive Engine & Ôn tập nhanh 5 phút (`packages/adaptive-engine/index.ts` & `frontend/`)**:
+  - Cài FSRS client-side (`reviewCard`, `computeRetrievability`, `generateQuickReviewSession`, `getClassWeaknessSummary`).
+  - Tạo tuyến lazy `#/review` (`frontend/src/routes/review.tsx`) gắn trực tiếp vào thanh điều hướng chính (`__root.tsx`) và `student.tsx`: làm 5 câu ưu tiên nút kiến thức sắp quên/sai, cập nhật FSRS vào `offline-store`, đẩy telemetry Zero-PII vào `deltaSyncQueue`, hiển thị độ thành thạo theo chuyên đề và nút **Deep-link chữa lỗi** ("Xem lại trên Sa bàn / Atlas") ngay khi chọn sai.
+  - Tạo `frontend/src/components/TeacherWeaknessCard.tsx` gắn vào Dashboard Giáo viên (`teacher.tsx`): lấy realtime **Top 3 điểm kiến thức lớp đang hổng** từ `/api/teacher/weakness-summary` (LAN Relay) và tự fallback sang dữ liệu cục bộ khi chạy độc lập.
+- **Xác minh**: `npm run verify:all` PASS (exit 0), Vitest (170+ tests gồm `edge-ai-adaptive.test.ts`), Backend (21 tests), Atlas (30 tests) PASS 100%, initial JS gzip giữ dưới ngân sách `200 KB`.
