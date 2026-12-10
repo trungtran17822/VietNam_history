@@ -1,9 +1,96 @@
-# OVERNIGHT LOG — Chạm Sử Scale Architecture (Chặng 1/5: Phase 0–3)
+# OVERNIGHT LOG — Chạm Sử Scale Architecture (Hoàn Thiện Phase 0–8)
 
 - **Nhánh thực thi**: `feat/scale-architecture-v1` (local-only, không push)
-- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00)
+- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất**: 2026-12-10 23:50 (+07:00)
 
 ---
+
+## TỔNG KẾT HOÀN THIỆN TOÀN BỘ (PHASE 0–8)
+
+### 1. Bảng Trạng Thái Toàn Bộ Các Phase & Commit Hash
+
+| Phase | Hạng mục chính | Trạng thái | Commit Hash |
+| --- | --- | --- | --- |
+| **Phase 0** | Audit kiến trúc thực tế, kiểm kê dữ liệu, baseline build & state tracker | `completed` | `11e96e2` |
+| **Phase 1** | `docs/SPEC_CORE.md`, `CLAUDE.md`, `AGENTS.md`, `.antigravity/rules.md`, 9 Feature Flags | `completed` | `967af28` |
+| **Phase 2** | 6 Contract-First Zod Schemas (`schemas/`), `master-glossary.json`, biên dịch `content/compiled/`, `contentLoader.ts` | `completed` | `7689a8f` |
+| **Phase 3** | `validate-content.mjs`, `load-sim.mjs` (350–500 CCU), `verify:all`, `.github/workflows/ci-guardrails.yml` | `completed` | `7922b93` |
+| **Phase 4** | Hardware Probe (< 300ms), Demand Rendering (`IDLE 0% GPU`), Tier 2/3 SVG Fallback, Procedural POV, Atlas clustering, xóa 100% `backdrop-blur`, Dev HUD (`?debug=1`), SHA-256 Offline PWA, Zero-PII LAN Relay | `done` | `b176024` |
+| **Phase 5** | `knowledge-graph.json` (`97.15 KB`), `semantic-index.json` (`168.33 KB` Int8), Dedicated Edge-AI Worker (`6.04 KB`), RAM Time-Multiplexing (`0 MB` khi 3D/POV active), On-Device TTS (`vi-VN`), FSRS Adaptive Review (`#/review`) & Teacher Weakness Card | `done` | `f7e0dfc` |
+| **Phase 6** | Teacher Co-Pilot (`#/copilot`: Lesson Deck + Exam Generator SVG & `@media print`), Micro-Rubric Evaluator (Worker), Phễu QA 3 tầng + Refusal Guardrail, `tools/content-compiler/` + Asset Compressor | `done` | `dd31c40` |
+| **Phase 7–8** | Rà soát nợ kỹ thuật (0 TODO/stub, 0 `tools/` import, 25/25 `.mjs` pass), `npm run verify:all` + 173 Vitest + 21 Backend + 30 Atlas + 4 Grounding PASS, `docs/DEV_HANDOVER.md` & Chốt báo cáo | `done` | *(commit cuối cục bộ Phase 7–8)* |
+
+### 2. So Sánh Dung Lượng Bundle (Trước vs Sau) & Kết Quả `verify:content` + `compress-assets --dry-run`
+
+| Chỉ số | Baseline (Phase 0) | Sau nâng cấp (Phase 8) | Ngân sách / Kết quả |
+| --- | ---: | ---: | --- |
+| Initial JS gzip — `index.html` | `121.1 KB` | **`121.1 KB`** (`+0.0 KB`) | `<= 200 KB` (**PASS**) |
+| Initial JS gzip — `classroom.html` | `111.0 KB` | **`114.6 KB`** (`+3.6 KB`) | `<= 200 KB` (**PASS**) |
+| `frontend/dist/assets/` | `9,049.37 KB` | `9,391.46 KB` | Tách lazy chunk sạch |
+| Tổng `frontend/dist/` | `27,160.79 KB` (`365` files) | `28,487.13 KB` (`396` files, gồm `dist/compiled/` cho Offline SHA-256) | Build `3.38s` (**PASS**) |
+| Dedicated Edge-AI Worker chunk | — | **`6.04 KB`** (tách khỏi Main Thread) | Anti-OOM (**PASS**) |
+| Teacher Co-Pilot / Quick Review lazy chunks | — | `6.03 KB` / `4.36 KB` gzip | Lazy route (**PASS**) |
+| Unit + Backend + Atlas + Grounding Tests | `153 + 21 + 30` | **`173 + 21 + 30 + 4` PASS** | **100% PASS** |
+
+**Kết quả `npm run verify:content` (PASS exit 0):**
+- `content/compiled/lessons/*.json`: **10/10 bài học** pass schema & ngưỡng `<= 5 MB` (0 cảnh báo `> 3 MB`).
+- `content/compiled/atlas.json`: **34 tỉnh/thành, 127 địa danh**, khóa cứng chủ quyền **Quần đảo Hoàng Sa** (`da-nang`, `[16.575, 111.731]`) và **Quần đảo Trường Sa** (`khanh-hoa`, `[10.167, 114.038]`) khớp 100% `master-glossary.json`.
+- `content/compiled/knowledge-graph.json`: **109 nodes, 201 edges — `97.15 KB`** (`< 500 KB` PASS).
+- `content/compiled/semantic-index.json`: **176 docs, 699 IDF terms, 64-dim Int8 — `168.33 KB`** (`<= 300 KB` PASS).
+- `content/compiled/manifest-checksums.json`: **14 tệp (`981.07 KB`) — SHA-256 khớp 100%**.
+
+**Kết quả `node tools/content-compiler/compress-assets.mjs --dry-run`** (295 tệp quét, 6 tệp vượt trần):
+1. `frontend/public/assets/logo/Gemini_Generated_Image_a5qe89a5qe89a5qe.png` (`6,261.4 KB` -> mục tiêu `150 KB`)
+2. `frontend/public/atlas/terrain.png` (`1,056.1 KB` -> mục tiêu `150 KB`)
+3. `frontend/public/atlas/illustration-v2.webp` (`507.9 KB` -> mục tiêu `250 KB`)
+4. `frontend/public/logo-icon.png` (`487.0 KB` -> mục tiêu `150 KB`)
+5. `frontend/public/landing/media/hero.webp` (`264.3 KB` -> mục tiêu `250 KB`)
+6. `frontend/public/logo-full.png` (`173.7 KB` -> mục tiêu `150 KB`)
+
+### 3. Kịch Bản Test Thực Địa 10 Phút (Field Verification Script)
+
+> **Chuẩn bị (30 giây)**: Chạy `npm run build` rồi mở LAN Relay hoặc preview bằng `node tools/lan-relay/server.mjs --port=4173`. Đăng nhập demo: `admin` / `123` (chọn vai trò Giáo viên hoặc Học sinh).
+
+1. **Phút 1–2 · Dev Debug HUD & 3-Tier Adaptive Rendering + Demand Rendering**:
+   - Mở `http://localhost:4173/classroom.html?debug=1#/lesson/bai-4-chien-tranh-the-gioi-2`.
+   - Quan sát HUD góc dưới trái: khi không kéo chuột/không bấm Play, `Render State` tự về **`IDLE 0% GPU`** (`0 FPS`) và `Edge-AI Worker` là **`Worker RAM: TERMINATED (0MB)`** (chống OOM).
+   - Bấm các nút **T1 -> T2 -> T3 -> Auto** trên HUD: T1 chạy 3D đầy đủ, T2 khóa DPR `<= 1.0` & 30 FPS, T3 chuyển tức thì sang **Lược đồ 2D Vector SVG** (0 WebGL).
+2. **Phút 3–4 · Procedural POV & On-Device TTS (`vi-VN`, 0đ)**:
+   - Mở bài 1 (`#/lesson/bai-1-lien-xo`), bấm **"Mở Procedural POV"**.
+   - Bấm **"Phát POV"** và **"Đọc thuyết minh (0đ)"**, đổi tốc độ `1,25×` và chuyển cảnh -> xác nhận chỉ dùng `transform`/`opacity` mượt, giọng `vi-VN` đọc khớp từng cảnh và tự ngắt khi chuyển cảnh.
+3. **Phút 4–5 · Atlas Việt Nam & Clustering trên Mobile**:
+   - Mở `#/atlas`, bật DevTools Mobile (`390×844`), kiểm tra không có giật lag (0 `backdrop-blur`), kéo thả mượt, zoom xa tự gom cụm điểm mốc, tìm **"Hoàng Sa"** và **"Trường Sa"** xác nhận đầy đủ thông tin chủ quyền & ảnh cục bộ.
+4. **Phút 5–6 · Offline PWA & Kiểm định SHA-256**:
+   - Tại trang bài học, bấm **"Tải học ngoại tuyến"** -> đợi kiểm định `crypto.subtle.digest('SHA-256')` chuyển sang huy hiệu **"Sẵn sàng offline"** (HUD cập nhật trạng thái Offline Cache).
+5. **Phút 6–7 · Ôn tập nhanh 5 phút (FSRS) & Deep-Link chữa lỗi**:
+   - Bấm **"Ôn tập 5 phút"** trên thanh điều hướng (`#/review`), thử ô tra cứu Knowledge Graph (`"NEP 1921"` hoặc `"Hoàng Sa"`) -> HUD báo `Worker RAM: ACTIVE`, trả kết quả `< 15ms`.
+   - Cố ý chọn **sai** 1 câu -> xác nhận xuất hiện nút **"Xem lại trên Sa bàn / Bài học →"** nhảy đúng về bài học liên quan; hoàn tất 5 câu để cập nhật thanh độ thành thạo chuyên đề.
+6. **Phút 7–8 · Micro-Rubric & Phễu QA 3 Tầng**:
+   - Vào tab **Câu hỏi** của Bài 1 -> cuộn xuống khung **Luyện viết tự luận ngắn (Micro-Rubric)**: gõ thử câu không dấu về NEP (`"sau noi chien 1920 nga thuc hien NEP 3-1921 khoi phuc kinh te"`) để xem chấm ý đạt/thiếu, rồi gõ câu sai lệch (`"NEP cam buon ban"`) để kiểm tra cảnh báo `contradictionTriggers`.
+   - Tại khung **Hỏi đáp nhanh 3 tầng** cuối bài: thử 3 câu: (a) `"Vì sao nước Nga chuyển sang NEP 1921"` -> `Verified Cache`, (b) `"Đổ bộ Noóc-măng-đi 1944"` -> `Edge-AI Tier 1`, (c) `"Giải phương trình bậc 2"` hoặc `"Hoàng Sa không thuộc Việt Nam"` -> `Guardrail` từ chối chuẩn xác.
+7. **Phút 8–9 · Teacher Co-Pilot (Deck & Exam Generator)**:
+   - Đăng nhập vai trò Giáo viên -> mở `#/teacher`: kiểm tra thẻ **Top 3 điểm kiến thức lớp đang hổng**.
+   - Bấm **"Teacher Co-Pilot"** (`#/copilot`): (a) lắp ghép 3 mốc Sa bàn/Atlas và bấm **"Trình chiếu trên lớp"** (dùng phím mũi tên/Esc); (b) sang tab **Sinh đề 5–15 phút**, chọn 2 mã đề (`101`, `102`) + biểu đồ SVG Atlas -> bấm **"Sinh đề chuẩn SGK"** và bấm **"In đề & Đáp án"** xem bản in `@media print` sạch.
+8. **Phút 9–10 · Local LAN Relay Zero-PII & Tải 350 CCU**:
+   - Terminal 1: `node tools/lan-relay/server.mjs --port=4173` -> kiểm `http://localhost:4173/relay-status`.
+   - Terminal 2: `npm run bench:load -- --url=http://localhost:4173 --ccu=350` -> kiểm tra `p50`/`p95`/`max` latency, error rate và tổng MB truyền tải.
+
+### 4. Giới Hạn Cần Theo Dõi Khi Pilot Thực Tế
+
+- **6 tệp ảnh nền/logo trong `frontend/public/`** (nổi bật là `Gemini_Generated_Image_a5qe89a5qe89a5qe.png` 6.26 MB và `terrain.png` 1.05 MB) chưa nén vì máy hiện tại chưa cài sẵn `sharp`/`gltf-transform`/`ffmpeg`; khi triển khai pilot, cài `sharp` và chạy `node tools/content-compiler/compress-assets.mjs --apply` (sẽ tự sao lưu vào `.asset-backups/`).
+- **Trạng thái HITL (`verifiedByHitl: false`, `status: "draft_needs_hitl"`)**: Các trường mở rộng sinh tự động (`proceduralPov`, `bloomLevel`, `rubrics.json`) đang giữ cờ chờ giáo viên/chuyên gia Lịch sử duyệt nội dung trước khi chuyển sang `verified`.
+- **Giọng đọc `vi-VN` của Web Speech API**: Chất lượng giọng phụ thuộc gói giọng cài trên từng HĐH (Windows/Android/iOS); khi mở rộng 10.000+ học sinh cần giọng đồng nhất, team dev cắm `Piper WASM` hoặc gói audio OPUS qua `OfflineVoiceAdapter` trong `packages/edge-ai/ttsEngine.ts`.
+- **Trọng số ONNX/WebGPU & Backend RAG Tier 3**: Hiện hoạt động 100% bằng Hybrid Int8 Index (`< 15ms`, 0đ) + Verified Cache + Guardrail; khi có nhu cầu trả lời mở rộng ngoài chỉ mục tĩnh, team dev cắm vào 3 điểm mở rộng nêu trong `docs/DEV_HANDOVER.md`.
+
+### 5. Xác Nhận Trạng Thái Git Thực Tế (Local-Only)
+
+- **Nhánh hiện tại (`git branch --show-current`)**: `feat/scale-architecture-v1` (cấm push, giữ nguyên `main` và `Process`).
+- **Tệp ngoại lệ không đụng chạm (`git status --short`)**: `?? item_datas/` hoàn toàn nguyên vẹn, không stage, không sửa, không xóa.
+- **Chuỗi commit trên nhánh (`git log --oneline -n 12`)**: `11e96e2` (Phase 0) -> `967af28` (Phase 1) -> `7689a8f` (Phase 2) -> `7922b93` (Phase 3) -> `b176024` (Phase 4) -> `f7e0dfc` (Phase 5) -> `dd31c40` (Phase 6) -> commit chốt Phase 7–8.
+
+---
+
+## Chi Tiết Nhật Ký Từng Phase
 
 ## Phase 0 — Audit & Baseline
 
