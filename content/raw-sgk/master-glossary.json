@@ -1,0 +1,2287 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedFrom": [
+    "history_data/bai-1-nuoc-nga-va-lien-xo.md",
+    "history_data/bai-2-chau-au-va-nuoc-my.md",
+    "history_data/bai-3-chau-a.md",
+    "history_data/bai-4-chien-tranh-the-gioi-thu-hai.md",
+    "frontend/src/content/lessons/*.json",
+    "frontend/src/content/atlas/provinces.topo.json",
+    "frontend/src/content/atlas/landmarks.json"
+  ],
+  "sovereignty": {
+    "hoangSa": {
+      "id": "hoang-sa",
+      "name": "Quần đảo Hoàng Sa",
+      "provinceId": "da-nang",
+      "provinceName": "Đà Nẵng",
+      "coords": [
+        16.575,
+        111.731
+      ],
+      "islands": [
+        {
+          "qid": "Q6750981",
+          "name": "Hoàng Sa",
+          "coords": [
+            16.53389,
+            111.60833
+          ]
+        },
+        {
+          "qid": "Q393044",
+          "name": "Phú Lâm",
+          "coords": [
+            16.83417,
+            112.3375
+          ]
+        },
+        {
+          "qid": "Q974329",
+          "name": "Hữu Nhật",
+          "coords": [
+            16.5,
+            111.583
+          ]
+        },
+        {
+          "qid": "Q1098039",
+          "name": "Quang Ảnh",
+          "coords": [
+            16.44639,
+            111.50694
+          ]
+        },
+        {
+          "qid": "Q6788625",
+          "name": "Duy Mộng",
+          "coords": [
+            16.46389,
+            111.74194
+          ]
+        },
+        {
+          "qid": "Q3235143",
+          "name": "Tri Tôn",
+          "coords": [
+            15.78333,
+            111.2
+          ]
+        },
+        {
+          "qid": "Q6856844",
+          "name": "Đảo Trung",
+          "coords": [
+            16.95528,
+            112.32417
+          ]
+        },
+        {
+          "qid": "Q814618",
+          "name": "Đá Bắc (Hoàng Sa)",
+          "coords": [
+            17.08229,
+            111.54977
+          ]
+        }
+      ]
+    },
+    "truongSa": {
+      "id": "truong-sa",
+      "name": "Quần đảo Trường Sa",
+      "provinceId": "khanh-hoa",
+      "provinceName": "Khánh Hòa",
+      "coords": [
+        10.167,
+        114.038
+      ],
+      "islands": [
+        {
+          "qid": "Q3273381",
+          "name": "Trường Sa Lớn",
+          "coords": [
+            8.64472,
+            111.92
+          ]
+        },
+        {
+          "qid": "Q3137837",
+          "name": "Đảo Song Tử Tây",
+          "coords": [
+            11.43333,
+            114.33333
+          ]
+        },
+        {
+          "qid": "Q1005307",
+          "name": "Đảo Song Tử Đông",
+          "coords": [
+            11.45,
+            114.35
+          ]
+        },
+        {
+          "qid": "Q1005341",
+          "name": "Đảo Nam Yết",
+          "coords": [
+            10.18167,
+            114.36
+          ]
+        },
+        {
+          "qid": "Q701264",
+          "name": "Đảo Ba Bình",
+          "coords": [
+            10.375,
+            114.36667
+          ]
+        },
+        {
+          "qid": "Q7521519",
+          "name": "Đảo Sinh Tồn",
+          "coords": [
+            9.88333,
+            114.31667
+          ]
+        },
+        {
+          "qid": "Q987764",
+          "name": "Đảo Sơn Ca",
+          "coords": [
+            10.3783,
+            114.476
+          ]
+        },
+        {
+          "qid": "Q1006110",
+          "name": "Đảo Loại Ta",
+          "coords": [
+            10.6687,
+            114.4239
+          ]
+        },
+        {
+          "qid": "Q2232625",
+          "name": "Đảo Thị Tứ",
+          "coords": [
+            11.05222,
+            114.28333
+          ]
+        },
+        {
+          "qid": "Q1932207",
+          "name": "Đảo Bến Lạc",
+          "coords": [
+            11.08333,
+            115
+          ]
+        },
+        {
+          "qid": "Q6769005",
+          "name": "Phan Vinh (đảo)",
+          "coords": [
+            8.96833,
+            113.69833
+          ]
+        },
+        {
+          "qid": "Q1089447",
+          "name": "An Bang",
+          "coords": [
+            7.88333,
+            112.93333
+          ]
+        }
+      ]
+    }
+  },
+  "sgkGrade9Lessons": [
+    {
+      "id": "bai-1-lien-xo",
+      "title": "Bài 1. Nước Nga và Liên Xô từ năm 1918 đến năm 1945",
+      "grade": "Khối 9",
+      "sourceFile": "history_data/bai-1-nuoc-nga-va-lien-xo.md",
+      "sourceCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 1, trang 8–11 (NXB Giáo dục Việt Nam)",
+      "years": [
+        "1879",
+        "1913",
+        "1917",
+        "1918",
+        "1919",
+        "1920",
+        "1921",
+        "1922",
+        "1925",
+        "1927",
+        "1928",
+        "1932",
+        "1933",
+        "1936",
+        "1937",
+        "1938",
+        "1940",
+        "1941",
+        "1945",
+        "1953"
+      ],
+      "dates": [
+        "12-1925",
+        "3-1921"
+      ],
+      "figuresAndProperNouns": [
+        "Bê-lô-rút-xi-a",
+        "Bôn-sê-vích",
+        "Cáp-ca-d"
+      ],
+      "decimalMetrics": [
+        "18,3",
+        "2,0",
+        "4,2",
+        "48,3"
+      ],
+      "timelineEvents": [
+        {
+          "year": "1918",
+          "event": "Nội chiến bắt đầu; thực hiện chính sách cộng sản thời chiến (triển khai từ năm 1919)"
+        },
+        {
+          "year": "1920",
+          "event": "Nội chiến chấm dứt (theo dòng thời gian của bài)"
+        },
+        {
+          "year": "1921",
+          "event": "Thực hiện Chính sách kinh tế mới (NEP)"
+        },
+        {
+          "year": "1922",
+          "event": "Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô)"
+        },
+        {
+          "year": "1928",
+          "event": "Bắt đầu công nghiệp hoá (kế hoạch 5 năm lần thứ nhất, 1928–1932)"
+        },
+        {
+          "year": "1933–1937",
+          "event": "Kế hoạch 5 năm lần thứ hai"
+        },
+        {
+          "year": "1941",
+          "event": "Bắt đầu cuộc chiến tranh vệ quốc (phát xít Đức xâm lược)"
+        },
+        {
+          "year": "1945",
+          "event": "Chiến tranh vệ quốc kết thúc thắng lợi"
+        }
+      ]
+    },
+    {
+      "id": "bai-2-chau-au-my",
+      "title": "Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+      "grade": "Khối 9",
+      "sourceFile": "history_data/bai-2-chau-au-va-nuoc-my.md",
+      "sourceCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam)",
+      "years": [
+        "1889",
+        "1918",
+        "1919",
+        "1920",
+        "1921",
+        "1922",
+        "1923",
+        "1924",
+        "1929",
+        "1931",
+        "1932",
+        "1933",
+        "1934",
+        "1935",
+        "1936",
+        "1939",
+        "1943",
+        "1945"
+      ],
+      "dates": [
+        "11-1918",
+        "12-1918",
+        "3-1919"
+      ],
+      "figuresAndProperNouns": [
+        "Béc-lin",
+        "Bon-nơ-viu",
+        "Hít-le",
+        "Hung-ga-ri",
+        "Mát-xcơ-va",
+        "Mút-xô-li-ni",
+        "Rô-ma",
+        "Ru-dơ-ven"
+      ],
+      "decimalMetrics": [],
+      "timelineEvents": [
+        {
+          "year": "1918 (11)",
+          "event": "Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ"
+        },
+        {
+          "year": "1918 (12)",
+          "event": "Đảng Cộng sản Đức thành lập"
+        },
+        {
+          "year": "1919 (3)",
+          "event": "Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiến đấu\" ở I-ta-li-a"
+        },
+        {
+          "year": "1920",
+          "event": "Đảng Cộng sản Pháp và Anh ra đời; Hít-le thành lập Đảng Quốc xã Đức"
+        },
+        {
+          "year": "1921",
+          "event": "Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít I-ta-li-a thành lập"
+        },
+        {
+          "year": "1922",
+          "event": "Mút-xô-li-ni làm Thủ tướng I-ta-li-a, chế độ phát xít được thiết lập"
+        },
+        {
+          "year": "1923",
+          "event": "Lạm phát nặng ở Đức (đồng tiền mất giá)"
+        },
+        {
+          "year": "1929",
+          "event": "Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu"
+        },
+        {
+          "year": "1932",
+          "event": "Hơn 6 triệu người thất nghiệp ở Đức; Ru-dơ-ven đắc cử Tổng thống Mỹ, chuẩn bị \"Thoả thuận mới\""
+        },
+        {
+          "year": "1933",
+          "event": "Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước"
+        },
+        {
+          "year": "1934",
+          "event": "Khủng hoảng chính trị ở Pháp"
+        },
+        {
+          "year": "1936",
+          "event": "Liên minh phát xít Đức – I-ta-li-a (Trục Béc-lin – Rô-ma)"
+        }
+      ]
+    },
+    {
+      "id": "bai-3-chau-a",
+      "title": "Bài 3. Châu Á từ năm 1918 đến năm 1945",
+      "grade": "Khối 9",
+      "sourceFile": "history_data/bai-3-chau-a.md",
+      "sourceCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam)",
+      "years": [
+        "1917",
+        "1918",
+        "1919",
+        "1920",
+        "1921",
+        "1922",
+        "1925",
+        "1926",
+        "1927",
+        "1930",
+        "1931",
+        "1932",
+        "1933",
+        "1937",
+        "1938",
+        "1940",
+        "1945"
+      ],
+      "dates": [
+        "12-3-1930",
+        "18-9-1931",
+        "3-1930",
+        "3-1932",
+        "4-5-1919",
+        "5-1919",
+        "7-1937",
+        "9-1931",
+        "9-3-1932"
+      ],
+      "figuresAndProperNouns": [
+        "Gan-đi",
+        "Gia-va",
+        "In-đô-nê-xi-a",
+        "Lê-nin",
+        "Véc-xai",
+        "Xu-ma-tra"
+      ],
+      "decimalMetrics": [],
+      "timelineEvents": [
+        {
+          "year": "1919 (4-5)",
+          "event": "Phong trào Ngũ tứ ở Trung Quốc"
+        },
+        {
+          "year": "1920",
+          "event": "Đảng Cộng sản In-đô-nê-xi-a thành lập"
+        },
+        {
+          "year": "1921",
+          "event": "Đảng Cộng sản Trung Quốc ra đời"
+        },
+        {
+          "year": "1922",
+          "event": "Đảng Cộng sản Nhật Bản thành lập, hoạt động công khai"
+        },
+        {
+          "year": "1925",
+          "event": "Đảng Cộng sản Ấn Độ thành lập"
+        },
+        {
+          "year": "1926–1927",
+          "event": "Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a)"
+        },
+        {
+          "year": "1927",
+          "event": "Kinh tế Nhật có dấu hiệu khủng hoảng; liên minh Quốc – Cộng ở Trung Quốc tan vỡ, nội chiến bùng phát"
+        },
+        {
+          "year": "1930",
+          "event": "Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình \"Muối\" ở Ấn Độ; Đảng Cộng sản thành lập ở Việt Nam và Mã Lai"
+        },
+        {
+          "year": "1930–1931",
+          "event": "Xô viết Nghệ – Tĩnh (Việt Nam)"
+        },
+        {
+          "year": "1931 (18-9)",
+          "event": "Quân Nhật chiếm Phụng Thiên, bắt đầu xâm chiếm vùng Đông Bắc Trung Quốc"
+        },
+        {
+          "year": "1932",
+          "event": "Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang quân chủ lập hiến"
+        },
+        {
+          "year": "1937 (tháng 7)",
+          "event": "Nhật mở rộng xâm lược toàn Trung Quốc; Quốc – Cộng đình chiến, lập Mặt trận dân tộc thống nhất chống Nhật"
+        },
+        {
+          "year": "1940",
+          "event": "Nhật công bố Thuyết Đại Đông Á; nhân dân Đông Nam Á đấu tranh chống Nhật xâm lược, đô hộ"
+        }
+      ]
+    },
+    {
+      "id": "bai-4-chien-tranh-the-gioi-2",
+      "title": "Bài 4. Chiến tranh thế giới thứ hai (1939–1945)",
+      "grade": "Khối 9",
+      "sourceFile": "history_data/bai-4-chien-tranh-the-gioi-thu-hai.md",
+      "sourceCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam)",
+      "years": [
+        "1918",
+        "1929",
+        "1933",
+        "1938",
+        "1939",
+        "1940",
+        "1941",
+        "1942",
+        "1943",
+        "1944",
+        "1945"
+      ],
+      "dates": [
+        "1-1-1942",
+        "1-1942",
+        "1-9-1939",
+        "11-1942",
+        "12-1941",
+        "15-8-1945",
+        "2-1943",
+        "22-6-1941",
+        "23-8-1939",
+        "30-11-1942",
+        "30-4-1945",
+        "30-9-1938",
+        "4-1945",
+        "5-1940",
+        "5-1945",
+        "6-1941",
+        "6-1944",
+        "6-6-1944",
+        "7-12-1941",
+        "8-1939",
+        "8-1945",
+        "9-1938",
+        "9-1939",
+        "9-5-1945"
+      ],
+      "figuresAndProperNouns": [
+        "Béc-lin",
+        "Hi-rô-si-ma",
+        "Hít-le",
+        "Lê-nin-grát",
+        "Lúc-xăm-bua",
+        "Mát-xcơ-va",
+        "Mít-uây",
+        "Mút-xô-li-ni",
+        "Muy-ních",
+        "Na-ga-xa-ki",
+        "Noóc-măng-đi",
+        "Oa-sinh-tơn",
+        "Xta-lin-grát"
+      ],
+      "decimalMetrics": [],
+      "timelineEvents": [
+        {
+          "year": "1938",
+          "event": "Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thôn tính một phần Tiệp Khắc"
+        },
+        {
+          "year": "1939 (3)",
+          "event": "Đức chiếm hoàn toàn Tiệp Khắc"
+        },
+        {
+          "year": "1939 (23-8)",
+          "event": "Liên Xô kí Hiệp ước không xâm phạm nhau với Đức"
+        },
+        {
+          "year": "1939 (1-9)",
+          "event": "Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ hai bùng nổ"
+        },
+        {
+          "year": "1940 (5)",
+          "event": "Đức tổng tấn công ở phía tây, chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy; sau đó oanh tạc Anh"
+        },
+        {
+          "year": "1941 (22-6)",
+          "event": "Đức tấn công Liên Xô"
+        },
+        {
+          "year": "1941 (7-12)",
+          "event": "Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến"
+        },
+        {
+          "year": "1942 (1-1)",
+          "event": "26 quốc gia kí Tuyên ngôn Liên hợp quốc tại Oa-sinh-tơn, Khối Đồng minh ra đời"
+        },
+        {
+          "year": "1942 (6)",
+          "event": "Nhật thất bại trước hải quân Mỹ ở đảo Mít-uây"
+        },
+        {
+          "year": "1942 (11) – 1943 (2)",
+          "event": "Liên Xô phản công, thắng lợi ở Xta-lin-grát, tạo bước ngoặt cuộc chiến"
+        },
+        {
+          "year": "1943 (giữa năm)",
+          "event": "Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ"
+        },
+        {
+          "year": "1944 (6-6)",
+          "event": "Liên quân Anh – Mỹ đổ bộ Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu"
+        },
+        {
+          "year": "1945 (30-4)",
+          "event": "Hồng quân Liên Xô tiến vào Béc-lin"
+        },
+        {
+          "year": "1945 (9-5)",
+          "event": "Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu"
+        },
+        {
+          "year": "1945 (6 và 9-8)",
+          "event": "Mỹ thả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki"
+        },
+        {
+          "year": "1945 (8-8)",
+          "event": "Hồng quân Liên Xô tấn công quân Nhật ở Đông Bắc Trung Quốc"
+        },
+        {
+          "year": "1945 (15-8)",
+          "event": "Nhật chấp nhận đầu hàng không điều kiện, chiến tranh thế giới thứ hai kết thúc"
+        }
+      ]
+    }
+  ],
+  "vietnamHistoryLessons": [
+    {
+      "id": "chi-lang-xuong-giang-1427",
+      "title": "Chiến Dịch Chi Lăng - Xương Giang (1427)",
+      "grade": "Khối 11",
+      "era": "1427",
+      "commander": "Bình Định Vương Lê Lợi; các tướng Lê Sát, Trần Lựu, Lê Lý, Trần Nguyên Hãn",
+      "opponent": "Viện binh Minh: Liễu Thăng (10 vạn quân, 2 vạn ngựa, qua cửa Ba Lụy) và Mộc Thạnh (qua cửa Lê Hoa)",
+      "years": [
+        "1427"
+      ],
+      "atlasPlaceIds": [
+        "chi-lang",
+        "xuong-giang",
+        "hoang-thanh-thang-long"
+      ]
+    },
+    {
+      "id": "chien-dich-ho-chi-minh-1975",
+      "title": "Tổng tiến công và nổi dậy Xuân 1975 - Chiến dịch Hồ Chí Minh",
+      "grade": "Khối 9",
+      "era": "1975",
+      "commander": "Bộ Chính trị và Bộ Chỉ huy chiến dịch; quân Giải phóng",
+      "opponent": "Quân đội và Chính quyền Sài Gòn",
+      "years": [
+        "1973",
+        "1974",
+        "1975",
+        "1976"
+      ],
+      "atlasPlaceIds": [
+        "dinh-doc-lap"
+      ]
+    },
+    {
+      "id": "dien-bien-phu-1954",
+      "title": "Chiến dịch lịch sử Điện Biên Phủ (1954)",
+      "grade": "Khối 9",
+      "era": "1953-1954",
+      "commander": "Quân đội nhân dân Việt Nam (Đại tướng Võ Nguyên Giáp trực tiếp chỉ huy)",
+      "opponent": "Tập đoàn cứ điểm Điện Biên Phủ của quân đội Pháp (tướng Đờ Ca-xtơ-ri)",
+      "years": [
+        "1953",
+        "1954"
+      ],
+      "atlasPlaceIds": [
+        "dien-bien-phu"
+      ]
+    },
+    {
+      "id": "khang-chien-mong-nguyen-vuon-khong",
+      "title": "Kháng chiến chống Mông – Nguyên (1285 – 1288)",
+      "grade": "Khối 11",
+      "era": "1285-1288",
+      "commander": "Hưng Đạo Vương Trần Quốc Tuấn; vua Trần Nhân Tông, Thượng hoàng Trần Thánh Tông",
+      "opponent": "Quân Nguyên do Thoát Hoan chỉ huy; thủy quân Ô Mã Nhi, Phàn Tiếp; thuyền lương Trương Văn Hổ",
+      "years": [
+        "1284",
+        "1285",
+        "1287",
+        "1288"
+      ],
+      "atlasPlaceIds": [
+        "bach-dang",
+        "den-kiep-bac",
+        "hoang-thanh-thang-long"
+      ]
+    },
+    {
+      "id": "ngoc-hoi-ha-hoi-1789",
+      "title": "Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789)",
+      "grade": "Khối 11",
+      "era": "1789",
+      "commander": "Hoàng đế Quang Trung (Nguyễn Huệ)",
+      "opponent": "29 vạn quân Mãn Thanh (Tôn Sĩ Nghị, Sầm Nghi Đống, Hứa Thế Hanh)",
+      "years": [
+        "1789"
+      ],
+      "atlasPlaceIds": [
+        "ngoc-hoi"
+      ]
+    },
+    {
+      "id": "rach-gam-xoai-mut-1785",
+      "title": "Trận Rạch Gầm - Xoài Mút (1785)",
+      "grade": "Khối 11",
+      "era": "1785",
+      "commander": "Nguyễn Huệ (Long Nhương tướng quân)",
+      "opponent": "Quân Xiêm do Chiêu Tăng, Chiêu Sương chỉ huy (theo Việt Nam sử lược: hai vạn quân, 300 chiếc thuyền)",
+      "years": [
+        "1784",
+        "1785"
+      ],
+      "atlasPlaceIds": [
+        "rach-gam",
+        "xoai-mut",
+        "tay-son"
+      ]
+    }
+  ],
+  "atlas": {
+    "provinceCount": 34,
+    "landmarkCount": 127,
+    "provinces": [
+      {
+        "id": "an-giang",
+        "name": "An Giang",
+        "region": "Nam Bộ",
+        "coords": [
+          10.45,
+          105.127
+        ]
+      },
+      {
+        "id": "bac-ninh",
+        "name": "Bắc Ninh",
+        "region": "Bắc Bộ",
+        "coords": [
+          21.364,
+          106.661
+        ]
+      },
+      {
+        "id": "ca-mau",
+        "name": "Cà Mau",
+        "region": "Nam Bộ",
+        "coords": [
+          9.13,
+          105.121
+        ]
+      },
+      {
+        "id": "cao-bang",
+        "name": "Cao Bằng",
+        "region": "Bắc Bộ",
+        "coords": [
+          22.641,
+          106.369
+        ]
+      },
+      {
+        "id": "can-tho",
+        "name": "Cần Thơ",
+        "region": "Nam Bộ",
+        "coords": [
+          9.674,
+          105.791
+        ]
+      },
+      {
+        "id": "da-nang",
+        "name": "Đà Nẵng",
+        "region": "Trung Bộ",
+        "coords": [
+          15.618,
+          108.016
+        ]
+      },
+      {
+        "id": "dak-lak",
+        "name": "Đắk Lắk",
+        "region": "Trung Bộ",
+        "coords": [
+          12.697,
+          108.325
+        ]
+      },
+      {
+        "id": "dien-bien",
+        "name": "Điện Biên",
+        "region": "Bắc Bộ",
+        "coords": [
+          21.721,
+          103.274
+        ]
+      },
+      {
+        "id": "dong-nai",
+        "name": "Đồng Nai",
+        "region": "Nam Bộ",
+        "coords": [
+          11.741,
+          106.966
+        ]
+      },
+      {
+        "id": "dong-thap",
+        "name": "Đồng Tháp",
+        "region": "Nam Bộ",
+        "coords": [
+          10.385,
+          105.747
+        ]
+      },
+      {
+        "id": "gia-lai",
+        "name": "Gia Lai",
+        "region": "Trung Bộ",
+        "coords": [
+          13.892,
+          108.377
+        ]
+      },
+      {
+        "id": "ha-noi",
+        "name": "Hà Nội",
+        "region": "Bắc Bộ",
+        "coords": [
+          21.037,
+          105.728
+        ]
+      },
+      {
+        "id": "ha-tinh",
+        "name": "Hà Tĩnh",
+        "region": "Trung Bộ",
+        "coords": [
+          18.29,
+          105.733
+        ]
+      },
+      {
+        "id": "hai-phong",
+        "name": "Hải Phòng",
+        "region": "Bắc Bộ",
+        "coords": [
+          20.869,
+          106.515
+        ]
+      },
+      {
+        "id": "ho-chi-minh",
+        "name": "Hồ Chí Minh",
+        "region": "Nam Bộ",
+        "coords": [
+          11.167,
+          106.647
+        ]
+      },
+      {
+        "id": "hue",
+        "name": "Huế",
+        "region": "Trung Bộ",
+        "coords": [
+          16.337,
+          107.443
+        ]
+      },
+      {
+        "id": "hung-yen",
+        "name": "Hưng Yên",
+        "region": "Bắc Bộ",
+        "coords": [
+          20.507,
+          106.37
+        ]
+      },
+      {
+        "id": "khanh-hoa",
+        "name": "Khánh Hòa",
+        "region": "Trung Bộ",
+        "coords": [
+          11.896,
+          108.895
+        ]
+      },
+      {
+        "id": "lai-chau",
+        "name": "Lai Châu",
+        "region": "Bắc Bộ",
+        "coords": [
+          22.392,
+          103.321
+        ]
+      },
+      {
+        "id": "lang-son",
+        "name": "Lạng Sơn",
+        "region": "Bắc Bộ",
+        "coords": [
+          21.95,
+          106.41
+        ]
+      },
+      {
+        "id": "lao-cai",
+        "name": "Lào Cai",
+        "region": "Bắc Bộ",
+        "coords": [
+          21.856,
+          104.631
+        ]
+      },
+      {
+        "id": "lam-dong",
+        "name": "Lâm Đồng",
+        "region": "Trung Bộ",
+        "coords": [
+          11.633,
+          108
+        ]
+      },
+      {
+        "id": "nghe-an",
+        "name": "Nghệ An",
+        "region": "Trung Bộ",
+        "coords": [
+          19.241,
+          104.889
+        ]
+      },
+      {
+        "id": "ninh-binh",
+        "name": "Ninh Bình",
+        "region": "Bắc Bộ",
+        "coords": [
+          20.281,
+          106.035
+        ]
+      },
+      {
+        "id": "phu-tho",
+        "name": "Phú Thọ",
+        "region": "Bắc Bộ",
+        "coords": [
+          20.764,
+          105.282
+        ]
+      },
+      {
+        "id": "quang-ngai",
+        "name": "Quảng Ngãi",
+        "region": "Trung Bộ",
+        "coords": [
+          14.636,
+          107.904
+        ]
+      },
+      {
+        "id": "quang-ninh",
+        "name": "Quảng Ninh",
+        "region": "Bắc Bộ",
+        "coords": [
+          21.196,
+          107.176
+        ]
+      },
+      {
+        "id": "quang-tri",
+        "name": "Quảng Trị",
+        "region": "Trung Bộ",
+        "coords": [
+          16.837,
+          106.864
+        ]
+      },
+      {
+        "id": "son-la",
+        "name": "Sơn La",
+        "region": "Bắc Bộ",
+        "coords": [
+          21.302,
+          103.845
+        ]
+      },
+      {
+        "id": "tay-ninh",
+        "name": "Tây Ninh",
+        "region": "Nam Bộ",
+        "coords": [
+          11.508,
+          106.154
+        ]
+      },
+      {
+        "id": "thai-nguyen",
+        "name": "Thái Nguyên",
+        "region": "Bắc Bộ",
+        "coords": [
+          22.211,
+          105.818
+        ]
+      },
+      {
+        "id": "thanh-hoa",
+        "name": "Thanh Hóa",
+        "region": "Trung Bộ",
+        "coords": [
+          19.908,
+          105.524
+        ]
+      },
+      {
+        "id": "tuyen-quang",
+        "name": "Tuyên Quang",
+        "region": "Bắc Bộ",
+        "coords": [
+          22.54,
+          105.03
+        ]
+      },
+      {
+        "id": "vinh-long",
+        "name": "Vĩnh Long",
+        "region": "Nam Bộ",
+        "coords": [
+          9.782,
+          106.323
+        ]
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "co-loa",
+        "name": "Thành Cổ Loa",
+        "kind": "kinh-do",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.11341,
+          105.87321
+        ]
+      },
+      {
+        "id": "hoa-lu",
+        "name": "Cố đô Hoa Lư",
+        "kind": "kinh-do",
+        "provinceId": "ninh-binh",
+        "coords": [
+          20.25528,
+          105.95417
+        ]
+      },
+      {
+        "id": "hoang-thanh-thang-long",
+        "name": "Hoàng thành Thăng Long",
+        "kind": "kinh-do",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.0325,
+          105.83972
+        ]
+      },
+      {
+        "id": "thanh-nha-ho",
+        "name": "Thành nhà Hồ",
+        "kind": "kinh-do",
+        "provinceId": "thanh-hoa",
+        "coords": [
+          20.07806,
+          105.60472
+        ]
+      },
+      {
+        "id": "kinh-thanh-hue",
+        "name": "Kinh thành Huế",
+        "kind": "kinh-do",
+        "provinceId": "hue",
+        "coords": [
+          16.46972,
+          107.57778
+        ]
+      },
+      {
+        "id": "vinh-ha-long",
+        "name": "Vịnh Hạ Long",
+        "kind": "unesco",
+        "provinceId": "quang-ninh",
+        "coords": [
+          20.9,
+          107.2
+        ]
+      },
+      {
+        "id": "pho-co-hoi-an",
+        "name": "Phố cổ Hội An",
+        "kind": "unesco",
+        "provinceId": "da-nang",
+        "coords": [
+          15.87714,
+          108.32863
+        ]
+      },
+      {
+        "id": "thanh-dia-my-son",
+        "name": "Thánh địa Mỹ Sơn",
+        "kind": "unesco",
+        "provinceId": "da-nang",
+        "coords": [
+          15.76324,
+          108.12445
+        ]
+      },
+      {
+        "id": "phong-nha-ke-bang",
+        "name": "Vườn quốc gia Phong Nha – Kẻ Bàng",
+        "kind": "unesco",
+        "provinceId": "quang-tri",
+        "coords": [
+          17.53333,
+          106.15
+        ]
+      },
+      {
+        "id": "trang-an",
+        "name": "Quần thể danh thắng Tràng An",
+        "kind": "unesco",
+        "provinceId": "ninh-binh",
+        "coords": [
+          20.2557,
+          105.9156
+        ]
+      },
+      {
+        "id": "yen-tu",
+        "name": "Quần thể Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc",
+        "kind": "unesco",
+        "provinceId": "quang-ninh",
+        "coords": [
+          21.0768,
+          106.719
+        ]
+      },
+      {
+        "id": "bach-dang",
+        "name": "Sông Bạch Đằng",
+        "kind": "chien-truong",
+        "provinceId": "hai-phong",
+        "coords": [
+          20.8442,
+          106.6317
+        ]
+      },
+      {
+        "id": "nhu-nguyet",
+        "name": "Phòng tuyến sông Như Nguyệt",
+        "kind": "chien-truong",
+        "provinceId": "bac-ninh",
+        "coords": [
+          21.22538,
+          106.03077
+        ]
+      },
+      {
+        "id": "chi-lang",
+        "name": "Ải Chi Lăng",
+        "kind": "chien-truong",
+        "provinceId": "lang-son",
+        "coords": [
+          21.573556,
+          106.502583
+        ]
+      },
+      {
+        "id": "xuong-giang",
+        "name": "Thành Xương Giang",
+        "kind": "chien-truong",
+        "provinceId": "bac-ninh",
+        "coords": [
+          21.29136,
+          106.21498
+        ]
+      },
+      {
+        "id": "rach-gam",
+        "name": "Rạch Gầm",
+        "kind": "chien-truong",
+        "provinceId": "dong-thap",
+        "coords": [
+          10.351471,
+          106.232359
+        ]
+      },
+      {
+        "id": "xoai-mut",
+        "name": "Rạch Xoài Mút",
+        "kind": "chien-truong",
+        "provinceId": "dong-thap",
+        "coords": [
+          10.359764,
+          106.301518
+        ]
+      },
+      {
+        "id": "ha-hoi",
+        "name": "Đồn Hạ Hồi",
+        "kind": "chien-truong",
+        "provinceId": "ha-noi",
+        "coords": [
+          20.86056,
+          105.875
+        ]
+      },
+      {
+        "id": "ngoc-hoi",
+        "name": "Đồn Ngọc Hồi",
+        "kind": "chien-truong",
+        "provinceId": "ha-noi",
+        "coords": [
+          20.91778,
+          105.84139
+        ]
+      },
+      {
+        "id": "dong-da",
+        "name": "Gò Đống Đa",
+        "kind": "chien-truong",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.012,
+          105.824
+        ]
+      },
+      {
+        "id": "dien-bien-phu",
+        "name": "Chiến trường Điện Biên Phủ",
+        "kind": "chien-truong",
+        "provinceId": "dien-bien",
+        "coords": [
+          21.38694,
+          103.01556
+        ]
+      },
+      {
+        "id": "thanh-co-quang-tri",
+        "name": "Thành cổ Quảng Trị",
+        "kind": "chien-truong",
+        "provinceId": "quang-tri",
+        "coords": [
+          16.75392,
+          107.18951
+        ]
+      },
+      {
+        "id": "den-hung",
+        "name": "Đền Hùng",
+        "kind": "di-tich",
+        "provinceId": "phu-tho",
+        "coords": [
+          21.36553,
+          105.32463
+        ]
+      },
+      {
+        "id": "van-mieu",
+        "name": "Văn Miếu – Quốc Tử Giám",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.02861,
+          105.83556
+        ]
+      },
+      {
+        "id": "chua-mot-cot",
+        "name": "Chùa Một Cột",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.03575,
+          105.83343
+        ]
+      },
+      {
+        "id": "den-kiep-bac",
+        "name": "Đền Kiếp Bạc",
+        "kind": "di-tich",
+        "provinceId": "hai-phong",
+        "coords": [
+          21.15105,
+          106.32759
+        ]
+      },
+      {
+        "id": "lam-kinh",
+        "name": "Lam Kinh",
+        "kind": "di-tich",
+        "provinceId": "thanh-hoa",
+        "coords": [
+          19.92985,
+          105.40709
+        ]
+      },
+      {
+        "id": "pho-hien",
+        "name": "Phố Hiến",
+        "kind": "di-tich",
+        "provinceId": "hung-yen",
+        "coords": [
+          20.6409,
+          106.05692
+        ]
+      },
+      {
+        "id": "chua-thien-mu",
+        "name": "Chùa Thiên Mụ",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.4536,
+          107.54481
+        ]
+      },
+      {
+        "id": "tay-son",
+        "name": "Khu di tích Tây Sơn Tam Kiệt",
+        "kind": "di-tich",
+        "provinceId": "gia-lai",
+        "coords": [
+          13.92058,
+          108.92083
+        ]
+      },
+      {
+        "id": "thap-po-nagar",
+        "name": "Tháp Po Nagar",
+        "kind": "di-tich",
+        "provinceId": "khanh-hoa",
+        "coords": [
+          12.26528,
+          109.19556
+        ]
+      },
+      {
+        "id": "po-klong-garai",
+        "name": "Tháp Po Klong Garai",
+        "kind": "di-tich",
+        "provinceId": "khanh-hoa",
+        "coords": [
+          11.60183,
+          108.94653
+        ]
+      },
+      {
+        "id": "oc-eo",
+        "name": "Di chỉ Óc Eo – Ba Thê",
+        "kind": "di-tich",
+        "provinceId": "an-giang",
+        "coords": [
+          10.23294,
+          105.16299
+        ]
+      },
+      {
+        "id": "go-thap",
+        "name": "Khu di tích Gò Tháp",
+        "kind": "di-tich",
+        "provinceId": "dong-thap",
+        "coords": [
+          10.59742,
+          105.82495
+        ]
+      },
+      {
+        "id": "ben-nha-rong",
+        "name": "Bến Nhà Rồng",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.76824,
+          106.7068
+        ]
+      },
+      {
+        "id": "kim-lien",
+        "name": "Khu di tích Kim Liên",
+        "kind": "di-tich",
+        "provinceId": "nghe-an",
+        "coords": [
+          18.67402,
+          105.55443
+        ]
+      },
+      {
+        "id": "hoa-lo",
+        "name": "Nhà tù Hỏa Lò",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.02528,
+          105.84639
+        ]
+      },
+      {
+        "id": "nha-tu-con-dao",
+        "name": "Nhà tù Côn Đảo",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          8.6889,
+          106.6148
+        ]
+      },
+      {
+        "id": "pac-bo",
+        "name": "Khu di tích Pác Bó",
+        "kind": "di-tich",
+        "provinceId": "cao-bang",
+        "coords": [
+          22.978,
+          106.054
+        ]
+      },
+      {
+        "id": "tan-trao",
+        "name": "Chiến khu Tân Trào",
+        "kind": "di-tich",
+        "provinceId": "tuyen-quang",
+        "coords": [
+          21.77722,
+          105.46806
+        ]
+      },
+      {
+        "id": "atk-dinh-hoa",
+        "name": "An toàn khu (ATK) Định Hóa",
+        "kind": "di-tich",
+        "provinceId": "thai-nguyen",
+        "coords": [
+          21.89722,
+          105.63361
+        ]
+      },
+      {
+        "id": "hien-luong",
+        "name": "Đôi bờ Hiền Lương – Bến Hải",
+        "kind": "di-tich",
+        "provinceId": "quang-tri",
+        "coords": [
+          17.00437,
+          107.05175
+        ]
+      },
+      {
+        "id": "dia-dao-vinh-moc",
+        "name": "Địa đạo Vịnh Mốc",
+        "kind": "di-tich",
+        "provinceId": "quang-tri",
+        "coords": [
+          17.073,
+          107.111
+        ]
+      },
+      {
+        "id": "nghia-trang-truong-son",
+        "name": "Nghĩa trang liệt sĩ Trường Sơn",
+        "kind": "di-tich",
+        "provinceId": "quang-tri",
+        "coords": [
+          16.95862,
+          106.95486
+        ]
+      },
+      {
+        "id": "dia-dao-cu-chi",
+        "name": "Địa đạo Củ Chi",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          11.061,
+          106.526
+        ]
+      },
+      {
+        "id": "dinh-doc-lap",
+        "name": "Dinh Độc Lập",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.77705,
+          106.69537
+        ]
+      },
+      {
+        "id": "chua-huong",
+        "name": "Quần thể Hương Sơn (Chùa Hương)",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          20.61833,
+          105.7475
+        ]
+      },
+      {
+        "id": "ho-hoan-kiem",
+        "name": "Hồ Hoàn Kiếm",
+        "kind": "danh-thang",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.02889,
+          105.8525
+        ]
+      },
+      {
+        "id": "fansipan",
+        "name": "Đỉnh Fansipan",
+        "kind": "danh-thang",
+        "provinceId": "lao-cai",
+        "coords": [
+          22.30333,
+          103.77531
+        ]
+      },
+      {
+        "id": "sa-pa",
+        "name": "Sa Pa",
+        "kind": "danh-thang",
+        "provinceId": "lao-cai",
+        "coords": [
+          22.3357,
+          103.84169
+        ]
+      },
+      {
+        "id": "mu-cang-chai",
+        "name": "Mù Cang Chải",
+        "kind": "danh-thang",
+        "provinceId": "lao-cai",
+        "coords": [
+          21.833,
+          104.167
+        ]
+      },
+      {
+        "id": "dong-van",
+        "name": "Cao nguyên đá Đồng Văn",
+        "kind": "danh-thang",
+        "provinceId": "tuyen-quang",
+        "coords": [
+          23.19222,
+          105.19694
+        ]
+      },
+      {
+        "id": "ma-pi-leng",
+        "name": "Đèo Mã Pí Lèng",
+        "kind": "danh-thang",
+        "provinceId": "tuyen-quang",
+        "coords": [
+          23.24,
+          105.4
+        ]
+      },
+      {
+        "id": "thac-ban-gioc",
+        "name": "Thác Bản Giốc",
+        "kind": "danh-thang",
+        "provinceId": "cao-bang",
+        "coords": [
+          22.85639,
+          106.72194
+        ]
+      },
+      {
+        "id": "ho-ba-be",
+        "name": "Hồ Ba Bể",
+        "kind": "danh-thang",
+        "provinceId": "thai-nguyen",
+        "coords": [
+          22.40528,
+          105.61528
+        ]
+      },
+      {
+        "id": "cuc-phuong",
+        "name": "Vườn quốc gia Cúc Phương",
+        "kind": "danh-thang",
+        "provinceId": "ninh-binh",
+        "coords": [
+          20.31667,
+          105.60833
+        ]
+      },
+      {
+        "id": "bach-ma",
+        "name": "Vườn quốc gia Bạch Mã",
+        "kind": "danh-thang",
+        "provinceId": "hue",
+        "coords": [
+          16.2,
+          107.86667
+        ]
+      },
+      {
+        "id": "ngu-hanh-son",
+        "name": "Ngũ Hành Sơn",
+        "kind": "danh-thang",
+        "provinceId": "da-nang",
+        "coords": [
+          16,
+          108.26
+        ]
+      },
+      {
+        "id": "cu-lao-cham",
+        "name": "Cù lao Chàm",
+        "kind": "danh-thang",
+        "provinceId": "da-nang",
+        "coords": [
+          15.952,
+          108.512
+        ]
+      },
+      {
+        "id": "ly-son",
+        "name": "Đảo Lý Sơn",
+        "kind": "danh-thang",
+        "provinceId": "quang-ngai",
+        "coords": [
+          15.38083,
+          109.1175
+        ]
+      },
+      {
+        "id": "ganh-da-dia",
+        "name": "Gành Đá Đĩa",
+        "kind": "danh-thang",
+        "provinceId": "dak-lak",
+        "coords": [
+          13.335,
+          109.298
+        ]
+      },
+      {
+        "id": "ho-lak",
+        "name": "Hồ Lắk",
+        "kind": "danh-thang",
+        "provinceId": "dak-lak",
+        "coords": [
+          12.4225,
+          108.18
+        ]
+      },
+      {
+        "id": "ho-xuan-huong",
+        "name": "Hồ Xuân Hương",
+        "kind": "danh-thang",
+        "provinceId": "lam-dong",
+        "coords": [
+          11.94185,
+          108.44684
+        ]
+      },
+      {
+        "id": "mui-ne",
+        "name": "Mũi Né",
+        "kind": "danh-thang",
+        "provinceId": "lam-dong",
+        "coords": [
+          10.982,
+          108.25118
+        ]
+      },
+      {
+        "id": "cat-tien",
+        "name": "Vườn quốc gia Cát Tiên",
+        "kind": "danh-thang",
+        "provinceId": "dong-nai",
+        "coords": [
+          11.34722,
+          107.15139
+        ]
+      },
+      {
+        "id": "nui-ba-den",
+        "name": "Núi Bà Đen",
+        "kind": "danh-thang",
+        "provinceId": "tay-ninh",
+        "coords": [
+          11.36667,
+          106.16667
+        ]
+      },
+      {
+        "id": "con-dao",
+        "name": "Vườn quốc gia Côn Đảo",
+        "kind": "danh-thang",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          8.69167,
+          106.63333
+        ]
+      },
+      {
+        "id": "cho-noi-cai-rang",
+        "name": "Chợ nổi Cái Răng",
+        "kind": "danh-thang",
+        "provinceId": "can-tho",
+        "coords": [
+          10.005,
+          105.746
+        ]
+      },
+      {
+        "id": "tram-chim",
+        "name": "Vườn quốc gia Tràm Chim",
+        "kind": "danh-thang",
+        "provinceId": "dong-thap",
+        "coords": [
+          10.725,
+          105.517
+        ]
+      },
+      {
+        "id": "phu-quoc",
+        "name": "Đảo Phú Quốc",
+        "kind": "danh-thang",
+        "provinceId": "an-giang",
+        "coords": [
+          10.22889,
+          103.95722
+        ]
+      },
+      {
+        "id": "mui-ca-mau",
+        "name": "Mũi Cà Mau",
+        "kind": "danh-thang",
+        "provinceId": "ca-mau",
+        "coords": [
+          8.63167,
+          104.71389
+        ]
+      },
+      {
+        "id": "nha-tu-son-la",
+        "name": "Nhà tù Sơn La",
+        "kind": "di-tich",
+        "provinceId": "son-la",
+        "coords": [
+          21.33112,
+          103.9054
+        ]
+      },
+      {
+        "id": "deo-o-quy-ho",
+        "name": "Đèo Ô Quý Hồ",
+        "kind": "danh-thang",
+        "provinceId": "lai-chau",
+        "coords": [
+          22.35333,
+          103.76444
+        ]
+      },
+      {
+        "id": "nga-ba-dong-loc",
+        "name": "Ngã ba Đồng Lộc",
+        "kind": "chien-truong",
+        "provinceId": "ha-tinh",
+        "coords": [
+          18.4022035,
+          105.7395203
+        ]
+      },
+      {
+        "id": "van-thanh-mieu-vinh-long",
+        "name": "Văn Thánh Miếu Vĩnh Long",
+        "kind": "di-tich",
+        "provinceId": "vinh-long",
+        "coords": [
+          10.2428918,
+          105.9846095
+        ]
+      },
+      {
+        "id": "chua-huong-tich",
+        "name": "Chùa Hương Tích",
+        "kind": "di-tich",
+        "provinceId": "ha-tinh",
+        "coords": [
+          18.52833,
+          105.785
+        ]
+      },
+      {
+        "id": "chua-bai-dinh",
+        "name": "Chùa Bái Đính",
+        "kind": "di-tich",
+        "provinceId": "ninh-binh",
+        "coords": [
+          20.27694,
+          105.86278
+        ]
+      },
+      {
+        "id": "lang-bac",
+        "name": "Lăng Chủ tịch Hồ Chí Minh",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.03667,
+          105.83472
+        ]
+      },
+      {
+        "id": "lang-minh-mang",
+        "name": "Lăng Minh Mạng",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.38778,
+          107.56778
+        ]
+      },
+      {
+        "id": "lang-tu-duc",
+        "name": "Lăng Tự Đức",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.4325,
+          107.566
+        ]
+      },
+      {
+        "id": "lang-gia-long",
+        "name": "Lăng Gia Long",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.375,
+          107.596
+        ]
+      },
+      {
+        "id": "lang-khai-dinh",
+        "name": "Lăng Khải Định",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.3986,
+          107.588
+        ]
+      },
+      {
+        "id": "lang-dong-khanh",
+        "name": "Lăng Đồng Khánh",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.42944,
+          107.56833
+        ]
+      },
+      {
+        "id": "lang-duc-duc",
+        "name": "Lăng Dục Đức",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.4515,
+          107.5929
+        ]
+      },
+      {
+        "id": "lang-thieu-tri",
+        "name": "Lăng Thiệu Trị",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.418,
+          107.573
+        ]
+      },
+      {
+        "id": "cat-ba",
+        "name": "Đảo Cát Bà",
+        "kind": "danh-thang",
+        "provinceId": "hai-phong",
+        "coords": [
+          20.8,
+          106.99972
+        ]
+      },
+      {
+        "id": "vqg-xuan-thuy",
+        "name": "Vườn quốc gia Xuân Thủy",
+        "kind": "danh-thang",
+        "provinceId": "ninh-binh",
+        "coords": [
+          20.23,
+          106.517
+        ]
+      },
+      {
+        "id": "ga-da-lat",
+        "name": "Ga Đà Lạt",
+        "kind": "di-tich",
+        "provinceId": "lam-dong",
+        "coords": [
+          11.942,
+          108.455
+        ]
+      },
+      {
+        "id": "bai-da-co-sapa",
+        "name": "Bãi đá cổ Sa Pa",
+        "kind": "di-tich",
+        "provinceId": "lao-cai",
+        "coords": [
+          22.30333,
+          103.8983
+        ]
+      },
+      {
+        "id": "hang-con-moong",
+        "name": "Hang Con Moong",
+        "kind": "di-tich",
+        "provinceId": "thanh-hoa",
+        "coords": [
+          20.2875,
+          105.605
+        ]
+      },
+      {
+        "id": "bia-vinh-lang",
+        "name": "Bia Vĩnh Lăng",
+        "kind": "di-tich",
+        "provinceId": "thanh-hoa",
+        "coords": [
+          19.92985,
+          105.40709
+        ]
+      },
+      {
+        "id": "chua-doi-son",
+        "name": "Chùa Đọi Sơn",
+        "kind": "di-tich",
+        "provinceId": "ninh-binh",
+        "coords": [
+          20.58568,
+          105.97516
+        ]
+      },
+      {
+        "id": "chua-tay-phuong",
+        "name": "Chùa Tây Phương",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.02901,
+          105.58304
+        ]
+      },
+      {
+        "id": "thanh-dien-hai",
+        "name": "Thành Điện Hải",
+        "kind": "di-tich",
+        "provinceId": "da-nang",
+        "coords": [
+          16.07635,
+          108.22178
+        ]
+      },
+      {
+        "id": "thap-phu-dien",
+        "name": "Tháp Phú Diên",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.49578,
+          107.7461
+        ]
+      },
+      {
+        "id": "dan-nam-giao",
+        "name": "Đàn Nam Giao",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.4377,
+          107.5826
+        ]
+      },
+      {
+        "id": "van-mieu-hue",
+        "name": "Văn miếu Huế",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.4529,
+          107.539
+        ]
+      },
+      {
+        "id": "thap-vinh-hung",
+        "name": "Tháp Vĩnh Hưng",
+        "kind": "di-tich",
+        "provinceId": "ca-mau",
+        "coords": [
+          9.39308,
+          105.57818
+        ]
+      },
+      {
+        "id": "thanh-dia-cat-tien",
+        "name": "Thánh địa Cát Tiên",
+        "kind": "di-tich",
+        "provinceId": "lam-dong",
+        "coords": [
+          11.52833,
+          107.39889
+        ]
+      },
+      {
+        "id": "indrapura",
+        "name": "Indrapura",
+        "kind": "di-tich",
+        "provinceId": "da-nang",
+        "coords": [
+          15.66694,
+          108.38306
+        ]
+      },
+      {
+        "id": "den-noi-binh-da",
+        "name": "Đền Nội Bình Đà",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          20.89546,
+          105.76628
+        ]
+      },
+      {
+        "id": "dinh-hiep-ninh",
+        "name": "Đình Hiệp Ninh",
+        "kind": "di-tich",
+        "provinceId": "tay-ninh",
+        "coords": [
+          11.30642,
+          106.09823
+        ]
+      },
+      {
+        "id": "cuu-dinh",
+        "name": "Cửu Đỉnh nhà Nguyễn",
+        "kind": "di-tich",
+        "provinceId": "hue",
+        "coords": [
+          16.467,
+          107.576
+        ]
+      },
+      {
+        "id": "dien-kinh-thien",
+        "name": "Điện Kính Thiên",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.0374,
+          105.84034
+        ]
+      },
+      {
+        "id": "chua-dau",
+        "name": "Chùa Dâu",
+        "kind": "di-tich",
+        "provinceId": "bac-ninh",
+        "coords": [
+          21.03719,
+          106.04162
+        ]
+      },
+      {
+        "id": "chua-but-thap",
+        "name": "Chùa Bút Tháp",
+        "kind": "di-tich",
+        "provinceId": "bac-ninh",
+        "coords": [
+          21.06083,
+          106.0222
+        ]
+      },
+      {
+        "id": "chua-bo-da",
+        "name": "Chùa Bổ Đà",
+        "kind": "di-tich",
+        "provinceId": "bac-ninh",
+        "coords": [
+          21.2425,
+          106.05222
+        ]
+      },
+      {
+        "id": "chua-vinh-nghiem-bn",
+        "name": "Chùa Vĩnh Nghiêm (Bắc Ninh)",
+        "kind": "di-tich",
+        "provinceId": "bac-ninh",
+        "coords": [
+          21.2143,
+          106.32447
+        ]
+      },
+      {
+        "id": "dia-dao-phu-tho-hoa",
+        "name": "Địa đạo Phú Thọ Hòa",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.7839,
+          106.6309
+        ]
+      },
+      {
+        "id": "chua-vinh-nghiem-hcm",
+        "name": "Chùa Vĩnh Nghiêm (TP. Hồ Chí Minh)",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.7904,
+          106.682
+        ]
+      },
+      {
+        "id": "ho-tay",
+        "name": "Hồ Tây",
+        "kind": "danh-thang",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.055,
+          105.82
+        ]
+      },
+      {
+        "id": "ho-truc-bach",
+        "name": "Hồ Trúc Bạch",
+        "kind": "danh-thang",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.04556,
+          105.83806
+        ]
+      },
+      {
+        "id": "den-ngoc-son",
+        "name": "Đền Ngọc Sơn",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.03069,
+          105.85239
+        ]
+      },
+      {
+        "id": "chua-tran-quoc",
+        "name": "Chùa Trấn Quốc",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.0479,
+          105.837
+        ]
+      },
+      {
+        "id": "cot-co-ha-noi",
+        "name": "Cột cờ Hà Nội",
+        "kind": "di-tich",
+        "provinceId": "ha-noi",
+        "coords": [
+          21.03256,
+          105.83977
+        ]
+      },
+      {
+        "id": "chua-cau",
+        "name": "Chùa Cầu",
+        "kind": "di-tich",
+        "provinceId": "da-nang",
+        "coords": [
+          15.87719,
+          108.32597
+        ]
+      },
+      {
+        "id": "buu-dien-sai-gon",
+        "name": "Bưu điện Sài Gòn",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.78,
+          106.7
+        ]
+      },
+      {
+        "id": "cho-ben-thanh",
+        "name": "Chợ Bến Thành",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.77252,
+          106.69802
+        ]
+      },
+      {
+        "id": "nha-tho-duc-ba-sai-gon",
+        "name": "Nhà thờ Đức Bà Sài Gòn",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.77972,
+          106.69917
+        ]
+      },
+      {
+        "id": "chua-giac-lam",
+        "name": "Chùa Giác Lâm",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.77944,
+          106.64917
+        ]
+      },
+      {
+        "id": "chua-ngoc-hoang",
+        "name": "Chùa Ngọc Hoàng",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.79167,
+          106.69778
+        ]
+      },
+      {
+        "id": "lang-ong-ba-chieu",
+        "name": "Lăng Ông Bà Chiểu",
+        "kind": "di-tich",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.8019,
+          106.697
+        ]
+      },
+      {
+        "id": "thao-cam-vien",
+        "name": "Thảo Cầm Viên Sài Gòn",
+        "kind": "danh-thang",
+        "provinceId": "ho-chi-minh",
+        "coords": [
+          10.78806,
+          106.70472
+        ]
+      },
+      {
+        "id": "chua-keo",
+        "name": "Chùa Keo",
+        "kind": "di-tich",
+        "provinceId": "hung-yen",
+        "coords": [
+          20.36056,
+          106.29722
+        ]
+      },
+      {
+        "id": "chua-chuong",
+        "name": "Chùa Chuông",
+        "kind": "di-tich",
+        "provinceId": "hung-yen",
+        "coords": [
+          20.6558,
+          106.05
+        ]
+      },
+      {
+        "id": "deo-pha-din",
+        "name": "Đèo Pha Đin",
+        "kind": "danh-thang",
+        "provinceId": "son-la",
+        "coords": [
+          21.5475,
+          103.55444
+        ]
+      },
+      {
+        "id": "sa-huynh",
+        "name": "Sa Huỳnh",
+        "kind": "di-tich",
+        "provinceId": "quang-ngai",
+        "coords": [
+          14.66803,
+          109.06978
+        ]
+      }
+    ]
+  }
+}

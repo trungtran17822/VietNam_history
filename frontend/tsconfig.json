@@ -13,7 +13,13 @@
     "isolatedModules": true,
     "skipLibCheck": true,
     "noEmit": true,
-    "types": ["vite/client"]
+    "types": ["vite/client"],
+    "baseUrl": ".",
+    "paths": {
+      "@schemas/*": ["../schemas/*"],
+      "@packages/*": ["../packages/*"],
+      "@content/*": ["../content/*"]
+    }
   },
-  "include": ["src"]
+  "include": ["src", "../schemas"]
 }

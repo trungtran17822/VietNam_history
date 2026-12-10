@@ -1,0 +1,723 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedFrom": "frontend/src/content/lessons/*.json (open_discussion questions & keyNotes)",
+  "rubrics": [
+    {
+      "id": "rubric-bai-1-lien-xo-b1-q7",
+      "lessonId": "bai-1-lien-xo",
+      "sourceQuestionId": "b1-q7",
+      "prompt": "Theo em, sự kiện nào quan trọng nhất trong giai đoạn 1918–1922? Vì sao?",
+      "rubricNodes": [
+        {
+          "id": "bai-1-lien-xo-b1-q7-core",
+          "concept": "Theo em, sự kiện nào quan trọng nhất trong giai đoạn 1918–1922? Vì sao?",
+          "requiredKeywords": [
+            "NEP",
+            "Gợi mở thảo luận",
+            "Học sinh có thể chọn NEP",
+            "bước ngoặt khôi phục kinh tế",
+            "ổn định lòng dân"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-1-lien-xo-b1-q7-evidence",
+          "concept": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+          "requiredKeywords": [
+            "1918",
+            "1920",
+            "3-1921",
+            "1922",
+            "1937",
+            "1913"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-1-lien-xo-b1-q8",
+      "lessonId": "bai-1-lien-xo",
+      "sourceQuestionId": "b1-q8",
+      "prompt": "Vì sao nước Nga chuyển từ chính sách cộng sản thời chiến sang NEP? Việc chuyển đổi đã mang lại kết quả gì?",
+      "rubricNodes": [
+        {
+          "id": "bai-1-lien-xo-b1-q8-core",
+          "concept": "Vì sao nước Nga chuyển từ chính sách cộng sản thời chiến sang NEP? Việc chuyển đổi đã mang lại kết quả gì?",
+          "requiredKeywords": [
+            "NEP",
+            "Gợi mở thảo luận",
+            "Sau nội chiến",
+            "đất nước khủng hoảng trầm trọng",
+            "chính sách cộng sản thời chiến không còn phù hợp trong hoà bình"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-1-lien-xo-b1-q8-evidence",
+          "concept": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+          "requiredKeywords": [
+            "1918",
+            "1920",
+            "3-1921",
+            "1922",
+            "1937",
+            "1913"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-1-lien-xo-b1-q9",
+      "lessonId": "bai-1-lien-xo",
+      "sourceQuestionId": "b1-q9",
+      "prompt": "Em hãy nêu ít nhất hai thành tựu và hai hạn chế của công cuộc xây dựng chủ nghĩa xã hội ở Liên Xô trước năm 1941. Số liệu điện và thép chứng minh điều gì?",
+      "rubricNodes": [
+        {
+          "id": "bai-1-lien-xo-b1-q9-core",
+          "concept": "Em hãy nêu ít nhất hai thành tựu và hai hạn chế của công cuộc xây dựng chủ nghĩa xã hội ở Liên Xô trước năm 1941. Số liệu điện và thép chứng minh điều gì?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Thành tựu công nghiệp hoá",
+            "sản lượng điện tăng từ 2",
+            "0 lên 48"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-1-lien-xo-b1-q9-evidence",
+          "concept": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+          "requiredKeywords": [
+            "1918",
+            "1920",
+            "3-1921",
+            "1922",
+            "1937",
+            "1913"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-2-chau-au-my-b2-q8",
+      "lessonId": "bai-2-chau-au-my",
+      "sourceQuestionId": "b2-q8",
+      "prompt": "Nêu nguyên nhân dẫn đến phong trào cách mạng ở châu Âu sau chiến tranh thế giới thứ nhất và hệ quả của phong trào.",
+      "rubricNodes": [
+        {
+          "id": "bai-2-chau-au-my-b2-q8-core",
+          "concept": "Nêu nguyên nhân dẫn đến phong trào cách mạng ở châu Âu sau chiến tranh thế giới thứ nhất và hệ quả của phong trào.",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Hậu quả nặng nề của chiến tranh",
+            "ảnh hưởng của Cách mạng tháng Mười Nga",
+            "làm sụp đổ nền quân chủ ở Đức"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-2-chau-au-my-b2-q8-evidence",
+          "concept": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+          "requiredKeywords": [
+            "1918",
+            "1923",
+            "3-1919",
+            "1929",
+            "1933",
+            "1932"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-2-chau-au-my-b2-q9",
+      "lessonId": "bai-2-chau-au-my",
+      "sourceQuestionId": "b2-q9",
+      "prompt": "Vì sao Anh, Pháp chọn cải cách kinh tế – xã hội còn Đức, I-ta-li-a đẩy mạnh phát xít hoá và tái vũ trang? Việc này tác động thế nào đến nền hoà bình thế giới?",
+      "rubricNodes": [
+        {
+          "id": "bai-2-chau-au-my-b2-q9-core",
+          "concept": "Vì sao Anh, Pháp chọn cải cách kinh tế – xã hội còn Đức, I-ta-li-a đẩy mạnh phát xít hoá và tái vũ trang? Việc này tác động thế nào đến nền hoà bình thế giới?",
+          "requiredKeywords": [
+            "Anh",
+            "Pháp",
+            "Gợi mở thảo luận",
+            "Pháp có thuộc địa rộng lớn",
+            "truyền thống dân chủ",
+            "thiết lập chế độ độc tài phát xít để gây chiến chia lại thế giới"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-2-chau-au-my-b2-q9-evidence",
+          "concept": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+          "requiredKeywords": [
+            "1918",
+            "1923",
+            "3-1919",
+            "1929",
+            "1933",
+            "1932"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-2-chau-au-my-b2-q10",
+      "lessonId": "bai-2-chau-au-my",
+      "sourceQuestionId": "b2-q10",
+      "prompt": "\"Thoả thuận mới\" đã giúp gì cho nước Mỹ và vì sao nó chưa giải quyết triệt để đại suy thoái?",
+      "rubricNodes": [
+        {
+          "id": "bai-2-chau-au-my-b2-q10-core",
+          "concept": "\"Thoả thuận mới\" đã giúp gì cho nước Mỹ và vì sao nó chưa giải quyết triệt để đại suy thoái?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Thoả thuận mới cứu vãn hệ thống tài chính"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-2-chau-au-my-b2-q10-evidence",
+          "concept": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+          "requiredKeywords": [
+            "1918",
+            "1923",
+            "3-1919",
+            "1929",
+            "1933",
+            "1932"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-3-chau-a-b3-q10",
+      "lessonId": "bai-3-chau-a",
+      "sourceQuestionId": "b3-q10",
+      "prompt": "Vì sao quân đội Nhật Bản có mặt ở Trung Quốc? Hãy nêu nguyên nhân từ tình hình kinh tế và chính trị của Nhật.",
+      "rubricNodes": [
+        {
+          "id": "bai-3-chau-a-b3-q10-core",
+          "concept": "Vì sao quân đội Nhật Bản có mặt ở Trung Quốc? Hãy nêu nguyên nhân từ tình hình kinh tế và chính trị của Nhật.",
+          "requiredKeywords": [
+            "1927",
+            "1930",
+            "Gợi mở thảo luận",
+            "Khủng hoảng kinh tế tài chính năm 1927",
+            "1930 làm cạn kiệt tài nguyên"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-3-chau-a-b3-q10-evidence",
+          "concept": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+          "requiredKeywords": [
+            "1931",
+            "1932",
+            "1937",
+            "1940",
+            "4-5-1919",
+            "1921"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-3-chau-a-b3-q11",
+      "lessonId": "bai-3-chau-a",
+      "sourceQuestionId": "b3-q11",
+      "prompt": "Vì sao có thể gọi hành động của Gan-đi trong cuộc đi bộ \"Muối\" là \"bất bạo động\"?",
+      "rubricNodes": [
+        {
+          "id": "bai-3-chau-a-b3-q11-core",
+          "concept": "Vì sao có thể gọi hành động của Gan-đi trong cuộc đi bộ \"Muối\" là \"bất bạo động\"?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Cuộc đi bộ không dùng vũ khí hay bạo lực",
+            "biểu tình tuần hành hoà bình ra biển tự lấy muối"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-3-chau-a-b3-q11-evidence",
+          "concept": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+          "requiredKeywords": [
+            "1931",
+            "1932",
+            "1937",
+            "1940",
+            "4-5-1919",
+            "1921"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-3-chau-a-b3-q12",
+      "lessonId": "bai-3-chau-a",
+      "sourceQuestionId": "b3-q12",
+      "prompt": "Trong các nhà lãnh đạo phong trào giải phóng dân tộc ở châu Á giai đoạn 1918–1945, em ấn tượng với ai nhất? Giải thích lí do.",
+      "rubricNodes": [
+        {
+          "id": "bai-3-chau-a-b3-q12-core",
+          "concept": "Trong các nhà lãnh đạo phong trào giải phóng dân tộc ở châu Á giai đoạn 1918–1945, em ấn tượng với ai nhất? Giải thích lí do.",
+          "requiredKeywords": [
+            "Gan-đi",
+            "Gợi mở thảo luận",
+            "Học sinh có thể nêu lãnh tụ Gan-đi",
+            "tinh thần bất bạo động",
+            "giản dị"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-3-chau-a-b3-q12-evidence",
+          "concept": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+          "requiredKeywords": [
+            "1931",
+            "1932",
+            "1937",
+            "1940",
+            "4-5-1919",
+            "1921"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-4-chien-tranh-the-gioi-2-b4-q10",
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sourceQuestionId": "b4-q10",
+      "prompt": "Vì sao nhân loại bị đẩy vào cuộc chiến này? Nêu nguyên nhân sâu xa và nguyên nhân trực tiếp.",
+      "rubricNodes": [
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q10-core",
+          "concept": "Vì sao nhân loại bị đẩy vào cuộc chiến này? Nêu nguyên nhân sâu xa và nguyên nhân trực tiếp.",
+          "requiredKeywords": [
+            "Véc-xai",
+            "Gợi mở thảo luận"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q10-evidence",
+          "concept": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "requiredKeywords": [
+            "1938",
+            "1-9-1939",
+            "22-6-1941",
+            "7-12-1941",
+            "1-1-1942",
+            "11-1942"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-4-chien-tranh-the-gioi-2-b4-q11",
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sourceQuestionId": "b4-q11",
+      "prompt": "Theo em, đâu là nguyên nhân chính dẫn đến chiến tranh thế giới thứ hai: Hiệp ước Véc-xai, hành động của Hít-le hay chính sách nhân nhượng của các nước châu Âu? Có điểm gì tương đồng với nguyên nhân dẫn đến chiến tranh thế giới thứ nhất?",
+      "rubricNodes": [
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q11-core",
+          "concept": "Theo em, đâu là nguyên nhân chính dẫn đến chiến tranh thế giới thứ hai: Hiệp ước Véc-xai, hành động của Hít-le hay chính sách nhân nhượng của các nước châu Âu? Có điểm gì tương đồng với nguyên nhân dẫn đến chiến tranh thế giới thứ nhất?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Cả ba yếu tố tác động qua lại"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q11-evidence",
+          "concept": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "requiredKeywords": [
+            "1938",
+            "1-9-1939",
+            "22-6-1941",
+            "7-12-1941",
+            "1-1-1942",
+            "11-1942"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-4-chien-tranh-the-gioi-2-b4-q12",
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sourceQuestionId": "b4-q12",
+      "prompt": "Vì sao trận phản công Xta-lin-grát được coi là bước ngoặt quyết định của Chiến tranh thế giới thứ hai?",
+      "rubricNodes": [
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q12-core",
+          "concept": "Vì sao trận phản công Xta-lin-grát được coi là bước ngoặt quyết định của Chiến tranh thế giới thứ hai?",
+          "requiredKeywords": [
+            "Xta-lin-grát",
+            "Gợi mở thảo luận",
+            "bẻ gãy mũi nhọn quân sự tinh nhuệ nhất của phát xít"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q12-evidence",
+          "concept": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "requiredKeywords": [
+            "1938",
+            "1-9-1939",
+            "22-6-1941",
+            "7-12-1941",
+            "1-1-1942",
+            "11-1942"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-4-chien-tranh-the-gioi-2-b4-q13",
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sourceQuestionId": "b4-q13",
+      "prompt": "Phân tích những hậu quả của chiến tranh thế giới thứ hai đối với nhân loại. Vì sao cần giữ gìn kí ức về nạn diệt chủng Holocaust?",
+      "rubricNodes": [
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q13-core",
+          "concept": "Phân tích những hậu quả của chiến tranh thế giới thứ hai đối với nhân loại. Vì sao cần giữ gìn kí ức về nạn diệt chủng Holocaust?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Gần 60 triệu người chết",
+            "hơn nửa là dân thường",
+            "bảo vệ giá trị tự do và phẩm giá con người"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q13-evidence",
+          "concept": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "requiredKeywords": [
+            "1938",
+            "1-9-1939",
+            "22-6-1941",
+            "7-12-1941",
+            "1-1-1942",
+            "11-1942"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-chi-lang-xuong-giang-1427-cl-q4",
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sourceQuestionId": "cl-q4",
+      "prompt": "Bình Định Vương nói đánh viện binh là “làm một việc mà thành được hai”. Hai việc đó là gì, và em có thấy cách nghĩ này dùng được trong cuộc sống hôm nay không?",
+      "rubricNodes": [
+        {
+          "id": "chi-lang-xuong-giang-1427-cl-q4-core",
+          "concept": "Bình Định Vương nói đánh viện binh là “làm một việc mà thành được hai”. Hai việc đó là gì, và em có thấy cách nghĩ này dùng được trong cuộc sống hôm nay không?",
+          "requiredKeywords": [
+            "Gợi mở",
+            "việc thứ nhất là phá viện binh",
+            "Liên hệ",
+            "chọn việc then chốt để giải quyết nhiều việc cùng lúc"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "chi-lang-xuong-giang-1427-cl-q4-evidence",
+          "concept": "Bình Định Vương chọn đánh viện binh thay vì đánh thành Đông Quan: “Việc đánh thành là hạ sách” (Việt Nam sử lược).",
+          "requiredKeywords": [
+            "Việt Nam",
+            "Bình Định Vương chọn đánh viện binh thay vì đánh thành Đông Quan",
+            "“Việc đánh thành là hạ sách”",
+            "Việt Nam sử lược",
+            "“Dĩ dật đãi lao”"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-chien-dich-ho-chi-minh-1975-hcm-q4",
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sourceQuestionId": "hcm-q4",
+      "prompt": "Báo Guardian ngày 1 – 5 – 1975 đặt tít “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm”. Em có đồng ý với nhận định đó không? Vì sao?",
+      "rubricNodes": [
+        {
+          "id": "chien-dich-ho-chi-minh-1975-hcm-q4-core",
+          "concept": "Báo Guardian ngày 1 – 5 – 1975 đặt tít “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm”. Em có đồng ý với nhận định đó không? Vì sao?",
+          "requiredKeywords": [
+            "Câu hỏi lấy từ SGK tr",
+            "dùng tư liệu 18",
+            "phương châm “thắng lợi trọn vẹn với tổn thất ít nhất”",
+            "người dân vẫy chào đoàn quân"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "chien-dich-ho-chi-minh-1975-hcm-q4-evidence",
+          "concept": "Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+          "requiredKeywords": [
+            "1975",
+            "1976",
+            "Hồ Chí Minh",
+            "Sau chiến thắng Phước Long",
+            "Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975",
+            "nếu thời cơ đến thì giải phóng ngay trong năm 1975"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-dien-bien-phu-1954-dbp-q4",
+      "lessonId": "dien-bien-phu-1954",
+      "sourceQuestionId": "dbp-q4",
+      "prompt": "Vì sao cụm từ “Điện Biên Phủ – Việt Nam” trở thành niềm tự hào của nhiều dân tộc đang đấu tranh chống áp bức trên thế giới lúc bấy giờ?",
+      "rubricNodes": [
+        {
+          "id": "dien-bien-phu-1954-dbp-q4-core",
+          "concept": "Vì sao cụm từ “Điện Biên Phủ – Việt Nam” trở thành niềm tự hào của nhiều dân tộc đang đấu tranh chống áp bức trên thế giới lúc bấy giờ?",
+          "requiredKeywords": [
+            "La-tinh",
+            "Câu hỏi lấy từ phần mở đầu Bài 16",
+            "Gợi ý từ SGK tr",
+            "thắng lợi giáng đòn nặng nề vào tham vọng xâm lược",
+            "nô dịch của chủ nghĩa đế quốc"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "dien-bien-phu-1954-dbp-q4-evidence",
+          "concept": "Kế hoạch Na-va (5 – 1953) muốn tập trung quân chủ lực để “kết thúc chiến tranh trong danh dự”; chiến lược Đông – Xuân 1953 – 1954 của ta đánh vào hướng Pháp tương đối yếu, buộc Pháp phân tán (SGK tr. 83).",
+          "requiredKeywords": [
+            "1953",
+            "1954",
+            "Na-va",
+            "Pháp",
+            "Việt Nam",
+            "La-tinh"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-khang-chien-mong-nguyen-vuon-khong-mn-q4",
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sourceQuestionId": "mn-q4",
+      "prompt": "Nhà Trần hai lần rời bỏ Thăng Long. Theo em, đó là quyết định khó khăn ở điểm nào, và vì sao nó lại giúp thắng cuộc chiến?",
+      "rubricNodes": [
+        {
+          "id": "khang-chien-mong-nguyen-vuon-khong-mn-q4-core",
+          "concept": "Nhà Trần hai lần rời bỏ Thăng Long. Theo em, đó là quyết định khó khăn ở điểm nào, và vì sao nó lại giúp thắng cuộc chiến?",
+          "requiredKeywords": [
+            "Gợi mở",
+            "mất kinh thành là mất danh dự và nhà cửa của dân",
+            "đổi lại giữ được triều đình",
+            "quân chủ lực"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "khang-chien-mong-nguyen-vuon-khong-mn-q4-evidence",
+          "concept": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+          "requiredKeywords": [
+            "1287",
+            "1288",
+            "Việt Nam",
+            "Hội nghị Diên Hồng",
+            "các bô lão đồng thanh xin đánh",
+            "vua quyết ý kháng cự"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-ngoc-hoi-ha-hoi-1789-q-3",
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sourceQuestionId": "q-3",
+      "prompt": "Nếu là một người cầm quân năm 1789, em sẽ phân tích bài học gì về việc chọn thời điểm xuất kích vào đúng dịp Tết Nguyên Đán?",
+      "rubricNodes": [
+        {
+          "id": "ngoc-hoi-ha-hoi-1789-q-3-core",
+          "concept": "Nếu là một người cầm quân năm 1789, em sẽ phân tích bài học gì về việc chọn thời điểm xuất kích vào đúng dịp Tết Nguyên Đán?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Yếu tố bất ngờ tuyệt đối khi quân địch say sưa tiệc tùng"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "ngoc-hoi-ha-hoi-1789-q-3-evidence",
+          "concept": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "requiredKeywords": [
+            "1789",
+            "táo bạo",
+            "bất ngờ của dân tộc ta",
+            "Nghệ thuật hiệp đồng binh chủng mẫu mực",
+            "Kết hợp uy lực đột phá của tượng binh voi chiến"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-rach-gam-xoai-mut-1785-rg-q4",
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sourceQuestionId": "rg-q4",
+      "prompt": "Nếu em là Nguyễn Huệ, em sẽ chọn nơi đánh quân Xiêm dựa vào những điều gì (địa hình, lòng dân, thời điểm)? Vì sao?",
+      "rubricNodes": [
+        {
+          "id": "rach-gam-xoai-mut-1785-rg-q4-core",
+          "concept": "Nếu em là Nguyễn Huệ, em sẽ chọn nơi đánh quân Xiêm dựa vào những điều gì (địa hình, lòng dân, thời điểm)? Vì sao?",
+          "requiredKeywords": [
+            "Gợi mở",
+            "khúc sông có rạch nhánh và cù lao để giấu thuyền",
+            "dân vùng sông nước đang oán quân Xiêm",
+            "quân Xiêm đông nhưng đi trên sông lạ"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "rach-gam-xoai-mut-1785-rg-q4-evidence",
+          "concept": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "requiredKeywords": [
+            "1784",
+            "Việt Nam",
+            "án-hận",
+            "theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền",
+            "Quân Xiêm quấy nhiễu dân",
+            "“lòng người oán-hận lắm”"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    }
+  ]
+}

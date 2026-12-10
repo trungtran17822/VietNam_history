@@ -9,6 +9,13 @@ const here = (p: string) => fileURLToPath(new URL(p, import.meta.url));
 export default defineConfig({
   root: here('.'),
   base: './',
+  resolve: {
+    alias: {
+      '@schemas': here('../schemas'),
+      '@packages': here('../packages'),
+      '@content': here('../content')
+    }
+  },
   plugins: [
     tanstackRouter({ target: 'react', autoCodeSplitting: true, routesDirectory: here('src/routes'), generatedRouteTree: here('src/routeTree.gen.ts') }),
     react(),

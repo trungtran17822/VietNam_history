@@ -42,7 +42,9 @@
     },
     "phase_2": {
       "name": "Contract-First Zod Schemas & Decouple PoC Content",
-      "status": "pending"
+      "status": "completed",
+      "commitMessage": "feat(phase-2): define zod schemas and decouple poc content to compiled json",
+      "completedAt": "2026-12-10T23:16:30+07:00"
     },
     "phase_3": {
       "name": "CI/CD Guardrails & Load Simulation (350-500 CCU)",

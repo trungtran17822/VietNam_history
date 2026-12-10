@@ -56,3 +56,23 @@
 - Đã cập nhật `CLAUDE.md` và tạo mới `AGENTS.md`, `.antigravity/rules.md` cùng trỏ về `docs/SPEC_CORE.md` với thống nhất quy tắc: cấm hardcode tri thức, cấm push `main`/`Process`, giữ nguyên `item_datas/`, chạy `verify:all` trước khi commit, cấm tác vụ AI nặng trên Main Thread.
 - Đã tạo `frontend/src/config/featureFlags.ts` (kèm unit test `frontend/src/config/featureFlags.test.ts` 3/3 pass) hỗ trợ độ ưu tiên `default -> localStorage -> URL query ?ff_<key>=1|0` cho đúng 9 cờ (mặc định `true`).
 - Xác minh: `tsc` PASS, `vitest` PASS, `npm run build` PASS.
+
+---
+
+## Phase 2 — Contract-First Zod Schemas & Gỡ Hardcode PoC
+
+- Đã cấu hình path aliases `@schemas/*`, `@packages/*`, `@content/*` trong `tsconfig.json`, `frontend/tsconfig.json` và `frontend/vite.config.mts` (tương thích build Vercel).
+- Đã tạo 6 tệp Contract-First Zod Schemas tại `schemas/`:
+  - `schemas/lesson.schema.ts` (`LessonSchema`, hỗ trợ `timeline[]`, `scenes3D[]`, `fallback2D`, `proceduralPov`, `checkpoints[]` kèm `bloomLevel: "remember" | "understand" | "apply"`, `textbookSource`, `verifiedByHitl`, `runtimeV2`)
+  - `schemas/atlas.schema.ts` (`AtlasSchema`, `landmarks[]` có `priority` & `clusterGroup`, `geoLayers`, `metricsTables[]`, và `sovereigntyLock` bắt buộc cho **Quần đảo Hoàng Sa** & **Quần đảo Trường Sa**)
+  - `schemas/graph.schema.ts` (`KnowledgeGraphSchema` với `nodes[]`, `deepLink`, `edges[]` và kiểm định toàn vẹn tham chiếu)
+  - `schemas/rubric.schema.ts` (`RubricBankSchema` với `rubricNodes[]`, `requiredKeywords[]`, `synonyms[]`, `weight`, `contradictionTriggers[]`)
+  - `schemas/telemetry.schema.ts` (`ClassAttemptTelemetrySchema` `.strict()` Zero-PII)
+  - `schemas/index.ts` (barrel exports)
+- Đã viết `scripts/compile-content.mjs` (zero-hallucination, chỉ bóc tách từ dữ liệu gốc trong repo) để sinh:
+  - `content/raw-sgk/master-glossary.json` (tổng hợp mốc năm, nhân vật, sự kiện, địa danh và toạ độ chủ quyền Hoàng Sa/Trường Sa)
+  - `content/compiled/lessons/*.json` (toàn bộ 10 bài học gồm 4 bài SGK Lịch sử lớp 9 + 6 bài Lịch sử Việt Nam, pass 100% `LessonSchema`)
+  - `content/compiled/atlas.json` (34 tỉnh/thành, 127 địa danh, `sovereigntyLock` Hoàng Sa & Trường Sa kèm toàn bộ chi tiết trước đây hardcode trong `places.ts`, pass 100% `AtlasSchema`)
+  - `content/compiled/rubrics.json` (19 rubric trích từ câu hỏi thảo luận mở thật của các bài học, gắn `verifiedByHitl: false`, `status: "draft_needs_hitl"`, pass 100% `RubricBankSchema`)
+- Đã tạo `frontend/src/data/contentLoader.ts` (kèm `frontend/src/data/atlasSnapshot.ts` giữ lazy chunk Atlas) và refactor `frontend/src/lib/storage.ts` cùng `frontend/src/features/atlas/places.ts` đọc dữ liệu qua loader này.
+- Xác minh: `tsc` PASS, Vitest `161/161` PASS, Backend `21/21` PASS, Atlas `30/30` PASS, `npm run build` PASS (`1.70s`), Bundle Budget PASS (`index.html: 121.1 KB gzip`, `classroom.html: 111.1 KB gzip`).
