@@ -7,6 +7,7 @@ import { deleteLesson, duplicateLesson, getAllLessons, saveLesson, type AppLesso
 import { fold, today } from '../lib/text';
 import { Thumbnail } from '../components/Thumbnail';
 import { TeacherWeaknessCard } from '../components/TeacherWeaknessCard';
+import { isFeatureEnabled } from '../config/featureFlags';
 import { AtlasCard, Field, Icon, Modal, StatusChip } from '../components/ui';
 
 export const Route = createFileRoute('/teacher')({ beforeLoad: requireUser('teacher'), component: TeacherDashboard });
@@ -50,6 +51,11 @@ function TeacherDashboard() {
         {/* CS-10: one primary action stands alone; the secondary ways to start a lesson live in a menu, so the
             toolbar stays calm on a desktop and a tablet alike. */}
         <div className="flex flex-wrap items-center gap-2">
+          {isFeatureEnabled('enableTeacherCopilot') && (
+            <Link to="/copilot" className="btn btn-secondary no-underline">
+              <Icon name="screen" /> Teacher Co-Pilot (Deck & Sinh đề)
+            </Link>
+          )}
           <button id="btn-create-lesson" type="button" className="btn btn-primary" onClick={createBlank}>
             <Icon name="plus" /> Tạo bài giảng mới
           </button>

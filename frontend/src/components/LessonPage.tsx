@@ -8,6 +8,8 @@ import { chapterAt, sectionProgress } from '../lib/timeline';
 import { getAllLessons, getLessonProgress, getStudentRun, getVisibleForStudent, saveLesson, saveLessonProgress, type AppLesson } from '../lib/storage';
 import { QuizQuestions } from './QuizQuestions';
 import { OfflinePackControl } from './OfflinePackControl';
+import { MicroRubricBox } from './MicroRubricBox';
+import { QaFunnelBox } from './QaFunnelBox';
 import landmarks from '../content/atlas/landmarks.json';
 import { Player, type SceneHandle } from './Player';
 import { DongSonWatermark, Icon, Modal, StatusChip } from './ui';
@@ -243,7 +245,12 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
             </div>
           )}
           {tab === 'keynotes' && <KeyNotes notes={lesson.keyNotes} />}
-          {tab === 'questions' && <QuizQuestions lesson={lesson} interactive={studentView} record={mode === 'student'} />}
+          {tab === 'questions' && (
+            <>
+              <QuizQuestions lesson={lesson} interactive={studentView} record={mode === 'student'} />
+              <MicroRubricBox lessonId={lesson.id} citation={lesson.sourceCitation} />
+            </>
+          )}
           {tab === 'simulation' && (
             <div className="card max-w-3xl p-5">
               {studentView && <PreviousRun lesson={lesson} />}
@@ -269,6 +276,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           </div>
         )}
       </section>
+      <QaFunnelBox lessonId={lesson.id} />
       <SourceModal source={source} onClose={() => setSource(null)} />
     </main>
   );

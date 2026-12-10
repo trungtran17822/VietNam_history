@@ -1,8 +1,8 @@
 {
   "project": "cham-su",
   "branch": "feat/scale-architecture-v1",
-  "stage": "3/5",
-  "updatedAt": "2026-12-10T23:39:00+07:00",
+  "stage": "4/5",
+  "updatedAt": "2026-12-10T23:46:30+07:00",
   "baseline": {
     "buildCommand": "npm run build",
     "outputDirectory": "frontend/dist",
@@ -65,8 +65,10 @@
       "completedAt": "2026-12-10T23:39:00+07:00"
     },
     "phase_6": {
-      "name": "Edge AI Worker & On-Device TTS",
-      "status": "pending"
+      "name": "Teacher Co-Pilot, Micro-Rubric, 3-Tier QA Funnel, Content Compiler & Asset Compressor",
+      "status": "done",
+      "commitMessage": "feat(phase-6): add teacher copilot micro-rubric qa funnel content compiler and asset compressor",
+      "completedAt": "2026-12-10T23:46:30+07:00"
     },
     "phase_7": {
       "name": "Adaptive Review, Micro-Rubric & Teacher Copilot",

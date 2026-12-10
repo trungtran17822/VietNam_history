@@ -33,3 +33,6 @@ photo-review.html
 
 # Local LAN Classroom Relay runtime snapshots
 tools/lan-relay/.data/
+
+# Asset Compressor backups (tools/content-compiler/compress-assets.mjs --apply)
+.asset-backups/

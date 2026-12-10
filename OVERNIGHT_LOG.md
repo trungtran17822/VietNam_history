@@ -130,3 +130,38 @@
   - Tạo tuyến lazy `#/review` (`frontend/src/routes/review.tsx`) gắn trực tiếp vào thanh điều hướng chính (`__root.tsx`) và `student.tsx`: làm 5 câu ưu tiên nút kiến thức sắp quên/sai, cập nhật FSRS vào `offline-store`, đẩy telemetry Zero-PII vào `deltaSyncQueue`, hiển thị độ thành thạo theo chuyên đề và nút **Deep-link chữa lỗi** ("Xem lại trên Sa bàn / Atlas") ngay khi chọn sai.
   - Tạo `frontend/src/components/TeacherWeaknessCard.tsx` gắn vào Dashboard Giáo viên (`teacher.tsx`): lấy realtime **Top 3 điểm kiến thức lớp đang hổng** từ `/api/teacher/weakness-summary` (LAN Relay) và tự fallback sang dữ liệu cục bộ khi chạy độc lập.
 - **Xác minh**: `npm run verify:all` PASS (exit 0), Vitest (170+ tests gồm `edge-ai-adaptive.test.ts`), Backend (21 tests), Atlas (30 tests) PASS 100%, initial JS gzip giữ dưới ngân sách `200 KB`.
+
+---
+
+## Phase 6 — Teacher Co-Pilot, Micro-Rubric, 3-Tier QA Funnel, Content Compiler & Asset Compressor (Chặng 4/5)
+
+- **Teacher Co-Pilot (`frontend/src/routes/copilot.tsx`, bọc `enableTeacherCopilot`, lazy chunk `6.03 KB` gzip)**:
+  - **Interactive Lesson Deck**: cho phép giáo viên chọn 2–4 mốc Sa bàn 3D / Địa danh Atlas (bao gồm Hoàng Sa & Trường Sa), sắp xếp thứ tự, lưu deck cục bộ (`localStorage`) và mở chế độ trình chiếu toàn màn hình sạch ngay trên lớp (hỗ trợ phím mũi tên & nhảy trực tiếp tới Sa bàn/Atlas).
+  - **Constraint-Based Exam Generator (5–15 phút)**: chọn chuyên đề, số câu, ma trận tỉ lệ Nhận biết / Thông hiểu / Vận dụng, sinh nhiều mã đề trộn (`Mã 101`, `102`, `103`...) từ `content/compiled/`, tự vẽ biểu đồ cột SVG từ `metricsTables` trong `atlas.json` và nút **In đề & Đáp án** chuẩn CSS `@media print`.
+- **Micro-Rubric Evaluator (`packages/rubric-evaluator/index.ts` & `frontend/src/components/MicroRubricBox.tsx`, bọc `enableMicroRubric`)**:
+  - Chấm câu trả lời tự luận ngắn off-main-thread qua `workerClient.scoreRubric`: chuẩn hóa tiếng Việt có dấu/không dấu + cụm khái niệm + `synonyms`, tính độ phủ ý từng `rubricNode`, quét `contradictionTriggers` cảnh báo nhận định sai lệch lịch sử/chủ quyền, hiển thị trực quan trong tab Câu hỏi của `LessonPage.tsx` kèm trích dẫn chuẩn.
+- **Phễu Hỏi-Đáp 3 Tầng (`packages/qa-gateway/index.ts` & `frontend/src/components/QaFunnelBox.tsx`, bọc `enableQaFunnel`)**:
+  - **Guardrail** chạy thật: từ chối lịch sự câu hỏi ngoài chương trình SGK lớp 9 hoặc xuyên tạc lịch sử/chủ quyền Hoàng Sa – Trường Sa.
+  - **Tier 2 (`SemanticCacheAdapter`, `similarityThreshold = 0.88`)**: cache kiểm chứng cho câu hỏi trọng tâm SGK + Atlas.
+  - **Tier 1 (On-Device `semanticWorker`, 0đ)**: trả lời tức thì từ `semantic-index.json` + `knowledge-graph.json` kèm trích dẫn và nút nhảy thẳng tới bài/Atlas.
+  - **Tier 3 (`StrictGroundedRagAdapter`)**: interface chuẩn sẵn sàng cắm backend RAG.
+  - Gắn trong `LessonPage.tsx` hiển thị rõ nhãn `Edge-AI Tier 1` / `Verified Cache` / `Guardrail`.
+- **Content Compiler & Asset Compressor (`tools/content-compiler/`, tách biệt 100% khỏi `frontend/src/`)**:
+  - Tạo `README.md`, `extract.template.ts`, `fact-check.mjs`, `hitl-diff.mjs`, `asset-budget.mjs`, `compress-assets.mjs` (`--dry-run` mặc định & `--apply` sao lưu vào `.asset-backups/`, đã thêm vào `.gitignore`).
+  - Xác nhận `0` import `tools/` trong `frontend/src/`, `node --check` pass 4/4 file `.mjs`, `fact-check.mjs` pass 0 cờ đỏ trên `bai-1-lien-xo.json` & `atlas.json`.
+
+### Kết quả `node tools/content-compiler/compress-assets.mjs --dry-run`
+
+- **Công cụ phát hiện trên máy**: `gltf-transform=NO`, `sharp=NO`, `ffmpeg=NO`
+- **Tổng tài nguyên đã quét**: `295` tệp · **Vượt trần ngân sách**: `6` tệp
+
+| Tệp vượt trần | Hiện tại (KB) | Mục tiêu (KB) | Lệnh PowerShell nén gợi ý |
+| --- | ---: | ---: | --- |
+| `frontend/public/assets/logo/Gemini_Generated_Image_a5qe89a5qe89a5qe.png` | 6,261.4 | 150 | `npx sharp-cli -i "frontend\public\assets\logo\Gemini_Generated_Image_a5qe89a5qe89a5qe.png" -o "frontend\public\assets\logo\Gemini_Generated_Image_a5qe89a5qe89a5qe.webp" --format webp --quality 80` |
+| `frontend/public/atlas/terrain.png` | 1,056.1 | 150 | `npx sharp-cli -i "frontend\public\atlas\terrain.png" -o "frontend\public\atlas\terrain.webp" --format webp --quality 80` |
+| `frontend/public/atlas/illustration-v2.webp` | 507.9 | 250 | `npx sharp-cli -i "frontend\public\atlas\illustration-v2.webp" -o "frontend\public\atlas\illustration-v2.webp" --format webp --quality 76 --resize 1600` |
+| `frontend/public/logo-icon.png` | 487.0 | 150 | `npx sharp-cli -i "frontend\public\logo-icon.png" -o "frontend\public\logo-icon.webp" --format webp --quality 80` |
+| `frontend/public/landing/media/hero.webp` | 264.3 | 250 | `npx sharp-cli -i "frontend\public\landing\media\hero.webp" -o "frontend\public\landing\media\hero.webp" --format webp --quality 76 --resize 1600` |
+| `frontend/public/logo-full.png` | 173.7 | 150 | `npx sharp-cli -i "frontend\public\logo-full.png" -o "frontend\public\logo-full.webp" --format webp --quality 80` |
+
+- **Xác minh**: `npm run verify:all` PASS (exit 0), Vitest (gồm `phase6-tools.test.ts`), Backend (21 tests), Atlas (30 tests) PASS 100%.

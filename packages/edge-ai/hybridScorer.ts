@@ -53,12 +53,22 @@ export interface SemanticQueryResult {
   hits: SemanticHit[];
 }
 
+export interface RubricNodeBreakdown {
+  nodeId: string;
+  concept: string;
+  weight: number;
+  covered: boolean;
+  matchedKeywords: string[];
+  triggeredContradictions: string[];
+}
+
 export interface RubricScoreResult {
   rubricId: string;
   score: number; // 0..100
   matchedConcepts: string[];
   missingConcepts: string[];
   contradictions: string[];
+  nodeResults: RubricNodeBreakdown[];
   latencyMs: number;
 }
 
@@ -235,34 +245,88 @@ export function queryHybridSemanticIndex(
   };
 }
 
+const GLOBAL_CONTRADICTION_PATTERNS: Array<{ pattern: RegExp; warning: string }> = [
+  {
+    pattern: /(hoang sa|truong sa).{0,30}(khong thuoc|khong phai cua viet nam|thuoc trung quoc)/i,
+    warning: 'Nhận định sai lệch về chủ quyền: Quần đảo Hoàng Sa (TP. Đà Nẵng) và Quần đảo Trường Sa (tỉnh Khánh Hòa) thuộc chủ quyền của Việt Nam.'
+  },
+  {
+    pattern: /(chien tranh the gioi thu hai|cttg2).{0,25}(ket thuc nam 1939|bat dau nam 1945|bat dau nam 1918)/i,
+    warning: 'Sai lệch mốc thời gian: Chiến tranh thế giới thứ hai diễn ra từ năm 1939 đến năm 1945.'
+  },
+  {
+    pattern: /(chinh sach kinh te moi|nep).{0,30}(cam buon ban|trung thu luong thuc thua|nam 1945)/i,
+    warning: 'Sai lệch nội dung lịch sử: NEP (3-1921) bãi bỏ trưng thu lương thực thừa, thay bằng thuế lương thực và cho phép tư nhân tự do buôn bán.'
+  }
+];
+
 /** Off-main-thread Micro-Rubric deterministic concept scoring (Zero-API cost). */
 export function scoreRubricAnswer(answerText: string, rubric: RubricItem): RubricScoreResult {
   const started = typeof performance !== 'undefined' ? performance.now() : Date.now();
+  const normalizedNfc = String(answerText ?? '').normalize('NFC').toLowerCase();
   const folded = foldVietnamese(answerText);
   let totalWeight = 0;
   let earnedWeight = 0;
   const matchedConcepts: string[] = [];
   const missingConcepts: string[] = [];
   const contradictions: string[] = [];
+  const nodeResults: RubricNodeBreakdown[] = [];
+
+  for (const rule of GLOBAL_CONTRADICTION_PATTERNS) {
+    if (rule.pattern.test(folded)) {
+      contradictions.push(rule.warning);
+    }
+  }
 
   for (const node of rubric.rubricNodes) {
     totalWeight += node.weight;
-    const triggers = node.contradictionTriggers.filter((tr) => folded.includes(foldVietnamese(tr)));
+    const triggers = node.contradictionTriggers.filter((tr) => {
+      const f = foldVietnamese(tr);
+      return f.length >= 2 && (folded.includes(f) || normalizedNfc.includes(tr.normalize('NFC').toLowerCase()));
+    });
     if (triggers.length > 0) {
-      contradictions.push(...triggers);
+      contradictions.push(...triggers.map((t) => `Phát hiện nhận định mâu thuẫn: "${t}"`));
     }
 
-    const candidates = [...node.requiredKeywords, ...node.synonyms].map(foldVietnamese).filter(Boolean);
-    const matched = candidates.some((kw) => kw.length >= 2 && folded.includes(kw));
-    if (matched && triggers.length === 0) {
+    const rawCandidates = [...node.requiredKeywords, ...node.synonyms];
+    const matchedKeywords: string[] = [];
+    for (const kw of rawCandidates) {
+      const kwNfc = kw.normalize('NFC').toLowerCase().trim();
+      const kwFolded = foldVietnamese(kw);
+      if (kwFolded.length < 2) continue;
+      if (normalizedNfc.includes(kwNfc) || folded.includes(kwFolded)) {
+        matchedKeywords.push(kw);
+      } else {
+        // Check phrase token coverage for longer textbook clauses (>= 3 words)
+        const kwTokens = kwFolded.split(' ').filter((t) => t.length >= 2 && !STOPWORDS.has(t));
+        if (kwTokens.length >= 3) {
+          const hitCount = kwTokens.filter((t) => folded.includes(t)).length;
+          if (hitCount / kwTokens.length >= 0.65) {
+            matchedKeywords.push(kw);
+          }
+        }
+      }
+    }
+
+    const covered = matchedKeywords.length > 0 && triggers.length === 0;
+    if (covered) {
       earnedWeight += node.weight;
       matchedConcepts.push(node.concept);
     } else {
       missingConcepts.push(node.concept);
     }
+
+    nodeResults.push({
+      nodeId: node.id,
+      concept: node.concept,
+      weight: node.weight,
+      covered,
+      matchedKeywords: [...new Set(matchedKeywords)],
+      triggeredContradictions: triggers
+    });
   }
 
-  const penalty = Math.min(0.4, contradictions.length * 0.2);
+  const penalty = Math.min(0.5, contradictions.length * 0.25);
   const ratio = totalWeight > 0 ? Math.max(0, earnedWeight / totalWeight - penalty) : 0;
   const elapsed = (typeof performance !== 'undefined' ? performance.now() : Date.now()) - started;
 
@@ -271,7 +335,8 @@ export function scoreRubricAnswer(answerText: string, rubric: RubricItem): Rubri
     score: Math.round(ratio * 100),
     matchedConcepts,
     missingConcepts,
-    contradictions,
+    contradictions: [...new Set(contradictions)],
+    nodeResults,
     latencyMs: Math.round(elapsed * 100) / 100
   };
 }
