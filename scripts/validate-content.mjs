@@ -12,6 +12,7 @@
  *   node scripts/validate-content.mjs
  *   node scripts/validate-content.mjs --post-build
  */
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
@@ -426,6 +427,31 @@ if (fs.existsSync(graphPath)) {
   const graphBytes = fs.statSync(graphPath).size;
   if (graphBytes > GRAPH_FAIL_BYTES) {
     fail(`knowledge-graph.json exceeds 500 KB limit: ${formatKB(graphBytes)}`);
+  }
+}
+
+// Verify SHA-256 manifest integrity for content/compiled/
+const checksumManifestPath = path.join(compiledDir, 'manifest-checksums.json');
+const checksumManifest = readJson(checksumManifestPath, 'manifest-checksums.json');
+if (checksumManifest) {
+  if (checksumManifest.algorithm !== 'SHA-256' || !checksumManifest.files || typeof checksumManifest.files !== 'object') {
+    fail('manifest-checksums.json: invalid structure (expected algorithm="SHA-256" and files map)');
+  } else {
+    const manifestEntries = Object.entries(checksumManifest.files);
+    if (manifestEntries.length === 0) {
+      fail('manifest-checksums.json: files map is empty');
+    }
+    for (const [rel, meta] of manifestEntries) {
+      const target = path.join(compiledDir, rel);
+      if (!fs.existsSync(target)) {
+        fail(`manifest-checksums.json: listed file missing on disk: ${rel}`);
+        continue;
+      }
+      const actualHash = crypto.createHash('sha256').update(fs.readFileSync(target)).digest('hex');
+      if (actualHash !== meta.sha256) {
+        fail(`manifest-checksums.json: SHA-256 mismatch for ${rel} (run node scripts/generate-checksums.mjs)`);
+      }
+    }
   }
 }
 

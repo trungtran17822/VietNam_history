@@ -24,9 +24,10 @@
     "atlas:harness": "vite --config scripts/atlas/harness/vite.config.mjs",
     "atlas:shoot": "node scripts/atlas/harness/shoot.mjs",
     "atlas:review": "node scripts/atlas/photo-review.mjs",
-    "verify:content": "node scripts/validate-content.mjs",
+    "verify:content": "node scripts/generate-checksums.mjs && node scripts/validate-content.mjs",
     "verify:all": "npm run verify:content && npx tsc -p frontend/tsconfig.json && npx tsc -p tsconfig.json && npm run build && npm run budget && node scripts/validate-content.mjs --post-build",
-    "bench:load": "node scripts/load-sim.mjs"
+    "bench:load": "node scripts/load-sim.mjs",
+    "relay:lan": "node tools/lan-relay/server.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.49.1",

@@ -1,10 +1,23 @@
 import { Link, Outlet, createRootRoute, useNavigate, useRouterState } from '@tanstack/react-router';
-import { useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { currentUser, logout } from '../lib/auth';
 import { isAudioOn, toggleAudio } from '../lib/audio';
 import { deviceSummary, setQuality, togglePresentation, useQuality } from '../lib/prefs';
 import { endTransition, useTransitionState } from '../lib/transition';
 import { Icon, PROTOTYPE_NOTICE } from '../components/ui';
+
+const LazyDevDebugHud = lazy(() =>
+  import('../components/DevDebugHud').then((m) => ({ default: m.DevDebugHud }))
+);
+
+function isDebugQueryActive(): boolean {
+  if (typeof window === 'undefined') return false;
+  const hasDebug = (qs: string) => new URLSearchParams(qs.startsWith('?') ? qs.slice(1) : qs).get('debug') === '1';
+  if (window.location.search && hasDebug(window.location.search)) return true;
+  const hash = window.location.hash ?? '';
+  const idx = hash.indexOf('?');
+  return idx >= 0 && hasDebug(hash.slice(idx));
+}
 
 export const Route = createRootRoute({ component: RootLayout, notFoundComponent: NotFound });
 
@@ -13,6 +26,7 @@ const LOGO = './logo-icon.png';
 function RootLayout() {
   const path = useRouterState({ select: (s) => s.location.pathname });
   const showHeader = path !== '/' && path !== '/fonttest' && Boolean(currentUser());
+  const showDebugHud = isDebugQueryActive();
   return (
     <>
       <div className="global-notice-strip" role="note">{PROTOTYPE_NOTICE}</div>
@@ -24,6 +38,11 @@ function RootLayout() {
       </footer>
       <CinematicTransition />
       <RouteProgress />
+      {showDebugHud && (
+        <Suspense fallback={null}>
+          <LazyDevDebugHud />
+        </Suspense>
+      )}
     </>
   );
 }

@@ -7,6 +7,7 @@ import { isTimelineMode, usesOpinionSummary, type Section, type Source, type Sta
 import { chapterAt, sectionProgress } from '../lib/timeline';
 import { getAllLessons, getLessonProgress, getStudentRun, getVisibleForStudent, saveLesson, saveLessonProgress, type AppLesson } from '../lib/storage';
 import { QuizQuestions } from './QuizQuestions';
+import { OfflinePackControl } from './OfflinePackControl';
 import landmarks from '../content/atlas/landmarks.json';
 import { Player, type SceneHandle } from './Player';
 import { DongSonWatermark, Icon, Modal, StatusChip } from './ui';
@@ -119,6 +120,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           )}
         </div>
         <div className="workspace-actions">
+          <OfflinePackControl lessonId={lesson.id} />
           {teacher && (
             <>
               <Link to="/lesson/$id/edit" params={{ id: lesson.id }} className="btn btn-secondary"><Icon name="edit" /> Soạn thảo</Link>

@@ -1,8 +1,8 @@
 {
   "project": "cham-su",
   "branch": "feat/scale-architecture-v1",
-  "stage": "1/5",
-  "updatedAt": "2026-12-10T23:18:30+07:00",
+  "stage": "2/5",
+  "updatedAt": "2026-12-10T23:29:30+07:00",
   "baseline": {
     "buildCommand": "npm run build",
     "outputDirectory": "frontend/dist",
@@ -53,8 +53,10 @@
       "completedAt": "2026-12-10T23:18:30+07:00"
     },
     "phase_4": {
-      "name": "Adaptive Rendering & Motion Optimization",
-      "status": "pending"
+      "name": "Adaptive Rendering, Motion Optimization, Offline PWA & Zero-PII LAN Relay",
+      "status": "done",
+      "commitMessage": "feat(phase-4): add hardware probe motion engine sha256 offline pwa and zero-pii lan relay",
+      "completedAt": "2026-12-10T23:29:30+07:00"
     },
     "phase_5": {
       "name": "Offline PWA & Edge Asset Caching",

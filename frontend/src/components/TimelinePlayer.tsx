@@ -122,13 +122,13 @@ export function TimelinePlayer({ lesson, prefix, badge, initialProgress = 0, onP
             <span className="timeline-year rounded border border-[#C59B47] bg-[#9E2A22]/95 px-3 py-1 font-display t-sm font-bold tabular-nums text-[#F7F2E7] shadow-md">
               {step.label || '—'}
             </span>
-            <span className="rounded bg-black/65 px-2.5 py-1 text-xs font-semibold tabular-nums text-[#F7F2E7] backdrop-blur-xs">
+            <span className="rounded border border-[#C59B47]/45 bg-[#0A2920]/92 px-2.5 py-1 text-xs font-semibold tabular-nums text-white">
               Cảnh {index + 1} / {count}
             </span>
           </div>
 
           {/* Cinematic Subtitle Bar */}
-          <figcaption key={`sub-${index}`} className="doc-subtitle-fade absolute inset-x-0 bottom-0 z-10 border-t border-[#C59B47]/40 bg-black/75 px-4 py-3 text-[#FAF6EE] backdrop-blur-sm">
+          <figcaption key={`sub-${index}`} className="doc-subtitle-fade absolute inset-x-0 bottom-0 z-10 border-t border-[#C59B47]/50 bg-[#0A2920]/94 px-4 py-3 text-white">
             {section && <p className="text-[11px] font-semibold uppercase tracking-wider text-[#E6C77A]">{section.title}</p>}
             <p className="timeline-event mt-0.5 font-serif text-sm leading-snug sm:text-base">{step.text}</p>
           </figcaption>

@@ -4,6 +4,8 @@
 // and a contained real-photo heritage modal.
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { Icon, Modal } from '../../components/ui';
+import { isFeatureEnabled } from '../../config/featureFlags';
+import { clusterViewportMarkers } from '@packages/motion-engine/index';
 import illustration from '../../content/atlas/illustration-v2.json';
 import { AtlasDetailModal, Attribution, KindMark, NOTICE, preloadPhotos, ProvinceList, unitTitle } from './AtlasParts';
 import { coverStyle, spotCentre, zoomTransform, type IllustrationManifest } from './illustration';
@@ -213,32 +215,50 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
 
   const toggleKind = (kind: Kind) => update({ kinds: state.kinds.includes(kind) ? state.kinds.filter((k) => k !== kind) : [...state.kinds, kind] }, true);
 
-  // CS-06C: hotspots that would overlap on screen are grouped into one marker (the smallest boxes win, as in
-  // spotAt). Measured in screen space, so the open drawer (which covers the map's left part) counts too.
+  // CS-06C + Motion Hardening: viewport culling and zoom-aware marker clustering so zoomed-out
+  // mobile/iPad viewports never pile overlapping pins or render off-screen markers.
   useEffect(() => {
     const el = stageRef.current;
     if (!el) return;
+    const motionOpt = isFeatureEnabled('enableMotionOptimization');
     const group = () => {
       const box = el.querySelector('.atlas-picture') as HTMLElement | null;
       if (!box) return;
       const stage = el.getBoundingClientRect(), picture = box.getBoundingClientRect();
       const bw = picture.width, bh = picture.height;
-      const gap = CLUSTER_GAP; // two 42 px markers closer than this read as one
-      const placed: { id: string; x: number; y: number; ids: string[] }[] = [];
-      for (const s of [...MANIFEST.spots].sort((a, b) => (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]) - (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]))) {
+      if (!(bw > 0) || !(bh > 0)) return;
+      const zoomGap = motionOpt
+        ? pan.scale < 1.25
+          ? CLUSTER_GAP + 10
+          : Math.max(20, Math.round(CLUSTER_GAP / pan.scale))
+        : CLUSTER_GAP;
+      const screenPts = MANIFEST.spots.map((s) => {
         const c = spotCentre(MANIFEST, s);
-        const x = picture.left - stage.left + (parseFloat(c.left) / 100) * bw, y = picture.top - stage.top + (parseFloat(c.top) / 100) * bh;
-        const near = placed.find((p) => Math.hypot(p.x - x, p.y - y) < gap);
-        if (near) near.ids.push(s.id);
-        else placed.push({ id: s.id, x, y, ids: [s.id] });
-      }
-      setClusters(placed.filter((p) => p.ids.length > 1).map((p) => ({ id: p.id, ids: p.ids, left: `${(p.x / bw) * 100}%`, top: `${(p.y / bh) * 100}%` })));
+        const area = (s.box[2] - s.box[0]) * (s.box[3] - s.box[1]);
+        const x = picture.left - stage.left + (parseFloat(c.left) / 100) * bw;
+        const y = picture.top - stage.top + (parseFloat(c.top) / 100) * bh;
+        // Smaller boxes win as cluster anchor (matches spotAt priority)
+        return { id: s.id, x, y, priority: 1 / Math.max(1, area) };
+      });
+      const result = clusterViewportMarkers(
+        screenPts,
+        { width: stage.width || bw, height: stage.height || bh, margin: motionOpt ? 48 : 2000 },
+        zoomGap
+      );
+      setClusters(
+        result.clusters.map((c) => ({
+          id: c.id,
+          ids: c.ids,
+          left: `${((c.x - (picture.left - stage.left)) / bw) * 100}%`,
+          top: `${((c.y - (picture.top - stage.top)) / bh) * 100}%`
+        }))
+      );
     };
     group();
     const observer = new ResizeObserver(group);
     observer.observe(el);
     return () => observer.disconnect();
-  }, [drawerOpen]);
+  }, [drawerOpen, pan.scale, pan.x, pan.y]);
   const mapZoom = place ? zoomTransform(MANIFEST, place, 2.8) : null;
   const tiltDeg = place || pan.scale > 1.25 ? 0 : 18;
   const discTransform = `perspective(1450px) rotateX(${tiltDeg}deg) translate(${pan.x}px, ${pan.y}px) scale(${pan.scale})`;
@@ -399,7 +419,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
       {!drawerOpen ? (
         <button
           type="button"
-          className="absolute left-4 top-4 z-20 inline-flex items-center gap-2 rounded-full border-2 border-[#C59B47] bg-[#F7F2E7]/95 px-4 py-2.5 text-sm font-bold text-ink shadow-xl ring-1 ring-[#C59B47]/40 backdrop-blur-md transition-transform hover:scale-[1.02]"
+          className="absolute left-4 top-4 z-20 inline-flex items-center gap-2 rounded-full border-2 border-[#C59B47] bg-[#F7F2E7] px-4 py-2.5 text-sm font-bold text-ink shadow-xl ring-1 ring-[#C59B47]/40 transition-transform hover:scale-[1.02]"
           aria-expanded={false}
           aria-label="Mở rộng bảng tra cứu địa danh"
           onClick={() => setDrawerOpen(true)}
@@ -410,7 +430,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
       ) : (
         <aside
           aria-label="Tra cứu và lọc địa danh"
-          className="absolute left-4 top-4 z-30 flex max-h-[calc(100vh-110px)] w-80 max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-xl border-2 border-[#C59B47] bg-[#F7F2E7]/95 shadow-2xl ring-1 ring-[#C59B47]/40 backdrop-blur-md sm:w-96"
+          className="absolute left-4 top-4 z-30 flex max-h-[calc(100vh-110px)] w-80 max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-xl border-2 border-[#C59B47] bg-[#F7F2E7]/98 shadow-2xl ring-1 ring-[#C59B47]/40 sm:w-96"
         >
           <div className="flex-none px-3.5 pb-3 pt-3">
             <div className="flex items-center justify-between gap-2">
@@ -500,11 +520,11 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
       {/* Bottom-Right Compact (i) Attribution & Disclaimer Button. The OSM credit (ODbL) is shown permanently
           beside it, not only inside the popover: the borders and islands are an OpenStreetMap derivative. */}
       <div className="absolute bottom-4 right-4 z-30 flex flex-col items-end gap-1.5">
-        <Attribution className="rounded-full border border-[#C59B47]/50 bg-[#F7F2E7]/92 px-2.5 py-1 shadow-md backdrop-blur-sm" />
+        <Attribution className="rounded-full border border-[#C59B47]/60 bg-[#F7F2E7]/96 px-2.5 py-1 shadow-md" />
         <div className="relative">
           <button
             type="button"
-            className="grid h-9 w-9 place-items-center rounded-full border border-[#C59B47] bg-[#F7F2E7]/92 text-ink shadow-lg backdrop-blur-sm hover:bg-[#F7F2E7]"
+            className="grid h-9 w-9 place-items-center rounded-full border border-[#C59B47] bg-[#F7F2E7]/96 text-ink shadow-lg hover:bg-[#F7F2E7]"
             aria-label="Thông tin bản đồ và bản quyền"
             aria-expanded={infoOpen}
             onClick={() => setInfoOpen((v) => !v)}

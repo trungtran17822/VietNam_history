@@ -259,7 +259,7 @@ export function AtlasDetailModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#140d08]/75 p-3 backdrop-blur-[3px]"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#0A2920]/85 p-3"
       role="dialog"
       aria-modal="true"
       aria-labelledby="atlas-modal-title"

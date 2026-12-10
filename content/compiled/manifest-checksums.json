@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "algorithm": "SHA-256",
+  "fileCount": 12,
+  "totalBytes": 732771,
+  "files": {
+    "atlas.json": {
+      "sha256": "d9f4ee3130a2b8ddfd378077bfec88af35a154ccf341bcbb3b256241f22f851d",
+      "bytes": 187970
+    },
+    "lessons/bai-1-lien-xo.json": {
+      "sha256": "325886573839886002ce6d10930a664ee860987044f62fa74ff6c5bc03e077c3",
+      "bytes": 45606
+    },
+    "lessons/bai-2-chau-au-my.json": {
+      "sha256": "8d98989d6a8d271a7a35d7b5e5a5613353f69764ae830af093f8183eac4f61ca",
+      "bytes": 55289
+    },
+    "lessons/bai-3-chau-a.json": {
+      "sha256": "5462aa75b56e8ebfeedc3d76b8a459a48173a8358ff526f23751438f6ccbd2f7",
+      "bytes": 60231
+    },
+    "lessons/bai-4-chien-tranh-the-gioi-2.json": {
+      "sha256": "4da2c8f327968dc8a5db49d1f7037227a91036b05d7939933e430fc93008bb2a",
+      "bytes": 74576
+    },
+    "lessons/chi-lang-xuong-giang-1427.json": {
+      "sha256": "155ec91cf4e5218bd0051e0d68822cd73f6cc3002eb60d113c19d50ebe2baa83",
+      "bytes": 48945
+    },
+    "lessons/chien-dich-ho-chi-minh-1975.json": {
+      "sha256": "0df04840a187c384d843012ba83e8cd7cfb728824e5b0e4db46923e0b3bea577",
+      "bytes": 46157
+    },
+    "lessons/dien-bien-phu-1954.json": {
+      "sha256": "0b0743032728677f1a18c20666ec6ff6f1de71b971856e6776259615ad47d64c",
+      "bytes": 50384
+    },
+    "lessons/khang-chien-mong-nguyen-vuon-khong.json": {
+      "sha256": "6110e0584f0391f31892a81c77a9fecf6be6e902c503bdc74c6d2b76350f3be6",
+      "bytes": 44189
+    },
+    "lessons/ngoc-hoi-ha-hoi-1789.json": {
+      "sha256": "335134576af8a3984ac6ab41409d40ebc78531244aea7076d15d92e612f66d29",
+      "bytes": 50701
+    },
+    "lessons/rach-gam-xoai-mut-1785.json": {
+      "sha256": "3b0942f8fd44524dcc6dfa42f456a4b626993cd3e5e2ee97662b873e42820b03",
+      "bytes": 39075
+    },
+    "rubrics.json": {
+      "sha256": "763114d3de087b1c668069ea2c2fb6a4ff7941e4dc9d08b7ff0910763827d1ab",
+      "bytes": 29648
+    }
+  }
+}

@@ -1,0 +1,150 @@
+/**
+ * Procedural Storytime POV Player (JSON-to-Media).
+ * Reads `proceduralPov` directly from `content/compiled/lessons/<id>.json`.
+ * Uses ONLY GPU-composited CSS (`transform: translate3d/scale`, `opacity`) — zero layout
+ * thrashing, zero heavy MP4 downloads, and full respect for `prefers-reduced-motion`.
+ */
+import { useEffect, useMemo, useState } from 'react';
+import type { ProceduralPov } from '@schemas/index';
+import { loadCompiledLesson } from '../data/contentLoader';
+import { Icon } from './ui';
+
+export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; title: string }) {
+  const [pov, setPov] = useState<ProceduralPov | null>(null);
+  const [sceneIdx, setSceneIdx] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  const [imgFallback, setImgFallback] = useState(false);
+
+  const reducedMotion =
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  useEffect(() => {
+    let cancelled = false;
+    setSceneIdx(0);
+    setPlaying(false);
+    loadCompiledLesson(lessonId)
+      .then((compiled) => {
+        if (!cancelled) setPov(compiled.proceduralPov);
+      })
+      .catch(() => {
+        if (!cancelled) setPov(null);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [lessonId]);
+
+  const scenes = pov?.scenes ?? [];
+  const activeScene = scenes[sceneIdx] ?? null;
+
+  const activeKeyframe = useMemo(() => {
+    if (!pov || !activeScene) return null;
+    return pov.cameraKeyframes.find((k) => k.sceneId === activeScene.id) ?? pov.cameraKeyframes[sceneIdx] ?? null;
+  }, [pov, activeScene, sceneIdx]);
+
+  const activeSubtitle = useMemo(() => {
+    if (!pov || !activeScene) return null;
+    return pov.subtitles.find((s) => s.sceneId === activeScene.id) ?? pov.subtitles[sceneIdx] ?? null;
+  }, [pov, activeScene, sceneIdx]);
+
+  useEffect(() => {
+    setImgFallback(false);
+  }, [lessonId, sceneIdx]);
+
+  useEffect(() => {
+    if (!playing || !activeScene || scenes.length <= 1) return;
+    const ms = Math.max(4000, activeScene.durationSec * 1000);
+    const timer = window.setTimeout(() => {
+      if (document.hidden) return;
+      if (sceneIdx >= scenes.length - 1) setPlaying(false);
+      else setSceneIdx((i) => i + 1);
+    }, ms);
+    return () => window.clearTimeout(timer);
+  }, [playing, activeScene, sceneIdx, scenes.length]);
+
+  if (!pov || !activeScene) return null;
+
+  const base = import.meta.env.BASE_URL;
+  const imgSrc = imgFallback ? `${base}lessons/default-heritage.webp` : `${base}${activeScene.visualCue}`;
+  const zoom = reducedMotion ? 1 : playing ? Math.min(1.14, (activeKeyframe?.zoom ?? 1.04) + 0.06) : activeKeyframe?.zoom ?? 1.02;
+  const panX = reducedMotion ? 0 : (activeKeyframe?.panX ?? 0) * 24;
+  const panY = reducedMotion ? 0 : (activeKeyframe?.panY ?? 0) * 16;
+
+  return (
+    <section
+      aria-label={`Trình phát Procedural POV: ${title}`}
+      className="mb-4 overflow-hidden rounded-xl border border-[#C59B47]/60 bg-[#0A2920] text-white shadow-md"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/15 px-4 py-2 text-xs">
+        <div className="flex items-center gap-2 font-semibold">
+          <span className="inline-block h-2 w-2 rounded-full bg-[#E6C77A]" aria-hidden="true" />
+          <span>Procedural POV (JSON-to-Media · 0 MP4)</span>
+        </div>
+        <span className="tabular-nums text-white/80">
+          Cảnh {sceneIdx + 1} / {scenes.length} · {activeScene.timeLabel}
+        </span>
+      </div>
+
+      <figure className="relative aspect-video w-full overflow-hidden bg-[#071D17]">
+        <img
+          key={`${lessonId}-${activeScene.id}`}
+          src={imgSrc}
+          alt={activeScene.title}
+          className="h-full w-full object-cover will-change-transform"
+          style={{
+            transform: `translate3d(${panX}px, ${panY}px, 0) scale(${zoom})`,
+            opacity: 1,
+            transition: reducedMotion
+              ? 'none'
+              : `transform ${Math.max(2, activeScene.durationSec)}s cubic-bezier(0.22, 1, 0.36, 1), opacity 320ms ease`
+          }}
+          onError={() => setImgFallback(true)}
+        />
+        <figcaption className="absolute inset-x-0 bottom-0 border-t border-[#C59B47]/45 bg-[#0A2920]/94 px-4 py-3 text-white">
+          <p className="text-[11px] font-semibold uppercase tracking-wider text-[#E6C77A]">
+            {activeScene.timeLabel} · {activeScene.title}
+          </p>
+          <p className="mt-1 font-serif text-sm leading-relaxed text-white/95">
+            {activeSubtitle?.text ?? activeScene.title}
+          </p>
+        </figcaption>
+      </figure>
+
+      <div className="flex flex-wrap items-center justify-between gap-2 bg-[#0A2920] px-4 py-2.5 text-xs">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            className="rounded-lg border border-white/25 bg-white/10 px-2.5 py-1.5 font-semibold text-white hover:bg-white/20 disabled:opacity-40"
+            disabled={sceneIdx <= 0}
+            onClick={() => setSceneIdx((i) => Math.max(0, i - 1))}
+          >
+            <Icon name="back" /> Trước
+          </button>
+          <button
+            type="button"
+            className="rounded-lg bg-[#C59B47] px-3 py-1.5 font-semibold text-[#0A2920] hover:bg-[#d8b162]"
+            onClick={() => {
+              if (!playing && sceneIdx >= scenes.length - 1) setSceneIdx(0);
+              setPlaying((p) => !p);
+            }}
+          >
+            <Icon name={playing ? 'pause' : 'play'} /> {playing ? 'Tạm dừng' : 'Phát POV'}
+          </button>
+          <button
+            type="button"
+            className="rounded-lg border border-white/25 bg-white/10 px-2.5 py-1.5 font-semibold text-white hover:bg-white/20 disabled:opacity-40"
+            disabled={sceneIdx >= scenes.length - 1}
+            onClick={() => setSceneIdx((i) => Math.min(scenes.length - 1, i + 1))}
+          >
+            Sau <Icon name="next" />
+          </button>
+        </div>
+        <span className="text-white/75">
+          {reducedMotion ? 'Đã bật giảm chuyển động (Reduced Motion)' : 'GPU Composited (transform + opacity)'}
+        </span>
+      </div>
+    </section>
+  );
+}

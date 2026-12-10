@@ -89,3 +89,26 @@
 - Đã thêm các scripts vào `package.json`: `verify:content`, `verify:all`, `bench:load`.
 - Đã tạo `.github/workflows/ci-guardrails.yml` chạy `npm run verify:all` (+ unit & atlas tests) cho PR vào `develop`, `Process`, `main`.
 - Xác minh: `npm run verify:all` PASS 100% (exit code `0`), `frontend/dist/` `27,284.58 KB` (`364` files), initial JS gzip `121.1 KB` (`index.html`) / `111.1 KB` (`classroom.html`) <= `200 KB`.
+
+---
+
+## Phase 4 — Hardware Probe, Motion Engine, SHA-256 Offline PWA & Zero-PII LAN Relay (Chặng 2/5)
+
+- **Hardware Probe (`packages/hardware-probe/index.ts`)**:
+  - Triển khai `probeHardware()` (< 300ms): đo WebGL2, `MAX_TEXTURE_SIZE`, WebGPU (`navigator.gpu`), `deviceMemory`, `hardwareConcurrency`, `connection.effectiveType`, `prefers-reduced-motion`, và mẫu FPS khởi tạo.
+  - Phân hạng tự động `tier: 1 | 2 | 3` kèm `reasons[]`; hỗ trợ `getTierOverride()` / `setTierOverride(tier | null)` lưu `localStorage` và phát sự kiện chuyển tier tức thì.
+- **Motion Engine & 3-Tier Adaptive Rendering (`packages/motion-engine/index.ts` & `frontend/`)**:
+  - `DemandRenderController`: chỉ chạy `requestAnimationFrame` khi có tương tác/hoạt cảnh, tự ngắt rAF về trạng thái `IDLE 0% GPU` khi tĩnh; khóa `dt <= 0.05s`, trần đều 30 FPS ở Tier 2, tự tạm dừng khi `document.hidden` hoặc ra khỏi viewport (`IntersectionObserver`).
+  - `frontend/src/scene/silk-map.ts`: tích hợp Demand Rendering, khóa Tier 2 (`pixelRatio <= 1.0`, tắt antialias/shadow, 30 FPS cap) và dọn dẹp triệt để VRAM (InstancedMesh, Geometry, Material, Texture, Environment, `renderLists` & `WEBGL_lose_context`) trong `destroy()`.
+  - `frontend/src/components/Fallback2DScene.tsx` (Tier 3): lược đồ 2D Vector tương tác (SVG) không dùng WebGL/Three.js, giữ đầy đủ diễn biến, mốc nhãn tương tác và thanh điều khiển.
+  - `frontend/src/components/ProceduralPovPlayer.tsx`: trình phát Procedural POV (JSON-to-Media) đọc `proceduralPov` từ `content/compiled/lessons/*.json`, chỉ dùng CSS GPU-composited (`transform`, `opacity`), tôn trọng `prefers-reduced-motion`.
+  - `frontend/src/features/atlas/IllustrationAtlas.tsx`: tích hợp `clusterViewportMarkers` (viewport culling + gom cụm điểm mốc theo mức zoom cho Mobile/iPad).
+  - **CSS Audit**: loại bỏ 100% (8/8 vị trí) `backdrop-blur*` / `backdrop-filter: blur` trên panel/modal phủ lên canvas 3D/Atlas/Timeline, thay bằng nền sạch tông `#0A2920` & trắng/giấy lụa.
+  - `frontend/src/components/DevDebugHud.tsx` (lazy-load, chỉ kích hoạt khi có `?debug=1`): chuyển nhanh Tier 1/2/3/Auto, hiển thị FPS thực, trạng thái `ACTIVE` / `IDLE 0% GPU`, JS Heap, trạng thái Offline Cache và slot Edge-AI Worker.
+- **Offline-First PWA & SHA-256 Integrity**:
+  - Tạo `scripts/generate-checksums.mjs` sinh `content/compiled/manifest-checksums.json` (12 tệp, 715.60 KB) và gắn kiểm định SHA-256 tự động vào `verify:content` / `verify:all`; cấu hình Vite copy `content/compiled/` vào `frontend/dist/compiled/`.
+  - Tạo `packages/offline-store/index.ts`: IndexedDB (fallback `localStorage`) lưu tiến độ, trạng thái FSRS, hàng đợi `deltaSyncQueue` chuẩn `ClassAttemptTelemetrySchema` Zero-PII tự flush khi `online`, và xác thực `crypto.subtle.digest('SHA-256', ...)` kèm tự dọn cache lỗi + báo `corrupted_retry_required`.
+  - Thêm `frontend/public/manifest.webmanifest`, nâng cấp `frontend/public/sw.js` (`v3`), gắn `OfflinePackControl.tsx` ("Tải học ngoại tuyến" / "Sẵn sàng offline") vào `LessonPage.tsx`.
+- **Local Classroom Relay Zero-PII (`tools/lan-relay/`)**:
+  - Tạo `tools/lan-relay/server.mjs` (Node thuần, 0 dependency) & `tools/lan-relay/README.md`: phục vụ `frontend/dist/` & `content/compiled/` với `Cache-Control`, `GET /relay-status`, `POST /api/telemetry/batch` (kiểm Zero-PII nghiêm ngặt + snapshot JSON atomic) và `GET /api/teacher/weakness-summary?classCode=...` (Top 3 nút kiến thức hổng nhiều nhất realtime).
+- **Xác minh**: `npm run verify:all` PASS (exit 0), `node --check tools/lan-relay/server.mjs` PASS, Vitest (166 tests) + Backend (21 tests) + Atlas (30 tests) + LAN Relay Zero-PII/Top-3 Weakness PASS, 0 `backdrop-blur` còn lại.
