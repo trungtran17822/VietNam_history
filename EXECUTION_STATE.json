@@ -1,0 +1,70 @@
+{
+  "project": "cham-su",
+  "branch": "feat/scale-architecture-v1",
+  "stage": "1/5",
+  "updatedAt": "2026-12-10T23:09:00+07:00",
+  "baseline": {
+    "buildCommand": "npm run build",
+    "outputDirectory": "frontend/dist",
+    "totalDistKB": 27160.79,
+    "assetsDirKB": 9049.37,
+    "distFileCount": 365,
+    "initialJsGzipKB": {
+      "indexHtml": 121.1,
+      "classroomHtml": 111.0,
+      "budgetKB": 200
+    },
+    "largestLazyChunksKB": {
+      "silkMapThreeJs": 634.16,
+      "atlas": 234.35,
+      "landmarks": 125.9
+    },
+    "testsAtBaseline": {
+      "tsc": "pass",
+      "vitestUnit": "153/153 pass",
+      "backendUnit": "21/21 pass",
+      "atlasTests": "30/30 pass",
+      "bundleBudget": "pass"
+    }
+  },
+  "phases": {
+    "phase_0": {
+      "name": "Audit & Baseline",
+      "status": "completed",
+      "commitMessage": "chore(phase-0): audit repo baseline and init state tracker",
+      "completedAt": "2026-12-10T23:09:00+07:00"
+    },
+    "phase_1": {
+      "name": "Multi-Agent Specs & Feature Flags",
+      "status": "pending"
+    },
+    "phase_2": {
+      "name": "Contract-First Zod Schemas & Decouple PoC Content",
+      "status": "pending"
+    },
+    "phase_3": {
+      "name": "CI/CD Guardrails & Load Simulation (350-500 CCU)",
+      "status": "pending"
+    },
+    "phase_4": {
+      "name": "Adaptive Rendering & Motion Optimization",
+      "status": "pending"
+    },
+    "phase_5": {
+      "name": "Offline PWA & Edge Asset Caching",
+      "status": "pending"
+    },
+    "phase_6": {
+      "name": "Edge AI Worker & On-Device TTS",
+      "status": "pending"
+    },
+    "phase_7": {
+      "name": "Adaptive Review, Micro-Rubric & Teacher Copilot",
+      "status": "pending"
+    },
+    "phase_8": {
+      "name": "QA Funnel, Telemetry & Production Readiness",
+      "status": "pending"
+    }
+  }
+}
