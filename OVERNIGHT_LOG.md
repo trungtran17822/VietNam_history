@@ -47,3 +47,12 @@
   - `atlas-*.js`: `234.35 KB` (`60.95 KB` gzip)
   - `landmarks-*.js`: `125.90 KB` (`24.76 KB` gzip)
 - **Kiểm thử baseline**: `tsc` PASS, Vitest `153/153` PASS, Backend `21/21` PASS, Atlas `30/30` PASS, Bundle Budget PASS.
+
+---
+
+## Phase 1 — Multi-Agent Specs & Feature Flags
+
+- Đã khởi tạo `docs/SPEC_CORE.md` xác lập 4 ranh giới bất biến (0% sai lệch tri thức + khóa chủ quyền Hoàng Sa/Trường Sa; gói bài học <= 5MB & Knowledge Graph <= 500KB; mượt >= 30 FPS / 2D Fallback với Demand Rendering & Web Worker offloading; chi phí biên AI/TTS gần bằng 0 & Zero-PII), quy ước Contract-First (`schemas/`) và phân vùng sở hữu giữa Product/Antigravity và Dev/Claude & Codex.
+- Đã cập nhật `CLAUDE.md` và tạo mới `AGENTS.md`, `.antigravity/rules.md` cùng trỏ về `docs/SPEC_CORE.md` với thống nhất quy tắc: cấm hardcode tri thức, cấm push `main`/`Process`, giữ nguyên `item_datas/`, chạy `verify:all` trước khi commit, cấm tác vụ AI nặng trên Main Thread.
+- Đã tạo `frontend/src/config/featureFlags.ts` (kèm unit test `frontend/src/config/featureFlags.test.ts` 3/3 pass) hỗ trợ độ ưu tiên `default -> localStorage -> URL query ?ff_<key>=1|0` cho đúng 9 cờ (mặc định `true`).
+- Xác minh: `tsc` PASS, `vitest` PASS, `npm run build` PASS.
