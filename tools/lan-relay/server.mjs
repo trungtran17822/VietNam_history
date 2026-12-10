@@ -18,6 +18,7 @@ import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { handleQaRagRequest } from '../../api/qa-rag.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..', '..');
@@ -353,6 +354,29 @@ export function createRelayServer(options = {}) {
         return;
       }
       sendJson(res, 200, store.getWeaknessSummary(classCode));
+      return;
+    }
+
+    // 3B. POST /api/qa-rag (Tier 2 Semantic Cache + Tier 3 Strict Grounded RAG over local LAN)
+    if (method === 'POST' && pathname === '/api/qa-rag') {
+      try {
+        const raw = await readBody(req);
+        const webReq = new Request(`http://localhost${pathname}`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: raw
+        });
+        const webRes = await handleQaRagRequest(webReq);
+        const text = await webRes.text();
+        res.writeHead(webRes.status, {
+          'content-type': 'application/json; charset=utf-8',
+          'cache-control': 'no-store',
+          'access-control-allow-origin': '*'
+        });
+        res.end(text);
+      } catch (err) {
+        sendJson(res, err?.statusCode === 413 ? 413 : 400, { error: err?.message || 'QA RAG error' });
+      }
       return;
     }
 

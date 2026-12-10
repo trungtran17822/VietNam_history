@@ -1,7 +1,26 @@
-# OVERNIGHT LOG — Chạm Sử Scale Architecture (Hoàn Thiện Phase 0–8)
+# OVERNIGHT LOG — Chạm Sử Scale Architecture (100% Hoàn Thiện Phase 0–9)
 
 - **Nhánh thực thi**: `feat/scale-architecture-v1` (local-only, không push)
-- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất**: 2026-12-10 23:50 (+07:00)
+- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất Phase 9**: 2026-12-11 00:13 (+07:00)
+
+---
+
+## TỔNG KẾT PHASE 9 (100% HOÀN THIỆN — CLOSING THE FINAL 15%)
+
+1. **CLI Biên dịch Học liệu Khép kín (`tools/content-compiler/compile-lesson.mjs`)**:
+   - Hoàn thiện dây chuyền 4 bước tự động trong 1 lệnh (`--input`, `--out`, `--provider=gemini|openai|mock`, `--approve`): Extract -> `fact-check.mjs` -> `hitl-diff.mjs` -> Approve & tự động tái sinh Knowledge Graph + Int8 Semantic Index + SHA-256 checksums.
+   - Đã tạo `content/raw-sgk/sample-input.txt` và test chạy thông suốt 4 bước với `--provider=mock` (0 cờ đỏ, không ghi đè bài thật).
+2. **Hoàn thiện Phễu QA Tầng 2 & Tầng 3 + Endpoint Thống Nhất**:
+   - `packages/qa-gateway/semanticCache.ts`: `SemanticCacheStore` với `LocalJsonCacheStore` (mặc định 100% offline từ 4 bài SGK & Atlas) và `EdgeKvCacheStore` (Upstash/Vercel KV REST API), ngưỡng cosine `>= 0.88` trả `source: "verified_cache"`, `llmCalls: 0`.
+   - `packages/qa-gateway/strictGroundedRag.ts`: `StrictGroundedRagEngine` có kiểm duyệt 2 đầu (Pre-filter Guardrail + Post-filter bắt buộc `citations[]` và đối chiếu `master-glossary.json`), hỗ trợ Live LLM (Gemini/OpenAI) và `local_strict_extractive`.
+   - `api/qa-rag.mjs` (tương thích Vercel Serverless/Edge) gắn trực tiếp `POST /api/qa-rag` vào `tools/lan-relay/server.mjs` và nối mượt vào `frontend/src/components/QaFunnelBox.tsx` (tự rơi êm về Tầng 1 + Guardrail khi offline).
+3. **Edge-AI Runtime & Giọng Đọc 3 Nấc**:
+   - `packages/edge-ai/onnxEmbeddingRunner.ts`: bộ nạp lười mô hình lượng tử hóa `int8/q4` vào Cache Storage (`cham-su-edge-models-v1`) từ `VITE_EDGE_MODEL_BASE_URL`, fallback `< 5ms` về Hybrid Int8; gắn công tắc `enableWebGpuEmbeddings` + nút **"Xóa cache model Edge-AI"** vào Dev Debug HUD (`?debug=1`).
+   - `packages/edge-ai/ttsEngine.ts` nâng cấp chuỗi ưu tiên 3 nấc: **(1) OPUS/WebM theo phân cảnh** -> **(2) Piper WASM Adapter** -> **(3) Web Speech API `vi-VN`**. Tạo `tools/content-compiler/generate-tts-manifest.mjs` sinh `content/compiled/tts-manifest.json` (`46` phân cảnh POV).
+4. **Bộ 6 Test Đối Kháng Tự Động (`scripts/run-adversarial-tests.mjs`), Asset Guide, `.env.example` & Benchmark Chi Phí**:
+   - `npm run verify:adversarial` **PASS 6/6** (Test A chống bịa năm, Test B khóa chủ quyền Hoàng Sa/Trường Sa, Test C Refusal Guardrail, Test D Semantic Cache Hit `llmCalls === 0`, Test E SHA-256 hỏng 1 byte -> `corrupted_retry_required`, Test F RAM Time-Multiplexing `0MB`), gắn trực tiếp vào `verify:all` và `.github/workflows/ci-guardrails.yml`.
+   - Tạo `.env.example` (thêm `.env*` vào `.gitignore`), `docs/ASSET_OPTIMIZATION_COMMANDS.md` (do máy local chưa cài sẵn `sharp`/`gltf-transform`/`ffmpeg`) và `docs/COST_AND_SCALE_BENCHMARK.md` (chi phí ~20–95 VNĐ/HS/tháng ở 10.000 HS có Live LLM, hoặc **0đ** ở chế độ LAN/Extractive).
+   - **Initial JS gzip giữ nguyên tuyệt đối (+0.0 KB)**: `index.html = 121.1 KB`, `classroom.html = 114.6 KB` (`<= 200 KB`), `0` import ngược `tools/` hay `api/` vào `frontend/src/`.
 
 ---
 

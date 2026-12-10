@@ -17,6 +17,12 @@ import {
   subscribeMotionTelemetry,
   type MotionTelemetrySnapshot
 } from '@packages/motion-engine/index';
+import {
+  clearEdgeAiModelCache,
+  getEdgeAiModelCacheStatus,
+  isWebGpuEmbeddingsEnabled,
+  setWebGpuEmbeddingsEnabled
+} from '@packages/edge-ai/onnxEmbeddingRunner';
 
 type PerformanceWithMemory = Performance & {
   memory?: { usedJSHeapSize: number; jsHeapSizeLimit: number };
@@ -37,6 +43,18 @@ export function DevDebugHud() {
   const [telemetry, setTelemetry] = useState<MotionTelemetrySnapshot>(() => getMotionTelemetry());
   const [heapText, setHeapText] = useState<string>('N/A');
   const [minimized, setMinimized] = useState(false);
+  const [webgpuOptIn, setWebgpuOptIn] = useState<boolean>(() => isWebGpuEmbeddingsEnabled());
+  const [modelCacheLabel, setModelCacheLabel] = useState<string>('0 file');
+
+  const refreshModelCache = () => {
+    void getEdgeAiModelCacheStatus().then((st) => {
+      setModelCacheLabel(`${st.cachedFiles} file (${st.approxMB} MB)`);
+    });
+  };
+
+  useEffect(() => {
+    refreshModelCache();
+  }, []);
 
   useEffect(() => {
     let mounted = true;
@@ -162,6 +180,38 @@ export function DevDebugHud() {
             }`}
           >
             Auto
+          </button>
+        </div>
+      </div>
+
+      <div className="mt-2.5 border-t border-white/15 pt-2">
+        <div className="flex items-center justify-between gap-2">
+          <span className="text-[10px] uppercase tracking-wider text-white/70">WebGPU ONNX Embed</span>
+          <button
+            type="button"
+            onClick={() => {
+              const next = setWebGpuEmbeddingsEnabled(!webgpuOptIn);
+              setWebgpuOptIn(next);
+            }}
+            className={`rounded border px-2 py-0.5 text-[10px] font-bold ${
+              webgpuOptIn
+                ? 'border-emerald-300 bg-emerald-800 text-white'
+                : 'border-white/25 bg-white/10 text-white/80'
+            }`}
+          >
+            {webgpuOptIn ? 'ON (Tier 1)' : 'OFF (Hybrid Int8)'}
+          </button>
+        </div>
+        <div className="mt-1.5 flex items-center justify-between gap-2">
+          <span className="text-[10px] text-white/70">Model Cache: {modelCacheLabel}</span>
+          <button
+            type="button"
+            onClick={() => {
+              void clearEdgeAiModelCache().then(() => refreshModelCache());
+            }}
+            className="rounded border border-amber-300/50 bg-white/10 px-2 py-0.5 text-[10px] font-semibold text-amber-200 hover:bg-white/20"
+          >
+            Xóa cache model Edge-AI
           </button>
         </div>
       </div>

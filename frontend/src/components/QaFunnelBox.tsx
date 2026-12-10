@@ -24,7 +24,7 @@ export function QaFunnelBox({ lessonId }: { lessonId: string }) {
     setBusy(true);
     try {
       workerClient.configure({ indexUrl: `${import.meta.env.BASE_URL}compiled/semantic-index.json` });
-      const res = await askQaFunnel(question.trim(), { lessonId });
+      const res = await askQaFunnel(question.trim(), { lessonId, remoteEndpoint: '/api/qa-rag' });
       setResponse(res);
     } finally {
       setBusy(false);

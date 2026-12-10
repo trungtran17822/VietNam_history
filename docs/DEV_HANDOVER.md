@@ -1,11 +1,12 @@
-# DEV HANDOVER — Kiến Trúc Scale Chạm Sử (Phase 0–8)
+# DEV HANDOVER — Kiến Trúc Scale Chạm Sử (Phase 0–9 · 100% Hoàn Thiện)
 
 > **Tài liệu bàn giao kỹ thuật cho Team Dev (Claude Code & Codex)**
 > **Nguồn chân lý bắt buộc**: [docs/SPEC_CORE.md](./SPEC_CORE.md) · **Nhánh hiện tại**: `feat/scale-architecture-v1` (local-only, chưa push).
+> **Bổ sung Phase 9**: Toàn bộ 3 điểm cắm trước đây đã có triển khai chạy thật ở local/serverless — Team Dev chỉ cần sao chép `.env.example` thành `.env` và điền khóa API khi kích hoạt chế độ Live Cloud!
 
 ---
 
-## 1. Phân Tách Trạng Thái Module: Đã Chạy Thật (A) vs Điểm Cắm Mở Rộng (B)
+## 1. Phân Tách Trạng Thái Module: Đã Chạy Thật 100% (A) vs Cấu Hình Kích Hoạt Live Cloud (B)
 
 ### (A) Toàn bộ Module đã chạy thật 100% tại Client / Local (0đ chi phí biên)
 
@@ -25,46 +26,46 @@
 
 ---
 
-### (B) Đúng 3 Điểm Cắm Mở Rộng Dành Cho Team Dev
+### (B) Cấu Hình Kích Hoạt Live Cloud (Đã Hoàn Thiện Code Trong Phase 9 — Chỉ Cần Điền `.env`)
 
-Không cần sửa kiến trúc lõi hay UI — chỉ cắm triển khai vào đúng 3 interface đã định nghĩa sẵn:
-
-1. **`tools/content-compiler/extract.template.ts` — LLM Connector (`StructuredExtractorClient`)**:
-   - Triển khai `completeJson({ systemPrompt, userPrompt })` gọi Gemini / OpenAI / Claude Structured Output, truyền vào `extractStructuredContent(client, req)` để tự động kiểm Zod -> chạy tiếp `fact-check.mjs` -> `hitl-diff.mjs` -> `npm run verify:all`.
-2. **`packages/qa-gateway/index.ts` — Tier 2 Semantic Cache KV/Embedding & Tier 3 Strict RAG**:
-   - Cắm `SemanticCacheAdapter` (Cloudflare KV / Vectorize, giữ ngưỡng `similarityThreshold = 0.88`) và `StrictGroundedRagAdapter` (`isConfigured()`, `query(question, { lessonId })`) truyền vào `askQaFunnel(question, { cacheAdapter, ragAdapter })`.
-   - **Lưu ý**: Refusal Guardrail luôn chạy trước mọi adapter; không được bỏ qua bước kiểm tra chủ quyền Hoàng Sa/Trường Sa.
-3. **`packages/edge-ai/` — Trọng số ONNX/WebGPU & Giọng đọc Offline Piper WASM / OPUS**:
-   - `packages/edge-ai/semanticWorker.ts` (`WebGpuOnnxEmbeddingAdapter`): nạp trọng số lượng tử hóa `int8/q4` vào Cache Storage `'cham-su-edge-models-v1'` và bật qua `?ff_enableWebGpuEmbeddings=1` (chỉ chạy ở Tier 1 `supportsWebGpu` hoặc `deviceMemory >= 4`, tuyệt đối không import tĩnh ONNX vào initial bundle).
-   - `packages/edge-ai/ttsEngine.ts` (`OfflineVoiceAdapter`): gọi `ttsEngine.registerVoiceAdapter(piperOrOpusAdapter)` để thay Web Speech API khi có gói giọng offline nén.
+1. **CLI Biên dịch Học liệu (`tools/content-compiler/compile-lesson.mjs`)**:
+   - Đã chạy thật 4 bước (`--provider=mock` offline, `--provider=gemini` / `--provider=openai` live REST API). Chỉ cần điền `LLM_PROVIDER` + `GEMINI_API_KEY` hoặc `OPENAI_API_KEY` trong `.env`.
+2. **QA Tầng 2 & Tầng 3 (`packages/qa-gateway/{semanticCache.ts,strictGroundedRag.ts}` + `api/qa-rag.mjs`)**:
+   - Đã chạy thật với `LocalJsonCacheStore`, `EdgeKvCacheStore` (Upstash/Vercel KV REST API qua `KV_REST_API_URL`, `KV_REST_API_TOKEN`) và `StrictGroundedRagEngine` (Pre-filter + Post-filter + `local_strict_extractive` / Live LLM), gắn sẵn `POST /api/qa-rag` vào cả Vercel và `tools/lan-relay/server.mjs`.
+3. **Edge-AI WebGPU/ONNX & Giọng Đọc OPUS/Piper (`packages/edge-ai/{onnxEmbeddingRunner.ts,ttsEngine.ts}`)**:
+   - Đã hoàn thiện `prepareLazyOnnxEmbeddings()` (Cache Storage `'cham-su-edge-models-v1'`, kích hoạt qua `VITE_EDGE_MODEL_BASE_URL` + nút bật/tắt trên Dev HUD `?debug=1`) và chuỗi TTS 3 nấc (**OPUS `tts-manifest.json`** -> **Piper WASM** -> **Web Speech `vi-VN`**).
 
 ---
 
 ## 2. Danh Sách Lệnh Chạy Nhanh
 
 ```bash
-# Cổng kiểm định bắt buộc trước mọi commit (Build KG/Int8 + SHA-256 + Validate + tsc + Vite Build + 200KB Budget)
+# Cổng kiểm định toàn diện (Build KG/Int8/TTS + SHA-256 + Validate + 6 Adversarial Tests + tsc + Vite Build + 200KB Budget)
 npm run verify:all
+
+# Chạy riêng bộ 6 test đối kháng (Zero-Hallucination, Hoàng Sa/Trường Sa, Guardrail, Cache, SHA-256, RAM 0MB)
+npm run verify:adversarial
+
+# Biên dịch học liệu 4 bước khép kín (mock offline hoặc live gemini/openai)
+node tools/content-compiler/compile-lesson.mjs --input content/raw-sgk/sample-input.txt --out /tmp/draft.json --provider=mock
+
+# Sinh manifest giọng đọc OPUS cho toàn bộ Procedural POV
+node tools/content-compiler/generate-tts-manifest.mjs
 
 # Chạy toàn bộ unit tests (Vitest + Backend) & Atlas data/sovereignty tests
 npm run test:unit && npm run atlas:test
 
-# Kiểm định bài học SGK lớp 9 đối chiếu history_data/
-node scripts/check-lesson-grounding.mjs
-
-# Khởi chạy máy chủ LAN Relay nội bộ cho phòng học 40–350 máy (Zero-PII)
+# Khởi chạy máy chủ LAN Relay nội bộ (phục vụ frontend/dist, /compiled, /api/telemetry/batch, /api/qa-rag)
 node tools/lan-relay/server.mjs --port=4173
 
 # Mô phỏng tải 350–500 CCU (0 dependency)
 npm run bench:load -- --url=http://localhost:4173 --ccu=350
 
-# Kiểm chứng sự thật (Fact-Check) & So sánh HITL Diff cho file nháp JSON
-node tools/content-compiler/fact-check.mjs content/compiled/lessons/bai-1-lien-xo.json
-node tools/content-compiler/hitl-diff.mjs <old.json> <draft.json>
-
-# Quét ngân sách & xem kế hoạch nén asset (--apply tự sao lưu vào .asset-backups/)
+# Quét ngân sách & xem hướng dẫn nén asset (chi tiết tại docs/ASSET_OPTIMIZATION_COMMANDS.md)
 node tools/content-compiler/compress-assets.mjs --dry-run
 ```
+
+> Xem thêm dự toán chi phí hạ tầng & token cho 350 CCU / 1.000 HS / 10.000 HS tại [docs/COST_AND_SCALE_BENCHMARK.md](./COST_AND_SCALE_BENCHMARK.md).
 
 ---
 

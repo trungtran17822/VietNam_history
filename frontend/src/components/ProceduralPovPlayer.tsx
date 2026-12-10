@@ -77,16 +77,18 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
     setImgFallback(false);
   }, [lessonId, sceneIdx]);
 
-  // Sync On-Device Vietnamese TTS to the active scene subtitle
+  // Sync On-Device Vietnamese TTS (3-tier: OPUS manifest -> Piper WASM -> Web Speech vi-VN)
   useEffect(() => {
     if (!ttsEnabled || !ttsOn || !activeScene) return;
     const textToSpeak = `${activeScene.timeLabel}. ${activeSubtitle?.text ?? activeScene.title}`;
     ttsEngine.setRate(ttsRate);
-    ttsEngine.speak(textToSpeak, { rate: ttsRate });
+    void ttsEngine
+      .loadManifest(`${import.meta.env.BASE_URL}compiled/tts-manifest.json`)
+      .then(() => ttsEngine.speak(textToSpeak, { rate: ttsRate, lessonId, sceneId: activeScene.id }));
     return () => {
       ttsEngine.stop();
     };
-  }, [ttsEnabled, ttsOn, ttsRate, activeScene, activeSubtitle]);
+  }, [ttsEnabled, ttsOn, ttsRate, lessonId, activeScene, activeSubtitle]);
 
   useEffect(() => {
     if (!playing || !activeScene || scenes.length <= 1) return;

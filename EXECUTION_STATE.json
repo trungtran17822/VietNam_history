@@ -1,8 +1,8 @@
 {
   "project": "cham-su",
   "branch": "feat/scale-architecture-v1",
-  "stage": "5/5",
-  "updatedAt": "2026-12-10T23:50:00+07:00",
+  "stage": "6/6",
+  "updatedAt": "2026-12-11T00:13:00+07:00",
   "baseline": {
     "buildCommand": "npm run build",
     "outputDirectory": "frontend/dist",
@@ -81,17 +81,29 @@
       "status": "done",
       "commitMessage": "docs(phase-7-8): finalize full audit verification report and dev handover",
       "completedAt": "2026-12-10T23:50:00+07:00"
+    },
+    "phase_9": {
+      "name": "Closing the Final 15%: LLM Compiler CLI, QA Tier 2/3, Edge-AI Runtime & Adversarial Tests",
+      "status": "done",
+      "commitMessage": "feat(phase-9): complete llm compiler cli qa tier-2-3 edge-ai runtime and adversarial test suite",
+      "completedAt": "2026-12-11T00:13:00+07:00"
+    },
+    "9": {
+      "status": "done",
+      "commit": "feat(phase-9): complete llm compiler cli qa tier-2-3 edge-ai runtime and adversarial test suite",
+      "completedAt": "2026-12-11T00:13:00+07:00"
     }
   },
   "finalVerification": {
     "verifyAll": "pass (exit 0)",
+    "verifyAdversarial": "6/6 pass",
     "vitestUnit": "173/173 pass (16 files)",
     "backendUnit": "21/21 pass",
     "atlasTests": "30/30 pass",
     "groundingAudit": "4/4 SGK Grade 9 pass",
-    "mjsSyntaxCheck": "25/25 pass",
+    "mjsSyntaxCheck": "all pass",
     "todoStubCount": 0,
-    "toolsImportInFrontend": 0,
+    "toolsOrApiImportInFrontend": 0,
     "backdropBlurCount": 0,
     "initialJsGzipKB": {
       "indexHtml": 121.1,
@@ -101,8 +113,9 @@
     "payloadSizesKB": {
       "knowledgeGraph": 97.15,
       "semanticIndexInt8": 168.33,
-      "compiledManifestFiles": 14,
-      "totalDist": 28487.13
+      "ttsManifestScenes": 46,
+      "compiledManifestFiles": 15,
+      "totalDist": 28523.33
     }
   }
 }

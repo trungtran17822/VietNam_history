@@ -1,0 +1,425 @@
+{
+  "schemaVersion": "1.0.0",
+  "format": "opus",
+  "bitrateKbps": 24,
+  "totalScenes": 46,
+  "availableOpusTracks": 0,
+  "fallbackEngine": "web-speech-vi",
+  "compressionNote": "Nén audio giọng đọc sang OPUS 24kbps (mono, voip) để giảm dung lượng ~180 KB/phút; trình duyệt tự fallback sang Web Speech vi-VN nếu tệp chưa có.",
+  "entries": [
+    {
+      "lessonId": "bai-1-lien-xo",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/bai-1-lien-xo/sec-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "f51ad9489912e9f724cf4bc83848fccbd98ceffa6af7cf7ec3285e97b70b44fc",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-1-lien-xo_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-1-lien-xo\\sec-1.opus\""
+    },
+    {
+      "lessonId": "bai-1-lien-xo",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/bai-1-lien-xo/sec-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "d530ee9688df7c19657531c784afe3cc7731b4c5ab1b327cd1d424f154abc05b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-1-lien-xo_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-1-lien-xo\\sec-2.opus\""
+    },
+    {
+      "lessonId": "bai-2-chau-au-my",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/bai-2-chau-au-my/sec-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "5fe92ad206f086f00fe527665768e3f5b455fac426ada31694bd33c37e4ee2f9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-2-chau-au-my_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-2-chau-au-my\\sec-1.opus\""
+    },
+    {
+      "lessonId": "bai-2-chau-au-my",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/bai-2-chau-au-my/sec-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "f777e7310963ddd74dff62732b485b0afaf9101f2ddb5889129a5919a3209dd5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-2-chau-au-my_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-2-chau-au-my\\sec-2.opus\""
+    },
+    {
+      "lessonId": "bai-2-chau-au-my",
+      "sceneId": "sec-3",
+      "audioPath": "audio/tts/bai-2-chau-au-my/sec-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "22b3fd9dc8d0347a67041f1d046941a289478c5fda4febc3f2316aa8ea435fe1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-2-chau-au-my_sec-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-2-chau-au-my\\sec-3.opus\""
+    },
+    {
+      "lessonId": "bai-2-chau-au-my",
+      "sceneId": "sec-4",
+      "audioPath": "audio/tts/bai-2-chau-au-my/sec-4.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "4ab023ceb4fe4419d0cbf717f88e8b0fe94a7b5701f37edd13c69fa03b7373b6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-2-chau-au-my_sec-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-2-chau-au-my\\sec-4.opus\""
+    },
+    {
+      "lessonId": "bai-3-chau-a",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/bai-3-chau-a/sec-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "4783d5fb87bc0d8ba9f76dec0a56f2b75b2818d754d668fa15cd38199007f4ae",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-3-chau-a_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-3-chau-a\\sec-1.opus\""
+    },
+    {
+      "lessonId": "bai-3-chau-a",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/bai-3-chau-a/sec-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "d6e2739cdb665a723117fdb2f7527b6c17e1ac1e245ef03e01d14a82193ecc5d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-3-chau-a_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-3-chau-a\\sec-2.opus\""
+    },
+    {
+      "lessonId": "bai-3-chau-a",
+      "sceneId": "sec-3",
+      "audioPath": "audio/tts/bai-3-chau-a/sec-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "90ac69e4ab528968827998b0cd8751bd446d7975a05b4f55b00273772e2542e1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-3-chau-a_sec-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-3-chau-a\\sec-3.opus\""
+    },
+    {
+      "lessonId": "bai-3-chau-a",
+      "sceneId": "sec-4",
+      "audioPath": "audio/tts/bai-3-chau-a/sec-4.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "59ca175047799d8e3081f8d67d3deb0befb4171d070d5dbea021c7cda16cd1ea",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-3-chau-a_sec-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-3-chau-a\\sec-4.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "dcdcb9c1d3d1197fbe1f917195fb6edbdbb7ebc7275b07708034363d547f27c7",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-1.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "17b3f4f1fe3056b2f9c37ddbf7edd3db6de34eaceb0da51a8521ecbb7e5a702b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-2.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-3",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "a83fa5a5baa566c5cbced7e402d4a6489f933dd434ee0c2096cc40b57b9837fd",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-3.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-4",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-4.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "33db42ae309a99ed95e2d779dfe04d41f26df9440db57472f5b02722944e2fcc",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-4.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-5",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-5.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "91405360415de674877917669134606c05690c58011961d61d0cd2b46fed2243",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-5.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-1",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-1.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "d632d50ef4c61d05772a9a0774a9224f67065fdcb97196bd160bcc375b662676",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-1.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-2",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-2.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "10d698ce75884d913742186f7cf851359f1abd9a0676cfe50ac14246d306e08f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-2.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-3",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "2c829be69790d8a125509bd09fb97a998f03438a31c4c0508a4ff628ee03529e",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-3.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-4",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-4.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "2a5c5e59a72a9dbe1b6455040a7206e29125221c67f32197f0daef6aebe722d0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-4.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-5",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-5.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "8bc31387dd45f98d5beca279e9d8688816220402750f9b12207d39bf95118cd8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-5.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-6",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-6.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "17514a1203faf69a1ad7aa25c45f2de5e9ff2963db56fe8a8ca9c46370b20b26",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-6.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-6.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-1",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-1.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "1b7f0502b09580f6700ea06707314877231aeb5ee6529c966d74540a4bea8a6c",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-1.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-2",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-2.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "7af2ed0ab0cb20f9d8e7e8dbc27ec91ab978dab0e975580dab963ed1a95022fb",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-2.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-3",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "15eff6276b6e9560a032d77f8937c2026bb55c41e07f6d0f3d626766663e0e67",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-3.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-4",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-4.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "9fb886f8baa83f50413e05c384e2f96d1d1905f111dd59ecc20f1ee1a78172f5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-4.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-5",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-5.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "f8b9111f4b24cb7b369bc2e21b44e8eea6224640c6b819dd0201b7f543ed05a1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-5.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-1",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "98da1eeb94cf915396fd91c356617faf46d2f3c156c8e5eb2804d0557d4c5d94",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-1.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-2",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-2.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "5cb43837463c57802b9062322476506ff28cbe37dd1374500a20d6b41a1f6bad",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-2.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-3",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "7c718e60d3adbfac0bbd6749a2affe10d50cc2d9ad03951fdd51f7ecbfa947e0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-3.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-4",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-4.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "1e9eba5b5d74f470d7427e2c5f84032c383f29bec97cb98f24eb7651f4065a55",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-4.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-5",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-5.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "16660e0f464eda0c88713ddf46c93892338e5f4bd8acf38898da7989b4145995",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-5.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-1",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-1.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "7fd6d4153e68792ba3a10d71e836dac251576057f84479f496c7925e5ce50c51",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-1.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-2",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-2.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "8ac2f4692e52ec3e9d34d15ad34b74924d36c97bbd77e8d271077959f3daa453",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-2.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-3",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-3.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "178a2b8e097f5fd9101a747bda2b28eda11dce9cec91b7b866fd5cbde8ac010d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-3.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-4",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-4.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "37f3f2d289861117c9ca7db10a26dbc6610407b72b003e8ff838f437ab0b6a7b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-4.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-5",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-5.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "1421ca2b89efc213a9576ec51e8f08b4b08f9d2eda9adce6fc1bc4a027d13c1a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-5.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-6",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-6.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "6c02f3ca2b7821fe8d1ac88878d9396ae11e9560be92b9fb6132e346c450e361",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-6.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-6.opus\""
+    },
+    {
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/ngoc-hoi-ha-hoi-1789/sec-1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "44f19464c3b26aa461a8d7b576ef691cb9e41644cbec4d1a5cb11fcb0bd6ec52",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_ngoc-hoi-ha-hoi-1789_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\ngoc-hoi-ha-hoi-1789\\sec-1.opus\""
+    },
+    {
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/ngoc-hoi-ha-hoi-1789/sec-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "eb9f7144c0aad2dd416631e664ba21c1cce434aa39d53c5d73229dc8e661ab87",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_ngoc-hoi-ha-hoi-1789_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\ngoc-hoi-ha-hoi-1789\\sec-2.opus\""
+    },
+    {
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sceneId": "sec-3",
+      "audioPath": "audio/tts/ngoc-hoi-ha-hoi-1789/sec-3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "cd1447ebea95614b127a48ec3d4eae25ec0805845644b16f45d2d7d9dbcf87b8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_ngoc-hoi-ha-hoi-1789_sec-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\ngoc-hoi-ha-hoi-1789\\sec-3.opus\""
+    },
+    {
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sceneId": "sec-4",
+      "audioPath": "audio/tts/ngoc-hoi-ha-hoi-1789/sec-4.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "1e704601d6d1fd37bf4a630a7266715e6910915bfc4adc1b2953c5ecaa9fb684",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_ngoc-hoi-ha-hoi-1789_sec-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\ngoc-hoi-ha-hoi-1789\\sec-4.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-1",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "2ef7fa854ae1d1393d09cfaf82ebc92205041bae9e47effa6dd774f6782f3f93",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-1.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-2",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-2.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "e8df80355aba0e89eeee582a6fd929570f37c9a9806d929dc95a99ae6d14973b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-2.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-3",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-3.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "c83bec5a1aea8fa83fca0106583195b3564683509ae3e0de60c19e9b1daa4ce9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-3.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-4",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-4.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "2ffdfc4a05bde529520fee4a69d232ea8d7e150d3c66d072813d7b57d2e8ca79",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-4.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-5",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-5.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "108998c405600a3f8158057e582e7576efcd64b08dd950e0e062507f7e342ba6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-5.opus\""
+    }
+  ]
+}

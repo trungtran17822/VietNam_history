@@ -34,5 +34,11 @@ photo-review.html
 # Local LAN Classroom Relay runtime snapshots
 tools/lan-relay/.data/
 
+# Environment secrets (NEVER commit .env; commit .env.example only)
+.env
+.env.local
+.env.*.local
+!.env.example
+
 # Asset Compressor backups (tools/content-compiler/compress-assets.mjs --apply)
 .asset-backups/
