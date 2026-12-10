@@ -76,3 +76,16 @@
   - `content/compiled/rubrics.json` (19 rubric trích từ câu hỏi thảo luận mở thật của các bài học, gắn `verifiedByHitl: false`, `status: "draft_needs_hitl"`, pass 100% `RubricBankSchema`)
 - Đã tạo `frontend/src/data/contentLoader.ts` (kèm `frontend/src/data/atlasSnapshot.ts` giữ lazy chunk Atlas) và refactor `frontend/src/lib/storage.ts` cùng `frontend/src/features/atlas/places.ts` đọc dữ liệu qua loader này.
 - Xác minh: `tsc` PASS, Vitest `161/161` PASS, Backend `21/21` PASS, Atlas `30/30` PASS, `npm run build` PASS (`1.70s`), Bundle Budget PASS (`index.html: 121.1 KB gzip`, `classroom.html: 111.1 KB gzip`).
+
+---
+
+## Phase 3 — CI/CD Guardrails & Load Simulation (350–500 CCU)
+
+- Đã tạo `scripts/validate-content.mjs` (Node.js thuần, 0 dependency ngoài, exit code `1` khi fail):
+  - **Check 1**: Kiểm định toàn bộ `content/compiled/` (`lessons/*.json`, `atlas.json`, `rubrics.json`, và `knowledge-graph.json` khi có) khớp cấu trúc `schemas/` và chuẩn NFC.
+  - **Check 2**: Đối chiếu `content/raw-sgk/master-glossary.json`, khóa cứng bắt buộc **Quần đảo Hoàng Sa** (`hoang-sa`, `da-nang`, `[16.575, 111.731]`) và **Quần đảo Trường Sa** (`truong-sa`, `khanh-hoa`, `[10.167, 114.038]`) trong `content/compiled/atlas.json`.
+  - **Check 3**: Cảnh báo gói bài học `> 3 MB`, fail `> 5 MB`; fail `knowledge-graph.json > 500 KB` (khi có); in bảng dung lượng bundle `frontend/dist/` sau build.
+- Đã tạo `scripts/load-sim.mjs` (Node `fetch` thuần, 0 dependency ngoài) nhận `--url` và `--ccu=350` (hỗ trợ 350–500 CCU), in `p50`/`p95`/`max` latency, `error rate` và tổng MB truyền tải.
+- Đã thêm các scripts vào `package.json`: `verify:content`, `verify:all`, `bench:load`.
+- Đã tạo `.github/workflows/ci-guardrails.yml` chạy `npm run verify:all` (+ unit & atlas tests) cho PR vào `develop`, `Process`, `main`.
+- Xác minh: `npm run verify:all` PASS 100% (exit code `0`), `frontend/dist/` `27,284.58 KB` (`364` files), initial JS gzip `121.1 KB` (`index.html`) / `111.1 KB` (`classroom.html`) <= `200 KB`.

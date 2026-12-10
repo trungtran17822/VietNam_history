@@ -1,0 +1,454 @@
+#!/usr/bin/env node
+/**
+ * CI Guardrail Validator (Pure Node.js, zero external dependencies).
+ *
+ * Check 1: Validate all files in content/compiled/ against the Contract-First schema rules in schemas/.
+ * Check 2: Cross-check content/raw-sgk/master-glossary.json and strictly enforce sovereignty lock
+ *          for Quần đảo Hoàng Sa & Quần đảo Trường Sa in content/compiled/atlas.json.
+ * Check 3: Warn when any lesson pack > 3 MB, FAIL when > 5 MB; FAIL when knowledge-graph.json > 500 KB
+ *          (when present); print a formatted post-build bundle size table for frontend/dist/.
+ *
+ * Usage:
+ *   node scripts/validate-content.mjs
+ *   node scripts/validate-content.mjs --post-build
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import zlib from 'node:zlib';
+import { fileURLToPath } from 'node:url';
+
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const schemasDir = path.join(rootDir, 'schemas');
+const compiledDir = path.join(rootDir, 'content', 'compiled');
+const lessonsDir = path.join(compiledDir, 'lessons');
+const glossaryPath = path.join(rootDir, 'content', 'raw-sgk', 'master-glossary.json');
+const publicLessonsDir = path.join(rootDir, 'frontend', 'public', 'lessons');
+const distDir = path.join(rootDir, 'frontend', 'dist');
+
+const postBuildOnly = process.argv.includes('--post-build');
+
+const LESSON_WARN_BYTES = 3 * 1024 * 1024; // 3 MB
+const LESSON_FAIL_BYTES = 5 * 1024 * 1024; // 5 MB
+const GRAPH_FAIL_BYTES = 500 * 1024; // 500 KB
+
+const REQUIRED_SCHEMA_FILES = [
+  'lesson.schema.ts',
+  'atlas.schema.ts',
+  'graph.schema.ts',
+  'rubric.schema.ts',
+  'telemetry.schema.ts',
+  'index.ts'
+];
+
+const BLOOM_LEVELS = new Set(['remember', 'understand', 'apply']);
+const LANDMARK_KINDS = new Set(['chien-truong', 'kinh-do', 'unesco', 'di-tich', 'danh-thang']);
+const GRAPH_NODE_TYPES = new Set(['event', 'person', 'location', 'metric', 'concept']);
+const GRAPH_EDGE_RELATIONS = new Set(['caused_by', 'happened_at', 'involves', 'relates_to']);
+
+const errors = [];
+const warnings = [];
+
+function fail(msg) {
+  errors.push(msg);
+}
+
+function warn(msg) {
+  warnings.push(msg);
+}
+
+function readJson(filePath, label) {
+  if (!fs.existsSync(filePath)) {
+    fail(`Missing required file: ${label} (${path.relative(rootDir, filePath)})`);
+    return null;
+  }
+  const raw = fs.readFileSync(filePath, 'utf8');
+  if (raw !== raw.normalize('NFC')) {
+    fail(`Non-NFC Vietnamese text detected in ${path.relative(rootDir, filePath)}`);
+  }
+  try {
+    return JSON.parse(raw);
+  } catch (err) {
+    fail(`Invalid JSON in ${path.relative(rootDir, filePath)}: ${err.message}`);
+    return null;
+  }
+}
+
+function isNonEmptyString(v) {
+  return typeof v === 'string' && v.trim().length > 0;
+}
+
+function isLatLon(v) {
+  return (
+    Array.isArray(v) &&
+    v.length === 2 &&
+    typeof v[0] === 'number' &&
+    typeof v[1] === 'number' &&
+    Number.isFinite(v[0]) &&
+    Number.isFinite(v[1]) &&
+    v[0] >= -90 &&
+    v[0] <= 90 &&
+    v[1] >= -180 &&
+    v[1] <= 180
+  );
+}
+
+function formatKB(bytes) {
+  return `${(bytes / 1024).toFixed(2)} KB`;
+}
+
+function formatMB(bytes) {
+  return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+}
+
+function printBundleTable() {
+  if (!fs.existsSync(distDir)) {
+    console.log('\n[Bundle Report] frontend/dist/ not found yet (run `npm run build` to inspect bundle sizes).');
+    return;
+  }
+
+  const allFiles = [];
+  function walk(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else allFiles.push(full);
+    }
+  }
+  walk(distDir);
+
+  let totalBytes = 0;
+  let assetsBytes = 0;
+  const jsChunks = [];
+
+  for (const file of allFiles) {
+    const stat = fs.statSync(file);
+    totalBytes += stat.size;
+    const rel = path.relative(distDir, file).replace(/\\/g, '/');
+    if (rel.startsWith('assets/')) {
+      assetsBytes += stat.size;
+      if (rel.endsWith('.js')) {
+        const gzipBytes = zlib.gzipSync(fs.readFileSync(file)).length;
+        jsChunks.push({ rel, rawBytes: stat.size, gzipBytes });
+      }
+    }
+  }
+
+  jsChunks.sort((a, b) => b.rawBytes - a.rawBytes);
+  const topChunks = jsChunks.slice(0, 10);
+
+  console.log('\n=== Bundle Size Table (frontend/dist/) ===');
+  console.log(`Total dist files : ${allFiles.length}`);
+  console.log(`Total dist size  : ${formatKB(totalBytes)} (${formatMB(totalBytes)})`);
+  console.log(`Assets dir size  : ${formatKB(assetsBytes)} (${formatMB(assetsBytes)})`);
+  console.log('');
+  console.log(`${'Chunk'.padEnd(56)} ${'Raw KB'.padStart(10)} ${'Gzip KB'.padStart(10)}`);
+  console.log(`${'-'.repeat(56)} ${'-'.repeat(10)} ${'-'.repeat(10)}`);
+  for (const c of topChunks) {
+    console.log(
+      `${c.rel.slice(0, 56).padEnd(56)} ${(c.rawBytes / 1024).toFixed(2).padStart(10)} ${(c.gzipBytes / 1024).toFixed(2).padStart(10)}`
+    );
+  }
+}
+
+if (postBuildOnly) {
+  printBundleTable();
+  process.exit(0);
+}
+
+// =========================================================================
+// CHECK 1: Validate schema presence + content/compiled/* structure
+// =========================================================================
+console.log('[Check 1/3] Validating schemas/ & content/compiled/...');
+
+for (const file of REQUIRED_SCHEMA_FILES) {
+  const full = path.join(schemasDir, file);
+  if (!fs.existsSync(full)) {
+    fail(`Missing required contract schema: schemas/${file}`);
+  }
+}
+
+// 1A. Validate compiled lessons
+const compiledLessons = new Map();
+if (!fs.existsSync(lessonsDir)) {
+  fail('Missing content/compiled/lessons/ directory');
+} else {
+  const lessonFiles = fs
+    .readdirSync(lessonsDir)
+    .filter((f) => f.endsWith('.json'))
+    .sort();
+
+  if (lessonFiles.length === 0) {
+    fail('No compiled lesson JSON files found in content/compiled/lessons/');
+  }
+
+  for (const file of lessonFiles) {
+    const filePath = path.join(lessonsDir, file);
+    const lesson = readJson(filePath, `compiled lesson ${file}`);
+    if (!lesson) continue;
+    const expectedId = file.replace(/\.json$/, '');
+    const prefix = `lessons/${file}`;
+
+    if (lesson.id !== expectedId) fail(`${prefix}: id "${lesson.id}" does not match filename "${expectedId}"`);
+    if (!isNonEmptyString(lesson.title)) fail(`${prefix}: missing title`);
+    if (!isNonEmptyString(lesson.grade)) fail(`${prefix}: missing grade`);
+    if (!isNonEmptyString(lesson.textbook)) fail(`${prefix}: missing textbook`);
+    if (!Array.isArray(lesson.timeline) || lesson.timeline.length === 0) {
+      fail(`${prefix}: timeline[] must be a non-empty array`);
+    }
+    if (!Array.isArray(lesson.scenes3D)) {
+      fail(`${prefix}: scenes3D[] must be an array`);
+    }
+    if (!lesson.fallback2D || !isNonEmptyString(lesson.fallback2D.coverImage) || !isNonEmptyString(lesson.fallback2D.summary)) {
+      fail(`${prefix}: invalid fallback2D`);
+    }
+    const pov = lesson.proceduralPov;
+    if (
+      !pov ||
+      !Array.isArray(pov.scenes) ||
+      pov.scenes.length === 0 ||
+      !Array.isArray(pov.cameraKeyframes) ||
+      pov.cameraKeyframes.length === 0 ||
+      !Array.isArray(pov.subtitles) ||
+      pov.subtitles.length === 0 ||
+      !isNonEmptyString(pov.narrationText)
+    ) {
+      fail(`${prefix}: invalid proceduralPov (requires scenes[], cameraKeyframes[], subtitles[], narrationText)`);
+    }
+    if (!Array.isArray(lesson.checkpoints) || lesson.checkpoints.length === 0) {
+      fail(`${prefix}: checkpoints[] must be non-empty`);
+    } else {
+      for (const cp of lesson.checkpoints) {
+        if (!isNonEmptyString(cp.id) || !isNonEmptyString(cp.prompt)) {
+          fail(`${prefix}: checkpoint missing id/prompt`);
+        }
+        if (!BLOOM_LEVELS.has(cp.bloomLevel)) {
+          fail(`${prefix}: checkpoint "${cp.id}" has invalid bloomLevel "${cp.bloomLevel}"`);
+        }
+      }
+    }
+    if (!lesson.textbookSource || !isNonEmptyString(lesson.textbookSource.citation)) {
+      fail(`${prefix}: missing textbookSource.citation`);
+    }
+    if (typeof lesson.verifiedByHitl !== 'boolean') {
+      fail(`${prefix}: verifiedByHitl must be boolean`);
+    }
+    if (!lesson.runtimeV2 || typeof lesson.runtimeV2 !== 'object') {
+      fail(`${prefix}: missing runtimeV2 payload`);
+    }
+
+    compiledLessons.set(lesson.id, { lesson, filePath });
+  }
+}
+
+// 1B. Validate compiled atlas
+const atlasPath = path.join(compiledDir, 'atlas.json');
+const atlas = readJson(atlasPath, 'compiled atlas');
+if (atlas) {
+  if (!Array.isArray(atlas.provinces) || atlas.provinces.length < 34) {
+    fail(`atlas.json: expected >= 34 provinces, found ${atlas.provinces?.length ?? 0}`);
+  }
+  if (!Array.isArray(atlas.landmarks) || atlas.landmarks.length < 70) {
+    fail(`atlas.json: expected >= 70 landmarks, found ${atlas.landmarks?.length ?? 0}`);
+  } else {
+    const lmIds = new Set();
+    for (const lm of atlas.landmarks) {
+      if (!isNonEmptyString(lm.id) || !isNonEmptyString(lm.name)) {
+        fail('atlas.json: landmark missing id/name');
+      }
+      if (lmIds.has(lm.id)) fail(`atlas.json: duplicate landmark id "${lm.id}"`);
+      lmIds.add(lm.id);
+      if (!LANDMARK_KINDS.has(lm.kind)) fail(`atlas.json: invalid kind "${lm.kind}" on "${lm.id}"`);
+      if (!isLatLon(lm.coords)) fail(`atlas.json: invalid coords on "${lm.id}"`);
+      if (typeof lm.priority !== 'number' || lm.priority < 1 || lm.priority > 5) {
+        fail(`atlas.json: landmark "${lm.id}" missing valid priority (1..5)`);
+      }
+      if (!isNonEmptyString(lm.clusterGroup)) {
+        fail(`atlas.json: landmark "${lm.id}" missing clusterGroup`);
+      }
+    }
+  }
+  if (!Array.isArray(atlas.metricsTables)) {
+    fail('atlas.json: metricsTables[] must be an array');
+  }
+  if (!atlas.attribution || !String(atlas.attribution).includes('OpenStreetMap')) {
+    fail('atlas.json: missing OpenStreetMap attribution');
+  }
+}
+
+// 1C. Validate compiled rubrics
+const rubricsPath = path.join(compiledDir, 'rubrics.json');
+const rubricBank = readJson(rubricsPath, 'compiled rubrics');
+if (rubricBank) {
+  if (!Array.isArray(rubricBank.rubrics) || rubricBank.rubrics.length === 0) {
+    fail('rubrics.json: rubrics[] must be non-empty');
+  } else {
+    for (const r of rubricBank.rubrics) {
+      if (!isNonEmptyString(r.id) || !isNonEmptyString(r.lessonId) || !isNonEmptyString(r.prompt)) {
+        fail(`rubrics.json: rubric missing id/lessonId/prompt`);
+      }
+      if (!Array.isArray(r.rubricNodes) || r.rubricNodes.length === 0) {
+        fail(`rubrics.json: rubric "${r.id}" must have >= 1 rubricNodes`);
+      } else {
+        for (const node of r.rubricNodes) {
+          if (
+            !isNonEmptyString(node.concept) ||
+            !Array.isArray(node.requiredKeywords) ||
+            node.requiredKeywords.length === 0 ||
+            !Array.isArray(node.synonyms) ||
+            typeof node.weight !== 'number' ||
+            node.weight <= 0 ||
+            !Array.isArray(node.contradictionTriggers)
+          ) {
+            fail(`rubrics.json: invalid rubricNode in "${r.id}"`);
+          }
+        }
+      }
+    }
+  }
+}
+
+// 1D. Validate optional knowledge-graph.json if present
+const graphPath = path.join(compiledDir, 'knowledge-graph.json');
+if (fs.existsSync(graphPath)) {
+  const graph = readJson(graphPath, 'compiled knowledge-graph');
+  if (graph) {
+    const nodeIds = new Set();
+    if (!Array.isArray(graph.nodes) || !Array.isArray(graph.edges)) {
+      fail('knowledge-graph.json: nodes[] and edges[] must be arrays');
+    } else {
+      for (const n of graph.nodes) {
+        if (!isNonEmptyString(n.id) || !GRAPH_NODE_TYPES.has(n.type) || !n.deepLink) {
+          fail(`knowledge-graph.json: invalid node "${n.id}"`);
+        }
+        nodeIds.add(n.id);
+      }
+      for (const e of graph.edges) {
+        if (!GRAPH_EDGE_RELATIONS.has(e.relation) || !nodeIds.has(e.source) || !nodeIds.has(e.target)) {
+          fail(`knowledge-graph.json: invalid edge "${e.id}"`);
+        }
+      }
+    }
+  }
+}
+
+// =========================================================================
+// CHECK 2: Master Glossary Cross-Check & Sovereignty Lock (Hoàng Sa / Trường Sa)
+// =========================================================================
+console.log('[Check 2/3] Cross-checking master-glossary.json & Sovereignty Lock...');
+
+const glossary = readJson(glossaryPath, 'master-glossary.json');
+if (glossary && atlas) {
+  const lock = atlas.sovereigntyLock;
+  if (!lock || lock.enforced !== true) {
+    fail('SOVEREIGNTY LOCK FAIL: atlas.json missing sovereigntyLock.enforced === true');
+  } else {
+    const checks = [
+      {
+        key: 'hoangSa',
+        expectedId: 'hoang-sa',
+        expectedName: 'Quần đảo Hoàng Sa',
+        expectedProvince: 'da-nang',
+        glossaryRef: glossary.sovereignty?.hoangSa
+      },
+      {
+        key: 'truongSa',
+        expectedId: 'truong-sa',
+        expectedName: 'Quần đảo Trường Sa',
+        expectedProvince: 'khanh-hoa',
+        glossaryRef: glossary.sovereignty?.truongSa
+      }
+    ];
+
+    for (const c of checks) {
+      const actual = lock[c.key];
+      if (!actual) {
+        fail(`SOVEREIGNTY LOCK FAIL: atlas.json missing sovereigntyLock.${c.key}`);
+        continue;
+      }
+      if (actual.id !== c.expectedId) {
+        fail(`SOVEREIGNTY LOCK FAIL: ${c.key}.id must be "${c.expectedId}", got "${actual.id}"`);
+      }
+      if (actual.name !== c.expectedName) {
+        fail(`SOVEREIGNTY LOCK FAIL: ${c.key}.name must be exactly "${c.expectedName}", got "${actual.name}"`);
+      }
+      if (actual.provinceId !== c.expectedProvince) {
+        fail(`SOVEREIGNTY LOCK FAIL: ${c.key}.provinceId must be "${c.expectedProvince}", got "${actual.provinceId}"`);
+      }
+      if (!isLatLon(actual.coords)) {
+        fail(`SOVEREIGNTY LOCK FAIL: ${c.key}.coords invalid`);
+      } else if (c.glossaryRef && isLatLon(c.glossaryRef.coords)) {
+        const [latA, lonA] = actual.coords;
+        const [latG, lonG] = c.glossaryRef.coords;
+        if (Math.abs(latA - latG) > 0.001 || Math.abs(lonA - lonG) > 0.001) {
+          fail(
+            `SOVEREIGNTY LOCK FAIL: ${c.key}.coords [${latA}, ${lonA}] do not match master-glossary.json [${latG}, ${lonG}]`
+          );
+        }
+      } else {
+        fail(`SOVEREIGNTY LOCK FAIL: master-glossary.json missing sovereignty.${c.key}.coords`);
+      }
+      if (!Array.isArray(actual.islands) || actual.islands.length === 0) {
+        fail(`SOVEREIGNTY LOCK FAIL: ${c.key}.islands must be non-empty`);
+      }
+    }
+  }
+
+  // Verify all 4 Grade 9 SGK lessons in glossary exist in content/compiled/lessons/
+  for (const sgk of glossary.sgkGrade9Lessons ?? []) {
+    if (!compiledLessons.has(sgk.id)) {
+      fail(`Glossary mismatch: SGK lesson "${sgk.id}" missing in content/compiled/lessons/`);
+    }
+  }
+}
+
+// =========================================================================
+// CHECK 3: Payload Budgets (Lesson Pack <= 5MB / warn > 3MB, KG <= 500KB) & Bundle Table
+// =========================================================================
+console.log('[Check 3/3] Checking payload size budgets...');
+
+for (const [id, { filePath }] of compiledLessons.entries()) {
+  let packBytes = fs.statSync(filePath).size;
+  if (fs.existsSync(publicLessonsDir)) {
+    for (const asset of fs.readdirSync(publicLessonsDir)) {
+      if (asset === `${id}.webp` || asset.startsWith(`${id}-step-`)) {
+        packBytes += fs.statSync(path.join(publicLessonsDir, asset)).size;
+      }
+    }
+  }
+  if (packBytes > LESSON_FAIL_BYTES) {
+    fail(`Lesson pack "${id}" exceeds 5 MB limit: ${formatMB(packBytes)}`);
+  } else if (packBytes > LESSON_WARN_BYTES) {
+    warn(`Lesson pack "${id}" exceeds 3 MB warning threshold: ${formatMB(packBytes)}`);
+  }
+}
+
+if (fs.existsSync(graphPath)) {
+  const graphBytes = fs.statSync(graphPath).size;
+  if (graphBytes > GRAPH_FAIL_BYTES) {
+    fail(`knowledge-graph.json exceeds 500 KB limit: ${formatKB(graphBytes)}`);
+  }
+}
+
+printBundleTable();
+
+// =========================================================================
+// Final Verdict
+// =========================================================================
+console.log('');
+if (warnings.length > 0) {
+  console.warn(`WARNINGS (${warnings.length}):`);
+  for (const w of warnings) console.warn(`  - ${w}`);
+}
+
+if (errors.length > 0) {
+  console.error(`VALIDATION FAILED (${errors.length} error(s)):`);
+  for (const e of errors) console.error(`  - ${e}`);
+  process.exit(1);
+}
+
+console.log(
+  `OK: validate-content passed (${compiledLessons.size} compiled lessons, ` +
+    `${atlas?.landmarks?.length ?? 0} landmarks, Hoàng Sa & Trường Sa locked, ` +
+    `${rubricBank?.rubrics?.length ?? 0} rubrics).`
+);
+process.exit(0);
