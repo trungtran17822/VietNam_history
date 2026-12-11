@@ -6,11 +6,7 @@ import type {
   RubricItem
 } from '@schemas/index';
 
-const compiledLessonLoaders = import.meta.glob<CompiledLesson>(
-  '../../../content/compiled/lessons/*.json',
-  { import: 'default' }
-);
-
+// Lightweight metadata-only map (~400 B) so getBundledLessonIds/Revision remain synchronous.
 const compiledLessonRevisions = import.meta.glob<number | undefined>(
   '../../../content/compiled/lessons/*.json',
   { import: 'revision', eager: true }
@@ -20,16 +16,39 @@ const idFromPath = (filePath: string): string =>
   filePath.split('/').pop()!.replace(/\.json$/, '');
 
 const pathForId = (id: string): string | undefined =>
-  Object.keys(compiledLessonLoaders).find((p) => idFromPath(p) === id);
+  Object.keys(compiledLessonRevisions).find((p) => idFromPath(p) === id);
+
+// Dev/Vitest lazy module loaders; dead-code-eliminated by Vite in production builds
+// where `frontend/dist/compiled/*.json` is the single canonical payload (no duplicate JS chunks).
+const devLessonLoaders = !import.meta.env.PROD
+  ? import.meta.glob<CompiledLesson>('../../../content/compiled/lessons/*.json', { import: 'default' })
+  : null;
 
 const compiledLessonCache = new Map<string, CompiledLesson>();
 let atlasCache: CompiledAtlas | null = null;
 let rubricsCache: RubricBank | null = null;
 let graphCache: KnowledgeGraph | null = null;
 
+async function fetchCompiledJson<T>(relPath: string): Promise<T> {
+  const base = (import.meta.env.BASE_URL || './').replace(/\/?$/, '/');
+  const url = `${base}compiled/${relPath}`;
+  try {
+    const res = await fetch(url);
+    if (res.ok) {
+      return (await res.json()) as T;
+    }
+  } catch {
+    // Offline or flaky LAN Wi-Fi: try verified LAN Offline (IndexedDB) cache
+  }
+  const { getCachedOfflineJson } = await import('@packages/offline-store/index');
+  const cached = await getCachedOfflineJson<T>(relPath);
+  if (cached) return cached;
+  throw new Error(`Không thể tải học liệu đã biên dịch: "${relPath}"`);
+}
+
 /** List all compiled lesson IDs available in `content/compiled/lessons/`. */
 export function getBundledLessonIds(): string[] {
-  return Object.keys(compiledLessonLoaders).map(idFromPath).sort();
+  return Object.keys(compiledLessonRevisions).map(idFromPath).sort();
 }
 
 /** Read a compiled lesson's revision eagerly (lightweight metadata for storage migration). */
@@ -39,7 +58,7 @@ export function getBundledLessonRevision(id: string): number {
   return compiledLessonRevisions[match] ?? 1;
 }
 
-/** Lazily load a compiled lesson contract from `content/compiled/lessons/<id>.json`. */
+/** Lazily load a compiled lesson contract from `compiled/lessons/<id>.json`. */
 export async function loadCompiledLesson(id: string): Promise<CompiledLesson> {
   const cached = compiledLessonCache.get(id);
   if (cached) return structuredClone(cached);
@@ -48,7 +67,13 @@ export async function loadCompiledLesson(id: string): Promise<CompiledLesson> {
   if (!match) {
     throw new Error(`Không tìm thấy bài học đã biên dịch: "${id}"`);
   }
-  const lesson = await compiledLessonLoaders[match]();
+
+  let lesson: CompiledLesson;
+  if (import.meta.env.PROD) {
+    lesson = await fetchCompiledJson<CompiledLesson>(`lessons/${id}.json`);
+  } else {
+    lesson = await devLessonLoaders![match]();
+  }
   compiledLessonCache.set(id, lesson);
   return structuredClone(lesson);
 }
@@ -62,16 +87,24 @@ export async function loadRuntimeLesson<T = Record<string, unknown>>(id: string)
 /** Lazily load the compiled Atlas (127+ landmarks, 34 provinces, Hoàng Sa & Trường Sa sovereignty lock). */
 export async function loadCompiledAtlas(): Promise<CompiledAtlas> {
   if (atlasCache) return atlasCache;
-  const mod = await import('@content/compiled/atlas.json');
-  atlasCache = mod.default as unknown as CompiledAtlas;
+  if (import.meta.env.PROD) {
+    atlasCache = await fetchCompiledJson<CompiledAtlas>('atlas.json');
+  } else {
+    const mod = await import('@content/compiled/atlas.json');
+    atlasCache = mod.default as unknown as CompiledAtlas;
+  }
   return atlasCache;
 }
 
 /** Lazily load the compiled Rubric Bank for Micro-Rubric / open-discussion evaluation. */
 export async function loadCompiledRubrics(): Promise<RubricBank> {
   if (rubricsCache) return rubricsCache;
-  const mod = await import('@content/compiled/rubrics.json');
-  rubricsCache = mod.default as unknown as RubricBank;
+  if (import.meta.env.PROD) {
+    rubricsCache = await fetchCompiledJson<RubricBank>('rubrics.json');
+  } else {
+    const mod = await import('@content/compiled/rubrics.json');
+    rubricsCache = mod.default as unknown as RubricBank;
+  }
   return rubricsCache;
 }
 
@@ -84,7 +117,11 @@ export async function loadLessonRubrics(lessonId: string): Promise<RubricItem[]>
 /** Lazily load the compiled Mini Knowledge Graph (< 500 KB) with lesson/atlas deep links. */
 export async function loadCompiledKnowledgeGraph(): Promise<KnowledgeGraph> {
   if (graphCache) return graphCache;
-  const mod = await import('@content/compiled/knowledge-graph.json');
-  graphCache = mod.default as unknown as KnowledgeGraph;
+  if (import.meta.env.PROD) {
+    graphCache = await fetchCompiledJson<KnowledgeGraph>('knowledge-graph.json');
+  } else {
+    const mod = await import('@content/compiled/knowledge-graph.json');
+    graphCache = mod.default as unknown as KnowledgeGraph;
+  }
   return graphCache;
 }

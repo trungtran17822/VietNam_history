@@ -32,6 +32,8 @@ const LESSON_WARN_BYTES = 3 * 1024 * 1024; // 3 MB
 const LESSON_FAIL_BYTES = 5 * 1024 * 1024; // 5 MB
 const GRAPH_FAIL_BYTES = 500 * 1024; // 500 KB
 const SEMANTIC_INDEX_FAIL_BYTES = 300 * 1024; // 300 KB
+const DIST_WARN_BYTES = 25 * 1024 * 1024; // 25 MB
+const DIST_FAIL_BYTES = 35 * 1024 * 1024; // 35 MB
 
 const REQUIRED_SCHEMA_FILES = [
   'lesson.schema.ts',
@@ -150,10 +152,26 @@ function printBundleTable() {
       `${c.rel.slice(0, 56).padEnd(56)} ${(c.rawBytes / 1024).toFixed(2).padStart(10)} ${(c.gzipBytes / 1024).toFixed(2).padStart(10)}`
     );
   }
+  if (postBuildOnly) {
+    if (totalBytes > DIST_FAIL_BYTES) {
+      fail(`frontend/dist/ exceeds ${formatMB(DIST_FAIL_BYTES)} total ceiling: ${formatMB(totalBytes)}`);
+    } else if (totalBytes > DIST_WARN_BYTES) {
+      warn(`frontend/dist/ exceeds ${formatMB(DIST_WARN_BYTES)} warning threshold: ${formatMB(totalBytes)}`);
+    }
+  }
 }
 
 if (postBuildOnly) {
   printBundleTable();
+  if (warnings.length > 0) {
+    console.warn(`WARNINGS (${warnings.length}):`);
+    for (const w of warnings) console.warn(`  - ${w}`);
+  }
+  if (errors.length > 0) {
+    console.error(`POST-BUILD VALIDATION FAILED (${errors.length} error(s)):`);
+    for (const e of errors) console.error(`  - ${e}`);
+    process.exit(1);
+  }
   process.exit(0);
 }
 

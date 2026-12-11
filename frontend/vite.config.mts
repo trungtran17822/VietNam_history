@@ -43,7 +43,26 @@ export default defineConfig({
     outDir: here('dist'),
     emptyOutDir: true,
     chunkSizeWarningLimit: 700,
-    rollupOptions: { input: { landing: here('index.html'), classroom: here('classroom.html') } }
+    rollupOptions: {
+      input: { landing: here('index.html'), classroom: here('classroom.html') },
+      output: {
+        manualChunks(id) {
+          const normalized = id.replace(/\\/g, '/');
+          if (normalized.includes('/node_modules/three/')) return 'vendor-three';
+          if (
+            normalized.includes('/node_modules/react/') ||
+            normalized.includes('/node_modules/react-dom/') ||
+            normalized.includes('/node_modules/scheduler/')
+          ) {
+            return 'vendor-react';
+          }
+          if (normalized.includes('/node_modules/@tanstack/')) return 'vendor-router';
+          if (normalized.includes('/node_modules/zod/')) return 'vendor-zod';
+          if (normalized.includes('/frontend/src/content/atlas/')) return 'atlas-geo-data';
+          return undefined;
+        }
+      }
+    }
   },
   test: { root: here('.'), include: ['src/**/*.test.ts'], environment: 'node' }
 });

@@ -1,7 +1,40 @@
-# OVERNIGHT LOG — Chạm Sử Scale Architecture (100% Hoàn Thiện Phase 0–10)
+# OVERNIGHT LOG — Chạm Sử Scale Architecture (100% Hoàn Thiện Phase 0–11)
 
 - **Nhánh thực thi**: `feat/scale-architecture-v1` (local-only, không push)
-- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất Phase 10**: 2026-12-11 23:12 (+07:00)
+- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất Phase 11**: 2026-12-11 23:25 (+07:00)
+
+---
+
+## TỔNG KẾT PHASE 11 (PHYSICAL ASSET COMPRESSION & BUNDLE DIET)
+
+### 1. Bảng So Sánh Dung Lượng Trước vs Sau Phase 11
+
+| Chỉ số | Trước Phase 11 | Sau Phase 11 | Chênh lệch / Ghi chú |
+| --- | ---: | ---: | --- |
+| **Tổng `frontend/dist/` (Raw)** | `27.86 MB` (`28,526.97 KB`) | **`20.46 MB`** (`20,950.56 KB`) | **`-7.40 MB` (-26.6%)**, Est. Gzip **`17.52 MB`** |
+| **Thư mục `frontend/dist/assets/`** | `9.19 MB` (`9,408.99 KB`) | **`2.63 MB`** (`2,688.44 KB`) | **`-6.56 MB` (-71.4%)** (xóa ảnh thừa 6.26 MB + 13 chunk JSON trùng lặp) |
+| **Initial JS gzip — `index.html`** | `121.1 KB` | **`121.3 KB`** | `<= 200 KB` (**PASS**, tách `vendor-react` cache riêng) |
+| **Initial JS gzip — `classroom.html`** | `114.6 KB` | **`115.3 KB`** | `<= 200 KB` (**PASS**, tách `vendor-react` + `vendor-router`, app shell chỉ `11.6 KB`) |
+| **`LessonPage` chunk** | `210.90 KB` (`52.00 KB` gzip) | **`39.44 KB`** (`12.76 KB` gzip) | **`-81.3%` raw / `-75.5%` gzip** (gỡ import tĩnh `landmarks.json` + lazy hóa `MicroRubricBox`/`QaFunnelBox`/`OfflinePackControl`) |
+| **`silk-map` & Three.js** | `620.78 KB` (`164.02 KB` gzip) gộp chung | **`silk-map` `85.67 KB`** (`32.80 KB` gzip) + **`vendor-three` `535.02 KB`** (`131.58 KB` gzip) | Tách hoàn toàn vendor 3D cache dài hạn, **100% lazy** không tải ở màn hình đầu |
+| **Ảnh nặng vượt ngưỡng Media Budget** | `6` tệp (cao nhất `6,261.4 KB`) | **`0` tệp** | 100% bản gốc sao lưu an toàn trong `.asset-backups/` (gitignored) |
+| **Thời gian build Vite** | `2.54 s` | **`1.49 s`** | Nhanh hơn **41%** |
+
+### 2. Các Hạng Mục Thực Thi Chính
+1. **Nén Tài Nguyên Vật Lý An Toàn (`tools/content-compiler/compress-assets.mjs` + `sharp` trong root `devDependencies`)**:
+   - Sao lưu 100% tệp gốc vào `.asset-backups/` (đã nằm trong `.gitignore`) trước khi nén; tự động quét tham chiếu cứng `.png` trong mã nguồn/test để không làm gãy bất kỳ đường dẫn nào.
+   - `assets/logo/Gemini_Generated_Image_a5qe89a5qe89a5qe.png` (không được tham chiếu): `6,261.4 KB` -> `.webp` **`150.0 KB` (-97.6%)**.
+   - `atlas/terrain.png` (bản đồ độ cao/độ sâu RGB shader): `1,056.1 KB` -> **`961.1 KB` (-9.0%, lossless PNG 100% bit-exact)**.
+   - `logo-icon.png`: `487.0 KB` -> **`140.6 KB` (-71.1%)**; `logo-full.png`: `173.7 KB` -> **`50.0 KB` (-71.2%)** (giữ nguyên định dạng PNG hợp lệ).
+   - `atlas/illustration-v2.webp`: `507.9 KB` -> **`385.1 KB` (-24.2%, giữ nguyên `1024×1535` sắc nét)**; `landing/media/hero.webp`: `264.3 KB` -> **`189.7 KB` (-28.2%)**; cùng 5 tệp WebP nặng khác (`stakes`, `gate`, `woodblock`, `classroom-cover`, `bai-1-lien-xo`).
+   - Cập nhật [docs/ASSET_OPTIMIZATION_COMMANDS.md](docs/ASSET_OPTIMIZATION_COMMANDS.md) với bảng kết quả thực tế và lệnh `gltf-transform` / `ffmpeg` cho tài nguyên 3D/audio tương lai.
+2. **Hợp Nhất Nguồn Dữ Liệu & Tối Ưu Code-Splitting (`frontend/`)**:
+   - `frontend/src/data/contentLoader.ts`: Ở bản build production (`import.meta.env.PROD`), nạp trực tiếp từ `./compiled/*.json` kèm fallback tự động về `LAN Offline (IndexedDB)` (`getCachedOfflineJson`), xóa hoàn toàn **13 chunk JS trùng lặp (~652 KB)** giữa `dist/assets/` và `dist/compiled/` trong khi vẫn giữ nguyên Vitest & Vite dev.
+   - `frontend/src/components/LessonPage.tsx`, `Player.tsx` & `routes/atlas.tsx`: Lazy-load `OfflinePackControl`, `MicroRubricBox`, `QaFunnelBox`, `ProceduralPovPlayer`, `Fallback2DScene`, `TimelinePlayer`, `IllustrationAtlas` và tải tên địa danh Atlas động kèm Skeleton `#0A2920`.
+   - `frontend/vite.config.mts`: Cấu hình `manualChunks` tách `vendor-react`, `vendor-router`, `vendor-three` (lazy), `vendor-zod` (lazy) và `atlas-geo-data` (lazy).
+3. **Khóa Ngân Sách Tổng Dung Lượng Trong CI (`scripts/bundle-budget.mjs` & `scripts/validate-content.mjs`)**:
+   - Bổ sung bảng **Top 10 tệp nặng nhất trong `frontend/dist/`**, tổng dung lượng Raw MB & Est. Gzip MB (`warn > 25 MB`, `fail > 35 MB`) và cảnh báo ngay khi có tệp media mới vượt ngân sách.
+   - **Kiểm định**: `npm run verify:all` **PASS (exit 0)**, 175/175 Vitest + 21/21 Backend + 30/30 Atlas + 6/6 Adversarial **PASS 100%**, **0 link ảnh/asset gãy**.
 
 ---
 

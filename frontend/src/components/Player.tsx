@@ -1,7 +1,7 @@
 // The silk-map player: lazy three.js scene plus camera pills, timeline and play controls.
 // One component for every surface (lesson page, stages 2 and 4, editor preview); `prefix` keeps
 // the element ids the E2E suite and docs refer to (#btn-play-original, #timeline-slider-custom…).
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
 import { isFeatureEnabled } from '../config/featureFlags';
 import {
   getTierOverride,
@@ -13,10 +13,30 @@ import { isTimelineMode, type Lesson } from '../lib/lesson-schema';
 import { useDeviceProfile } from '../lib/prefs';
 import { chapterAt, computeLessonDuration, sectionProgress, stageBoundaries } from '../lib/timeline';
 import type { PresetName, SilkMapScene } from '../scene/silk-map';
-import { Fallback2DScene } from './Fallback2DScene';
-import { ProceduralPovPlayer } from './ProceduralPovPlayer';
-import { TimelinePlayer, type SceneHandle, type TimelineLesson } from './TimelinePlayer';
+import type { SceneHandle, TimelineLesson } from './TimelinePlayer';
 import { DongSonWatermark, Icon } from './ui';
+
+const LazyFallback2DScene = lazy(() =>
+  import('./Fallback2DScene').then((m) => ({ default: m.Fallback2DScene }))
+);
+const LazyProceduralPovPlayer = lazy(() =>
+  import('./ProceduralPovPlayer').then((m) => ({ default: m.ProceduralPovPlayer }))
+);
+const LazyTimelinePlayer = lazy(() =>
+  import('./TimelinePlayer').then((m) => ({ default: m.TimelinePlayer }))
+);
+
+function PlayerModeSkeleton({ label }: { label: string }) {
+  return (
+    <div
+      aria-busy="true"
+      className="flex min-h-[16rem] flex-col items-center justify-center gap-3 rounded-2xl border border-[#0A2920]/20 bg-[#0A2920]/5 p-6 text-center"
+    >
+      <span className="h-8 w-8 animate-pulse rounded-full border-3 border-[#0A2920]/25 border-t-[#0A2920]" aria-hidden="true" />
+      <p className="text-sm font-semibold text-[#0A2920]">{label}</p>
+    </div>
+  );
+}
 
 export type { SceneHandle };
 
@@ -494,8 +514,14 @@ export function Player({ lesson, ...rest }: PlayerProps) {
       <>
         {showcase}
         {povToggle}
-        {showProceduralPov && <ProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />}
-        <TimelinePlayer lesson={lesson} {...rest} />
+        {showProceduralPov && (
+          <Suspense fallback={<PlayerModeSkeleton label="Đang tải trình kể chuyện Procedural POV…" />}>
+            <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
+          </Suspense>
+        )}
+        <Suspense fallback={<PlayerModeSkeleton label="Đang tải trục thời gian tương tác…" />}>
+          <LazyTimelinePlayer lesson={lesson} {...rest} />
+        </Suspense>
       </>
     );
   }
@@ -505,19 +531,25 @@ export function Player({ lesson, ...rest }: PlayerProps) {
       <>
         {showcase}
         {povToggle}
-        {showProceduralPov && <ProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />}
-        <Fallback2DScene
-          lesson={{
-            id: lesson.id,
-            title: lesson.title,
-            baseline: lesson.baseline,
-            simulation: lesson.simulation,
-            factions: lesson.factions,
-            sections: lesson.sections,
-            simulationDisclaimer: lesson.simulationDisclaimer
-          }}
-          {...rest}
-        />
+        {showProceduralPov && (
+          <Suspense fallback={<PlayerModeSkeleton label="Đang tải trình kể chuyện Procedural POV…" />}>
+            <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
+          </Suspense>
+        )}
+        <Suspense fallback={<PlayerModeSkeleton label="Đang tải sa bàn 2D nhẹ cho máy cấu hình thấp…" />}>
+          <LazyFallback2DScene
+            lesson={{
+              id: lesson.id,
+              title: lesson.title,
+              baseline: lesson.baseline,
+              simulation: lesson.simulation,
+              factions: lesson.factions,
+              sections: lesson.sections,
+              simulationDisclaimer: lesson.simulationDisclaimer
+            }}
+            {...rest}
+          />
+        </Suspense>
       </>
     );
   }
@@ -526,7 +558,11 @@ export function Player({ lesson, ...rest }: PlayerProps) {
     <>
       {showcase}
       {povToggle}
-      {showProceduralPov && <ProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />}
+      {showProceduralPov && (
+        <Suspense fallback={<PlayerModeSkeleton label="Đang tải trình kể chuyện Procedural POV…" />}>
+          <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
+        </Suspense>
+      )}
       <ScenePlayer
         tier={tier === 2 ? 2 : 1}
         lesson={{

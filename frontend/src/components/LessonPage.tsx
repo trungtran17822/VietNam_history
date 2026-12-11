@@ -1,18 +1,37 @@
 // The lesson page (#/lesson/<id>): projector-sized player, chapters with sources, and the tabs
 // below. Teachers see editing and planning tools; students (and the teacher's preview) do not.
 import { Link, useNavigate } from '@tanstack/react-router';
-import { useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { comparisonRows } from '../lib/comparison';
 import { isTimelineMode, usesOpinionSummary, type Section, type Source, type Status } from '../lib/lesson-schema';
 import { chapterAt, sectionProgress } from '../lib/timeline';
 import { getAllLessons, getLessonProgress, getStudentRun, getVisibleForStudent, saveLesson, saveLessonProgress, type AppLesson } from '../lib/storage';
+import { loadCompiledAtlas } from '../data/contentLoader';
 import { QuizQuestions } from './QuizQuestions';
-import { OfflinePackControl } from './OfflinePackControl';
-import { MicroRubricBox } from './MicroRubricBox';
-import { QaFunnelBox } from './QaFunnelBox';
-import landmarks from '../content/atlas/landmarks.json';
 import { Player, type SceneHandle } from './Player';
 import { DongSonWatermark, Icon, Modal, StatusChip } from './ui';
+
+const LazyOfflinePackControl = lazy(() =>
+  import('./OfflinePackControl').then((m) => ({ default: m.OfflinePackControl }))
+);
+const LazyMicroRubricBox = lazy(() =>
+  import('./MicroRubricBox').then((m) => ({ default: m.MicroRubricBox }))
+);
+const LazyQaFunnelBox = lazy(() =>
+  import('./QaFunnelBox').then((m) => ({ default: m.QaFunnelBox }))
+);
+
+function SectionSkeleton({ label }: { label: string }) {
+  return (
+    <div
+      aria-busy="true"
+      className="mt-4 flex items-center gap-2.5 rounded-xl border border-[#0A2920]/15 bg-white px-4 py-3 text-xs font-medium text-[#0A2920]/75"
+    >
+      <span className="h-3.5 w-3.5 animate-pulse rounded-full bg-[#0A2920]/30" aria-hidden="true" />
+      <span>{label}</span>
+    </div>
+  );
+}
 
 // Stage 2 explores the table, or the timeline for timeline-mode lessons.
 export const lessonStages = (timeline: boolean) => [
@@ -23,9 +42,6 @@ export const lessonStages = (timeline: boolean) => [
   { title: 'So sánh', minutes: 8 },
   { title: 'Củng cố', minutes: 7 }
 ];
-
-// ponytail: names come from landmarks.json only (12 KB gzip, lesson chunk); a province id shows as its id.
-const placeName = (id: string) => landmarks.find((l) => l.id === id)?.name ?? id;
 
 /** Source dialog: book, chapter, quote, note, and the link only when it is HTTPS. */
 export function SourceModal({ source, onClose }: { source: Source | null; onClose: () => void }) {
@@ -66,6 +82,28 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
   const teacher = mode === 'teacher';
   const studentView = mode !== 'teacher';
   const [tab, setTab] = useState(teacher ? 'content' : 'keynotes');
+  const [placeNames, setPlaceNames] = useState<Record<string, string>>({});
+
+  useEffect(() => {
+    if (!lesson.atlasPlaceIds?.length) return;
+    let active = true;
+    loadCompiledAtlas()
+      .then((atlas) => {
+        if (!active) return;
+        const map: Record<string, string> = {};
+        for (const l of atlas.landmarks) map[l.id] = l.name;
+        for (const p of atlas.provinces) map[p.id] = p.name;
+        setPlaceNames(map);
+      })
+      .catch(() => {
+        /* Fallback to place id cleanly */
+      });
+    return () => {
+      active = false;
+    };
+  }, [lesson.atlasPlaceIds]);
+
+  const placeName = (id: string) => placeNames[id] ?? id;
 
   const list = mode === 'student' ? getVisibleForStudent() : getAllLessons();
   const index = list.findIndex((l) => l.id === lesson.id);
@@ -122,7 +160,9 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           )}
         </div>
         <div className="workspace-actions">
-          <OfflinePackControl lessonId={lesson.id} />
+          <Suspense fallback={null}>
+            <LazyOfflinePackControl lessonId={lesson.id} />
+          </Suspense>
           {teacher && (
             <>
               <Link to="/lesson/$id/edit" params={{ id: lesson.id }} className="btn btn-secondary"><Icon name="edit" /> Soạn thảo</Link>
@@ -248,7 +288,9 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           {tab === 'questions' && (
             <>
               <QuizQuestions lesson={lesson} interactive={studentView} record={mode === 'student'} />
-              <MicroRubricBox lessonId={lesson.id} citation={lesson.sourceCitation} />
+              <Suspense fallback={<SectionSkeleton label="Đang tải khung chấm tự luận Micro-Rubric…" />}>
+                <LazyMicroRubricBox lessonId={lesson.id} citation={lesson.sourceCitation} />
+              </Suspense>
             </>
           )}
           {tab === 'simulation' && (
@@ -276,7 +318,9 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           </div>
         )}
       </section>
-      <QaFunnelBox lessonId={lesson.id} />
+      <Suspense fallback={<SectionSkeleton label="Đang tải trợ lý hỏi đáp SGK (Phễu 3 tầng)…" />}>
+        <LazyQaFunnelBox lessonId={lesson.id} />
+      </Suspense>
       <SourceModal source={source} onClose={() => setSource(null)} />
     </main>
   );
