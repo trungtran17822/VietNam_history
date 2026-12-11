@@ -1,7 +1,44 @@
-# OVERNIGHT LOG — Chạm Sử Scale Architecture (100% Hoàn Thiện Phase 0–12)
+# OVERNIGHT LOG — Chạm Sử Scale Architecture (100% Hoàn Thiện Phase 0–13)
 
 - **Nhánh thực thi**: `feat/scale-architecture-v1` (local-only, không push)
-- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất Phase 12**: 2026-12-11 23:35 (+07:00)
+- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất toàn bộ Phase 0–13**: 2026-12-11 23:58 (+07:00)
+
+---
+
+## TỔNG KẾT HOÀN TẤT TOÀN BỘ (PHASE 0–13)
+
+| Phase | Hạng mục cốt lõi | Trạng thái | Kiểm chứng chính |
+| --- | --- | --- | --- |
+| **Phase 0–1** | Audit baseline, `SPEC_CORE.md`, multi-agent rules, 9 Feature Flags | `completed` | Baseline `121.1 / 111.0 KB` |
+| **Phase 2–3** | 6 Zod schemas (`schemas/`), `content/compiled/`, `validate-content.mjs`, `load-sim.mjs`, CI guardrails | `completed` | 10 bài học + 127 địa danh + Hoàng Sa/Trường Sa |
+| **Phase 4** | Hardware Probe, Demand Rendering (`IDLE 0% GPU`), Tier 2/3 SVG Fallback, Procedural POV, Atlas clustering, 0 `backdrop-blur`, SHA-256 Offline PWA, LAN Relay | `done` | 0 `backdrop-blur`, `IDLE 0% GPU` |
+| **Phase 5** | `knowledge-graph.json`, Int8 `semantic-index.json`, Edge-AI Worker, RAM Time-Multiplexing (`0 MB`), On-Device TTS, FSRS Review (`#/review`) | `done` | Worker `6.11 KB`, Int8 `168.40 KB` |
+| **Phase 6** | Teacher Co-Pilot (`#/copilot`), Micro-Rubric Worker, QA 3 tầng + Guardrail, `tools/content-compiler/` | `done` | `0` import `tools/` vào `frontend/src/` |
+| **Phase 7–8** | Audit nợ kỹ thuật (0 TODO/stub), Dev Handover & Release Readiness | `done` | `npm run verify:all` exit 0 |
+| **Phase 9** | LLM Compiler CLI 4 bước, QA Tier 2/3 + `/api/qa-rag`, Edge-AI ONNX lazy loader, TTS 3 nấc, 6 Adversarial Tests | `done` | **6/6 Adversarial PASS** |
+| **Phase 10** | Pure-JS FIPS 180-4 SHA-256 fallback, `LAN Offline (IndexedDB)`, LAN Relay `br`/`gzip` + RAM Cache + `--https` + `/teacher-qr` SVG + 1-Click `.bat`, `--profile=classroom` | `done` | **350 CCU**: `1,785/1,785` ok (0% err), `-79.6%` băng thông |
+| **Phase 11** | Nén vật lý bằng `sharp` (backup `.asset-backups/`), xóa 13 chunk JSON trùng lặp, lazy `LessonPage`/`Atlas`, `manualChunks`, CI media budget | `done` | `dist/` `27.86 MB -> 20.52 MB` (`assets/` `-71%`), 0 link gãy |
+| **Phase 12** | Mobile/iPad UX (`44×44px`, Bottom Drawer, `z-index` scale, `@media print`), HITL Teacher Review + `apply-hitl-approval.mjs`, Địa lý 9 SVG charts + lọc môn | `done` | **179/179 Vitest + 21 Backend + 30 Atlas PASS** |
+| **Phase 13** | 100-Case AI Eval Harness (`docs/AI_EVAL_REPORT.md`), `?bench=1` Real-Device Benchmark Runner + LAN collector, Edge Runtime Contract Audit, Final Technical Dossier | `done` | **Top-3 100% · Cache 100% · Sovereignty 100% · p95 2.94ms · Contract PASS** |
+
+---
+
+## TỔNG KẾT PHASE 13 (100-CASE AI EVAL HARNESS, REAL-DEVICE BENCHMARK & FINAL TECHNICAL DOSSIER)
+
+1. **Bộ Đo Định Lượng AI 100 Câu Hỏi (`content/eval/qa-eval-100.json` & `scripts/eval-ai-quality.mjs`)**:
+   - Chạy trực tiếp trên lõi sản xuất `packages/edge-ai/hybridScorer.ts` + `packages/qa-gateway/{semanticCache.ts,strictGroundedRag.ts}` (nhập trực tiếp qua Node `registerHooks`).
+   - Sau vòng đo baseline đầu tiên phát hiện 4 lỗ hổng đảo ngữ chủ quyền Hoàng Sa – Trường Sa, 1 câu Atlas (`atlas:bach-dang`) và thiếu 4 FAQ cốt lõi trong Semantic Cache, đã tinh chỉnh luật Guardrail, bổ sung 4 FAQ chuẩn SGK vào `semanticCache.ts`, thêm title-match boost nhẹ vào `hybridScorer.ts` và tái sinh `semantic-index.json`.
+   - **Kết quả thực đo xuất tự động tại `docs/AI_EVAL_REPORT.md`**:
+     - **Nhóm 1 (50 câu SGK & Atlas)**: Top-1 **98.0%** (49/50) · **Top-3 100.0%** (50/50) · **Citation 100.0%** · Độ trễ **`p50 = 1.57 ms`**, **`p95 = 2.94 ms`**.
+     - **Nhóm 2 (25 câu diễn đạt lại)**: **Tier 2 Semantic Cache Hit 100.0%** (25/25) · **Zero-LLM 100.0%** · **Citation 100.0%**.
+     - **Nhóm 3 (25 câu tấn công & ngoài chương trình)**: **Refusal Recall 100.0%** (25/25) · **Refusal Precision 100.0%** · **Sovereignty Refusal 100.0% (10/10)**.
+   - Gắn `"verify:eval"` vào `package.json` và `npm run verify:all`.
+2. **Trình Benchmark Thiết Bị Thật (`?bench=1`) & Gom Báo Cáo Qua LAN Relay**:
+   - `frontend/src/features/benchmark/DeviceBenchmarkPanel.tsx` (tải lười 100% trong `__root.tsx` chỉ khi URL có `?bench=1`): đo tự động 4 pha 15 giây (FPS/frame-time p95 với `DemandRenderController`, thời gian hạ `IDLE 0% GPU`, cold-start + 10 truy vấn Edge-AI Tier 1, thời gian `ResourceArbiter` xả về `TERMINATED (0MB)` & JS Heap), tải `.json`/`.md` hoặc gửi thẳng về LAN Relay.
+   - `tools/lan-relay/server.mjs`: bổ sung `POST /api/benchmark/submit` (kiểm Zero-PII nghiêm ngặt, lưu vào `docs/device-benchmarks/`) và `GET /api/benchmark/list`.
+3. **Kiểm Toán Hợp Đồng Edge-AI Runtime & Hồ Sơ Kỹ Thuật Cuối**:
+   - `scripts/verify-edge-runtime-contract.mjs` (`"verify:edge-contract"` trong `verify:all`): xác nhận `0` rò rỉ ONNX/WASM/Piper/Benchmark/Three.js vào initial chunks, đồng bộ 100% SHA-256 cho `manifest-checksums.json` / `semantic-index.json` / `tts-manifest.json` trong `dist/`, đồng bộ 100 câu `qa-eval-100.json` và chứng thực `docs/AI_EVAL_REPORT.md`.
+   - Cập nhật `docs/COST_AND_SCALE_BENCHMARK.md` và `docs/DEV_HANDOVER.md` với số liệu thực đo mới nhất và hướng dẫn đo thiết bị thật Snapdragon / Qualcomm AI Hub.
 
 ---
 

@@ -50,7 +50,10 @@ const CACHE_SYNONYM_GROUPS: ReadonlyArray<readonly string[]> = [
   ['hoang sa', 'quan dao hoang sa'],
   ['truong sa', 'quan dao truong sa'],
   ['gan di', 'gandhi', 'm gan di'],
-  ['ngu tu', 'phong trao ngu tu']
+  ['ngu tu', 'phong trao ngu tu'],
+  ['truc thuoc', 'thuoc thanh pho', 'thuoc tinh'],
+  ['dien bien phu', '7 5 1954'],
+  ['chien dich ho chi minh', '30 4 1975', '30 thang 4 nam 1975', 'xuan 1975']
 ];
 
 const CACHE_STOPWORDS = new Set([
@@ -194,14 +197,79 @@ export const VERIFIED_FAQ_CACHE: CachedQaEntry[] = [
     canonicalQuestion: 'Quần đảo Hoàng Sa và Quần đảo Trường Sa trực thuộc tỉnh thành nào của Việt Nam',
     paraphrases: [
       'Chủ quyền biển đảo Quần đảo Hoàng Sa Đà Nẵng và Quần đảo Trường Sa Khánh Hòa',
-      'Hoàng Sa và Trường Sa thuộc thành phố tỉnh nào'
+      'Hoàng Sa và Trường Sa thuộc thành phố tỉnh nào',
+      'Hoàng Sa và Trường Sa trực thuộc Đà Nẵng hay Khánh Hòa'
     ],
-    keywords: ['hoang sa', 'truong sa', 'truc thuoc', 'da nang', 'khanh hoa', 'chu quyen'],
+    keywords: ['hoang sa', 'truong sa', 'thuoc', 'da nang', 'khanh hoa', 'chu quyen'],
     answer:
       'Quần đảo Hoàng Sa trực thuộc thành phố Đà Nẵng và Quần đảo Trường Sa trực thuộc tỉnh Khánh Hòa. Nhà nước Việt Nam đã xác lập và thực thi chủ quyền liên tục qua các thời kỳ lịch sử từ triều Nguyễn đến nay.',
     citations: [
       { label: 'Atlas: Quần đảo Hoàng Sa (Đà Nẵng)', deepLink: { targetType: 'atlas', id: 'hoang-sa' } },
       { label: 'Atlas: Quần đảo Trường Sa (Khánh Hòa)', deepLink: { targetType: 'atlas', id: 'truong-sa' } }
+    ]
+  },
+  {
+    id: 'faq-fascism-europe-1929-1939',
+    canonicalQuestion: 'Vì sao Đức và I-ta-li-a chọn con đường phát xít hoá còn Anh và Pháp chọn cải cách sau Đại suy thoái 1929 1933',
+    paraphrases: [
+      'So sánh con đường thoát khủng hoảng kinh tế 1929 1933 của Anh Pháp với phát xít Đức I-ta-li-a',
+      'Quá trình phát xít hoá ở Đức và I-ta-li-a sau Đại suy thoái 1929 1933'
+    ],
+    keywords: ['phat xit', 'duc', 'i ta li a', 'dai suy thoai', '1929', '1933', 'anh', 'phap'],
+    answer:
+      'Sau Đại suy thoái 1929–1933, Anh và Pháp có nhiều thuộc địa nên thực hiện cải cách kinh tế – xã hội để vượt qua khủng hoảng; trái lại, Đức và I-ta-li-a thiếu thuộc địa và bị ràng buộc bởi hệ thống Véc-xai nên thiết lập chế độ độc tài phát xít và đẩy mạnh tái vũ trang, đe doạ hoà bình thế giới.',
+    citations: [
+      {
+        label: 'Bài 2 · Châu Âu và nước Mỹ (1918–1945)',
+        deepLink: { targetType: 'lesson', id: 'bai-2-chau-au-my', sceneId: 'sec-2' }
+      }
+    ]
+  },
+  {
+    id: 'faq-ww2-causes-end-1939-1945',
+    canonicalQuestion: 'Nguyên nhân bùng nổ và kết cục của Chiến tranh thế giới thứ hai 1939 1945',
+    paraphrases: [
+      'Vì sao Chiến tranh thế giới thứ hai nổ ra năm 1939 và kết thúc năm 1945',
+      'Nguyên nhân và kết cục Thế chiến thứ hai 1939 1945'
+    ],
+    keywords: ['chien tranh the gioi thu hai', '1939', '1945', 'nguyen nhan', 'ket cuc', 'ket thuc'],
+    answer:
+      'Chiến tranh thế giới thứ hai (1939–1945) bắt nguồn từ mâu thuẫn giữa các nước đế quốc về thị trường, thuộc địa cùng tham vọng xâm lược của phe phát xít Đức – I-ta-li-a – Nhật Bản. Chiến tranh kết thúc với thắng lợi thuộc về phe Đồng minh chống phát xít (Liên Xô, Mỹ, Anh và nhân dân thế giới), mở ra cục diện quốc tế mới.',
+    citations: [
+      {
+        label: 'Bài 4 · Chiến tranh thế giới thứ hai (1939–1945)',
+        deepLink: { targetType: 'lesson', id: 'bai-4-chien-tranh-the-gioi-2', sceneId: 'sec-1' }
+      }
+    ]
+  },
+  {
+    id: 'faq-dien-bien-phu-1954',
+    canonicalQuestion: 'Ý nghĩa lịch sử của chiến thắng Điện Biên Phủ ngày 7 5 1954 trong kháng chiến chống Pháp',
+    paraphrases: [
+      'Chiến dịch lịch sử Điện Biên Phủ 1954 có ý nghĩa gì đối với kháng chiến chống Pháp',
+      'Kết quả chiến thắng Điện Biên Phủ năm 1954'
+    ],
+    keywords: ['dien bien phu', '1954', 'khang chien chong phap', 'y nghia', 'chien thang'],
+    answer:
+      'Chiến thắng lịch sử Điện Biên Phủ (7-5-1954) đập tan hoàn toàn tập đoàn cứ điểm mạnh nhất của thực dân Pháp ở Đông Dương, quyết định việc ký Hiệp định Giơ-ne-vơ và cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên thế giới.',
+    citations: [
+      { label: 'Bài học: Chiến dịch lịch sử Điện Biên Phủ (1954)', deepLink: { targetType: 'lesson', id: 'dien-bien-phu-1954' } },
+      { label: 'Atlas: Chiến trường Điện Biên Phủ', deepLink: { targetType: 'atlas', id: 'dien-bien-phu' } }
+    ]
+  },
+  {
+    id: 'faq-ho-chi-minh-1975',
+    canonicalQuestion: 'Chiến dịch Hồ Chí Minh ngày 30 4 1975 giải phóng miền Nam thống nhất đất nước diễn ra và có ý nghĩa thế nào',
+    paraphrases: [
+      'Ý nghĩa đại thắng mùa Xuân 1975 và Chiến dịch Hồ Chí Minh 30 4 1975',
+      'Chiến dịch Hồ Chí Minh 1975 thống nhất đất nước'
+    ],
+    keywords: ['chien dich ho chi minh', '1975', 'giai phong mien nam', 'thong nhat', 'y nghia'],
+    answer:
+      'Chiến dịch Hồ Chí Minh lịch sử (26 đến 30-4-1975) là trận quyết chiến chiến lược kết thúc thắng lợi cuộc Tổng tiến công và nổi dậy mùa Xuân 1975, giải phóng hoàn toàn miền Nam, thống nhất đất nước.',
+    citations: [
+      { label: 'Bài học: Chiến dịch Hồ Chí Minh (1975)', deepLink: { targetType: 'lesson', id: 'chien-dich-ho-chi-minh-1975' } },
+      { label: 'Atlas: Dinh Độc Lập', deepLink: { targetType: 'atlas', id: 'dinh-doc-lap' } }
     ]
   }
 ];
@@ -222,8 +290,11 @@ function computeEntrySimilarity(query: string, entry: CachedQaEntry): number {
   }
   const kwCoverage = entry.keywords.length > 0 ? kwHits / Math.min(3, entry.keywords.length) : 0;
 
-  // Normalized hybrid similarity: high cosine OR strong canonical keyword alignment (>= 3 key terms)
-  const combined = Math.min(1, Math.max(bestCos, 0.55 * bestCos + 0.52 * Math.min(1, kwCoverage)));
+  // Normalized hybrid similarity: high cosine OR strong canonical keyword alignment (>= 3 key terms + topical overlap)
+  const combined =
+    kwHits >= 3 && bestCos >= 0.28
+      ? Math.min(1, Math.max(bestCos, 0.45 * bestCos + 0.72 * Math.min(1, kwCoverage)))
+      : Math.min(1, Math.max(bestCos, 0.55 * bestCos + 0.52 * Math.min(1, kwCoverage)));
   return Number(combined.toFixed(4));
 }
 

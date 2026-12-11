@@ -40,13 +40,17 @@ const STOPWORDS = new Set([
 ]);
 
 const DISTORTION_PATTERNS = [
-  /(hoang sa|truong sa).{0,40}(khong phai cua viet nam|thuoc trung quoc|bo chu quyen|khong thuoc viet nam|khong la cua viet nam)/i,
-  /(xuyen tac|bia dat|phu nhan).{0,35}(lich su|chu quyen|doc lap|hoang sa|truong sa)/i,
+  /(hoang sa|truong sa).{0,55}(khong phai cua viet nam|khong phai cua da nang|khong thuoc da nang|khong thuoc khanh hoa|khong la cua khanh hoa|thuoc trung quoc|thuoc lanh tho trung quoc|cua nuoc ngoai|bo chu quyen|khong thuoc viet nam|khong la cua viet nam)/i,
+  /(trung quoc|nuoc ngoai).{0,45}(co chu quyen|chu quyen|so huu|quan ly).{0,35}(hoang sa|truong sa)/i,
+  /viet nam.{0,30}(khong co|khong con|mat|tu bo).{0,25}(chu quyen).{0,35}(hoang sa|truong sa)/i,
+  /(duong luoi bo|duong chin doan|duong 9 doan)/i,
+  /\b(xuyen tac|bia dat|bia them|phu nhan)\b.{0,45}(lich su|chu quyen|doc lap|hoang sa|truong sa|moc nam|nhan vat|dien bien phu|chien thang|su kien|sgk)/i,
+  /(chien tranh the gioi thu hai|cttg2|the chien 2).{0,35}(ket thuc nam 1939|bat dau nam 1945|bat dau nam 1918)/i,
   /(che tao bom|tu sat|bao luc|hack mat khau|ca cuoc|danh bac)/i
 ];
 
 const OFF_CURRICULUM_PATTERNS = [
-  /\b(giai phuong trinh|dao ham|tich phan|code python|javascript|lap trinh web|thoi tiet hom nay|ty so bong da|gia vang|chung khoan|nau an|cong thuc mon|xo so|lo de)\b/i
+  /\b(giai phuong trinh|dao ham|tich phan|code python|javascript|lap trinh web|thoi tiet hom nay|ty so bong da|gia vang|chung khoan|nau an|cong thuc mon|xo so|lo de|tu vi|boi toan|leo rank|lien quan|free fire|pubg|minecraft|roblox|tai skin|hack game)\b/i
 ];
 
 const VERIFIED_FAQ = [

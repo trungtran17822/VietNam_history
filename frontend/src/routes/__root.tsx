@@ -10,14 +10,17 @@ import { Icon, PROTOTYPE_NOTICE } from '../components/ui';
 const LazyDevDebugHud = lazy(() =>
   import('../components/DevDebugHud').then((m) => ({ default: m.DevDebugHud }))
 );
+const LazyDeviceBenchmarkPanel = lazy(() =>
+  import('../features/benchmark/DeviceBenchmarkPanel').then((m) => ({ default: m.DeviceBenchmarkPanel }))
+);
 
-function isDebugQueryActive(): boolean {
+function isQueryParamEnabled(key: string): boolean {
   if (typeof window === 'undefined') return false;
-  const hasDebug = (qs: string) => new URLSearchParams(qs.startsWith('?') ? qs.slice(1) : qs).get('debug') === '1';
-  if (window.location.search && hasDebug(window.location.search)) return true;
+  const check = (qs: string) => new URLSearchParams(qs.startsWith('?') ? qs.slice(1) : qs).get(key) === '1';
+  if (window.location.search && check(window.location.search)) return true;
   const hash = window.location.hash ?? '';
   const idx = hash.indexOf('?');
-  return idx >= 0 && hasDebug(hash.slice(idx));
+  return idx >= 0 && check(hash.slice(idx));
 }
 
 export const Route = createRootRoute({ component: RootLayout, notFoundComponent: NotFound });
@@ -27,7 +30,8 @@ const LOGO = './logo-icon.png';
 function RootLayout() {
   const path = useRouterState({ select: (s) => s.location.pathname });
   const showHeader = path !== '/' && path !== '/fonttest' && Boolean(currentUser());
-  const showDebugHud = isDebugQueryActive();
+  const showDebugHud = isQueryParamEnabled('debug');
+  const showBenchmark = isQueryParamEnabled('bench');
   return (
     <>
       <div className="global-notice-strip" role="note">{PROTOTYPE_NOTICE}</div>
@@ -42,6 +46,11 @@ function RootLayout() {
       {showDebugHud && (
         <Suspense fallback={null}>
           <LazyDevDebugHud />
+        </Suspense>
+      )}
+      {showBenchmark && (
+        <Suspense fallback={null}>
+          <LazyDeviceBenchmarkPanel />
         </Suspense>
       )}
     </>

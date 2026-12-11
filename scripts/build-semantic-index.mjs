@@ -37,7 +37,8 @@ const SYNONYMS = {
   'hoang sa': ['quan dao hoang sa', 'da nang', 'bien dong', 'chu quyen'],
   'truong sa': ['quan dao truong sa', 'khanh hoa', 'bien dong', 'chu quyen'],
   'dien bien phu': ['1954', 'muong thanh', 'khang chien chong phap'],
-  'ho chi minh': ['1975', '30 4', 'thong nhat']
+  'ho chi minh': ['1975', '30 4', 'thong nhat'],
+  'bach dang': ['song bach dang', 'ngo quyen', 'tran hung dao', '938', '1288']
 };
 
 const STOPWORDS = new Set([

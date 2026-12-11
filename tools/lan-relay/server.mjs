@@ -34,6 +34,21 @@ const distDir = path.join(rootDir, 'frontend', 'dist');
 const compiledDir = path.join(rootDir, 'content', 'compiled');
 const dataDir = path.join(__dirname, '.data');
 const snapshotPath = path.join(dataDir, 'telemetry-snapshot.json');
+const deviceBenchmarksDir = path.join(rootDir, 'docs', 'device-benchmarks');
+
+const FORBIDDEN_PII_KEYS = new Set([
+  'name',
+  'studentName',
+  'fullName',
+  'email',
+  'studentEmail',
+  'phone',
+  'ip',
+  'ipAddress',
+  'studentId',
+  'cookie',
+  'deviceId'
+]);
 
 const ALLOWED_KEYS = new Set([
   'classCode',
@@ -121,6 +136,38 @@ export function validateTelemetryRecord(record) {
   }
   if (typeof record.timestamp !== 'string' || Number.isNaN(Date.parse(record.timestamp))) {
     return 'Invalid ISO timestamp';
+  }
+  return null;
+}
+
+/** Strictly validate Zero-PII Real-Device Benchmark payload for `POST /api/benchmark/submit`. */
+export function validateBenchmarkReport(report) {
+  if (!report || typeof report !== 'object' || Array.isArray(report)) {
+    return 'Benchmark payload must be a JSON object';
+  }
+  const hasForbiddenKey = (obj) => {
+    if (!obj || typeof obj !== 'object') return null;
+    for (const [k, v] of Object.entries(obj)) {
+      if (FORBIDDEN_PII_KEYS.has(k)) return k;
+      if (v && typeof v === 'object' && !Array.isArray(v)) {
+        const nested = hasForbiddenKey(v);
+        if (nested) return nested;
+      }
+    }
+    return null;
+  };
+  const piiKey = hasForbiddenKey(report);
+  if (piiKey) return `Zero-PII violation: forbidden field "${piiKey}"`;
+  if (report.zeroPii !== true) return 'Benchmark payload must declare zeroPii: true';
+  if (typeof report.timestamp !== 'string' || Number.isNaN(Date.parse(report.timestamp))) {
+    return 'Invalid ISO timestamp';
+  }
+  const tier = report.hardware?.detectedTier;
+  if (tier !== 1 && tier !== 2 && tier !== 3) {
+    return 'hardware.detectedTier must be 1, 2, or 3';
+  }
+  if (!report.phases || typeof report.phases !== 'object') {
+    return 'Missing benchmark phases metrics';
   }
   return null;
 }
@@ -709,6 +756,8 @@ function cacheHeaderFor(pathname) {
 
 export function createRelayServer(options = {}) {
   const store = options.store ?? new RelayStore(options.snapshotPath ?? snapshotPath);
+  const benchmarkDir = options.benchmarkDir ?? deviceBenchmarksDir;
+  const collectedBenchmarks = [];
   const staticCache = new StaticCompressionCache();
   const startedAt = Date.now();
   const port = options.port ?? Number(process.env.PORT || 4173);
@@ -820,6 +869,78 @@ export function createRelayServer(options = {}) {
       } catch (err) {
         sendJson(req, res, err?.statusCode === 413 ? 413 : 400, { error: err?.message || 'QA RAG error' });
       }
+      return;
+    }
+
+    // 3C. POST /api/benchmark/submit (Zero-PII real-device telemetry collector from ?bench=1)
+    if (method === 'POST' && pathname === '/api/benchmark/submit') {
+      try {
+        const raw = await readBody(req);
+        const report = JSON.parse(raw);
+        const err = validateBenchmarkReport(report);
+        if (err) {
+          sendJson(req, res, 400, { error: err });
+          return;
+        }
+        const safeTs = report.timestamp.replace(/[:.]/g, '-').replace(/[^A-Za-z0-9-]/g, '');
+        const fileName = `${safeTs}-tier${report.hardware.detectedTier}.json`;
+        let persisted = false;
+        try {
+          fs.mkdirSync(benchmarkDir, { recursive: true });
+          fs.writeFileSync(path.join(benchmarkDir, fileName), JSON.stringify(report, null, 2) + '\n', 'utf8');
+          persisted = true;
+        } catch {
+          // Read-only environment: keep in-memory gracefully
+        }
+        collectedBenchmarks.push({
+          fileName,
+          timestamp: report.timestamp,
+          tier: report.hardware.detectedTier,
+          userAgentSummary: String(report.userAgentSummary ?? 'Unknown').slice(0, 80),
+          avgFps: report.phases?.renderLoop?.avgFps ?? null,
+          edgeAiP95Ms: report.phases?.edgeAiWorker?.queryP95Ms ?? null,
+          persisted
+        });
+        sendJson(req, res, 201, {
+          ok: true,
+          zeroPii: true,
+          savedAs: persisted ? `docs/device-benchmarks/${fileName}` : 'memory-only',
+          totalCollected: collectedBenchmarks.length
+        });
+      } catch (err) {
+        const code = err?.statusCode === 413 ? 413 : 400;
+        sendJson(req, res, code, { error: err?.message || 'Invalid benchmark report JSON' });
+      }
+      return;
+    }
+
+    // 3D. GET /api/benchmark/list (List collected Zero-PII device benchmark reports)
+    if ((method === 'GET' || method === 'HEAD') && pathname === '/api/benchmark/list') {
+      const fromDisk = [];
+      if (fs.existsSync(benchmarkDir)) {
+        for (const f of fs.readdirSync(benchmarkDir).filter((n) => n.endsWith('.json')).sort()) {
+          try {
+            const parsed = JSON.parse(fs.readFileSync(path.join(benchmarkDir, f), 'utf8'));
+            fromDisk.push({
+              fileName: f,
+              timestamp: parsed.timestamp,
+              tier: parsed.hardware?.detectedTier ?? null,
+              userAgentSummary: parsed.userAgentSummary ?? 'Unknown',
+              avgFps: parsed.phases?.renderLoop?.avgFps ?? null,
+              edgeAiP95Ms: parsed.phases?.edgeAiWorker?.queryP95Ms ?? null
+            });
+          } catch {
+            // Skip malformed file
+          }
+        }
+      }
+      const seen = new Set(fromDisk.map((x) => x.fileName));
+      const merged = [...fromDisk, ...collectedBenchmarks.filter((x) => !seen.has(x.fileName))];
+      sendJson(req, res, 200, {
+        zeroPii: true,
+        count: merged.length,
+        devices: merged
+      });
       return;
     }
 

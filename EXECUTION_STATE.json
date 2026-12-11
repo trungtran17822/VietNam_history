@@ -1,8 +1,8 @@
 {
   "project": "cham-su",
   "branch": "feat/scale-architecture-v1",
-  "stage": "9/9",
-  "updatedAt": "2026-12-11T23:35:00+07:00",
+  "stage": "10/10",
+  "updatedAt": "2026-12-11T23:58:30+07:00",
   "baseline": {
     "buildCommand": "npm run build",
     "outputDirectory": "frontend/dist",
@@ -113,11 +113,20 @@
       "commitMessage": "feat(phase-12): polish mobile ipad ux add hitl teacher review workflow and enrich grade-9 geography",
       "completedAt": "2026-12-11T23:35:00+07:00"
     },
-    "12": "done"
+    "12": "done",
+    "phase_13": {
+      "name": "100-Case AI Eval Harness, Real-Device Telemetry Collector & Final Technical Dossier",
+      "status": "done",
+      "commitMessage": "feat(phase-13): add 100-case ai eval harness real-device benchmark runner and final technical dossier",
+      "completedAt": "2026-12-11T23:58:30+07:00"
+    },
+    "13": "done"
   },
   "finalVerification": {
     "verifyAll": "pass (exit 0)",
     "verifyAdversarial": "6/6 pass",
+    "verifyEval100": "PASS (G1 Top-1=98%, Top-3=100%, Citation=100%, p95=2.94ms; G2 CacheHit=100%, ZeroLLM=100%; G3 Refusal=100%, Sovereignty=100%)",
+    "verifyEdgeContract": "pass (0 leaks, 100% SHA-256 & eval sync)",
     "vitestUnit": "179/179 pass (17 files)",
     "backendUnit": "21/21 pass",
     "atlasTests": "30/30 pass",
@@ -128,17 +137,17 @@
     "backdropBlurCount": 0,
     "initialJsGzipKB": {
       "indexHtml": 121.3,
-      "classroomHtml": 115.3,
+      "classroomHtml": 115.4,
       "budgetKB": 200
     },
     "payloadSizesKB": {
       "knowledgeGraph": 97.15,
-      "semanticIndexInt8": 168.33,
+      "semanticIndexInt8": 168.40,
       "ttsManifestScenes": 46,
       "compiledManifestFiles": 15,
-      "totalDist": 20994.09,
+      "totalDist": 21013.45,
       "totalDistEstGzip": 17960.96,
-      "assetsDir": 2731.97,
+      "assetsDir": 2751.25,
       "lessonPageChunkRaw": 39.44,
       "silkMapAppChunkRaw": 85.67,
       "vendorThreeLazyChunkRaw": 535.02

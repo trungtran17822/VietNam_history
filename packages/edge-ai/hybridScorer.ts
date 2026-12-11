@@ -189,6 +189,7 @@ export function queryHybridSemanticIndex(
   const b = 0.75;
   const avgLen = Math.max(1, index.avgDocLen);
 
+  const foldedQuery = foldVietnamese(query);
   const scored: SemanticHit[] = [];
 
   for (const doc of index.docs) {
@@ -216,7 +217,9 @@ export function queryHybridSemanticIndex(
     }
 
     const cosine = Math.max(0, cosineInt8(qVec, doc.vec));
-    const score = Number((0.48 * bm25 + 0.27 * bigramOverlap + 0.25 * cosine).toFixed(4));
+    const foldedTitle = foldVietnamese(doc.title);
+    const titleBoost = foldedTitle.length >= 6 && foldedQuery.includes(foldedTitle) ? 0.14 : 0;
+    const score = Number(Math.min(1, 0.48 * bm25 + 0.27 * bigramOverlap + 0.25 * cosine + titleBoost).toFixed(4));
     if (score > 0.08) {
       scored.push({
         id: doc.id,
