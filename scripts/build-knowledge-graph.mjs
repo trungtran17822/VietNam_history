@@ -21,21 +21,56 @@ const lessonsDir = path.join(compiledDir, 'lessons');
 const atlasPath = path.join(compiledDir, 'atlas.json');
 const outPath = path.join(compiledDir, 'knowledge-graph.json');
 
-const SGK_LESSON_IDS = [
+const CORE_SGK_LESSON_IDS = [
   'bai-1-lien-xo',
   'bai-2-chau-au-my',
   'bai-3-chau-a',
   'bai-4-chien-tranh-the-gioi-2'
 ];
 
-// Curated verbatim historical figures verified directly inside the 4 SGK lesson texts
+function compareLessonIds(a, b) {
+  const rank = (id) => {
+    const bai = /^bai-(\d+)-/.exec(id);
+    if (bai) return [0, Number(bai[1]), id];
+    const cd = /^chu-de-(\d+)-/.exec(id);
+    if (cd) return [1, Number(cd[1]), id];
+    return [2, 0, id];
+  };
+  const ra = rank(a);
+  const rb = rank(b);
+  if (ra[0] !== rb[0]) return ra[0] - rb[0];
+  if (ra[1] !== rb[1]) return ra[1] - rb[1];
+  return ra[2].localeCompare(rb[2]);
+}
+
+function isSgkGrade9LessonId(id) {
+  return id.startsWith('bai-') || id.startsWith('chu-de-');
+}
+
+// Curated verbatim historical figures verified directly inside SGK Grade 9 lesson texts
 const VERIFIED_SGK_FIGURES = [
   { id: 'person:lenin', label: 'V. I. Lênin', match: 'Lênin', lessonId: 'bai-1-lien-xo', sceneId: 'sec-1' },
   { id: 'person:roosevelt', label: 'F. Ru-dơ-ven', match: 'Ru-dơ-ven', lessonId: 'bai-2-chau-au-my', sceneId: 'sec-3' },
   { id: 'person:hitler', label: 'A. Hít-le', match: 'Hít-le', lessonId: 'bai-2-chau-au-my', sceneId: 'sec-2' },
   { id: 'person:mussolini', label: 'Mút-xô-li-ni', match: 'Mút-xô-li-ni', lessonId: 'bai-4-chien-tranh-the-gioi-2', sceneId: 'sec-2' },
   { id: 'person:gandhi', label: 'M. Gan-đi', match: 'Gan-đi', lessonId: 'bai-3-chau-a', sceneId: 'sec-3' },
-  { id: 'person:ton-trung-son', label: 'Tôn Trung Sơn', match: 'Tôn Trung Sơn', lessonId: 'bai-3-chau-a', sceneId: 'sec-2' }
+  { id: 'person:ton-trung-son', label: 'Tôn Trung Sơn', match: 'Tôn Trung Sơn', lessonId: 'bai-3-chau-a', sceneId: 'sec-2' },
+  { id: 'person:phan-boi-chau', label: 'Phan Bội Châu', match: 'Phan Bội Châu', lessonId: 'bai-5-phong-trao-1918-1930', sceneId: 'sec-1' },
+  { id: 'person:phan-chau-trinh', label: 'Phan Châu Trinh', match: 'Phan Châu Trinh', lessonId: 'bai-5-phong-trao-1918-1930', sceneId: 'sec-1' },
+  { id: 'person:nguyen-thai-hoc', label: 'Nguyễn Thái Học', match: 'Nguyễn Thái Học', lessonId: 'bai-5-phong-trao-1918-1930', sceneId: 'sec-3' },
+  { id: 'person:nguyen-ai-quoc', label: 'Nguyễn Ái Quốc – Hồ Chí Minh', match: 'Nguyễn Ái Quốc', lessonId: 'bai-6-nguyen-ai-quoc-thanh-lap-dang', sceneId: 'sec-1' },
+  { id: 'person:nguyen-an-ninh', label: 'Nguyễn An Ninh', match: 'Nguyễn An Ninh', lessonId: 'bai-7-phong-trao-1930-1939', sceneId: 'sec-2' },
+  { id: 'person:gorbachev', label: 'M. Goóc-ba-chốp', match: 'Goóc-ba-chốp', lessonId: 'bai-10-lien-xo-dong-au-1945-1991', sceneId: 'sec-3' },
+  { id: 'person:martin-luther-king', label: 'Mác-tin Lu-thơ Kinh', match: 'Mác-tin Lu-thơ Kinh', lessonId: 'bai-11-my-tay-au-1945-1991', sceneId: 'sec-1' },
+  { id: 'person:fidel-castro', label: 'Phi-đen Cát-xtơ-rô', match: 'Phi-đen Cát-xtơ-rô', lessonId: 'bai-12-my-la-tinh-1945-1991', sceneId: 'sec-2' },
+  { id: 'person:dang-tieu-binh', label: 'Đặng Tiểu Bình', match: 'Đặng Tiểu Bình', lessonId: 'bai-13-chau-a-1945-1991', sceneId: 'sec-2' },
+  { id: 'person:ly-quang-dieu', label: 'Lý Quang Diệu', match: 'Lý Quang Diệu', lessonId: 'bai-13-chau-a-1945-1991', sceneId: 'sec-4' },
+  { id: 'person:trinh-van-bo', label: 'Trịnh Văn Bô', match: 'Trịnh Văn Bô', lessonId: 'bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946', sceneId: 'sec-1' },
+  { id: 'person:truong-chinh', label: 'Trường Chinh', match: 'Trường Chinh', lessonId: 'bai-15-khang-chien-chong-phap-1946-1950', sceneId: 'sec-1' },
+  { id: 'person:vo-nguyen-giap', label: 'Đại tướng Võ Nguyên Giáp', match: 'Võ Nguyên Giáp', lessonId: 'bai-16-khang-chien-chong-phap-1951-1954', sceneId: 'sec-3' },
+  { id: 'person:tran-dai-nghia', label: 'Trần Đại Nghĩa', match: 'Trần Đại Nghĩa', lessonId: 'bai-16-khang-chien-chong-phap-1951-1954', sceneId: 'sec-1' },
+  { id: 'person:nguyen-van-linh', label: 'Nguyễn Văn Linh', match: 'Nguyễn Văn Linh', lessonId: 'bai-19-viet-nam-1976-1991', sceneId: 'sec-4' },
+  { id: 'person:le-quy-don', label: 'Lê Quý Đôn', match: 'Lê Quý Đôn', lessonId: 'chu-de-3-chu-quyen-bien-dong', sceneId: 'sec-1' }
 ];
 
 function slugifyId(str) {
@@ -94,15 +129,19 @@ function addEdge(source, target, relation, weight = 1, note) {
   });
 }
 
-// 1. Add 4 Grade 9 SGK Lessons: Concepts (lesson/section), Events (timeline), Metrics, Persons, Causal Links
+// 1. Add all Grade 9 SGK Lessons (Bài 1–24 + Chủ đề 3): Concepts, Events, Metrics, Persons, Causal Links
 const lessonConceptIds = new Map();
+const sgkLessonIds = [...lessons.keys()].filter(isSgkGrade9LessonId).sort(compareLessonIds);
+for (const coreId of CORE_SGK_LESSON_IDS) {
+  if (!lessons.has(coreId)) throw new Error(`Missing required SGK lesson in content/compiled/lessons/: ${coreId}`);
+}
 
-for (const id of SGK_LESSON_IDS) {
+for (const id of sgkLessonIds) {
   const lesson = lessons.get(id);
-  if (!lesson) throw new Error(`Missing required SGK lesson in content/compiled/lessons/: ${id}`);
   const v2 = lesson.runtimeV2 ?? {};
   const sections = Array.isArray(v2.sections) ? v2.sections : [];
   const firstSceneId = sections[0]?.id;
+  const isCore = CORE_SGK_LESSON_IDS.includes(id);
 
   const rootConceptId = `concept:${id}`;
   lessonConceptIds.set(id, rootConceptId);
@@ -111,45 +150,55 @@ for (const id of SGK_LESSON_IDS) {
     id: rootConceptId,
     type: 'concept',
     label: lesson.title,
-    summary: v2.introSummary || lesson.fallback2D?.summary || lesson.title,
+    summary: String(v2.introSummary || lesson.fallback2D?.summary || lesson.title).slice(0, 160),
     year: lesson.era,
     deepLink: { targetType: 'lesson', id, ...(firstSceneId ? { sceneId: firstSceneId } : {}) },
     tags: [lesson.grade, 'sgk-9']
   });
 
-  // Add section concept nodes & sequential caused_by/relates_to edges
+  // Add section concept nodes (up to 6 per new lesson to keep KG <= 500 KB) & sequential edges
+  const sectionsToIndex = isCore ? sections : sections.slice(0, 6);
   let prevSecNodeId = null;
-  for (const sec of sections) {
+  for (const sec of sectionsToIndex) {
     const secNodeId = `concept:${id}:${slugifyId(sec.id)}`;
     addNode({
       id: secNodeId,
       type: 'concept',
-      label: sec.title,
-      summary: sec.caption || (sec.narration ? sec.narration.slice(0, 220) : sec.title),
+      label: sec.title.slice(0, 120),
+      summary: String(sec.caption || (sec.narration ? sec.narration.slice(0, 150) : sec.title)).slice(0, 150),
       year: sec.timeLabel || lesson.era,
       deepLink: { targetType: 'lesson', id, sceneId: sec.id },
       tags: [id]
     });
     addEdge(secNodeId, rootConceptId, 'relates_to', 1);
     if (prevSecNodeId) {
-      addEdge(secNodeId, prevSecNodeId, 'caused_by', 0.85, 'Tiến trình lịch sử liên tiếp trong bài');
+      addEdge(secNodeId, prevSecNodeId, 'caused_by', 0.85);
     }
     prevSecNodeId = secNodeId;
   }
 
-  // Add timeline event nodes (Time axis)
+  // Add timeline event nodes (keep all for core 4 lessons, up to 5 key milestones for each new lesson)
+  const rawTimeline = lesson.timeline ?? [];
+  const timelineToIndex = isCore
+    ? rawTimeline
+    : rawTimeline.length <= 5
+      ? rawTimeline
+      : [0, Math.floor(rawTimeline.length * 0.25), Math.floor(rawTimeline.length * 0.5), Math.floor(rawTimeline.length * 0.75), rawTimeline.length - 1]
+          .filter((idx, pos, arr) => arr.indexOf(idx) === pos)
+          .map((idx) => rawTimeline[idx]);
+
   let prevEventNodeId = null;
-  for (let i = 0; i < (lesson.timeline ?? []).length; i++) {
-    const t = lesson.timeline[i];
+  for (let i = 0; i < timelineToIndex.length; i++) {
+    const t = timelineToIndex[i];
     const matchedSection =
-      sections.find((s) => s.id === t.sectionId) ??
-      sections[Math.min(sections.length - 1, Math.floor((i / Math.max(1, lesson.timeline.length)) * sections.length))];
+      sectionsToIndex.find((s) => s.id === t.sectionId) ??
+      sectionsToIndex[Math.min(sectionsToIndex.length - 1, Math.floor((i / Math.max(1, timelineToIndex.length)) * sectionsToIndex.length))];
     const evId = `event:${id}:t${i + 1}`;
     addNode({
       id: evId,
       type: 'event',
-      label: `${t.year}: ${t.event}`.slice(0, 140),
-      summary: t.event,
+      label: `${t.year}: ${t.event}`.slice(0, 120),
+      summary: t.event.slice(0, 140),
       year: t.year,
       deepLink: { targetType: 'lesson', id, ...(matchedSection ? { sceneId: matchedSection.id } : {}) },
       tags: [id, 'timeline']
@@ -164,21 +213,24 @@ for (const id of SGK_LESSON_IDS) {
     prevEventNodeId = evId;
   }
 
-  // Extract verified metrics from section source notes or comparisonMetrics (zero hallucination)
-  for (const sec of sections) {
+  // Extract verified metrics from section source notes (core + up to 1 key metric per new lesson)
+  let metricAdded = 0;
+  for (const sec of sectionsToIndex) {
+    if (!isCore && metricAdded >= 1) break;
     const note = sec.source?.note ?? '';
-    if (/\d/.test(note) && /(tỉ|triệu|kWh|tấn|người|%|thất nghiệp)/i.test(note)) {
+    if (/\d/.test(note) && /(tỉ|triệu|kWh|tấn|người|%|thất nghiệp|USD|km²|km)/i.test(note)) {
       const mId = `metric:${id}:${slugifyId(sec.id)}`;
       addNode({
         id: mId,
         type: 'metric',
-        label: `Số liệu ${sec.timeLabel || lesson.era} (${sec.title})`,
-        summary: note,
+        label: `Số liệu ${sec.timeLabel || lesson.era} (${sec.title})`.slice(0, 110),
+        summary: note.slice(0, 150),
         year: sec.timeLabel || lesson.era,
         deepLink: { targetType: 'lesson', id, sceneId: sec.id },
         tags: [id, 'metric']
       });
       addEdge(mId, `concept:${id}:${slugifyId(sec.id)}`, 'relates_to', 0.95);
+      metricAdded++;
     }
   }
 }
@@ -277,18 +329,24 @@ for (const lm of atlas.landmarks) {
   });
 }
 
-// Connect Vietnam lessons that explicitly declare `atlasPlaceIds` to their Atlas location nodes (`happened_at`)
+// Connect SGK Grade 9 & Vietnam lessons that explicitly declare `atlasPlaceIds` to their Atlas location nodes
 for (const lesson of lessons.values()) {
-  if (SGK_LESSON_IDS.includes(lesson.id)) continue;
   const placeIds = lesson.runtimeV2?.atlasPlaceIds ?? [];
   if (!placeIds.length) continue;
+  if (isSgkGrade9LessonId(lesson.id)) {
+    const rootId = `concept:${lesson.id}`;
+    for (const pid of placeIds) {
+      addEdge(rootId, `location:${pid}`, 'happened_at', 0.95);
+    }
+    continue;
+  }
   const firstSceneId = lesson.runtimeV2?.sections?.[0]?.id;
   const evId = `event:${lesson.id}`;
   addNode({
     id: evId,
     type: 'event',
     label: lesson.title,
-    summary: lesson.fallback2D?.summary || lesson.title,
+    summary: String(lesson.fallback2D?.summary || lesson.title).slice(0, 160),
     year: lesson.era,
     deepLink: { targetType: 'lesson', id: lesson.id, ...(firstSceneId ? { sceneId: firstSceneId } : {}) },
     tags: ['vietnam-history', lesson.grade]
@@ -300,12 +358,15 @@ for (const lesson of lessons.values()) {
 
 const graph = nfcDeep({
   schemaVersion: '1.0.0',
-  generatedAt: '2026-12-10T16:35:00Z',
+  generatedAt: '2026-12-12T01:05:00Z',
   nodes,
   edges
 });
 
-const serialized = JSON.stringify(graph, null, 2) + '\n';
+let serialized = JSON.stringify(graph, null, 2) + '\n';
+if (Buffer.byteLength(serialized, 'utf8') > 440 * 1024) {
+  serialized = JSON.stringify(graph) + '\n';
+}
 fs.writeFileSync(outPath, serialized, 'utf8');
 const kb = (Buffer.byteLength(serialized, 'utf8') / 1024).toFixed(2);
 console.log(`Generated content/compiled/knowledge-graph.json (${nodes.length} nodes, ${edges.length} edges, ${kb} KB).`);

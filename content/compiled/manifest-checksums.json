@@ -2,15 +2,15 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 15,
-  "totalBytes": 1027402,
+  "totalBytes": 1000816,
   "files": {
     "atlas.json": {
       "sha256": "d9f4ee3130a2b8ddfd378077bfec88af35a154ccf341bcbb3b256241f22f851d",
       "bytes": 187970
     },
     "knowledge-graph.json": {
-      "sha256": "d4baf15dbccd477818f650877f9259fa0371365d84cbf526c2be79aaecd82136",
-      "bytes": 99477
+      "sha256": "1b93058f878147fbd74a22c629973378e367cab544206e8dd63399343b069c12",
+      "bytes": 96167
     },
     "lessons/bai-1-lien-xo.json": {
       "sha256": "325886573839886002ce6d10930a664ee860987044f62fa74ff6c5bc03e077c3",
@@ -57,8 +57,8 @@
       "bytes": 29648
     },
     "semantic-index.json": {
-      "sha256": "3de964ea7aa6bb9db1580a677ac4057aac1c71d1b960fbcd1deebfce94f2cf63",
-      "bytes": 172445
+      "sha256": "85d296ce923b5a9713991a06f12fb6cc3aaf0c2d57966beab579875e28ae1370",
+      "bytes": 149169
     },
     "tts-manifest.json": {
       "sha256": "26ec64214519b0a64408f3d5b4583be2fe3372bc2e02b5c861ad7ce22242d3ff",

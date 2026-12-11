@@ -25,3 +25,9 @@
 - Đã render 109 trang ảnh chất lượng cao từ `docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf` (trang 26–128 và 239–244) bằng PyMuPDF và trích xuất trọn vẹn 21/21 bài học vào `content/raw-sgk/ls9/*.md` (100% chuẩn UTF-8 NFC, đủ dấu phân trang `<!-- Trang XX -->`, không bỏ sót bảng số liệu, hình/lược đồ, tư liệu và mốc niên đại).
 - Đã hợp nhất danh mục 21 bài trích xuất (năm, phiên âm tên riêng, số trang) vào `content/raw-sgk/master-glossary.json` (`sgkGrade9ExtractedCatalog`) đồng thời giữ nguyên 100% khóa chủ quyền Hoàng Sa – Trường Sa và 10 bài sẵn có.
 - Đã khởi tạo `LS9_GENERATION_STATE.json` và chạy `npm run verify:content`.
+
+### Phase 1 — Gia cố Lazy Loading & Nạp động Full SGK Lớp 9
+- Nâng cấp `frontend/src/data/contentLoader.ts` bổ sung `compareLessonIds()` sắp xếp tự nhiên theo đúng thứ tự SGK (`Bài 1 → Bài 24 → Chủ đề 3 → 6 bài Lịch sử Việt Nam 3D`) mà vẫn giữ nguyên `import.meta.glob` chỉ đọc `revision` (~1.1 KB gzip), không kéo JSON bài học vào initial bundle.
+- Nâng cấp `frontend/src/lib/storage.ts` tự động sắp xếp danh sách bài giảng theo đúng thứ tự chương trình.
+- Nâng cấp `scripts/build-knowledge-graph.mjs` (nhận diện động mọi bài `bai-*` và `chu-de-*`, tự nối `atlasPlaceIds` và bảo đảm `knowledge-graph.json <= 500 KB`) và `scripts/build-semantic-index.mjs` (bổ sung từ đồng nghĩa SGK Chương 2–7 & Biển Đông, tự nén tầng vector Int8 48-dim bảo đảm `<= 300 KB`).
+- Kiểm định `npm run verify:all`: **PASS 100% (exit 0)** (`index.html = 121.3 KB gzip`, `classroom.html = 115.5 KB gzip`, `verify:eval Top-1 = 100%`, `Sovereignty = 100%`).

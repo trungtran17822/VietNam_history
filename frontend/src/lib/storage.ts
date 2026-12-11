@@ -1,6 +1,7 @@
 // Lessons live in localStorage (key kept from v1). Bundled lessons are loaded lazily from
 // content/compiled/lessons/<id>.json via src/data/contentLoader.ts when seeding or updating.
 import {
+  compareLessonIds,
   getBundledLessonIds,
   getBundledLessonRevision,
   loadRuntimeLesson
@@ -126,7 +127,7 @@ export async function initStorage(): Promise<void> {
 
 export function getAllLessons(): AppLesson[] {
   const all = read<AppLesson[]>(STORAGE_KEY, []);
-  return Array.isArray(all) ? all : [];
+  return Array.isArray(all) ? [...all].sort((a, b) => compareLessonIds(a.id, b.id)) : [];
 }
 
 export function getLesson(id: string): AppLesson | null {

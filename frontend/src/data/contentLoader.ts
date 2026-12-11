@@ -46,9 +46,25 @@ async function fetchCompiledJson<T>(relPath: string): Promise<T> {
   throw new Error(`Không thể tải học liệu đã biên dịch: "${relPath}"`);
 }
 
-/** List all compiled lesson IDs available in `content/compiled/lessons/`. */
+/** Natural Grade-9 curriculum order: bai-1..bai-24 -> chu-de-* -> Vietnam heritage battles. */
+export function compareLessonIds(a: string, b: string): number {
+  const rank = (id: string): [number, number, string] => {
+    const bai = /^bai-(\d+)-/.exec(id);
+    if (bai) return [0, Number(bai[1]), id];
+    const cd = /^chu-de-(\d+)-/.exec(id);
+    if (cd) return [1, Number(cd[1]), id];
+    return [2, 0, id];
+  };
+  const ra = rank(a);
+  const rb = rank(b);
+  if (ra[0] !== rb[0]) return ra[0] - rb[0];
+  if (ra[1] !== rb[1]) return ra[1] - rb[1];
+  return ra[2].localeCompare(rb[2]);
+}
+
+/** List all compiled lesson IDs available in `content/compiled/lessons/` in Grade-9 textbook order. */
 export function getBundledLessonIds(): string[] {
-  return Object.keys(compiledLessonRevisions).map(idFromPath).sort();
+  return Object.keys(compiledLessonRevisions).map(idFromPath).sort(compareLessonIds);
 }
 
 /** Read a compiled lesson's revision eagerly (lightweight metadata for storage migration). */
