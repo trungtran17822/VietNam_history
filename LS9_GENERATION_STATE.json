@@ -4,11 +4,11 @@
   "sourcePdf": "docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf",
   "totalSgkHistoryAndSeaLessons": 25,
   "existingPreservedCount": 4,
-  "pendingCount": 3,
-  "doneCount": 18,
+  "pendingCount": 0,
+  "doneCount": 21,
   "quarantinedCount": 0,
   "batchesTotal": 7,
-  "phase": "phase-2-batch-6-done",
+  "phase": "phase-2-complete",
   "lessons": [
     {
       "lessonNumber": 1,
@@ -356,7 +356,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-23-cong-cuoc-doi-moi-1991-nay.md",
       "mode": "storytime_pov",
       "batch": 7,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 75.9,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 24,
@@ -368,7 +372,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-24-cach-mang-khkt-toan-cau-hoa.md",
       "mode": "storytime_pov",
       "batch": 7,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 75.2,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 25,
@@ -380,7 +388,11 @@
       "rawFile": "content/raw-sgk/ls9/chu-de-3-chu-quyen-bien-dong.md",
       "mode": "storytime_pov",
       "batch": 7,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 95.1,
+      "povScenes": 15,
+      "questionsCount": 8,
+      "rubricsCount": 2
     }
   ]
 }

@@ -545,7 +545,8 @@
         "bai-8-cach-mang-thang-tam-1945",
         "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
         "bai-15-khang-chien-chong-phap-1946-1950",
-        "bai-19-viet-nam-1976-1991"
+        "bai-19-viet-nam-1976-1991",
+        "bai-23-cong-cuoc-doi-moi-1991-nay"
       ]
     },
     {
@@ -798,7 +799,10 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Tan_Ky_Old_House_Hoi_An.jpg?width=1280"
       ],
       "priority": 4,
-      "clusterGroup": "da-nang"
+      "clusterGroup": "da-nang",
+      "lessonIds": [
+        "bai-24-cach-mang-khkt-toan-cau-hoa"
+      ]
     },
     {
       "id": "thanh-dia-my-son",
@@ -2532,7 +2536,8 @@
       "summary": "Dinh thự từng là nơi ở và làm việc của Tổng thống Việt Nam Cộng hòa. Trưa 30/4/1975, xe tăng Quân Giải phóng tiến vào dinh, kết thúc Chiến dịch Hồ Chí Minh. Là di tích quốc gia đặc biệt.",
       "lessonIds": [
         "chien-dich-ho-chi-minh-1975",
-        "bai-18-viet-nam-1965-1975"
+        "bai-18-viet-nam-1965-1975",
+        "bai-23-cong-cuoc-doi-moi-1991-nay"
       ],
       "qid": "Q933384",
       "sources": [
@@ -3033,7 +3038,10 @@
       ],
       "illustrative": true,
       "priority": 1,
-      "clusterGroup": "quang-ngai"
+      "clusterGroup": "quang-ngai",
+      "lessonIds": [
+        "chu-de-3-chu-quyen-bien-dong"
+      ]
     },
     {
       "id": "ganh-da-dia",
@@ -3828,7 +3836,10 @@
       "illustrative": true,
       "verifiedImage": false,
       "priority": 1,
-      "clusterGroup": "hai-phong"
+      "clusterGroup": "hai-phong",
+      "lessonIds": [
+        "bai-23-cong-cuoc-doi-moi-1991-nay"
+      ]
     },
     {
       "id": "vqg-xuan-thuy",
@@ -4063,7 +4074,10 @@
       "illustrative": true,
       "verifiedImage": false,
       "priority": 2,
-      "clusterGroup": "da-nang"
+      "clusterGroup": "da-nang",
+      "lessonIds": [
+        "bai-24-cach-mang-khkt-toan-cau-hoa"
+      ]
     },
     {
       "id": "thap-phu-dien",
@@ -4325,7 +4339,10 @@
       "illustrative": true,
       "verifiedImage": false,
       "priority": 2,
-      "clusterGroup": "hue"
+      "clusterGroup": "hue",
+      "lessonIds": [
+        "chu-de-3-chu-quyen-bien-dong"
+      ]
     },
     {
       "id": "dien-kinh-thien",
@@ -5031,7 +5048,10 @@
       "illustrative": true,
       "verifiedImage": false,
       "priority": 2,
-      "clusterGroup": "quang-ngai"
+      "clusterGroup": "quang-ngai",
+      "lessonIds": [
+        "chu-de-3-chu-quyen-bien-dong"
+      ]
     }
   ],
   "geoLayers": [

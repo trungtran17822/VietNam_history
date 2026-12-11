@@ -73,3 +73,11 @@
   - `bai-21-nga-my-1991-nay.json` (80.2 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
   - `bai-22-chau-a-1991-nay.json` (89.4 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
 - `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 55 rubrics).
+
+### Phase 2 — Lô 7 (Bài 23, Bài 24, Chủ đề 3 Biển Đông)
+- Đã biên dịch và kiểm định thành công:
+  - `bai-23-cong-cuoc-doi-moi-1991-nay.json` (75.9 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `hoang-thanh-thang-long`, `dinh-doc-lap`, `cat-ba`)
+  - `bai-24-cach-mang-khkt-toan-cau-hoa.json` (75.2 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `pho-co-hoi-an`, `thanh-dien-hai`)
+  - `chu-de-3-chu-quyen-bien-dong.json` (95.1 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `hoang-sa`, `truong-sa`, `cuu-dinh`, `ly-son`, `sa-huynh`)
+- `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 61 rubrics).
+- **Hoàn tất 100% Phase 2**: 21/21 bài mới `done`, 4/4 bài SGK cũ `existing_preserved`, 0 bài `quarantined`.

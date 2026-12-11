@@ -3240,6 +3240,518 @@
       ],
       "verifiedByHitl": false,
       "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-23-cong-cuoc-doi-moi-1991-nay-b23-q7",
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sourceQuestionId": "b23-q7",
+      "prompt": "Em hãy phân tích biểu hiện cho thấy nền kinh tế Việt Nam từ năm 1991 đến nay từng bước phát triển theo hướng hiện đại hoá và hội nhập sâu rộng.",
+      "rubricNodes": [
+        {
+          "id": "b23-q7-growth-structure",
+          "concept": "Tăng trưởng GDP bền vững, thoát nhóm thu nhập thấp từ 2008 và chuyển dịch cơ cấu sang công nghiệp – dịch vụ (khoảng 70% GDP năm 2020)",
+          "requiredKeywords": [
+            "thu nhập trung bình thấp",
+            "công nghiệp và dịch vụ",
+            "2008",
+            "70%"
+          ],
+          "synonyms": [
+            "tăng trưởng bền vững",
+            "gdp gấp 12,5 lần",
+            "2 714 usd",
+            "2714 usd",
+            "ngành kinh tế chủ lực",
+            "ra khỏi nhóm thu nhập thấp"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "vẫn là nước thu nhập thấp",
+            "kinh tế suy giảm liên tục",
+            "nông nghiệp chiếm 70% gdp",
+            "thu nhập cao từ năm 2008"
+          ]
+        },
+        {
+          "id": "b23-q7-agriculture-infra",
+          "concept": "Nông nghiệp phát triển liên tục theo hướng hiện đại gắn với mô hình cánh đồng mẫu lớn và liên kết bốn nhà",
+          "requiredKeywords": [
+            "nông nghiệp",
+            "liên kết bốn nhà",
+            "cánh đồng mẫu lớn"
+          ],
+          "synonyms": [
+            "an giang",
+            "nhà nông",
+            "nhà doanh nghiệp",
+            "nhà khoa học",
+            "cầu tân vũ – lạch huyện",
+            "ổn định cuộc sống"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "xoá bỏ hoàn toàn nông nghiệp",
+            "nông nghiệp ngừng phát triển"
+          ]
+        },
+        {
+          "id": "b23-q7-integration",
+          "concept": "Hội nhập kinh tế quốc tế sâu rộng qua các tổ chức và hiệp định thương mại (AFTA 1993, ASEAN 1995, WTO 2007, CPTPP, EVFTA 2020)",
+          "requiredKeywords": [
+            "WTO",
+            "2007",
+            "ASEAN",
+            "EVFTA"
+          ],
+          "synonyms": [
+            "hội nhập sâu",
+            "afta",
+            "1993",
+            "1995",
+            "cptpp",
+            "2020",
+            "hiệp định thương mại với mỹ",
+            "hiệp định thương mại với trung quốc",
+            "hiệp định khung với eu"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "đóng cửa không hội nhập",
+            "gia nhập wto năm 1995",
+            "gia nhập asean năm 2007",
+            "không tham gia wto"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-23-cong-cuoc-doi-moi-1991-nay-b23-q8",
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sourceQuestionId": "b23-q8",
+      "prompt": "Em có nhận xét gì về ý nghĩa của nguyên tắc “kiểm soát quyền lực” trong Hiến pháp năm 2013 và mối liên hệ giữa thành tựu chính trị, quốc phòng – an ninh với đời sống nhân dân?",
+      "rubricNodes": [
+        {
+          "id": "b23-q8-constitution-2013",
+          "concept": "Ý nghĩa nguyên tắc “kiểm soát quyền lực” lần đầu tiên được ghi nhận trong Hiến pháp năm 2013 giữa lập pháp, hành pháp, tư pháp",
+          "requiredKeywords": [
+            "kiểm soát quyền lực",
+            "Hiến pháp năm 2013",
+            "lập pháp",
+            "hành pháp",
+            "tư pháp"
+          ],
+          "synonyms": [
+            "hiến pháp 2013",
+            "phân công phối hợp kiểm soát",
+            "nhà nước pháp quyền",
+            "giám sát phản biện xã hội",
+            "mặt trận tổ quốc",
+            "chống lạm quyền"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "không có sự kiểm soát quyền lực",
+            "hiến pháp 2013 bỏ quyền tư pháp",
+            "quyền lực không phân công"
+          ]
+        },
+        {
+          "id": "b23-q8-diplomacy-defense",
+          "concept": "Ổn định chính trị, uy tín đối ngoại rộng mở (189/193 nước, 30 đối tác, trọng trách 2020–2021) và quốc phòng – an ninh vững chắc (bảo vệ chủ quyền, hạng 41/163 chỉ số hoà bình 2023)",
+          "requiredKeywords": [
+            "189/193",
+            "chủ quyền",
+            "41/163",
+            "hoà bình"
+          ],
+          "synonyms": [
+            "độc lập chủ quyền toàn vẹn lãnh thổ",
+            "30 nước",
+            "đối tác chiến lược",
+            "chủ tịch asean",
+            "hội đồng bảo an",
+            "hiện đại hoá quân đội",
+            "hợp tác quốc phòng đa phương",
+            "2023"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "bị cô lập ngoại giao",
+            "không bảo vệ được chủ quyền",
+            "giảm hạng chỉ số hoà bình năm 2023"
+          ]
+        },
+        {
+          "id": "b23-q8-link-people-life",
+          "concept": "Mối liên hệ: môi trường chính trị ổn định và hoà bình giúp nâng cao đời sống nhân dân, phát triển giáo dục và chỉ số phát triển con người",
+          "requiredKeywords": [
+            "đời sống nhân dân",
+            "chỉ số phát triển con người",
+            "giáo dục"
+          ],
+          "synonyms": [
+            "bình yên",
+            "hạnh phúc",
+            "52 quốc gia",
+            "phổ cập trung học cơ sở",
+            "2010",
+            "92,08%",
+            "99%",
+            "tạo môi trường phát triển"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "chính trị không liên quan đến đời sống",
+            "quốc phòng không ảnh hưởng kinh tế"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-24-cach-mang-khkt-toan-cau-hoa-b24-q7",
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sourceQuestionId": "b24-q7",
+      "prompt": "Phân tích những tác động tích cực và thách thức mà cách mạng khoa học công nghệ mang đến cho Việt Nam hiện nay.",
+      "rubricNodes": [
+        {
+          "id": "b24-q7-production-egov",
+          "concept": "Tác động tích cực trong sản xuất hiện đại (Thaco Chu Lai) và quản lí hành chính (Chính phủ điện tử minh bạch, người dân giám sát)",
+          "requiredKeywords": [
+            "Chính phủ điện tử",
+            "minh bạch",
+            "sản xuất"
+          ],
+          "synonyms": [
+            "quản lí hành chính",
+            "giám sát chính quyền",
+            "hiệu quả quản trị",
+            "thaco",
+            "chu lai",
+            "dây chuyền lắp ráp ô tô"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "chính phủ điện tử làm giảm minh bạch",
+            "công nghệ không tác động đến sản xuất"
+          ]
+        },
+        {
+          "id": "b24-q7-edu-health-society",
+          "concept": "Tác động tích cực trong giáo dục, y tế và đời sống xã hội (dạy học môi trường số, AI trong y khoa, mạng xã hội, ngành nghề mới)",
+          "requiredKeywords": [
+            "môi trường số",
+            "trí tuệ nhân tạo",
+            "y khoa",
+            "ngành nghề mới"
+          ],
+          "synonyms": [
+            "dạy học linh hoạt",
+            "giáo dục số",
+            "ai trong y khoa",
+            "y tế",
+            "mạng xã hội",
+            "kết nối liên lạc"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "không tạo ra ngành nghề mới",
+            "trí tuệ nhân tạo không dùng trong y tế"
+          ]
+        },
+        {
+          "id": "b24-q7-challenges",
+          "concept": "Chỉ rõ thách thức đối với xã hội Việt Nam hiện đại: lệ thuộc công nghệ, tin giả và xâm phạm đời sống cá nhân",
+          "requiredKeywords": [
+            "lệ thuộc vào công nghệ",
+            "tin giả",
+            "xâm phạm đời sống cá nhân"
+          ],
+          "synonyms": [
+            "phụ thuộc công nghệ",
+            "thông tin sai lệch",
+            "lộ thông tin cá nhân",
+            "quyền riêng tư",
+            "thách thức công nghệ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "cách mạng công nghệ hoàn toàn không có thách thức",
+            "mạng xã hội không có tin giả"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-24-cach-mang-khkt-toan-cau-hoa-b24-q8",
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sourceQuestionId": "b24-q8",
+      "prompt": "Từ cơ hội và thách thức của xu thế toàn cầu hoá đối với Việt Nam, em hãy đề xuất các biện pháp cụ thể để giữ gìn và phát huy bản sắc văn hoá dân tộc hiện nay.",
+      "rubricNodes": [
+        {
+          "id": "b24-q8-opportunities",
+          "concept": "Nêu được các cơ hội của Việt Nam trong toàn cầu hoá (thu hút đầu tư nước ngoài, công nghệ hiện đại, chuyển dịch cơ cấu kinh tế, tạo việc làm, nâng uy tín quốc tế)",
+          "requiredKeywords": [
+            "đầu tư nước ngoài",
+            "công nghệ hiện đại",
+            "việc làm",
+            "uy tín quốc tế"
+          ],
+          "synonyms": [
+            "chuyển dịch cơ cấu kinh tế",
+            "nâng cao mức sống",
+            "thị trường mở",
+            "hợp tác giải quyết vấn đề toàn cầu"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "toàn cầu hoá chỉ có mặt tiêu cực",
+            "toàn cầu hoá làm giảm đầu tư nước ngoài"
+          ]
+        },
+        {
+          "id": "b24-q8-challenges",
+          "concept": "Nêu được thách thức của toàn cầu hoá với Việt Nam (mai một bản sắc văn hoá dân tộc, cạnh tranh thị trường hàng hoá – lao động, ô nhiễm môi trường, dịch bệnh, khoảng cách giàu nghèo)",
+          "requiredKeywords": [
+            "mai một bản sắc văn hoá",
+            "cạnh tranh",
+            "ô nhiễm môi trường"
+          ],
+          "synonyms": [
+            "đánh mất bản sắc",
+            "truyền thống dân tộc",
+            "hàng hoá lao động",
+            "khoảng cách giàu nghèo",
+            "dịch bệnh",
+            "tầng ô-dôn",
+            "cạn kiệt tài nguyên"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "toàn cầu hoá không gây nguy cơ mất bản sắc",
+            "không có cạnh tranh lao động"
+          ]
+        },
+        {
+          "id": "b24-q8-cultural-preservation",
+          "concept": "Đề xuất biện pháp thiết thực giữ gìn và phát huy bản sắc văn hoá dân tộc (tìm hiểu di sản – lịch sử, tiếp thu có chọn lọc, dùng công nghệ số lan toả văn hoá Việt)",
+          "requiredKeywords": [
+            "giữ gìn",
+            "bản sắc văn hoá",
+            "tiếp thu có chọn lọc"
+          ],
+          "synonyms": [
+            "hoà nhập không hoà tan",
+            "bảo tồn di sản",
+            "giữ gìn tiếng việt",
+            "quảng bá văn hoá truyền thống",
+            "lan toả trên mạng xã hội",
+            "tự hào lịch sử dân tộc"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "từ bỏ văn hoá truyền thống để hội nhập",
+            "đóng cửa tuyệt đối với văn hoá thế giới"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-chu-de-3-chu-quyen-bien-dong-cd3-q7",
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sourceQuestionId": "cd3-q7",
+      "prompt": "Dựa vào chứng cứ lịch sử và pháp lí trong bài, hãy chứng minh Nhà nước Việt Nam là nhà nước đầu tiên xác lập và thực thi chủ quyền liên tục, hoà bình đối với Quần đảo Hoàng Sa (TP. Đà Nẵng) và Quần đảo Trường Sa (tỉnh Khánh Hòa).",
+      "rubricNodes": [
+        {
+          "id": "cd3-q7-archaeology-archives-maps",
+          "concept": "Dẫn chứng khảo cổ, thư tịch và bản đồ cổ Việt Nam – quốc tế (văn hoá Sa Huỳnh, Phủ biên tạp lục, Hải đội Hoàng Sa – Bắc Hải, Cửu đỉnh 1837, Thiên Nam tứ chí lộ đồ thư, Đại Nam nhất thống toàn đồ 1838, Át-lát Diu-ni-vơ-seo 1827 của Phi-líp Van-đơ-ma-len)",
+          "requiredKeywords": [
+            "Quần đảo Hoàng Sa",
+            "Quần đảo Trường Sa",
+            "Phủ biên tạp lục",
+            "Đại Nam nhất thống toàn đồ"
+          ],
+          "synonyms": [
+            "văn hoá sa huỳnh",
+            "gốm thời trần lê",
+            "lê quý đôn",
+            "hải đội hoàng sa",
+            "bắc hải",
+            "cửu đỉnh",
+            "1837",
+            "1838",
+            "thiên nam tứ chí lộ đồ thư",
+            "bãi cát vàng",
+            "vạn lý trường sa",
+            "phi-líp van-đơ-ma-len",
+            "át-lát diu-ni-vơ-seo",
+            "1827",
+            "đại nam nhất thống chí"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "hoàng sa không thuộc việt nam",
+            "trường sa không thuộc việt nam",
+            "hoàng sa thuộc trung quốc",
+            "trường sa thuộc trung quốc",
+            "đường lưỡi bò hợp pháp",
+            "đường chín đoạn hợp pháp",
+            "việt nam không có chứng cứ lịch sử",
+            "hai quần đảo là vùng đất vô chủ hiện nay"
+          ]
+        },
+        {
+          "id": "cd3-q7-continuous-effective-occupation",
+          "concept": "Quá trình thực thi chủ quyền liên tục qua 3 chặng (trước 1884: chúa Nguyễn, Tây Sơn, nhà Nguyễn; 1884–1975: Pháp, Chính quyền Sài Gòn; 1975–nay: CHXHCN Việt Nam) đáp ứng nguyên tắc chiếm hữu thật sự (Định ước Béc-lin 1885, Tuyên bố Lau-xăng 1888)",
+          "requiredKeywords": [
+            "liên tục",
+            "chiếm hữu thật sự",
+            "hoà bình"
+          ],
+          "synonyms": [
+            "nhà nước đầu tiên",
+            "chúa nguyễn",
+            "thế kỉ xvii",
+            "tây sơn",
+            "nhà nguyễn",
+            "1884",
+            "1975",
+            "định ước béc-lin",
+            "1885",
+            "lau-xăng",
+            "1888",
+            "xâm chiếm bằng vũ lực là phi pháp"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "việt nam đã từ bỏ chủ quyền",
+            "dùng vũ lực chiếm đảo là hợp pháp",
+            "chủ quyền việt nam bị gián đoạn trước 1975",
+            "việt nam mới xác lập chủ quyền từ năm 1975"
+          ]
+        },
+        {
+          "id": "cd3-q7-legal-unclos-2012",
+          "concept": "Cơ sở pháp lí hiện đại: Công ước Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982, phê chuẩn năm 1994) với 5 vùng biển và Luật Biển Việt Nam năm 2012",
+          "requiredKeywords": [
+            "1982",
+            "1994",
+            "Luật Biển Việt Nam",
+            "2012"
+          ],
+          "synonyms": [
+            "unclos 1982",
+            "công ước liên hợp quốc về luật biển",
+            "nội thuỷ",
+            "lãnh hải",
+            "vùng tiếp giáp lãnh hải",
+            "vùng đặc quyền kinh tế",
+            "thềm lục địa",
+            "tuyên bố 1977",
+            "đường cơ sở thẳng",
+            "điều 3"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "việt nam chưa phê chuẩn unclos 1982",
+            "việt nam không có luật biển",
+            "unclos 1982 không áp dụng ở biển đông",
+            "việt nam chỉ có 2 vùng biển"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-chu-de-3-chu-quyen-bien-dong-cd3-q8",
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sourceQuestionId": "cd3-q8",
+      "prompt": "Phân tích vai trò chiến lược của biển đảo Việt Nam đối với sự nghiệp xây dựng và bảo vệ Tổ quốc, từ đó nêu những hành động cụ thể thể hiện trách nhiệm của học sinh đối với chủ quyền Biển Đông.",
+      "rubricNodes": [
+        {
+          "id": "cd3-q8-defense-sovereignty",
+          "concept": "Vai trò quốc phòng – an ninh: bờ biển dài khoảng 3 260 km, vùng biển khoảng 1 triệu km², phòng tuyến phía đông và “cột mốc chủ quyền” (Quần đảo Hoàng Sa, Quần đảo Trường Sa, hải đăng Đá Lát 42 m)",
+          "requiredKeywords": [
+            "phòng tuyến",
+            "cột mốc chủ quyền",
+            "3 260 km"
+          ],
+          "synonyms": [
+            "3260 km",
+            "1 triệu km2",
+            "sân trước",
+            "cửa ngõ quốc gia",
+            "quần đảo hoàng sa",
+            "quần đảo trường sa",
+            "hải đăng đá lát",
+            "42 m",
+            "kiểm soát không lưu",
+            "trạm thông tin"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "biển đảo không có vai trò quốc phòng",
+            "hoàng sa trường sa không phải của việt nam",
+            "không cần giữ các đảo xa bờ"
+          ]
+        },
+        {
+          "id": "cd3-q8-maritime-economy",
+          "concept": "Vai trò kinh tế biển tổng hợp (hải sản, khoáng sản, du lịch, cảng nước sâu, tuyến hàng hải huyết mạch, ngư dân bám biển) tạo sức mạnh tổng hợp quốc gia",
+          "requiredKeywords": [
+            "kinh tế biển",
+            "tài nguyên",
+            "sức mạnh tổng hợp quốc gia"
+          ],
+          "synonyms": [
+            "hải sản",
+            "khoáng sản",
+            "cảng biển nước sâu",
+            "giao thông huyết mạch",
+            "ngư dân bám biển",
+            "bình định",
+            "du lịch biển"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "kinh tế biển không góp phần bảo vệ chủ quyền",
+            "biển đông không có tiềm năng tài nguyên"
+          ]
+        },
+        {
+          "id": "cd3-q8-student-responsibility",
+          "concept": "Hành động cụ thể của học sinh: học tập nắm vững chứng cứ lịch sử – pháp lí, sử dụng và bảo vệ bản đồ chuẩn chủ quyền, tuyên truyền hoà bình, bảo vệ môi trường biển và hướng về chiến sĩ – ngư dân",
+          "requiredKeywords": [
+            "học tập",
+            "tuyên truyền",
+            "bảo vệ chủ quyền"
+          ],
+          "synonyms": [
+            "nắm vững chứng cứ lịch sử pháp lí",
+            "không chia sẻ bản đồ sai lệch",
+            "bảo vệ môi trường biển",
+            "viết thư động viên chiến sĩ",
+            "ủng hộ ngư dân",
+            "giải quyết tranh chấp bằng biện pháp hoà bình"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "học sinh còn nhỏ không có trách nhiệm",
+            "cổ suý sử dụng vũ lực cực đoan",
+            "chia sẻ bản đồ thiếu hoàng sa trường sa"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
     }
   ]
 }

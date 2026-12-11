@@ -2,11 +2,11 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 36,
-  "totalBytes": 3433731,
+  "totalBytes": 3462973,
   "files": {
     "atlas.json": {
-      "sha256": "98a2f16e169b9f29c6a23d7b133feb74336561ee774c7ced25242fd810f05e7f",
-      "bytes": 190020
+      "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
+      "bytes": 190541
     },
     "knowledge-graph.json": {
       "sha256": "af5a6c6f4dac9e58358cf982a4181727545055d6cbdf3f89b4e0c205b5588bcf",
@@ -73,12 +73,12 @@
       "bytes": 91576
     },
     "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.json": {
-      "sha256": "06219c3cdbef5e00b8e83fdfba2a1c2a9a9cdd2a0cfc103eca559290a92e2daf",
-      "bytes": 75273
+      "sha256": "73ea110f1d756be66e5d5a8a4626880c1e1148b89f0375dc58a97c78799f6d97",
+      "bytes": 77703
     },
     "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.json": {
-      "sha256": "93e69e8393a33bf09552429b99820acb342f8b5afb9bc40b22c9f731b799aeb4",
-      "bytes": 74752
+      "sha256": "d8a83a687621b57ffb056ec10cecfa109941ebd2f0a112993bbc1b27fabc6538",
+      "bytes": 77050
     },
     "lessons/bai-3-chau-a.json": {
       "sha256": "5462aa75b56e8ebfeedc3d76b8a459a48173a8358ff526f23751438f6ccbd2f7",
@@ -117,8 +117,8 @@
       "bytes": 46157
     },
     "lessons/chu-de-3-chu-quyen-bien-dong.json": {
-      "sha256": "8bc1587e1ad73903ae49b39a9cbf61205f876ed0484a92baebaf0e0c1d93b0b1",
-      "bytes": 94778
+      "sha256": "ae440caf7332360a33cb743c834531e7a4b3aa190d6191498ed72cce9f2b7983",
+      "bytes": 97348
     },
     "lessons/dien-bien-phu-1954.json": {
       "sha256": "0b0743032728677f1a18c20666ec6ff6f1de71b971856e6776259615ad47d64c",
@@ -137,8 +137,8 @@
       "bytes": 39075
     },
     "rubrics.json": {
-      "sha256": "b9e13a5145ba47f44600a3e54b198c06c37aa2df9c91b4bd9ebd7cc86855ef96",
-      "bytes": 132995
+      "sha256": "0a89ad4b21650c2e163efa3b926823548e4706f99936dc3fa439031dc43abf79",
+      "bytes": 154418
     },
     "semantic-index.json": {
       "sha256": "d5664cb7fd94bf2a5465b5888ee4161eb2ece2eaeb48558902e46ac8b82a8f87",
