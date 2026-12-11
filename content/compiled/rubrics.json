@@ -2045,6 +2045,445 @@
       ],
       "verifiedByHitl": false,
       "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-14-b14-q7",
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sourceQuestionId": "b14-q7",
+      "prompt": "Qua tư liệu 14.2 và 14.5, vì sao Chủ tịch Hồ Chí Minh đặt nhiệm vụ diệt \"giặc đói\" và \"giặc dốt\" ngang hàng với chống ngoại xâm ngay trong năm đầu độc lập? Em hãy liên hệ câu nói \"Một dân tộc dốt là một dân tộc yếu\" với trách nhiệm học tập của học sinh hiện nay.",
+      "rubricNodes": [
+        {
+          "id": "b14-q7-n1",
+          "concept": "Giải thích tính cấp thiết của nhiệm vụ diệt \"giặc đói\" nhằm bảo đảm đời sống tối thiểu (có ăn, có mặc, có chỗ ở) và củng cố lòng tin nhân dân",
+          "requiredKeywords": [
+            "giặc đói",
+            "có ăn",
+            "nhường cơm sẻ áo",
+            "tăng gia sản xuất"
+          ],
+          "synonyms": [
+            "nạn đói",
+            "hũ gạo cứu đói",
+            "cứu đói",
+            "đời sống nhân dân"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "không cần diệt giặc đói",
+            "chỉ cần đánh giặc ngoại xâm"
+          ]
+        },
+        {
+          "id": "b14-q7-n2",
+          "concept": "Phân tích nhiệm vụ diệt \"giặc dốt\" trước thực trạng 90% dân số mù chữ qua Nha Bình dân học vụ (8 – 9 – 1945) và nâng cao dân trí",
+          "requiredKeywords": [
+            "giặc dốt",
+            "90%",
+            "Bình dân học vụ",
+            "mù chữ"
+          ],
+          "synonyms": [
+            "dân tộc dốt là một dân tộc yếu",
+            "xóa mù chữ",
+            "xoá mù chữ",
+            "8 – 9 – 1945"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "đa số dân số đã biết chữ",
+            "dân trí không ảnh hưởng sức mạnh dân tộc"
+          ]
+        },
+        {
+          "id": "b14-q7-n3",
+          "concept": "Liên hệ thực tiễn vai trò và trách nhiệm học tập, trau dồi tri thức của học sinh trong công cuộc xây dựng đất nước hiện nay",
+          "requiredKeywords": [
+            "học sinh",
+            "học tập",
+            "tri thức",
+            "xây dựng đất nước"
+          ],
+          "synonyms": [
+            "rèn luyện",
+            "phát triển bản thân",
+            "trách nhiệm thế hệ trẻ",
+            "cống hiến"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "học sinh không cần học",
+            "tri thức không còn quan trọng"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-14-b14-q8",
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sourceQuestionId": "b14-q8",
+      "prompt": "Em hãy nhận xét về sự kết hợp giữa kiên quyết kháng chiến ở Nam Bộ và sách lược ngoại giao \"hoà để tiến\" của Chính phủ Việt Nam trong giai đoạn 1945 – 1946.",
+      "rubricNodes": [
+        {
+          "id": "b14-q8-n1",
+          "concept": "Nêu tinh thần kiên quyết kháng chiến chống Pháp tại Nam Bộ từ ngày 23 – 9 – 1945 và sự chi viện của cả nước qua các đoàn quân Nam tiến",
+          "requiredKeywords": [
+            "23 – 9 – 1945",
+            "Nam Bộ",
+            "Nam tiến",
+            "Sài Gòn"
+          ],
+          "synonyms": [
+            "23-9-1945",
+            "chi viện miền Nam",
+            "Ủy ban kháng chiến Nam Bộ",
+            "Uỷ ban kháng chiến Nam Bộ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Nam Bộ không kháng chiến",
+            "miền Bắc bỏ mặc miền Nam"
+          ]
+        },
+        {
+          "id": "b14-q8-n2",
+          "concept": "Trình bày sách lược \"hoà để tiến\" ứng phó Hiệp ước Hoa – Pháp (tháng 2 – 1946) bằng Hiệp định Sơ bộ (6 – 3 – 1946) và Tạm ước (14 – 9 – 1946)",
+          "requiredKeywords": [
+            "hoà để tiến",
+            "Hiệp định Sơ bộ",
+            "6 – 3 – 1946",
+            "Tạm ước"
+          ],
+          "synonyms": [
+            "hòa để tiến",
+            "6-3-1946",
+            "14 – 9 – 1946",
+            "Hiệp ước Hoa – Pháp"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Hiệp định Sơ bộ là đầu hàng Pháp",
+            "kí với quân Trung Hoa Dân quốc để đánh Pháp"
+          ]
+        },
+        {
+          "id": "b14-q8-n3",
+          "concept": "Nhận xét ý nghĩa: đẩy quân Trung Hoa Dân quốc về nước, tránh đối phó cùng lúc nhiều kẻ thù và tranh thủ thời gian củng cố lực lượng",
+          "requiredKeywords": [
+            "Trung Hoa Dân quốc",
+            "nhiều kẻ thù",
+            "thời gian",
+            "củng cố lực lượng"
+          ],
+          "synonyms": [
+            "chuẩn bị kháng chiến",
+            "giữ vững chính quyền",
+            "mềm dẻo",
+            "nguyên tắc độc lập"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "làm mất hoàn toàn độc lập",
+            "không có tác dụng gì"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-15-b15-q7",
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sourceQuestionId": "b15-q7",
+      "prompt": "Vì sao Đảng ta xác định cuộc kháng chiến chống thực dân Pháp phải mang tính chất \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\"? Em hãy phân tích sự cần thiết của yếu tố \"trường kì\" trong bối cảnh năm 1946.",
+      "rubricNodes": [
+        {
+          "id": "b15-q7-n1",
+          "concept": "Nêu đủ và giải thích đúng bốn nội dung cốt lõi của đường lối kháng chiến: toàn dân, toàn diện, trường kì, tự lực cánh sinh",
+          "requiredKeywords": [
+            "toàn dân",
+            "toàn diện",
+            "trường kì",
+            "tự lực cánh sinh"
+          ],
+          "synonyms": [
+            "toàn dân kháng chiến",
+            "lâu dài",
+            "mọi mặt trận",
+            "tự cấp tự túc"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "đánh nhanh thắng nhanh",
+            "chỉ dựa vào viện trợ nước ngoài"
+          ]
+        },
+        {
+          "id": "b15-q7-n2",
+          "concept": "Phân tích lí do phải kháng chiến \"trường kì\" xuất phát từ so sánh lực lượng ban đầu giữa ta và thực dân Pháp còn chênh lệch lớn",
+          "requiredKeywords": [
+            "so sánh lực lượng",
+            "chênh lệch",
+            "lâu dài",
+            "vừa đánh vừa xây dựng"
+          ],
+          "synonyms": [
+            "địch mạnh ta yếu",
+            "phá âm mưu đánh nhanh thắng nhanh",
+            "chuyển hoá lực lượng",
+            "chuẩn bị lực lượng"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "vũ khí ta mạnh hơn Pháp năm 1946",
+            "có thể thắng ngay trong vài ngày"
+          ]
+        },
+        {
+          "id": "b15-q7-n3",
+          "concept": "Dẫn chứng văn kiện xác lập đường lối (Chỉ thị Toàn dân kháng chiến 12 – 12 – 1946, Lời kêu gọi 19 – 12 – 1946, Kháng chiến nhất định thắng lợi 3 – 1947)",
+          "requiredKeywords": [
+            "Lời kêu gọi toàn quốc kháng chiến",
+            "19 – 12 – 1946",
+            "Trường Chinh"
+          ],
+          "synonyms": [
+            "Chỉ thị Toàn dân kháng chiến",
+            "12 – 12 – 1946",
+            "Kháng chiến nhất định thắng lợi",
+            "Hồ Chí Minh"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "ban hành năm 1954",
+            "do thực dân Pháp soạn thảo"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-15-b15-q8",
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sourceQuestionId": "b15-q8",
+      "prompt": "So sánh bối cảnh, tính chất chủ động và ý nghĩa chiến lược giữa chiến dịch Việt Bắc thu – đông 1947 và chiến dịch Biên giới thu – đông 1950.",
+      "rubricNodes": [
+        {
+          "id": "b15-q8-n1",
+          "concept": "Trình bày chiến dịch Việt Bắc thu – đông 1947: phản công bẻ gãy hai gọng kìm của 12 000 quân Pháp (Sông Lô – Đoan Hùng, đèo Bông Lau), bảo toàn cơ quan đầu não và làm thất bại \"đánh nhanh thắng nhanh\"",
+          "requiredKeywords": [
+            "Việt Bắc",
+            "1947",
+            "12 000",
+            "đánh nhanh thắng nhanh"
+          ],
+          "synonyms": [
+            "Sông Lô",
+            "Đoan Hùng",
+            "đèo Bông Lau",
+            "bảo toàn cơ quan đầu não",
+            "hai gọng kìm"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Việt Bắc là chiến dịch ta chủ động tiến công đầu tiên",
+            "Pháp chiếm được cơ quan đầu não năm 1947"
+          ]
+        },
+        {
+          "id": "b15-q8-n2",
+          "concept": "Trình bày chiến dịch Biên giới thu – đông 1950: chủ động mở chiến dịch tiến công Đông Khê, Đường số 4 để phá kế hoạch Rơ-ve, giải phóng 40 000 km² và khai thông biên giới Việt – Trung",
+          "requiredKeywords": [
+            "Biên giới",
+            "1950",
+            "Đông Khê",
+            "40 000 km²"
+          ],
+          "synonyms": [
+            "Rơ-ve",
+            "Đường số 4",
+            "Cao Bằng",
+            "khai thông biên giới Việt – Trung",
+            "Trần Cừ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Biên giới 1950 là chiến dịch phòng ngự bị động",
+            "kế hoạch Rơ-ve thành công"
+          ]
+        },
+        {
+          "id": "b15-q8-n3",
+          "concept": "Chỉ rõ bước chuyển chiến lược từ bị địch tiến công sang chủ động phản công (1947) rồi chủ động tiến công, giành thế chủ động trên chiến trường chính Bắc Bộ (1950)",
+          "requiredKeywords": [
+            "chủ động",
+            "chiến trường chính Bắc Bộ",
+            "bước chuyển"
+          ],
+          "synonyms": [
+            "giành thế chủ động",
+            "từ phản công sang tiến công",
+            "giai đoạn mới",
+            "trưởng thành"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "ta mất thế chủ động sau năm 1950",
+            "hai chiến dịch có tính chất giống hệt nhau"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-16-b16-q7",
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sourceQuestionId": "b16-q7",
+      "prompt": "Phân tích mối quan hệ giữa chiến thắng quân sự Điện Biên Phủ (7 – 5 – 1954) và thắng lợi ngoại giao tại Hội nghị Giơ-ne-vơ (21 – 7 – 1954). Vì sao hậu phương toàn diện 1951 – 1953 (kinh tế, văn hoá, giáo dục, dân công xe đạp thồ) là nền tảng của thắng lợi đó?",
+      "rubricNodes": [
+        {
+          "id": "b16-q7-n1",
+          "concept": "Phân tích tác động quyết định của chiến thắng Điện Biên Phủ (7 – 5 – 1954, 56 ngày đêm, bắt sống Đờ Ca-xtơ-ri) buộc Hội nghị Giơ-ne-vơ thảo luận về Đông Dương (8 – 5 – 1954)",
+          "requiredKeywords": [
+            "Điện Biên Phủ",
+            "7 – 5 – 1954",
+            "8 – 5 – 1954",
+            "Đờ Ca-xtơ-ri"
+          ],
+          "synonyms": [
+            "56 ngày đêm",
+            "17 giờ 30 phút",
+            "kế hoạch Na-va",
+            "quyết định trên bàn đàm phán"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Giơ-ne-vơ kí trước Điện Biên Phủ",
+            "Điện Biên Phủ không liên quan Hội nghị Giơ-ne-vơ"
+          ]
+        },
+        {
+          "id": "b16-q7-n2",
+          "concept": "Nêu nội dung và ý nghĩa pháp lí quốc tế của Hiệp định Giơ-ne-vơ (21 – 7 – 1954): công nhận độc lập, chủ quyền, toàn vẹn lãnh thổ, vĩ tuyến 17 tạm thời, tổng tuyển cử tháng 7 – 1956",
+          "requiredKeywords": [
+            "Giơ-ne-vơ",
+            "21 – 7 – 1954",
+            "độc lập",
+            "vĩ tuyến 17"
+          ],
+          "synonyms": [
+            "chủ quyền",
+            "toàn vẹn lãnh thổ",
+            "cơ sở pháp lí quốc tế",
+            "tháng 7 – 1956"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "vĩ tuyến 17 là biên giới vĩnh viễn",
+            "Pháp không công nhận độc lập của Việt Nam"
+          ]
+        },
+        {
+          "id": "b16-q7-n3",
+          "concept": "Chứng minh vai trò nền tảng của hậu phương toàn diện 1951 – 1953 (Đại hội II, cải cách ruộng đất, giáo dục 9 năm, Trần Đại Nghĩa, đoàn dân công xe đạp thồ)",
+          "requiredKeywords": [
+            "hậu phương",
+            "xe đạp thồ",
+            "cải cách ruộng đất",
+            "toàn dân"
+          ],
+          "synonyms": [
+            "dân công",
+            "Đảng Lao động Việt Nam",
+            "Trần Đại Nghĩa",
+            "giáo dục 9 năm",
+            "bồi dưỡng sức dân"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "hậu phương không đóng góp cho Điện Biên Phủ",
+            "chỉ cần bộ đội không cần dân công"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-16-b16-q8",
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sourceQuestionId": "b16-q8",
+      "prompt": "Nêu các nguyên nhân thắng lợi và ý nghĩa lịch sử (trong nước và quốc tế) của cuộc kháng chiến chống thực dân Pháp (1945 – 1954). Vì sao \"Điện Biên Phủ – Việt Nam\" trở thành niềm tự hào của các dân tộc đấu tranh chống áp bức trên thế giới?",
+      "rubricNodes": [
+        {
+          "id": "b16-q8-n1",
+          "concept": "Trình bày đủ ba nhóm nguyên nhân thắng lợi: lãnh đạo của Đảng Lao động Việt Nam và Chủ tịch Hồ Chí Minh; sức mạnh toàn dân và Quân đội nhân dân Việt Nam (Đại tướng Võ Nguyên Giáp); liên minh Đông Dương và ủng hộ quốc tế",
+          "requiredKeywords": [
+            "Đảng Lao động Việt Nam",
+            "Hồ Chí Minh",
+            "toàn dân",
+            "Đông Dương"
+          ],
+          "synonyms": [
+            "Võ Nguyên Giáp",
+            "Quân đội nhân dân Việt Nam",
+            "Trung Quốc",
+            "Liên Xô",
+            "đường lối kháng chiến"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "thắng lợi chỉ nhờ may mắn",
+            "không có sự ủng hộ quốc tế"
+          ]
+        },
+        {
+          "id": "b16-q8-n2",
+          "concept": "Nêu ý nghĩa lịch sử trong nước: chấm dứt gần một thế kỉ thực dân Pháp đô hộ, giải phóng miền Bắc để xây dựng chủ nghĩa xã hội và làm hậu phương cho miền Nam",
+          "requiredKeywords": [
+            "một thế kỉ",
+            "miền Bắc",
+            "hậu phương",
+            "chủ nghĩa xã hội"
+          ],
+          "synonyms": [
+            "chấm dứt đô hộ",
+            "giải phóng miền Bắc",
+            "thống nhất đất nước"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "cả hai miền đều giải phóng hoàn toàn năm 1954",
+            "Pháp tiếp tục đô hộ miền Bắc"
+          ]
+        },
+        {
+          "id": "b16-q8-n3",
+          "concept": "Phân tích tầm vóc quốc tế: giáng đòn nặng vào chủ nghĩa đế quốc, mở đầu sự tan rã hệ thống thuộc địa thực dân và cổ vũ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh",
+          "requiredKeywords": [
+            "hệ thống thuộc địa",
+            "giải phóng dân tộc",
+            "châu Á",
+            "châu Phi"
+          ],
+          "synonyms": [
+            "Mỹ La-tinh",
+            "tan rã",
+            "chủ nghĩa đế quốc",
+            "dienbienphuer"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "chỉ có ảnh hưởng trong nước",
+            "không tác động tới phong trào giải phóng dân tộc"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
     }
   ]
 }

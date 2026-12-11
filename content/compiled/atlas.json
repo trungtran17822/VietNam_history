@@ -542,7 +542,9 @@
       "priority": 4,
       "clusterGroup": "ha-noi",
       "lessonIds": [
-        "bai-8-cach-mang-thang-tam-1945"
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+        "bai-15-khang-chien-chong-phap-1946-1950"
       ]
     },
     {
@@ -1105,7 +1107,8 @@
       "era": "1427",
       "summary": "Thung lũng hẹp giữa núi đá trên đường từ Lạng Sơn về Thăng Long. Năm 1427 nghĩa quân Lam Sơn phục kích tại đây, tướng Liễu Thăng của quân Minh tử trận. Là di tích quốc gia đặc biệt.",
       "lessonIds": [
-        "chi-lang-xuong-giang-1427"
+        "chi-lang-xuong-giang-1427",
+        "bai-15-khang-chien-chong-phap-1946-1950"
       ],
       "qid": "Q10842855",
       "sources": [
@@ -1479,7 +1482,8 @@
       "era": "1954",
       "summary": "Lòng chảo Mường Thanh, nơi Quân đội nhân dân Việt Nam bao vây và tiêu diệt tập đoàn cứ điểm của quân Pháp, kết thúc ngày 7/5/1954; chiến thắng mở đường cho Hiệp định Genève. Là di tích quốc gia đặc biệt.",
       "lessonIds": [
-        "dien-bien-phu-1954"
+        "dien-bien-phu-1954",
+        "bai-16-khang-chien-chong-phap-1951-1954"
       ],
       "qid": "Q604897",
       "sources": [
@@ -2091,7 +2095,8 @@
       "lessonIds": [
         "bai-5-phong-trao-1918-1930",
         "bai-6-nguyen-ai-quoc-thanh-lap-dang",
-        "bai-8-cach-mang-thang-tam-1945"
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946"
       ]
     },
     {
@@ -2250,7 +2255,8 @@
       "priority": 2,
       "clusterGroup": "cao-bang",
       "lessonIds": [
-        "bai-8-cach-mang-thang-tam-1945"
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-15-khang-chien-chong-phap-1946-1950"
       ]
     },
     {
@@ -2291,7 +2297,8 @@
       "priority": 2,
       "clusterGroup": "tuyen-quang",
       "lessonIds": [
-        "bai-8-cach-mang-thang-tam-1945"
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-15-khang-chien-chong-phap-1946-1950"
       ]
     },
     {
@@ -2331,7 +2338,11 @@
       ],
       "illustrative": true,
       "priority": 2,
-      "clusterGroup": "thai-nguyen"
+      "clusterGroup": "thai-nguyen",
+      "lessonIds": [
+        "bai-15-khang-chien-chong-phap-1946-1950",
+        "bai-16-khang-chien-chong-phap-1951-1954"
+      ]
     },
     {
       "id": "hien-luong",
@@ -2369,7 +2380,10 @@
       ],
       "illustrative": true,
       "priority": 2,
-      "clusterGroup": "quang-tri"
+      "clusterGroup": "quang-tri",
+      "lessonIds": [
+        "bai-16-khang-chien-chong-phap-1951-1954"
+      ]
     },
     {
       "id": "dia-dao-vinh-moc",
@@ -4639,7 +4653,10 @@
       "illustrative": true,
       "verifiedImage": false,
       "priority": 2,
-      "clusterGroup": "ha-noi"
+      "clusterGroup": "ha-noi",
+      "lessonIds": [
+        "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946"
+      ]
     },
     {
       "id": "chua-cau",
@@ -4959,7 +4976,10 @@
       "illustrative": true,
       "verifiedImage": false,
       "priority": 1,
-      "clusterGroup": "son-la"
+      "clusterGroup": "son-la",
+      "lessonIds": [
+        "bai-16-khang-chien-chong-phap-1951-1954"
+      ]
     },
     {
       "id": "sa-huynh",

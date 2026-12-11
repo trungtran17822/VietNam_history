@@ -1,0 +1,1507 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bai-15-khang-chien-chong-phap-1946-1950",
+  "title": "Bài 15. Những năm đầu Việt Nam kháng chiến chống thực dân Pháp xâm lược (1946 – 1950)",
+  "grade": "Khối 9",
+  "textbook": "Lịch sử và Địa lí 9 – Chân trời sáng tạo, Chương 4, Bài 15, trang 74–79 (NXB Giáo dục Việt Nam)",
+  "era": "1946–1950",
+  "revision": 1,
+  "timeline": [
+    {
+      "year": "12 – 12 – 1946",
+      "event": "Ban Thường vụ Trung ương Đảng ban hành Chỉ thị Toàn dân kháng chiến",
+      "sectionId": "sec-1",
+      "timeLabel": "12 – 12 – 1946"
+    },
+    {
+      "year": "18 – 12 – 1946",
+      "event": "Pháp gửi tối hậu thư đòi giải tán tự vệ chiến đấu và giao quyền kiểm soát Thủ đô trong vòng 24 giờ",
+      "sectionId": "sec-1",
+      "timeLabel": "18 – 12 – 1946"
+    },
+    {
+      "year": "19 – 12 – 1946",
+      "event": "20 giờ 3 phút pháo đài Láng nổ súng; đêm 19 – 12 – 1946 Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến",
+      "sectionId": "sec-1",
+      "timeLabel": "19 – 12 – 1946"
+    },
+    {
+      "year": "17 – 2 – 1947",
+      "event": "Sau 60 ngày đêm chiến đấu ở Hà Nội, Trung đoàn Thủ đô vượt vòng vây rút về chiến khu an toàn",
+      "sectionId": "sec-2",
+      "timeLabel": "17 – 2 – 1947"
+    },
+    {
+      "year": "Tháng 3 – 1947",
+      "event": "Tổng Bí thư Trường Chinh viết tác phẩm Kháng chiến nhất định thắng lợi, khẳng định đường lối toàn dân, toàn diện, trường kì, tự lực cánh sinh",
+      "sectionId": "sec-1",
+      "timeLabel": "Tháng 3 – 1947"
+    },
+    {
+      "year": "7 – 10 – 1947",
+      "event": "Pháp huy động 12 000 quân tấn công Việt Bắc: nhảy dù Bắc Kạn, Chợ Mới, Chợ Đồn và tiến theo Đường số 4",
+      "sectionId": "sec-3",
+      "timeLabel": "7 – 10 – 1947"
+    },
+    {
+      "year": "24 – 10 đến 30 – 10 – 1947",
+      "event": "Quân dân Việt Nam đánh thắng vang dội trên sông Lô (Đoan Hùng 24 – 10, tiểu đoàn pháo binh 225 ngày 25 – 10) và đèo Bông Lau (30 – 10), bẻ gãy hai gọng kìm của Pháp",
+      "sectionId": "sec-3",
+      "timeLabel": "Cuối tháng 10 – 1947"
+    },
+    {
+      "year": "19 – 12 – 1947",
+      "event": "Đại bộ phận quân Pháp rút chạy khỏi Việt Bắc; chiến lược \"đánh nhanh thắng nhanh\" của Pháp thất bại",
+      "sectionId": "sec-3",
+      "timeLabel": "19 – 12 – 1947"
+    },
+    {
+      "year": "Tháng 5 – 1949",
+      "event": "Mỹ giúp Pháp triển khai kế hoạch Rơ-ve (Revers), khoá biên giới Việt – Trung và lập Hành lang Đông Tây",
+      "sectionId": "sec-4",
+      "timeLabel": "Tháng 5 – 1949"
+    },
+    {
+      "year": "Tháng 8 – 1949",
+      "event": "Thành lập Đại đoàn quân tiên phong – đại đoàn chủ lực đầu tiên của Quân đội nhân dân Việt Nam",
+      "sectionId": "sec-4",
+      "timeLabel": "Tháng 8 – 1949"
+    },
+    {
+      "year": "16 – 9 – 1950",
+      "event": "Mở màn chiến dịch Biên giới bằng trận tiến công Đông Khê (sau 2 ngày tiêu diệt cứ điểm, Trần Cừ lấy thân mình lấp lỗ châu mai rạng sáng 17 – 9)",
+      "sectionId": "sec-4",
+      "timeLabel": "16 – 9 – 1950"
+    },
+    {
+      "year": "22 – 10 – 1950",
+      "event": "Pháp rút khỏi Cao Bằng và Đường số 4; giải phóng 40 000 km² biên giới, ta giành thế chủ động trên chiến trường chính Bắc Bộ",
+      "sectionId": "sec-4",
+      "timeLabel": "22 – 10 – 1950"
+    }
+  ],
+  "scenes3D": [
+    {
+      "id": "bai-15-viet-bac-bien-gioi-3d",
+      "title": "Sa bàn chiến trường Việt Bắc (1947) & Biên giới Đường số 4 (1950)",
+      "terrain": "mountain-pass",
+      "kit": "indochina",
+      "schematicNotice": "Sa bàn lược đồ tổng hợp hai chiến dịch trọng điểm tại miền núi Việt Bắc: bẻ gãy gọng kìm Sông Lô – đèo Bông Lau (1947) và tiêu diệt Đông Khê, giải phóng Đường số 4 – Cao Bằng (1950). Tỉ lệ địa hình mang tính ước lệ sư phạm.",
+      "hasRoutes": true,
+      "labelCount": 6,
+      "featureCount": 6
+    }
+  ],
+  "fallback2D": {
+    "mode": "interactive_map",
+    "coverImage": "lessons/default-heritage.webp",
+    "summary": "Đêm 19 – 12 – 1946, cuộc kháng chiến toàn quốc bùng nổ với đường lối toàn dân, toàn diện, trường kì, tự lực cánh sinh. Qua 60 ngày đêm bảo vệ Hà Nội, chiến thắng Việt Bắc thu – đông 1947 đập tan chiến lược \"đánh nhanh thắng nhanh\" và chiến thắng Biên giới thu – đông 1950 khai thông biên giới Việt – Trung, Việt Nam giành thế chủ động trên chiến trường chính Bắc Bộ.",
+    "stepImages": [
+      "lessons/default-heritage.webp",
+      "lessons/default-heritage.webp",
+      "lessons/default-heritage.webp",
+      "lessons/default-heritage.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "b15-c1-b1",
+        "order": 0,
+        "timeLabel": "12 – 1946",
+        "title": "Chương 1 · Nguyên nhân: Thực dân Pháp gây chiến và gửi tối hậu thư 18 – 12 – 1946",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c1-b2",
+        "order": 1,
+        "timeLabel": "19 – 12 – 1946",
+        "title": "Chương 1 · Diễn biến: 20 giờ 3 phút pháo đài Láng nổ súng và Lời kêu gọi toàn quốc kháng chiến",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c1-b3",
+        "order": 2,
+        "timeLabel": "12 – 1946 đến 3 – 1947",
+        "title": "Chương 1 · Hậu quả: Xác lập đường lối toàn dân, toàn diện, trường kì, tự lực cánh sinh",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c2-b1",
+        "order": 3,
+        "timeLabel": "Đêm 19 – 12 – 1946",
+        "title": "Chương 2 · Nguyên nhân: Nhiệm vụ kìm chân quân Pháp ngay trong lòng Hà Nội",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c2-b2",
+        "order": 4,
+        "timeLabel": "19 – 12 – 1946 đến 17 – 2 – 1947",
+        "title": "Chương 2 · Diễn biến: 60 ngày đêm đục tường nhà phố cổ và quyết tử bảo vệ Thủ đô",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c2-b3",
+        "order": 5,
+        "timeLabel": "17 – 2 – 1947",
+        "title": "Chương 2 · Hậu quả: Trung đoàn Thủ đô rút quân an toàn, bảo toàn hậu phương kháng chiến",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c3-b1",
+        "order": 6,
+        "timeLabel": "7 – 10 đến 9 – 10 – 1947",
+        "title": "Chương 3 · Nguyên nhân: 12 000 quân Pháp mở hai gọng kìm vây Việt Bắc",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c3-b2",
+        "order": 7,
+        "timeLabel": "24 – 10 đến 30 – 10 – 1947",
+        "title": "Chương 3 · Diễn biến: Sấm rền Sông Lô – Đoan Hùng và phục kích đèo Bông Lau",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c3-b3",
+        "order": 8,
+        "timeLabel": "19 – 12 – 1947",
+        "title": "Chương 3 · Hậu quả: Bảo toàn cơ quan đầu não, đập tan \"đánh nhanh thắng nhanh\"",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c4-b1",
+        "order": 9,
+        "timeLabel": "5 – 1949 đến 6 – 1950",
+        "title": "Chương 4 · Nguyên nhân: Kế hoạch Rơ-ve khoá biên giới và thời cơ mới năm 1950",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c4-b2",
+        "order": 10,
+        "timeLabel": "16 – 9 đến 22 – 10 – 1950",
+        "title": "Chương 4 · Diễn biến: Đánh chiếm Đông Khê, gương Trần Cừ và giải phóng Đường số 4",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b15-c4-b3",
+        "order": 11,
+        "timeLabel": "Cuối năm 1950",
+        "title": "Chương 4 · Hậu quả: Giải phóng 40 000 km² biên giới, giành thế chủ động Bắc Bộ",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "b15-c1-b1",
+        "timeSec": 0,
+        "zoom": 1.03,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c1-b2",
+        "timeSec": 12,
+        "zoom": 1.09,
+        "panX": 0.04,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c1-b3",
+        "timeSec": 25,
+        "zoom": 1.04,
+        "panX": -0.03,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c2-b1",
+        "timeSec": 37,
+        "zoom": 1.07,
+        "panX": 0.05,
+        "panY": -0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c2-b2",
+        "timeSec": 49,
+        "zoom": 1.11,
+        "panX": -0.06,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c2-b3",
+        "timeSec": 63,
+        "zoom": 1.02,
+        "panX": 0.03,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c3-b1",
+        "timeSec": 74,
+        "zoom": 1.06,
+        "panX": -0.04,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c3-b2",
+        "timeSec": 86,
+        "zoom": 1.12,
+        "panX": 0.06,
+        "panY": -0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c3-b3",
+        "timeSec": 100,
+        "zoom": 1.04,
+        "panX": -0.02,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c4-b1",
+        "timeSec": 112,
+        "zoom": 1.05,
+        "panX": 0.04,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c4-b2",
+        "timeSec": 125,
+        "zoom": 1.11,
+        "panX": -0.05,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b15-c4-b3",
+        "timeSec": 139,
+        "zoom": 1.03,
+        "panX": 0.02,
+        "panY": 0,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "b15-c1-b1",
+        "startSec": 0,
+        "endSec": 12,
+        "text": "Tôi là Trần Văn Nam, chiến sĩ liên lạc của Trung đoàn Thủ đô. Suốt cuối năm 1946, dù chúng tôi hết sức nhân nhượng, thực dân Pháp vẫn gây chiến ở Nam Bộ, Hải Phòng, Lạng Sơn và liên tục khiêu khích tại Hà Nội. Ngày 18 – 12 – 1946, Pháp gửi tối hậu thư đòi giải tán tự vệ chiến đấu và giao Thủ đô trong vòng 24 giờ."
+      },
+      {
+        "sceneId": "b15-c1-b2",
+        "startSec": 12,
+        "endSec": 25,
+        "text": "Không thể lùi thêm được nữa! Sau Chỉ thị Toàn dân kháng chiến (12 – 12 – 1946) và cuộc họp ngày 18 – 19 – 12 – 1946 của Trung ương Đảng, đúng 20 giờ 3 phút tối 19 – 12 – 1946, đèn điện Hà Nội vụt tắt, pháo đài Láng gầm vang. Đêm ấy, Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh truyền tới từng chiến hào."
+      },
+      {
+        "sceneId": "b15-c1-b3",
+        "startSec": 25,
+        "endSec": 37,
+        "text": "Từ Chỉ thị Toàn dân kháng chiến, Lời kêu gọi của Bác Hồ và tác phẩm Kháng chiến nhất định thắng lợi của Tổng Bí thư Trường Chinh (tháng 3 – 1947), chúng tôi khắc sâu ngọn cờ đường lối bốn chữ vàng: \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\"."
+      },
+      {
+        "sceneId": "b15-c2-b1",
+        "startSec": 37,
+        "endSec": 49,
+        "text": "Nhiệm vụ của đơn vị tôi ngay trong đêm 19 – 12 là bám giữ từng góc phố, kìm chân quân Pháp càng lâu càng tốt để Trung ương Đảng, Chính phủ và đồng bào kịp tản cư, chuyển máy móc lên chiến khu chuẩn bị kháng chiến lâu dài."
+      },
+      {
+        "sceneId": "b15-c2-b2",
+        "startSec": 49,
+        "endSec": 63,
+        "text": "Mùa đông 1946 ở Hà Nội, chúng tôi thực hiện \"tiêu thổ kháng chiến\", dựng chiến luỹ và đục tường thông giữa các ngôi nhà liền kề để cơ động bí mật. Khói lửa bùng lên dữ dội ở sân bay Bạch Mai, Bắc Bộ Phủ, Bộ Tổng Tham mưu, ga Hàng Cỏ, chợ Đồng Xuân, phố Khâm Thiên, Hàng Đậu với lời thề \"Quyết tử cho Tổ quốc quyết sinh\"."
+      },
+      {
+        "sceneId": "b15-c2-b3",
+        "startSec": 63,
+        "endSec": 74,
+        "text": "Suốt 60 ngày đêm chiến đấu kiên cường, đến ngày 17 – 2 – 1947, chúng tôi lặng lẽ vượt qua gầm cầu Long Biên, thoát khỏi vòng vây quân Pháp rút về chiến khu an toàn, hoàn thành xuất sắc nhiệm vụ lịch sử."
+      },
+      {
+        "sceneId": "b15-c3-b1",
+        "startSec": 74,
+        "endSec": 86,
+        "text": "Lên tới chiến khu Việt Bắc, thử thách lớn lập tức ập tới. Pháp thực hiện chiến lược \"đánh nhanh thắng nhanh\", huy động 12 000 quân cùng hầu hết máy bay ở Đông Dương: ngày 7 – 10 – 1947 nhảy dù xuống Bắc Kạn, Chợ Mới, Chợ Đồn và tiến theo Đường số 4; ngày 9 – 10 ngược sông Hồng, sông Lô, sông Gâm lên Đài Thị, tạo thành hai gọng kìm bọc lấy Việt Bắc."
+      },
+      {
+        "sceneId": "b15-c3-b2",
+        "startSec": 86,
+        "endSec": 100,
+        "text": "Thực hiện chỉ đạo bẻ gãy hai gọng kìm của địch, quân dân ta chặn đánh liên tiếp ở Chợ Đồn, Chợ Mới, Chợ Rã, Ngân Sơn. Trên sông Lô tại Đoan Hùng (24 – 10) và Khe Lau, ngày 25 – 10 – 1947 tiểu đoàn pháo binh 225 đánh tan tàu chiến Pháp; còn trên Đường số 4 ngày 30 – 10 – 1947, đơn vị ta phục kích giáng đòn sấm sét tại đèo Bông Lau."
+      },
+      {
+        "sceneId": "b15-c3-b3",
+        "startSec": 100,
+        "endSec": 112,
+        "text": "Hai gọng kìm bị bẻ gãy hoàn toàn! Ngày 19 – 12 – 1947, đại bộ phận quân Pháp phải rút chạy khỏi Việt Bắc. Cơ quan đầu não kháng chiến được bảo toàn, bộ đội chủ lực trưởng thành vượt bậc, buộc thực dân Pháp từ bỏ chiến lược \"đánh nhanh thắng nhanh\"."
+      },
+      {
+        "sceneId": "b15-c4-b1",
+        "startSec": 112,
+        "endSec": 125,
+        "text": "Tháng 5 – 1949, Mỹ giúp Pháp thực hiện kế hoạch Rơ-ve nhằm khoá biên giới Việt – Trung trên Đường số 4 và lập \"Hành lang Đông Tây\" để cô lập Việt Bắc. Nhưng thời thế đã nghiêng về ta: năm 1949 Cách mạng Trung Quốc thành công, Đại đoàn quân tiên phong ra đời tháng 8 – 1949, và từ năm 1950 Trung Quốc, Liên Xô đặt quan hệ ngoại giao với Việt Nam. Tháng 6 – 1950, Trung ương quyết định mở chiến dịch Biên giới."
+      },
+      {
+        "sceneId": "b15-c4-b2",
+        "startSec": 125,
+        "endSec": 139,
+        "text": "Ngày 16 – 9 – 1950, Bác Hồ trực tiếp ra mặt trận quan sát trận Đông Khê từ đỉnh núi Báo Đông cách đó 11 km. Rạng sáng 17 – 9 – 1950, đại đội trưởng Đại đội 336 Trần Cừ lấy thân mình lấp lỗ châu mai mở đường cho đồng đội xung phong. Sau 2 ngày, Đông Khê bị tiêu diệt, Cao Bằng bị cô lập, ta đánh bại cuộc hành quân lên Thái Nguyên và giải phóng Hoà Bình."
+      },
+      {
+        "sceneId": "b15-c4-b3",
+        "startSec": 139,
+        "endSec": 151,
+        "text": "Ngày 22 – 10 – 1950, quân Pháp buộc phải rút khỏi thị xã Cao Bằng và Đường số 4. Chúng tôi vỡ oà trong niềm vui khi 40 000 km² vùng biên giới từ Cao Bằng tới Đình Lập được giải phóng, Việt Bắc nối liền với các nước xã hội chủ nghĩa và quân đội ta giành thế chủ động trên chiến trường chính Bắc Bộ."
+      }
+    ],
+    "narrationText": "Tôi là Trần Văn Nam, chiến sĩ liên lạc của Trung đoàn Thủ đô. Suốt cuối năm 1946, dù chúng tôi hết sức nhân nhượng, thực dân Pháp vẫn gây chiến ở Nam Bộ, Hải Phòng, Lạng Sơn và liên tục khiêu khích tại Hà Nội. Ngày 18 – 12 – 1946, Pháp gửi tối hậu thư đòi giải tán tự vệ chiến đấu và giao Thủ đô trong vòng 24 giờ. Đúng 20 giờ 3 phút tối 19 – 12 – 1946, đèn điện Hà Nội vụt tắt, pháo đài Láng nổ súng; đêm ấy Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến. Từ Chỉ thị Toàn dân kháng chiến (12 – 12 – 1946), Lời kêu gọi của Bác và tác phẩm Kháng chiến nhất định thắng lợi của Tổng Bí thư Trường Chinh (tháng 3 – 1947), chúng tôi khắc sâu đường lối \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\".\n\nTrong mùa đông 1946 ở Hà Nội, chúng tôi dựng chiến luỹ, thực hiện \"tiêu thổ kháng chiến\" và đục tường thông giữa các ngôi nhà liền kề để cơ động bất ngờ. Các trận đánh ác liệt nổ ra tại sân bay Bạch Mai, Bắc Bộ Phủ, Bộ Tổng Tham mưu, ga Hàng Cỏ, chợ Đồng Xuân, phố Khâm Thiên, Hàng Đậu với tinh thần \"Quyết tử cho Tổ quốc quyết sinh\". Sau 60 ngày đêm kìm chân quân Pháp, ngày 17 – 2 – 1947 Trung đoàn Thủ đô vượt vòng vây rút về chiến khu an toàn.\n\nThu – đông 1947, Pháp huy động 12 000 quân tấn công lên Việt Bắc với chiến lược \"đánh nhanh thắng nhanh\": ngày 7 – 10 nhảy dù Bắc Kạn, Chợ Mới, Chợ Đồn và tiến theo Đường số 4; ngày 9 – 10 ngược sông Hồng, sông Lô, sông Gâm lên Đài Thị tạo thành hai gọng kìm. Quân dân ta phục kích bẻ gãy cả hai gọng kìm ở sông Lô – Đoan Hùng (24 – 10 và tiểu đoàn pháo binh 225 ngày 25 – 10 – 1947), Khe Lau và đèo Bông Lau (30 – 10 – 1947). Ngày 19 – 12 – 1947, đại bộ phận quân Pháp rút chạy khỏi Việt Bắc, cơ quan đầu não kháng chiến được bảo toàn.\n\nTháng 5 – 1949, Mỹ giúp Pháp thực hiện kế hoạch Rơ-ve khoá biên giới Việt – Trung và lập \"Hành lang Đông Tây\". Trước thời cơ Cách mạng Trung Quốc thành công (1949), Đại đoàn quân tiên phong ra đời (tháng 8 – 1949) và Trung Quốc, Liên Xô đặt quan hệ ngoại giao với Việt Nam (1950), tháng 6 – 1950 ta quyết định mở chiến dịch Biên giới. Ngày 16 – 9 – 1950, dưới sự quan sát trực tiếp của Bác Hồ từ đỉnh núi Báo Đông (cách Đông Khê 11 km) và tấm gương anh dũng lấy thân mình lấp lỗ châu mai của đại đội trưởng Trần Cừ (Đại đội 336, rạng sáng 17 – 9 – 1950), sau 2 ngày ta tiêu diệt Đông Khê. Ngày 22 – 10 – 1950, Pháp rút khỏi Cao Bằng và Đường số 4; ta giải phóng 40 000 km² từ Cao Bằng tới Đình Lập, khai thông biên giới Việt – Trung và giành thế chủ động trên chiến trường chính Bắc Bộ.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "b15-q1",
+      "prompt": "Sự kiện trực tiếp châm ngòi cho quyết định phát động toàn quốc kháng chiến chống thực dân Pháp đêm 19 – 12 – 1946 là gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b15-q1-a",
+          "text": "Pháp gửi tối hậu thư (18 – 12 – 1946) đòi giải tán lực lượng tự vệ chiến đấu và giao quyền kiểm soát Thủ đô trong vòng 24 giờ",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 75: tối hậu thư ngày 18 – 12 – 1946 thể hiện dã tâm xâm lược không thể nhân nhượng thêm của thực dân Pháp."
+        },
+        {
+          "id": "b15-q1-b",
+          "text": "Pháp triển khai kế hoạch Rơ-ve khoá biên giới Việt – Trung",
+          "isCorrect": false,
+          "explanation": "Kế hoạch Rơ-ve được Pháp – Mỹ triển khai vào tháng 5 – 1949, sau khi toàn quốc kháng chiến bùng nổ gần 3 năm."
+        },
+        {
+          "id": "b15-q1-c",
+          "text": "Pháp nhảy dù xuống thị xã Bắc Kạn, Chợ Mới, Chợ Đồn",
+          "isCorrect": false,
+          "explanation": "Sự kiện Pháp nhảy dù xuống Bắc Kạn diễn ra vào ngày 7 – 10 – 1947, mở đầu chiến dịch Việt Bắc thu – đông 1947."
+        },
+        {
+          "id": "b15-q1-d",
+          "text": "Pháp kí Hiệp ước Hoa – Pháp với Trung Hoa Dân quốc",
+          "isCorrect": false,
+          "explanation": "Hiệp ước Hoa – Pháp kí vào tháng 2 – 1946, sau đó Việt Nam kí Hiệp định Sơ bộ (6 – 3 – 1946) để hoà hoãn."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b15-q2",
+      "prompt": "Đường lối kháng chiến chống thực dân Pháp xâm lược của Đảng được khái quát bằng bốn nội dung cốt lõi nào?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b15-q2-a",
+          "text": "Đánh nhanh, thắng nhanh, tập trung chủ lực, nhờ viện trợ bên ngoài",
+          "isCorrect": false,
+          "explanation": "\"Đánh nhanh thắng nhanh\" là chiến lược của thực dân Pháp trong chiến dịch Việt Bắc 1947, không phải đường lối của Việt Nam."
+        },
+        {
+          "id": "b15-q2-b",
+          "text": "Toàn dân, toàn diện, trường kì, tự lực cánh sinh",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 75 (Hình 15.3): đường lối kháng chiến của Đảng là \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\"."
+        },
+        {
+          "id": "b15-q2-c",
+          "text": "Hoà để tiến, đàm phán ngoại giao là chủ yếu, không đánh đô thị",
+          "isCorrect": false,
+          "explanation": "\"Hoà để tiến\" là sách lược ngoại giao trước ngày 19 – 12 – 1946."
+        },
+        {
+          "id": "b15-q2-d",
+          "text": "Chỉ dựa vào lực lượng chủ lực và đánh riêng mặt trận quân sự",
+          "isCorrect": false,
+          "explanation": "Đường lối của ta nhấn mạnh toàn dân tham gia và đấu tranh toàn diện trên mọi mặt trận (quân sự, chính trị, kinh tế,...)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b15-q3",
+      "prompt": "Ý nghĩa quan trọng nhất của cuộc chiến đấu 60 ngày đêm ở Hà Nội (19 – 12 – 1946 đến 17 – 2 – 1947) là gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b15-q3-a",
+          "text": "Buộc toàn bộ quân Pháp rút khỏi Đồng bằng Bắc Bộ ngay đầu năm 1947",
+          "isCorrect": false,
+          "explanation": "Quân Pháp vẫn chiếm đóng Hà Nội và các đô thị Bắc Bộ sau tháng 2 – 1947; Trung đoàn Thủ đô chủ động rút về chiến khu."
+        },
+        {
+          "id": "b15-q3-b",
+          "text": "Kìm chân quân Pháp trong Thủ đô để Chính phủ và nhân dân có thêm thời gian chuẩn bị kháng chiến lâu dài",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 76: Trung đoàn Thủ đô kìm chân quân Pháp suốt 60 ngày đêm rồi rút về chiến khu an toàn, giúp cả nước chuyển sang kháng chiến trường kì."
+        },
+        {
+          "id": "b15-q3-c",
+          "text": "Khai thông đường liên lạc biên giới Việt – Trung",
+          "isCorrect": false,
+          "explanation": "Khai thông biên giới Việt – Trung là kết quả của chiến dịch Biên giới thu – đông năm 1950."
+        },
+        {
+          "id": "b15-q3-d",
+          "text": "Tiêu diệt toàn bộ 12 000 quân viễn chinh Pháp ở Bắc Bộ",
+          "isCorrect": false,
+          "explanation": "Con số 12 000 quân là lực lượng Pháp huy động tiến công lên Việt Bắc trong thu – đông năm 1947."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b15-q4",
+      "prompt": "Trong chiến dịch Việt Bắc thu – đông năm 1947, quân dân Việt Nam đã bẻ gãy hai gọng kìm tiến công của 12 000 quân Pháp bằng những chiến thắng tiêu biểu ở đâu?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "b15-q4-a",
+          "text": "Sân bay Bạch Mai, Bắc Bộ Phủ và chợ Đồng Xuân",
+          "isCorrect": false,
+          "explanation": "Đây là các địa điểm chiến đấu trong 60 ngày đêm ở Hà Nội (cuối 1946 – đầu 1947)."
+        },
+        {
+          "id": "b15-q4-b",
+          "text": "Sông Lô (Đoan Hùng, Khe Lau) và Đường số 4 (đèo Bông Lau)",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 77: quân dân ta bẻ gãy hai gọng kìm địch tại sông Lô (Đoan Hùng 24 – 10, tiểu đoàn pháo binh 225 ngày 25 – 10, Khe Lau) và Đường số 4 (đèo Bông Lau 30 – 10 – 1947)."
+        },
+        {
+          "id": "b15-q4-c",
+          "text": "Đồi Him Lam, Đồi A1 và sân bay Mường Thanh",
+          "isCorrect": false,
+          "explanation": "Đây là các cứ điểm trong chiến dịch Điện Biên Phủ năm 1954."
+        },
+        {
+          "id": "b15-q4-d",
+          "text": "Sân bay Tân Sơn Nhất và chợ Bến Thành",
+          "isCorrect": false,
+          "explanation": "Đây là các địa danh trong cuộc kháng chiến chống Pháp ở Nam Bộ năm 1945."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b15-q5",
+      "prompt": "Chiến thắng Biên giới thu – đông năm 1950 (mở màn bằng trận Đông Khê ngày 16 – 9 – 1950) tạo ra bước ngoặt chiến lược nào cho cuộc kháng chiến chống Pháp?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b15-q5-a",
+          "text": "Giải phóng 40 000 km² biên giới, nối liền Việt Bắc với Trung Quốc và các nước xã hội chủ nghĩa, Việt Nam giành thế chủ động trên chiến trường chính Bắc Bộ",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 79: chiến thắng Biên giới thu – đông 1950 giải phóng 40 000 km² từ Cao Bằng tới Đình Lập, khai thông biên giới Việt – Trung và đưa ta sang thế chủ động trên chiến trường chính Bắc Bộ."
+        },
+        {
+          "id": "b15-q5-b",
+          "text": "Buộc Pháp lập tức kí Hiệp định Giơ-ne-vơ rút quân khỏi Đông Dương",
+          "isCorrect": false,
+          "explanation": "Hiệp định Giơ-ne-vơ chỉ được kí vào ngày 21 – 7 – 1954 sau chiến thắng Điện Biên Phủ."
+        },
+        {
+          "id": "b15-q5-c",
+          "text": "Chấm dứt hoàn toàn sự can thiệp của Mỹ vào Đông Dương",
+          "isCorrect": false,
+          "explanation": "Sau năm 1950, Mỹ vẫn tiếp tục can thiệp sâu hơn vào cuộc chiến tranh của Pháp ở Đông Dương."
+        },
+        {
+          "id": "b15-q5-d",
+          "text": "Giúp quân Pháp hoàn thành kế hoạch Rơ-ve và Hành lang Đông Tây",
+          "isCorrect": false,
+          "explanation": "Ngược lại, chiến dịch Biên giới 1950 đã làm phá sản kế hoạch Rơ-ve của Pháp – Mỹ."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b15-q6",
+      "prompt": "Hãy sắp xếp các mốc sự kiện quân sự giai đoạn 1946 – 1950 theo đúng trình tự thời gian:",
+      "type": "multiple_choice",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b15-q6-a",
+          "text": "Pháo đài Láng nổ súng (19 – 12 – 1946) → Trung đoàn Thủ đô rút về chiến khu (17 – 2 – 1947) → Chiến thắng Sông Lô, đèo Bông Lau (10 – 1947) → Thành lập Đại đoàn quân tiên phong (8 – 1949) → Tiêu diệt Đông Khê, giải phóng Đường số 4 (9 – 10 – 1950)",
+          "isCorrect": true,
+          "explanation": "Đúng trình tự lịch sử theo SGK Bài 15: 19 – 12 – 1946 → 17 – 2 – 1947 → tháng 10 – 1947 → tháng 8 – 1949 → tháng 9–10 – 1950."
+        },
+        {
+          "id": "b15-q6-b",
+          "text": "Trung đoàn Thủ đô rút về chiến khu (17 – 2 – 1947) → Pháo đài Láng nổ súng (19 – 12 – 1946) → Chiến thắng Sông Lô (10 – 1947) → Tiêu diệt Đông Khê (9 – 1950) → Thành lập Đại đoàn quân tiên phong (8 – 1949)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: pháo đài Láng nổ súng (19 – 12 – 1946) mở đầu 60 ngày đêm ở Hà Nội trước khi rút quân (17 – 2 – 1947), và Đại đoàn quân tiên phong thành lập năm 1949 trước trận Đông Khê (1950)."
+        },
+        {
+          "id": "b15-q6-c",
+          "text": "Pháo đài Láng nổ súng (19 – 12 – 1946) → Chiến thắng Sông Lô (10 – 1947) → Trung đoàn Thủ đô rút về chiến khu (17 – 2 – 1947) → Thành lập Đại đoàn quân tiên phong (8 – 1949) → Tiêu diệt Đông Khê (9 – 1950)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Trung đoàn Thủ đô rút quân ngày 17 – 2 – 1947 diễn ra trước chiến dịch Việt Bắc thu – đông (tháng 10 – 1947)."
+        },
+        {
+          "id": "b15-q6-d",
+          "text": "Pháo đài Láng nổ súng (19 – 12 – 1946) → Trung đoàn Thủ đô rút về chiến khu (17 – 2 – 1947) → Thành lập Đại đoàn quân tiên phong (8 – 1949) → Chiến thắng Sông Lô (10 – 1947) → Tiêu diệt Đông Khê (9 – 1950)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: chiến thắng Sông Lô diễn ra tháng 10 – 1947, trước khi thành lập Đại đoàn quân tiên phong (tháng 8 – 1949)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b15-q7",
+      "prompt": "Vì sao Đảng ta xác định cuộc kháng chiến chống thực dân Pháp phải mang tính chất \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\"? Em hãy phân tích sự cần thiết của yếu tố \"trường kì\" trong bối cảnh năm 1946.",
+      "type": "open_discussion",
+      "bloomLevel": "understand",
+      "sectionId": "sec-1",
+      "guide": "Gợi ý theo SGK tr. 75 (Hình 15.3): Ban đầu so sánh lực lượng giữa ta và thực dân Pháp chênh lệch lớn về vũ khí, trang bị và kinh nghiệm chiến tranh hiện đại. Kháng chiến \"trường kì\" (lâu dài) giúp ta vừa đánh vừa xây dựng lực lượng, chuyển hoá so sánh lực lượng có lợi cho ta, phá sản âm mưu \"đánh nhanh thắng nhanh\" của Pháp, đồng thời phát huy sức mạnh \"toàn dân\", \"toàn diện\" và tinh thần \"tự lực cánh sinh\" quyết định vận mệnh dân tộc.",
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b15-q8",
+      "prompt": "So sánh bối cảnh, tính chất chủ động và ý nghĩa chiến lược giữa chiến dịch Việt Bắc thu – đông 1947 và chiến dịch Biên giới thu – đông 1950.",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "guide": "Gợi ý theo SGK tr. 77–79: Năm 1947 (Việt Bắc), ta chủ động phản công bẻ gãy cuộc tiến công của 12 000 quân Pháp nhằm bảo toàn cơ quan đầu não và đập tan chiến lược \"đánh nhanh thắng nhanh\". Đến năm 1950 (Biên giới), ta chủ động mở chiến dịch tiến công quy mô lớn vào Đông Khê và Đường số 4 để phá kế hoạch Rơ-ve, giải phóng 40 000 km², khai thông biên giới Việt – Trung và giành thế chủ động trên chiến trường chính Bắc Bộ.",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo, Chương 4, Bài 15, trang 74–79 (NXB Giáo dục Việt Nam)",
+    "sourceFile": "content/raw-sgk/ls9/bai-15-khang-chien-chong-phap-1946-1950.md",
+    "pages": "trang 74–79",
+    "reviewFlags": [
+      "Giữ nguyên phiên âm tên riêng theo SGK: kế hoạch Rơ-ve (Revers).",
+      "Giữ nguyên các số liệu SGK: 20 giờ 3 phút ngày 19 – 12 – 1946, 60 ngày đêm, 12 000 quân, 26 m (tượng đài Sông Lô), 11 km (núi Báo Đông – Đông Khê), 40 000 km².",
+      "Sa bàn 3D tổng hợp hai chiến dịch miền núi (Việt Bắc 1947 và Biên giới 1950) với tỉ lệ lược đồ ước lệ sư phạm."
+    ]
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 1,
+    "id": "bai-15-khang-chien-chong-phap-1946-1950",
+    "title": "Bài 15. Những năm đầu Việt Nam kháng chiến chống thực dân Pháp xâm lược (1946 – 1950)",
+    "subtitle": "Từ 60 ngày đêm Hà Nội đến Việt Bắc thu – đông 1947 và Biên giới thu – đông 1950",
+    "commander": "Trung ương Đảng, Chủ tịch Hồ Chí Minh và Bộ Tổng Tư lệnh (Đại tướng Võ Nguyên Giáp)",
+    "opponent": "Quân đội viễn chinh Pháp (chiến lược \"đánh nhanh thắng nhanh\" và kế hoạch Rơ-ve)",
+    "year": "1946 – 1950",
+    "era": "1946–1950",
+    "atlasPlaceIds": [
+      "hoang-thanh-thang-long",
+      "atk-dinh-hoa",
+      "tan-trao",
+      "pac-bo",
+      "chi-lang"
+    ],
+    "teacher": "Thầy Nguyễn Văn Hưng",
+    "class": "Lớp 9A1",
+    "date": "2026-12-12",
+    "subject": "Lịch sử và Địa lí",
+    "grade": "Khối 9",
+    "period": "Tiết 2 · 45 phút",
+    "objectives": "Giải thích được nguyên nhân bùng nổ cuộc kháng chiến toàn quốc chống thực dân Pháp (1946); nhận biết và giải thích được đường lối kháng chiến của Đảng; mô tả được những thắng lợi quân sự tiêu biểu giai đoạn 1946 – 1950.",
+    "focusQuestion": "Vì sao từ thế bị bao vây năm 1946 – 1947, quân dân Việt Nam đã bẻ gãy chiến lược \"đánh nhanh thắng nhanh\" của Pháp và giành thế chủ động trên chiến trường chính Bắc Bộ năm 1950?",
+    "status": "Nháp",
+    "isPilot": false,
+    "disclaimer": "Nội dung minh hoạ, chưa được chuyên gia duyệt",
+    "simulationDisclaimer": "ĐÂY LÀ MÔ PHỎNG DỰA TRÊN GIẢ ĐỊNH SƯ PHẠM VÀ TƯ LIỆU SGK, KHÔNG PHẢI SỰ THẬT LỊCH SỬ. Các con số thời gian, tổn thất và điểm thế trận chỉ dùng để so sánh phương án tác chiến.",
+    "introSummary": "Từ đêm 19 – 12 – 1946 đến cuối năm 1950, dưới đường lối kháng chiến toàn dân, toàn diện, trường kì, tự lực cánh sinh, quân dân Việt Nam đã lập nên ba mốc son quân sự lớn: 60 ngày đêm ở Hà Nội, chiến thắng Việt Bắc thu – đông 1947 và chiến thắng Biên giới thu – đông 1950.",
+    "explorationMode": "diorama_3d",
+    "sourceCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo, Chương 4, Bài 15, trang 74–79 (NXB Giáo dục Việt Nam)",
+    "timeline": [
+      {
+        "year": "12 – 12 – 1946",
+        "event": "Ban hành Chỉ thị Toàn dân kháng chiến"
+      },
+      {
+        "year": "18 – 12 – 1946",
+        "event": "Pháp gửi tối hậu thư đòi giao quyền kiểm soát Thủ đô trong 24 giờ"
+      },
+      {
+        "year": "19 – 12 – 1946",
+        "event": "20 giờ 3 phút pháo đài Láng nổ súng; Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến"
+      },
+      {
+        "year": "17 – 2 – 1947",
+        "event": "Trung đoàn Thủ đô hoàn thành 60 ngày đêm ở Hà Nội, rút về chiến khu an toàn"
+      },
+      {
+        "year": "Tháng 3 – 1947",
+        "event": "Tổng Bí thư Trường Chinh viết tác phẩm Kháng chiến nhất định thắng lợi"
+      },
+      {
+        "year": "7 – 10 – 1947",
+        "event": "12 000 quân Pháp mở cuộc tấn công hai gọng kìm lên Việt Bắc"
+      },
+      {
+        "year": "24 – 10 đến 30 – 10 – 1947",
+        "event": "Chiến thắng Sông Lô – Đoan Hùng (24–25/10) và đèo Bông Lau (30/10), bẻ gãy gọng kìm địch"
+      },
+      {
+        "year": "19 – 12 – 1947",
+        "event": "Đại bộ phận quân Pháp rút chạy khỏi Việt Bắc"
+      },
+      {
+        "year": "Tháng 5 – 1949",
+        "event": "Pháp – Mỹ triển khai kế hoạch Rơ-ve (Revers) khoá biên giới Việt – Trung"
+      },
+      {
+        "year": "Tháng 8 – 1949",
+        "event": "Thành lập Đại đoàn quân tiên phong"
+      },
+      {
+        "year": "16 – 9 – 1950",
+        "event": "Mở màn chiến dịch Biên giới bằng trận Đông Khê (sau 2 ngày tiêu diệt cứ điểm)"
+      },
+      {
+        "year": "22 – 10 – 1950",
+        "event": "Pháp rút khỏi Cao Bằng và Đường số 4; giải phóng 40 000 km² biên giới"
+      }
+    ],
+    "reviewFlags": [
+      "Giữ nguyên phiên âm tên riêng theo SGK: Rơ-ve (Revers).",
+      "Giữ nguyên các số liệu SGK: 12 000 quân Pháp, 60 ngày đêm, 26 m, 11 km, 40 000 km²."
+    ],
+    "factions": {
+      "a": {
+        "name": "Quân đội nhân dân Việt Nam",
+        "color": "#a8412f"
+      },
+      "b": {
+        "name": "Quân đội viễn chinh Pháp",
+        "color": "#3e5c76"
+      }
+    },
+    "sections": [
+      {
+        "id": "sec-1",
+        "title": "1. Kháng chiến toàn quốc bùng nổ và đường lối kháng chiến (1946 – 1947)",
+        "narration": "Trước hành động gây chiến liên tiếp của Pháp ở Nam Bộ, Hải Phòng, Lạng Sơn, Hà Nội và tối hậu thư ngày 18 – 12 – 1946 đòi giao quyền kiểm soát Thủ đô trong 24 giờ, Ban Thường vụ Trung ương Đảng quyết định phát động toàn quốc kháng chiến. Lúc 20 giờ 3 phút ngày 19 – 12 – 1946, pháo đài Láng nổ súng; đêm 19 – 12 – 1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến. Đường lối kháng chiến được xác định qua Chỉ thị Toàn dân kháng chiến (12 – 12 – 1946), Lời kêu gọi toàn quốc kháng chiến và tác phẩm Kháng chiến nhất định thắng lợi của Tổng Bí thư Trường Chinh (tháng 3 – 1947): toàn dân, toàn diện, trường kì, tự lực cánh sinh.",
+        "caption": "Đêm 19 – 12 – 1946 toàn quốc kháng chiến bùng nổ theo đường lối toàn dân, toàn diện, trường kì, tự lực cánh sinh.",
+        "timelineRange": 0.2,
+        "timeLabel": "12 – 1946 đến 3 – 1947",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 15, mục 1, trang 74–75",
+          "quote": "Đường lối kháng chiến chống thực dân Pháp: \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\".",
+          "note": "Tư liệu 15.1 (Chỉ thị 12 – 12 – 1946), Tư liệu 15.2 (Lời kêu gọi 19 – 12 – 1946) và Hình 15.3."
+        }
+      },
+      {
+        "id": "sec-2",
+        "title": "2. Cuộc chiến đấu 60 ngày đêm ở Hà Nội (1946 – 1947)",
+        "narration": "Quân và dân Hà Nội chủ động tiến công địch kết hợp \"tiêu thổ kháng chiến\", dựng chiến luỹ và đục tường thông giữa các nhà liền kề để bất ngờ tập kích. Các trận đánh quyết liệt diễn ra tại sân bay Bạch Mai, Bắc Bộ Phủ, Bộ Tổng Tham mưu, ga Hàng Cỏ, chợ Đồng Xuân, phố Khâm Thiên, Hàng Đậu. Sau 60 ngày đêm chiến đấu với tinh thần \"Quyết tử cho Tổ quốc quyết sinh\", ngày 17 – 2 – 1947 Trung đoàn Thủ đô vượt vòng vây rút về chiến khu an toàn, hoàn thành nhiệm vụ kìm chân địch để cả nước chuẩn bị kháng chiến lâu dài.",
+        "caption": "Trung đoàn Thủ đô kìm chân quân Pháp 60 ngày đêm rồi rút về chiến khu an toàn ngày 17 – 2 – 1947.",
+        "timelineRange": 0.4,
+        "timeLabel": "19 – 12 – 1946 đến 17 – 2 – 1947",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 15, mục 2a, trang 76",
+          "quote": "Ngày 17 – 2 – 1947, sau 60 ngày đêm chiến đấu với tinh thần \"Quyết tử cho Tổ quốc quyết sinh\", các chiến sĩ Trung đoàn Thủ đô vượt vòng vây rút về chiến khu an toàn.",
+          "note": "Kèm Hình 15.4, 15.5 và mục Em có biết? về trận địa đục tường thông nhà."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "3. Chiến dịch Việt Bắc thu – đông năm 1947",
+        "narration": "Thực hiện chiến lược \"đánh nhanh thắng nhanh\", Pháp huy động 12 000 quân tấn công Việt Bắc: ngày 7 – 10 – 1947 nhảy dù xuống Bắc Kạn, Chợ Mới, Chợ Đồn và tiến theo Đường số 4 lên Cao Bằng; ngày 9 – 10 – 1947 ngược sông Hồng, sông Lô, sông Gâm lên Đài Thị tạo thành hai gọng kìm. Quân dân ta phục kích bẻ gãy hai gọng kìm ở sông Lô – Đoan Hùng (24 – 10, tiểu đoàn pháo binh 225 ngày 25 – 10), Khe Lau và đèo Bông Lau trên Đường số 4 (30 – 10 – 1947). Ngày 19 – 12 – 1947 đại bộ phận quân Pháp rút chạy khỏi Việt Bắc, cơ quan đầu não kháng chiến được bảo toàn và chiến lược \"đánh nhanh thắng nhanh\" bị đánh bại.",
+        "caption": "Bẻ gãy hai gọng kìm Sông Lô – đèo Bông Lau, bảo toàn căn cứ địa Việt Bắc.",
+        "timelineRange": 0.7,
+        "timeLabel": "7 – 10 đến 19 – 12 – 1947",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 15, mục 2b, trang 76–77",
+          "quote": "Pháp huy động 12 000 quân cùng hầu hết máy bay ở Đông Dương tiến công lên Việt Bắc... ngày 19 – 12 – 1947, đại bộ phận quân Pháp rút chạy khỏi Việt Bắc.",
+          "note": "Tư liệu 15.6 (Võ Nguyên Giáp, Chiến đấu trong vòng vây, tr. 179) và Lược đồ 15.7."
+        }
+      },
+      {
+        "id": "sec-4",
+        "title": "4. Chiến dịch Biên giới thu – đông năm 1950",
+        "narration": "Tháng 5 – 1949, Mỹ giúp Pháp triển khai kế hoạch Rơ-ve khoá biên giới Việt – Trung trên Đường số 4 và lập \"Hành lang Đông Tây\". Trước bối cảnh Cách mạng Trung Quốc thành công (1949), Trung Quốc và Liên Xô thiết lập ngoại giao với Việt Nam (1950) cùng sự ra đời của Đại đoàn quân tiên phong (tháng 8 – 1949), tháng 6 – 1950 ta quyết định mở chiến dịch Biên giới. Ngày 16 – 9 – 1950, dưới sự quan sát trực tiếp của Bác Hồ trên đỉnh núi Báo Đông (cách Đông Khê 11 km) và gương hi sinh của đại đội trưởng Trần Cừ (Đại đội 336, rạng sáng 17 – 9), sau 2 ngày ta tiêu diệt Đông Khê. Ngày 22 – 10 – 1950, Pháp rút khỏi Cao Bằng và Đường số 4; ta giải phóng 40 000 km² biên giới, nối liền với các nước xã hội chủ nghĩa và giành thế chủ động trên chiến trường chính Bắc Bộ.",
+        "caption": "Tiêu diệt Đông Khê, giải phóng 40 000 km² biên giới Đường số 4 – Cao Bằng và giành thế chủ động Bắc Bộ.",
+        "timelineRange": 1,
+        "timeLabel": "16 – 9 đến 22 – 10 – 1950",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 15, mục 2c, trang 78–79",
+          "quote": "Giải phóng khu vực biên giới từ Cao Bằng tới Đình Lập rộng 40 000 km²; cuộc kháng chiến chuyển sang giai đoạn mới khi Việt Nam giành thế chủ động trên chiến trường chính Bắc Bộ.",
+          "note": "Hình 15.8 (Bác Hồ trên đỉnh Báo Đông), Lược đồ 15.9 và nhân vật lịch sử Trần Cừ (1920 – 1950)."
+        }
+      }
+    ],
+    "keyNotes": [
+      "20 giờ 3 phút ngày 19 – 12 – 1946, pháo đài Láng nổ súng; đêm 19 – 12 – 1946 Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến.",
+      "Đường lối kháng chiến chống thực dân Pháp của Đảng: \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\".",
+      "Quân dân Hà Nội và Trung đoàn Thủ đô chiến đấu 60 ngày đêm \"Quyết tử cho Tổ quốc quyết sinh\", rút về chiến khu an toàn ngày 17 – 2 – 1947.",
+      "Chiến dịch Việt Bắc thu – đông 1947: đánh bại 12 000 quân Pháp tại Sông Lô – Đoan Hùng (24–25/10) và đèo Bông Lau (30/10), phá sản chiến lược \"đánh nhanh thắng nhanh\".",
+      "Tháng 5 – 1949, Mỹ giúp Pháp lập kế hoạch Rơ-ve khoá biên giới Đường số 4 và lập \"Hành lang Đông Tây\"; tháng 8 – 1949 ta lập Đại đoàn quân tiên phong.",
+      "Ngày 16 – 9 – 1950 mở màn chiến dịch Biên giới bằng trận Đông Khê (Bác Hồ trực tiếp chỉ đạo từ núi Báo Đông cách 11 km; đại đội trưởng Trần Cừ lấy thân mình lấp lỗ châu mai rạng sáng 17 – 9).",
+      "Ngày 22 – 10 – 1950, Pháp rút khỏi Cao Bằng và Đường số 4; ta giải phóng 40 000 km², khai thông biên giới Việt – Trung và giành thế chủ động trên chiến trường chính Bắc Bộ."
+    ],
+    "privateNotes": "Sổ tay Sư phạm Nội bộ (Giáo viên):\n- Hướng dẫn học sinh đối chiếu sa bàn 3D với Lược đồ 15.7 (Việt Bắc 1947) và Lược đồ 15.9 (Biên giới 1950) trong SGK tr. 77–78.\n- Phân tích vì sao chọn đánh Đông Khê (mắt xích trọng yếu nhưng sơ hở trên Đường số 4) thay vì đánh thẳng Cao Bằng.\n- Nhấn mạnh mục Luyện tập tr. 79 (lập bảng thống kê các chiến thắng 1946–1950) và Vận dụng (viết bức thư 300 chữ).",
+    "questions": [
+      {
+        "id": "b15-q1",
+        "text": "Sự kiện trực tiếp châm ngòi cho quyết định phát động toàn quốc kháng chiến chống thực dân Pháp đêm 19 – 12 – 1946 là gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b15-q1-a",
+            "text": "Pháp gửi tối hậu thư (18 – 12 – 1946) đòi giải tán lực lượng tự vệ chiến đấu và giao quyền kiểm soát Thủ đô trong vòng 24 giờ",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 75: tối hậu thư ngày 18 – 12 – 1946 thể hiện dã tâm xâm lược không thể nhân nhượng thêm của thực dân Pháp."
+          },
+          {
+            "id": "b15-q1-b",
+            "text": "Pháp triển khai kế hoạch Rơ-ve khoá biên giới Việt – Trung",
+            "isCorrect": false,
+            "explanation": "Kế hoạch Rơ-ve được Pháp – Mỹ triển khai vào tháng 5 – 1949, sau khi toàn quốc kháng chiến bùng nổ gần 3 năm."
+          },
+          {
+            "id": "b15-q1-c",
+            "text": "Pháp nhảy dù xuống thị xã Bắc Kạn, Chợ Mới, Chợ Đồn",
+            "isCorrect": false,
+            "explanation": "Sự kiện Pháp nhảy dù xuống Bắc Kạn diễn ra vào ngày 7 – 10 – 1947, mở đầu chiến dịch Việt Bắc thu – đông 1947."
+          },
+          {
+            "id": "b15-q1-d",
+            "text": "Pháp kí Hiệp ước Hoa – Pháp với Trung Hoa Dân quốc",
+            "isCorrect": false,
+            "explanation": "Hiệp ước Hoa – Pháp kí vào tháng 2 – 1946, sau đó Việt Nam kí Hiệp định Sơ bộ (6 – 3 – 1946) để hoà hoãn."
+          }
+        ]
+      },
+      {
+        "id": "b15-q2",
+        "text": "Đường lối kháng chiến chống thực dân Pháp xâm lược của Đảng được khái quát bằng bốn nội dung cốt lõi nào?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b15-q2-a",
+            "text": "Đánh nhanh, thắng nhanh, tập trung chủ lực, nhờ viện trợ bên ngoài",
+            "isCorrect": false,
+            "explanation": "\"Đánh nhanh thắng nhanh\" là chiến lược của thực dân Pháp trong chiến dịch Việt Bắc 1947, không phải đường lối của Việt Nam."
+          },
+          {
+            "id": "b15-q2-b",
+            "text": "Toàn dân, toàn diện, trường kì, tự lực cánh sinh",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 75 (Hình 15.3): đường lối kháng chiến của Đảng là \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\"."
+          },
+          {
+            "id": "b15-q2-c",
+            "text": "Hoà để tiến, đàm phán ngoại giao là chủ yếu, không đánh đô thị",
+            "isCorrect": false,
+            "explanation": "\"Hoà để tiến\" là sách lược ngoại giao trước ngày 19 – 12 – 1946."
+          },
+          {
+            "id": "b15-q2-d",
+            "text": "Chỉ dựa vào lực lượng chủ lực và đánh riêng mặt trận quân sự",
+            "isCorrect": false,
+            "explanation": "Đường lối của ta nhấn mạnh toàn dân tham gia và đấu tranh toàn diện trên mọi mặt trận (quân sự, chính trị, kinh tế,...)."
+          }
+        ]
+      },
+      {
+        "id": "b15-q3",
+        "text": "Ý nghĩa quan trọng nhất của cuộc chiến đấu 60 ngày đêm ở Hà Nội (19 – 12 – 1946 đến 17 – 2 – 1947) là gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b15-q3-a",
+            "text": "Buộc toàn bộ quân Pháp rút khỏi Đồng bằng Bắc Bộ ngay đầu năm 1947",
+            "isCorrect": false,
+            "explanation": "Quân Pháp vẫn chiếm đóng Hà Nội và các đô thị Bắc Bộ sau tháng 2 – 1947; Trung đoàn Thủ đô chủ động rút về chiến khu."
+          },
+          {
+            "id": "b15-q3-b",
+            "text": "Kìm chân quân Pháp trong Thủ đô để Chính phủ và nhân dân có thêm thời gian chuẩn bị kháng chiến lâu dài",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 76: Trung đoàn Thủ đô kìm chân quân Pháp suốt 60 ngày đêm rồi rút về chiến khu an toàn, giúp cả nước chuyển sang kháng chiến trường kì."
+          },
+          {
+            "id": "b15-q3-c",
+            "text": "Khai thông đường liên lạc biên giới Việt – Trung",
+            "isCorrect": false,
+            "explanation": "Khai thông biên giới Việt – Trung là kết quả của chiến dịch Biên giới thu – đông năm 1950."
+          },
+          {
+            "id": "b15-q3-d",
+            "text": "Tiêu diệt toàn bộ 12 000 quân viễn chinh Pháp ở Bắc Bộ",
+            "isCorrect": false,
+            "explanation": "Con số 12 000 quân là lực lượng Pháp huy động tiến công lên Việt Bắc trong thu – đông năm 1947."
+          }
+        ]
+      },
+      {
+        "id": "b15-q4",
+        "text": "Trong chiến dịch Việt Bắc thu – đông năm 1947, quân dân Việt Nam đã bẻ gãy hai gọng kìm tiến công của 12 000 quân Pháp bằng những chiến thắng tiêu biểu ở đâu?",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b15-q4-a",
+            "text": "Sân bay Bạch Mai, Bắc Bộ Phủ và chợ Đồng Xuân",
+            "isCorrect": false,
+            "explanation": "Đây là các địa điểm chiến đấu trong 60 ngày đêm ở Hà Nội (cuối 1946 – đầu 1947)."
+          },
+          {
+            "id": "b15-q4-b",
+            "text": "Sông Lô (Đoan Hùng, Khe Lau) và Đường số 4 (đèo Bông Lau)",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 77: quân dân ta bẻ gãy hai gọng kìm địch tại sông Lô (Đoan Hùng 24 – 10, tiểu đoàn pháo binh 225 ngày 25 – 10, Khe Lau) và Đường số 4 (đèo Bông Lau 30 – 10 – 1947)."
+          },
+          {
+            "id": "b15-q4-c",
+            "text": "Đồi Him Lam, Đồi A1 và sân bay Mường Thanh",
+            "isCorrect": false,
+            "explanation": "Đây là các cứ điểm trong chiến dịch Điện Biên Phủ năm 1954."
+          },
+          {
+            "id": "b15-q4-d",
+            "text": "Sân bay Tân Sơn Nhất và chợ Bến Thành",
+            "isCorrect": false,
+            "explanation": "Đây là các địa danh trong cuộc kháng chiến chống Pháp ở Nam Bộ năm 1945."
+          }
+        ]
+      },
+      {
+        "id": "b15-q5",
+        "text": "Chiến thắng Biên giới thu – đông năm 1950 (mở màn bằng trận Đông Khê ngày 16 – 9 – 1950) tạo ra bước ngoặt chiến lược nào cho cuộc kháng chiến chống Pháp?",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b15-q5-a",
+            "text": "Giải phóng 40 000 km² biên giới, nối liền Việt Bắc với Trung Quốc và các nước xã hội chủ nghĩa, Việt Nam giành thế chủ động trên chiến trường chính Bắc Bộ",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 79: chiến thắng Biên giới thu – đông 1950 giải phóng 40 000 km² từ Cao Bằng tới Đình Lập, khai thông biên giới Việt – Trung và đưa ta sang thế chủ động trên chiến trường chính Bắc Bộ."
+          },
+          {
+            "id": "b15-q5-b",
+            "text": "Buộc Pháp lập tức kí Hiệp định Giơ-ne-vơ rút quân khỏi Đông Dương",
+            "isCorrect": false,
+            "explanation": "Hiệp định Giơ-ne-vơ chỉ được kí vào ngày 21 – 7 – 1954 sau chiến thắng Điện Biên Phủ."
+          },
+          {
+            "id": "b15-q5-c",
+            "text": "Chấm dứt hoàn toàn sự can thiệp của Mỹ vào Đông Dương",
+            "isCorrect": false,
+            "explanation": "Sau năm 1950, Mỹ vẫn tiếp tục can thiệp sâu hơn vào cuộc chiến tranh của Pháp ở Đông Dương."
+          },
+          {
+            "id": "b15-q5-d",
+            "text": "Giúp quân Pháp hoàn thành kế hoạch Rơ-ve và Hành lang Đông Tây",
+            "isCorrect": false,
+            "explanation": "Ngược lại, chiến dịch Biên giới 1950 đã làm phá sản kế hoạch Rơ-ve của Pháp – Mỹ."
+          }
+        ]
+      },
+      {
+        "id": "b15-q6",
+        "text": "Hãy sắp xếp các mốc sự kiện quân sự giai đoạn 1946 – 1950 theo đúng trình tự thời gian:",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b15-q6-a",
+            "text": "Pháo đài Láng nổ súng (19 – 12 – 1946) → Trung đoàn Thủ đô rút về chiến khu (17 – 2 – 1947) → Chiến thắng Sông Lô, đèo Bông Lau (10 – 1947) → Thành lập Đại đoàn quân tiên phong (8 – 1949) → Tiêu diệt Đông Khê, giải phóng Đường số 4 (9 – 10 – 1950)",
+            "isCorrect": true,
+            "explanation": "Đúng trình tự lịch sử theo SGK Bài 15: 19 – 12 – 1946 → 17 – 2 – 1947 → tháng 10 – 1947 → tháng 8 – 1949 → tháng 9–10 – 1950."
+          },
+          {
+            "id": "b15-q6-b",
+            "text": "Trung đoàn Thủ đô rút về chiến khu (17 – 2 – 1947) → Pháo đài Láng nổ súng (19 – 12 – 1946) → Chiến thắng Sông Lô (10 – 1947) → Tiêu diệt Đông Khê (9 – 1950) → Thành lập Đại đoàn quân tiên phong (8 – 1949)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: pháo đài Láng nổ súng (19 – 12 – 1946) mở đầu 60 ngày đêm ở Hà Nội trước khi rút quân (17 – 2 – 1947), và Đại đoàn quân tiên phong thành lập năm 1949 trước trận Đông Khê (1950)."
+          },
+          {
+            "id": "b15-q6-c",
+            "text": "Pháo đài Láng nổ súng (19 – 12 – 1946) → Chiến thắng Sông Lô (10 – 1947) → Trung đoàn Thủ đô rút về chiến khu (17 – 2 – 1947) → Thành lập Đại đoàn quân tiên phong (8 – 1949) → Tiêu diệt Đông Khê (9 – 1950)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Trung đoàn Thủ đô rút quân ngày 17 – 2 – 1947 diễn ra trước chiến dịch Việt Bắc thu – đông (tháng 10 – 1947)."
+          },
+          {
+            "id": "b15-q6-d",
+            "text": "Pháo đài Láng nổ súng (19 – 12 – 1946) → Trung đoàn Thủ đô rút về chiến khu (17 – 2 – 1947) → Thành lập Đại đoàn quân tiên phong (8 – 1949) → Chiến thắng Sông Lô (10 – 1947) → Tiêu diệt Đông Khê (9 – 1950)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: chiến thắng Sông Lô diễn ra tháng 10 – 1947, trước khi thành lập Đại đoàn quân tiên phong (tháng 8 – 1949)."
+          }
+        ]
+      },
+      {
+        "id": "b15-q7",
+        "text": "Vì sao Đảng ta xác định cuộc kháng chiến chống thực dân Pháp phải mang tính chất \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\"? Em hãy phân tích sự cần thiết của yếu tố \"trường kì\" trong bối cảnh năm 1946.",
+        "type": "open_discussion",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "guide": "Gợi ý theo SGK tr. 75 (Hình 15.3): Ban đầu so sánh lực lượng giữa ta và thực dân Pháp chênh lệch lớn về vũ khí, trang bị và kinh nghiệm chiến tranh hiện đại. Kháng chiến \"trường kì\" (lâu dài) giúp ta vừa đánh vừa xây dựng lực lượng, chuyển hoá so sánh lực lượng có lợi cho ta, phá sản âm mưu \"đánh nhanh thắng nhanh\" của Pháp, đồng thời phát huy sức mạnh \"toàn dân\", \"toàn diện\" và tinh thần \"tự lực cánh sinh\" quyết định vận mệnh dân tộc."
+      },
+      {
+        "id": "b15-q8",
+        "text": "So sánh bối cảnh, tính chất chủ động và ý nghĩa chiến lược giữa chiến dịch Việt Bắc thu – đông 1947 và chiến dịch Biên giới thu – đông 1950.",
+        "type": "open_discussion",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi ý theo SGK tr. 77–79: Năm 1947 (Việt Bắc), ta chủ động phản công bẻ gãy cuộc tiến công của 12 000 quân Pháp nhằm bảo toàn cơ quan đầu não và đập tan chiến lược \"đánh nhanh thắng nhanh\". Đến năm 1950 (Biên giới), ta chủ động mở chiến dịch tiến công quy mô lớn vào Đông Khê và Đường số 4 để phá kế hoạch Rơ-ve, giải phóng 40 000 km², khai thông biên giới Việt – Trung và giành thế chủ động trên chiến trường chính Bắc Bộ."
+      }
+    ],
+    "comparisonMetrics": [
+      {
+        "id": "campaign_hours",
+        "label": "Thời gian khai thông Đường số 4",
+        "unit": " giờ",
+        "origFormatted": "864 giờ"
+      },
+      {
+        "id": "est_losses",
+        "label": "Mức tổn thất ước tính (minh hoạ)",
+        "unit": " điểm",
+        "origFormatted": "1 200 điểm"
+      },
+      {
+        "id": "strategic_init",
+        "label": "Thế chủ động chiến trường Bắc Bộ",
+        "unit": " / 100",
+        "origFormatted": "90 / 100"
+      }
+    ],
+    "baseline": {
+      "durationHours": 864,
+      "casualties": 1200,
+      "positionScore": 90,
+      "ratingText": "Khai thông biên giới Việt – Trung, giải phóng 40 000 km² và giành thế chủ động Bắc Bộ",
+      "minDurationHours": 0,
+      "minCasualties": 0
+    },
+    "simulation": {
+      "schematicNotice": "Sa bàn lược đồ tổng hợp hai chiến dịch miền núi Việt Bắc: bẻ gãy gọng kìm Sông Lô – đèo Bông Lau (1947) và tiến công Đông Khê, giải phóng Đường số 4 – Cao Bằng (1950). Tỉ lệ địa hình mang tính ước lệ sư phạm.",
+      "unitCounts": {
+        "aInfantry": 46,
+        "aSpecial": 5,
+        "bInfantry": 40,
+        "bArtillery": 5
+      },
+      "keyframes": [
+        {
+          "time": 0,
+          "preset": "overview"
+        },
+        {
+          "time": 0.25,
+          "preset": "top_down"
+        },
+        {
+          "time": 0.55,
+          "preset": "follow_troops"
+        },
+        {
+          "time": 0.8,
+          "preset": "close_up"
+        },
+        {
+          "time": 1,
+          "preset": "overview"
+        }
+      ],
+      "outcomes": {
+        "perfect": "Lựa chọn trùng khớp quyết định lịch sử: đánh chiếm Đông Khê (16–18/9/1950) chia cắt Đường số 4, cô lập Cao Bằng, giải phóng 40 000 km² biên giới.",
+        "positive": "Vẫn giữ ưu thế trên chiến trường miền núi nhưng mất thêm thời gian để phá hệ thống phòng ngự Đường số 4.",
+        "moderate": "Thế trận giằng co tại tuyến phòng thủ kiên cố của Pháp, kế hoạch Rơ-ve chậm bị phá vỡ.",
+        "challenging": "Tổn thất tăng mạnh khi đánh trực diện vào vị trí phòng ngự mạnh nhất của địch."
+      },
+      "scene": {
+        "terrain": "mountain-pass",
+        "kit": "indochina",
+        "labels": [
+          {
+            "text": "Sông Lô – Đoan Hùng",
+            "at": [
+              -78,
+              52
+            ],
+            "info": "Nơi tiểu đoàn pháo binh 225 và quân dân ta đánh tan gọng kìm đường thuỷ của Pháp (24 – 25/10/1947)."
+          },
+          {
+            "text": "Căn cứ Việt Bắc",
+            "at": [
+              -18,
+              12
+            ],
+            "info": "Cơ quan đầu não kháng chiến được bảo toàn trọn vẹn qua chiến dịch Việt Bắc thu – đông 1947."
+          },
+          {
+            "text": "Đèo Bông Lau",
+            "at": [
+              44,
+              42
+            ],
+            "info": "Điểm phục kích vang dội ngày 30 – 10 – 1947 trên Đường số 4, bẻ gãy gọng kìm đường bộ của Pháp."
+          },
+          {
+            "text": "Đường số 4",
+            "at": [
+              68,
+              8
+            ],
+            "info": "Tuyến phòng ngự huyết mạch dọc biên giới Việt – Trung mà kế hoạch Rơ-ve tìm cách khoá chặt."
+          },
+          {
+            "text": "Cứ điểm Đông Khê",
+            "at": [
+              54,
+              -24
+            ],
+            "info": "Mục tiêu mở màn chiến dịch Biên giới (16 – 9 – 1950); sau 2 ngày bị tiêu diệt, chia cắt Đường số 4."
+          },
+          {
+            "text": "Thị xã Cao Bằng",
+            "at": [
+              26,
+              -64
+            ],
+            "info": "Bị cô lập sau khi mất Đông Khê; quân Pháp buộc phải rút chạy ngày 22 – 10 – 1950."
+          }
+        ],
+        "features": [
+          {
+            "type": "river",
+            "points": [
+              [
+                -92,
+                -68
+              ],
+              [
+                -78,
+                -15
+              ],
+              [
+                -70,
+                35
+              ],
+              [
+                -82,
+                76
+              ]
+            ],
+            "size": 6
+          },
+          {
+            "type": "road",
+            "points": [
+              [
+                86,
+                68
+              ],
+              [
+                56,
+                36
+              ],
+              [
+                62,
+                -6
+              ],
+              [
+                52,
+                -30
+              ],
+              [
+                28,
+                -64
+              ]
+            ],
+            "size": 2.2
+          },
+          {
+            "type": "hill",
+            "at": [
+              42,
+              34
+            ],
+            "size": 14
+          },
+          {
+            "type": "camp",
+            "at": [
+              -20,
+              6
+            ],
+            "size": 22,
+            "faction": "a"
+          },
+          {
+            "type": "fort",
+            "at": [
+              52,
+              -26
+            ],
+            "size": 15,
+            "faction": "b"
+          },
+          {
+            "type": "fort",
+            "at": [
+              28,
+              -62
+            ],
+            "size": 18,
+            "faction": "b"
+          }
+        ],
+        "routes": [
+          {
+            "faction": "b",
+            "points": [
+              [
+                -76,
+                72
+              ],
+              [
+                -72,
+                34
+              ],
+              [
+                -48,
+                8
+              ]
+            ],
+            "from": 0.05,
+            "to": 0.42
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                -24,
+                14
+              ],
+              [
+                12,
+                26
+              ],
+              [
+                42,
+                36
+              ],
+              [
+                56,
+                40
+              ]
+            ],
+            "from": 0.25,
+            "to": 0.58
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                -6,
+                -12
+              ],
+              [
+                26,
+                -20
+              ],
+              [
+                52,
+                -26
+              ],
+              [
+                30,
+                -60
+              ]
+            ],
+            "from": 0.6,
+            "to": 0.98
+          }
+        ],
+        "formations": {
+          "a": {
+            "from": [
+              -20,
+              10
+            ],
+            "to": [
+              46,
+              -28
+            ]
+          },
+          "b": {
+            "from": [
+              66,
+              34
+            ],
+            "to": [
+              32,
+              -56
+            ]
+          }
+        },
+        "aSpecialKind": "cannon",
+        "bSpecialKind": "cannon"
+      }
+    },
+    "question": {
+      "character": {
+        "name": "Chiến sĩ Trần Văn Nam",
+        "dynasty": "Nhân chứng kể chuyện · Trung đoàn Thủ đô & Chiến trường Việt Bắc – Biên giới (1946–1950)",
+        "greeting": "Chào đồng đội!",
+        "speech": "Mùa thu năm 1950, Pháp bố trí hệ thống cứ điểm dày đặc trên Đường số 4 theo kế hoạch Rơ-ve. Ta có hai cách mở màn chiến dịch Biên giới: đánh điểm yếu trọng yếu Đông Khê để cắt đôi Đường số 4, hay dồn lực đánh thẳng vào cụm cứ điểm kiên cố Cao Bằng. Bạn sẽ chọn phương án nào?"
+      },
+      "originalLabel": "Quyết định lịch sử tháng 9 – 1950",
+      "variables": [
+        {
+          "id": "var-bien-gioi-opening",
+          "title": "Điểm đột phá mở màn chiến dịch Biên giới thu – đông 1950",
+          "description": "Lựa chọn cứ điểm mở màn trên tuyến Đường số 4 để phá vỡ kế hoạch Rơ-ve:",
+          "options": [
+            {
+              "id": "opt-dong-khe",
+              "isOriginal": true,
+              "name": "Tiến công tiêu diệt cứ điểm Đông Khê (16 – 9 – 1950) để chia cắt Đường số 4 và cô lập Cao Bằng",
+              "shortName": "Đánh Đông Khê cắt Đường số 4",
+              "desc": "Chọn mắt xích trọng yếu nhưng tương đối yếu trên Đường số 4 để diệt gọn trong 2 ngày, buộc Pháp rút chạy khỏi Cao Bằng và đánh viện binh địch ngoài công sự.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Bám sát SGK tr. 79: sau 2 ngày Đông Khê bị tiêu diệt, Cao Bằng bị cô lập, đến 22 – 10 – 1950 Pháp rút khỏi Cao Bằng và Đường số 4, giải phóng 40 000 km²."
+            },
+            {
+              "id": "opt-cao-bang-direct",
+              "isOriginal": false,
+              "name": "Dồn toàn lực đánh thẳng vào thị xã Cao Bằng ngay từ ngày đầu chiến dịch",
+              "shortName": "Đánh thẳng Cao Bằng",
+              "desc": "Tấn công trực diện vào cụm cứ điểm kiên cố, đông quân nhất ở đầu tuyến Đường số 4 khi Đông Khê và Thất Khê vẫn còn nguyên vẹn.",
+              "timeDelta": 240,
+              "casualtyDelta": 650,
+              "positionScoreDelta": -22,
+              "assumptions": "Giả định mô phỏng sư phạm: đánh vào nơi địch phòng ngự mạnh nhất làm thương vong tăng, trong khi quân Pháp ở Đông Khê – Thất Khê vẫn dễ dàng chi viện dọc Đường số 4."
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Phân tích nghệ thuật chọn điểm đột phá trong chiến dịch Biên giới thu – đông 1950 giúp bạn hiểu vì sao Việt Nam chuyển hẳn sang thế chủ động trên chiến trường chính Bắc Bộ.",
+      "variableFeedbacks": {
+        "var-bien-gioi-opening": {
+          "opt-dong-khe": "Chọn Đông Khê là quyết định thiên tài: diệt gọn Đông Khê trong 2 ngày lập tức chặt đứt Đường số 4, đặt Cao Bằng vào thế bị cô lập và kéo quân Pháp ra khỏi công sự kiên cố để ta tiêu diệt.",
+          "opt-cao-bang-direct": "Đánh thẳng Cao Bằng ngay từ đầu khiến bộ đội phải công phá hệ thống phòng ngự dày đặc nhất trong khi đường tiếp viện của Pháp phía sau chưa bị cắt."
+        }
+      },
+      "encouragingConclusion": "Từ phòng ngự kìm chân ở Hà Nội (1946), phản công bẻ gãy gọng kìm ở Việt Bắc (1947) đến chủ động tiến công ở Biên giới (1950), quân đội ta đã trưởng thành vượt bậc về nghệ thuật quân sự."
+    },
+    "povPersona": {
+      "id": "tran-van-nam",
+      "name": "Trần Văn Nam",
+      "role": "Chiến sĩ liên lạc Trung đoàn Thủ đô",
+      "era": "1946–1950",
+      "location": "Hà Nội → Chiến khu Việt Bắc → Đường số 4 (Đông Khê – Cao Bằng)",
+      "perspective": "first_person_witness",
+      "voiceStyle": "Hào hùng, chân thực, đậm khí chất người lính trẻ giữa chiến trường",
+      "openingLine": "Tôi là Trần Văn Nam, chiến sĩ liên lạc của Trung đoàn Thủ đô từ mùa đông Hà Nội 1946 đến chiến dịch Biên giới 1950."
+    },
+    "povChapters": [
+      {
+        "id": "b15-ch1",
+        "chapterNumber": 1,
+        "title": "Toàn quốc kháng chiến bùng nổ và đường lối bốn chữ vàng",
+        "timeLabel": "12 – 1946 đến 3 – 1947",
+        "sectionId": "sec-1",
+        "beats": [
+          {
+            "sceneId": "b15-c1-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Hành động gây chiến và tối hậu thư 18 – 12 – 1946",
+            "mood": "lo âu",
+            "narration": "Pháp liên tục gây xung đột và gửi tối hậu thư đòi giao quyền kiểm soát Thủ đô trong vòng 24 giờ.",
+            "sgkFact": "SGK tr. 75: Pháp gây chiến tại Nam Bộ, Nam Trung Bộ, Hải Phòng, Lạng Sơn và Hà Nội."
+          },
+          {
+            "sceneId": "b15-c1-b2",
+            "beatType": "Diễn biến",
+            "title": "20 giờ 3 phút ngày 19 – 12 – 1946 và Lời kêu gọi toàn quốc kháng chiến",
+            "mood": "nghiêm túc",
+            "narration": "Đèn điện Hà Nội tắt, pháo đài Láng nổ súng; đêm 19 – 12 Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến.",
+            "sgkFact": "SGK tr. 74–75: Chỉ thị Toàn dân kháng chiến (12 – 12) và Lời kêu gọi (19 – 12 – 1946)."
+          },
+          {
+            "sceneId": "b15-c1-b3",
+            "beatType": "Hậu quả",
+            "title": "Đường lối toàn dân, toàn diện, trường kì, tự lực cánh sinh",
+            "mood": "hy vọng",
+            "narration": "Đường lối kháng chiến được hoàn chỉnh qua tác phẩm Kháng chiến nhất định thắng lợi của Tổng Bí thư Trường Chinh (tháng 3 – 1947).",
+            "sgkFact": "SGK tr. 75 (Hình 15.3): Bốn trụ cột đường lối kháng chiến 1946 – 1954."
+          }
+        ]
+      },
+      {
+        "id": "b15-ch2",
+        "chapterNumber": 2,
+        "title": "60 ngày đêm bảo vệ Hà Nội",
+        "timeLabel": "19 – 12 – 1946 đến 17 – 2 – 1947",
+        "sectionId": "sec-2",
+        "beats": [
+          {
+            "sceneId": "b15-c2-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Nhiệm vụ kìm chân quân Pháp trong Thủ đô",
+            "mood": "nghiêm túc",
+            "narration": "Cần giữ chân địch đủ lâu để Chính phủ và nhân dân kịp rút lên chiến khu chuẩn bị kháng chiến lâu dài.",
+            "sgkFact": "SGK tr. 76: Quân dân Hà Nội thực hiện \"tiêu thổ kháng chiến\", dựng chiến luỹ."
+          },
+          {
+            "sceneId": "b15-c2-b2",
+            "beatType": "Diễn biến",
+            "title": "Chiến đấu đục tường nhà phố cổ",
+            "mood": "hào hứng",
+            "narration": "Đánh ác liệt ở sân bay Bạch Mai, Bắc Bộ Phủ, Bộ Tổng Tham mưu, ga Hàng Cỏ, chợ Đồng Xuân, phố Khâm Thiên, Hàng Đậu.",
+            "sgkFact": "SGK tr. 76: Tinh thần \"Quyết tử cho Tổ quốc quyết sinh\" và trận địa đục tường thông nhà."
+          },
+          {
+            "sceneId": "b15-c2-b3",
+            "beatType": "Hậu quả",
+            "title": "Trung đoàn Thủ đô rút quân an toàn ngày 17 – 2 – 1947",
+            "mood": "hy vọng",
+            "narration": "Sau 60 ngày đêm, Trung đoàn Thủ đô vượt vòng vây lên chiến khu, hoàn thành nhiệm vụ lịch sử.",
+            "sgkFact": "SGK tr. 76: Đảm bảo thời gian quý báu để cả nước bước vào kháng chiến trường kì."
+          }
+        ]
+      },
+      {
+        "id": "b15-ch3",
+        "chapterNumber": 3,
+        "title": "Chiến dịch Việt Bắc thu – đông 1947",
+        "timeLabel": "7 – 10 đến 19 – 12 – 1947",
+        "sectionId": "sec-3",
+        "beats": [
+          {
+            "sceneId": "b15-c3-b1",
+            "beatType": "Nguyên nhân",
+            "title": "12 000 quân Pháp mở hai gọng kìm vây Việt Bắc",
+            "mood": "lo âu",
+            "narration": "Pháp nhảy dù Bắc Kạn (7 – 10), tiến theo Đường số 4 và ngược sông Hồng, sông Lô, sông Gâm (9 – 10) nhằm diệt cơ quan đầu não.",
+            "sgkFact": "SGK tr. 77: Tư liệu 15.6 ví thế gọng kìm của địch ở Bắc Kạn giống \"cái ô\"."
+          },
+          {
+            "sceneId": "b15-c3-b2",
+            "beatType": "Diễn biến",
+            "title": "Chiến thắng Sông Lô – Đoan Hùng và đèo Bông Lau",
+            "mood": "hào hứng",
+            "narration": "Tiểu đoàn pháo binh 225 đánh tan tàu Pháp trên sông Lô (24–25/10), bộ đội phục kích đèo Bông Lau trên Đường số 4 (30/10).",
+            "sgkFact": "SGK tr. 77: Tượng đài chiến thắng Sông Lô tại Đoan Hùng cao 26 m."
+          },
+          {
+            "sceneId": "b15-c3-b3",
+            "beatType": "Hậu quả",
+            "title": "Pháp rút chạy ngày 19 – 12 – 1947, phá sản \"đánh nhanh thắng nhanh\"",
+            "mood": "hy vọng",
+            "narration": "Cơ quan đầu não được bảo toàn, bộ đội chủ lực trưởng thành, Pháp buộc chuyển sang đánh lâu dài.",
+            "sgkFact": "SGK tr. 77: Đại bộ phận quân Pháp rút chạy khỏi Việt Bắc ngày 19 – 12 – 1947."
+          }
+        ]
+      },
+      {
+        "id": "b15-ch4",
+        "chapterNumber": 4,
+        "title": "Chiến dịch Biên giới thu – đông 1950",
+        "timeLabel": "5 – 1949 đến 10 – 1950",
+        "sectionId": "sec-4",
+        "beats": [
+          {
+            "sceneId": "b15-c4-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Kế hoạch Rơ-ve và bước ngoặt ngoại giao – lực lượng 1949–1950",
+            "mood": "nghiêm túc",
+            "narration": "Mỹ giúp Pháp lập kế hoạch Rơ-ve khoá Đường số 4; ta thành lập Đại đoàn quân tiên phong (8 – 1949) và thiết lập ngoại giao với Trung Quốc, Liên Xô (1950).",
+            "sgkFact": "SGK tr. 78: Tháng 6 – 1950 Trung ương Đảng và Chính phủ quyết định mở chiến dịch Biên giới."
+          },
+          {
+            "sceneId": "b15-c4-b2",
+            "beatType": "Diễn biến",
+            "title": "Tiêu diệt Đông Khê (16 – 9 – 1950) và gương anh dũng Trần Cừ",
+            "mood": "hào hứng",
+            "narration": "Bác Hồ trực tiếp chỉ đạo từ đỉnh Báo Đông (cách Đông Khê 11 km); Trần Cừ (Đại đội 336) lấy thân mình lấp lỗ châu mai rạng sáng 17 – 9.",
+            "sgkFact": "SGK tr. 78–79: Sau 2 ngày Đông Khê bị tiêu diệt; Pháp đánh lên Thái Nguyên bị đánh bại, ta giải phóng Hoà Bình."
+          },
+          {
+            "sceneId": "b15-c4-b3",
+            "beatType": "Hậu quả",
+            "title": "Giải phóng 40 000 km² biên giới, giành thế chủ động Bắc Bộ",
+            "mood": "hy vọng",
+            "narration": "Ngày 22 – 10 – 1950 Pháp rút khỏi Cao Bằng và Đường số 4; Việt Bắc mở rộng nối liền với các nước xã hội chủ nghĩa.",
+            "sgkFact": "SGK tr. 79: Giải phóng từ Cao Bằng tới Đình Lập rộng 40 000 km², giành thế chủ động trên chiến trường chính Bắc Bộ."
+          }
+        ]
+      }
+    ]
+  }
+}

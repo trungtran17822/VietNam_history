@@ -4,11 +4,11 @@
   "sourcePdf": "docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf",
   "totalSgkHistoryAndSeaLessons": 25,
   "existingPreservedCount": 4,
-  "pendingCount": 12,
-  "doneCount": 9,
+  "pendingCount": 9,
+  "doneCount": 12,
   "quarantinedCount": 0,
   "batchesTotal": 7,
-  "phase": "phase-2-batch-3-done",
+  "phase": "phase-2-batch-4-done",
   "lessons": [
     {
       "lessonNumber": 1,
@@ -212,7 +212,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.md",
       "mode": "storytime_pov",
       "batch": 4,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 75.2,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 15,
@@ -224,7 +228,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-15-khang-chien-chong-phap-1946-1950.md",
       "mode": "diorama_3d_plus_pov",
       "batch": 4,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 82,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 16,
@@ -236,7 +244,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-16-khang-chien-chong-phap-1951-1954.md",
       "mode": "diorama_3d_plus_pov",
       "batch": 4,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 90.7,
+      "povScenes": 15,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 17,

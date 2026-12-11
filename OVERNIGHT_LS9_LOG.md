@@ -52,3 +52,10 @@
   - `bai-12-my-la-tinh-1945-1991.json` (78.7 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
   - `bai-13-chau-a-1945-1991.json` (97.7 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
 - `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 37 rubrics).
+
+### Phase 2 — Lô 4 (Bài 14, Bài 15, Bài 16)
+- Đã biên dịch và kiểm định thành công:
+  - `bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.json` (75.2 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `hoang-thanh-thang-long`, `ben-nha-rong`, `cot-co-ha-noi`)
+  - `bai-15-khang-chien-chong-phap-1946-1950.json` (82.0 KB · Diorama 3D + POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `hoang-thanh-thang-long`, `atk-dinh-hoa`, `tan-trao`, `pac-bo`, `chi-lang`)
+  - `bai-16-khang-chien-chong-phap-1951-1954.json` (90.7 KB · Diorama 3D + POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `dien-bien-phu`, `deo-pha-din`, `atk-dinh-hoa`, `hien-luong`)
+- `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 43 rubrics).
