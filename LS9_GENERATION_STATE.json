@@ -4,11 +4,11 @@
   "sourcePdf": "docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf",
   "totalSgkHistoryAndSeaLessons": 25,
   "existingPreservedCount": 4,
-  "pendingCount": 15,
-  "doneCount": 6,
+  "pendingCount": 12,
+  "doneCount": 9,
   "quarantinedCount": 0,
   "batchesTotal": 7,
-  "phase": "phase-2-batch-2-done",
+  "phase": "phase-2-batch-3-done",
   "lessons": [
     {
       "lessonNumber": 1,
@@ -164,7 +164,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-11-my-tay-au-1945-1991.md",
       "mode": "storytime_pov",
       "batch": 3,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 81.5,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 12,
@@ -176,7 +180,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-12-my-la-tinh-1945-1991.md",
       "mode": "storytime_pov",
       "batch": 3,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 78.7,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 13,
@@ -188,7 +196,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-13-chau-a-1945-1991.md",
       "mode": "storytime_pov",
       "batch": 3,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 97.7,
+      "povScenes": 15,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 14,

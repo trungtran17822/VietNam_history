@@ -1,0 +1,1211 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bai-12-my-la-tinh-1945-1991",
+  "title": "Bài 12. Mỹ La-tinh từ năm 1945 đến năm 1991",
+  "grade": "Khối 9",
+  "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 12, trang 59–61 (NXB Giáo dục Việt Nam)",
+  "era": "1945–1991",
+  "revision": 1,
+  "timeline": [
+    {
+      "year": "1945",
+      "event": "Sau Chiến tranh thế giới thứ hai, cuộc đấu tranh chống chế độ độc tài quân sự và sự can thiệp của Mỹ dâng cao ở các nước Mỹ La-tinh.",
+      "sectionId": "sec-1",
+      "timeLabel": "1945"
+    },
+    {
+      "year": "1950",
+      "event": "Phi-đen Cát-xtơ-rô tốt nghiệp Cử nhân Luật; đến năm 1952 ông ứng cử vào Quốc hội Cu-ba.",
+      "sectionId": "sec-3",
+      "timeLabel": "1950–1952"
+    },
+    {
+      "year": "1952",
+      "event": "Tháng 3–1952, được Mỹ ủng hộ, Ba-ti-xta thiết lập nền độc tài tàn bạo, tham nhũng tại Cu-ba.",
+      "sectionId": "sec-3",
+      "timeLabel": "3–1952"
+    },
+    {
+      "year": "1953",
+      "event": "Ngày 26–7–1953, Phi-đen Cát-xtơ-rô lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa (tỉnh Xan-chi-a-gô), mở ra thời kì đấu tranh vũ trang.",
+      "sectionId": "sec-3",
+      "timeLabel": "26–7–1953"
+    },
+    {
+      "year": "1956",
+      "event": "Phi-đen Cát-xtơ-rô cùng các đồng chí từ Mê-hi-cô trở về Cu-ba tiến hành chiến tranh du kích và nhận được sự ủng hộ của nhân dân.",
+      "sectionId": "sec-3",
+      "timeLabel": "1956"
+    },
+    {
+      "year": "1959",
+      "event": "Ngày 1–1–1959, chế độ Ba-ti-xta bị lật đổ, cách mạng Cu-ba thắng lợi; ngày 8–1–1959 đoàn quân chiến thắng tiến vào Thủ đô Ha-va-na.",
+      "sectionId": "sec-3",
+      "timeLabel": "1–1–1959"
+    },
+    {
+      "year": "1960",
+      "event": "Từ những năm 1960, phong trào chống độc tài quân sự bùng nổ mạnh mẽ ở Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la, Chi-lê; Mỹ La-tinh được mệnh danh là “Lục địa bùng cháy”.",
+      "sectionId": "sec-1",
+      "timeLabel": "Những năm 1960"
+    },
+    {
+      "year": "1980",
+      "event": "Đầu những năm 1980, nhiều nước Mỹ La-tinh lâm vào suy thoái, khủng hoảng, nợ nước ngoài tăng cao, lạm phát và làn sóng di cư tìm việc làm gia tăng.",
+      "sectionId": "sec-2",
+      "timeLabel": "Những năm 1980"
+    },
+    {
+      "year": "1991",
+      "event": "Sau khi Liên Xô tan rã và trong vòng vây cấm vận ngặt nghèo của Mỹ, kinh tế Cu-ba lâm vào khủng hoảng kéo dài.",
+      "sectionId": "sec-4",
+      "timeLabel": "1991"
+    }
+  ],
+  "scenes3D": [],
+  "fallback2D": {
+    "mode": "timeline_documentary",
+    "coverImage": "lessons/default-heritage.webp",
+    "summary": "Từ năm 1945 đến năm 1991, Mỹ La-tinh trở thành “Lục địa bùng cháy” trong cuộc đấu tranh chống độc tài quân sự và sự can thiệp của Mỹ, đồng thời đối mặt kinh tế phát triển thiếu ổn định, khủng hoảng nợ và di cư đầu những năm 1980. Nổi bật nhất là thắng lợi của Cách mạng Cu-ba (1–1–1959) do Phi-đen Cát-xtơ-rô lãnh đạo và công cuộc xây dựng chủ nghĩa xã hội kiên cường giữa vòng vây cấm vận.",
+    "stepImages": [
+      "lessons/default-heritage.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "ch1-b1",
+        "order": 0,
+        "timeLabel": "1945–1959",
+        "title": "Chương 1 · Nguyên nhân: Khát vọng dân chủ trước chế độ độc tài quân sự",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch1-b2",
+        "order": 1,
+        "timeLabel": "Những năm 1960",
+        "title": "Chương 1 · Diễn biến: “Lục địa bùng cháy” từ Trung Mỹ tới Nam Mỹ",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch1-b3",
+        "order": 2,
+        "timeLabel": "Những năm 1960–1980",
+        "title": "Chương 1 · Hậu quả: Sự can thiệp từ bên ngoài và những mất mát lớn",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch2-b1",
+        "order": 3,
+        "timeLabel": "1945–1980",
+        "title": "Chương 2 · Nguyên nhân: Nền kinh tế lệ thuộc vào một ngành chủ chốt",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch2-b2",
+        "order": 4,
+        "timeLabel": "Đầu những năm 1980",
+        "title": "Chương 2 · Diễn biến: Vòng xoáy suy thoái, nợ nước ngoài và lạm phát",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch2-b3",
+        "order": 5,
+        "timeLabel": "Những năm 1980",
+        "title": "Chương 2 · Hậu quả: Khoảng cách giàu nghèo và làn sóng di cư qua biên giới",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch3-b1",
+        "order": 6,
+        "timeLabel": "Tháng 3–1952",
+        "title": "Chương 3 · Nguyên nhân: Chế độ độc tài Ba-ti-xta tại Cu-ba",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch3-b2",
+        "order": 7,
+        "timeLabel": "1953–1956",
+        "title": "Chương 3 · Diễn biến: Từ pháo đài Môn-ca-đa tới chiến tranh du kích",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch3-b3",
+        "order": 8,
+        "timeLabel": "1–1–1959 & 8–1–1959",
+        "title": "Chương 3 · Hậu quả: Khúc khải hoàn Ha-va-na và lá cờ đầu Mỹ La-tinh",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch4-b1",
+        "order": 9,
+        "timeLabel": "1959–1991",
+        "title": "Chương 4 · Nguyên nhân: Cải cách toàn diện và thế bao vây cấm vận",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch4-b2",
+        "order": 10,
+        "timeLabel": "1959–1991",
+        "title": "Chương 4 · Diễn biến: Thành tựu giáo dục 96%, y tế và đoàn kết quốc tế",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch4-b3",
+        "order": 11,
+        "timeLabel": "1991",
+        "title": "Chương 4 · Hậu quả: Thử thách kinh tế khi Liên Xô tan rã",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "ch1-b1",
+        "timeSec": 0,
+        "zoom": 1.02,
+        "panX": -0.05,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch1-b2",
+        "timeSec": 12,
+        "zoom": 1.09,
+        "panX": 0.06,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch1-b3",
+        "timeSec": 25,
+        "zoom": 1.05,
+        "panX": -0.04,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch2-b1",
+        "timeSec": 38,
+        "zoom": 1.03,
+        "panX": 0.05,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch2-b2",
+        "timeSec": 50,
+        "zoom": 1.08,
+        "panX": -0.06,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch2-b3",
+        "timeSec": 62,
+        "zoom": 1.06,
+        "panX": 0.04,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch3-b1",
+        "timeSec": 75,
+        "zoom": 1.02,
+        "panX": -0.05,
+        "panY": -0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch3-b2",
+        "timeSec": 87,
+        "zoom": 1.1,
+        "panX": 0.07,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch3-b3",
+        "timeSec": 101,
+        "zoom": 1.08,
+        "panX": -0.04,
+        "panY": -0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch4-b1",
+        "timeSec": 115,
+        "zoom": 1.03,
+        "panX": 0.05,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch4-b2",
+        "timeSec": 128,
+        "zoom": 1.09,
+        "panX": -0.06,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch4-b3",
+        "timeSec": 141,
+        "zoom": 1.04,
+        "panX": 0.03,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "ch1-b1",
+        "startSec": 0,
+        "endSec": 12,
+        "text": "Tôi là Trần Hoàng Minh, nhà báo Việt Nam từng dọc ngang Mỹ La-tinh từ Mê-hi-cô xuống Nam Mỹ. Từng nuôi sống quân đội Đồng minh bằng ngũ cốc, cà phê, ca cao và thuốc lá trong Thế chiến II, nhưng sau năm 1945 nhân dân nơi đây lại phải vùng lên chống chế độ độc tài quân sự và sự can thiệp của Mỹ."
+      },
+      {
+        "sceneId": "ch1-b2",
+        "startSec": 12,
+        "endSec": 25,
+        "text": "Sau thắng lợi của cách mạng Cu-ba năm 1959, chúng tôi nghe rõ tiếng trống đấu tranh lan khắp lục địa từ những năm 1960: Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la rồi Chi-lê đều sôi sục phong trào đòi chính phủ dân chủ, biến Mỹ La-tinh thành “Lục địa bùng cháy”."
+      },
+      {
+        "sceneId": "ch1-b3",
+        "startSec": 25,
+        "endSec": 38,
+        "text": "Ở Chi-lê và Ni-ca-ra-goa, nhân dân từng lật đổ được độc tài thân Mỹ để lập chính quyền dân chủ. Thế nhưng tôi nặng lòng ghi chép cảnh các chính quyền ấy cuối cùng thất bại vì sự can thiệp của Mỹ, còn hàng nghìn người ủng hộ dân chủ bị giết chết hoặc bỏ tù."
+      },
+      {
+        "sceneId": "ch2-b1",
+        "startSec": 38,
+        "endSec": 50,
+        "text": "Đi qua các bến cảng và nông trường, tôi hiểu vì sao kinh tế Mỹ La-tinh mãi bấp bênh. Vê-nê-du-ê-la và Mê-hi-cô gần như chỉ trông vào dầu mỏ, còn Cô-lôm-bi-a và Trung Mỹ dựa vào cà phê, nên thu nhập quốc gia lệ thuộc nặng nề vào giá cả lên xuống trên thị trường thế giới."
+      },
+      {
+        "sceneId": "ch2-b2",
+        "startSec": 50,
+        "endSec": 62,
+        "text": "Dù đạt một số thành tựu xây dựng ban đầu, sự thiếu ổn định đã bộc lộ dữ dội vào đầu những năm 1980. Tôi chứng kiến nhiều nước Mỹ La-tinh cùng lúc rơi vào vòng xoáy suy thoái, khủng hoảng, nợ nước ngoài phình to và lạm phát leo thang."
+      },
+      {
+        "sceneId": "ch2-b3",
+        "startSec": 62,
+        "endSec": 75,
+        "text": "Hàng hoá khan hiếm, giá cả đắt đỏ, thất nghiệp tràn lan và hố sâu giàu nghèo nới rộng đã đẩy hàng vạn người rời quê hương. Ngay tại biên giới Mê-hi-cô – Mỹ giữa Ti-oa-nơ và Xan Đi-ê-gô ở Ca-li-phoóc-ni-a những năm 1980, tôi thấy từng đoàn người tìm cách vượt hàng rào đi tìm việc làm."
+      },
+      {
+        "sceneId": "ch3-b1",
+        "startSec": 75,
+        "endSec": 87,
+        "text": "Trong bức tranh đầy sóng gió ấy, Cu-ba là câu chuyện đặc biệt nhất tôi từng theo dõi. Là thuộc địa của Mỹ từ cuối thế kỉ XIX, đến tháng 3–1952 Cu-ba rơi vào tay nền độc tài tàn bạo, tham nhũng của Ba-ti-xta do Mỹ hậu thuẫn, khiến lòng dân chất chứa căm phẫn."
+      },
+      {
+        "sceneId": "ch3-b2",
+        "startSec": 87,
+        "endSec": 101,
+        "text": "Ngày 26–7–1953, chàng cử nhân luật Phi-đen Cát-xtơ-rô dẫn 135 thanh niên tấn công pháo đài Môn-ca-đa ở tỉnh Xan-chi-a-gô, mở ra thời kì đấu tranh vũ trang. Dù thất bại, bị bắt giam rồi lưu vong tại Mê-hi-cô, năm 1956 ông trở về Cu-ba tiến hành chiến tranh du kích giữa vòng tay che chở của nhân dân."
+      },
+      {
+        "sceneId": "ch3-b3",
+        "startSec": 101,
+        "endSec": 115,
+        "text": "Ngày 1–1–1959, chế độ Ba-ti-xta sụp đổ, khép lại năm thế kỉ đô hộ thực dân. Ngày 8–1–1959, tôi đứng giữa biển người Ha-va-na: mọi ô tô đều treo cờ, người lạ ôm chầm lấy nhau ca hát và hô vang “Cu-ba tự do muôn năm” khi Phi-đen Cát-xtơ-rô dẫn đoàn quân chiến thắng tiến vào thủ đô."
+      },
+      {
+        "sceneId": "ch4-b1",
+        "startSec": 115,
+        "endSec": 128,
+        "text": "Từ thắng lợi ấy, Cu-ba trở thành lá cờ đầu giải phóng dân tộc ở Mỹ La-tinh. Dưới sự lãnh đạo của Phi-đen Cát-xtơ-rô, nước này tiến hành cải cách ruộng đất, cải cách giáo dục, quốc hữu hoá công ty tư bản nước ngoài như của Mỹ và chăm lo đời sống nhân dân, ngay giữa vòng vây bao vây, cấm vận của Mỹ."
+      },
+      {
+        "sceneId": "ch4-b2",
+        "startSec": 128,
+        "endSec": 141,
+        "text": "Ở Ha-va-na, tôi ấn tượng sâu sắc với thành tựu xã hội chủ nghĩa của Cu-ba: công nghiệp có cơ cấu hợp lí, nông nghiệp đa dạng, y tế, văn hoá, thể thao phát triển mạnh và đặc biệt tỉ lệ người biết chữ đạt 96% – cao nhất Mỹ La-tinh. Cu-ba cũng gắn bó với Liên Xô và hết lòng ủng hộ Việt Nam."
+      },
+      {
+        "sceneId": "ch4-b3",
+        "startSec": 141,
+        "endSec": 154,
+        "text": "Nhưng lịch sử lại đặt ra thử thách nghiệt ngã vào cuối giai đoạn: khi Liên Xô tan rã, cùng với việc chậm đề ra cải cách phù hợp giữa chính sách cấm vận ngặt nghèo của Mỹ, nền kinh tế Cu-ba lâm vào cuộc khủng hoảng kéo dài suốt nhiều năm sau đó."
+      }
+    ],
+    "narrationText": "Tôi là Trần Hoàng Minh, một nhà báo Việt Nam có nhiều năm gắn bó với Ha-va-na và các nẻo đường Mỹ La-tinh từ Mê-hi-cô xuống tận Nam Mỹ. Trong Chiến tranh thế giới thứ hai, vùng đất này là nguồn cung chính lương thực, ngũ cốc, cà phê, ca cao, thuốc lá cho quân đội Đồng minh; nhưng sau năm 1945, nổi bật nhất trên chính trường Mỹ La-tinh là cuộc đấu tranh quyết liệt chống chế độ độc tài quân sự và sự can thiệp của Mỹ. Được cổ vũ bởi thắng lợi của cách mạng Cu-ba năm 1959, từ những năm 1960 phong trào chống độc tài, lập chính phủ dân chủ lan rộng tại Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la, Chi-lê, khiến Mỹ La-tinh được mệnh danh là “Lục địa bùng cháy”. Ở Chi-lê và Ni-ca-ra-goa, nhân dân từng lật đổ độc tài thân Mỹ lập chính quyền dân chủ, nhưng do sự can thiệp của Mỹ nên cuối cùng thất bại, hàng nghìn người ủng hộ dân chủ bị giết chết hoặc bỏ tù.\n\nVề kinh tế – xã hội, tôi nhìn thấy nguyên nhân sâu xa của sự thiếu ổn định: nhiều nước chỉ dựa vào một ngành chủ chốt như dầu mỏ ở Vê-nê-du-ê-la và Mê-hi-cô, hay cà phê ở Cô-lôm-bi-a và Trung Mỹ, nên thu nhập quốc gia lệ thuộc chặt vào giá cả thế giới. Đầu những năm 1980, nhiều quốc gia rơi vào suy thoái, khủng hoảng, nợ nước ngoài tăng cao và lạm phát. Người dân phải gồng mình trước khan hiếm hàng hoá, giá cả cao, thất nghiệp và khoảng cách giàu nghèo ngày càng lớn; làn sóng di cư tìm việc làm trở thành vấn đề nhức nhối, như cảnh người Mê-hi-cô tìm cách vượt hàng rào biên giới giữa Ti-oa-nơ và Xan Đi-ê-gô (Ca-li-phoóc-ni-a) trong những năm 1980.\n\nGiữa lục địa dậy sóng, cách mạng Cu-ba là ngọn đuốc sáng. Là thuộc địa của Mỹ từ cuối thế kỉ XIX, tháng 3–1952 Cu-ba chịu ách độc tài tàn bạo, tham nhũng của Ba-ti-xta được Mỹ ủng hộ. Ngày 26–7–1953, Phi-đen Cát-xtơ-rô (1926–2016) – cử nhân Luật tốt nghiệp năm 1950 – lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa thuộc tỉnh Xan-chi-a-gô, mở ra thời kì đấu tranh vũ trang. Cuộc tấn công thất bại, ông bị bắt giam rồi sống lưu vong ở Mê-hi-cô, nhưng đến năm 1956 đã trở về Cu-ba tiến hành chiến tranh du kích với sự ủng hộ rộng lớn của nhân dân. Ngày 1–1–1959, chế độ Ba-ti-xta bị lật đổ, chấm dứt năm thế kỉ đô hộ thực dân. Ngày 8–1–1959, tôi hoà vào dòng người Ha-va-na treo cờ khắp đường phố, ôm chầm lấy nhau hô vang “Cu-ba tự do muôn năm” khi đoàn quân chiến thắng tiến vào thủ đô.\n\nTrở thành lá cờ đầu giải phóng dân tộc ở Mỹ La-tinh, Cu-ba tiến hành cải cách ruộng đất và giáo dục, quốc hữu hoá công ty tư bản nước ngoài (như Mỹ), chăm lo đời sống nhân dân, đồng thời tăng cường quan hệ với Liên Xô và ủng hộ cách mạng Việt Nam, Mỹ La-tinh và châu Phi. Bất chấp bị Mỹ bao vây, cấm vận, công cuộc xây dựng chủ nghĩa xã hội của Cu-ba vẫn tạo dựng nền công nghiệp có cơ cấu hợp lí, nông nghiệp đa dạng, y tế – văn hoá – thể thao phát triển mạnh và tỉ lệ người biết chữ đạt 96% – cao nhất khu vực Mỹ La-tinh. Tuy nhiên, từ khi Liên Xô tan rã, kết hợp với việc chậm đề ra cải cách phù hợp giữa vòng vây cấm vận ngặt nghèo của Mỹ, nền kinh tế Cu-ba đã lâm vào cuộc khủng hoảng kéo dài nhiều năm sau đó.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "b12-q1",
+      "prompt": "Vì sao từ những năm 1960, khu vực Mỹ La-tinh được mệnh danh là “Lục địa bùng cháy”?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b12-q1-a",
+          "text": "Do các quốc gia Mỹ La-tinh liên tục xảy ra chiến tranh biên giới tranh giành mỏ dầu với Tây Âu.",
+          "isCorrect": false,
+          "explanation": "SGK không nêu chiến tranh biên giới với Tây Âu; trọng tâm chính trị khu vực là đấu tranh chống độc tài quân sự và sự can thiệp của Mỹ."
+        },
+        {
+          "id": "b12-q1-b",
+          "text": "Do phong trào đấu tranh chống chế độ độc tài quân sự và sự can thiệp của Mỹ bùng nổ mạnh mẽ ở nhiều nước sau cách mạng Cu-ba (1959).",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK trang 59: sau thắng lợi của cách mạng Cu-ba (1959), từ những năm 1960 phong trào chống độc tài quân sự, lập chính phủ dân chủ diễn ra mạnh mẽ ở Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la, Chi-lê..."
+        },
+        {
+          "id": "b12-q1-c",
+          "text": "Do toàn bộ các nước Mỹ La-tinh đều rơi vào nạn hạn hán và cháy rừng kéo dài suốt thập niên 1960.",
+          "isCorrect": false,
+          "explanation": "“Lục địa bùng cháy” là hình ảnh chỉ cao trào đấu tranh chính trị – cách mạng sôi nổi, không phải hiện tượng thiên tai."
+        },
+        {
+          "id": "b12-q1-d",
+          "text": "Do tất cả các nước Mỹ La-tinh đồng loạt công nghiệp hoá thần tốc như Nhật Bản và Tây Âu.",
+          "isCorrect": false,
+          "explanation": "Ngược với thực tế SGK: kinh tế nhiều nước Mỹ La-tinh phát triển thiếu ổn định và lệ thuộc vào một ngành chủ chốt."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b12-q2",
+      "prompt": "Theo mục “Em có biết?” trong SGK, nguyên nhân quan trọng nào khiến nền kinh tế nhiều nước Mỹ La-tinh phát triển thiếu ổn định?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b12-q2-a",
+          "text": "Nền kinh tế thường chỉ dựa vào một ngành chủ chốt (như dầu mỏ hoặc cà phê), nên thu nhập quốc gia lệ thuộc nhiều vào biến động giá thị trường thế giới.",
+          "isCorrect": true,
+          "explanation": "Đúng theo SGK trang 60: Vê-nê-du-ê-la và Mê-hi-cô dựa vào dầu mỏ, Cô-lôm-bi-a và các nước Trung Mỹ dựa vào cà phê nên dễ tổn thương khi giá thế giới biến động."
+        },
+        {
+          "id": "b12-q2-b",
+          "text": "Khu vực Mỹ La-tinh hoàn toàn không có tài nguyên thiên nhiên và nông sản xuất khẩu.",
+          "isCorrect": false,
+          "explanation": "Mỹ La-tinh giàu tài nguyên và nông sản (dầu mỏ, cà phê, ngũ cốc, ca cao, thuốc lá...), vấn đề nằm ở cơ cấu lệ thuộc đơn ngành."
+        },
+        {
+          "id": "b12-q2-c",
+          "text": "Tất cả các nước Mỹ La-tinh đều ngừng hoàn toàn giao thương với bên ngoài sau năm 1945.",
+          "isCorrect": false,
+          "explanation": "Các nước Mỹ La-tinh vẫn xuất khẩu mạnh hàng hoá sang thị trường thế giới và chịu tác động trực tiếp từ giá cả quốc tế."
+        },
+        {
+          "id": "b12-q2-d",
+          "text": "Mỹ La-tinh là chiến trường chính bị tàn phá trực tiếp trong Chiến tranh thế giới thứ hai.",
+          "isCorrect": false,
+          "explanation": "Trong Thế chiến II, Mỹ La-tinh là nơi cung cấp lương thực, ngũ cốc, cà phê, ca cao, thuốc lá cho quân đội Đồng minh, không phải chiến trường chính."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b12-q3",
+      "prompt": "Sự kiện nào ngày 26–7–1953 đã mở ra thời kì đấu tranh vũ trang trong cách mạng Cu-ba?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "b12-q3-a",
+          "text": "Ba-ti-xta đảo chính thiết lập nền độc tài quân sự thân Mỹ.",
+          "isCorrect": false,
+          "explanation": "Ba-ti-xta thiết lập nền độc tài vào tháng 3–1952, đó là nguyên nhân dẫn tới phong trào đấu tranh chứ không phải sự kiện ngày 26–7–1953."
+        },
+        {
+          "id": "b12-q3-b",
+          "text": "Phi-đen Cát-xtơ-rô cùng các đồng chí tiến vào giải phóng Thủ đô Ha-va-na.",
+          "isCorrect": false,
+          "explanation": "Đoàn quân chiến thắng tiến vào Thủ đô Ha-va-na diễn ra ngày 8–1–1959 sau khi chế độ Ba-ti-xta bị lật đổ (1–1–1959)."
+        },
+        {
+          "id": "b12-q3-c",
+          "text": "Phi-đen Cát-xtơ-rô lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa (thuộc tỉnh Xan-chi-a-gô).",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK trang 60: ngày 26–7–1953, Phi-đen Cát-xtơ-rô lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa, mở ra thời kì đấu tranh vũ trang."
+        },
+        {
+          "id": "b12-q3-d",
+          "text": "Phi-đen Cát-xtơ-rô từ Mê-hi-cô trở về Cu-ba mở đầu chiến tranh du kích.",
+          "isCorrect": false,
+          "explanation": "Phi-đen Cát-xtơ-rô trở về Cu-ba tiến hành chiến tranh du kích vào năm 1956, sau cuộc tấn công Môn-ca-đa năm 1953."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b12-q4",
+      "prompt": "Hãy sắp xếp các sự kiện chính của cách mạng Cu-ba theo đúng trình tự thời gian lịch sử:",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "b12-q4-a",
+          "text": "Tấn công pháo đài Môn-ca-đa (26–7–1953) → Ba-ti-xta lập nền độc tài (3–1952) → Trở về tiến hành chiến tranh du kích (1956) → Lật đổ Ba-ti-xta (1–1–1959).",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự hai sự kiện đầu: Ba-ti-xta thiết lập nền độc tài vào tháng 3–1952, trước cuộc tấn công pháo đài Môn-ca-đa năm 1953."
+        },
+        {
+          "id": "b12-q4-b",
+          "text": "Ba-ti-xta lập nền độc tài (3–1952) → Tấn công pháo đài Môn-ca-đa (26–7–1953) → Trở về tiến hành chiến tranh du kích (1956) → Chế độ Ba-ti-xta bị lật đổ (1–1–1959) → Tiến vào Ha-va-na (8–1–1959).",
+          "isCorrect": true,
+          "explanation": "Hoàn toàn chính xác theo niên biểu SGK trang 60–61: 3–1952 → 26–7–1953 → 1956 → 1–1–1959 → 8–1–1959."
+        },
+        {
+          "id": "b12-q4-c",
+          "text": "Ba-ti-xta lập nền độc tài (3–1952) → Trở về tiến hành chiến tranh du kích (1956) → Tấn công pháo đài Môn-ca-đa (26–7–1953) → Chế độ Ba-ti-xta bị lật đổ (1–1–1959).",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: cuộc tấn công Môn-ca-đa (1953) diễn ra trước khi Phi-đen lưu vong sang Mê-hi-cô và trở về năm 1956."
+        },
+        {
+          "id": "b12-q4-d",
+          "text": "Ba-ti-xta lập nền độc tài (3–1952) → Tiến vào Ha-va-na (8–1–1959) → Tấn công pháo đài Môn-ca-đa (26–7–1953) → Trở về tiến hành chiến tranh du kích (1956).",
+          "isCorrect": false,
+          "explanation": "Sai trình tự thời gian: sự kiện tiến vào Ha-va-na (8–1–1959) là kết quả cuối cùng sau khi chế độ Ba-ti-xta sụp đổ ngày 1–1–1959."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b12-q5",
+      "prompt": "Thành tựu giáo dục nào nổi bật nhất của Cu-ba trong công cuộc xây dựng chủ nghĩa xã hội được nêu trong SGK?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b12-q5-a",
+          "text": "Tỉ lệ người biết chữ đạt 96%, cao nhất trong các nước Mỹ La-tinh.",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK trang 61: dù bị Mỹ bao vây, cấm vận, Cu-ba vẫn đạt tỉ lệ người biết chữ 96%, cao nhất trong các nước Mỹ La-tinh."
+        },
+        {
+          "id": "b12-q5-b",
+          "text": "Xuất khẩu dầu mỏ đứng đầu khu vực Bắc Mỹ và Nam Mỹ.",
+          "isCorrect": false,
+          "explanation": "Dầu mỏ là ngành chủ chốt của Vê-nê-du-ê-la và Mê-hi-cô, không phải thành tựu giáo dục của Cu-ba."
+        },
+        {
+          "id": "b12-q5-c",
+          "text": "Xây dựng được mạng lưới các công ty tư bản nước ngoài chi phối toàn bộ nền kinh tế.",
+          "isCorrect": false,
+          "explanation": "Sau cách mạng, Cu-ba thực hiện quốc hữu hoá công ty của tư bản nước ngoài (như Mỹ) để xây dựng chủ nghĩa xã hội."
+        },
+        {
+          "id": "b12-q5-d",
+          "text": "Dẫn đầu thế giới về sản lượng ô tô xuất khẩu sang Tây Âu.",
+          "isCorrect": false,
+          "explanation": "Công nghiệp ô tô phát triển mạnh là thành tựu của Tây Đức (Bài 11), không phải Cu-ba."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b12-q6",
+      "prompt": "Đoạn tư liệu 12.4 kể cảnh người dân Ha-va-na treo cờ, ca hát, ôm chầm lấy nhau và hô vang “Cu-ba tự do muôn năm” (8–1–1959) phản ánh điều gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "apply",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "b12-q6-a",
+          "text": "Sự thờ ơ của cư dân đô thị trước cuộc chuyển giao quyền lực.",
+          "isCorrect": false,
+          "explanation": "Trái ngược hoàn toàn với không khí hân hoan, náo nức của cả thành phố được mô tả trong tư liệu 12.4."
+        },
+        {
+          "id": "b12-q6-b",
+          "text": "Niềm hân hoan vỡ oà và sự ủng hộ sâu rộng của nhân dân Cu-ba trước nền độc lập, tự do sau khi lật đổ độc tài Ba-ti-xta.",
+          "isCorrect": true,
+          "explanation": "Chính xác: tư liệu 12.4 cho thấy cách mạng Cu-ba đáp ứng đúng khát vọng độc lập, tự do của đông đảo nhân dân sau năm thế kỉ đô hộ thực dân và ách độc tài."
+        },
+        {
+          "id": "b12-q6-c",
+          "text": "Sự lo ngại của người dân trước việc chấm dứt chế độ thuộc địa.",
+          "isCorrect": false,
+          "explanation": "Người dân ca hát, huýt sáo, ôm chầm lấy nhau và hô vang “Cu-ba tự do muôn năm”, thể hiện niềm vui giải phóng chứ không phải lo ngại."
+        },
+        {
+          "id": "b12-q6-d",
+          "text": "Cuộc tuần hành phản đối việc tiến hành cải cách ruộng đất và giáo dục.",
+          "isCorrect": false,
+          "explanation": "Đây là cảnh chào đón đoàn quân chiến thắng của Phi-đen Cát-xtơ-rô tiến vào Thủ đô Ha-va-na ngày 8–1–1959."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b12-q7",
+      "prompt": "Hãy nêu những nét nổi bật về chính trị, kinh tế, xã hội của các nước Mỹ La-tinh giai đoạn 1945–1991 và lí giải nguyên nhân khiến kinh tế khu vực thiếu ổn định.",
+      "type": "open_discussion",
+      "bloomLevel": "understand",
+      "sectionId": "sec-2",
+      "guide": "Gợi mở thảo luận: Về chính trị, nổi bật là phong trào chống độc tài quân sự và sự can thiệp của Mỹ (“Lục địa bùng cháy” từ những năm 1960 ở Ni-ca-ra-goa, Chi-lê, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la). Về kinh tế – xã hội, kinh tế phát triển không ổn định, đầu những năm 1980 lâm vào suy thoái, khủng hoảng, nợ nước ngoài, lạm phát; đời sống khó khăn, thất nghiệp, phân hoá giàu nghèo và di cư tìm việc làm. Nguyên nhân quan trọng là cơ cấu lệ thuộc một ngành chủ chốt (dầu mỏ, cà phê) chịu biến động giá thị trường thế giới.",
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b12-q8",
+      "prompt": "Em đánh giá thế nào về công cuộc xây dựng chủ nghĩa xã hội ở Cu-ba giai đoạn 1959–1991? Thành tựu nào đáng chú ý nhất và Cu-ba đã gặp khó khăn gì vào cuối giai đoạn?",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "guide": "Gợi mở thảo luận: Dù bị Mỹ bao vây cấm vận, Cu-ba đã đạt thành tựu lớn về cải cách ruộng đất – giáo dục, quốc hữu hoá công ty nước ngoài, xây dựng công nghiệp cơ cấu hợp lí, nông nghiệp đa dạng, phát triển mạnh y tế, văn hoá, thể thao và đặc biệt tỉ lệ biết chữ 96% (cao nhất Mỹ La-tinh), đồng thời tích cực ủng hộ cách mạng Việt Nam và quốc tế. Khó khăn cuối giai đoạn: khi Liên Xô tan rã, cùng việc chậm cải cách phù hợp giữa vòng vây cấm vận ngặt nghèo của Mỹ, kinh tế Cu-ba lâm vào khủng hoảng kéo dài.",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 12, trang 59–61 (NXB Giáo dục Việt Nam)",
+    "sourceFile": "content/raw-sgk/ls9/bai-12-my-la-tinh-1945-1991.md",
+    "pages": "trang 59–61",
+    "reviewFlags": [
+      "Giữ nguyên các phiên âm chuẩn SGK: Mỹ La-tinh, Mê-hi-cô, Cu-ba, Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la, Chi-lê, Ti-oa-nơ, Xan Đi-ê-gô, Ca-li-phoóc-ni-a, Cô-lôm-bi-a, Ba-ti-xta, Phi-đen Cát-xtơ-rô, Môn-ca-đa, Xan-chi-a-gô, Ha-va-na.",
+      "Không bổ sung chi tiết ngoài văn bản SGK (giữ chuẩn tỉ lệ biết chữ 96%, 135 thanh niên tấn công Môn-ca-đa, năm thế kỉ đô hộ).",
+      "Cần chuyên gia/giáo viên duyệt kịch bản POV và hai câu hỏi thảo luận mở trước khi chuyển sang trạng thái verified."
+    ]
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 1,
+    "id": "bai-12-my-la-tinh-1945-1991",
+    "era": "1945–1991",
+    "title": "Bài 12. Mỹ La-tinh từ năm 1945 đến năm 1991",
+    "subtitle": "Từ “Lục địa bùng cháy” chống độc tài đến thắng lợi và công cuộc xây dựng chủ nghĩa xã hội ở Cu-ba",
+    "year": "1945–1991",
+    "teacher": "Tổ Lịch sử – Địa lí 9",
+    "class": "Lớp 9",
+    "date": "2026-11-15",
+    "subject": "Lịch sử",
+    "grade": "Khối 9",
+    "period": "Tiết 16 · 45 phút",
+    "objectives": "Mô tả được đôi nét về các nước Mỹ La-tinh từ năm 1945 đến năm 1991; trình bày được khái quát về cách mạng Cu-ba và đánh giá được kết quả công cuộc xây dựng chủ nghĩa xã hội ở Cu-ba.",
+    "focusQuestion": "Các nước Mỹ La-tinh đã đấu tranh thế nào trước chế độ độc tài và khó khăn kinh tế giai đoạn 1945–1991? Cách mạng Cu-ba có ý nghĩa và kết quả ra sao?",
+    "status": "Nháp",
+    "isPilot": false,
+    "disclaimer": "Nội dung biên soạn theo SGK Lịch sử và Địa lí 9 (Chân trời sáng tạo), đang chờ chuyên gia/giáo viên thẩm định HITL.",
+    "simulationDisclaimer": "ĐÂY LÀ MÔ PHỎNG GIẢ ĐỊNH ĐỊNH TÍNH PHỤC VỤ TƯ DUY PHẢN BIỆN LỊCH SỬ, KHÔNG PHẢI SỰ THẬT LỊCH SỬ. Các chỉ số thang điểm /100 dùng để so sánh xu hướng chính sách kinh tế.",
+    "introSummary": "Giai đoạn 1945–1991, Mỹ La-tinh nổi bật với cao trào chống độc tài quân sự và sự can thiệp của Mỹ (“Lục địa bùng cháy”), bên cạnh bài toán kinh tế phát triển thiếu ổn định và khủng hoảng nợ đầu thập niên 1980. Cách mạng Cu-ba (1959) thắng lợi mở ra công cuộc xây dựng chủ nghĩa xã hội kiên cường với nhiều thành tựu giáo dục – y tế đáng chú ý dù đối mặt bao vây cấm vận.",
+    "explorationMode": "storytime_pov",
+    "sourceCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 12, trang 59–61 (NXB Giáo dục Việt Nam)",
+    "timeline": [
+      {
+        "year": "1945",
+        "event": "Sau Chiến tranh thế giới thứ hai, cuộc đấu tranh chống độc tài quân sự và sự can thiệp của Mỹ dâng cao ở Mỹ La-tinh."
+      },
+      {
+        "year": "1950",
+        "event": "Phi-đen Cát-xtơ-rô tốt nghiệp Cử nhân Luật; năm 1952 ứng cử vào Quốc hội Cu-ba."
+      },
+      {
+        "year": "1952",
+        "event": "Tháng 3–1952, được Mỹ ủng hộ, Ba-ti-xta thiết lập nền độc tài tàn bạo, tham nhũng tại Cu-ba."
+      },
+      {
+        "year": "1953",
+        "event": "Ngày 26–7–1953, Phi-đen Cát-xtơ-rô lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa (Xan-chi-a-gô)."
+      },
+      {
+        "year": "1956",
+        "event": "Phi-đen Cát-xtơ-rô cùng các đồng chí trở về Cu-ba tiến hành chiến tranh du kích."
+      },
+      {
+        "year": "1959",
+        "event": "Ngày 1–1–1959, chế độ Ba-ti-xta bị lật đổ, cách mạng Cu-ba thắng lợi; ngày 8–1–1959 tiến vào Thủ đô Ha-va-na."
+      },
+      {
+        "year": "1960",
+        "event": "Từ những năm 1960, phong trào chống độc tài quân sự bùng nổ khắp Mỹ La-tinh (“Lục địa bùng cháy”)."
+      },
+      {
+        "year": "1980",
+        "event": "Đầu những năm 1980, nhiều nước Mỹ La-tinh rơi vào suy thoái, khủng hoảng, nợ nước ngoài, lạm phát và di cư."
+      },
+      {
+        "year": "1991",
+        "event": "Từ khi Liên Xô tan rã, giữa cấm vận ngặt nghèo của Mỹ, kinh tế Cu-ba lâm vào khủng hoảng kéo dài."
+      }
+    ],
+    "reviewFlags": [
+      "Giữ đúng phiên âm SGK cho toàn bộ tên riêng và địa danh Mỹ La-tinh.",
+      "Cần chuyên gia kiểm duyệt kịch bản POV nhân chứng và 2 rubric thảo luận mở."
+    ],
+    "sections": [
+      {
+        "id": "sec-1",
+        "title": "1a. Chính trị Mỹ La-tinh: “Lục địa bùng cháy” chống độc tài (1945–1991)",
+        "narration": "Trải dài từ Mê-hi-cô ở Bắc Mỹ xuống Nam Mỹ, sau Chiến tranh thế giới thứ hai, tình hình chính trị nổi bật ở các nước Mỹ La-tinh là cuộc đấu tranh chống chế độ độc tài quân sự và sự can thiệp của Mỹ. Sau thắng lợi của cách mạng Cu-ba (1959), từ những năm 1960 phong trào chống độc tài quân sự, thành lập chính phủ dân chủ diễn ra mạnh mẽ ở Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la, Chi-lê..., biến Mỹ La-tinh thành “Lục địa bùng cháy”. Tại Chi-lê và Ni-ca-ra-goa, nhân dân lật đổ độc tài thân Mỹ lập chính quyền dân chủ nhưng do sự can thiệp của Mỹ nên cuối cùng thất bại, hàng nghìn người ủng hộ dân chủ bị giết chết hoặc bỏ tù.",
+        "caption": "Cao trào đấu tranh chống độc tài quân sự và sự can thiệp của Mỹ lan rộng khắp khu vực từ những năm 1960.",
+        "timelineRange": 0.2,
+        "timeLabel": "1945–1960",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 12, trang 59 (NXB Giáo dục Việt Nam)",
+          "chapter": "Mục 1",
+          "quote": "Sau thành công của cách mạng Cu-ba (1959) bằng đấu tranh vũ trang, từ những năm 1960, phong trào chống chế độ độc tài quân sự, thành lập chính phủ dân chủ diễn ra mạnh mẽ... Mỹ La-tinh được mệnh danh là “Lục địa bùng cháy”.",
+          "note": "Các điểm nóng tiêu biểu được SGK nêu: Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la, Chi-lê."
+        }
+      },
+      {
+        "id": "sec-2",
+        "title": "1b. Kinh tế – xã hội Mỹ La-tinh: Thiếu ổn định, khủng hoảng nợ và di cư",
+        "narration": "Sau khi giành độc lập, các nước Mỹ La-tinh bước vào thời kì xây dựng kinh tế và đạt một số thành tựu nhưng nhìn chung phát triển không ổn định. Nguyên nhân quan trọng là kinh tế nhiều nước chỉ dựa vào một ngành chủ chốt như dầu mỏ (Vê-nê-du-ê-la, Mê-hi-cô) hay cà phê (Cô-lôm-bi-a, các nước Trung Mỹ), khiến thu nhập lệ thuộc biến động giá thế giới. Đầu những năm 1980, nhiều nước rơi vào suy thoái, khủng hoảng, nợ nước ngoài tăng cao, lạm phát. Người dân đối mặt khan hiếm hàng hoá, giá cả cao, thất nghiệp, phân hoá giàu nghèo sâu sắc và làn sóng di cư tìm việc làm, tiêu biểu ở biên giới Mê-hi-cô – Mỹ giữa Ti-oa-nơ và Xan Đi-ê-gô (Ca-li-phoóc-ni-a).",
+        "caption": "Cơ cấu lệ thuộc đơn ngành kéo theo suy thoái, nợ nước ngoài, lạm phát và làn sóng di cư đầu những năm 1980.",
+        "timelineRange": 0.45,
+        "timeLabel": "1945–1980",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 12, trang 60 (NXB Giáo dục Việt Nam)",
+          "chapter": "Mục 1",
+          "quote": "Đầu những năm 1980, các nước lâm vào suy thoái, khủng hoảng, nợ nước ngoài tăng cao, lạm phát,... Người dân thường xuyên phải đối mặt với tình trạng khan hiếm hàng hoá, giá cả cao, thất nghiệp, khoảng cách giàu nghèo trong xã hội ngày càng lớn.",
+          "note": "Khai thác Hình 12.2 (biên giới Ti-oa-nơ – Xan Đi-ê-gô) và mục Em có biết về dầu mỏ, cà phê."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "2a. Cách mạng Cu-ba giành thắng lợi (1952–1959)",
+        "narration": "Cu-ba là thuộc địa của Mỹ từ cuối thế kỉ XIX. Tháng 3–1952, được Mỹ ủng hộ, Ba-ti-xta thiết lập nền độc tài tàn bạo, tham nhũng. Ngày 26–7–1953, Phi-đen Cát-xtơ-rô (1926–2016) lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa (tỉnh Xan-chi-a-gô), mở ra thời kì đấu tranh vũ trang. Cuộc tấn công thất bại, ông bị bắt giam rồi sống lưu vong ở Mê-hi-cô. Năm 1956, Phi-đen Cát-xtơ-rô cùng các đồng chí trở về Cu-ba tiến hành chiến tranh du kích và được nhân dân ủng hộ. Ngày 1–1–1959, chế độ Ba-ti-xta bị lật đổ, chấm dứt năm thế kỉ đô hộ thực dân, đưa Cu-ba trở thành lá cờ đầu giải phóng dân tộc ở Mỹ La-tinh; ngày 8–1–1959 đoàn quân chiến thắng tiến vào Ha-va-na trong niềm vui vỡ oà.",
+        "caption": "Từ ngọn lửa Môn-ca-đa (1953) tới ngày giải phóng 1–1–1959, Cu-ba trở thành lá cờ đầu ở Mỹ La-tinh.",
+        "timelineRange": 0.72,
+        "timeLabel": "1952–1959",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 12, trang 60–61 (NXB Giáo dục Việt Nam)",
+          "chapter": "Mục 2",
+          "quote": "Ngày 1 – 1 – 1959, chế độ Ba-ti-xta bị lật đổ. Cách mạng Cu-ba thắng lợi, chấm dứt năm thế kỉ đô hộ của chủ nghĩa thực dân, giành độc lập. Cu-ba trở thành lá cờ đầu trong phong trào giải phóng dân tộc ở Mỹ La-tinh.",
+          "note": "Tư liệu 12.4 mô tả cảnh người dân Ha-va-na hô vang “Cu-ba tự do muôn năm” ngày 8–1–1959."
+        }
+      },
+      {
+        "id": "sec-4",
+        "title": "2b. Công cuộc xây dựng chủ nghĩa xã hội ở Cu-ba (1959–1991)",
+        "narration": "Dưới sự lãnh đạo của Phi-đen Cát-xtơ-rô, Cu-ba tiến hành cải cách ruộng đất và giáo dục, quốc hữu hoá công ty tư bản nước ngoài (như Mỹ), xây dựng chính quyền, chăm lo đời sống nhân dân; tăng cường quan hệ với Liên Xô và ủng hộ phong trào cách mạng ở Việt Nam, Mỹ La-tinh và châu Phi. Dù bị Mỹ bao vây và cấm vận, Cu-ba vẫn xây dựng nền công nghiệp có cơ cấu hợp lí, nông nghiệp đa dạng, y tế – văn hoá – thể thao phát triển mạnh, đặc biệt đạt tỉ lệ người biết chữ cao nhất Mỹ La-tinh (96%). Tuy vậy, từ khi Liên Xô tan rã và do chậm đề ra cải cách phù hợp giữa chính sách cấm vận ngặt nghèo của Mỹ, kinh tế Cu-ba lâm vào khủng hoảng kéo dài nhiều năm.",
+        "caption": "Thành tựu nổi bật về giáo dục (96% biết chữ), y tế – văn hoá cùng thử thách khủng hoảng khi Liên Xô tan rã.",
+        "timelineRange": 0.95,
+        "timeLabel": "1959–1991",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 12, trang 61 (NXB Giáo dục Việt Nam)",
+          "chapter": "Mục 2",
+          "quote": "Mặc dù bị Mỹ bao vây và cấm vận, công cuộc xây dựng chủ nghĩa xã hội của Cu-ba cũng đạt được một số thành tựu như: xây dựng nền công nghiệp với cơ cấu ngành hợp lí, nền nông nghiệp đa dạng, y tế, văn hoá, thể thao phát triển mạnh, đặc biệt có tỉ lệ người biết chữ cao nhất trong các nước Mỹ La-tinh (96%).",
+          "note": "Cần đánh giá khách quan cả thành tựu vượt bậc lẫn khó khăn kéo dài sau khi Liên Xô tan rã."
+        }
+      }
+    ],
+    "keyNotes": [
+      "Sau năm 1945, Mỹ La-tinh sôi nổi phong trào chống chế độ độc tài quân sự và sự can thiệp của Mỹ; từ những năm 1960 được mệnh danh là “Lục địa bùng cháy”.",
+      "Tại Chi-lê và Ni-ca-ra-goa, chính quyền dân chủ từng được lập nên nhưng cuối cùng thất bại do sự can thiệp của Mỹ.",
+      "Kinh tế nhiều nước Mỹ La-tinh thiếu ổn định vì lệ thuộc vào một ngành chủ chốt (dầu mỏ ở Vê-nê-du-ê-la, Mê-hi-cô; cà phê ở Cô-lôm-bi-a, Trung Mỹ); đầu những năm 1980 lâm vào suy thoái, nợ nước ngoài, lạm phát và di cư.",
+      "Tháng 3–1952 Ba-ti-xta lập nền độc tài tại Cu-ba; ngày 26–7–1953 Phi-đen Cát-xtơ-rô lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa (Xan-chi-a-gô) mở ra đấu tranh vũ trang.",
+      "Năm 1956 Phi-đen Cát-xtơ-rô trở về Cu-ba tiến hành chiến tranh du kích; ngày 1–1–1959 lật đổ Ba-ti-xta, chấm dứt năm thế kỉ đô hộ thực dân; ngày 8–1–1959 tiến vào Ha-va-na.",
+      "Cu-ba cải cách ruộng đất – giáo dục, quốc hữu hoá công ty nước ngoài, gắn bó với Liên Xô và ủng hộ cách mạng Việt Nam, Mỹ La-tinh, châu Phi.",
+      "Dù bị Mỹ bao vây cấm vận, Cu-ba đạt tỉ lệ người biết chữ 96% (cao nhất Mỹ La-tinh), phát triển y tế, văn hoá, thể thao; nhưng khi Liên Xô tan rã và chậm cải cách, kinh tế lâm vào khủng hoảng kéo dài."
+    ],
+    "privateNotes": "Ghi chú sư phạm Bài 12:\n- Hướng dẫn học sinh lập niên biểu Cách mạng Cu-ba 1953–1959 (kèm bối cảnh tháng 3–1952) và phân tích Tư liệu 12.4.\n- Nhấn mạnh mối liên hệ giữa cơ cấu kinh tế đơn ngành (dầu mỏ, cà phê) với khủng hoảng nợ và di cư những năm 1980.\n- Phần Vận dụng khuyến khích học sinh tìm hiểu tình đoàn kết hữu nghị đặc biệt Việt Nam – Cu-ba từ nguồn chính thống.",
+    "questions": [
+      {
+        "id": "b12-q1",
+        "text": "Vì sao từ những năm 1960, khu vực Mỹ La-tinh được mệnh danh là “Lục địa bùng cháy”?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b12-q1-a",
+            "text": "Do các quốc gia Mỹ La-tinh liên tục xảy ra chiến tranh biên giới tranh giành mỏ dầu với Tây Âu.",
+            "isCorrect": false,
+            "explanation": "SGK không nêu chiến tranh biên giới với Tây Âu; trọng tâm chính trị khu vực là đấu tranh chống độc tài quân sự và sự can thiệp của Mỹ."
+          },
+          {
+            "id": "b12-q1-b",
+            "text": "Do phong trào đấu tranh chống chế độ độc tài quân sự và sự can thiệp của Mỹ bùng nổ mạnh mẽ ở nhiều nước sau cách mạng Cu-ba (1959).",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK trang 59: sau thắng lợi của cách mạng Cu-ba (1959), từ những năm 1960 phong trào chống độc tài quân sự, lập chính phủ dân chủ diễn ra mạnh mẽ ở Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la, Chi-lê..."
+          },
+          {
+            "id": "b12-q1-c",
+            "text": "Do toàn bộ các nước Mỹ La-tinh đều rơi vào nạn hạn hán và cháy rừng kéo dài suốt thập niên 1960.",
+            "isCorrect": false,
+            "explanation": "“Lục địa bùng cháy” là hình ảnh chỉ cao trào đấu tranh chính trị – cách mạng sôi nổi, không phải hiện tượng thiên tai."
+          },
+          {
+            "id": "b12-q1-d",
+            "text": "Do tất cả các nước Mỹ La-tinh đồng loạt công nghiệp hoá thần tốc như Nhật Bản và Tây Âu.",
+            "isCorrect": false,
+            "explanation": "Ngược với thực tế SGK: kinh tế nhiều nước Mỹ La-tinh phát triển thiếu ổn định và lệ thuộc vào một ngành chủ chốt."
+          }
+        ]
+      },
+      {
+        "id": "b12-q2",
+        "text": "Theo mục “Em có biết?” trong SGK, nguyên nhân quan trọng nào khiến nền kinh tế nhiều nước Mỹ La-tinh phát triển thiếu ổn định?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b12-q2-a",
+            "text": "Nền kinh tế thường chỉ dựa vào một ngành chủ chốt (như dầu mỏ hoặc cà phê), nên thu nhập quốc gia lệ thuộc nhiều vào biến động giá thị trường thế giới.",
+            "isCorrect": true,
+            "explanation": "Đúng theo SGK trang 60: Vê-nê-du-ê-la và Mê-hi-cô dựa vào dầu mỏ, Cô-lôm-bi-a và các nước Trung Mỹ dựa vào cà phê nên dễ tổn thương khi giá thế giới biến động."
+          },
+          {
+            "id": "b12-q2-b",
+            "text": "Khu vực Mỹ La-tinh hoàn toàn không có tài nguyên thiên nhiên và nông sản xuất khẩu.",
+            "isCorrect": false,
+            "explanation": "Mỹ La-tinh giàu tài nguyên và nông sản (dầu mỏ, cà phê, ngũ cốc, ca cao, thuốc lá...), vấn đề nằm ở cơ cấu lệ thuộc đơn ngành."
+          },
+          {
+            "id": "b12-q2-c",
+            "text": "Tất cả các nước Mỹ La-tinh đều ngừng hoàn toàn giao thương với bên ngoài sau năm 1945.",
+            "isCorrect": false,
+            "explanation": "Các nước Mỹ La-tinh vẫn xuất khẩu mạnh hàng hoá sang thị trường thế giới và chịu tác động trực tiếp từ giá cả quốc tế."
+          },
+          {
+            "id": "b12-q2-d",
+            "text": "Mỹ La-tinh là chiến trường chính bị tàn phá trực tiếp trong Chiến tranh thế giới thứ hai.",
+            "isCorrect": false,
+            "explanation": "Trong Thế chiến II, Mỹ La-tinh là nơi cung cấp lương thực, ngũ cốc, cà phê, ca cao, thuốc lá cho quân đội Đồng minh, không phải chiến trường chính."
+          }
+        ]
+      },
+      {
+        "id": "b12-q3",
+        "text": "Sự kiện nào ngày 26–7–1953 đã mở ra thời kì đấu tranh vũ trang trong cách mạng Cu-ba?",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b12-q3-a",
+            "text": "Ba-ti-xta đảo chính thiết lập nền độc tài quân sự thân Mỹ.",
+            "isCorrect": false,
+            "explanation": "Ba-ti-xta thiết lập nền độc tài vào tháng 3–1952, đó là nguyên nhân dẫn tới phong trào đấu tranh chứ không phải sự kiện ngày 26–7–1953."
+          },
+          {
+            "id": "b12-q3-b",
+            "text": "Phi-đen Cát-xtơ-rô cùng các đồng chí tiến vào giải phóng Thủ đô Ha-va-na.",
+            "isCorrect": false,
+            "explanation": "Đoàn quân chiến thắng tiến vào Thủ đô Ha-va-na diễn ra ngày 8–1–1959 sau khi chế độ Ba-ti-xta bị lật đổ (1–1–1959)."
+          },
+          {
+            "id": "b12-q3-c",
+            "text": "Phi-đen Cát-xtơ-rô lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa (thuộc tỉnh Xan-chi-a-gô).",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK trang 60: ngày 26–7–1953, Phi-đen Cát-xtơ-rô lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa, mở ra thời kì đấu tranh vũ trang."
+          },
+          {
+            "id": "b12-q3-d",
+            "text": "Phi-đen Cát-xtơ-rô từ Mê-hi-cô trở về Cu-ba mở đầu chiến tranh du kích.",
+            "isCorrect": false,
+            "explanation": "Phi-đen Cát-xtơ-rô trở về Cu-ba tiến hành chiến tranh du kích vào năm 1956, sau cuộc tấn công Môn-ca-đa năm 1953."
+          }
+        ]
+      },
+      {
+        "id": "b12-q4",
+        "text": "Hãy sắp xếp các sự kiện chính của cách mạng Cu-ba theo đúng trình tự thời gian lịch sử:",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b12-q4-a",
+            "text": "Tấn công pháo đài Môn-ca-đa (26–7–1953) → Ba-ti-xta lập nền độc tài (3–1952) → Trở về tiến hành chiến tranh du kích (1956) → Lật đổ Ba-ti-xta (1–1–1959).",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự hai sự kiện đầu: Ba-ti-xta thiết lập nền độc tài vào tháng 3–1952, trước cuộc tấn công pháo đài Môn-ca-đa năm 1953."
+          },
+          {
+            "id": "b12-q4-b",
+            "text": "Ba-ti-xta lập nền độc tài (3–1952) → Tấn công pháo đài Môn-ca-đa (26–7–1953) → Trở về tiến hành chiến tranh du kích (1956) → Chế độ Ba-ti-xta bị lật đổ (1–1–1959) → Tiến vào Ha-va-na (8–1–1959).",
+            "isCorrect": true,
+            "explanation": "Hoàn toàn chính xác theo niên biểu SGK trang 60–61: 3–1952 → 26–7–1953 → 1956 → 1–1–1959 → 8–1–1959."
+          },
+          {
+            "id": "b12-q4-c",
+            "text": "Ba-ti-xta lập nền độc tài (3–1952) → Trở về tiến hành chiến tranh du kích (1956) → Tấn công pháo đài Môn-ca-đa (26–7–1953) → Chế độ Ba-ti-xta bị lật đổ (1–1–1959).",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: cuộc tấn công Môn-ca-đa (1953) diễn ra trước khi Phi-đen lưu vong sang Mê-hi-cô và trở về năm 1956."
+          },
+          {
+            "id": "b12-q4-d",
+            "text": "Ba-ti-xta lập nền độc tài (3–1952) → Tiến vào Ha-va-na (8–1–1959) → Tấn công pháo đài Môn-ca-đa (26–7–1953) → Trở về tiến hành chiến tranh du kích (1956).",
+            "isCorrect": false,
+            "explanation": "Sai trình tự thời gian: sự kiện tiến vào Ha-va-na (8–1–1959) là kết quả cuối cùng sau khi chế độ Ba-ti-xta sụp đổ ngày 1–1–1959."
+          }
+        ]
+      },
+      {
+        "id": "b12-q5",
+        "text": "Thành tựu giáo dục nào nổi bật nhất của Cu-ba trong công cuộc xây dựng chủ nghĩa xã hội được nêu trong SGK?",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b12-q5-a",
+            "text": "Tỉ lệ người biết chữ đạt 96%, cao nhất trong các nước Mỹ La-tinh.",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK trang 61: dù bị Mỹ bao vây, cấm vận, Cu-ba vẫn đạt tỉ lệ người biết chữ 96%, cao nhất trong các nước Mỹ La-tinh."
+          },
+          {
+            "id": "b12-q5-b",
+            "text": "Xuất khẩu dầu mỏ đứng đầu khu vực Bắc Mỹ và Nam Mỹ.",
+            "isCorrect": false,
+            "explanation": "Dầu mỏ là ngành chủ chốt của Vê-nê-du-ê-la và Mê-hi-cô, không phải thành tựu giáo dục của Cu-ba."
+          },
+          {
+            "id": "b12-q5-c",
+            "text": "Xây dựng được mạng lưới các công ty tư bản nước ngoài chi phối toàn bộ nền kinh tế.",
+            "isCorrect": false,
+            "explanation": "Sau cách mạng, Cu-ba thực hiện quốc hữu hoá công ty của tư bản nước ngoài (như Mỹ) để xây dựng chủ nghĩa xã hội."
+          },
+          {
+            "id": "b12-q5-d",
+            "text": "Dẫn đầu thế giới về sản lượng ô tô xuất khẩu sang Tây Âu.",
+            "isCorrect": false,
+            "explanation": "Công nghiệp ô tô phát triển mạnh là thành tựu của Tây Đức (Bài 11), không phải Cu-ba."
+          }
+        ]
+      },
+      {
+        "id": "b12-q6",
+        "text": "Đoạn tư liệu 12.4 kể cảnh người dân Ha-va-na treo cờ, ca hát, ôm chầm lấy nhau và hô vang “Cu-ba tự do muôn năm” (8–1–1959) phản ánh điều gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b12-q6-a",
+            "text": "Sự thờ ơ của cư dân đô thị trước cuộc chuyển giao quyền lực.",
+            "isCorrect": false,
+            "explanation": "Trái ngược hoàn toàn với không khí hân hoan, náo nức của cả thành phố được mô tả trong tư liệu 12.4."
+          },
+          {
+            "id": "b12-q6-b",
+            "text": "Niềm hân hoan vỡ oà và sự ủng hộ sâu rộng của nhân dân Cu-ba trước nền độc lập, tự do sau khi lật đổ độc tài Ba-ti-xta.",
+            "isCorrect": true,
+            "explanation": "Chính xác: tư liệu 12.4 cho thấy cách mạng Cu-ba đáp ứng đúng khát vọng độc lập, tự do của đông đảo nhân dân sau năm thế kỉ đô hộ thực dân và ách độc tài."
+          },
+          {
+            "id": "b12-q6-c",
+            "text": "Sự lo ngại của người dân trước việc chấm dứt chế độ thuộc địa.",
+            "isCorrect": false,
+            "explanation": "Người dân ca hát, huýt sáo, ôm chầm lấy nhau và hô vang “Cu-ba tự do muôn năm”, thể hiện niềm vui giải phóng chứ không phải lo ngại."
+          },
+          {
+            "id": "b12-q6-d",
+            "text": "Cuộc tuần hành phản đối việc tiến hành cải cách ruộng đất và giáo dục.",
+            "isCorrect": false,
+            "explanation": "Đây là cảnh chào đón đoàn quân chiến thắng của Phi-đen Cát-xtơ-rô tiến vào Thủ đô Ha-va-na ngày 8–1–1959."
+          }
+        ]
+      },
+      {
+        "id": "b12-q7",
+        "text": "Hãy nêu những nét nổi bật về chính trị, kinh tế, xã hội của các nước Mỹ La-tinh giai đoạn 1945–1991 và lí giải nguyên nhân khiến kinh tế khu vực thiếu ổn định.",
+        "type": "open_discussion",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở thảo luận: Về chính trị, nổi bật là phong trào chống độc tài quân sự và sự can thiệp của Mỹ (“Lục địa bùng cháy” từ những năm 1960 ở Ni-ca-ra-goa, Chi-lê, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la). Về kinh tế – xã hội, kinh tế phát triển không ổn định, đầu những năm 1980 lâm vào suy thoái, khủng hoảng, nợ nước ngoài, lạm phát; đời sống khó khăn, thất nghiệp, phân hoá giàu nghèo và di cư tìm việc làm. Nguyên nhân quan trọng là cơ cấu lệ thuộc một ngành chủ chốt (dầu mỏ, cà phê) chịu biến động giá thị trường thế giới."
+      },
+      {
+        "id": "b12-q8",
+        "text": "Em đánh giá thế nào về công cuộc xây dựng chủ nghĩa xã hội ở Cu-ba giai đoạn 1959–1991? Thành tựu nào đáng chú ý nhất và Cu-ba đã gặp khó khăn gì vào cuối giai đoạn?",
+        "type": "open_discussion",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở thảo luận: Dù bị Mỹ bao vây cấm vận, Cu-ba đã đạt thành tựu lớn về cải cách ruộng đất – giáo dục, quốc hữu hoá công ty nước ngoài, xây dựng công nghiệp cơ cấu hợp lí, nông nghiệp đa dạng, phát triển mạnh y tế, văn hoá, thể thao và đặc biệt tỉ lệ biết chữ 96% (cao nhất Mỹ La-tinh), đồng thời tích cực ủng hộ cách mạng Việt Nam và quốc tế. Khó khăn cuối giai đoạn: khi Liên Xô tan rã, cùng việc chậm cải cách phù hợp giữa vòng vây cấm vận ngặt nghèo của Mỹ, kinh tế Cu-ba lâm vào khủng hoảng kéo dài."
+      }
+    ],
+    "comparisonMetrics": [
+      {
+        "id": "econ_stability",
+        "label": "Độ ổn định kinh tế Mỹ La-tinh",
+        "origFormatted": "45 / 100",
+        "unit": " / 100"
+      },
+      {
+        "id": "debt_pressure",
+        "label": "Áp lực nợ nước ngoài & lạm phát",
+        "origFormatted": "85 / 100",
+        "unit": " / 100"
+      },
+      {
+        "id": "social_welfare",
+        "label": "Chỉ số việc làm & an sinh xã hội",
+        "origFormatted": "50 / 100",
+        "unit": " / 100"
+      }
+    ],
+    "baseline": {
+      "durationHours": 45,
+      "casualties": 85,
+      "positionScore": 50,
+      "ratingText": "Phương án lịch sử: lệ thuộc cơ cấu kinh tế đơn ngành (dầu mỏ, cà phê)",
+      "minDurationHours": 0,
+      "minCasualties": 0
+    },
+    "question": {
+      "character": {
+        "name": "Nhà báo Trần Hoàng Minh",
+        "greeting": "Tôi đã đi từ biên giới Mê-hi-cô tới Ha-va-na suốt những thập niên biến động.",
+        "speech": "Nhiều nước Mỹ La-tinh dựa gần như hoàn toàn vào dầu mỏ hoặc cà phê nên chao đảo mạnh đầu những năm 1980. Nếu thử đặt giả định điều chỉnh cơ cấu kinh tế, bạn sẽ phân tích phương án nào?"
+      },
+      "variables": [
+        {
+          "id": "var-latam-economic-structure",
+          "title": "Cơ cấu ngành kinh tế của các quốc gia Mỹ La-tinh sau khi giành độc lập",
+          "description": "So sánh giữa thực tế lệ thuộc một ngành chủ chốt và giả định đa dạng hoá sản xuất sớm:",
+          "options": [
+            {
+              "id": "opt-single-commodity-historic",
+              "name": "Dựa chủ yếu vào một ngành xuất khẩu chủ chốt như dầu mỏ hoặc cà phê (thực tế lịch sử)",
+              "isOriginal": true,
+              "desc": "Thu nhập quốc gia phụ thuộc mạnh vào biến động giá thị trường thế giới, dẫn tới khủng hoảng nợ và lạm phát đầu những năm 1980.",
+              "assumptions": "Dựa trên mục Em có biết SGK Bài 12: Vê-nê-du-ê-la, Mê-hi-cô dựa vào dầu mỏ; Cô-lôm-bi-a và Trung Mỹ dựa vào cà phê khiến kinh tế thiếu ổn định.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0
+            },
+            {
+              "id": "opt-diversified-structure",
+              "name": "Chủ động đa dạng hoá nông nghiệp, công nghiệp chế biến và giảm lệ thuộc giá hàng thô",
+              "isOriginal": false,
+              "desc": "Phân bổ nguồn thu xuất khẩu sang nhiều ngành bổ trợ và tạo việc làm trong nước để chống sốc thị trường thế giới.",
+              "assumptions": "Giả định mô phỏng định tính: đòi hỏi đầu tư dài hạn nhưng giúp giảm áp lực nợ nước ngoài, hạn chế lạm phát và làn sóng di cư.",
+              "timeDelta": 20,
+              "casualtyDelta": -25,
+              "positionScoreDelta": 20
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Phép so sánh cho thấy cơ cấu kinh tế đơn ngành là nút thắt quan trọng khiến nhiều nước Mỹ La-tinh dễ rơi vào khủng hoảng.",
+      "variableFeedbacks": {
+        "var-latam-economic-structure": {
+          "opt-single-commodity-historic": "Khi giá dầu mỏ hoặc cà phê biến động trên thị trường thế giới, thu nhập quốc gia lập tức hụt mạnh, kéo theo nợ nước ngoài, lạm phát và di cư.",
+          "opt-diversified-structure": "Đa dạng hoá cơ cấu ngành giúp giảm rủi ro lệ thuộc bên ngoài và tạo nền tảng ổn định hơn cho việc làm và đời sống nhân dân."
+        }
+      },
+      "encouragingConclusion": "Đặt cạnh nhau bức tranh Mỹ La-tinh và con đường của Cu-ba giúp hiểu sâu hơn cả khát vọng độc lập dân tộc lẫn bài toán tự chủ kinh tế."
+    },
+    "povPersona": {
+      "name": "Trần Hoàng Minh",
+      "age": 56,
+      "occupation": "Nhà báo Việt Nam từng học tập và tác nghiệp tại Ha-va-na và các nước Mỹ La-tinh",
+      "background": "Chứng kiến không khí giải phóng Ha-va-na năm 1959, các phong trào dân chủ những năm 1960 và cuộc sống người dân vùng biên giới Mê-hi-cô – Mỹ những năm 1980.",
+      "voiceTone": "Nhiệt huyết, chân thực, giàu cảm xúc nhân văn của người làm báo chiến trường và phóng sự xã hội.",
+      "openingLine": "Từ đường phố Ha-va-na rợp cờ năm 1959 đến biên giới Mê-hi-cô những năm 1980, tôi ghi lại hành trình đầy lửa của Mỹ La-tinh."
+    },
+    "povChapters": [
+      {
+        "id": "ch1",
+        "chapterNumber": 1,
+        "title": "“Lục địa bùng cháy” chống độc tài quân sự",
+        "timeLabel": "1945–1960",
+        "sectionId": "sec-1",
+        "setting": "Các quảng trường đấu tranh dân chủ từ Trung Mỹ tới Nam Mỹ",
+        "beats": [
+          {
+            "id": "ch1-b1",
+            "beatType": "Nguyên nhân",
+            "sceneId": "ch1-b1",
+            "timeLabel": "1945–1959",
+            "title": "Đối đầu độc tài quân sự và sự can thiệp của Mỹ",
+            "narration": "Từ Mê-hi-cô đến Nam Mỹ, sau Thế chiến II nhân dân Mỹ La-tinh bước vào cuộc đấu tranh bền bỉ chống lại chế độ độc tài quân sự và sự can thiệp của Mỹ.",
+            "emotion": "nghiêm túc",
+            "visualPrompt": "Lược đồ Mỹ La-tinh trải dài từ Mê-hi-cô xuống Nam Mỹ với những điểm sáng đấu tranh dân chủ.",
+            "sgkFact": "Tình hình chính trị nổi bật ở Mỹ La-tinh sau năm 1945 là cuộc đấu tranh chống chế độ độc tài quân sự và sự can thiệp của Mỹ."
+          },
+          {
+            "id": "ch1-b2",
+            "beatType": "Diễn biến",
+            "sceneId": "ch1-b2",
+            "timeLabel": "Những năm 1960",
+            "title": "Ngọn lửa lan rộng khắp khu vực",
+            "narration": "Sau cách mạng Cu-ba năm 1959, từ những năm 1960 phong trào đòi chính phủ dân chủ bùng lên tại Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la, Chi-lê, làm nên danh xưng “Lục địa bùng cháy”.",
+            "emotion": "hào hứng",
+            "visualPrompt": "Ánh lửa biểu trưng lan dọc Ni-ca-ra-goa, En Xa-va-đo, Vê-nê-du-ê-la, Bô-li-vi-a và Chi-lê.",
+            "sgkFact": "Từ những năm 1960, phong trào chống độc tài quân sự bùng nổ mạnh mẽ ở Ni-ca-ra-goa, En Xa-va-đo, Bô-li-vi-a, Vê-nê-du-ê-la, Chi-lê; Mỹ La-tinh được gọi là “Lục địa bùng cháy”."
+          },
+          {
+            "id": "ch1-b3",
+            "beatType": "Hậu quả",
+            "sceneId": "ch1-b3",
+            "timeLabel": "Những năm 1960–1980",
+            "title": "Thử thách nghiệt ngã tại Chi-lê và Ni-ca-ra-goa",
+            "narration": "Nhân dân Chi-lê và Ni-ca-ra-goa từng lập được chính quyền dân chủ, nhưng tôi đau xót chứng kiến họ thất bại trước sự can thiệp của Mỹ, hàng nghìn người ủng hộ dân chủ bị giết chết hoặc bỏ tù.",
+            "emotion": "lo âu",
+            "visualPrompt": "Bầu trời trầm lắng trên quảng trường Chi-lê và Ni-ca-ra-goa với biểu tượng tưởng niệm người đấu tranh dân chủ.",
+            "sgkFact": "Ở Chi-lê và Ni-ca-ra-goa, chính quyền dân chủ cuối cùng bị thất bại do sự can thiệp của Mỹ; hàng nghìn người ủng hộ dân chủ bị giết chết hoặc bỏ tù."
+          }
+        ]
+      },
+      {
+        "id": "ch2",
+        "chapterNumber": 2,
+        "title": "Kinh tế lệ thuộc, khủng hoảng nợ và di cư",
+        "timeLabel": "1945–1980",
+        "sectionId": "sec-2",
+        "setting": "Đồn điền cà phê, mỏ dầu và biên giới Ti-oa-nơ – Xan Đi-ê-gô",
+        "beats": [
+          {
+            "id": "ch2-b1",
+            "beatType": "Nguyên nhân",
+            "sceneId": "ch2-b1",
+            "timeLabel": "1945–1980",
+            "title": "Lệ thuộc vào một ngành chủ chốt",
+            "narration": "Tôi thấy rõ điểm yếu cố hữu: Vê-nê-du-ê-la và Mê-hi-cô dựa vào dầu mỏ, Cô-lôm-bi-a và Trung Mỹ dựa vào cà phê nên thu nhập quốc gia lệ thuộc chặt vào giá thị trường thế giới.",
+            "emotion": "nghiêm túc",
+            "visualPrompt": "Biểu tượng giàn khoan dầu mỏ và hạt cà phê chao đảo theo đường biểu đồ giá thế giới.",
+            "sgkFact": "Vê-nê-du-ê-la, Mê-hi-cô dựa vào dầu mỏ; Cô-lôm-bi-a và Trung Mỹ dựa vào cà phê khiến nền kinh tế thiếu ổn định."
+          },
+          {
+            "id": "ch2-b2",
+            "beatType": "Diễn biến",
+            "sceneId": "ch2-b2",
+            "timeLabel": "Đầu những năm 1980",
+            "title": "Suy thoái, nợ nước ngoài và lạm phát",
+            "narration": "Đầu những năm 1980, nhiều nước Mỹ La-tinh rơi vào suy thoái, khủng hoảng, nợ nước ngoài tăng cao và lạm phát chồng chất.",
+            "emotion": "lo âu",
+            "visualPrompt": "Mũi tên nợ nước ngoài và lạm phát dựng đứng giữa khu chợ vắng bóng hàng hoá.",
+            "sgkFact": "Đầu những năm 1980, các nước Mỹ La-tinh lâm vào suy thoái, khủng hoảng, nợ nước ngoài tăng cao, lạm phát."
+          },
+          {
+            "id": "ch2-b3",
+            "beatType": "Hậu quả",
+            "sceneId": "ch2-b3",
+            "timeLabel": "Những năm 1980",
+            "title": "Khoảng cách giàu nghèo và làn sóng di cư",
+            "narration": "Khan hiếm hàng hoá, thất nghiệp và khoảng cách giàu nghèo lớn đẩy người dân di cư tìm việc làm, tiêu biểu ngay biên giới giữa Ti-oa-nơ (Mê-hi-cô) và Xan Đi-ê-gô (Ca-li-phoóc-ni-a, Mỹ).",
+            "emotion": "lo âu",
+            "visualPrompt": "Hàng rào biên giới Ti-oa-nơ – Xan Đi-ê-gô trong ánh chiều hoàng hôn những năm 1980.",
+            "sgkFact": "Người dân đối mặt khan hiếm hàng hoá, giá cao, thất nghiệp, giàu nghèo cách biệt và vấn đề di cư tìm việc làm."
+          }
+        ]
+      },
+      {
+        "id": "ch3",
+        "chapterNumber": 3,
+        "title": "Ngọn lửa Môn-ca-đa và thắng lợi Cách mạng Cu-ba",
+        "timeLabel": "1952–1959",
+        "sectionId": "sec-3",
+        "setting": "Pháo đài Môn-ca-đa (Xan-chi-a-gô) và đại lộ Ha-va-na",
+        "beats": [
+          {
+            "id": "ch3-b1",
+            "beatType": "Nguyên nhân",
+            "sceneId": "ch3-b1",
+            "timeLabel": "Tháng 3–1952",
+            "title": "Ách độc tài Ba-ti-xta tại Cu-ba",
+            "narration": "Cu-ba là thuộc địa của Mỹ từ cuối thế kỉ XIX; tháng 3–1952, được Mỹ ủng hộ, Ba-ti-xta lập nền độc tài tàn bạo, tham nhũng khiến nhân dân nổi dậy đấu tranh.",
+            "emotion": "nghiêm túc",
+            "visualPrompt": "Đường phố Cu-ba năm 1952 dưới bóng tối thiết quân luật của chế độ Ba-ti-xta.",
+            "sgkFact": "Tháng 3–1952, được Mỹ ủng hộ, Ba-ti-xta thiết lập nền độc tài tàn bạo, tham nhũng tại Cu-ba."
+          },
+          {
+            "id": "ch3-b2",
+            "beatType": "Diễn biến",
+            "sceneId": "ch3-b2",
+            "timeLabel": "1953–1956",
+            "title": "Môn-ca-đa 1953 và chiến tranh du kích 1956",
+            "narration": "Ngày 26–7–1953, Phi-đen Cát-xtơ-rô dẫn 135 thanh niên đánh pháo đài Môn-ca-đa ở Xan-chi-a-gô; dù thất bại, bị giam rồi lưu vong sang Mê-hi-cô, năm 1956 ông trở về Cu-ba tiến hành chiến tranh du kích được nhân dân ủng hộ.",
+            "emotion": "hào hứng",
+            "visualPrompt": "Ánh bình minh trên pháo đài Môn-ca-đa năm 1953 chuyển sang đường hành quân du kích năm 1956.",
+            "sgkFact": "26–7–1953: Phi-đen Cát-xtơ-rô lãnh đạo 135 thanh niên tấn công pháo đài Môn-ca-đa (Xan-chi-a-gô). 1956: trở về Cu-ba tiến hành chiến tranh du kích."
+          },
+          {
+            "id": "ch3-b3",
+            "beatType": "Hậu quả",
+            "sceneId": "ch3-b3",
+            "timeLabel": "1–1–1959 & 8–1–1959",
+            "title": "Khúc khải hoàn Ha-va-na",
+            "narration": "Ngày 1–1–1959, chế độ Ba-ti-xta sụp đổ, chấm dứt năm thế kỉ đô hộ thực dân; ngày 8–1–1959 tôi đứng giữa biển cờ Ha-va-na nghe tiếng hô vang “Cu-ba tự do muôn năm”.",
+            "emotion": "hy vọng",
+            "visualPrompt": "Đoàn quân chiến thắng tiến vào Ha-va-na ngày 8–1–1959 giữa rừng cờ và vòng tay nhân dân.",
+            "sgkFact": "1–1–1959: chế độ Ba-ti-xta bị lật đổ, chấm dứt năm thế kỉ đô hộ thực dân, Cu-ba thành lá cờ đầu giải phóng dân tộc ở Mỹ La-tinh; 8–1–1959 tiến vào Ha-va-na."
+          }
+        ]
+      },
+      {
+        "id": "ch4",
+        "chapterNumber": 4,
+        "title": "Xây dựng chủ nghĩa xã hội ở Cu-ba giữa vòng vây cấm vận",
+        "timeLabel": "1959–1991",
+        "sectionId": "sec-4",
+        "setting": "Trường học, bệnh viện và bến cảng Ha-va-na",
+        "beats": [
+          {
+            "id": "ch4-b1",
+            "beatType": "Nguyên nhân",
+            "sceneId": "ch4-b1",
+            "timeLabel": "1959–1991",
+            "title": "Cải cách cách mạng và vòng vây cấm vận",
+            "narration": "Dưới sự lãnh đạo của Phi-đen Cát-xtơ-rô, Cu-ba cải cách ruộng đất, cải cách giáo dục, quốc hữu hoá công ty tư bản nước ngoài và chăm lo nhân dân, nhưng phải đối mặt chính sách bao vây, cấm vận của Mỹ.",
+            "emotion": "nghiêm túc",
+            "visualPrompt": "Hình ảnh chia ruộng đất, mở lớp học tại Cu-ba đối lập với vòng bao vây ngoài khơi.",
+            "sgkFact": "Cu-ba tiến hành cải cách ruộng đất và giáo dục, quốc hữu hoá công ty tư bản nước ngoài (như Mỹ), đối ngoại gắn bó Liên Xô và ủng hộ cách mạng Việt Nam, Mỹ La-tinh, châu Phi."
+          },
+          {
+            "id": "ch4-b2",
+            "beatType": "Diễn biến",
+            "sceneId": "ch4-b2",
+            "timeLabel": "1959–1991",
+            "title": "Tỉ lệ biết chữ 96% và thành tựu xã hội",
+            "narration": "Bất chấp cấm vận, tôi chứng kiến Cu-ba xây dựng công nghiệp cơ cấu hợp lí, nông nghiệp đa dạng, y tế – văn hoá – thể thao phát triển mạnh và đặc biệt tỉ lệ người biết chữ đạt 96% – cao nhất Mỹ La-tinh.",
+            "emotion": "hy vọng",
+            "visualPrompt": "Lớp học sáng đèn với chỉ số 96% người biết chữ nổi bật cùng biểu tượng y tế và thể thao Cu-ba.",
+            "sgkFact": "Thành tựu Cu-ba: công nghiệp cơ cấu hợp lí, nông nghiệp đa dạng, y tế – văn hoá – thể thao phát triển mạnh, tỉ lệ người biết chữ 96% (cao nhất Mỹ La-tinh)."
+          },
+          {
+            "id": "ch4-b3",
+            "beatType": "Hậu quả",
+            "sceneId": "ch4-b3",
+            "timeLabel": "1991",
+            "title": "Khủng hoảng kinh tế khi Liên Xô tan rã",
+            "narration": "Từ khi Liên Xô tan rã, cùng việc chậm đề ra cải cách phù hợp giữa chính sách cấm vận ngặt nghèo của Mỹ, nền kinh tế Cu-ba lâm vào khủng hoảng kéo dài suốt nhiều năm sau đó.",
+            "emotion": "lo âu",
+            "visualPrompt": "Bến cảng Ha-va-na lặng sóng cuối năm 1991 giữa thử thách kinh tế kéo dài.",
+            "sgkFact": "Khi Liên Xô tan rã và do chậm đề ra cải cách phù hợp giữa cấm vận ngặt nghèo của Mỹ, kinh tế Cu-ba lâm vào khủng hoảng kéo dài."
+          }
+        ]
+      }
+    ]
+  }
+}

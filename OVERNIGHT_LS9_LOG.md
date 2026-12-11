@@ -45,3 +45,10 @@
   - `bai-9-chien-tranh-lanh.json` (76.0 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
   - `bai-10-lien-xo-dong-au-1945-1991.json` (93.0 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
 - `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 31 rubrics).
+
+### Phase 2 — Lô 3 (Bài 11, Bài 12, Bài 13)
+- Đã biên dịch và kiểm định thành công:
+  - `bai-11-my-tay-au-1945-1991.json` (81.5 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
+  - `bai-12-my-la-tinh-1945-1991.json` (78.7 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
+  - `bai-13-chau-a-1945-1991.json` (97.7 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
+- `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 37 rubrics).

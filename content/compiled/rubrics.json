@@ -1614,6 +1614,437 @@
       ],
       "verifiedByHitl": false,
       "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-11-q7",
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sourceQuestionId": "b11-q7",
+      "prompt": "Vì sao giai đoạn sau năm 1945 ở Mỹ và Tây Âu được gọi là “Ba mươi năm rực rỡ”, nhưng thực chất tăng trưởng đó không chỉ toàn “rực rỡ”?",
+      "rubricNodes": [
+        {
+          "id": "b11-q7-node-growth",
+          "concept": "Chứng minh được mặt “rực rỡ” về tăng trưởng kinh tế của Mỹ và Tây Âu giai đoạn sau 1945 bằng dẫn chứng SGK",
+          "requiredKeywords": [
+            "56,47%",
+            "kế hoạch Mác-san",
+            "trung tâm tài chính",
+            "540 tỉ USD"
+          ],
+          "synonyms": [
+            "tăng trưởng mạnh",
+            "thời kì hoàng kim",
+            "phục hồi nhanh",
+            "Niu Oóc",
+            "ba trung tâm tài chính"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "kinh tế Mỹ suy sụp ngay từ năm 1945",
+            "Tây Âu không nhận viện trợ của Mỹ"
+          ]
+        },
+        {
+          "id": "b11-q7-node-darkside",
+          "concept": "Chỉ ra được các mâu thuẫn chính trị – xã hội ở nước Mỹ: chênh lệch thu nhập, phân biệt chủng tộc – giới tính, chạy đua vũ trang và phản chiến Việt Nam",
+          "requiredKeywords": [
+            "phân biệt chủng tộc",
+            "chiến tranh Việt Nam",
+            "phản chiến",
+            "chạy đua vũ trang"
+          ],
+          "synonyms": [
+            "cách biệt thu nhập",
+            "phân biệt giới tính",
+            "Mác-tin Lu-thơ Kinh",
+            "bất ổn xã hội",
+            "chia rẽ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "xã hội Mỹ hoàn toàn bình đẳng ổn định",
+            "người dân Mỹ đồng thuận hoàn toàn với chiến tranh Việt Nam"
+          ]
+        },
+        {
+          "id": "b11-q7-node-crisis",
+          "concept": "Nêu được giới hạn kinh tế với cuộc khủng hoảng năng lượng năm 1973 gây lạm phát đi liền suy thoái và yêu cầu tái cấu trúc",
+          "requiredKeywords": [
+            "1973",
+            "khủng hoảng năng lượng",
+            "lạm phát",
+            "suy thoái"
+          ],
+          "synonyms": [
+            "kết thúc thời kì hoàng kim",
+            "tái cấu trúc",
+            "dịch vụ và tài chính",
+            "công nghệ thông tin"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "kinh tế Mỹ tăng trưởng liên tục không khủng hoảng đến năm 1991",
+            "khủng hoảng năng lượng xảy ra năm 1951"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-11-q8",
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sourceQuestionId": "b11-q8",
+      "prompt": "Sự kiện nào ảnh hưởng lớn nhất đến tình hình chính trị nước Mỹ những năm 70 của thế kỉ XX và bài học gì có thể rút ra từ tiến trình liên kết Tây Âu (1951–1993)?",
+      "rubricNodes": [
+        {
+          "id": "b11-q8-node-us70s",
+          "concept": "Xác định và giải thích sự kiện tác động lớn nhất đến chính trị Mỹ những năm 70 (thất bại trong chiến tranh Việt Nam, bê bối quốc gia và chuyển hướng đối ngoại 1972)",
+          "requiredKeywords": [
+            "chiến tranh Việt Nam",
+            "niềm tin",
+            "Ních-xơn",
+            "1972"
+          ],
+          "synonyms": [
+            "bê bối quốc gia",
+            "cải thiện quan hệ",
+            "Liên Xô",
+            "Trung Quốc",
+            "thất bại ở Việt Nam"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "chiến tranh Việt Nam không ảnh hưởng đến chính trị Mỹ",
+            "Ních-xơn cắt đứt quan hệ với Liên Xô và Trung Quốc năm 1972"
+          ]
+        },
+        {
+          "id": "b11-q8-node-eu-lesson",
+          "concept": "Nêu được tiến trình liên kết Tây Âu (ECSC 1951 → EEC 1957 → EC 1967 → Ma-xtrích 1991 → Liên minh châu Âu 1993) và bài học hoà giải Pháp – Đức, hợp tác vì hoà bình",
+          "requiredKeywords": [
+            "hoà giải Pháp – Đức",
+            "Liên minh châu Âu",
+            "Ma-xtrích",
+            "hợp tác"
+          ],
+          "synonyms": [
+            "ECSC",
+            "EEC",
+            "EC",
+            "1951",
+            "1993",
+            "hoà bình",
+            "phát triển bền vững",
+            "vượt qua chia rẽ"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Tây Âu thành công nhờ duy trì đối đầu Pháp – Đức",
+            "Liên minh châu Âu thành lập năm 1951"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-12-q7",
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sourceQuestionId": "b12-q7",
+      "prompt": "Hãy nêu những nét nổi bật về chính trị, kinh tế, xã hội của các nước Mỹ La-tinh giai đoạn 1945–1991 và lí giải nguyên nhân khiến kinh tế khu vực thiếu ổn định.",
+      "rubricNodes": [
+        {
+          "id": "b12-q7-node-politics",
+          "concept": "Trình bày được nét nổi bật chính trị Mỹ La-tinh: chống chế độ độc tài quân sự và sự can thiệp của Mỹ, cao trào “Lục địa bùng cháy” từ những năm 1960",
+          "requiredKeywords": [
+            "độc tài quân sự",
+            "can thiệp của Mỹ",
+            "Lục địa bùng cháy",
+            "1960"
+          ],
+          "synonyms": [
+            "chính phủ dân chủ",
+            "Chi-lê",
+            "Ni-ca-ra-goa",
+            "cách mạng Cu-ba"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Mỹ La-tinh không có chế độ độc tài quân sự",
+            "Mỹ không can thiệp vào chính trị Mỹ La-tinh"
+          ]
+        },
+        {
+          "id": "b12-q7-node-econ-social",
+          "concept": "Nêu được khó khăn kinh tế – xã hội đầu những năm 1980: suy thoái, nợ nước ngoài, lạm phát, khan hiếm hàng hoá, thất nghiệp, giàu nghèo và di cư",
+          "requiredKeywords": [
+            "1980",
+            "nợ nước ngoài",
+            "lạm phát",
+            "di cư"
+          ],
+          "synonyms": [
+            "suy thoái",
+            "khủng hoảng",
+            "thất nghiệp",
+            "khoảng cách giàu nghèo",
+            "khan hiếm hàng hoá"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "kinh tế Mỹ La-tinh luôn tăng trưởng ổn định không có nợ nước ngoài",
+            "không có tình trạng di cư tìm việc làm"
+          ]
+        },
+        {
+          "id": "b12-q7-node-cause",
+          "concept": "Giải thích được nguyên nhân cơ cấu: kinh tế chỉ dựa vào một ngành chủ chốt (dầu mỏ, cà phê) nên lệ thuộc biến động giá thị trường thế giới",
+          "requiredKeywords": [
+            "một ngành chủ chốt",
+            "dầu mỏ",
+            "cà phê",
+            "thị trường thế giới"
+          ],
+          "synonyms": [
+            "Vê-nê-du-ê-la",
+            "Mê-hi-cô",
+            "Cô-lôm-bi-a",
+            "lệ thuộc giá cả",
+            "đơn ngành"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Mỹ La-tinh không có tài nguyên dầu mỏ và cà phê",
+            "khủng hoảng do bị tàn phá trực tiếp trong Thế chiến II"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-12-q8",
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sourceQuestionId": "b12-q8",
+      "prompt": "Em đánh giá thế nào về công cuộc xây dựng chủ nghĩa xã hội ở Cu-ba giai đoạn 1959–1991? Thành tựu nào đáng chú ý nhất và Cu-ba đã gặp khó khăn gì vào cuối giai đoạn?",
+      "rubricNodes": [
+        {
+          "id": "b12-q8-node-reforms",
+          "concept": "Nêu được các chính sách và thành tựu xây dựng CNXH ở Cu-ba dù bị Mỹ bao vây cấm vận (cải cách ruộng đất – giáo dục, quốc hữu hoá, công nghiệp – nông nghiệp, y tế, văn hoá, thể thao)",
+          "requiredKeywords": [
+            "bao vây",
+            "cấm vận",
+            "cải cách ruộng đất",
+            "y tế"
+          ],
+          "synonyms": [
+            "quốc hữu hoá",
+            "Phi-đen Cát-xtơ-rô",
+            "nông nghiệp đa dạng",
+            "văn hoá",
+            "thể thao",
+            "ủng hộ Việt Nam"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Cu-ba không bị Mỹ cấm vận",
+            "Cu-ba không tiến hành cải cách ruộng đất và giáo dục"
+          ]
+        },
+        {
+          "id": "b12-q8-node-literacy",
+          "concept": "Nhấn mạnh và lí giải được thành tựu nổi bật nhất về giáo dục (tỉ lệ người biết chữ 96%, cao nhất Mỹ La-tinh) hoặc y tế – xã hội",
+          "requiredKeywords": [
+            "96%",
+            "biết chữ",
+            "cao nhất",
+            "giáo dục"
+          ],
+          "synonyms": [
+            "tỉ lệ biết chữ",
+            "xoá mù chữ",
+            "chăm lo đời sống nhân dân",
+            "Mỹ La-tinh"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "tỉ lệ biết chữ của Cu-ba thấp nhất Mỹ La-tinh",
+            "Cu-ba chỉ phát triển dầu mỏ mà bỏ qua giáo dục"
+          ]
+        },
+        {
+          "id": "b12-q8-node-crisis",
+          "concept": "Đánh giá khách quan khó khăn cuối giai đoạn: Liên Xô tan rã kết hợp chậm cải cách phù hợp giữa vòng vây cấm vận của Mỹ dẫn đến khủng hoảng kinh tế kéo dài",
+          "requiredKeywords": [
+            "Liên Xô tan rã",
+            "chậm",
+            "cải cách",
+            "khủng hoảng"
+          ],
+          "synonyms": [
+            "cấm vận ngặt nghèo",
+            "khủng hoảng kinh tế kéo dài",
+            "khó khăn kinh tế"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Cu-ba không bị ảnh hưởng khi Liên Xô tan rã",
+            "kinh tế Cu-ba không gặp khủng hoảng sau năm 1991"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-13-q7",
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sourceQuestionId": "b13-q7",
+      "prompt": "So sánh những điểm nổi bật trong con đường phát triển của Nhật Bản, Trung Quốc và Ấn Độ từ năm 1945 đến năm 1991. Vì sao tình hình Trung Quốc xảy ra nhiều biến động giai đoạn 1958–1976?",
+      "rubricNodes": [
+        {
+          "id": "b13-q7-node-japan-india",
+          "concept": "Nêu được nét nổi bật của Nhật Bản (cải cách dân chủ, phát triển “thần kì” 1960–1973, trung tâm kinh tế – tài chính) và Ấn Độ (độc lập 1950, trung lập, tự túc lương thực, bom nguyên tử 1974, vệ tinh 1975, công nghệ thông tin Ban-ga-lo, Đê-li)",
+          "requiredKeywords": [
+            "thần kì",
+            "1960–1973",
+            "1950",
+            "công nghệ thông tin"
+          ],
+          "synonyms": [
+            "Hiến pháp 1946",
+            "trung tâm kinh tế tài chính",
+            "bom nguyên tử 1974",
+            "vệ tinh 1975",
+            "Ban-ga-lo",
+            "In-đi-ra Gan-đi"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Nhật Bản không phát triển kinh tế sau năm 1945",
+            "Ấn Độ phụ thuộc hoàn toàn vào khối quân sự NATO"
+          ]
+        },
+        {
+          "id": "b13-q7-node-china-turmoil",
+          "concept": "Giải thích được nguyên nhân biến động ở Trung Quốc (1958–1976): đường lối “Ba ngọn cờ hồng” / “Đại nhảy vọt” (1958–1962) gây nạn đói 10–30 triệu người và “Đại cách mạng văn hoá vô sản” (1966–1976)",
+          "requiredKeywords": [
+            "Ba ngọn cờ hồng",
+            "Đại nhảy vọt",
+            "Đại cách mạng văn hoá vô sản",
+            "nạn đói"
+          ],
+          "synonyms": [
+            "1958–1962",
+            "1966–1976",
+            "10 đến 30 triệu người",
+            "tàn phá nặng nề",
+            "Mao Trạch Đông"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Đại nhảy vọt giúp nông nghiệp Trung Quốc tăng mạnh năm 1960",
+            "Cách mạng văn hoá mang lại ổn định kinh tế cho Trung Quốc"
+          ]
+        },
+        {
+          "id": "b13-q7-node-china-reform",
+          "concept": "Nêu được bước ngoặt cải cách – mở cửa của Đặng Tiểu Bình từ năm 1978 lấy phát triển kinh tế làm trọng tâm giúp tình hình dần ổn định cuối thập niên 80",
+          "requiredKeywords": [
+            "1978",
+            "Đặng Tiểu Bình",
+            "cải cách – mở cửa",
+            "kinh tế làm trọng tâm"
+          ],
+          "synonyms": [
+            "chủ nghĩa xã hội đặc sắc Trung Quốc",
+            "dần ổn định",
+            "cuối thập niên 80"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "Trung Quốc bắt đầu cải cách mở cửa từ năm 1949",
+            "cải cách mở cửa không tập trung vào kinh tế"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-13-q8",
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sourceQuestionId": "b13-q8",
+      "prompt": "Trình bày bước chuyển của tổ chức ASEAN từ năm 1967 đến năm 1992. Vì sao nguyên tắc của Hiệp ước Ba-li (1976) và mục tiêu năm 1991 có ý nghĩa lớn đối với hoà bình và phát triển của Đông Nam Á?",
+      "rubricNodes": [
+        {
+          "id": "b13-q8-node-timeline",
+          "concept": "Trình bày chính xác các mốc hình thành và phát triển ASEAN: Băng Cốc 8–8–1967 (5 nước), giai đoạn 1967–1976 lỏng lẻo, Hiệp ước Ba-li 1976, Bru-nây 1984, mục tiêu 1991, Việt Nam và Lào tham gia Hiệp ước Ba-li 1992",
+          "requiredKeywords": [
+            "8–8–1967",
+            "Băng Cốc",
+            "Hiệp ước Ba-li",
+            "1976"
+          ],
+          "synonyms": [
+            "5 nước",
+            "Bru-nây",
+            "1984",
+            "1991",
+            "1992",
+            "Việt Nam và Lào"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "ASEAN thành lập năm 1976 tại Hà Nội",
+            "Việt Nam là một trong 5 nước sáng lập ASEAN năm 1967"
+          ]
+        },
+        {
+          "id": "b13-q8-node-principles",
+          "concept": "Nêu đúng các nguyên tắc cơ bản của Hiệp ước Ba-li (1976): tôn trọng chủ quyền, không can thiệp nội bộ, không dùng vũ lực, giải quyết tranh chấp bằng hoà bình, hợp tác phát triển",
+          "requiredKeywords": [
+            "tôn trọng chủ quyền",
+            "không can thiệp",
+            "không sử dụng vũ lực",
+            "biện pháp hoà bình"
+          ],
+          "synonyms": [
+            "toàn vẹn lãnh thổ",
+            "công việc nội bộ",
+            "giải quyết tranh chấp",
+            "hợp tác phát triển"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Hiệp ước Ba-li cho phép can thiệp vũ lực vào nội bộ nhau",
+            "ASEAN là tổ chức liên minh quân sự"
+          ]
+        },
+        {
+          "id": "b13-q8-node-significance",
+          "concept": "Phân tích ý nghĩa của mục tiêu năm 1991 (“biến Đông Dương từ chiến trường thành thị trường”) và bước chuyển từ đối đầu sang hợp tác kinh tế, hoà bình khu vực",
+          "requiredKeywords": [
+            "chiến trường thành thị trường",
+            "Đông Dương",
+            "hợp tác kinh tế",
+            "hoà bình"
+          ],
+          "synonyms": [
+            "xây dựng lòng tin",
+            "hoà giải",
+            "ổn định khu vực",
+            "phát triển thịnh vượng"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "ASEAN duy trì đối đầu lâu dài với các nước Đông Dương sau năm 1991",
+            "ASEAN không thúc đẩy hợp tác kinh tế"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
     }
   ]
 }
