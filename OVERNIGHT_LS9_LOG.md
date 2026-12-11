@@ -66,3 +66,10 @@
   - `bai-18-viet-nam-1965-1975.json` (98.1 KB · Diorama 3D + POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `thanh-co-quang-tri`, `nga-ba-dong-loc`, `dia-dao-cu-chi`, `dinh-doc-lap`, `kinh-thanh-hue`)
   - `bai-19-viet-nam-1976-1991.json` (94.4 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `phu-quoc`, `hoang-sa`, `truong-sa`, `hoang-thanh-thang-long`)
 - `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 49 rubrics).
+
+### Phase 2 — Lô 6 (Bài 20, Bài 21, Bài 22)
+- Đã biên dịch và kiểm định thành công:
+  - `bai-20-trat-tu-the-gioi-moi-1991-nay.json` (76.8 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
+  - `bai-21-nga-my-1991-nay.json` (80.2 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
+  - `bai-22-chau-a-1991-nay.json` (89.4 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
+- `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 55 rubrics).

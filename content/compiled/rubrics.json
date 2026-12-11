@@ -2859,6 +2859,387 @@
       ],
       "verifiedByHitl": false,
       "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-20-trat-tu-the-gioi-moi-1991-nay-b20-q7",
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sourceQuestionId": "b20-q7",
+      "prompt": "Hãy so sánh xu hướng hình thành trật tự thế giới cuối thế kỉ XX với đầu thế kỉ XXI và giải thích vì sao Mỹ không thể tiếp tục duy trì trật tự thế giới đơn cực.",
+      "rubricNodes": [
+        {
+          "id": "b20-q7-node-unipolar-late-20c",
+          "concept": "Trật tự thế giới cuối thế kỉ XX định hình theo xu hướng đơn cực sau khi Liên Xô tan rã (1991), với Mỹ là siêu cường duy nhất",
+          "requiredKeywords": [
+            "đơn cực",
+            "Mỹ",
+            "siêu cường duy nhất",
+            "1991"
+          ],
+          "synonyms": [
+            "Liên Xô tan rã",
+            "Trật tự hai cực I-an-ta sụp đổ",
+            "cuối thế kỉ XX",
+            "thời gian ngắn"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Liên Xô vẫn giữ vị thế siêu cường sau 1991",
+            "cuối thế kỉ XX đã là trật tự đa cực hoàn chỉnh",
+            "trật tự hai cực I-an-ta tiếp tục tồn tại đến thế kỉ XXI"
+          ]
+        },
+        {
+          "id": "b20-q7-node-multipolar-21c",
+          "concept": "Đầu thế kỉ XXI (từ thập niên thứ hai) chuyển sang xu hướng đa cực với sự cạnh tranh của nhiều trung tâm quyền lực",
+          "requiredKeywords": [
+            "đa cực",
+            "Trung Quốc",
+            "Nga",
+            "Liên minh châu Âu"
+          ],
+          "synonyms": [
+            "nhiều trung tâm",
+            "Ấn Độ",
+            "Nhật Bản",
+            "Vành đai, con đường",
+            "thập niên thứ hai của thế kỉ XXI"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "thế kỉ XXI chỉ có một cực duy nhất",
+            "các cường quốc không cạnh tranh quyền lực",
+            "Mỹ duy trì mãi trật tự đơn cực"
+          ]
+        },
+        {
+          "id": "b20-q7-node-us-decline-causes",
+          "concept": "Nguyên nhân Mỹ không thể duy trì đơn cực: chiến tranh can thiệp Áp-ga-ni-xtan, I-rắc (từ 2001) và khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự",
+          "requiredKeywords": [
+            "Áp-ga-ni-xtan",
+            "I-rắc",
+            "2008",
+            "suy giảm sức mạnh"
+          ],
+          "synonyms": [
+            "khủng hoảng tài chính 2008–2009",
+            "11–9–2001",
+            "chiến tranh can thiệp",
+            "kinh tế – quân sự",
+            "2009"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Mỹ tự nguyện từ bỏ siêu cường mà không gặp khủng hoảng",
+            "khủng hoảng 2008–2009 giúp sức mạnh quân sự Mỹ tăng vọt",
+            "Mỹ không can thiệp quân sự sau năm 2001"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-20-trat-tu-the-gioi-moi-1991-nay-b20-q8",
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sourceQuestionId": "b20-q8",
+      "prompt": "Theo em, tuyên bố “Việt Nam là bạn, là đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế” phản ánh Việt Nam hướng đến xu hướng nào của trật tự thế giới sau Chiến tranh lạnh (1991)?",
+      "rubricNodes": [
+        {
+          "id": "b20-q8-node-dialogue-cooperation",
+          "concept": "Phản ánh xu hướng chủ đạo của trật tự đa cực sau năm 1991 là đối thoại, hợp tác và lấy phát triển kinh tế làm trung tâm",
+          "requiredKeywords": [
+            "đối thoại",
+            "hợp tác",
+            "phát triển kinh tế",
+            "đa cực"
+          ],
+          "synonyms": [
+            "xu hướng chủ đạo",
+            "tổ chức khu vực và quốc tế",
+            "cùng phát triển",
+            "hội nhập quốc tế"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "hướng đến đối đầu quân sự",
+            "đóng cửa biệt lập với thế giới",
+            "ủng hộ trật tự đơn cực áp đặt"
+          ]
+        },
+        {
+          "id": "b20-q8-node-peace-intl-law",
+          "concept": "Nhấn mạnh thiện chí duy trì hoà bình, giải quyết bất đồng hoà bình và tôn trọng luật pháp quốc tế, chủ quyền, toàn vẹn lãnh thổ",
+          "requiredKeywords": [
+            "hoà bình",
+            "luật pháp quốc tế",
+            "chủ quyền",
+            "toàn vẹn lãnh thổ"
+          ],
+          "synonyms": [
+            "Liên hợp quốc",
+            "tôn trọng sự khác biệt về chế độ chính trị",
+            "giải quyết bất đồng",
+            "thiện chí"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "sử dụng vũ lực để giải quyết bất đồng",
+            "không cần tôn trọng luật pháp quốc tế",
+            "can thiệp vào chủ quyền nước khác"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-21-nga-my-1991-nay-b21-q7",
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sourceQuestionId": "b21-q7",
+      "prompt": "Dựa vào Tư liệu 21.2 và 21.4, hãy nêu nhận xét và so sánh về tốc độ tăng trưởng kinh tế (GDP) của Liên bang Nga và nước Mỹ giai đoạn 1991–2021.",
+      "rubricNodes": [
+        {
+          "id": "b21-q7-node-russia-gdp",
+          "concept": "Kinh tế Nga suy giảm âm giai đoạn 1991–1995 (-5,0% năm 1991), phục hồi từ 1996–1997, tăng mạnh năm 2000 (10,0%) dưới thời V. Pu-tin nhưng còn phụ thuộc xuất khẩu nguyên, nhiên liệu",
+          "requiredKeywords": [
+            "1991–1995",
+            "âm",
+            "2000",
+            "nguyên, nhiên liệu"
+          ],
+          "synonyms": [
+            "-5,0%",
+            "10,0%",
+            "phục hồi từ 1996",
+            "tư nhân hoá ồ ạt",
+            "quy mô chưa đủ mạnh"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "GDP Nga luôn dương từ 1991 đến 2021",
+            "Nga trở thành nền kinh tế đứng đầu thế giới",
+            "Nga không phụ thuộc xuất khẩu nguyên, nhiên liệu"
+          ]
+        },
+        {
+          "id": "b21-q7-node-us-gdp",
+          "concept": "Kinh tế Mỹ chỉ suy thoái ngắn đầu thập niên 1990 (-0,1% năm 1991), trải qua các đợt suy thoái 2000–2003 và 2008–2009 (-2,6% năm 2009) nhưng vẫn giữ vị trí đứng đầu thế giới",
+          "requiredKeywords": [
+            "đứng đầu thế giới",
+            "suy thoái",
+            "2008–2009",
+            "Mỹ"
+          ],
+          "synonyms": [
+            "-0,1%",
+            "-2,6%",
+            "2000–2003",
+            "4,4%",
+            "tăng trưởng vững mạnh"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "kinh tế Mỹ không bao giờ suy thoái",
+            "Mỹ đánh mất vị trí kinh tế đứng đầu thế giới",
+            "Mỹ suy thoái sâu hơn Nga trong giai đoạn 1991–1995"
+          ]
+        },
+        {
+          "id": "b21-q7-node-covid-comparison",
+          "concept": "Điểm chung 2020–2021: cả hai nước cùng suy giảm âm năm 2020 do dịch Covid-19 (Nga -2,7%, Mỹ -2,8%) và nhanh chóng phục hồi năm 2021 (Nga 4,7%, Mỹ 5,9%)",
+          "requiredKeywords": [
+            "Covid-19",
+            "2020",
+            "2021",
+            "phục hồi"
+          ],
+          "synonyms": [
+            "-2,7%",
+            "-2,8%",
+            "4,7%",
+            "5,9%",
+            "cùng tăng trưởng âm"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Covid-19 không ảnh hưởng tới GDP Nga và Mỹ",
+            "năm 2021 cả Nga và Mỹ tiếp tục tăng trưởng âm"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-21-nga-my-1991-nay-b21-q8",
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sourceQuestionId": "b21-q8",
+      "prompt": "Hãy chọn một vấn đề chính trị hoặc kinh tế của nước Mỹ hoặc Liên bang Nga từ năm 1991 đến nay mà em cho là có ảnh hưởng tiêu cực đến sự phát triển của quốc gia đó và giải thích lí do.",
+      "rubricNodes": [
+        {
+          "id": "b21-q8-node-problem-identification",
+          "concept": "Xác định đúng một vấn đề chính trị hoặc kinh tế có thật trong SGK của Liên bang Nga hoặc nước Mỹ từ năm 1991 đến nay",
+          "requiredKeywords": [
+            "Tréc-xni-a",
+            "nguyên, nhiên liệu",
+            "khủng bố",
+            "bạo loạn"
+          ],
+          "synonyms": [
+            "tư nhân hoá ồ ạt",
+            "11–9–2001",
+            "6–1–2021",
+            "phân biệt chủng tộc",
+            "xả súng",
+            "rò rỉ tài liệu mật",
+            "suy thoái 2008–2009"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "Nga và Mỹ không có bất kì vấn đề tiêu cực nào",
+            "chọn sự kiện ngoài giai đoạn 1991 đến nay như Chiến tranh thế giới thứ nhất"
+          ]
+        },
+        {
+          "id": "b21-q8-node-impact-reasoning",
+          "concept": "Giải thích hợp lí tác động tiêu cực của vấn đề đã chọn tới sự ổn định chính trị, an ninh xã hội hoặc năng lực phát triển kinh tế bền vững",
+          "requiredKeywords": [
+            "ảnh hưởng tiêu cực",
+            "ổn định",
+            "phát triển",
+            "hệ quả"
+          ],
+          "synonyms": [
+            "rối loạn kinh tế",
+            "bất ổn chính trị",
+            "chia rẽ xã hội",
+            "giảm tăng trưởng",
+            "tổn hại an ninh",
+            "thiếu bền vững"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "bạo loạn và khủng bố giúp kinh tế tăng trưởng tốt hơn",
+            "phụ thuộc nguyên liệu thô là lợi thế tuyệt đối không có rủi ro"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-22-chau-a-1991-nay-b22-q7",
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sourceQuestionId": "b22-q7",
+      "prompt": "Hãy nêu nhận xét về tốc độ tăng trưởng kinh tế giai đoạn 1991–2021 của Trung Quốc, Nhật Bản, Hàn Quốc và cho biết mỗi nước đang phải đối mặt với thách thức xã hội nổi bật nào cần ưu tiên giải quyết?",
+      "rubricNodes": [
+        {
+          "id": "b22-q7-node-nea-growth",
+          "concept": "Nhận xét đúng kinh tế Đông Bắc Á 1991–2021: cả ba là nền kinh tế hàng đầu thế giới, Trung Quốc tăng nhanh nhất (WTO 2001, thứ hai thế giới 2010), Nhật Bản phục hồi từ 2000, Hàn Quốc vững chắc sau 1997, cùng phục hồi năm 2021 sau Covid-19",
+          "requiredKeywords": [
+            "Trung Quốc",
+            "WTO",
+            "2010",
+            "Covid-19"
+          ],
+          "synonyms": [
+            "nhanh nhất",
+            "lớn thứ hai thế giới",
+            "khủng hoảng 1997",
+            "phục hồi 2021",
+            "GDP/người tăng mạnh",
+            "công nghệ cao"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "Nhật Bản có tốc độ tăng trưởng GDP nhanh nhất Đông Bắc Á",
+            "Trung Quốc vượt Mỹ thành nền kinh tế số một thế giới năm 2010",
+            "năm 2020 Nhật Bản và Hàn Quốc tăng trưởng cao kỉ lục"
+          ]
+        },
+        {
+          "id": "b22-q7-node-social-challenges",
+          "concept": "Chỉ đúng thách thức xã hội trọng tâm của từng nước: phân hoá giàu nghèo (Trung Quốc), dân số già và tỉ lệ sinh thấp (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc)",
+          "requiredKeywords": [
+            "phân hoá giàu nghèo",
+            "dân số già",
+            "việc làm",
+            "tham nhũng"
+          ],
+          "synonyms": [
+            "tỉ lệ kết hôn và sinh con thấp",
+            "thiếu hụt nguồn lực lao động",
+            "thanh niên Hàn Quốc",
+            "cạnh tranh khốc liệt",
+            "an sinh xã hội"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "Nhật Bản đối mặt bùng nổ dân số trẻ dư thừa lao động",
+            "Trung Quốc không có sự phân hoá giàu nghèo",
+            "Đông Bắc Á không còn bất kì thách thức xã hội nào"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-22-chau-a-1991-nay-b22-q8",
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sourceQuestionId": "b22-q8",
+      "prompt": "Tại sao Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là một thành tựu quan trọng của tiến trình hợp tác khu vực ASEAN và sự hình thành Cộng đồng ASEAN (2015) mang lại lợi ích gì cho các nước Đông Nam Á?",
+      "rubricNodes": [
+        {
+          "id": "b22-q8-node-doc-significance",
+          "concept": "DOC là thành tựu hợp tác quan trọng vì cam kết tự do hàng hải, hàng không (điều 3), giải quyết tranh chấp bằng biện pháp hoà bình, không dùng vũ lực (điều 4) và tự kiềm chế không làm phức tạp thêm tranh chấp (điều 5)",
+          "requiredKeywords": [
+            "DOC",
+            "tự do hàng hải",
+            "biện pháp hoà bình",
+            "tự kiềm chế"
+          ],
+          "synonyms": [
+            "không đe doạ hay sử dụng vũ lực",
+            "tự do bay",
+            "không làm phức tạp tranh chấp",
+            "hoà bình và ổn định",
+            "Biển Đông"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "DOC cho phép sử dụng vũ lực giải quyết tranh chấp",
+            "DOC cấm quyền tự do hàng hải trên Biển Đông",
+            "DOC chỉ là hiệp định thể thao khu vực"
+          ]
+        },
+        {
+          "id": "b22-q8-node-asean-community-2015",
+          "concept": "Cộng đồng ASEAN (2015) với ba trụ cột an ninh – chính trị, kinh tế và văn hoá – xã hội nâng tầm liên kết, gắn bó hơn 650 triệu dân của 11 quốc gia, tạo cộng đồng kinh tế lớn thứ 5 thế giới (30% dân số, 32% GDP toàn cầu)",
+          "requiredKeywords": [
+            "2015",
+            "ba trụ cột",
+            "an ninh – chính trị",
+            "kinh tế"
+          ],
+          "synonyms": [
+            "văn hoá – xã hội",
+            "650 triệu",
+            "lớn thứ 5 thế giới",
+            "30% số dân",
+            "32% GDP toàn cầu",
+            "hợp tác và cùng phát triển thịnh vượng"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Cộng đồng ASEAN chỉ có một trụ cột quân sự",
+            "Cộng đồng ASEAN thành lập năm 1995",
+            "ASEAN làm chia rẽ các quốc gia Đông Nam Á"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
     }
   ]
 }

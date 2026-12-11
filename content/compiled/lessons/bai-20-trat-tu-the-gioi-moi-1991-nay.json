@@ -1,0 +1,1172 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+  "title": "Bài 20. Trật tự thế giới mới từ năm 1991 đến nay",
+  "grade": "Khối 9",
+  "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 20, trang 110–112 (NXB Giáo dục Việt Nam)",
+  "era": "1991–nay",
+  "revision": 1,
+  "timeline": [
+    {
+      "year": "3–12–1989",
+      "event": "Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. H. U. Bu-sơ gặp gỡ không chính thức tại đảo Man-ta, tuyên bố sự hận thù lâu dài là nguyên nhân cốt lõi của Chiến tranh lạnh đã đi đến hồi kết",
+      "sectionId": "sec-1",
+      "timeLabel": "Cuối năm 1989"
+    },
+    {
+      "year": "1991",
+      "event": "Liên bang Xô viết tan rã; Trật tự hai cực I-an-ta sụp đổ, mở đầu quá trình hình thành trật tự thế giới mới sau Chiến tranh lạnh theo xu hướng đơn cực trong những năm cuối thế kỉ XX",
+      "sectionId": "sec-1",
+      "timeLabel": "Năm 1991"
+    },
+    {
+      "year": "3–1–1993",
+      "event": "Tổng thống Mỹ G. H. Bu-sơ và Tổng thống Nga B. En-xin kí Hiệp ước START-II cắt giảm hai phần ba kho vũ khí hạt nhân của hai nước",
+      "sectionId": "sec-2",
+      "timeLabel": "Đầu năm 1993"
+    },
+    {
+      "year": "11–9–2001",
+      "event": "Tổ chức khủng bố An Kê-đa (Al Qaeda) tấn công toà tháp đôi Trung tâm Thương mại thế giới ở Niu Oóc và trụ sở Bộ Quốc phòng Mỹ làm khoảng 3 000 người thiệt mạng; từ năm 2001 Mỹ tiến hành chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc",
+      "sectionId": "sec-3",
+      "timeLabel": "Ngày 11–9–2001"
+    },
+    {
+      "year": "20–9–2001",
+      "event": "Tổng thống G. U. Bu-sơ phát biểu trước Quốc hội Mỹ về sự kiện 11–9, yêu cầu các quốc gia và khu vực lựa chọn đứng về phía Mỹ hoặc khủng bố",
+      "sectionId": "sec-3",
+      "timeLabel": "Tháng 9–2001"
+    },
+    {
+      "year": "2008–2009",
+      "event": "Khủng hoảng tài chính 2008–2009 cùng các cuộc chiến tranh can thiệp làm suy giảm sức mạnh kinh tế – quân sự của Mỹ, khiến Mỹ không thể duy trì trật tự thế giới đơn cực",
+      "sectionId": "sec-3",
+      "timeLabel": "Giai đoạn 2008–2009"
+    },
+    {
+      "year": "Thập niên thứ hai thế kỉ XXI – nay",
+      "event": "Xu hướng hình thành trật tự thế giới đa cực dần thể hiện rõ với sự cạnh tranh của nhiều trung tâm (Mỹ, Trung Quốc, Nga, Liên minh châu Âu, Ấn Độ, Nhật Bản), trong đó đối thoại, hợp tác và lấy phát triển kinh tế làm trung tâm vẫn là xu hướng chủ đạo",
+      "sectionId": "sec-4",
+      "timeLabel": "Thập niên thứ hai thế kỉ XXI – nay"
+    }
+  ],
+  "scenes3D": [],
+  "fallback2D": {
+    "mode": "timeline_documentary",
+    "coverImage": "lessons/default-heritage.webp",
+    "summary": "Sau cuộc gặp tại đảo Man-ta (3–12–1989) và sự tan rã của Liên Xô (1991), Trật tự hai cực I-an-ta sụp đổ. Những năm cuối thế kỉ XX, thế giới định hình theo xu hướng đơn cực với Mỹ là siêu cường duy nhất nhưng chỉ tồn tại trong thời gian ngắn. Sang đầu thế kỉ XXI, sau vụ khủng bố 11–9–2001, các cuộc chiến tranh can thiệp vào Áp-ga-ni-xtan, I-rắc và khủng hoảng tài chính 2008–2009, sức mạnh Mỹ suy giảm; từ thập niên thứ hai của thế kỉ XXI, trật tự thế giới đa cực dần hình thành với xu hướng chủ đạo là đối thoại, hợp tác và tôn trọng luật pháp quốc tế.",
+    "stepImages": [
+      "lessons/default-heritage.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "pov-ch1-b1",
+        "order": 0,
+        "timeLabel": "Cuối năm 1989 · Nguyên nhân",
+        "title": "Chương 1 · Nhịp 1: Ngọn gió từ đảo Man-ta và hồi kết của hận thù",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch1-b2",
+        "order": 1,
+        "timeLabel": "1989–1991 · Diễn biến",
+        "title": "Chương 1 · Nhịp 2: Bìa tạp chí Time và sự tan rã của Liên bang Xô viết",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch1-b3",
+        "order": 2,
+        "timeLabel": "1991 · Hậu quả",
+        "title": "Chương 1 · Nhịp 3: Trật tự hai cực I-an-ta chính thức khép lại",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch2-b1",
+        "order": 3,
+        "timeLabel": "Cuối thế kỉ XX · Nguyên nhân",
+        "title": "Chương 2 · Nhịp 1: Khi bàn cân thế giới chỉ còn lại một siêu cường",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch2-b2",
+        "order": 4,
+        "timeLabel": "3–1–1993 · Diễn biến",
+        "title": "Chương 2 · Nhịp 2: Cái bắt tay Hiệp ước START-II và thập niên không bất đồng gay gắt",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch2-b3",
+        "order": 5,
+        "timeLabel": "Cuối thế kỉ XX · Hậu quả",
+        "title": "Chương 2 · Nhịp 3: Giới hạn ngắn ngủi của xu hướng đơn cực",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 10,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch3-b1",
+        "order": 6,
+        "timeLabel": "11–9–2001 · Nguyên nhân",
+        "title": "Chương 3 · Nhịp 1: Buổi sáng chấn động trên bầu trời Niu Oóc",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch3-b2",
+        "order": 7,
+        "timeLabel": "2001–2009 · Diễn biến",
+        "title": "Chương 3 · Nhịp 2: Tham vọng đơn cực qua chiến tranh can thiệp và cơn bão 2008–2009",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch3-b3",
+        "order": 8,
+        "timeLabel": "Sau 2009 · Hậu quả",
+        "title": "Chương 3 · Nhịp 3: Sức mạnh Mỹ suy giảm, trật tự đơn cực không thể níu giữ",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch4-b1",
+        "order": 9,
+        "timeLabel": "Thập niên thứ hai thế kỉ XXI · Nguyên nhân",
+        "title": "Chương 4 · Nhịp 1: Sự trỗi dậy của nhiều trung tâm quyền lực mới",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch4-b2",
+        "order": 10,
+        "timeLabel": "Thế kỉ XXI – nay · Diễn biến",
+        "title": "Chương 4 · Nhịp 2: Cạnh tranh đan xen với dòng chảy đối thoại và hợp tác",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "pov-ch4-b3",
+        "order": 11,
+        "timeLabel": "Hiện nay · Hậu quả",
+        "title": "Chương 4 · Nhịp 3: Tượng đài Ghế gãy tại Giơ-ne-vơ và lời nhắc về hoà bình",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "pov-ch1-b1",
+        "timeSec": 0,
+        "zoom": 1.02,
+        "panX": -0.06,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch1-b2",
+        "timeSec": 11,
+        "zoom": 1.06,
+        "panX": 0.04,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch1-b3",
+        "timeSec": 23,
+        "zoom": 1.1,
+        "panX": -0.03,
+        "panY": 0.04,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch2-b1",
+        "timeSec": 34,
+        "zoom": 1.03,
+        "panX": 0.06,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch2-b2",
+        "timeSec": 45,
+        "zoom": 1.08,
+        "panX": -0.05,
+        "panY": -0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch2-b3",
+        "timeSec": 57,
+        "zoom": 1.04,
+        "panX": 0.03,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch3-b1",
+        "timeSec": 67,
+        "zoom": 1.09,
+        "panX": -0.07,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch3-b2",
+        "timeSec": 79,
+        "zoom": 1.12,
+        "panX": 0.05,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch3-b3",
+        "timeSec": 92,
+        "zoom": 1.05,
+        "panX": -0.04,
+        "panY": -0.04,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch4-b1",
+        "timeSec": 103,
+        "zoom": 1.07,
+        "panX": 0.06,
+        "panY": -0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch4-b2",
+        "timeSec": 115,
+        "zoom": 1.1,
+        "panX": -0.05,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "pov-ch4-b3",
+        "timeSec": 127,
+        "zoom": 1.04,
+        "panX": 0,
+        "panY": 0,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "pov-ch1-b1",
+        "startSec": 0,
+        "endSec": 11,
+        "text": "Tôi vẫn nhớ rõ ngày 3–12–1989, khi tác nghiệp theo dõi cuộc gặp không chính thức tại đảo Man-ta: Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. H. U. Bu-sơ tuyên bố sự hận thù lâu dài là nguyên nhân cốt lõi của Chiến tranh lạnh đã đi đến hồi kết."
+      },
+      {
+        "sceneId": "pov-ch1-b2",
+        "startSec": 11,
+        "endSec": 23,
+        "text": "Cầm trên tay tờ Tạp chí Time số tháng 12–1989 với ảnh hai nhà lãnh đạo Xô – Mỹ và dòng chữ “Xây dựng thế giới mới”, chúng tôi vừa phấn khích vừa hồi hộp. Thế nhưng chỉ hai năm sau, năm 1991, Liên bang Xô viết tan rã, làm đảo lộn hoàn toàn cục diện toàn cầu."
+      },
+      {
+        "sceneId": "pov-ch1-b3",
+        "startSec": 23,
+        "endSec": 34,
+        "text": "Cùng với sự tan rã của Liên Xô năm 1991, Trật tự hai cực I-an-ta do hai siêu cường Liên Xô và Mỹ chi phối chính thức sụp đổ. Thế giới buộc phải bước vào hành trình định hình một trật tự quốc tế hoàn toàn mới."
+      },
+      {
+        "sceneId": "pov-ch2-b1",
+        "startSec": 34,
+        "endSec": 45,
+        "text": "Khi một cực không còn nữa, tôi chứng kiến bàn cân quyền lực cuối thế kỉ XX nghiêng hẳn về một phía: trật tự thế giới dần được định hình theo xu hướng đơn cực, trong đó Mỹ trở thành siêu cường duy nhất."
+      },
+      {
+        "sceneId": "pov-ch2-b2",
+        "startSec": 45,
+        "endSec": 57,
+        "text": "Ngày 3–1–1993, ống kính phóng viên chúng tôi ghi lại cái bắt tay giữa Tổng thống G. H. Bu-sơ và Tổng thống B. En-xin sau khi kí Hiệp ước START-II cắt giảm hai phần ba kho vũ khí hạt nhân. Trong khoảng 10 năm cuối thế kỉ XX, Liên minh châu Âu, Trung Quốc, Nhật Bản và Nga chỉ có ảnh hưởng nhất định trong khu vực, chưa có bất đồng gay gắt làm tổn hại trật tự đơn cực."
+      },
+      {
+        "sceneId": "pov-ch2-b3",
+        "startSec": 57,
+        "endSec": 67,
+        "text": "Nhưng từ thực tế theo dõi các diễn đàn quốc tế, tôi sớm nhận ra xu hướng đơn cực ấy chỉ tồn tại trong thời gian ngắn. Ngay khi bước sang đầu thế kỉ XXI, thế giới đã bắt đầu chuyển dịch sang một quỹ đạo khác."
+      },
+      {
+        "sceneId": "pov-ch3-b1",
+        "startSec": 67,
+        "endSec": 79,
+        "text": "Lúc 9 giờ sáng ngày 11–9–2001, bầu trời Niu Oóc chìm trong khói lửa khi tổ chức khủng bố An Kê-đa tấn công toà tháp đôi Trung tâm Thương mại thế giới và trụ sở Bộ Quốc phòng Mỹ. Khoảng 3 000 người đã thiệt mạng trong thảm kịch rúng động toàn cầu ấy."
+      },
+      {
+        "sceneId": "pov-ch3-b2",
+        "startSec": 79,
+        "endSec": 92,
+        "text": "Ngày 20–9–2001, tôi nghe Tổng thống G. U. Bu-sơ tuyên bố trước Quốc hội Mỹ buộc các quốc gia lựa chọn đứng về phía Mỹ hoặc khủng bố. Từ năm 2001, Mỹ tiến hành chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc với tham vọng thiết lập trật tự đơn cực, rồi lại hứng chịu khủng hoảng tài chính 2008–2009."
+      },
+      {
+        "sceneId": "pov-ch3-b3",
+        "startSec": 92,
+        "endSec": 103,
+        "text": "Chuỗi chiến tranh kéo dài và cơn bão tài chính 2008–2009 đã làm suy giảm rõ rệt sức mạnh kinh tế – quân sự của Mỹ. Đến lúc này, nước Mỹ không thể tiếp tục một mình duy trì trật tự thế giới đơn cực được nữa."
+      },
+      {
+        "sceneId": "pov-ch4-b1",
+        "startSec": 103,
+        "endSec": 115,
+        "text": "Từ thập niên thứ hai của thế kỉ XXI, trên bản đồ tin tức của tôi xuất hiện ngày càng nhiều trung tâm quyền lực cạnh tranh: Trung Quốc trỗi dậy mạnh mẽ với chiến lược “Vành đai, con đường”; Nga tìm cách khôi phục vị thế cường quốc và phản đối NATO mở rộng sang phía đông; cùng với Liên minh châu Âu, Ấn Độ và Nhật Bản."
+      },
+      {
+        "sceneId": "pov-ch4-b2",
+        "startSec": 115,
+        "endSec": 127,
+        "text": "Trật tự thế giới đa cực dần hình thành rõ nét. Dù xung đột vẫn là mối đe doạ thường trực, chúng tôi nhận thấy xu hướng chủ đạo vẫn là đối thoại và hợp tác, lấy phát triển kinh tế làm trung tâm và tăng cường liên kết trong các tổ chức khu vực, quốc tế."
+      },
+      {
+        "sceneId": "pov-ch4-b3",
+        "startSec": 127,
+        "endSec": 139,
+        "text": "Đứng trước tác phẩm điêu khắc Ghế gãy cao 12 m, nặng 5,5 tấn gỗ đặt trước toà nhà Liên hợp quốc tại Giơ-ne-vơ, Thuỵ Sỹ, tôi hiểu vì sao nhân loại vẫn kiên trì bảo vệ hoà bình, tôn trọng luật pháp quốc tế, chủ quyền và toàn vẹn lãnh thổ của mọi quốc gia."
+      }
+    ],
+    "narrationText": "Tôi là Lê Minh Khôi, một phóng viên quốc tế đã bám sát các hồ sơ ngoại giao toàn cầu từ cuối năm 1989 đến nay. Tôi vẫn nhớ rõ ngày 3–12–1989 tại đảo Man-ta, khi Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. H. U. Bu-sơ tuyên bố sự hận thù lâu dài là nguyên nhân cốt lõi của Chiến tranh lạnh đã đi đến hồi kết. Cầm tờ Tạp chí Time số tháng 12–1989 với dòng chữ “Xây dựng thế giới mới”, chúng tôi vừa kì vọng vừa dõi theo bước ngoặt lịch sử. Chỉ hai năm sau, năm 1991, Liên bang Xô viết tan rã và Trật tự hai cực I-an-ta chính thức sụp đổ.\n\nNhững năm cuối thế kỉ XX, thế giới dần định hình theo xu hướng đơn cực với Mỹ là siêu cường duy nhất, trong khi Liên minh châu Âu, Trung Quốc, Nhật Bản và Nga chỉ có ảnh hưởng nhất định trong phạm vi khu vực. Ngày 3–1–1993, chúng tôi chứng kiến Tổng thống G. H. Bu-sơ và Tổng thống B. En-xin bắt tay sau khi kí Hiệp ước START-II cắt giảm hai phần ba kho vũ khí hạt nhân của hai nước. Trong khoảng 10 năm cuối thế kỉ XX, giữa các cường quốc không xuất hiện bất đồng gay gắt đến mức làm tổn hại trật tự đơn cực, song xu hướng này chỉ tồn tại trong thời gian ngắn.\n\nBước sang thế kỉ XXI, sáng 11–9–2001, tổ chức khủng bố An Kê-đa tấn công toà tháp đôi Trung tâm Thương mại thế giới ở Niu Oóc và trụ sở Bộ Quốc phòng Mỹ làm khoảng 3 000 người thiệt mạng. Sau bài phát biểu ngày 20–9–2001 của Tổng thống G. U. Bu-sơ, Mỹ tiến hành chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc từ năm 2001, phản ánh tham vọng thiết lập trật tự đơn cực. Nhưng chính các cuộc chiến tranh này cùng khủng hoảng tài chính 2008–2009 đã làm suy giảm sức mạnh kinh tế – quân sự của Mỹ.\n\nTừ thập niên thứ hai của thế kỉ XXI đến nay, xu hướng hình thành trật tự thế giới đa cực thể hiện ngày càng rõ với sự cạnh tranh giữa nhiều trung tâm: Trung Quốc trỗi dậy mạnh mẽ với chiến lược “Vành đai, con đường”, Nga nỗ lực khôi phục vị thế cường quốc và chống lại sự mở rộng về phía đông của NATO, Liên minh châu Âu đủ sức cạnh tranh, cùng Ấn Độ và Nhật Bản. Dù xung đột vẫn đe doạ thường trực, xu hướng chủ đạo vẫn là đối thoại, hợp tác, lấy phát triển kinh tế làm trung tâm và tôn trọng luật pháp quốc tế, chủ quyền, toàn vẹn lãnh thổ — như lời nhắc đầy ám ảnh của tác phẩm Ghế gãy cao 12 m bằng 5,5 tấn gỗ trước toà nhà Liên hợp quốc tại Giơ-ne-vơ, Thuỵ Sỹ.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "b20-q1",
+      "prompt": "Trong cuộc gặp gỡ không chính thức tại đảo Man-ta (3–12–1989), hai nhà lãnh đạo nào đã tuyên bố sự hận thù lâu dài là nguyên nhân cốt lõi của Chiến tranh lạnh đã đi đến hồi kết?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b20-q1-a",
+          "text": "Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. H. U. Bu-sơ",
+          "isCorrect": true,
+          "explanation": "Chính xác! Ngày 3–12–1989 tại đảo Man-ta, Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. H. U. Bu-sơ (George H. W. Bush) đã tuyên bố sự hận thù lâu dài của Chiến tranh lạnh đi đến hồi kết."
+        },
+        {
+          "id": "b20-q1-b",
+          "text": "Tổng thống Nga B. En-xin và Tổng thống Mỹ G. U. Bu-sơ",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Tổng thống B. En-xin kí Hiệp ước START-II với G. H. Bu-sơ năm 1993, còn Tổng thống G. U. Bu-sơ cầm quyền vào đầu thế kỉ XXI (sự kiện 11–9–2001)."
+        },
+        {
+          "id": "b20-q1-c",
+          "text": "Tổng thống Nga B. En-xin và Tổng thống Mỹ G. H. Bu-sơ",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Đây là hai nhà lãnh đạo bắt tay sau khi kí Hiệp ước START-II ngày 3–1–1993, không phải cuộc gặp tại đảo Man-ta năm 1989."
+        },
+        {
+          "id": "b20-q1-d",
+          "text": "Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. U. Bu-sơ",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Tổng thống Mỹ gặp M. Goóc-ba-chốp năm 1989 là G. H. U. Bu-sơ (George H. W. Bush), không phải G. U. Bu-sơ (George W. Bush)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b20-q2",
+      "prompt": "Sau khi Liên Xô tan rã (1991), trong những năm cuối thế kỉ XX, trật tự thế giới được định hình theo xu hướng nào?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b20-q2-a",
+          "text": "Trật tự hai cực do Mỹ và Liên minh châu Âu chi phối",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Sau 1991, Trật tự hai cực I-an-ta đã sụp đổ; Liên minh châu Âu cuối thế kỉ XX mới chỉ có vai trò, ảnh hưởng nhất định trong phạm vi khu vực."
+        },
+        {
+          "id": "b20-q2-b",
+          "text": "Xu hướng đơn cực, trong đó Mỹ là siêu cường duy nhất",
+          "isCorrect": true,
+          "explanation": "Chính xác! Cuối thế kỉ XX, trật tự thế giới dần được định hình theo xu hướng đơn cực với Mỹ là siêu cường duy nhất, còn Liên minh châu Âu, Trung Quốc, Nhật Bản, Nga có vai trò nhất định trong khu vực."
+        },
+        {
+          "id": "b20-q2-c",
+          "text": "Trật tự đa cực hoàn chỉnh lấy Trung Quốc làm trung tâm",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Xu hướng hình thành trật tự đa cực chỉ thể hiện rõ từ thập niên thứ hai của thế kỉ XXI."
+        },
+        {
+          "id": "b20-q2-d",
+          "text": "Không có cường quốc nào giữ vai trò nổi trội trên thế giới",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Trong khoảng 10 năm cuối thế kỉ XX, Mỹ giữ vị thế siêu cường duy nhất."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b20-q3",
+      "prompt": "Hiệp ước START-II được Tổng thống G. H. Bu-sơ và Tổng thống B. En-xin kí kết ngày 3–1–1993 có nội dung chính là gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b20-q3-a",
+          "text": "Cắt giảm hai phần ba kho vũ khí hạt nhân của hai nước",
+          "isCorrect": true,
+          "explanation": "Chính xác! Theo Tư liệu 20.1, ngày 3–1–1993, Tổng thống G. H. Bu-sơ và Tổng thống B. En-xin bắt tay sau khi kí Hiệp ước START-II cắt giảm hai phần ba kho vũ khí hạt nhân của hai nước."
+        },
+        {
+          "id": "b20-q3-b",
+          "text": "Chấm dứt hoàn toàn sự tồn tại của khối quân sự NATO",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. NATO vẫn tồn tại và mở rộng về phía đông trong thế kỉ XXI."
+        },
+        {
+          "id": "b20-q3-c",
+          "text": "Thành lập liên minh kinh tế giữa Nga, Mỹ và Liên minh châu Âu",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Hiệp ước START-II là hiệp ước về cắt giảm vũ khí hạt nhân giữa Mỹ và Nga, không phải liên minh kinh tế."
+        },
+        {
+          "id": "b20-q3-d",
+          "text": "Thiết lập chiến lược “Vành đai, con đường” trên phạm vi toàn cầu",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Chiến lược “Vành đai, con đường” do Trung Quốc thực hiện từ thập niên thứ hai của thế kỉ XXI."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b20-q4",
+      "prompt": "Vì sao Mỹ không thể tiếp tục duy trì trật tự thế giới đơn cực vào đầu thế kỉ XXI?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "b20-q4-a",
+          "text": "Mỹ chủ động giải thể toàn bộ quân đội sau Hiệp ước START-II",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Mỹ không giải thể quân đội mà thậm chí còn tiến hành chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc từ năm 2001."
+        },
+        {
+          "id": "b20-q4-b",
+          "text": "Chiến tranh can thiệp (Áp-ga-ni-xtan, I-rắc) và khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự của Mỹ, đồng thời nhiều trung tâm quyền lực khác vươn lên",
+          "isCorrect": true,
+          "explanation": "Chính xác! Chiến tranh kéo dài và khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự của Mỹ, cùng lúc Trung Quốc, Nga, EU, Ấn Độ, Nhật Bản tham gia cạnh tranh quyền lực."
+        },
+        {
+          "id": "b20-q4-c",
+          "text": "Liên Xô tái lập vào đầu thế kỉ XXI và khôi phục Trật tự hai cực I-an-ta",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Liên Xô đã tan rã năm 1991 và không tái lập; thế giới chuyển sang xu hướng đa cực."
+        },
+        {
+          "id": "b20-q4-d",
+          "text": "Tổ chức Liên hợp quốc ra nghị quyết cấm mọi hoạt động kinh tế của Mỹ",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Không có nghị quyết nào như vậy; nguyên nhân xuất phát từ chiến tranh, khủng hoảng tài chính 2008–2009 và sự trỗi dậy của nhiều trung tâm khác."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b20-q5",
+      "prompt": "Xu hướng chủ đạo trong quan hệ quốc tế của trật tự thế giới đa cực từ thập niên thứ hai của thế kỉ XXI đến nay là gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b20-q5-a",
+          "text": "Đối đầu quân sự toàn diện để phân chia lại phạm vi ảnh hưởng như thời Chiến tranh lạnh",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Dù xung đột vẫn là mối đe doạ thường trực, đối đầu quân sự không phải là xu hướng chủ đạo."
+        },
+        {
+          "id": "b20-q5-b",
+          "text": "Đóng cửa kinh tế quốc gia, hạn chế tham gia các tổ chức khu vực và quốc tế",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Các nước tăng cường hợp tác trong các tổ chức khu vực và quốc tế để cùng phát triển."
+        },
+        {
+          "id": "b20-q5-c",
+          "text": "Đối thoại và hợp tác, lấy phát triển kinh tế làm trung tâm, giải quyết bất đồng hoà bình và tôn trọng luật pháp quốc tế",
+          "isCorrect": true,
+          "explanation": "Chính xác! Xu hướng chủ đạo của trật tự đa cực là đối thoại và hợp tác, tập trung phát triển kinh tế, tôn trọng luật pháp quốc tế, chủ quyền và toàn vẹn lãnh thổ của các nước thành viên Liên hợp quốc."
+        },
+        {
+          "id": "b20-q5-d",
+          "text": "Chạy đua mở rộng kho vũ khí hạt nhân để khẳng định vai trò siêu cường đơn cực",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Trật tự đa cực không dựa trên siêu cường đơn cực mà nhấn mạnh hợp tác kinh tế và duy trì hoà bình."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b20-q6",
+      "prompt": "Hãy sắp xếp các sự kiện lịch sử sau theo đúng trình tự thời gian từ năm 1989 đến nay:",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b20-q6-a",
+          "text": "Cuộc gặp tại đảo Man-ta (1989) → Liên Xô tan rã (1991) → Kí Hiệp ước START-II (1993) → Vụ khủng bố 11–9 tại Mỹ (2001) → Khủng hoảng tài chính (2008–2009)",
+          "isCorrect": true,
+          "explanation": "Chính xác! Trình tự đúng theo SGK Bài 20: Man-ta (3–12–1989) → Liên Xô tan rã (1991) → START-II (3–1–1993) → Khủng bố 11–9–2001 → Khủng hoảng tài chính 2008–2009."
+        },
+        {
+          "id": "b20-q6-b",
+          "text": "Liên Xô tan rã (1991) → Cuộc gặp tại đảo Man-ta (1989) → Kí Hiệp ước START-II (1993) → Vụ khủng bố 11–9 tại Mỹ (2001) → Khủng hoảng tài chính (2008–2009)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Cuộc gặp tại đảo Man-ta diễn ra ngày 3–12–1989, trước khi Liên Xô tan rã năm 1991."
+        },
+        {
+          "id": "b20-q6-c",
+          "text": "Cuộc gặp tại đảo Man-ta (1989) → Kí Hiệp ước START-II (1993) → Liên Xô tan rã (1991) → Khủng hoảng tài chính (2008–2009) → Vụ khủng bố 11–9 tại Mỹ (2001)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Liên Xô tan rã năm 1991 trước khi kí START-II năm 1993, và vụ khủng bố 11–9–2001 xảy ra trước khủng hoảng tài chính 2008–2009."
+        },
+        {
+          "id": "b20-q6-d",
+          "text": "Cuộc gặp tại đảo Man-ta (1989) → Liên Xô tan rã (1991) → Vụ khủng bố 11–9 tại Mỹ (2001) → Kí Hiệp ước START-II (1993) → Khủng hoảng tài chính (2008–2009)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Hiệp ước START-II được kí ngày 3–1–1993, trước vụ khủng bố 11–9–2001."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b20-q7",
+      "prompt": "Hãy so sánh xu hướng hình thành trật tự thế giới cuối thế kỉ XX với đầu thế kỉ XXI và giải thích vì sao Mỹ không thể tiếp tục duy trì trật tự thế giới đơn cực.",
+      "type": "open_discussion",
+      "bloomLevel": "understand",
+      "sectionId": "sec-3",
+      "guide": "Gợi mở thảo luận: Cuối thế kỉ XX, sau khi Liên Xô tan rã (1991), trật tự thế giới định hình theo xu hướng đơn cực với Mỹ là siêu cường duy nhất. Sang đầu thế kỉ XXI (từ thập niên thứ hai), thế giới chuyển sang xu hướng đa cực với sự cạnh tranh của nhiều trung tâm (Trung Quốc, Nga, EU, Ấn Độ, Nhật Bản, Mỹ). Mỹ không thể duy trì đơn cực vì các cuộc chiến tranh can thiệp vào Áp-ga-ni-xtan, I-rắc (từ 2001) và khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự, đồng thời các cường quốc khác vươn lên mạnh mẽ.",
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b20-q8",
+      "prompt": "Theo em, tuyên bố “Việt Nam là bạn, là đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế” phản ánh Việt Nam hướng đến xu hướng nào của trật tự thế giới sau Chiến tranh lạnh (1991)?",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "guide": "Gợi mở thảo luận: Tuyên bố này phản ánh Việt Nam chủ động hội nhập và hướng đến xu hướng chủ đạo của trật tự thế giới đa cực sau năm 1991: đối thoại, hợp tác, lấy phát triển kinh tế làm trung tâm, tăng cường hợp tác trong các tổ chức khu vực và quốc tế, giải quyết bất đồng bằng biện pháp hoà bình trên cơ sở tôn trọng luật pháp quốc tế, chủ quyền và toàn vẹn lãnh thổ của tất cả các quốc gia thành viên Liên hợp quốc.",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 20, trang 110–112 (NXB Giáo dục Việt Nam)",
+    "sourceFile": "content/raw-sgk/ls9/bai-20-trat-tu-the-gioi-moi-1991-nay.md",
+    "pages": "trang 110–112",
+    "reviewFlags": [
+      "Giữ nguyên cách phiên âm SGK: Man-ta, M. Goóc-ba-chốp, G. H. U. Bu-sơ, I-an-ta, B. En-xin, START-II, An Kê-đa, Áp-ga-ni-xtan, I-rắc, G. U. Bu-sơ, Niu Oóc, Giơ-ne-vơ, Thuỵ Sỹ.",
+      "Nhân vật POV Lê Minh Khôi là nhân chứng kể chuyện sư phạm nhằm tăng tính tương tác; toàn bộ mốc năm, tư liệu và số liệu đối chiếu chặt chẽ với SGK trang 110–112.",
+      "Phương án mô phỏng đối chiếu đa cực/đơn cực mang tính minh hoạ tư duy phản biện, không thay thế sự kiện lịch sử."
+    ]
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 1,
+    "id": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+    "era": "1991–nay",
+    "title": "Bài 20. Trật tự thế giới mới từ năm 1991 đến nay",
+    "subtitle": "Từ sự sụp đổ của Trật tự hai cực I-an-ta đến xu hướng hình thành trật tự thế giới đa cực",
+    "year": "1991–nay",
+    "teacher": "Thầy Nguyễn Văn Hưng",
+    "class": "Lớp 9A1",
+    "date": "2026-10-25",
+    "subject": "Lịch sử",
+    "grade": "Khối 9",
+    "period": "Tiết 20 · 45 phút",
+    "objectives": "Nhận biết được xu hướng và sự hình thành trật tự thế giới mới sau Chiến tranh lạnh (từ năm 1991 đến nay).",
+    "focusQuestion": "Sau Chiến tranh lạnh (1991), trật tự thế giới mới đã chuyển dịch từ xu hướng đơn cực sang đa cực như thế nào và xu hướng chủ đạo hiện nay là gì?",
+    "status": "Nháp",
+    "isPilot": false,
+    "disclaimer": "Nội dung minh hoạ, chưa được chuyên gia duyệt",
+    "simulationDisclaimer": "ĐÂY LÀ MÔ PHỎNG DỰA TRÊN GIẢ ĐỊNH TOÁN HỌC MINH HOẠ, KHÔNG PHẢI SỰ THẬT LỊCH SỬ. Các chỉ số thang /100 giúp học sinh phân tích tác động của lựa chọn chiến lược đối ngoại trong thế giới sau Chiến tranh lạnh.",
+    "introSummary": "Từ cuộc gặp đảo Man-ta (3–12–1989) và sự tan rã của Liên Xô (1991), Trật tự hai cực I-an-ta sụp đổ. Cuối thế kỉ XX, thế giới định hình theo xu hướng đơn cực với Mỹ là siêu cường duy nhất; bước sang đầu thế kỉ XXI, chiến tranh can thiệp và khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh Mỹ, mở đường cho xu hướng hình thành trật tự thế giới đa cực lấy đối thoại, hợp tác và phát triển kinh tế làm chủ đạo.",
+    "explorationMode": "storytime_pov",
+    "sourceCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 20, trang 110–112 (NXB Giáo dục Việt Nam)",
+    "timeline": [
+      {
+        "year": "3–12–1989",
+        "event": "M. Goóc-ba-chốp và G. H. U. Bu-sơ gặp gỡ tại đảo Man-ta, tuyên bố hồi kết của sự hận thù Chiến tranh lạnh"
+      },
+      {
+        "year": "1991",
+        "event": "Liên Xô tan rã, Trật tự hai cực I-an-ta sụp đổ; xuất hiện xu hướng đơn cực cuối thế kỉ XX"
+      },
+      {
+        "year": "3–1–1993",
+        "event": "Mỹ và Nga kí Hiệp ước START-II cắt giảm hai phần ba kho vũ khí hạt nhân"
+      },
+      {
+        "year": "11–9–2001",
+        "event": "Khủng bố An Kê-đa tấn công Mỹ làm khoảng 3 000 người chết; từ 2001 Mỹ can thiệp quân sự vào Áp-ga-ni-xtan và I-rắc"
+      },
+      {
+        "year": "2008–2009",
+        "event": "Khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự của Mỹ"
+      },
+      {
+        "year": "Thập niên thứ hai thế kỉ XXI – nay",
+        "event": "Xu hướng hình thành trật tự thế giới đa cực với đối thoại và hợp tác là xu hướng chủ đạo"
+      }
+    ],
+    "reviewFlags": [
+      "Giữ nguyên phiên âm SGK: Man-ta, Goóc-ba-chốp, G. H. U. Bu-sơ, I-an-ta, B. En-xin, START-II, An Kê-đa, Áp-ga-ni-xtan, I-rắc, G. U. Bu-sơ, Niu Oóc, Giơ-ne-vơ, Thuỵ Sỹ.",
+      "Tất cả mốc năm 4 chữ số trong timeline đối chiếu nguyên văn từ raw-sgk Bài 20."
+    ],
+    "sections": [
+      {
+        "id": "sec-1",
+        "title": "Giai đoạn 1. Cuộc gặp Man-ta (1989) và sự sụp đổ của Trật tự hai cực I-an-ta (1991)",
+        "narration": "Ngày 3–12–1989, trong cuộc gặp gỡ không chính thức tại đảo Man-ta, Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. H. U. Bu-sơ (George H. W. Bush) tuyên bố sự hận thù lâu dài là nguyên nhân cốt lõi của Chiến tranh lạnh đã đi đến hồi kết. Trang bìa Tạp chí Time số tháng 12–1989 đăng hình ảnh hai lãnh đạo Xô – Mỹ cùng dòng chữ “Xây dựng thế giới mới”. Đến năm 1991, cùng với sự tan rã của Liên bang Xô viết, Trật tự hai cực I-an-ta chịu sự chi phối của hai siêu cường Liên Xô và Mỹ chính thức sụp đổ.",
+        "caption": "Hội nghị không chính thức tại đảo Man-ta (3–12–1989) và sự tan rã của Liên Xô (1991) khép lại Trật tự hai cực I-an-ta.",
+        "timelineRange": 0.15,
+        "timeLabel": "1989–1991",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 20, trang 110 (NXB Giáo dục Việt Nam)",
+          "chapter": "Mở đầu & Mục 1",
+          "quote": "Trật tự hai cực I-an-ta chịu sự chi phối của hai siêu cường Liên Xô và Mỹ sụp đổ cùng với sự tan rã của Liên bang Xô viết.",
+          "note": "Đối chiếu sự kiện đảo Man-ta (3–12–1989) và bìa Tạp chí Time tháng 12–1989."
+        }
+      },
+      {
+        "id": "sec-2",
+        "title": "Giai đoạn 2. Xu hướng đơn cực trong những năm cuối thế kỉ XX",
+        "narration": "Trong khoảng 10 năm cuối của thế kỉ XX, trật tự thế giới dần được định hình theo xu hướng đơn cực, trong đó Mỹ là siêu cường duy nhất, còn Liên minh châu Âu, Trung Quốc, Nhật Bản và Nga có vai trò, ảnh hưởng nhất định trong phạm vi khu vực. Quan hệ giữa các cường quốc giai đoạn này không xuất hiện những bất đồng gay gắt đến mức gây tổn hại cho thế giới và trật tự đơn cực; tiêu biểu là việc Tổng thống G. H. Bu-sơ và Tổng thống B. En-xin kí Hiệp ước START-II ngày 3–1–1993 cắt giảm hai phần ba kho vũ khí hạt nhân của hai nước. Tuy nhiên, xu hướng đơn cực chỉ tồn tại trong thời gian ngắn.",
+        "caption": "Thập niên cuối thế kỉ XX chứng kiến xu hướng đơn cực ngắn ngủi với Mỹ là siêu cường duy nhất và Hiệp ước START-II (1993).",
+        "timelineRange": 0.4,
+        "timeLabel": "1991–cuối thế kỉ XX",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 20, trang 110 (NXB Giáo dục Việt Nam)",
+          "chapter": "Mục 1 & Tư liệu 20.1",
+          "quote": "Những năm cuối thế kỉ XX, trật tự thế giới dần được định hình theo xu hướng đơn cực, trong đó, Mỹ là siêu cường duy nhất... Tuy nhiên, xu hướng hình thành trật tự đơn cực chỉ tồn tại trong thời gian ngắn.",
+          "note": "Tư liệu 20.1 ghi nhận lễ kí Hiệp ước START-II ngày 3–1–1993 cắt giảm hai phần ba kho vũ khí hạt nhân Mỹ – Nga."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "Giai đoạn 3. Biến cố 11–9–2001, chiến tranh can thiệp và sự suy giảm sức mạnh Mỹ",
+        "narration": "Sáng ngày 11–9–2001, tổ chức khủng bố An Kê-đa (Al Qaeda) tấn công toà tháp đôi Trung tâm Thương mại thế giới ở Niu Oóc và trụ sở Bộ Quốc phòng Mỹ làm khoảng 3 000 người thiệt mạng. Sau phát biểu ngày 20–9–2001 của Tổng thống G. U. Bu-sơ trước Quốc hội Mỹ, từ năm 2001 Mỹ trực tiếp tiến hành chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc, phản ánh tham vọng thiết lập trật tự thế giới đơn cực. Song chiến tranh và khủng hoảng tài chính 2008–2009 đã làm suy giảm sức mạnh kinh tế – quân sự của Mỹ, khiến Mỹ không thể tiếp tục duy trì trật tự đơn cực.",
+        "caption": "Khủng bố 11–9–2001, chiến tranh can thiệp vào Áp-ga-ni-xtan, I-rắc và khủng hoảng tài chính 2008–2009 làm suy yếu vị thế đơn cực của Mỹ.",
+        "timelineRange": 0.68,
+        "timeLabel": "2001–2009",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 20, trang 111 (NXB Giáo dục Việt Nam)",
+          "chapter": "Mục 2 & Tư liệu 20.2, 20.3",
+          "quote": "Chiến tranh và khủng hoảng tài chính 2008 – 2009 làm suy giảm sức mạnh kinh tế – quân sự của Mỹ.",
+          "note": "Tư liệu 20.3 ghi nhận khoảng 3 000 người chết trong vụ khủng bố lúc 9 giờ sáng ngày 11–9–2001."
+        }
+      },
+      {
+        "id": "sec-4",
+        "title": "Giai đoạn 4. Trật tự thế giới đa cực và xu hướng chủ đạo đối thoại – hợp tác",
+        "narration": "Từ thập niên thứ hai của thế kỉ XXI đến nay, xu hướng hình thành trật tự thế giới đa cực thể hiện rõ với nhiều trung tâm cạnh tranh: Trung Quốc trỗi dậy mạnh mẽ với chiến lược “Vành đai, con đường”; Nga cố gắng khôi phục vị thế cường quốc và chống lại sự mở rộng về phía đông của NATO; Liên minh châu Âu trở thành lực lượng đủ sức cạnh tranh; Ấn Độ và Nhật Bản cũng tham gia cạnh tranh quyền lực. Dù xung đột vẫn là mối đe doạ thường trực, xu hướng chủ đạo vẫn là đối thoại và hợp tác, lấy phát triển kinh tế làm trung tâm, tôn trọng luật pháp quốc tế, chủ quyền và toàn vẹn lãnh thổ — như thông điệp của tượng đài Ghế gãy tại Giơ-ne-vơ, Thuỵ Sỹ.",
+        "caption": "Trật tự đa cực hình thành với nhiều trung tâm quyền lực, nhưng đối thoại, hợp tác và hoà bình vẫn là xu hướng chính.",
+        "timelineRange": 0.95,
+        "timeLabel": "Thập niên thứ hai thế kỉ XXI – nay",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 20, trang 111–112 (NXB Giáo dục Việt Nam)",
+          "chapter": "Mục 2 & Tư liệu 20.4",
+          "quote": "Mặc dù xung đột vẫn là mối đe doạ thường trực nhưng xu hướng chủ đạo của trật tự thế giới đa cực vẫn là đối thoại và hợp tác.",
+          "note": "Tư liệu 20.4: Tác phẩm điêu khắc Ghế gãy cao 12 m, làm từ 5,5 tấn gỗ trước toà nhà Liên hợp quốc tại Giơ-ne-vơ, Thuỵ Sỹ."
+        }
+      }
+    ],
+    "keyNotes": [
+      "Ngày 3–12–1989 tại đảo Man-ta, M. Goóc-ba-chốp và G. H. U. Bu-sơ tuyên bố sự hận thù cốt lõi của Chiến tranh lạnh đi đến hồi kết.",
+      "Năm 1991, Liên Xô tan rã làm sụp đổ Trật tự hai cực I-an-ta; cuối thế kỉ XX thế giới dần định hình theo xu hướng đơn cực với Mỹ là siêu cường duy nhất.",
+      "Ngày 3–1–1993, Mỹ và Nga kí Hiệp ước START-II cắt giảm hai phần ba kho vũ khí hạt nhân của hai nước.",
+      "Sáng 11–9–2001, tổ chức khủng bố An Kê-đa tấn công Mỹ làm khoảng 3 000 người chết; từ năm 2001 Mỹ tiến hành chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc.",
+      "Chiến tranh kéo dài cùng khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự khiến Mỹ không thể duy trì trật tự đơn cực.",
+      "Từ thập niên thứ hai thế kỉ XXI, xu hướng trật tự thế giới đa cực rõ nét với các trung tâm Mỹ, Trung Quốc (“Vành đai, con đường”), Nga, Liên minh châu Âu, Ấn Độ, Nhật Bản.",
+      "Xu hướng chủ đạo của trật tự đa cực là đối thoại, hợp tác, lấy phát triển kinh tế làm trung tâm và tôn trọng luật pháp quốc tế, chủ quyền, toàn vẹn lãnh thổ."
+    ],
+    "privateNotes": "Sổ tay Sư phạm Nội bộ (Giáo viên):\n- Luyện tập: Cho học sinh hoàn thành bảng đối chiếu hai cột Cuối thế kỉ XX (xu hướng đơn cực, Mỹ là siêu cường duy nhất) và Đầu thế kỉ XXI (chuyển sang xu hướng đa cực với nhiều trung tâm cạnh tranh, chủ đạo là đối thoại – hợp tác).\n- Vận dụng: Liên hệ đường lối đối ngoại của Việt Nam (“là bạn, là đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế”) với xu hướng đối thoại, hợp tác và tôn trọng luật pháp quốc tế.\n- Lưu ý sư phạm: Phân biệt rõ hai đời Tổng thống Mỹ G. H. U. Bu-sơ (1989, 1993) và G. U. Bu-sơ (2001) đúng phiên âm SGK.",
+    "questions": [
+      {
+        "id": "b20-q1",
+        "text": "Trong cuộc gặp gỡ không chính thức tại đảo Man-ta (3–12–1989), hai nhà lãnh đạo nào đã tuyên bố sự hận thù lâu dài là nguyên nhân cốt lõi của Chiến tranh lạnh đã đi đến hồi kết?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b20-q1-a",
+            "text": "Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. H. U. Bu-sơ",
+            "isCorrect": true,
+            "explanation": "Chính xác! Ngày 3–12–1989 tại đảo Man-ta, Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. H. U. Bu-sơ (George H. W. Bush) đã tuyên bố sự hận thù lâu dài của Chiến tranh lạnh đi đến hồi kết."
+          },
+          {
+            "id": "b20-q1-b",
+            "text": "Tổng thống Nga B. En-xin và Tổng thống Mỹ G. U. Bu-sơ",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Tổng thống B. En-xin kí Hiệp ước START-II với G. H. Bu-sơ năm 1993, còn Tổng thống G. U. Bu-sơ cầm quyền vào đầu thế kỉ XXI (sự kiện 11–9–2001)."
+          },
+          {
+            "id": "b20-q1-c",
+            "text": "Tổng thống Nga B. En-xin và Tổng thống Mỹ G. H. Bu-sơ",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Đây là hai nhà lãnh đạo bắt tay sau khi kí Hiệp ước START-II ngày 3–1–1993, không phải cuộc gặp tại đảo Man-ta năm 1989."
+          },
+          {
+            "id": "b20-q1-d",
+            "text": "Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. U. Bu-sơ",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Tổng thống Mỹ gặp M. Goóc-ba-chốp năm 1989 là G. H. U. Bu-sơ (George H. W. Bush), không phải G. U. Bu-sơ (George W. Bush)."
+          }
+        ]
+      },
+      {
+        "id": "b20-q2",
+        "text": "Sau khi Liên Xô tan rã (1991), trong những năm cuối thế kỉ XX, trật tự thế giới được định hình theo xu hướng nào?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b20-q2-a",
+            "text": "Trật tự hai cực do Mỹ và Liên minh châu Âu chi phối",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Sau 1991, Trật tự hai cực I-an-ta đã sụp đổ; Liên minh châu Âu cuối thế kỉ XX mới chỉ có vai trò, ảnh hưởng nhất định trong phạm vi khu vực."
+          },
+          {
+            "id": "b20-q2-b",
+            "text": "Xu hướng đơn cực, trong đó Mỹ là siêu cường duy nhất",
+            "isCorrect": true,
+            "explanation": "Chính xác! Cuối thế kỉ XX, trật tự thế giới dần được định hình theo xu hướng đơn cực với Mỹ là siêu cường duy nhất, còn Liên minh châu Âu, Trung Quốc, Nhật Bản, Nga có vai trò nhất định trong khu vực."
+          },
+          {
+            "id": "b20-q2-c",
+            "text": "Trật tự đa cực hoàn chỉnh lấy Trung Quốc làm trung tâm",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Xu hướng hình thành trật tự đa cực chỉ thể hiện rõ từ thập niên thứ hai của thế kỉ XXI."
+          },
+          {
+            "id": "b20-q2-d",
+            "text": "Không có cường quốc nào giữ vai trò nổi trội trên thế giới",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Trong khoảng 10 năm cuối thế kỉ XX, Mỹ giữ vị thế siêu cường duy nhất."
+          }
+        ]
+      },
+      {
+        "id": "b20-q3",
+        "text": "Hiệp ước START-II được Tổng thống G. H. Bu-sơ và Tổng thống B. En-xin kí kết ngày 3–1–1993 có nội dung chính là gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b20-q3-a",
+            "text": "Cắt giảm hai phần ba kho vũ khí hạt nhân của hai nước",
+            "isCorrect": true,
+            "explanation": "Chính xác! Theo Tư liệu 20.1, ngày 3–1–1993, Tổng thống G. H. Bu-sơ và Tổng thống B. En-xin bắt tay sau khi kí Hiệp ước START-II cắt giảm hai phần ba kho vũ khí hạt nhân của hai nước."
+          },
+          {
+            "id": "b20-q3-b",
+            "text": "Chấm dứt hoàn toàn sự tồn tại của khối quân sự NATO",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. NATO vẫn tồn tại và mở rộng về phía đông trong thế kỉ XXI."
+          },
+          {
+            "id": "b20-q3-c",
+            "text": "Thành lập liên minh kinh tế giữa Nga, Mỹ và Liên minh châu Âu",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Hiệp ước START-II là hiệp ước về cắt giảm vũ khí hạt nhân giữa Mỹ và Nga, không phải liên minh kinh tế."
+          },
+          {
+            "id": "b20-q3-d",
+            "text": "Thiết lập chiến lược “Vành đai, con đường” trên phạm vi toàn cầu",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Chiến lược “Vành đai, con đường” do Trung Quốc thực hiện từ thập niên thứ hai của thế kỉ XXI."
+          }
+        ]
+      },
+      {
+        "id": "b20-q4",
+        "text": "Vì sao Mỹ không thể tiếp tục duy trì trật tự thế giới đơn cực vào đầu thế kỉ XXI?",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b20-q4-a",
+            "text": "Mỹ chủ động giải thể toàn bộ quân đội sau Hiệp ước START-II",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Mỹ không giải thể quân đội mà thậm chí còn tiến hành chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc từ năm 2001."
+          },
+          {
+            "id": "b20-q4-b",
+            "text": "Chiến tranh can thiệp (Áp-ga-ni-xtan, I-rắc) và khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự của Mỹ, đồng thời nhiều trung tâm quyền lực khác vươn lên",
+            "isCorrect": true,
+            "explanation": "Chính xác! Chiến tranh kéo dài và khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự của Mỹ, cùng lúc Trung Quốc, Nga, EU, Ấn Độ, Nhật Bản tham gia cạnh tranh quyền lực."
+          },
+          {
+            "id": "b20-q4-c",
+            "text": "Liên Xô tái lập vào đầu thế kỉ XXI và khôi phục Trật tự hai cực I-an-ta",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Liên Xô đã tan rã năm 1991 và không tái lập; thế giới chuyển sang xu hướng đa cực."
+          },
+          {
+            "id": "b20-q4-d",
+            "text": "Tổ chức Liên hợp quốc ra nghị quyết cấm mọi hoạt động kinh tế của Mỹ",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Không có nghị quyết nào như vậy; nguyên nhân xuất phát từ chiến tranh, khủng hoảng tài chính 2008–2009 và sự trỗi dậy của nhiều trung tâm khác."
+          }
+        ]
+      },
+      {
+        "id": "b20-q5",
+        "text": "Xu hướng chủ đạo trong quan hệ quốc tế của trật tự thế giới đa cực từ thập niên thứ hai của thế kỉ XXI đến nay là gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b20-q5-a",
+            "text": "Đối đầu quân sự toàn diện để phân chia lại phạm vi ảnh hưởng như thời Chiến tranh lạnh",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Dù xung đột vẫn là mối đe doạ thường trực, đối đầu quân sự không phải là xu hướng chủ đạo."
+          },
+          {
+            "id": "b20-q5-b",
+            "text": "Đóng cửa kinh tế quốc gia, hạn chế tham gia các tổ chức khu vực và quốc tế",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Các nước tăng cường hợp tác trong các tổ chức khu vực và quốc tế để cùng phát triển."
+          },
+          {
+            "id": "b20-q5-c",
+            "text": "Đối thoại và hợp tác, lấy phát triển kinh tế làm trung tâm, giải quyết bất đồng hoà bình và tôn trọng luật pháp quốc tế",
+            "isCorrect": true,
+            "explanation": "Chính xác! Xu hướng chủ đạo của trật tự đa cực là đối thoại và hợp tác, tập trung phát triển kinh tế, tôn trọng luật pháp quốc tế, chủ quyền và toàn vẹn lãnh thổ của các nước thành viên Liên hợp quốc."
+          },
+          {
+            "id": "b20-q5-d",
+            "text": "Chạy đua mở rộng kho vũ khí hạt nhân để khẳng định vai trò siêu cường đơn cực",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Trật tự đa cực không dựa trên siêu cường đơn cực mà nhấn mạnh hợp tác kinh tế và duy trì hoà bình."
+          }
+        ]
+      },
+      {
+        "id": "b20-q6",
+        "text": "Hãy sắp xếp các sự kiện lịch sử sau theo đúng trình tự thời gian từ năm 1989 đến nay:",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b20-q6-a",
+            "text": "Cuộc gặp tại đảo Man-ta (1989) → Liên Xô tan rã (1991) → Kí Hiệp ước START-II (1993) → Vụ khủng bố 11–9 tại Mỹ (2001) → Khủng hoảng tài chính (2008–2009)",
+            "isCorrect": true,
+            "explanation": "Chính xác! Trình tự đúng theo SGK Bài 20: Man-ta (3–12–1989) → Liên Xô tan rã (1991) → START-II (3–1–1993) → Khủng bố 11–9–2001 → Khủng hoảng tài chính 2008–2009."
+          },
+          {
+            "id": "b20-q6-b",
+            "text": "Liên Xô tan rã (1991) → Cuộc gặp tại đảo Man-ta (1989) → Kí Hiệp ước START-II (1993) → Vụ khủng bố 11–9 tại Mỹ (2001) → Khủng hoảng tài chính (2008–2009)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Cuộc gặp tại đảo Man-ta diễn ra ngày 3–12–1989, trước khi Liên Xô tan rã năm 1991."
+          },
+          {
+            "id": "b20-q6-c",
+            "text": "Cuộc gặp tại đảo Man-ta (1989) → Kí Hiệp ước START-II (1993) → Liên Xô tan rã (1991) → Khủng hoảng tài chính (2008–2009) → Vụ khủng bố 11–9 tại Mỹ (2001)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Liên Xô tan rã năm 1991 trước khi kí START-II năm 1993, và vụ khủng bố 11–9–2001 xảy ra trước khủng hoảng tài chính 2008–2009."
+          },
+          {
+            "id": "b20-q6-d",
+            "text": "Cuộc gặp tại đảo Man-ta (1989) → Liên Xô tan rã (1991) → Vụ khủng bố 11–9 tại Mỹ (2001) → Kí Hiệp ước START-II (1993) → Khủng hoảng tài chính (2008–2009)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Hiệp ước START-II được kí ngày 3–1–1993, trước vụ khủng bố 11–9–2001."
+          }
+        ]
+      },
+      {
+        "id": "b20-q7",
+        "text": "Hãy so sánh xu hướng hình thành trật tự thế giới cuối thế kỉ XX với đầu thế kỉ XXI và giải thích vì sao Mỹ không thể tiếp tục duy trì trật tự thế giới đơn cực.",
+        "type": "open_discussion",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở thảo luận: Cuối thế kỉ XX, sau khi Liên Xô tan rã (1991), trật tự thế giới định hình theo xu hướng đơn cực với Mỹ là siêu cường duy nhất. Sang đầu thế kỉ XXI (từ thập niên thứ hai), thế giới chuyển sang xu hướng đa cực với sự cạnh tranh của nhiều trung tâm (Trung Quốc, Nga, EU, Ấn Độ, Nhật Bản, Mỹ). Mỹ không thể duy trì đơn cực vì các cuộc chiến tranh can thiệp vào Áp-ga-ni-xtan, I-rắc (từ 2001) và khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự, đồng thời các cường quốc khác vươn lên mạnh mẽ."
+      },
+      {
+        "id": "b20-q8",
+        "text": "Theo em, tuyên bố “Việt Nam là bạn, là đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế” phản ánh Việt Nam hướng đến xu hướng nào của trật tự thế giới sau Chiến tranh lạnh (1991)?",
+        "type": "open_discussion",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở thảo luận: Tuyên bố này phản ánh Việt Nam chủ động hội nhập và hướng đến xu hướng chủ đạo của trật tự thế giới đa cực sau năm 1991: đối thoại, hợp tác, lấy phát triển kinh tế làm trung tâm, tăng cường hợp tác trong các tổ chức khu vực và quốc tế, giải quyết bất đồng bằng biện pháp hoà bình trên cơ sở tôn trọng luật pháp quốc tế, chủ quyền và toàn vẹn lãnh thổ của tất cả các quốc gia thành viên Liên hợp quốc."
+      }
+    ],
+    "comparisonMetrics": [
+      {
+        "id": "diplomatic_stability",
+        "label": "Ổn định và hoà bình quốc tế",
+        "origFormatted": "62 / 100",
+        "unit": " / 100"
+      },
+      {
+        "id": "economic_resources",
+        "label": "Nguồn lực tập trung phát triển kinh tế",
+        "origFormatted": "60 / 100",
+        "unit": " / 100"
+      },
+      {
+        "id": "multilateral_trust",
+        "label": "Đồng thuận đa phương và luật pháp quốc tế",
+        "origFormatted": "58 / 100",
+        "unit": " / 100"
+      }
+    ],
+    "baseline": {
+      "durationHours": 62,
+      "casualties": 60,
+      "positionScore": 58,
+      "ratingText": "Kịch bản lịch sử sau 2001: can thiệp quân sự đơn phương làm hao hụt sức mạnh",
+      "minDurationHours": 0,
+      "minCasualties": 0
+    },
+    "question": {
+      "character": {
+        "name": "Lê Minh Khôi — Phóng viên quốc tế tại Giơ-ne-vơ",
+        "greeting": "Tôi vừa trở về từ phòng họp báo trước tượng đài Ghế gãy tại Liên hợp quốc.",
+        "speech": "Sau biến cố 11–9–2001, nước Mỹ đã chọn con đường can thiệp quân sự trực tiếp nhằm duy trì vị thế đơn cực, nhưng cuối cùng lại suy yếu bởi chiến tranh và khủng hoảng tài chính. Nếu nhìn lại bước ngoặt đầu thế kỉ XXI, việc ưu tiên hợp tác đa phương có tạo ra cục diện khác hay không?"
+      },
+      "variables": [
+        {
+          "id": "var-post-2001-strategy",
+          "title": "Định hướng ứng xử quốc tế đầu thế kỉ XXI sau sự kiện 11–9–2001",
+          "description": "So sánh giữa đường lối can thiệp quân sự đơn phương theo tham vọng đơn cực và cơ chế hợp tác đa phương dựa trên luật pháp quốc tế:",
+          "options": [
+            {
+              "id": "opt-unilateral-intervention",
+              "name": "Can thiệp quân sự trực tiếp nhằm duy trì trật tự đơn cực (diễn biến lịch sử từ năm 2001)",
+              "isOriginal": true,
+              "desc": "Mỹ trực tiếp tiến hành chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc từ năm 2001, buộc các quốc gia lựa chọn đứng về phía Mỹ hoặc khủng bố.",
+              "assumptions": "Bám sát SGK Bài 20: chiến tranh can thiệp kéo dài cùng khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự của Mỹ và thúc đẩy quá trình chuyển sang trật tự đa cực.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0
+            },
+            {
+              "id": "opt-multilateral-cooperation",
+              "name": "Ưu tiên đối thoại, hợp tác đa phương qua Liên hợp quốc và tôn trọng luật pháp quốc tế",
+              "isOriginal": false,
+              "desc": "Tập trung phối hợp quốc tế chống khủng bố trên cơ sở hiến chương Liên hợp quốc, hạn chế chiến tranh can thiệp kéo dài và ưu tiên nguồn lực cho phát triển kinh tế.",
+              "assumptions": "Giả định mô phỏng minh hoạ: giảm tổn thất chiến tranh và tăng đồng thuận đa phương, dù cạnh tranh chiến lược giữa các trung tâm quyền lực mới vẫn diễn ra.",
+              "timeDelta": 12,
+              "casualtyDelta": 15,
+              "positionScoreDelta": 18
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Qua bảng so sánh giả định này, chúng tôi thấy rõ chi phí kinh tế – quân sự rất lớn của tham vọng đơn cực trong một thế giới ngày càng nhiều trung tâm quyền lực.",
+      "variableFeedbacks": {
+        "var-post-2001-strategy": {
+          "opt-unilateral-intervention": "Con đường can thiệp quân sự từ năm 2001 cùng khủng hoảng tài chính 2008–2009 đã bào mòn sức mạnh kinh tế – quân sự của Mỹ, chứng minh trật tự đơn cực không thể tồn tại lâu dài.",
+          "opt-multilateral-cooperation": "Ưu tiên cơ chế đa phương, tôn trọng chủ quyền và luật pháp quốc tế giúp tiết kiệm nguồn lực phát triển kinh tế và củng cố môi trường hoà bình, đúng với xu hướng chủ đạo của thế kỉ XXI."
+        }
+      },
+      "encouragingConclusion": "Nhìn từ biểu tượng Ghế gãy tại Giơ-ne-vơ, bài học lớn nhất sau năm 1991 là không một siêu cường nào có thể một mình áp đặt trật tự toàn cầu; đối thoại, hợp tác và tôn trọng luật pháp quốc tế mới là nền tảng bền vững cho hoà bình."
+    },
+    "povPersona": {
+      "id": "persona-bai-20-le-minh-khoi",
+      "name": "Lê Minh Khôi",
+      "role": "Phóng viên quốc tế theo dõi các hội nghị thượng đỉnh và Liên hợp quốc tại Giơ-ne-vơ",
+      "era": "1989–nay",
+      "voiceTone": "Trầm tĩnh, sắc sảo, giàu quan sát hiện trường như bản tin tài liệu báo chí",
+      "bio": "Tác nghiệp từ thời điểm cuộc gặp Man-ta tháng 12–1989, theo dõi lễ kí START-II năm 1993, sự kiện 11–9–2001 tại Niu Oóc và các phiên họp đa phương tại Giơ-ne-vơ.",
+      "openingLine": "Tôi giữ cuốn sổ phóng sự từ đảo Man-ta năm 1989 đến tận hôm nay, để kể lại cách thế giới chuyển mình từ hai cực, qua đơn cực ngắn ngủi, tới cục diện đa cực."
+    },
+    "povChapters": [
+      {
+        "id": "ch-1",
+        "order": 0,
+        "title": "Từ đảo Man-ta đến sự sụp đổ của Trật tự hai cực I-an-ta",
+        "timeLabel": "1989–1991",
+        "sectionId": "sec-1",
+        "mood": "nghiêm túc",
+        "infographicHint": "Biểu đồ chuyển trạng thái từ 2 cực (Liên Xô – Mỹ) sang khoảng trống quyền lực năm 1991",
+        "sgkSummary": "Ngày 3–12–1989, M. Goóc-ba-chốp và G. H. U. Bu-sơ gặp tại Man-ta tuyên bố hồi kết hận thù Chiến tranh lạnh. Năm 1991, Liên Xô tan rã kéo theo sự sụp đổ của Trật tự hai cực I-an-ta.",
+        "beats": [
+          {
+            "id": "ch1-b1",
+            "beatType": "Nguyên nhân",
+            "sceneId": "pov-ch1-b1",
+            "title": "Ngọn gió từ đảo Man-ta và hồi kết của hận thù",
+            "narration": "Tôi vẫn nhớ rõ ngày 3–12–1989, khi tác nghiệp theo dõi cuộc gặp không chính thức tại đảo Man-ta: Tổng Bí thư Liên Xô M. Goóc-ba-chốp và Tổng thống Mỹ G. H. U. Bu-sơ tuyên bố sự hận thù lâu dài là nguyên nhân cốt lõi của Chiến tranh lạnh đã đi đến hồi kết.",
+            "emotion": "hy vọng",
+            "visualCue": "lessons/default-heritage.webp"
+          },
+          {
+            "id": "ch1-b2",
+            "beatType": "Diễn biến",
+            "sceneId": "pov-ch1-b2",
+            "title": "Bìa tạp chí Time và sự tan rã của Liên bang Xô viết",
+            "narration": "Cầm trên tay tờ Tạp chí Time số tháng 12–1989 với ảnh hai nhà lãnh đạo Xô – Mỹ và dòng chữ “Xây dựng thế giới mới”, chúng tôi vừa phấn khích vừa hồi hộp. Thế nhưng chỉ hai năm sau, năm 1991, Liên bang Xô viết tan rã, làm đảo lộn hoàn toàn cục diện toàn cầu.",
+            "emotion": "nghiêm túc",
+            "visualCue": "lessons/default-heritage.webp"
+          },
+          {
+            "id": "ch1-b3",
+            "beatType": "Hậu quả",
+            "sceneId": "pov-ch1-b3",
+            "title": "Trật tự hai cực I-an-ta chính thức khép lại",
+            "narration": "Cùng với sự tan rã của Liên Xô năm 1991, Trật tự hai cực I-an-ta do hai siêu cường Liên Xô và Mỹ chi phối chính thức sụp đổ. Thế giới buộc phải bước vào hành trình định hình một trật tự quốc tế hoàn toàn mới.",
+            "emotion": "nghiêm túc",
+            "visualCue": "lessons/default-heritage.webp"
+          }
+        ]
+      },
+      {
+        "id": "ch-2",
+        "order": 1,
+        "title": "Xu hướng đơn cực và Hiệp ước START-II cuối thế kỉ XX",
+        "timeLabel": "1991–cuối thế kỉ XX",
+        "sectionId": "sec-2",
+        "mood": "nghiêm túc",
+        "infographicHint": "Sơ đồ 1 siêu cường duy nhất (Mỹ) và 4 trung tâm khu vực (EU, Trung Quốc, Nhật Bản, Nga) kèm mốc cắt giảm 2/3 vũ khí hạt nhân START-II",
+        "sgkSummary": "Cuối thế kỉ XX, thế giới định hình theo xu hướng đơn cực với Mỹ là siêu cường duy nhất; ngày 3–1–1993 Mỹ và Nga kí Hiệp ước START-II cắt giảm hai phần ba kho vũ khí hạt nhân.",
+        "beats": [
+          {
+            "id": "ch2-b1",
+            "beatType": "Nguyên nhân",
+            "sceneId": "pov-ch2-b1",
+            "title": "Khi bàn cân thế giới chỉ còn lại một siêu cường",
+            "narration": "Khi một cực không còn nữa, tôi chứng kiến bàn cân quyền lực cuối thế kỉ XX nghiêng hẳn về một phía: trật tự thế giới dần được định hình theo xu hướng đơn cực, trong đó Mỹ trở thành siêu cường duy nhất.",
+            "emotion": "nghiêm túc",
+            "visualCue": "lessons/default-heritage.webp"
+          },
+          {
+            "id": "ch2-b2",
+            "beatType": "Diễn biến",
+            "sceneId": "pov-ch2-b2",
+            "title": "Cái bắt tay Hiệp ước START-II và thập niên không bất đồng gay gắt",
+            "narration": "Ngày 3–1–1993, ống kính phóng viên chúng tôi ghi lại cái bắt tay giữa Tổng thống G. H. Bu-sơ và Tổng thống B. En-xin sau khi kí Hiệp ước START-II cắt giảm hai phần ba kho vũ khí hạt nhân. Trong khoảng 10 năm cuối thế kỉ XX, Liên minh châu Âu, Trung Quốc, Nhật Bản và Nga chỉ có ảnh hưởng nhất định trong khu vực, chưa có bất đồng gay gắt làm tổn hại trật tự đơn cực.",
+            "emotion": "hy vọng",
+            "visualCue": "lessons/default-heritage.webp"
+          },
+          {
+            "id": "ch2-b3",
+            "beatType": "Hậu quả",
+            "sceneId": "pov-ch2-b3",
+            "title": "Giới hạn ngắn ngủi của xu hướng đơn cực",
+            "narration": "Nhưng từ thực tế theo dõi các diễn đàn quốc tế, tôi sớm nhận ra xu hướng đơn cực ấy chỉ tồn tại trong thời gian ngắn. Ngay khi bước sang đầu thế kỉ XXI, thế giới đã bắt đầu chuyển dịch sang một quỹ đạo khác.",
+            "emotion": "lo âu",
+            "visualCue": "lessons/default-heritage.webp"
+          }
+        ]
+      },
+      {
+        "id": "ch-3",
+        "order": 2,
+        "title": "Biến cố 11–9, chiến tranh can thiệp và khủng hoảng 2008–2009",
+        "timeLabel": "2001–2009",
+        "sectionId": "sec-3",
+        "mood": "lo âu",
+        "infographicHint": "Chuỗi biến cố 11–9–2001 (~3 000 người chết) → Chiến tranh Áp-ga-ni-xtan & I-rắc → Khủng hoảng tài chính 2008–2009 → Suy giảm sức mạnh Mỹ",
+        "sgkSummary": "Khủng bố 11–9–2001, các cuộc chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc cùng khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự của Mỹ.",
+        "beats": [
+          {
+            "id": "ch3-b1",
+            "beatType": "Nguyên nhân",
+            "sceneId": "pov-ch3-b1",
+            "title": "Buổi sáng chấn động trên bầu trời Niu Oóc",
+            "narration": "Lúc 9 giờ sáng ngày 11–9–2001, bầu trời Niu Oóc chìm trong khói lửa khi tổ chức khủng bố An Kê-đa tấn công toà tháp đôi Trung tâm Thương mại thế giới và trụ sở Bộ Quốc phòng Mỹ. Khoảng 3 000 người đã thiệt mạng trong thảm kịch rúng động toàn cầu ấy.",
+            "emotion": "lo âu",
+            "visualCue": "lessons/default-heritage.webp"
+          },
+          {
+            "id": "ch3-b2",
+            "beatType": "Diễn biến",
+            "sceneId": "pov-ch3-b2",
+            "title": "Tham vọng đơn cực qua chiến tranh can thiệp và cơn bão 2008–2009",
+            "narration": "Ngày 20–9–2001, tôi nghe Tổng thống G. U. Bu-sơ tuyên bố trước Quốc hội Mỹ buộc các quốc gia lựa chọn đứng về phía Mỹ hoặc khủng bố. Từ năm 2001, Mỹ tiến hành chiến tranh can thiệp vào Áp-ga-ni-xtan và I-rắc với tham vọng thiết lập trật tự đơn cực, rồi lại hứng chịu khủng hoảng tài chính 2008–2009.",
+            "emotion": "nghiêm túc",
+            "visualCue": "lessons/default-heritage.webp"
+          },
+          {
+            "id": "ch3-b3",
+            "beatType": "Hậu quả",
+            "sceneId": "pov-ch3-b3",
+            "title": "Sức mạnh Mỹ suy giảm, trật tự đơn cực không thể níu giữ",
+            "narration": "Chuỗi chiến tranh kéo dài và cơn bão tài chính 2008–2009 đã làm suy giảm rõ rệt sức mạnh kinh tế – quân sự của Mỹ. Đến lúc này, nước Mỹ không thể tiếp tục một mình duy trì trật tự thế giới đơn cực được nữa.",
+            "emotion": "nghiêm túc",
+            "visualCue": "lessons/default-heritage.webp"
+          }
+        ]
+      },
+      {
+        "id": "ch-4",
+        "order": 3,
+        "title": "Xu hướng đa cực và thông điệp hoà bình của thế kỉ XXI",
+        "timeLabel": "Thập niên thứ hai thế kỉ XXI – nay",
+        "sectionId": "sec-4",
+        "mood": "hy vọng",
+        "infographicHint": "Mạng lưới đa cực (Mỹ, Trung Quốc, Nga, EU, Ấn Độ, Nhật Bản) với trục chủ đạo: Đối thoại · Hợp tác · Phát triển kinh tế · Luật pháp quốc tế",
+        "sgkSummary": "Từ thập niên thứ hai thế kỉ XXI, xu hướng trật tự đa cực rõ nét với nhiều trung tâm cạnh tranh, song đối thoại, hợp tác, lấy phát triển kinh tế làm trung tâm và tôn trọng luật pháp quốc tế vẫn là xu hướng chủ đạo.",
+        "beats": [
+          {
+            "id": "ch4-b1",
+            "beatType": "Nguyên nhân",
+            "sceneId": "pov-ch4-b1",
+            "title": "Sự trỗi dậy của nhiều trung tâm quyền lực mới",
+            "narration": "Từ thập niên thứ hai của thế kỉ XXI, trên bản đồ tin tức của tôi xuất hiện ngày càng nhiều trung tâm quyền lực cạnh tranh: Trung Quốc trỗi dậy mạnh mẽ với chiến lược “Vành đai, con đường”; Nga tìm cách khôi phục vị thế cường quốc và phản đối NATO mở rộng sang phía đông; cùng với Liên minh châu Âu, Ấn Độ và Nhật Bản.",
+            "emotion": "nghiêm túc",
+            "visualCue": "lessons/default-heritage.webp"
+          },
+          {
+            "id": "ch4-b2",
+            "beatType": "Diễn biến",
+            "sceneId": "pov-ch4-b2",
+            "title": "Cạnh tranh đan xen với dòng chảy đối thoại và hợp tác",
+            "narration": "Trật tự thế giới đa cực dần hình thành rõ nét. Dù xung đột vẫn là mối đe doạ thường trực, chúng tôi nhận thấy xu hướng chủ đạo vẫn là đối thoại và hợp tác, lấy phát triển kinh tế làm trung tâm và tăng cường liên kết trong các tổ chức khu vực, quốc tế.",
+            "emotion": "hy vọng",
+            "visualCue": "lessons/default-heritage.webp"
+          },
+          {
+            "id": "ch4-b3",
+            "beatType": "Hậu quả",
+            "sceneId": "pov-ch4-b3",
+            "title": "Tượng đài Ghế gãy tại Giơ-ne-vơ và lời nhắc về hoà bình",
+            "narration": "Đứng trước tác phẩm điêu khắc Ghế gãy cao 12 m, nặng 5,5 tấn gỗ đặt trước toà nhà Liên hợp quốc tại Giơ-ne-vơ, Thuỵ Sỹ, tôi hiểu vì sao nhân loại vẫn kiên trì bảo vệ hoà bình, tôn trọng luật pháp quốc tế, chủ quyền và toàn vẹn lãnh thổ của mọi quốc gia.",
+            "emotion": "hy vọng",
+            "visualCue": "lessons/default-heritage.webp"
+          }
+        ]
+      }
+    ]
+  }
+}

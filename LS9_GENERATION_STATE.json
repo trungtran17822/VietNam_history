@@ -4,11 +4,11 @@
   "sourcePdf": "docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf",
   "totalSgkHistoryAndSeaLessons": 25,
   "existingPreservedCount": 4,
-  "pendingCount": 6,
-  "doneCount": 15,
+  "pendingCount": 3,
+  "doneCount": 18,
   "quarantinedCount": 0,
   "batchesTotal": 7,
-  "phase": "phase-2-batch-5-done",
+  "phase": "phase-2-batch-6-done",
   "lessons": [
     {
       "lessonNumber": 1,
@@ -308,7 +308,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-20-trat-tu-the-gioi-moi-1991-nay.md",
       "mode": "storytime_pov",
       "batch": 6,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 76.8,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 21,
@@ -320,7 +324,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-21-nga-my-1991-nay.md",
       "mode": "storytime_pov",
       "batch": 6,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 80.2,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 22,
@@ -332,7 +340,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-22-chau-a-1991-nay.md",
       "mode": "storytime_pov",
       "batch": 6,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 89.4,
+      "povScenes": 15,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 23,
