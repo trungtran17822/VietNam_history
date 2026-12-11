@@ -81,3 +81,17 @@
   - `chu-de-3-chu-quyen-bien-dong.json` (95.1 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `hoang-sa`, `truong-sa`, `cuu-dinh`, `ly-son`, `sa-huynh`)
 - `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 61 rubrics).
 - **Hoàn tất 100% Phase 2**: 21/21 bài mới `done`, 4/4 bài SGK cũ `existing_preserved`, 0 bài `quarantined`.
+
+### Phase 3 — Tái biên dịch chỉ mục, Checksum & Tổng nghiệm thu
+- Kiểm kê HITL (`node tools/content-compiler/hitl-review.mjs`): **61 Micro-Rubrics** và **31 bài học** trong hàng đợi duyệt HITL (100% bài/rubric mới gắn `verifiedByHitl: false`, `status: "draft_needs_hitl"`).
+- Cập nhật có kiểm soát 2 assertion danh sách bài trong `frontend/src/lib/domain.test.ts` (dòng 162 & 179) để đối chiếu động theo `getBundledLessonIds()` (31 bài biên dịch) thay vì hardcode 10 bài cũ, giữ nguyên toàn bộ logic kiểm tra xóa bài v1 và migrate idempotent.
+- Kiểm tra runtime `buildPlan()` cho cả 5 bài Sa bàn 3D mới (Bài 8, 15, 16, 17, 18): **5/5 PASS** (sinh đầy đủ `units`, `props <= 420`, `bridges`, đúng `kit` `indochina`/`vietnam`).
+- Kết quả nghiệm thu toàn diện:
+  - `npm run verify:all`: **PASS 100% (exit 0)** (`index.html = 121.3 KB gzip`, `classroom.html = 115.8 KB gzip`, `dist = 22.85 MB`, `knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, `verify:eval Top-3 = 100%`, `Sovereignty Refusal = 100%`).
+  - `npm run test:unit`: **PASS 100%** (Vitest `179/179` + Backend `21/21`).
+  - `npm run atlas:test`: **PASS 100%** (`30/30`).
+  - `npm run audit:grounding`: **PASS 100%** (`4/4`).
+
+### Phase 4 — Hoàn tất & Xuất Báo Cáo Bàn Giao Buổi Sáng
+- Đã xuất báo cáo tổng kết tại `MORNING_LS9_REPORT.md`.
+- **TỔNG KẾT CUỐI CA ĐÊM:** `2026-12-12T06:03:00+07:00` — **HOÀN TẤT 100% (25/25 bài SGK Lịch sử 9 + Chủ đề 3 Biển Đông, 0 bài cách ly, 100% xanh mọi bộ test, Local-Only Lock giữ vững).**
