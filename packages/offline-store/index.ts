@@ -1,11 +1,15 @@
 /**
  * Offline-First Store (IndexedDB with automatic localStorage fallback) & SHA-256 Pack Verifier.
  * - Persists lesson learning progress, FSRS spaced-repetition state, verified offline packs,
- *   and Zero-PII `deltaSyncQueue` validated strictly with `ClassAttemptTelemetrySchema`.
- * - Verifies downloaded lesson packs via `crypto.subtle.digest('SHA-256', ...)` against
- *   `manifest-checksums.json`; purges corrupted cache entries and returns `corrupted_retry_required`.
+ *   verified LAN Offline JSON assets (IndexedDB), and Zero-PII `deltaSyncQueue`.
+ * - Verifies downloaded lesson packs via `computeSha256Hex` (`crypto.subtle` with automatic
+ *   Pure-JS FIPS 180-4 fallback on HTTP LAN); purges corrupted cache entries and returns
+ *   `corrupted_retry_required`.
  */
 import { ClassAttemptTelemetrySchema, type ClassAttemptTelemetry } from '@schemas/index';
+import { computeSha256Hex, computeSha256PureJsHex } from './sha256';
+
+export { computeSha256Hex, computeSha256PureJsHex };
 
 export interface StoredLessonProgress {
   lessonId: string;
@@ -25,15 +29,26 @@ export interface FsrsCardState {
 }
 
 export type OfflinePackStatus = 'idle' | 'downloading' | 'ready' | 'corrupted_retry_required';
+export type OfflineStorageMode = 'pwa_cache' | 'lan_indexeddb';
 
 export interface OfflinePackRecord {
   packId: string;
   status: OfflinePackStatus;
+  storageMode?: OfflineStorageMode;
   verifiedAt?: string;
   files: string[];
   totalBytes: number;
   failedFiles?: string[];
   message?: string;
+}
+
+export interface CachedOfflineAsset {
+  key: string;
+  sha256: string;
+  bytes: number;
+  contentType: string;
+  content: string;
+  cachedAt: string;
 }
 
 export interface ChecksumManifest {
@@ -51,8 +66,8 @@ export interface QueuedTelemetryItem {
 }
 
 const DB_NAME = 'cham_su_offline_v1';
-const DB_VERSION = 1;
-const STORES = ['progress', 'fsrs', 'deltaSyncQueue', 'offlinePacks'] as const;
+const DB_VERSION = 2;
+const STORES = ['progress', 'fsrs', 'deltaSyncQueue', 'offlinePacks', 'cachedAssets'] as const;
 type StoreName = (typeof STORES)[number];
 
 const LS_PREFIX = 'cham_su_offline_fallback_';
@@ -75,6 +90,7 @@ function openDb(): Promise<IDBDatabase | null> {
         if (!db.objectStoreNames.contains('fsrs')) db.createObjectStore('fsrs', { keyPath: 'nodeId' });
         if (!db.objectStoreNames.contains('deltaSyncQueue')) db.createObjectStore('deltaSyncQueue', { keyPath: 'id' });
         if (!db.objectStoreNames.contains('offlinePacks')) db.createObjectStore('offlinePacks', { keyPath: 'packId' });
+        if (!db.objectStoreNames.contains('cachedAssets')) db.createObjectStore('cachedAssets', { keyPath: 'key' });
       };
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => resolve(null);
@@ -246,16 +262,39 @@ export function registerAutoDeltaSync(endpoint = '/api/telemetry/batch'): () => 
   return () => window.removeEventListener('online', handler);
 }
 
-// --- SHA-256 Verification & Offline Lesson Pack Downloader ---
+// --- Secure Context Detection & IndexedDB Offline Asset Cache ---
 
-export async function computeSha256Hex(buffer: ArrayBuffer): Promise<string> {
-  if (typeof crypto === 'undefined' || !crypto.subtle) {
-    throw new Error('Web Crypto API (crypto.subtle) không khả dụng trong ngữ cảnh hiện tại');
+/**
+ * Returns true only when the browser is in a Secure Context (`https://` or `localhost`)
+ * with both Service Worker and Cache Storage available. On HTTP LAN (`http://192.168.x.x`),
+ * returns `false` so the app gracefully degrades to IndexedDB Offline Cache.
+ */
+export function isServiceWorkerSupported(): boolean {
+  if (typeof window === 'undefined') return false;
+  return Boolean(
+    window.isSecureContext &&
+      typeof navigator !== 'undefined' &&
+      'serviceWorker' in navigator &&
+      typeof caches !== 'undefined'
+  );
+}
+
+export function getOfflineStorageMode(): OfflineStorageMode {
+  return isServiceWorkerSupported() ? 'pwa_cache' : 'lan_indexeddb';
+}
+
+export async function getCachedOfflineAsset(relPath: string): Promise<CachedOfflineAsset | null> {
+  return idbGet<CachedOfflineAsset>('cachedAssets', relPath);
+}
+
+export async function getCachedOfflineJson<T = unknown>(relPath: string): Promise<T | null> {
+  const entry = await getCachedOfflineAsset(relPath);
+  if (!entry) return null;
+  try {
+    return JSON.parse(entry.content) as T;
+  } catch {
+    return null;
   }
-  const digest = await crypto.subtle.digest('SHA-256', buffer);
-  return Array.from(new Uint8Array(digest))
-    .map((b) => b.toString(16).padStart(2, '0'))
-    .join('');
 }
 
 export async function getOfflinePackStatus(packId: string): Promise<OfflinePackRecord | null> {
@@ -269,13 +308,19 @@ export async function listOfflinePacks(): Promise<OfflinePackRecord[]> {
 export interface DownloadPackOptions {
   baseUrl?: string;
   includeAtlas?: boolean;
+  includeSemanticIndex?: boolean;
   fetcher?: typeof fetch;
 }
 
 /**
  * Download a compiled lesson pack offline and verify every file's SHA-256 against
- * `manifest-checksums.json`. If ANY hash mismatches or fetch truncates mid-transfer,
- * immediately deletes corrupted cache entries and returns `corrupted_retry_required`.
+ * `manifest-checksums.json` (using `crypto.subtle` or Pure-JS SHA-256 fallback on HTTP LAN).
+ * - In Secure Contexts (`pwa_cache`), stores verified files in Cache Storage.
+ * - On HTTP LAN (`lan_indexeddb`, when `!window.isSecureContext` or no Service Worker),
+ *   gracefully stores verified JSON files directly in IndexedDB (`cachedAssets` store)
+ *   without throwing or hanging.
+ * - If ANY hash mismatches or fetch truncates mid-transfer, immediately purges corrupted
+ *   entries and returns `corrupted_retry_required`.
  */
 export async function downloadLessonPackOffline(
   lessonId: string,
@@ -285,9 +330,19 @@ export async function downloadLessonPackOffline(
   const base = (options?.baseUrl ?? './compiled').replace(/\/+$/, '');
   const targetFiles = [`lessons/${lessonId}.json`, 'rubrics.json'];
   if (options?.includeAtlas) targetFiles.push('atlas.json');
+  if (options?.includeSemanticIndex) targetFiles.push('semantic-index.json');
 
-  const cache = typeof caches !== 'undefined' ? await caches.open(OFFLINE_CACHE_NAME) : null;
+  let cache: Cache | null = null;
+  if (isServiceWorkerSupported()) {
+    try {
+      cache = await caches.open(OFFLINE_CACHE_NAME);
+    } catch {
+      cache = null;
+    }
+  }
+  const storageMode: OfflineStorageMode = cache ? 'pwa_cache' : 'lan_indexeddb';
   const writtenUrls: string[] = [];
+  const writtenAssetKeys: string[] = [];
 
   const purgeCorrupted = async (failedFiles: string[], message: string): Promise<OfflinePackRecord> => {
     if (cache) {
@@ -298,9 +353,13 @@ export async function downloadLessonPackOffline(
         await cache.delete(`${base}/${rel}`).catch(() => {});
       }
     }
+    for (const rel of new Set([...writtenAssetKeys, ...targetFiles])) {
+      await idbDelete('cachedAssets', rel);
+    }
     const record: OfflinePackRecord = {
       packId: lessonId,
       status: 'corrupted_retry_required',
+      storageMode,
       files: [],
       totalBytes: 0,
       failedFiles,
@@ -320,6 +379,7 @@ export async function downloadLessonPackOffline(
       );
     }
     const manifest = (await manifestRes.json()) as ChecksumManifest;
+    const decoder = new TextDecoder();
     let totalBytes = 0;
 
     for (const rel of targetFiles) {
@@ -349,6 +409,17 @@ export async function downloadLessonPackOffline(
           })
         );
         writtenUrls.push(fileUrl);
+      } else {
+        const asset: CachedOfflineAsset = {
+          key: rel,
+          sha256: actualHash,
+          bytes: buf.byteLength,
+          contentType: 'application/json; charset=utf-8',
+          content: decoder.decode(buf),
+          cachedAt: new Date().toISOString()
+        };
+        await idbPut('cachedAssets', rel, asset as unknown as Record<string, unknown>);
+        writtenAssetKeys.push(rel);
       }
       totalBytes += buf.byteLength;
     }
@@ -356,6 +427,7 @@ export async function downloadLessonPackOffline(
     const readyRecord: OfflinePackRecord = {
       packId: lessonId,
       status: 'ready',
+      storageMode,
       verifiedAt: new Date().toISOString(),
       files: targetFiles,
       totalBytes

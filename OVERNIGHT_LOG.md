@@ -1,7 +1,32 @@
-# OVERNIGHT LOG — Chạm Sử Scale Architecture (100% Hoàn Thiện Phase 0–9)
+# OVERNIGHT LOG — Chạm Sử Scale Architecture (100% Hoàn Thiện Phase 0–10)
 
 - **Nhánh thực thi**: `feat/scale-architecture-v1` (local-only, không push)
-- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất Phase 9**: 2026-12-11 00:13 (+07:00)
+- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất Phase 10**: 2026-12-11 23:12 (+07:00)
+
+---
+
+## TỔNG KẾT PHASE 10 (FIELD-READY LAN & REALISTIC LOAD HARDENING)
+
+1. **Vá Secure Context cho Offline SHA-256 & PWA trên HTTP LAN**:
+   - `packages/offline-store/sha256.ts`: Cài đặt `computeSha256Hex(buffer: ArrayBuffer | Uint8Array)` ưu tiên `crypto.subtle.digest('SHA-256', ...)` trong Secure Context và tự động chuyển mượt sang **Pure-JS FIPS 180-4 SHA-256** (0 dependency ngoài) khi điện thoại/iPad mở `http://192.168.x.x:4173`.
+   - `packages/offline-store/index.ts`: Nâng cấp IndexedDB `v2` bổ sung kho `cachedAssets` cho chế độ **LAN Offline (IndexedDB)**; tự kiểm định SHA-256 cho bài học JSON + `atlas.json` + `semantic-index.json` + `rubrics.json` và dọn sạch cache nếu sai lệch 1 byte.
+   - `frontend/src/main.tsx` & `frontend/src/components/OfflinePackControl.tsx`: Chỉ đăng ký Service Worker khi `window.isSecureContext && 'serviceWorker' in navigator`; trên HTTP LAN không ném lỗi/treo nút, tự động chuyển sang IndexedDB và hiển thị nhãn rõ ràng **`LAN Offline (IndexedDB)`**.
+   - Unit test (`frontend/src/lib/offline-store.test.ts`): Kiểm chứng Pure-JS SHA-256 khớp **100%** với `node:crypto` (`createHash('sha256')`) trên chuỗi UTF-8 tiếng Việt (gồm Hoàng Sa & Trường Sa), biên độ dài 0/55/56/64/128 byte, dữ liệu nhị phân 4 KB, `Uint8Array` subarray và kịch bản mất `crypto.subtle` + IndexedDB fallback (**5/5 pass**).
+2. **Nâng cấp LAN Relay (`tools/lan-relay/`)**:
+   - `tools/lan-relay/server.mjs`: Bật nén tức thì `zlib` (`br` / `gzip` theo `Accept-Encoding`) kèm **RAM Static Compression Cache** (tối đa 128 MB, tự kiểm `mtimeMs`/`size`) cho `.html`, `.js`, `.css`, `.json`, `.svg`, `.glb`, `.gltf` — giảm **83.6%–83.9%** dung lượng `atlas.json` và **79.6%** tổng băng thông toàn lớp học.
+   - Hỗ trợ tùy chọn **`--https --cert=<path> --key=<path>`** (tương thích `mkcert`) để bật full PWA Service Worker qua LAN khi trường học cần, mặc định chạy HTTP sạch.
+   - `tools/lan-relay/qr.mjs` & **`GET /teacher-qr`**: Thuật toán sinh mã QR chuẩn ISO/IEC 18004 thuần JS (V1–V10, EC Level M, Reed-Solomon GF(256), 8 mặt nạ tối ưu) trả trang chiếu bảng `#0A2920` & trắng 100% ngoại tuyến trỏ thẳng tới IP LAN kèm bộ đếm số máy học sinh kết nối tự cập nhật 2 giây/lần từ `/relay-status`.
+   - Tạo **`tools/lan-relay/Mo-Lop-Hoc-Cham-Su.bat`** (Windows 1-Click cho giáo viên: tự kiểm Node.js, tự build `frontend/dist` nếu thiếu, chạy Relay và tự mở `/teacher-qr` + `/classroom.html`) và **`tools/lan-relay/PACKAGING_EXE.md`** (hướng dẫn đóng gói 1 file `.exe` bằng Node.js SEA).
+   - Mở rộng `CLASS_CODE_RE` trong `schemas/telemetry.schema.ts` & `tools/lan-relay/server.mjs` từ `{4,16}` thành `{3,16}` để hỗ trợ chuẩn mã lớp Việt Nam như `9A1` song song `9A1-2026`.
+3. **Nâng cấp Bài Test Chịu Tải Lớp Học Thực Tế (`scripts/load-sim.mjs`) & `package.json`**:
+   - Bổ sung `--profile=basic|classroom` (giữ nguyên mặc định `basic`) và thêm script `"bench:classroom"` vào `package.json`.
+   - Kết quả đo thực tế trên LAN Relay cục bộ (`--profile=classroom`):
+     - **100 CCU**: `510/510` ok (`0.00%` lỗi) trong `0.25 s` (`2,043.8 req/s`), `p50 = 40.5 ms`, `p95 = 74.7 ms`, `max = 77.2 ms`, **`8.20 MB` nén vs `40.16 MB` chưa nén (-79.6%)**, ước tính ~1.4s trên Wi-Fi AP 50 Mbps.
+     - **350 CCU**: `1,785/1,785` ok (`0.00%` lỗi) trong `0.76 s` (`2,343.1 req/s`), `p50 = 120.8 ms`, `p95 = 246.4 ms`, `max = 252.6 ms`, **`28.72 MB` nén vs `140.56 MB` chưa nén (-79.6%)**, ước tính ~4.8s trên Wi-Fi AP 50 Mbps (~2.4s trên AP 100 Mbps).
+4. **Kiểm định tổng thể**:
+   - `npm run verify:all`: **PASS (exit 0)** — Initial JS gzip **không đổi**: `index.html = 121.1 KB`, `classroom.html = 114.6 KB` (`<= 200 KB`).
+   - `node --check` toàn bộ `.mjs` trong `tools/lan-relay/` và `scripts/`: **PASS 100%**.
+   - Unit tests: **175/175 Vitest + 21/21 Backend + 30/30 Atlas + 6/6 Adversarial PASS 100%**.
 
 ---
 

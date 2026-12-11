@@ -1,8 +1,8 @@
 {
   "project": "cham-su",
   "branch": "feat/scale-architecture-v1",
-  "stage": "6/6",
-  "updatedAt": "2026-12-11T00:13:00+07:00",
+  "stage": "7/7",
+  "updatedAt": "2026-12-11T23:12:00+07:00",
   "baseline": {
     "buildCommand": "npm run build",
     "outputDirectory": "frontend/dist",
@@ -92,12 +92,19 @@
       "status": "done",
       "commit": "feat(phase-9): complete llm compiler cli qa tier-2-3 edge-ai runtime and adversarial test suite",
       "completedAt": "2026-12-11T00:13:00+07:00"
-    }
+    },
+    "phase_10": {
+      "name": "Field-Ready LAN & Realistic Load Hardening",
+      "status": "done",
+      "commitMessage": "feat(phase-10): add pure-js sha256 lan fallback qr teacher launcher zlib compression and classroom load profile",
+      "completedAt": "2026-12-11T23:12:00+07:00"
+    },
+    "10": "done"
   },
   "finalVerification": {
     "verifyAll": "pass (exit 0)",
     "verifyAdversarial": "6/6 pass",
-    "vitestUnit": "173/173 pass (16 files)",
+    "vitestUnit": "175/175 pass (16 files)",
     "backendUnit": "21/21 pass",
     "atlasTests": "30/30 pass",
     "groundingAudit": "4/4 SGK Grade 9 pass",
@@ -115,7 +122,12 @@
       "semanticIndexInt8": 168.33,
       "ttsManifestScenes": 46,
       "compiledManifestFiles": 15,
-      "totalDist": 28523.33
+      "totalDist": 28526.97
+    },
+    "lanRelayPhase10": {
+      "atlasCompressionSavedPct": 83.9,
+      "classroomLoad100Ccu": "510/510 ok (0% err), p50=40.5ms, p95=74.7ms, 8.20MB vs 40.16MB (-79.6%)",
+      "classroomLoad350Ccu": "1785/1785 ok (0% err), p50=120.8ms, p95=246.4ms, 28.72MB vs 140.56MB (-79.6%)"
     }
   }
 }

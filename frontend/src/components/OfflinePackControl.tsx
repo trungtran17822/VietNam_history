@@ -1,5 +1,9 @@
 /**
  * Offline Pack Download Button & SHA-256 Ready Badge (gated by `enableOfflinePwa`).
+ * - In Secure Contexts (HTTPS / localhost): caches verified files via Cache Storage + Service Worker.
+ * - On HTTP LAN (`!window.isSecureContext` or no Service Worker): gracefully degrades to
+ *   IndexedDB Offline Cache (lesson JSON + Atlas + `semantic-index.json` verified via Pure-JS SHA-256)
+ *   and displays `LAN Offline (IndexedDB)`.
  * Styled in Chạm Sử `#0A2920` deep forest green & crisp white.
  */
 import { useEffect, useState } from 'react';
@@ -7,6 +11,8 @@ import { isFeatureEnabled } from '../config/featureFlags';
 import {
   downloadLessonPackOffline,
   getOfflinePackStatus,
+  getOfflineStorageMode,
+  isServiceWorkerSupported,
   type OfflinePackRecord
 } from '@packages/offline-store/index';
 import { reportMotionMetrics } from '@packages/motion-engine/index';
@@ -15,17 +21,28 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
   const enabled = isFeatureEnabled('enableOfflinePwa');
   const [record, setRecord] = useState<OfflinePackRecord | null>(null);
   const [busy, setBusy] = useState(false);
+  const swSupported = isServiceWorkerSupported();
+  const isLanIndexedDb = !swSupported || record?.storageMode === 'lan_indexeddb';
 
   useEffect(() => {
     if (!enabled) return;
     let mounted = true;
-    getOfflinePackStatus(lessonId).then((existing) => {
-      if (!mounted) return;
-      setRecord(existing);
-      reportMotionMetrics({
-        offlineCacheStatus: existing?.status === 'ready' ? `Sẵn sàng (${lessonId})` : existing?.status ?? 'Chưa tải'
+    const modeLabel = getOfflineStorageMode() === 'lan_indexeddb' ? 'LAN Offline (IndexedDB)' : 'PWA Cache';
+    getOfflinePackStatus(lessonId)
+      .then((existing) => {
+        if (!mounted) return;
+        setRecord(existing);
+        reportMotionMetrics({
+          offlineCacheStatus:
+            existing?.status === 'ready'
+              ? `${modeLabel} · Sẵn sàng (${lessonId})`
+              : existing?.status ?? `${modeLabel} · Chưa tải`
+        });
+      })
+      .catch(() => {
+        if (!mounted) return;
+        reportMotionMetrics({ offlineCacheStatus: `${modeLabel} · Chưa tải` });
       });
-    });
     return () => {
       mounted = false;
     };
@@ -35,27 +52,50 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
 
   const handleDownload = async () => {
     setBusy(true);
-    reportMotionMetrics({ offlineCacheStatus: 'Đang tải & kiểm SHA-256…' });
-    const baseUrl = `${import.meta.env.BASE_URL}compiled`;
-    const result = await downloadLessonPackOffline(lessonId, { baseUrl });
-    setRecord(result);
-    setBusy(false);
-    reportMotionMetrics({
-      offlineCacheStatus:
-        result.status === 'ready'
-          ? `Sẵn sàng (${Math.round(result.totalBytes / 1024)} KB · SHA-256 OK)`
-          : result.status
-    });
+    const modeLabel = isLanIndexedDb ? 'LAN Offline (IndexedDB)' : 'PWA Cache';
+    reportMotionMetrics({ offlineCacheStatus: `Đang tải & kiểm SHA-256 (${modeLabel})…` });
+    try {
+      const baseUrl = `${import.meta.env.BASE_URL}compiled`;
+      const result = await downloadLessonPackOffline(lessonId, {
+        baseUrl,
+        includeAtlas: true,
+        includeSemanticIndex: true
+      });
+      setRecord(result);
+      reportMotionMetrics({
+        offlineCacheStatus:
+          result.status === 'ready'
+            ? `${result.storageMode === 'lan_indexeddb' ? 'LAN Offline (IndexedDB)' : 'Sẵn sàng'} (${Math.round(result.totalBytes / 1024)} KB · SHA-256 OK)`
+            : result.status
+      });
+    } catch (err) {
+      const fallbackRecord: OfflinePackRecord = {
+        packId: lessonId,
+        status: 'corrupted_retry_required',
+        storageMode: getOfflineStorageMode(),
+        files: [],
+        totalBytes: 0,
+        message: `Không thể lưu gói ngoại tuyến (${err instanceof Error ? err.message : 'lỗi mạng'}). Hãy thử lại.`
+      };
+      setRecord(fallbackRecord);
+      reportMotionMetrics({ offlineCacheStatus: 'corrupted_retry_required' });
+    } finally {
+      setBusy(false);
+    }
   };
 
   if (record?.status === 'ready') {
     return (
       <span
         className="inline-flex items-center gap-1.5 rounded-lg border border-[#0A2920]/30 bg-[#0A2920] px-3 py-2 text-xs font-semibold text-white shadow-sm"
-        title="Gói bài học đã được kiểm định toàn vẹn SHA-256 và lưu sẵn ngoại tuyến"
+        title={
+          isLanIndexedDb
+            ? 'Chế độ LAN HTTP: bài học, Atlas và semantic-index đã được kiểm định SHA-256 và lưu trực tiếp vào IndexedDB'
+            : 'Gói bài học đã được kiểm định toàn vẹn SHA-256 và lưu sẵn ngoại tuyến'
+        }
       >
         <span className="h-2 w-2 rounded-full bg-emerald-300" aria-hidden="true" />
-        Sẵn sàng offline
+        {isLanIndexedDb ? 'LAN Offline (IndexedDB)' : 'Sẵn sàng offline'}
       </span>
     );
   }
@@ -83,9 +123,14 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
       type="button"
       disabled={busy}
       onClick={handleDownload}
+      title={
+        isLanIndexedDb
+          ? 'Tải bài học, Atlas và chỉ mục tìm kiếm vào IndexedDB (tương thích HTTP LAN không cần Service Worker)'
+          : 'Tải gói bài học kiểm định SHA-256 để học ngoại tuyến'
+      }
       className="inline-flex items-center gap-1.5 rounded-lg border border-[#0A2920] bg-white px-3 py-2 text-xs font-semibold text-[#0A2920] transition-colors hover:bg-[#0A2920] hover:text-white disabled:opacity-60"
     >
-      {busy ? 'Đang kiểm SHA-256…' : 'Tải học ngoại tuyến'}
+      {busy ? 'Đang kiểm SHA-256…' : isLanIndexedDb ? 'Tải LAN Offline (IndexedDB)' : 'Tải học ngoại tuyến'}
     </button>
   );
 }

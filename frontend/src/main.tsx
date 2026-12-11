@@ -95,12 +95,19 @@ async function start() {
 }
 start();
 
-// CS-04 + Phase 4: cache the app shell & verified compiled packs when enableOfflinePwa is enabled.
-// Only in a production build: the dev server must never serve a stale page.
-if (import.meta.env.PROD && isFeatureEnabled('enableOfflinePwa') && 'serviceWorker' in navigator) {
+// CS-04 + Phase 4 + Phase 10: cache the app shell & verified compiled packs when enableOfflinePwa is enabled.
+// Only register Service Worker in Secure Contexts (HTTPS / localhost); on HTTP LAN (`http://192.168.x.x`),
+// the app gracefully degrades to IndexedDB Offline Cache without throwing or warning.
+if (
+  import.meta.env.PROD &&
+  isFeatureEnabled('enableOfflinePwa') &&
+  typeof window !== 'undefined' &&
+  window.isSecureContext &&
+  'serviceWorker' in navigator
+) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {
-      /* no service worker (private mode, old browser): the app works without it */
+      /* Graceful fallback: LAN Offline (IndexedDB) remains active */
     });
   });
 }
