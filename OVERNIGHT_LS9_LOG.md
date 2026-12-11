@@ -38,3 +38,10 @@
   - `bai-6-nguyen-ai-quoc-thanh-lap-dang.json` (83.6 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `kim-lien`, `ben-nha-rong`)
   - `bai-7-phong-trao-1930-1939.json` (76.8 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `kim-lien`, `hoa-lo`, `nha-tu-con-dao`)
 - `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 25 rubrics).
+
+### Phase 2 — Lô 2 (Bài 8, Bài 9, Bài 10)
+- Đã biên dịch và kiểm định thành công:
+  - `bai-8-cach-mang-thang-tam-1945.json` (96.6 KB · Diorama 3D + POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `pac-bo`, `tan-trao`, `hoang-thanh-thang-long`, `kinh-thanh-hue`, `ben-nha-rong`)
+  - `bai-9-chien-tranh-lanh.json` (76.0 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
+  - `bai-10-lien-xo-dong-au-1945-1991.json` (93.0 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics)
+- `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 31 rubrics).

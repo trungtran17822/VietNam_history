@@ -2,11 +2,11 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 36,
-  "totalBytes": 3317335,
+  "totalBytes": 3335002,
   "files": {
     "atlas.json": {
-      "sha256": "d5906a1357ef10565a6e64da2c917802434f9ae499abd2aa269c65ada1096a0b",
-      "bytes": 188370
+      "sha256": "ca979dc23e07ac181dff1608d48e31417008f5173fb541be0646a3cd45375079",
+      "bytes": 188696
     },
     "knowledge-graph.json": {
       "sha256": "af5a6c6f4dac9e58358cf982a4181727545055d6cbdf3f89b4e0c205b5588bcf",
@@ -137,8 +137,8 @@
       "bytes": 39075
     },
     "rubrics.json": {
-      "sha256": "1f104f3cbeb42fd844e6680224955c51ddc80e15a9bf8f50ad3091f169a79615",
-      "bytes": 49047
+      "sha256": "2f7d7d6f8c2094175053323e2c184982c7a70c1f04387d90b8805997d4a19046",
+      "bytes": 66388
     },
     "semantic-index.json": {
       "sha256": "d5664cb7fd94bf2a5465b5888ee4161eb2ece2eaeb48558902e46ac8b82a8f87",

@@ -540,7 +540,10 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Bac_Mon_Hanoi_Citadel.jpg?width=1280"
       ],
       "priority": 4,
-      "clusterGroup": "ha-noi"
+      "clusterGroup": "ha-noi",
+      "lessonIds": [
+        "bai-8-cach-mang-thang-tam-1945"
+      ]
     },
     {
       "id": "thanh-nha-ho",
@@ -664,7 +667,10 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Perfume_River_Hue_Vietnam.jpg?width=1280"
       ],
       "priority": 4,
-      "clusterGroup": "hue"
+      "clusterGroup": "hue",
+      "lessonIds": [
+        "bai-8-cach-mang-thang-tam-1945"
+      ]
     },
     {
       "id": "vinh-ha-long",
@@ -2084,7 +2090,8 @@
       "clusterGroup": "ho-chi-minh",
       "lessonIds": [
         "bai-5-phong-trao-1918-1930",
-        "bai-6-nguyen-ai-quoc-thanh-lap-dang"
+        "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+        "bai-8-cach-mang-thang-tam-1945"
       ]
     },
     {
@@ -2241,7 +2248,10 @@
       ],
       "illustrative": true,
       "priority": 2,
-      "clusterGroup": "cao-bang"
+      "clusterGroup": "cao-bang",
+      "lessonIds": [
+        "bai-8-cach-mang-thang-tam-1945"
+      ]
     },
     {
       "id": "tan-trao",
@@ -2279,7 +2289,10 @@
       ],
       "illustrative": true,
       "priority": 2,
-      "clusterGroup": "tuyen-quang"
+      "clusterGroup": "tuyen-quang",
+      "lessonIds": [
+        "bai-8-cach-mang-thang-tam-1945"
+      ]
     },
     {
       "id": "atk-dinh-hoa",

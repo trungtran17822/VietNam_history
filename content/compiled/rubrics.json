@@ -1171,6 +1171,449 @@
       ],
       "verifiedByHitl": false,
       "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-8-cach-mang-thang-tam-1945-b8-q7",
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sourceQuestionId": "b8-q7",
+      "prompt": "Vì sao Mặt trận Việt Minh lại thu hút được sự tham gia của đông đảo quần chúng nhân dân, và Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào đóng vai trò gì trong thế trận Tổng khởi nghĩa tháng Tám năm 1945?",
+      "rubricNodes": [
+        {
+          "id": "b8-q7-viet-minh-appeal",
+          "concept": "Sức hút của Mặt trận Việt Minh nhờ mục tiêu giải phóng dân tộc và Mười chính sách lớn thiết thực",
+          "requiredKeywords": [
+            "Mặt trận Việt Minh",
+            "giải phóng dân tộc",
+            "Mười chính sách lớn",
+            "phá kho thóc Nhật"
+          ],
+          "synonyms": [
+            "Việt Nam độc lập đồng minh",
+            "tạm gác cách mạng ruộng đất",
+            "bỏ thuế khoá phu dịch",
+            "giảm tô",
+            "đại đoàn kết toàn dân"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "chỉ tập hợp riêng công nhân",
+            "không có chính sách cứu đói",
+            "Việt Minh thành lập năm 1945"
+          ]
+        },
+        {
+          "id": "b8-q7-tan-trao-springboard",
+          "concept": "Vai trò bàn đạp chính trị – quân sự của Khu Giải phóng Việt Bắc (4 – 6 – 1945) và thủ đô Tân Trào",
+          "requiredKeywords": [
+            "Khu Giải phóng Việt Bắc",
+            "Tân Trào",
+            "bàn đạp",
+            "Tổng khởi nghĩa"
+          ],
+          "synonyms": [
+            "căn cứ địa",
+            "6 tỉnh Việt Bắc",
+            "Đại hội Quốc dân",
+            "Hội nghị toàn quốc",
+            "Việt Nam Giải phóng quân"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Tân Trào ở Nam Bộ",
+            "Khu Giải phóng do Pháp trao trả",
+            "không có vai trò trong Tổng khởi nghĩa"
+          ]
+        },
+        {
+          "id": "b8-q7-timeline-evidence",
+          "concept": "Dẫn chứng mốc lịch sử chính xác gắn với tiến trình chuẩn bị và xuất phát tiến quân",
+          "requiredKeywords": [
+            "19 – 5 – 1941",
+            "4 – 6 – 1945",
+            "16 – 8 – 1945"
+          ],
+          "synonyms": [
+            "19/5/1941",
+            "4/6/1945",
+            "Thái Nguyên",
+            "Hà Nội",
+            "Quân lệnh số 1"
+          ],
+          "weight": 0.2,
+          "contradictionTriggers": [
+            "giành chính quyền trước năm 1944",
+            "Nhật đảo chính Pháp năm 1940"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-8-cach-mang-thang-tam-1945-b8-q8",
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sourceQuestionId": "b8-q8",
+      "prompt": "Phân tích nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám năm 1945; đánh giá vai trò của Đảng Cộng sản Đông Dương và nêu bài học lịch sử có thể vận dụng trong công cuộc xây dựng đất nước hiện nay.",
+      "rubricNodes": [
+        {
+          "id": "b8-q8-causes-and-party-role",
+          "concept": "Nguyên nhân chủ quan, khách quan và vai trò lãnh đạo, chớp thời cơ của Đảng Cộng sản Đông Dương đứng đầu là Hồ Chí Minh",
+          "requiredKeywords": [
+            "Đảng Cộng sản Đông Dương",
+            "Hồ Chí Minh",
+            "chớp thời cơ",
+            "đại đoàn kết",
+            "phát xít Nhật đầu hàng"
+          ],
+          "synonyms": [
+            "15 năm chuẩn bị",
+            "1930–1945",
+            "truyền thống yêu nước",
+            "Hồng quân Liên Xô và quân Đồng minh",
+            "nguyên nhân chủ quan",
+            "nguyên nhân khách quan"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "thắng lợi hoàn toàn nhờ may mắn",
+            "quân Đồng minh giành chính quyền thay nhân dân Việt Nam",
+            "không có sự chuẩn bị trước năm 1945"
+          ]
+        },
+        {
+          "id": "b8-q8-historical-significance",
+          "concept": "Ý nghĩa lịch sử đối với dân tộc Việt Nam và phong trào giải phóng dân tộc quốc tế",
+          "requiredKeywords": [
+            "Việt Nam Dân chủ Cộng hoà",
+            "xoá bỏ chế độ phong kiến",
+            "Pháp – Nhật",
+            "Lào và Cam-pu-chia"
+          ],
+          "synonyms": [
+            "2 – 9 – 1945",
+            "Tuyên ngôn Độc lập",
+            "lật đổ ách thống trị",
+            "cổ vũ các nước thuộc địa"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "chế độ phong kiến vẫn tiếp tục tồn tại",
+            "không ảnh hưởng đến quốc tế"
+          ]
+        },
+        {
+          "id": "b8-q8-modern-lesson",
+          "concept": "Liên hệ vận dụng bài học lịch sử trong công cuộc xây dựng đất nước hiện nay",
+          "requiredKeywords": [
+            "tự lực tự cường",
+            "đoàn kết toàn dân",
+            "nắm bắt thời cơ"
+          ],
+          "synonyms": [
+            "đem sức ta mà tự giải phóng cho ta",
+            "phát huy nội lực",
+            "chủ động hội nhập",
+            "xây dựng đất nước"
+          ],
+          "weight": 0.2,
+          "contradictionTriggers": [
+            "trông chờ hoàn toàn vào bên ngoài",
+            "đóng cửa biệt lập"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-9-chien-tranh-lanh-b9-q7",
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sourceQuestionId": "b9-q7",
+      "prompt": "Giải thích vì sao sau khi cùng chung chiến tuyến chống phát xít trong Chiến tranh thế giới thứ hai, Mỹ và Liên Xô lại rơi vào Chiến tranh lạnh từ năm 1947? Nhận xét mục đích phát động Chiến tranh lạnh của Mỹ.",
+      "rubricNodes": [
+        {
+          "id": "b9-q7-postwar-disagreements",
+          "concept": "Bất đồng giữa Mỹ – Anh và Liên Xô giai đoạn 1945 – 1947 về Đông Âu và nước Đức",
+          "requiredKeywords": [
+            "1945 – 1947",
+            "Đông Âu",
+            "chia cắt Đức",
+            "bất đồng"
+          ],
+          "synonyms": [
+            "Hội nghị I-an-ta",
+            "giải quyết hậu quả chiến tranh",
+            "hai siêu cường",
+            "đảng cộng sản ở Đông Âu"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Mỹ và Liên Xô đánh nhau trực tiếp năm 1945",
+            "Hội nghị I-an-ta phát động Chiến tranh lạnh"
+          ]
+        },
+        {
+          "id": "b9-q7-1947-turning-points",
+          "concept": "Hai mốc năm 1947: Học thuyết Tru-man (3 – 1947) và Hội nghị Sa-ra-ke Pô-re-ba (9 – 1947)",
+          "requiredKeywords": [
+            "Học thuyết Tru-man",
+            "tháng 3 – 1947",
+            "Giờ-đa-nốp",
+            "hai phe"
+          ],
+          "synonyms": [
+            "He-ri S. Tru-man",
+            "Sa-ra-ke Pô-re-ba",
+            "tháng 9 – 1947",
+            "chống chủ nghĩa cộng sản",
+            "phe đế quốc",
+            "phe xã hội chủ nghĩa"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Ru-dơ-ven phát động Chiến tranh lạnh",
+            "Chiến tranh lạnh bắt đầu năm 1955"
+          ]
+        },
+        {
+          "id": "b9-q7-us-objective",
+          "concept": "Nhận xét mục đích phát động Chiến tranh lạnh của Mỹ",
+          "requiredKeywords": [
+            "ngăn chặn Liên Xô",
+            "chủ nghĩa tư bản",
+            "chính sách thù địch"
+          ],
+          "synonyms": [
+            "giữ châu Âu trong quỹ đạo tư bản",
+            "chống chủ nghĩa cộng sản",
+            "gây sức ép lên Liên Xô"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "Mỹ muốn giúp Đông Âu xây dựng chủ nghĩa xã hội",
+            "Mỹ chủ trương giải trừ quân bị ngay năm 1947"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-9-chien-tranh-lanh-b9-q8",
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sourceQuestionId": "b9-q8",
+      "prompt": "Phân tích những biểu hiện chủ yếu và hậu quả của Chiến tranh lạnh (1947 – 1989) đối với thế giới và các quốc gia bị chia cắt như Đức, bán đảo Triều Tiên và Việt Nam.",
+      "rubricNodes": [
+        {
+          "id": "b9-q8-economic-military-blocs",
+          "concept": "Biểu hiện đối đầu qua hai khối kinh tế – quân sự và chạy đua vũ trang",
+          "requiredKeywords": [
+            "kế hoạch Mác-san",
+            "NATO",
+            "SEV",
+            "Vác-sa-va",
+            "chạy đua vũ trang"
+          ],
+          "synonyms": [
+            "13,3 tỉ đô la",
+            "1948",
+            "1949",
+            "1955",
+            "không giao tranh trực tiếp"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Mỹ và Liên Xô giao tranh trực tiếp quy mô toàn cầu",
+            "NATO do Liên Xô lập ra"
+          ]
+        },
+        {
+          "id": "b9-q8-local-wars-and-cuba",
+          "concept": "Các cuộc chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba (1962)",
+          "requiredKeywords": [
+            "chiến tranh cục bộ",
+            "Triều Tiên",
+            "Cu-ba",
+            "Việt Nam"
+          ],
+          "synonyms": [
+            "1950",
+            "3 triệu người",
+            "1962",
+            "Thổ Nhĩ Kỳ",
+            "1965",
+            "chiến tranh hạt nhân"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "không có người chết trong Chiến tranh lạnh",
+            "đã xảy ra chiến tranh hạt nhân ở Cu-ba năm 1962"
+          ]
+        },
+        {
+          "id": "b9-q8-consequences-and-division",
+          "concept": "Hậu quả kéo dài hơn 40 năm, chi phí quốc phòng cao, nỗi đau chia cắt và kết thúc năm 1989",
+          "requiredKeywords": [
+            "chi phí quốc phòng",
+            "Bức tường Béc-lin",
+            "chia cắt",
+            "1989"
+          ],
+          "synonyms": [
+            "Man-ta",
+            "hơn 40 năm",
+            "nguy cơ hạt nhân",
+            "hàng triệu sinh mạng",
+            "Đức, Việt Nam, bán đảo Triều Tiên"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Chiến tranh lạnh giúp giảm chi phí quốc phòng",
+            "Bức tường Béc-lin sụp đổ năm 1963"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-10-lien-xo-dong-au-1945-1991-b10-q7",
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sourceQuestionId": "b10-q7",
+      "prompt": "So sánh những thành tựu nổi bật về chính trị, kinh tế, xã hội, văn hoá của Liên Xô và các nước Đông Âu trong giai đoạn 1945 – nửa đầu thập niên 80.",
+      "rubricNodes": [
+        {
+          "id": "b10-q7-ussr-achievements",
+          "concept": "Thành tựu tái thiết, công nghiệp, khoa học vũ trụ và văn hoá – phúc lợi của Liên Xô",
+          "requiredKeywords": [
+            "kế hoạch 5 năm lần thứ 4",
+            "cường quốc công nghiệp thứ hai",
+            "Spút-nhích 1",
+            "Ga-ga-rin",
+            "phúc lợi xã hội"
+          ],
+          "synonyms": [
+            "2 600 tỉ rúp",
+            "bom nguyên tử 1949",
+            "Vô-xtốc 1",
+            "1957",
+            "1961",
+            "Đại học Lô-mô-nô-xốp",
+            "Sô-xta-cô-vích"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Liên Xô đứng đầu kinh tế vượt Mỹ",
+            "Mỹ phóng vệ tinh nhân tạo trước Liên Xô"
+          ]
+        },
+        {
+          "id": "b10-q7-eastern-europe-achievements",
+          "concept": "Thành tựu xây dựng nhà nước dân chủ nhân dân, tăng trưởng kinh tế qua SEV và phúc lợi ở Đông Âu",
+          "requiredKeywords": [
+            "nhà nước dân chủ nhân dân",
+            "SEV",
+            "Tiệp Khắc",
+            "Cộng hoà Dân chủ Đức",
+            "y tế miễn phí"
+          ],
+          "synonyms": [
+            "1944 – 1945",
+            "1950 – 1975",
+            "33% sản xuất công nghiệp thế giới",
+            "nông trang hoá",
+            "quốc hữu hoá",
+            "giáo dục phát triển"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Đông Âu không có tăng trưởng kinh tế giai đoạn 1950–1975",
+            "Đông Âu gia nhập kế hoạch Mác-san"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-10-lien-xo-dong-au-1945-1991-b10-q8",
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sourceQuestionId": "b10-q8",
+      "prompt": "Giải thích nguyên nhân sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và các nước Đông Âu (1989 – 1991) trên các mặt kinh tế, chính trị, xã hội và đối ngoại; chỉ ra tác động đối với không gian lãnh thổ của 11 nước SNG năm 1991.",
+      "rubricNodes": [
+        {
+          "id": "b10-q8-economic-social-roots",
+          "concept": "Nguyên nhân kinh tế – xã hội: mất cân đối, lệ thuộc dầu mỏ, giá dầu lao dốc và đời sống suy giảm",
+          "requiredKeywords": [
+            "thiên lệch công nghiệp nặng",
+            "lệ thuộc dầu mỏ",
+            "giá dầu lao dốc",
+            "đời sống suy giảm"
+          ],
+          "synonyms": [
+            "thiếu hàng tiêu dùng",
+            "nhập khẩu lương thực",
+            "thu nhập quốc dân giảm 10%",
+            "nợ nước ngoài tăng",
+            "biểu tình 1988"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "kinh tế Liên Xô năm 1990 tăng trưởng vượt bậc",
+            "không thiếu hàng tiêu dùng"
+          ]
+        },
+        {
+          "id": "b10-q8-political-foreign-collapse",
+          "concept": "Nguyên nhân chính trị – đối ngoại: tham nhũng, thiếu dân chủ, cải tổ thất bại và giải thể liên minh",
+          "requiredKeywords": [
+            "M. Goóc-ba-chốp",
+            "cải tổ thất bại",
+            "tham nhũng",
+            "thiếu dân chủ",
+            "SEV",
+            "Vác-sa-va"
+          ],
+          "synonyms": [
+            "vi phạm pháp chế",
+            "đảo chính tháng 8 – 1991",
+            "Bức tường Béc-lin 9 – 11 – 1989",
+            "28 – 6 – 1991",
+            "1 – 7 – 1991"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "công cuộc cải tổ năm 1985 thành công rực rỡ",
+            "SEV và Vác-sa-va vẫn tồn tại sau năm 1991"
+          ]
+        },
+        {
+          "id": "b10-q8-cis-territorial-impact",
+          "concept": "Sự tan rã Liên bang Xô viết tháng 12 – 1991 và không gian lãnh thổ 11 nước SNG",
+          "requiredKeywords": [
+            "21 – 12 – 1991",
+            "SNG",
+            "11 nước cộng hoà",
+            "25 – 12 – 1991"
+          ],
+          "synonyms": [
+            "Cộng đồng các quốc gia độc lập",
+            "Hiệp định giải tán Liên bang Xô viết",
+            "Liên bang Nga",
+            "U-crai-na",
+            "Bê-la-rút",
+            "Ca-dắc-x-tan",
+            "thay đổi bản đồ chính trị"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "Liên bang Xô viết tan rã năm 1985",
+            "SNG chỉ gồm 3 nước"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
     }
   ]
 }
