@@ -1,0 +1,1158 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bai-5-phong-trao-1918-1930",
+  "title": "Bài 5. Phong trào dân tộc dân chủ những năm 1918 – 1930",
+  "grade": "Khối 9",
+  "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 5, trang 26–28 (NXB Giáo dục Việt Nam)",
+  "era": "1918–1930",
+  "revision": 1,
+  "timeline": [
+    {
+      "year": "1919",
+      "event": "Giai cấp tư sản phát động phong trào “chấn hưng nội hoá, bài trừ ngoại hoá”; công nhân, thuỷ thủ tàu Sác-ne (Charner) ở cảng Hải Phòng đòi tăng lương",
+      "sectionId": "sec-1",
+      "timeLabel": "1919"
+    },
+    {
+      "year": "1922",
+      "event": "Viên chức các sở công thương ở Bắc Kỳ và 600 công nhân thợ nhuộm Sài Gòn – Chợ Lớn bãi công",
+      "sectionId": "sec-2",
+      "timeLabel": "1922"
+    },
+    {
+      "year": "1923",
+      "event": "Tư sản và địa chủ chống tư bản Pháp độc quyền cảng Sài Gòn và xuất cảng lúa gạo ở Nam Kỳ; tầng lớp trí thức lập tổ chức Thanh niên cao vọng; công nhân nhà máy xi măng Hải Phòng, sợi Nam Định, rượu Hà Nội đấu tranh (1923 – 1924)",
+      "sectionId": "sec-1",
+      "timeLabel": "1923–1924"
+    },
+    {
+      "year": "1925",
+      "event": "Thành lập Việt Nam Nghĩa đoàn, Hội Phục Việt; phong trào cả nước đòi thả Phan Bội Châu; công nhân xưởng Ba Son ở cảng Sài Gòn bãi công dưới sự lãnh đạo của Công hội đỏ",
+      "sectionId": "sec-2",
+      "timeLabel": "1925"
+    },
+    {
+      "year": "1926",
+      "event": "Lập Đảng Thanh niên; ngày 4 – 4 – 1926 diễn ra đám tang, lễ truy điệu và để tang Phan Châu Trinh trên cả nước; công nhân nhà máy sợi Nam Định và đồn điền Phú Riềng đấu tranh (1926 – 1927)",
+      "sectionId": "sec-1",
+      "timeLabel": "1926–1927"
+    },
+    {
+      "year": "1927",
+      "event": "Việt Nam Quốc dân đảng thành lập do Nguyễn Thái Học, Phó Đức Chính sáng lập (tiền thân từ Nam đồng thư xã)",
+      "sectionId": "sec-3",
+      "timeLabel": "1927"
+    },
+    {
+      "year": "1928",
+      "event": "Ngày 14 – 7 – 1928, Tân Việt Cách mạng đảng thành lập (tiền thân từ Hội Phục Việt); công nhân nhà máy sửa chữa xe lửa Trường Thi (Vinh) đấu tranh (1928 – 1929)",
+      "sectionId": "sec-4",
+      "timeLabel": "1928–1929"
+    },
+    {
+      "year": "1929",
+      "event": "Tháng 2 – 1929, xảy ra vụ ám sát Ba-danh (Bazin) ở Hà Nội; thực dân Pháp tổ chức nhiều cuộc vây ráp, khủng bố Việt Nam Quốc dân đảng",
+      "sectionId": "sec-3",
+      "timeLabel": "2–1929"
+    },
+    {
+      "year": "1930",
+      "event": "Đêm 9 – 2 – 1930, Việt Nam Quốc dân đảng phát động khởi nghĩa Yên Bái cùng Phú Thọ, Sơn Tây, Hải Dương, Thái Bình nhưng thất bại",
+      "sectionId": "sec-3",
+      "timeLabel": "9–2–1930"
+    }
+  ],
+  "scenes3D": [],
+  "fallback2D": {
+    "mode": "timeline_documentary",
+    "coverImage": "lessons/default-heritage.webp",
+    "summary": "Giai đoạn 1918 – 1930 chứng kiến sự bùng nổ của phong trào dân tộc dân chủ với nhiều giai cấp, tầng lớp tham gia: từ phong trào tư sản, trí thức đòi thả Phan Bội Châu (1925) và để tang Phan Châu Trinh (1926), bước chuyển mình có tổ chức của giai cấp công nhân với cuộc bãi công xưởng Ba Son (1925), đến sự ra đời và hoạt động của Việt Nam Quốc dân đảng (1927) và Tân Việt Cách mạng đảng (1928).",
+    "stepImages": [
+      "lessons/default-heritage.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "ch1-b1",
+        "order": 0,
+        "timeLabel": "1918–1923",
+        "title": "Chương 1 · Nguyên nhân — Cuộc khai thác thuộc địa lần thứ hai và ngọn gió mới",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch1-b2",
+        "order": 1,
+        "timeLabel": "1919–1926",
+        "title": "Chương 1 · Diễn biến — Báo chí, hội đoàn và tiếng trống đòi thả Phan Bội Châu, để tang Phan Châu Trinh",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch1-b3",
+        "order": 2,
+        "timeLabel": "1925–1926",
+        "title": "Chương 1 · Hậu quả — Lòng yêu nước lan rộng khắp ba miền trước làn sóng đàn áp",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch2-b1",
+        "order": 3,
+        "timeLabel": "1919–1924",
+        "title": "Chương 2 · Nguyên nhân — Đời thợ cơ cực từ tàu Sác-ne đến xưởng Ba Son",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch2-b2",
+        "order": 4,
+        "timeLabel": "1925–1929",
+        "title": "Chương 2 · Diễn biến — Bãi công xưởng Ba Son dưới ngọn cờ Công hội đỏ",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch2-b3",
+        "order": 5,
+        "timeLabel": "1925–1929",
+        "title": "Chương 2 · Hậu quả — Giai cấp công nhân bước vào đấu tranh có tổ chức và mục đích chính trị",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch3-b1",
+        "order": 6,
+        "timeLabel": "1927–2–1929",
+        "title": "Chương 3 · Nguyên nhân — Sự ra đời của Việt Nam Quốc dân đảng và vụ ám sát Ba-danh",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch3-b2",
+        "order": 7,
+        "timeLabel": "9–2–1930",
+        "title": "Chương 3 · Diễn biến — Đêm khởi nghĩa Yên Bái và các tỉnh Bắc Kỳ",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch3-b3",
+        "order": 8,
+        "timeLabel": "1930",
+        "title": "Chương 3 · Hậu quả — Khí phách Nguyễn Thái Học và tiếng vọng Yên Bái tới Pa-ri",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch4-b1",
+        "order": 9,
+        "timeLabel": "14–7–1928",
+        "title": "Chương 4 · Nguyên nhân — Từ Hội Phục Việt đến Tân Việt Cách mạng đảng ở Trung Kỳ",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch4-b2",
+        "order": 10,
+        "timeLabel": "1928–1929",
+        "title": "Chương 4 · Diễn biến — Phổ biến sách báo tiến bộ và cuộc phân hoá trước tư tưởng mác-xít",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "ch4-b3",
+        "order": 11,
+        "timeLabel": "1929–1930",
+        "title": "Chương 4 · Hậu quả — Chuẩn bị cho một chính đảng kiểu mới theo chủ nghĩa Mác – Lê-nin",
+        "visualCue": "lessons/default-heritage.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "ch1-b1",
+        "timeSec": 0,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch1-b2",
+        "timeSec": 12,
+        "zoom": 1.07,
+        "panX": 0.04,
+        "panY": -0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch1-b3",
+        "timeSec": 26,
+        "zoom": 1.1,
+        "panX": -0.03,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch2-b1",
+        "timeSec": 37,
+        "zoom": 1.02,
+        "panX": 0.05,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch2-b2",
+        "timeSec": 49,
+        "zoom": 1.12,
+        "panX": -0.06,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch2-b3",
+        "timeSec": 63,
+        "zoom": 1.06,
+        "panX": 0.03,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch3-b1",
+        "timeSec": 74,
+        "zoom": 1.03,
+        "panX": -0.04,
+        "panY": -0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch3-b2",
+        "timeSec": 86,
+        "zoom": 1.11,
+        "panX": 0.06,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch3-b3",
+        "timeSec": 99,
+        "zoom": 1.05,
+        "panX": -0.02,
+        "panY": 0.04,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch4-b1",
+        "timeSec": 111,
+        "zoom": 1.01,
+        "panX": 0.04,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch4-b2",
+        "timeSec": 122,
+        "zoom": 1.08,
+        "panX": -0.05,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "ch4-b3",
+        "timeSec": 134,
+        "zoom": 1.12,
+        "panX": 0.02,
+        "panY": -0.03,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "ch1-b1",
+        "startSec": 0,
+        "endSec": 12,
+        "text": "Tôi là Trần Văn Minh, năm nay 24 tuổi, làm thợ máy ở xưởng đóng tàu Ba Son bên cảng Sài Gòn. Sau Chiến tranh thế giới thứ nhất, thực dân Pháp ráo riết khai thác thuộc địa lần thứ hai, nhưng hơi thở Cách mạng tháng Mười Nga và Quốc tế Cộng sản cũng đang thổi bùng lửa yêu nước khắp nơi."
+      },
+      {
+        "sceneId": "ch1-b2",
+        "startSec": 12,
+        "endSec": 26,
+        "text": "Ngoài bến cảng, tôi chứng kiến giới tư sản kêu gọi “chấn hưng nội hoá, bài trừ ngoại hoá” năm 1919 rồi cùng địa chủ chống độc quyền cảng Sài Gòn và xuất cảng lúa gạo Nam Kỳ năm 1923. Còn học sinh, trí thức thì ra báo Chuông rè, An Nam trẻ, mở Cường học thư xã, Nam đồng thư xã và lập Thanh niên cao vọng, Việt Nam Nghĩa đoàn, Hội Phục Việt, Đảng Thanh niên."
+      },
+      {
+        "sceneId": "ch1-b3",
+        "startSec": 26,
+        "endSec": 37,
+        "text": "Chưa bao giờ tôi thấy cả nước sục sôi đến thế: năm 1925, hàng vạn cuốn “Tập án Phan Bội Châu” do Thực nghiệp Dân báo in phát hành đòi thả cụ; sang ngày 4 tháng 4 năm 1926, đám tang cụ Phan Châu Trinh biến thành quốc lễ ở Nam Kỳ, học sinh bãi khoá phản đối lệnh cấm để tang của thực dân Pháp."
+      },
+      {
+        "sceneId": "ch2-b1",
+        "startSec": 37,
+        "endSec": 49,
+        "text": "Trong những phân xưởng nồng mùi dầu mỡ, anh em thợ chúng tôi nghe tin từ năm 1919 thuỷ thủ tàu Sác-ne ở Hải Phòng đòi tăng lương, năm 1922 có 600 thợ nhuộm Sài Gòn – Chợ Lớn và viên chức Bắc Kỳ bãi công, rồi năm 1923–1924 đến lượt thợ xi măng Hải Phòng, sợi Nam Định, rượu Hà Nội vùng lên."
+      },
+      {
+        "sceneId": "ch2-b2",
+        "startSec": 49,
+        "endSec": 63,
+        "text": "Mùa thu năm 1925, ngay tại xưởng Ba Son nơi tôi làm việc, dưới sự lãnh đạo của Công hội đỏ, chúng tôi đồng loạt hạ búa bãi công! Không chỉ đòi tăng lương, chúng tôi quyết giữ chân chiến hạm Pháp không cho chở lính sang đàn áp cách mạng Trung Quốc."
+      },
+      {
+        "sceneId": "ch2-b3",
+        "startSec": 63,
+        "endSec": 74,
+        "text": "Khi xưởng Ba Son thắng lợi, tim tôi đập rộn ràng: thợ thuyền không còn đấu tranh lẻ tẻ nữa mà đã có tổ chức và mục đích chính trị rõ ràng. Ngọn lửa ấy tiếp tục lan sang nhà máy sợi Nam Định, đồn điền Phú Riềng năm 1926–1927 và nhà máy xe lửa Trường Thi ở Vinh năm 1928–1929."
+      },
+      {
+        "sceneId": "ch3-b1",
+        "startSec": 74,
+        "endSec": 86,
+        "text": "Từ những hội đoàn công khai, các chính đảng bí mật dần xuất hiện. Ngoài Bắc Kỳ, năm 1927, ông Nguyễn Thái Học và Phó Đức Chính sáng lập Việt Nam Quốc dân đảng từ tiền thân Nam đồng thư xã, đặt mục tiêu đánh đuổi giặc Pháp, thiết lập dân quyền."
+      },
+      {
+        "sceneId": "ch3-b2",
+        "startSec": 86,
+        "endSec": 99,
+        "text": "Tháng 2 năm 1929, sau vụ ám sát tên trùm mộ phu Ba-danh ở Hà Nội, thực dân Pháp mở hàng loạt cuộc vây ráp, khủng bố dữ dội. Bị đẩy vào thế bị động, đêm 9 tháng 2 năm 1930, Nguyễn Thái Học hạ lệnh khởi nghĩa Yên Bái cùng Phú Thọ, Sơn Tây, Hải Dương, Thái Bình — nhưng tất cả đều thất bại."
+      },
+      {
+        "sceneId": "ch3-b3",
+        "startSec": 99,
+        "endSec": 111,
+        "text": "Tôi lặng người khi đọc lời bất hủ của Nguyễn Thái Học trước khi lên đoạn đầu đài: “Không thành công thì cũng thành nhân”. Ngay tại Pa-ri tháng 6 năm 1930, nhà thơ Lu-i A-ra-gông viết trên tờ La Commune rằng lưỡi kiếm đao phủ không thể khuất phục dân tộc Việt Nam."
+      },
+      {
+        "sceneId": "ch4-b1",
+        "startSec": 111,
+        "endSec": 122,
+        "text": "Ở dải đất Trung Kỳ, ngày 14 tháng 7 năm 1928, từ tiền thân Hội Phục Việt, Tân Việt Cách mạng đảng ra đời với chủ trương đánh đổ đế quốc, thiết lập xã hội bình đẳng, bác ái."
+      },
+      {
+        "sceneId": "ch4-b2",
+        "startSec": 122,
+        "endSec": 134,
+        "text": "Anh em liên lạc kể lại rằng đảng Tân Việt phổ biến sách báo tiến bộ, mở lớp huấn luyện, lãnh đạo nhiều cuộc đấu tranh của học sinh, tiểu thương và công nhân. Nhưng trước sức hút của tư tưởng mác-xít, nội bộ Tân Việt nhanh chóng phân hoá."
+      },
+      {
+        "sceneId": "ch4-b3",
+        "startSec": 134,
+        "endSec": 145,
+        "text": "Một số đảng viên Tân Việt sớm gia nhập Hội Việt Nam Cách mạng Thanh niên, số còn lại tích cực chuẩn bị thành lập một đảng kiểu mới theo chủ nghĩa Mác – Lê-nin. Đứng bên bến cảng Sài Gòn, tôi tin chắc thời khắc ra đời của chính đảng vô sản đã rất gần."
+      }
+    ],
+    "narrationText": "Tôi là Trần Văn Minh, năm nay 24 tuổi, làm thợ máy ở xưởng đóng tàu Ba Son bên cảng Sài Gòn. Sau Chiến tranh thế giới thứ nhất, thực dân Pháp ráo riết khai thác thuộc địa lần thứ hai, nhưng hơi thở Cách mạng tháng Mười Nga và Quốc tế Cộng sản cũng đang thổi bùng lửa yêu nước khắp nơi. Ngoài bến cảng, tôi chứng kiến giới tư sản kêu gọi “chấn hưng nội hoá, bài trừ ngoại hoá” năm 1919 rồi cùng địa chủ chống độc quyền cảng Sài Gòn và xuất cảng lúa gạo Nam Kỳ năm 1923. Còn học sinh, trí thức thì ra báo Chuông rè, An Nam trẻ, mở Cường học thư xã, Nam đồng thư xã và lập Thanh niên cao vọng, Việt Nam Nghĩa đoàn, Hội Phục Việt, Đảng Thanh niên. Chưa bao giờ tôi thấy cả nước sục sôi đến thế: năm 1925, hàng vạn cuốn “Tập án Phan Bội Châu” do Thực nghiệp Dân báo in phát hành đòi thả cụ; sang ngày 4 tháng 4 năm 1926, đám tang cụ Phan Châu Trinh biến thành quốc lễ ở Nam Kỳ, học sinh bãi khoá phản đối lệnh cấm để tang của thực dân Pháp.\n\nTrong những phân xưởng nồng mùi dầu mỡ, anh em thợ chúng tôi nghe tin từ năm 1919 thuỷ thủ tàu Sác-ne ở Hải Phòng đòi tăng lương, năm 1922 có 600 thợ nhuộm Sài Gòn – Chợ Lớn và viên chức Bắc Kỳ bãi công, rồi năm 1923–1924 đến lượt thợ xi măng Hải Phòng, sợi Nam Định, rượu Hà Nội vùng lên. Mùa thu năm 1925, ngay tại xưởng Ba Son nơi tôi làm việc, dưới sự lãnh đạo của Công hội đỏ, chúng tôi đồng loạt hạ búa bãi công! Không chỉ đòi tăng lương, chúng tôi quyết giữ chân chiến hạm Pháp không cho chở lính sang đàn áp cách mạng Trung Quốc. Khi xưởng Ba Son thắng lợi, tim tôi đập rộn ràng: thợ thuyền không còn đấu tranh lẻ tẻ nữa mà đã có tổ chức và mục đích chính trị rõ ràng. Ngọn lửa ấy tiếp tục lan sang nhà máy sợi Nam Định, đồn điền Phú Riềng năm 1926–1927 và nhà máy xe lửa Trường Thi ở Vinh năm 1928–1929.\n\nTừ những hội đoàn công khai, các chính đảng bí mật dần xuất hiện. Ngoài Bắc Kỳ, năm 1927, ông Nguyễn Thái Học và Phó Đức Chính sáng lập Việt Nam Quốc dân đảng từ tiền thân Nam đồng thư xã, đặt mục tiêu đánh đuổi giặc Pháp, thiết lập dân quyền. Tháng 2 năm 1929, sau vụ ám sát tên trùm mộ phu Ba-danh ở Hà Nội, thực dân Pháp mở hàng loạt cuộc vây ráp, khủng bố dữ dội. Bị đẩy vào thế bị động, đêm 9 tháng 2 năm 1930, Nguyễn Thái Học hạ lệnh khởi nghĩa Yên Bái cùng Phú Thọ, Sơn Tây, Hải Dương, Thái Bình — nhưng tất cả đều thất bại. Tôi lặng người khi đọc lời bất hủ của Nguyễn Thái Học trước khi lên đoạn đầu đài: “Không thành công thì cũng thành nhân”. Ngay tại Pa-ri tháng 6 năm 1930, nhà thơ Lu-i A-ra-gông viết trên tờ La Commune rằng lưỡi kiếm đao phủ không thể khuất phục dân tộc Việt Nam.\n\nỞ dải đất Trung Kỳ, ngày 14 tháng 7 năm 1928, từ tiền thân Hội Phục Việt, Tân Việt Cách mạng đảng ra đời với chủ trương đánh đổ đế quốc, thiết lập xã hội bình đẳng, bác ái. Anh em liên lạc kể lại rằng đảng Tân Việt phổ biến sách báo tiến bộ, mở lớp huấn luyện, lãnh đạo nhiều cuộc đấu tranh của học sinh, tiểu thương và công nhân. Nhưng trước sức hút của tư tưởng mác-xít, nội bộ Tân Việt nhanh chóng phân hoá. Một số đảng viên Tân Việt sớm gia nhập Hội Việt Nam Cách mạng Thanh niên, số còn lại tích cực chuẩn bị thành lập một đảng kiểu mới theo chủ nghĩa Mác – Lê-nin. Đứng bên bến cảng Sài Gòn, tôi tin chắc thời khắc ra đời của chính đảng vô sản đã rất gần.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "b5-q1",
+      "prompt": "Giai cấp tư sản Việt Nam đi đầu trong phong trào nào vào năm 1919?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b5-q1-a",
+          "text": "Phong trào “chấn hưng nội hoá, bài trừ ngoại hoá”",
+          "isCorrect": true,
+          "explanation": "Chính xác. Năm 1919, giai cấp tư sản đi đầu phát động phong trào “chấn hưng nội hoá, bài trừ ngoại hoá” nhằm cạnh tranh kinh tế với tư bản nước ngoài."
+        },
+        {
+          "id": "b5-q1-b",
+          "text": "Phong trào đấu tranh chống độc quyền cảng Sài Gòn",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Cuộc đấu tranh chống tư bản Pháp độc quyền cảng Sài Gòn và xuất cảng lúa gạo ở Nam Kỳ diễn ra vào năm 1923, có sự tham gia của cả địa chủ."
+        },
+        {
+          "id": "b5-q1-c",
+          "text": "Cuộc bãi công của thợ máy xưởng đóng tàu Ba Son",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Cuộc bãi công xưởng Ba Son diễn ra năm 1925 do công nhân thực hiện dưới sự lãnh đạo của Công hội đỏ."
+        },
+        {
+          "id": "b5-q1-d",
+          "text": "Phong trào đòi thả Phan Bội Châu trên toàn quốc",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Phong trào đòi thả Phan Bội Châu diễn ra sôi nổi vào năm 1925 với nòng cốt là trí thức, học sinh, sinh viên và báo chí yêu nước."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b5-q2",
+      "prompt": "Hai cuộc đấu tranh tiêu biểu có tiếng vang nhất của tầng lớp trí thức, học sinh, sinh viên và nhân dân cả nước trong những năm 1925 – 1926 là gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b5-q2-a",
+          "text": "Bãi công ở tàu Sác-ne (Hải Phòng) và nhà máy sợi Nam Định",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Đây là các cuộc đấu tranh thuộc phong trào công nhân (1919 và 1923 – 1924, 1926 – 1927), không phải phong trào của trí thức, học sinh, sinh viên năm 1925 – 1926."
+        },
+        {
+          "id": "b5-q2-b",
+          "text": "Đòi nhà cầm quyền Pháp thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926)",
+          "isCorrect": true,
+          "explanation": "Chính xác. Hai sự kiện đòi thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926) đã tạo tiếng vang rộng lớn khắp cả nước."
+        },
+        {
+          "id": "b5-q2-c",
+          "text": "Ám sát Ba-danh ở Hà Nội và khởi nghĩa Yên Bái",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Vụ ám sát Ba-danh (2 – 1929) và khởi nghĩa Yên Bái (9 – 2 – 1930) là hoạt động của Việt Nam Quốc dân đảng vào giai đoạn sau."
+        },
+        {
+          "id": "b5-q2-d",
+          "text": "Thành lập Nam đồng thư xã và Cường học thư xã",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Đây là hai nhà xuất bản truyền bá tư tưởng yêu nước, tiến bộ, chưa phải hai cuộc đấu tranh quần chúng có tiếng vang lớn nhất năm 1925 – 1926."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b5-q3",
+      "prompt": "Điểm mới căn bản của cuộc bãi công công nhân xưởng Ba Son (1925) so với các cuộc đấu tranh công nhân trước đó là gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b5-q3-a",
+          "text": "Chỉ dừng lại ở yêu cầu đòi tăng lương và giảm giờ làm trong xưởng",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Ngoài đòi quyền lợi kinh tế, công nhân Ba Son còn nhằm mục tiêu chính trị là ngăn cản tàu chiến Pháp chở lính sang đàn áp cách mạng Trung Quốc."
+        },
+        {
+          "id": "b5-q3-b",
+          "text": "Diễn ra tự phát, không có tổ chức lãnh đạo cụ thể",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Cuộc bãi công Ba Son diễn ra có tổ chức dưới sự lãnh đạo của Công hội đỏ."
+        },
+        {
+          "id": "b5-q3-c",
+          "text": "Chứng tỏ giai cấp công nhân đã bắt đầu đấu tranh có tổ chức và có mục đích chính trị rõ ràng",
+          "isCorrect": true,
+          "explanation": "Chính xác. Dưới sự lãnh đạo của Công hội đỏ, công nhân Ba Son bãi công ngăn tàu chiến Pháp sang đàn áp cách mạng Trung Quốc, đánh dấu bước chuyển sang đấu tranh có tổ chức và có mục đích chính trị rõ ràng."
+        },
+        {
+          "id": "b5-q3-d",
+          "text": "Là cuộc khởi nghĩa vũ trang đầu tiên của công nhân chống thực dân Pháp",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Hình thức đấu tranh tại xưởng Ba Son là bãi công của thợ máy đóng tàu, không phải khởi nghĩa vũ trang."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b5-q4",
+      "prompt": "Hãy sắp xếp các sự kiện sau đây theo đúng trình tự thời gian từ năm 1919 đến năm 1930:",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b5-q4-a",
+          "text": "Công nhân tàu Sác-ne đòi tăng lương (1919) → Bãi công xưởng Ba Son (1925) → Thành lập Việt Nam Quốc dân đảng (1927) → Thành lập Tân Việt Cách mạng đảng (1928) → Khởi nghĩa Yên Bái (1930)",
+          "isCorrect": true,
+          "explanation": "Chính xác. Trình tự chuẩn xác theo SGK: tàu Sác-ne (1919) → xưởng Ba Son (1925) → Việt Nam Quốc dân đảng (1927) → Tân Việt Cách mạng đảng (14 – 7 – 1928) → Khởi nghĩa Yên Bái (đêm 9 – 2 – 1930)."
+        },
+        {
+          "id": "b5-q4-b",
+          "text": "Bãi công xưởng Ba Son (1925) → Công nhân tàu Sác-ne đòi tăng lương (1919) → Thành lập Việt Nam Quốc dân đảng (1927) → Thành lập Tân Việt Cách mạng đảng (1928) → Khởi nghĩa Yên Bái (1930)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự. Cuộc đấu tranh trên tàu Sác-ne (1919) diễn ra trước cuộc bãi công xưởng Ba Son (1925)."
+        },
+        {
+          "id": "b5-q4-c",
+          "text": "Công nhân tàu Sác-ne đòi tăng lương (1919) → Bãi công xưởng Ba Son (1925) → Thành lập Tân Việt Cách mạng đảng (1928) → Thành lập Việt Nam Quốc dân đảng (1927) → Khởi nghĩa Yên Bái (1930)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự. Việt Nam Quốc dân đảng thành lập năm 1927, trước Tân Việt Cách mạng đảng (14 – 7 – 1928)."
+        },
+        {
+          "id": "b5-q4-d",
+          "text": "Công nhân tàu Sác-ne đòi tăng lương (1919) → Thành lập Việt Nam Quốc dân đảng (1927) → Khởi nghĩa Yên Bái (1930) → Bãi công xưởng Ba Son (1925) → Thành lập Tân Việt Cách mạng đảng (1928)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự. Khởi nghĩa Yên Bái diễn ra vào đêm 9 – 2 – 1930, là mốc cuối cùng trong chuỗi sự kiện."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b5-q5",
+      "prompt": "Sự kiện trực tiếp khiến thực dân Pháp mở nhiều cuộc vây ráp, khủng bố Việt Nam Quốc dân đảng và đẩy tổ chức này vào thế bị động phải phát động khởi nghĩa Yên Bái là gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "b5-q5-a",
+          "text": "Vụ ám sát Ba-danh (Bazin) – trùm mộ phu cho các đồn điền cao su tại Hà Nội (tháng 2 – 1929)",
+          "isCorrect": true,
+          "explanation": "Chính xác. Sau vụ ám sát Ba-danh tháng 2 – 1929 ở Hà Nội, thực dân Pháp vây ráp, đàn áp dữ dội khiến Nguyễn Thái Học rơi vào thế bị động và quyết định khởi nghĩa Yên Bái đêm 9 – 2 – 1930."
+        },
+        {
+          "id": "b5-q5-b",
+          "text": "Sự ra đời của nhà xuất bản Nam đồng thư xã ở Bắc Kỳ",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Nam đồng thư xã là tiền thân của Việt Nam Quốc dân đảng (1927), không phải nguyên nhân trực tiếp gây ra cuộc vây ráp năm 1929."
+        },
+        {
+          "id": "b5-q5-c",
+          "text": "Cuộc bãi công của công nhân nhà máy sửa chữa xe lửa Trường Thi (Vinh)",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Cuộc đấu tranh ở nhà máy xe lửa Trường Thi (1928 – 1929) thuộc phong trào công nhân ở Trung Kỳ."
+        },
+        {
+          "id": "b5-q5-d",
+          "text": "Cuộc bãi khoá của học sinh trong lễ truy điệu Phan Châu Trinh",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Sự kiện để tang Phan Châu Trinh diễn ra năm 1926, trước khi Việt Nam Quốc dân đảng thành lập."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b5-q6",
+      "prompt": "Xu hướng chuyển biến quan trọng của Tân Việt Cách mạng đảng trong quá trình hoạt động ở những năm cuối thập niên 1920 là gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b5-q6-a",
+          "text": "Sáp nhập vào Việt Nam Quốc dân đảng để khởi nghĩa ở Bắc Kỳ",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Tân Việt Cách mạng đảng hoạt động chủ yếu ở Trung Kỳ và chịu ảnh hưởng của tư tưởng mác-xít, không sáp nhập vào Việt Nam Quốc dân đảng."
+        },
+        {
+          "id": "b5-q6-b",
+          "text": "Phân hoá trước ảnh hưởng tư tưởng mác-xít: một số gia nhập Hội Việt Nam Cách mạng Thanh niên, số còn lại chuẩn bị thành lập đảng kiểu mới theo chủ nghĩa Mác – Lê-nin",
+          "isCorrect": true,
+          "explanation": "Chính xác. Dưới ảnh hưởng tư tưởng mác-xít, Tân Việt phân hoá: một bộ phận gia nhập Hội Việt Nam Cách mạng Thanh niên, bộ phận còn lại tích cực chuẩn bị thành lập đảng kiểu mới theo chủ nghĩa Mác – Lê-nin."
+        },
+        {
+          "id": "b5-q6-c",
+          "text": "Chuyển hẳn sang đấu tranh kinh tế đòi độc quyền xuất cảng lúa gạo ở Nam Kỳ",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Phong trào chống độc quyền xuất cảng lúa gạo ở Nam Kỳ (1923) là của giai cấp tư sản và địa chủ."
+        },
+        {
+          "id": "b5-q6-d",
+          "text": "Tự giải tán ngay sau khi thành lập ngày 14 – 7 – 1928",
+          "isCorrect": false,
+          "explanation": "Chưa đúng. Sau ngày 14 – 7 – 1928, tổ chức này hoạt động tích cực trong việc phổ biến sách báo tiến bộ, mở lớp huấn luyện và lãnh đạo đấu tranh rồi phân hoá theo hướng mác-xít."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b5-q7",
+      "prompt": "Tại sao sự kiện đấu tranh đòi thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926) lại có ý nghĩa quan trọng đối với phong trào dân tộc dân chủ những năm 1918 – 1930?",
+      "type": "open_discussion",
+      "bloomLevel": "understand",
+      "sectionId": "sec-1",
+      "guide": "Gợi mở thảo luận: Hai sự kiện thu hút đông đảo các tầng lớp nhân dân (nhất là trí thức, học sinh, sinh viên, báo chí như Thực nghiệp Dân báo in 20 000 bản Tập án Phan Bội Châu) trên quy mô cả nước; thể hiện tinh thần yêu nước mạnh mẽ, lòng tôn kính các nhà chí sĩ và thái độ bất khuất trước lệnh cấm của thực dân Pháp (học sinh bãi khoá); đồng thời rèn luyện quần chúng, tạo tiền đề ra đời các tổ chức cách mạng về sau.",
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b5-q8",
+      "prompt": "So sánh điểm giống và khác nhau giữa Việt Nam Quốc dân đảng và Tân Việt Cách mạng đảng; theo em, vì sao Việt Nam Quốc dân đảng không thể thành công?",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "guide": "Gợi mở thảo luận: Điểm giống: đều ra đời từ các hội đoàn yêu nước công khai (Nam đồng thư xã, Hội Phục Việt), cùng mục tiêu đánh đổ đế quốc Pháp giành độc lập. Điểm khác: Việt Nam Quốc dân đảng (1927, Bắc Kỳ, Nguyễn Thái Học – Phó Đức Chính) đấu tranh bạo động ám sát (vụ Ba-danh) và khởi nghĩa Yên Bái bị động (9 – 2 – 1930); Tân Việt Cách mạng đảng (14 – 7 – 1928, Trung Kỳ) tuyên truyền sách báo, mở lớp huấn luyện, chịu ảnh hưởng tư tưởng mác-xít và phân hoá tiến tới thành lập đảng kiểu mới. Việt Nam Quốc dân đảng thất bại vì bị thực dân Pháp khủng bố gắt gao sau vụ Ba-danh, khởi nghĩa trong thế bị động, lực lượng chưa đủ mạnh và thiếu đường lối cách mạng khoa học vững chắc.",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 5, trang 26–28",
+    "sourceFile": "content/raw-sgk/ls9/bai-05-phong-trao-1918-1930.md",
+    "pages": "trang 26–28",
+    "reviewFlags": [
+      "Bản nháp sinh tự động từ SGK gốc trong docs/sources/, chờ giáo viên bộ môn thẩm định HITL.",
+      "Giữ nguyên cách phiên âm chuẩn SGK: Sác-ne (Charner), Ba-danh (Bazin), Lu-i A-ra-gông (Louis Aragon), La Commune, Pa-ri, mác-xít, Mác – Lê-nin.",
+      "Nhân vật kể chuyện góc nhìn thứ nhất Trần Văn Minh là nhân chứng hư cấu sư phạm phục vụ Storytime POV, không phải nhân vật lịch sử thật."
+    ]
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 1,
+    "id": "bai-5-phong-trao-1918-1930",
+    "era": "1918–1930",
+    "title": "Bài 5. Phong trào dân tộc dân chủ những năm 1918 – 1930",
+    "subtitle": "Sức bật của các giai cấp, phong trào công nhân Ba Son và sự ra đời các tổ chức cách mạng",
+    "year": "1918–1930",
+    "teacher": "Tổ Lịch sử 9",
+    "class": "Lớp 9A1",
+    "date": "2026-10-25",
+    "subject": "Lịch sử",
+    "grade": "Khối 9",
+    "period": "Tiết 5 · 45 phút",
+    "objectives": "Mô tả được những nét chính của phong trào dân tộc dân chủ những năm 1918 – 1930, phong trào công nhân và hoạt động của Việt Nam Quốc dân đảng, Tân Việt Cách mạng đảng.",
+    "focusQuestion": "Vì sao phong trào công nhân xưởng Ba Son (1925) và sự phân hoá của Tân Việt Cách mạng đảng lại mở ra bước ngoặt cho phong trào yêu nước Việt Nam những năm 1918 – 1930?",
+    "status": "Đã dạy",
+    "isPilot": false,
+    "disclaimer": "Nội dung minh hoạ, chưa được chuyên gia duyệt",
+    "simulationDisclaimer": "ĐÂY LÀ MÔ PHỎNG DỰA TRÊN GIẢ ĐỊNH TOÁN HỌC MINH HOẠ, KHÔNG PHẢI SỰ THẬT LỊCH SỬ.",
+    "introSummary": "Từ năm 1918 đến năm 1930, trước cuộc khai thác thuộc địa lần thứ hai của thực dân Pháp và ảnh hưởng của Cách mạng tháng Mười Nga, phong trào dân tộc dân chủ Việt Nam diễn ra sôi nổi với sự tham gia của tư sản, địa chủ, trí thức, học sinh, sinh viên, công nhân và các tổ chức cách mạng mới.",
+    "explorationMode": "storytime_pov",
+    "sourceCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 5, trang 26–28",
+    "atlasPlaceIds": [
+      "ben-nha-rong",
+      "hoa-lo"
+    ],
+    "timeline": [
+      {
+        "year": "1919",
+        "event": "Giai cấp tư sản phát động phong trào “chấn hưng nội hoá, bài trừ ngoại hoá”; công nhân, thuỷ thủ tàu Sác-ne (Charner) ở cảng Hải Phòng đòi tăng lương"
+      },
+      {
+        "year": "1922",
+        "event": "Viên chức các sở công thương ở Bắc Kỳ và 600 công nhân thợ nhuộm Sài Gòn – Chợ Lớn bãi công"
+      },
+      {
+        "year": "1923",
+        "event": "Tư sản và địa chủ chống tư bản Pháp độc quyền cảng Sài Gòn và xuất cảng lúa gạo ở Nam Kỳ; lập tổ chức Thanh niên cao vọng; công nhân xi măng Hải Phòng, sợi Nam Định, rượu Hà Nội đấu tranh (1923 – 1924)"
+      },
+      {
+        "year": "1925",
+        "event": "Lập Việt Nam Nghĩa đoàn, Hội Phục Việt; phong trào cả nước đòi thả Phan Bội Châu; công nhân xưởng Ba Son (cảng Sài Gòn) bãi công dưới sự lãnh đạo của Công hội đỏ"
+      },
+      {
+        "year": "1926",
+        "event": "Lập Đảng Thanh niên; đám tang (4 – 4 – 1926), lễ truy điệu và để tang Phan Châu Trinh trên cả nước; công nhân nhà máy sợi Nam Định và đồn điền Phú Riềng đấu tranh (1926 – 1927)"
+      },
+      {
+        "year": "1927",
+        "event": "Việt Nam Quốc dân đảng thành lập do Nguyễn Thái Học, Phó Đức Chính sáng lập"
+      },
+      {
+        "year": "1928",
+        "event": "Ngày 14 – 7 – 1928, Tân Việt Cách mạng đảng thành lập ở Trung Kỳ; công nhân nhà máy sửa chữa xe lửa Trường Thi (Vinh) đấu tranh (1928 – 1929)"
+      },
+      {
+        "year": "1929",
+        "event": "Tháng 2 – 1929, vụ ám sát Ba-danh (Bazin) ở Hà Nội; thực dân Pháp vây ráp, khủng bố Việt Nam Quốc dân đảng"
+      },
+      {
+        "year": "1930",
+        "event": "Đêm 9 – 2 – 1930, khởi nghĩa Yên Bái cùng Phú Thọ, Sơn Tây, Hải Dương, Thái Bình bùng nổ nhưng thất bại"
+      }
+    ],
+    "reviewFlags": [
+      "Bản nháp sinh tự động từ SGK gốc trong docs/sources/, chờ giáo viên bộ môn thẩm định HITL.",
+      "Giữ nguyên cách phiên âm chuẩn SGK: Sác-ne (Charner), Ba-danh (Bazin), Lu-i A-ra-gông (Louis Aragon), La Commune, Pa-ri, mác-xít, Mác – Lê-nin.",
+      "Nhân vật kể chuyện góc nhìn thứ nhất Trần Văn Minh là nhân chứng hư cấu sư phạm phục vụ Storytime POV, không phải nhân vật lịch sử thật."
+    ],
+    "povPersona": {
+      "name": "Trần Văn Minh",
+      "age": 24,
+      "occupation": "Thợ máy tại xưởng đóng tàu Ba Son (cảng Sài Gòn)",
+      "location": "Sài Gòn – Nam Kỳ"
+    },
+    "povChapters": [
+      {
+        "id": "ch1",
+        "chapterNumber": 1,
+        "title": "Làn sóng dân tộc dân chủ của tư sản, địa chủ và trí thức, học sinh",
+        "timeLabel": "1918–1926",
+        "beats": [
+          {
+            "id": "ch1-b1",
+            "beat": "Nguyên nhân",
+            "narrator_emotion": "worried",
+            "hotspot": "Cảng Sài Gòn trong cuộc khai thác thuộc địa lần thứ hai",
+            "text": "Tôi là Trần Văn Minh, 24 tuổi, thợ máy ở xưởng Ba Son bên cảng Sài Gòn. Sau Chiến tranh thế giới thứ nhất, thực dân Pháp mở cuộc khai thác thuộc địa lần thứ hai bóc lột nặng nề, đồng thời ảnh hưởng của Cách mạng tháng Mười Nga và Quốc tế Cộng sản thổi bùng tinh thần đấu tranh yêu nước."
+          },
+          {
+            "id": "ch1-b2",
+            "beat": "Diễn biến",
+            "narrator_emotion": "passionate",
+            "hotspot": "Báo Chuông rè, An Nam trẻ và đám tang Phan Châu Trinh (4–4–1926)",
+            "text": "Năm 1919, tư sản đi đầu phong trào “chấn hưng nội hoá, bài trừ ngoại hoá”, rồi năm 1923 cùng địa chủ chống độc quyền cảng Sài Gòn và xuất cảng lúa gạo Nam Kỳ. Trí thức, học sinh ra báo Chuông rè, An Nam trẻ, lập Cường học thư xã, Nam đồng thư xã và các tổ chức như Thanh niên cao vọng (1923), Việt Nam Nghĩa đoàn (1925), Hội Phục Việt (1925), Đảng Thanh niên (1926)."
+          },
+          {
+            "id": "ch1-b3",
+            "beat": "Hậu quả",
+            "narrator_emotion": "determined",
+            "hotspot": "Tập án Phan Bội Châu (20 000 bản) và phong trào bãi khoá 1926",
+            "text": "Hai cuộc đấu tranh đòi thả Phan Bội Châu (1925) — với 20 000 bản “Tập án Phan Bội Châu” của Thực nghiệp Dân báo — và lễ truy điệu, để tang Phan Châu Trinh (1926) đã khuấy động cả nước. Khi thực dân Pháp cấm để tang và lạc quyên, học sinh đồng loạt bãi khoá, chứng tỏ lòng yêu nước không thể bị dập tắt."
+          }
+        ]
+      },
+      {
+        "id": "ch2",
+        "chapterNumber": 2,
+        "title": "Bước chuyển mình của phong trào công nhân và dấu ấn xưởng Ba Son",
+        "timeLabel": "1919–1929",
+        "beats": [
+          {
+            "id": "ch2-b1",
+            "beat": "Nguyên nhân",
+            "narrator_emotion": "worried",
+            "hotspot": "Từ cảng Hải Phòng (1919) đến Sài Gòn – Chợ Lớn (1922)",
+            "text": "Trong các nhà máy, đồn điền, anh em thợ thuyền chịu áp bức nặng nề đã liên tiếp bãi công đòi việc làm, tăng lương: từ công nhân, thuỷ thủ tàu Sác-ne (Charner) năm 1919, 600 thợ nhuộm Sài Gòn – Chợ Lớn và viên chức Bắc Kỳ năm 1922, đến thợ xi măng Hải Phòng, sợi Nam Định, rượu Hà Nội năm 1923 – 1924."
+          },
+          {
+            "id": "ch2-b2",
+            "beat": "Diễn biến",
+            "narrator_emotion": "passionate",
+            "hotspot": "Xưởng đóng tàu Ba Son (1925) dưới sự lãnh đạo của Công hội đỏ",
+            "text": "Năm 1925, tại chính xưởng Ba Son nơi tôi làm việc, dưới sự lãnh đạo của Công hội đỏ, thợ máy chúng tôi bãi công để ngăn cản tàu chiến Pháp chở lính sang đàn áp phong trào cách mạng ở Trung Quốc."
+          },
+          {
+            "id": "ch2-b3",
+            "beat": "Hậu quả",
+            "narrator_emotion": "hopeful",
+            "hotspot": "Phú Riềng (1926–1927) và nhà máy xe lửa Trường Thi – Vinh (1928–1929)",
+            "text": "Thắng lợi của cuộc bãi công Ba Son chứng tỏ giai cấp công nhân Việt Nam đã bắt đầu đấu tranh có tổ chức và có mục đích chính trị rõ ràng, mở đường cho các cuộc đấu tranh mạnh mẽ tiếp theo ở sợi Nam Định, Phú Riềng (1926 – 1927) và Trường Thi ở Vinh (1928 – 1929)."
+          }
+        ]
+      },
+      {
+        "id": "ch3",
+        "chapterNumber": 3,
+        "title": "Việt Nam Quốc dân đảng và tiếng vọng bi tráng từ khởi nghĩa Yên Bái",
+        "timeLabel": "1927–1930",
+        "beats": [
+          {
+            "id": "ch3-b1",
+            "beat": "Nguyên nhân",
+            "narrator_emotion": "determined",
+            "hotspot": "Nam đồng thư xã → Việt Nam Quốc dân đảng (1927)",
+            "text": "Năm 1927, từ tiền thân Nam đồng thư xã, Nguyễn Thái Học và Phó Đức Chính sáng lập Việt Nam Quốc dân đảng, hoạt động chủ yếu ở Bắc Kỳ nhằm đánh đuổi giặc Pháp, thiết lập dân quyền. Tháng 2 – 1929, sau vụ ám sát Ba-danh (Bazin) ở Hà Nội, thực dân Pháp tiến hành vây ráp, khủng bố dữ dội."
+          },
+          {
+            "id": "ch3-b2",
+            "beat": "Diễn biến",
+            "narrator_emotion": "worried",
+            "hotspot": "Đêm 9 – 2 – 1930 tại Yên Bái, Phú Thọ, Sơn Tây, Hải Dương, Thái Bình",
+            "text": "Bị động trước cuộc đàn áp của thực dân Pháp, Nguyễn Thái Học quyết định tiến hành khởi nghĩa Yên Bái vào đêm 9 – 2 – 1930. Cùng lúc, tại Phú Thọ, Sơn Tây, Hải Dương, Thái Bình cũng đồng loạt nổi dậy, nhưng tất cả đều thất bại."
+          },
+          {
+            "id": "ch3-b3",
+            "beat": "Hậu quả",
+            "narrator_emotion": "passionate",
+            "hotspot": "Lời Nguyễn Thái Học và bài viết của Lu-i A-ra-gông tại Pa-ri (6–1930)",
+            "text": "Nguyễn Thái Học hi sinh với câu nói bất hủ “Không thành công thì cũng thành nhân”. Tháng 6 – 1930 tại Pa-ri, Lu-i A-ra-gông viết trên tờ La Commune ca ngợi ý chí bất khuất của dân tộc Việt Nam trước lưỡi kiếm của đao phủ."
+          }
+        ]
+      },
+      {
+        "id": "ch4",
+        "chapterNumber": 4,
+        "title": "Tân Việt Cách mạng đảng và bước phân hoá hướng tới chủ nghĩa Mác – Lê-nin",
+        "timeLabel": "1928–1930",
+        "beats": [
+          {
+            "id": "ch4-b1",
+            "beat": "Nguyên nhân",
+            "narrator_emotion": "determined",
+            "hotspot": "Hội Phục Việt → Tân Việt Cách mạng đảng (14–7–1928)",
+            "text": "Tại Trung Kỳ, ngày 14 – 7 – 1928, Tân Việt Cách mạng đảng được thành lập trên cơ sở Hội Phục Việt, chủ trương đánh đổ đế quốc, thiết lập xã hội bình đẳng, bác ái."
+          },
+          {
+            "id": "ch4-b2",
+            "beat": "Diễn biến",
+            "narrator_emotion": "hopeful",
+            "hotspot": "Tuyên truyền sách báo tiến bộ và mở lớp huấn luyện ở Trung Kỳ",
+            "text": "Tổ chức Tân Việt tích cực phổ biến sách báo tiến bộ, mở lớp huấn luyện, lãnh đạo đấu tranh của học sinh, tiểu thương, công nhân. Trong quá trình hoạt động, ảnh hưởng của tư tưởng mác-xít làm đảng Tân Việt phân hoá sâu sắc."
+          },
+          {
+            "id": "ch4-b3",
+            "beat": "Hậu quả",
+            "narrator_emotion": "hopeful",
+            "hotspot": "Tiến tới thành lập chính đảng kiểu mới theo chủ nghĩa Mác – Lê-nin",
+            "text": "Một số đảng viên Tân Việt sớm gia nhập Hội Việt Nam Cách mạng Thanh niên; số còn lại tích cực chuẩn bị thành lập một đảng kiểu mới theo chủ nghĩa Mác – Lê-nin, khép lại thập niên tìm đường và mở ra bước ngoặt lịch sử năm 1930."
+          }
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "sec-1",
+        "title": "1. Phong trào dân tộc dân chủ những năm 1918 – 1930",
+        "narration": "Sau Chiến tranh thế giới thứ nhất, thực dân Pháp khai thác thuộc địa lần thứ hai; ảnh hưởng của Cách mạng tháng Mười Nga và Quốc tế Cộng sản thổi bùng phong trào dân tộc dân chủ. Giai cấp tư sản đi đầu phong trào “chấn hưng nội hoá, bài trừ ngoại hoá” (1919) và cùng địa chủ chống độc quyền cảng Sài Gòn, xuất cảng lúa gạo Nam Kỳ (1923). Trí thức, học sinh, sinh viên ra báo Chuông rè, An Nam trẻ, lập Cường học thư xã, Nam đồng thư xã và các tổ chức chính trị (Thanh niên cao vọng 1923, Việt Nam Nghĩa đoàn 1925, Hội Phục Việt 1925, Đảng Thanh niên 1926), nổi bật nhất là phong trào đòi thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926).",
+        "caption": "Phong trào tư sản, địa chủ và tầng lớp trí thức, học sinh, sinh viên (1918–1926).",
+        "timelineRange": 0.2,
+        "timeLabel": "1918–1926",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 5, trang 26–27",
+          "chapter": "Mục 1",
+          "quote": "Hai cuộc đấu tranh có tiếng vang nhất là đòi nhà cầm quyền Pháp thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926).",
+          "note": "Riêng tờ Thực nghiệp Dân báo đã tập hợp 29 bài viết thành quyển “Tập án Phan Bội Châu” in và phát hành 20 000 bản."
+        }
+      },
+      {
+        "id": "sec-2",
+        "title": "2. Phong trào công nhân (1919 – 1929)",
+        "narration": "Từ năm 1919 đến năm 1929, phong trào công nhân phát triển mạnh qua hình thức bãi công đòi việc làm, tăng lương: từ tàu Sác-ne ở Hải Phòng (1919), 600 thợ nhuộm Sài Gòn – Chợ Lớn và viên chức Bắc Kỳ (1922), đến nhà máy xi măng Hải Phòng, sợi Nam Định, rượu Hà Nội (1923 – 1924), Phú Riềng (1926 – 1927), xe lửa Trường Thi – Vinh (1928 – 1929). Tiêu biểu nhất là cuộc bãi công của thợ máy xưởng Ba Son (cảng Sài Gòn, 1925) dưới sự lãnh đạo của Công hội đỏ nhằm ngăn tàu chiến Pháp sang đàn áp cách mạng Trung Quốc, đánh dấu giai cấp công nhân bước đầu đấu tranh có tổ chức và có mục đích chính trị rõ ràng.",
+        "caption": "Bãi công xưởng Ba Son (1925) đánh dấu bước chuyển có tổ chức và mục đích chính trị của giai cấp công nhân.",
+        "timelineRange": 0.45,
+        "timeLabel": "1919–1929",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 5, trang 27",
+          "chapter": "Mục 2",
+          "quote": "Thắng lợi của cuộc bãi công chứng tỏ giai cấp công nhân Việt Nam đã bắt đầu đấu tranh có tổ chức và có mục đích chính trị rõ ràng.",
+          "note": "Hình 5.3 tổng hợp 6 mốc đấu tranh công nhân từ 1919 đến 1929."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "3a. Việt Nam Quốc dân đảng và khởi nghĩa Yên Bái",
+        "narration": "Năm 1927, Việt Nam Quốc dân đảng thành lập (tiền thân từ Nam đồng thư xã) do Nguyễn Thái Học, Phó Đức Chính sáng lập, hoạt động chủ yếu ở Bắc Kỳ nhằm đánh đuổi giặc Pháp, thiết lập dân quyền. Sau vụ ám sát Ba-danh (Bazin) tháng 2 – 1929 ở Hà Nội, thực dân Pháp vây ráp, khủng bố dữ dội. Trong thế bị động, Nguyễn Thái Học phát động khởi nghĩa Yên Bái đêm 9 – 2 – 1930 cùng Phú Thọ, Sơn Tây, Hải Dương, Thái Bình nhưng đều thất bại.",
+        "caption": "Việt Nam Quốc dân đảng (1927) và khởi nghĩa Yên Bái (đêm 9 – 2 – 1930).",
+        "timelineRange": 0.7,
+        "timeLabel": "1927–1930",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 5, trang 27–28",
+          "chapter": "Mục 3",
+          "quote": "Bị động trước tình thế, Nguyễn Thái Học quyết định tiến hành khởi nghĩa Yên Bái vào đêm 9 – 2 – 1930.",
+          "note": "Tư liệu 5.4 trích bài viết Yên Bái của Lu-i A-ra-gông trên tờ La Commune (Pa-ri, tháng 6 – 1930)."
+        }
+      },
+      {
+        "id": "sec-4",
+        "title": "3b. Tân Việt Cách mạng đảng và xu hướng phân hoá mác-xít",
+        "narration": "Ngày 14 – 7 – 1928, Tân Việt Cách mạng đảng được thành lập (tiền thân từ Hội Phục Việt), hoạt động chủ yếu ở Trung Kỳ với chủ trương đánh đổ đế quốc, thiết lập xã hội bình đẳng, bác ái. Tổ chức này phổ biến sách báo tiến bộ, mở lớp huấn luyện và lãnh đạo đấu tranh của học sinh, tiểu thương, công nhân. Dưới ảnh hưởng của tư tưởng mác-xít, Tân Việt phân hoá: một số đảng viên gia nhập Hội Việt Nam Cách mạng Thanh niên, số còn lại chuẩn bị thành lập đảng kiểu mới theo chủ nghĩa Mác – Lê-nin.",
+        "caption": "Tân Việt Cách mạng đảng (14 – 7 – 1928) phân hoá theo hướng chủ nghĩa Mác – Lê-nin.",
+        "timelineRange": 0.9,
+        "timeLabel": "1928–1930",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 5, trang 28",
+          "chapter": "Mục 3",
+          "quote": "Trong quá trình hoạt động, do ảnh hưởng tư tưởng mác-xít, đảng Tân Việt phân hoá.",
+          "note": "Quá trình phân hoá này góp phần chuẩn bị trực tiếp cho sự ra đời của các tổ chức cộng sản năm 1929."
+        }
+      }
+    ],
+    "keyNotes": [
+      "Giai cấp tư sản khởi xướng phong trào “chấn hưng nội hoá, bài trừ ngoại hoá” (1919) và cùng địa chủ chống độc quyền cảng Sài Gòn, xuất cảng lúa gạo Nam Kỳ (1923).",
+      "Trí thức, học sinh, sinh viên xuất bản báo (Chuông rè, An Nam trẻ), lập nhà xuất bản (Cường học thư xã, Nam đồng thư xã) và các tổ chức chính trị (1923 – 1926).",
+      "Hai cuộc đấu tranh có tiếng vang nhất là đòi thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926).",
+      "Cuộc bãi công xưởng Ba Son ở cảng Sài Gòn (1925) dưới sự lãnh đạo của Công hội đỏ chứng tỏ giai cấp công nhân bắt đầu đấu tranh có tổ chức và có mục đích chính trị rõ ràng.",
+      "Phong trào công nhân lan rộng từ tàu Sác-ne (1919), thợ nhuộm Sài Gòn – Chợ Lớn (1922) đến Hải Phòng, Nam Định, Hà Nội (1923 – 1924), Phú Riềng (1926 – 1927), Trường Thi – Vinh (1928 – 1929).",
+      "Việt Nam Quốc dân đảng (1927) do Nguyễn Thái Học, Phó Đức Chính sáng lập phát động khởi nghĩa Yên Bái đêm 9 – 2 – 1930 trong thế bị động sau vụ ám sát Ba-danh (2 – 1929) và thất bại.",
+      "Tân Việt Cách mạng đảng (14 – 7 – 1928) hoạt động chủ yếu ở Trung Kỳ, sau phân hoá trước ảnh hưởng tư tưởng mác-xít để tiến tới thành lập đảng kiểu mới theo chủ nghĩa Mác – Lê-nin."
+    ],
+    "privateNotes": "Gợi ý tổ chức dạy học (Bài 5):\n- Khai thác Tư liệu 5.1 (Hồ Chí Minh toàn tập) và Hình 5.2 (đám tang Phan Châu Trinh ngày 4 – 4 – 1926) để học sinh cảm nhận khí thế yêu nước rộng lớn.\n- So sánh hai mốc: bãi công tự phát đòi tăng lương (1919) vs bãi công Ba Son (1925) có tổ chức (Công hội đỏ) và mục đích chính trị.\n- Hướng dẫn học sinh lập bảng so sánh Việt Nam Quốc dân đảng và Tân Việt Cách mạng đảng, thảo luận câu nói “Không thành công cũng thành nhân” của Nguyễn Thái Học một cách khách quan, nhân văn.",
+    "questions": [
+      {
+        "id": "b5-q1",
+        "text": "Giai cấp tư sản Việt Nam đi đầu trong phong trào nào vào năm 1919?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b5-q1-a",
+            "text": "Phong trào “chấn hưng nội hoá, bài trừ ngoại hoá”",
+            "isCorrect": true,
+            "explanation": "Chính xác. Năm 1919, giai cấp tư sản đi đầu phát động phong trào “chấn hưng nội hoá, bài trừ ngoại hoá” nhằm cạnh tranh kinh tế với tư bản nước ngoài."
+          },
+          {
+            "id": "b5-q1-b",
+            "text": "Phong trào đấu tranh chống độc quyền cảng Sài Gòn",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Cuộc đấu tranh chống tư bản Pháp độc quyền cảng Sài Gòn và xuất cảng lúa gạo ở Nam Kỳ diễn ra vào năm 1923, có sự tham gia của cả địa chủ."
+          },
+          {
+            "id": "b5-q1-c",
+            "text": "Cuộc bãi công của thợ máy xưởng đóng tàu Ba Son",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Cuộc bãi công xưởng Ba Son diễn ra năm 1925 do công nhân thực hiện dưới sự lãnh đạo của Công hội đỏ."
+          },
+          {
+            "id": "b5-q1-d",
+            "text": "Phong trào đòi thả Phan Bội Châu trên toàn quốc",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Phong trào đòi thả Phan Bội Châu diễn ra sôi nổi vào năm 1925 với nòng cốt là trí thức, học sinh, sinh viên và báo chí yêu nước."
+          }
+        ]
+      },
+      {
+        "id": "b5-q2",
+        "text": "Hai cuộc đấu tranh tiêu biểu có tiếng vang nhất của tầng lớp trí thức, học sinh, sinh viên và nhân dân cả nước trong những năm 1925 – 1926 là gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b5-q2-a",
+            "text": "Bãi công ở tàu Sác-ne (Hải Phòng) và nhà máy sợi Nam Định",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Đây là các cuộc đấu tranh thuộc phong trào công nhân (1919 và 1923 – 1924, 1926 – 1927), không phải phong trào của trí thức, học sinh, sinh viên năm 1925 – 1926."
+          },
+          {
+            "id": "b5-q2-b",
+            "text": "Đòi nhà cầm quyền Pháp thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926)",
+            "isCorrect": true,
+            "explanation": "Chính xác. Hai sự kiện đòi thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926) đã tạo tiếng vang rộng lớn khắp cả nước."
+          },
+          {
+            "id": "b5-q2-c",
+            "text": "Ám sát Ba-danh ở Hà Nội và khởi nghĩa Yên Bái",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Vụ ám sát Ba-danh (2 – 1929) và khởi nghĩa Yên Bái (9 – 2 – 1930) là hoạt động của Việt Nam Quốc dân đảng vào giai đoạn sau."
+          },
+          {
+            "id": "b5-q2-d",
+            "text": "Thành lập Nam đồng thư xã và Cường học thư xã",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Đây là hai nhà xuất bản truyền bá tư tưởng yêu nước, tiến bộ, chưa phải hai cuộc đấu tranh quần chúng có tiếng vang lớn nhất năm 1925 – 1926."
+          }
+        ]
+      },
+      {
+        "id": "b5-q3",
+        "text": "Điểm mới căn bản của cuộc bãi công công nhân xưởng Ba Son (1925) so với các cuộc đấu tranh công nhân trước đó là gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b5-q3-a",
+            "text": "Chỉ dừng lại ở yêu cầu đòi tăng lương và giảm giờ làm trong xưởng",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Ngoài đòi quyền lợi kinh tế, công nhân Ba Son còn nhằm mục tiêu chính trị là ngăn cản tàu chiến Pháp chở lính sang đàn áp cách mạng Trung Quốc."
+          },
+          {
+            "id": "b5-q3-b",
+            "text": "Diễn ra tự phát, không có tổ chức lãnh đạo cụ thể",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Cuộc bãi công Ba Son diễn ra có tổ chức dưới sự lãnh đạo của Công hội đỏ."
+          },
+          {
+            "id": "b5-q3-c",
+            "text": "Chứng tỏ giai cấp công nhân đã bắt đầu đấu tranh có tổ chức và có mục đích chính trị rõ ràng",
+            "isCorrect": true,
+            "explanation": "Chính xác. Dưới sự lãnh đạo của Công hội đỏ, công nhân Ba Son bãi công ngăn tàu chiến Pháp sang đàn áp cách mạng Trung Quốc, đánh dấu bước chuyển sang đấu tranh có tổ chức và có mục đích chính trị rõ ràng."
+          },
+          {
+            "id": "b5-q3-d",
+            "text": "Là cuộc khởi nghĩa vũ trang đầu tiên của công nhân chống thực dân Pháp",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Hình thức đấu tranh tại xưởng Ba Son là bãi công của thợ máy đóng tàu, không phải khởi nghĩa vũ trang."
+          }
+        ]
+      },
+      {
+        "id": "b5-q4",
+        "text": "Hãy sắp xếp các sự kiện sau đây theo đúng trình tự thời gian từ năm 1919 đến năm 1930:",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b5-q4-a",
+            "text": "Công nhân tàu Sác-ne đòi tăng lương (1919) → Bãi công xưởng Ba Son (1925) → Thành lập Việt Nam Quốc dân đảng (1927) → Thành lập Tân Việt Cách mạng đảng (1928) → Khởi nghĩa Yên Bái (1930)",
+            "isCorrect": true,
+            "explanation": "Chính xác. Trình tự chuẩn xác theo SGK: tàu Sác-ne (1919) → xưởng Ba Son (1925) → Việt Nam Quốc dân đảng (1927) → Tân Việt Cách mạng đảng (14 – 7 – 1928) → Khởi nghĩa Yên Bái (đêm 9 – 2 – 1930)."
+          },
+          {
+            "id": "b5-q4-b",
+            "text": "Bãi công xưởng Ba Son (1925) → Công nhân tàu Sác-ne đòi tăng lương (1919) → Thành lập Việt Nam Quốc dân đảng (1927) → Thành lập Tân Việt Cách mạng đảng (1928) → Khởi nghĩa Yên Bái (1930)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự. Cuộc đấu tranh trên tàu Sác-ne (1919) diễn ra trước cuộc bãi công xưởng Ba Son (1925)."
+          },
+          {
+            "id": "b5-q4-c",
+            "text": "Công nhân tàu Sác-ne đòi tăng lương (1919) → Bãi công xưởng Ba Son (1925) → Thành lập Tân Việt Cách mạng đảng (1928) → Thành lập Việt Nam Quốc dân đảng (1927) → Khởi nghĩa Yên Bái (1930)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự. Việt Nam Quốc dân đảng thành lập năm 1927, trước Tân Việt Cách mạng đảng (14 – 7 – 1928)."
+          },
+          {
+            "id": "b5-q4-d",
+            "text": "Công nhân tàu Sác-ne đòi tăng lương (1919) → Thành lập Việt Nam Quốc dân đảng (1927) → Khởi nghĩa Yên Bái (1930) → Bãi công xưởng Ba Son (1925) → Thành lập Tân Việt Cách mạng đảng (1928)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự. Khởi nghĩa Yên Bái diễn ra vào đêm 9 – 2 – 1930, là mốc cuối cùng trong chuỗi sự kiện."
+          }
+        ]
+      },
+      {
+        "id": "b5-q5",
+        "text": "Sự kiện trực tiếp khiến thực dân Pháp mở nhiều cuộc vây ráp, khủng bố Việt Nam Quốc dân đảng và đẩy tổ chức này vào thế bị động phải phát động khởi nghĩa Yên Bái là gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b5-q5-a",
+            "text": "Vụ ám sát Ba-danh (Bazin) – trùm mộ phu cho các đồn điền cao su tại Hà Nội (tháng 2 – 1929)",
+            "isCorrect": true,
+            "explanation": "Chính xác. Sau vụ ám sát Ba-danh tháng 2 – 1929 ở Hà Nội, thực dân Pháp vây ráp, đàn áp dữ dội khiến Nguyễn Thái Học rơi vào thế bị động và quyết định khởi nghĩa Yên Bái đêm 9 – 2 – 1930."
+          },
+          {
+            "id": "b5-q5-b",
+            "text": "Sự ra đời của nhà xuất bản Nam đồng thư xã ở Bắc Kỳ",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Nam đồng thư xã là tiền thân của Việt Nam Quốc dân đảng (1927), không phải nguyên nhân trực tiếp gây ra cuộc vây ráp năm 1929."
+          },
+          {
+            "id": "b5-q5-c",
+            "text": "Cuộc bãi công của công nhân nhà máy sửa chữa xe lửa Trường Thi (Vinh)",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Cuộc đấu tranh ở nhà máy xe lửa Trường Thi (1928 – 1929) thuộc phong trào công nhân ở Trung Kỳ."
+          },
+          {
+            "id": "b5-q5-d",
+            "text": "Cuộc bãi khoá của học sinh trong lễ truy điệu Phan Châu Trinh",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Sự kiện để tang Phan Châu Trinh diễn ra năm 1926, trước khi Việt Nam Quốc dân đảng thành lập."
+          }
+        ]
+      },
+      {
+        "id": "b5-q6",
+        "text": "Xu hướng chuyển biến quan trọng của Tân Việt Cách mạng đảng trong quá trình hoạt động ở những năm cuối thập niên 1920 là gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b5-q6-a",
+            "text": "Sáp nhập vào Việt Nam Quốc dân đảng để khởi nghĩa ở Bắc Kỳ",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Tân Việt Cách mạng đảng hoạt động chủ yếu ở Trung Kỳ và chịu ảnh hưởng của tư tưởng mác-xít, không sáp nhập vào Việt Nam Quốc dân đảng."
+          },
+          {
+            "id": "b5-q6-b",
+            "text": "Phân hoá trước ảnh hưởng tư tưởng mác-xít: một số gia nhập Hội Việt Nam Cách mạng Thanh niên, số còn lại chuẩn bị thành lập đảng kiểu mới theo chủ nghĩa Mác – Lê-nin",
+            "isCorrect": true,
+            "explanation": "Chính xác. Dưới ảnh hưởng tư tưởng mác-xít, Tân Việt phân hoá: một bộ phận gia nhập Hội Việt Nam Cách mạng Thanh niên, bộ phận còn lại tích cực chuẩn bị thành lập đảng kiểu mới theo chủ nghĩa Mác – Lê-nin."
+          },
+          {
+            "id": "b5-q6-c",
+            "text": "Chuyển hẳn sang đấu tranh kinh tế đòi độc quyền xuất cảng lúa gạo ở Nam Kỳ",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Phong trào chống độc quyền xuất cảng lúa gạo ở Nam Kỳ (1923) là của giai cấp tư sản và địa chủ."
+          },
+          {
+            "id": "b5-q6-d",
+            "text": "Tự giải tán ngay sau khi thành lập ngày 14 – 7 – 1928",
+            "isCorrect": false,
+            "explanation": "Chưa đúng. Sau ngày 14 – 7 – 1928, tổ chức này hoạt động tích cực trong việc phổ biến sách báo tiến bộ, mở lớp huấn luyện và lãnh đạo đấu tranh rồi phân hoá theo hướng mác-xít."
+          }
+        ]
+      },
+      {
+        "id": "b5-q7",
+        "text": "Tại sao sự kiện đấu tranh đòi thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926) lại có ý nghĩa quan trọng đối với phong trào dân tộc dân chủ những năm 1918 – 1930?",
+        "type": "open_discussion",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở thảo luận: Hai sự kiện thu hút đông đảo các tầng lớp nhân dân (nhất là trí thức, học sinh, sinh viên, báo chí như Thực nghiệp Dân báo in 20 000 bản Tập án Phan Bội Châu) trên quy mô cả nước; thể hiện tinh thần yêu nước mạnh mẽ, lòng tôn kính các nhà chí sĩ và thái độ bất khuất trước lệnh cấm của thực dân Pháp (học sinh bãi khoá); đồng thời rèn luyện quần chúng, tạo tiền đề ra đời các tổ chức cách mạng về sau."
+      },
+      {
+        "id": "b5-q8",
+        "text": "So sánh điểm giống và khác nhau giữa Việt Nam Quốc dân đảng và Tân Việt Cách mạng đảng; theo em, vì sao Việt Nam Quốc dân đảng không thể thành công?",
+        "type": "open_discussion",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở thảo luận: Điểm giống: đều ra đời từ các hội đoàn yêu nước công khai (Nam đồng thư xã, Hội Phục Việt), cùng mục tiêu đánh đổ đế quốc Pháp giành độc lập. Điểm khác: Việt Nam Quốc dân đảng (1927, Bắc Kỳ, Nguyễn Thái Học – Phó Đức Chính) đấu tranh bạo động ám sát (vụ Ba-danh) và khởi nghĩa Yên Bái bị động (9 – 2 – 1930); Tân Việt Cách mạng đảng (14 – 7 – 1928, Trung Kỳ) tuyên truyền sách báo, mở lớp huấn luyện, chịu ảnh hưởng tư tưởng mác-xít và phân hoá tiến tới thành lập đảng kiểu mới. Việt Nam Quốc dân đảng thất bại vì bị thực dân Pháp khủng bố gắt gao sau vụ Ba-danh, khởi nghĩa trong thế bị động, lực lượng chưa đủ mạnh và thiếu đường lối cách mạng khoa học vững chắc."
+      }
+    ],
+    "comparisonMetrics": [
+      {
+        "id": "org_readiness",
+        "label": "Mức độ tổ chức lực lượng",
+        "unit": " / 100",
+        "origFormatted": "45 / 100"
+      },
+      {
+        "id": "repression_risk",
+        "label": "Mức độ tổn thất trước khủng bố",
+        "unit": " / 100",
+        "origFormatted": "80 / 100"
+      },
+      {
+        "id": "movement_sustain",
+        "label": "Khả năng duy trì phong trào",
+        "unit": " / 100",
+        "origFormatted": "40 / 100"
+      }
+    ],
+    "baseline": {
+      "durationHours": 45,
+      "casualties": 80,
+      "positionScore": 40,
+      "ratingText": "Lựa chọn lịch sử: khởi nghĩa Yên Bái trong thế bị động sau vụ ám sát Ba-danh",
+      "minDurationHours": 0,
+      "minCasualties": 0
+    },
+    "question": {
+      "character": {
+        "name": "Trần Văn Minh (Thợ máy xưởng Ba Son)",
+        "greeting": "Chào bạn đồng hành cùng lịch sử!",
+        "speech": "Sau vụ ám sát Ba-danh tháng 2 – 1929, thực dân Pháp mở nhiều cuộc vây ráp lớn vào Việt Nam Quốc dân đảng. Nếu đặt mình vào hoàn cảnh năm 1929 – 1930, bạn đánh giá thế nào về lựa chọn phát động khởi nghĩa ngay trong thế bị động so với việc xây dựng cơ sở quần chúng bền vững?"
+      },
+      "variables": [
+        {
+          "id": "var-vnqdd-strategy",
+          "title": "Phương hướng hành động của tổ chức yêu nước trước khủng bố (1929 – 1930)",
+          "description": "So sánh lựa chọn lịch sử với giả định ưu tiên tuyên truyền và xây dựng cơ sở quần chúng:",
+          "options": [
+            {
+              "id": "opt-yen-bai-uprising",
+              "name": "Phát động khởi nghĩa Yên Bái đêm 9 – 2 – 1930 trong thế bị động (lựa chọn lịch sử)",
+              "isOriginal": true,
+              "desc": "Trước các cuộc vây ráp sau vụ ám sát Ba-danh, Nguyễn Thái Học quyết định đồng loạt khởi nghĩa tại Yên Bái, Phú Thọ, Sơn Tây, Hải Dương, Thái Bình.",
+              "assumptions": "Bám sát SGK Bài 5: khởi nghĩa thể hiện khí phách anh dũng nhưng bị động nên nhanh chóng bị thực dân Pháp đàn áp và thất bại.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0
+            },
+            {
+              "id": "opt-build-mass-base",
+              "name": "Tạm hoãn bạo động lẻ tẻ, tập trung xây dựng cơ sở quần chúng công – nông và đường lối khoa học",
+              "isOriginal": false,
+              "desc": "Giả định chuyển trọng tâm sang tuyên truyền, giác ngộ quần chúng rộng rãi và liên kết với phong trào công nhân có tổ chức thay vì khởi nghĩa khi bị động.",
+              "assumptions": "Giả định mô phỏng minh hoạ phục vụ phân tích nguyên nhân thất bại của khuynh hướng bạo động thiếu chuẩn bị quần chúng.",
+              "timeDelta": 20,
+              "casualtyDelta": -30,
+              "positionScoreDelta": 25
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Phân tích bối cảnh 1918 – 1930 giúp thấy rõ quy luật phát triển từ đấu tranh tự phát đến đấu tranh có tổ chức và đường lối khoa học.",
+      "variableFeedbacks": {
+        "var-vnqdd-strategy": {
+          "opt-yen-bai-uprising": "Khởi nghĩa Yên Bái (9 – 2 – 1930) để lại tấm gương bất khuất của Nguyễn Thái Học, nhưng thất bại vì phát động trong thế bị động khi bị địch vây ráp và chưa có lực lượng quần chúng vững mạnh.",
+          "opt-build-mass-base": "Giả định này phản ánh bài học lịch sử thực tế của giai đoạn 1925 – 1930: phong trào muốn bền bỉ phải gắn với tổ chức chặt chẽ, giác ngộ công – nông và đường lối cách mạng đúng đắn."
+        }
+      },
+      "encouragingConclusion": "Qua lăng kính nhân chứng, bạn đã nhìn rõ bức tranh toàn cảnh phong trào dân tộc dân chủ 1918 – 1930 — bước đệm trực tiếp cho sự ra đời của Đảng Cộng sản Việt Nam."
+    }
+  }
+}

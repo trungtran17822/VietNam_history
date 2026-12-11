@@ -2081,7 +2081,11 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Saigon_Port_Nha_Rong.jpg?width=1280"
       ],
       "priority": 2,
-      "clusterGroup": "ho-chi-minh"
+      "clusterGroup": "ho-chi-minh",
+      "lessonIds": [
+        "bai-5-phong-trao-1918-1930",
+        "bai-6-nguyen-ai-quoc-thanh-lap-dang"
+      ]
     },
     {
       "id": "kim-lien",
@@ -2119,7 +2123,11 @@
       ],
       "illustrative": true,
       "priority": 2,
-      "clusterGroup": "nghe-an"
+      "clusterGroup": "nghe-an",
+      "lessonIds": [
+        "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+        "bai-7-phong-trao-1930-1939"
+      ]
     },
     {
       "id": "hoa-lo",
@@ -2151,7 +2159,11 @@
       ],
       "illustrative": true,
       "priority": 2,
-      "clusterGroup": "ha-noi"
+      "clusterGroup": "ha-noi",
+      "lessonIds": [
+        "bai-5-phong-trao-1918-1930",
+        "bai-7-phong-trao-1930-1939"
+      ]
     },
     {
       "id": "nha-tu-con-dao",
@@ -2188,7 +2200,10 @@
       ],
       "illustrative": true,
       "priority": 2,
-      "clusterGroup": "ho-chi-minh"
+      "clusterGroup": "ho-chi-minh",
+      "lessonIds": [
+        "bai-7-phong-trao-1930-1939"
+      ]
     },
     {
       "id": "pac-bo",

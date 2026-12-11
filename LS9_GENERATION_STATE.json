@@ -4,11 +4,11 @@
   "sourcePdf": "docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf",
   "totalSgkHistoryAndSeaLessons": 25,
   "existingPreservedCount": 4,
-  "pendingCount": 21,
-  "doneCount": 0,
+  "pendingCount": 18,
+  "doneCount": 3,
   "quarantinedCount": 0,
   "batchesTotal": 7,
-  "phase": "phase-1-complete",
+  "phase": "phase-2-batch-1-done",
   "lessons": [
     {
       "lessonNumber": 1,
@@ -68,7 +68,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-05-phong-trao-1918-1930.md",
       "mode": "storytime_pov",
       "batch": 1,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 74.6,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 6,
@@ -80,7 +84,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-06-nguyen-ai-quoc-thanh-lap-dang.md",
       "mode": "storytime_pov",
       "batch": 1,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 83.6,
+      "povScenes": 15,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 7,
@@ -92,7 +100,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-07-phong-trao-1930-1939.md",
       "mode": "storytime_pov",
       "batch": 1,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 76.8,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 8,

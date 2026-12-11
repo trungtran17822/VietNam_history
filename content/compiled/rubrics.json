@@ -718,6 +718,459 @@
       ],
       "verifiedByHitl": false,
       "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-5-phong-trao-1918-1930-b5-q7",
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sourceQuestionId": "b5-q7",
+      "prompt": "Tại sao sự kiện đấu tranh đòi thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926) lại có ý nghĩa quan trọng đối với phong trào dân tộc dân chủ những năm 1918 – 1930?",
+      "rubricNodes": [
+        {
+          "id": "bai-5-b5-q7-scale",
+          "concept": "Quy mô rộng lớn trên cả nước với sự tham gia của đông đảo các tầng lớp nhân dân, đặc biệt là trí thức, học sinh, sinh viên và báo chí",
+          "requiredKeywords": [
+            "quy mô cả nước",
+            "học sinh",
+            "sinh viên",
+            "báo chí",
+            "Phan Bội Châu",
+            "Phan Châu Trinh"
+          ],
+          "synonyms": [
+            "khắp cả nước",
+            "trí thức",
+            "Thực nghiệp Dân báo",
+            "Tập án Phan Bội Châu",
+            "20 000 bản",
+            "bãi khoá"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "chỉ diễn ra lẻ tẻ ở một địa phương",
+            "chỉ có giai cấp tư sản tham gia"
+          ]
+        },
+        {
+          "id": "bai-5-b5-q7-spirit",
+          "concept": "Thể hiện tinh thần yêu nước mạnh mẽ, lòng tôn kính các nhà chí sĩ và thái độ bất khuất phản đối lệnh cấm của thực dân Pháp",
+          "requiredKeywords": [
+            "yêu nước",
+            "phản đối thực dân Pháp",
+            "bãi khoá",
+            "quốc lễ"
+          ],
+          "synonyms": [
+            "lòng yêu nước",
+            "bất khuất",
+            "chống lệnh cấm",
+            "để tang",
+            "lạc quyên"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "thực dân Pháp ủng hộ và tổ chức lễ truy điệu",
+            "học sinh chấp nhận lệnh cấm để tang"
+          ]
+        },
+        {
+          "id": "bai-5-b5-q7-impact",
+          "concept": "Cổ vũ, giác ngộ và rèn luyện quần chúng, tạo động lực cho sự ra đời các tổ chức chính trị và cách mạng về sau",
+          "requiredKeywords": [
+            "giác ngộ",
+            "tổ chức chính trị",
+            "tiền đề",
+            "phong trào dân tộc dân chủ"
+          ],
+          "synonyms": [
+            "thức tỉnh quần chúng",
+            "tổ chức cách mạng",
+            "bước phát triển mới",
+            "rèn luyện quần chúng"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "làm phong trào yêu nước chấm dứt hoàn toàn"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-5-phong-trao-1918-1930-b5-q8",
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sourceQuestionId": "b5-q8",
+      "prompt": "So sánh điểm giống và khác nhau giữa Việt Nam Quốc dân đảng và Tân Việt Cách mạng đảng; theo em, vì sao Việt Nam Quốc dân đảng không thể thành công?",
+      "rubricNodes": [
+        {
+          "id": "bai-5-b5-q8-similarity",
+          "concept": "Điểm giống nhau: cùng ra đời từ hội đoàn yêu nước công khai và hướng tới mục tiêu đánh đuổi thực dân Pháp, giành độc lập dân tộc",
+          "requiredKeywords": [
+            "hội đoàn yêu nước",
+            "đánh đuổi thực dân Pháp",
+            "độc lập"
+          ],
+          "synonyms": [
+            "đánh đổ đế quốc",
+            "tổ chức cách mạng",
+            "Nam đồng thư xã",
+            "Hội Phục Việt"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "hai tổ chức có cùng địa bàn hoạt động duy nhất ở Nam Kỳ"
+          ]
+        },
+        {
+          "id": "bai-5-b5-q8-difference",
+          "concept": "Điểm khác nhau về thời điểm, địa bàn, phương thức hoạt động và xu hướng chuyển biến (Việt Nam Quốc dân đảng 1927 ở Bắc Kỳ chủ trương ám sát, khởi nghĩa Yên Bái; Tân Việt 14–7–1928 ở Trung Kỳ truyền bá sách báo, phân hoá theo tư tưởng mác-xít)",
+          "requiredKeywords": [
+            "Bắc Kỳ",
+            "Trung Kỳ",
+            "khởi nghĩa Yên Bái",
+            "tư tưởng mác-xít",
+            "phân hoá"
+          ],
+          "synonyms": [
+            "1927",
+            "1928",
+            "Nguyễn Thái Học",
+            "Phó Đức Chính",
+            "ám sát Ba-danh",
+            "chủ nghĩa Mác – Lê-nin",
+            "Hội Việt Nam Cách mạng Thanh niên"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Việt Nam Quốc dân đảng đi theo chủ nghĩa Mác – Lê-nin",
+            "Tân Việt Cách mạng đảng phát động khởi nghĩa Yên Bái"
+          ]
+        },
+        {
+          "id": "bai-5-b5-q8-failure-cause",
+          "concept": "Nguyên nhân thất bại của Việt Nam Quốc dân đảng: bị thực dân Pháp vây ráp, khủng bố sau vụ ám sát Ba-danh (2–1929), khởi nghĩa trong thế bị động (9–2–1930), lực lượng chưa đủ mạnh",
+          "requiredKeywords": [
+            "bị động",
+            "vụ ám sát Ba-danh",
+            "khủng bố",
+            "vây ráp",
+            "thất bại"
+          ],
+          "synonyms": [
+            "Bazin",
+            "đàn áp",
+            "9 – 2 – 1930",
+            "thiếu chuẩn bị",
+            "thiếu đường lối khoa học",
+            "chưa tập hợp rộng rãi quần chúng"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "khởi nghĩa Yên Bái giành thắng lợi và lập chính quyền"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-6-nguyen-ai-quoc-thanh-lap-dang-b6-q7",
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sourceQuestionId": "b6-q7",
+      "prompt": "Phân tích vai trò của Nguyễn Ái Quốc trong quá trình chuẩn bị và thành lập Đảng Cộng sản Việt Nam (1918 – 1930).",
+      "rubricNodes": [
+        {
+          "id": "bai-6-b6-q7-path",
+          "concept": "Tìm thấy con đường cứu nước đúng đắn theo chủ nghĩa Mác – Lê-nin (1920) khi đọc Luận cương của Lê-nin và tham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua",
+          "requiredKeywords": [
+            "con đường cứu nước",
+            "Lê-nin",
+            "Đại hội Tua",
+            "1920"
+          ],
+          "synonyms": [
+            "Luận cương",
+            "Quốc tế thứ ba",
+            "Đảng Cộng sản Pháp",
+            "chủ nghĩa Mác – Lê-nin",
+            "cách mạng vô sản"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Nguyễn Ái Quốc chỉ theo con đường cải lương tư sản đến năm 1930"
+          ]
+        },
+        {
+          "id": "bai-6-b6-q7-preparation",
+          "concept": "Chuẩn bị về tư tưởng, chính trị và tổ chức thông qua báo Người cùng khổ (Le Paria), Hội Việt Nam Cách mạng Thanh niên (1925), Bản án chế độ thực dân Pháp (1925) và Đường Kách mệnh (1927)",
+          "requiredKeywords": [
+            "Hội Việt Nam Cách mạng Thanh niên",
+            "Đường Kách mệnh",
+            "Người cùng khổ",
+            "đào tạo cán bộ"
+          ],
+          "synonyms": [
+            "Le Paria",
+            "Bản án chế độ thực dân Pháp",
+            "Hội Liên hiệp thuộc địa",
+            "truyền bá lí luận",
+            "chuẩn bị tư tưởng",
+            "Quảng Châu"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Nguyễn Ái Quốc không tham gia đào tạo cán bộ cách mạng"
+          ]
+        },
+        {
+          "id": "bai-6-b6-q7-unification",
+          "concept": "Triệu tập, chủ trì Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930 tại Hương Cảng thành lập Đảng Cộng sản Việt Nam và soạn thảo Cương lĩnh chính trị đầu tiên",
+          "requiredKeywords": [
+            "Hội nghị hợp nhất",
+            "Đảng Cộng sản Việt Nam",
+            "Cương lĩnh chính trị đầu tiên",
+            "1930"
+          ],
+          "synonyms": [
+            "Cửu Long",
+            "Hương Cảng",
+            "Chính cương vắn tắt",
+            "Sách lược vắn tắt",
+            "Điều lệ vắn tắt",
+            "phái viên Quốc tế Cộng sản",
+            "hợp nhất ba tổ chức cộng sản"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "ba tổ chức cộng sản tự hợp nhất mà không có vai trò của Nguyễn Ái Quốc"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-6-nguyen-ai-quoc-thanh-lap-dang-b6-q8",
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sourceQuestionId": "b6-q8",
+      "prompt": "Em có đồng ý với nhận định: “Đảng Cộng sản Việt Nam ra đời chấm dứt thời kì cách mạng Việt Nam khủng hoảng về giai cấp lãnh đạo và đường lối cứu nước”? Hãy giải thích vì sao.",
+      "rubricNodes": [
+        {
+          "id": "bai-6-b6-q8-stance",
+          "concept": "Nêu rõ quan điểm đồng ý và chỉ ra bối cảnh khủng hoảng đường lối, giai cấp lãnh đạo của các phong trào yêu nước trước năm 1930",
+          "requiredKeywords": [
+            "đồng ý",
+            "khủng hoảng",
+            "giai cấp lãnh đạo",
+            "đường lối cứu nước"
+          ],
+          "synonyms": [
+            "tán thành",
+            "trước năm 1930",
+            "bế tắc đường lối",
+            "thất bại"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "không đồng ý vì trước năm 1930 đã có đường lối cứu nước thắng lợi"
+          ]
+        },
+        {
+          "id": "bai-6-b6-q8-leadership-platform",
+          "concept": "Khẳng định từ đầu năm 1930 cách mạng Việt Nam có chính đảng thống nhất của giai cấp vô sản lãnh đạo và có Cương lĩnh chính trị đầu tiên sáng tạo (tư tưởng cốt lõi: độc lập và tự do, kết hợp dân tộc và giai cấp)",
+          "requiredKeywords": [
+            "giai cấp vô sản",
+            "Cương lĩnh chính trị đầu tiên",
+            "độc lập",
+            "tự do"
+          ],
+          "synonyms": [
+            "giai cấp công nhân",
+            "chính đảng duy nhất",
+            "kết hợp vấn đề dân tộc và giai cấp",
+            "Nguyễn Ái Quốc soạn thảo"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Đảng ra đời vẫn chưa có cương lĩnh chính trị"
+          ]
+        },
+        {
+          "id": "bai-6-b6-q8-significance",
+          "concept": "Ý nghĩa bước ngoặt vĩ đại: chuẩn bị cho mọi thắng lợi về sau và gắn cách mạng Việt Nam thành bộ phận khăng khít của cách mạng thế giới",
+          "requiredKeywords": [
+            "bước ngoặt vĩ đại",
+            "cách mạng thế giới",
+            "chuẩn bị"
+          ],
+          "synonyms": [
+            "tất yếu",
+            "bộ phận khăng khít",
+            "bước phát triển về sau",
+            "thắng lợi về sau"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "cách mạng Việt Nam tách rời khỏi cách mạng thế giới"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-7-phong-trao-1930-1939-b7-q7",
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sourceQuestionId": "b7-q7",
+      "prompt": "Tại sao Xô viết Nghệ – Tĩnh được coi là đỉnh cao của phong trào cách mạng giai đoạn 1930 – 1931 và mang ý nghĩa lịch sử sâu sắc dù bị thực dân Pháp đàn áp?",
+      "rubricNodes": [
+        {
+          "id": "bai-7-b7-q7-soviet-power",
+          "concept": "Chỉ ra quy mô quyết liệt của phong trào công – nông Nghệ – Tĩnh (tháng 9 – 1930) và sự ra đời lần đầu tiên của Chính quyền Xô viết do nhân dân bầu lên",
+          "requiredKeywords": [
+            "Chính quyền Xô viết",
+            "Nghệ – Tĩnh",
+            "công – nông",
+            "nhân dân"
+          ],
+          "synonyms": [
+            "Cobet",
+            "tháng 9 – 1930",
+            "Nam Đàn",
+            "Thanh Chương",
+            "Hưng Nguyên",
+            "Can Lộc",
+            "Thạch Hà",
+            "chính quyền của dân"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Chính quyền Xô viết do thực dân Pháp lập ra"
+          ]
+        },
+        {
+          "id": "bai-7-b7-q7-policies",
+          "concept": "Trình bày được các chính sách tiến bộ của Chính quyền Xô viết trên 3 mặt: chính trị (xoá luật lệ cũ, lập tự vệ đỏ, tự do dân chủ), kinh tế (bỏ thuế vô lí, chia ruộng đất, thóc công), văn hoá – xã hội (mở lớp Quốc ngữ, xoá hủ tục)",
+          "requiredKeywords": [
+            "tự vệ đỏ",
+            "bãi bỏ thuế",
+            "ruộng đất",
+            "Quốc ngữ",
+            "hủ tục"
+          ],
+          "synonyms": [
+            "chính trị",
+            "kinh tế",
+            "văn hoá – xã hội",
+            "thóc công",
+            "tự do dân chủ",
+            "xoá bỏ chính quyền cũ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Chính quyền Xô viết tăng sưu thuế của nông dân"
+          ]
+        },
+        {
+          "id": "bai-7-b7-q7-significance",
+          "concept": "Ý nghĩa lịch sử sâu sắc dù bị đàn áp (vụ ném bom Hưng Nguyên 12–9–1930): chứng tỏ tinh thần oanh liệt, năng lực cách mạng của nhân dân lao động và rèn luyện lực lượng cho Cách mạng tháng Tám",
+          "requiredKeywords": [
+            "năng lực cách mạng",
+            "rèn luyện lực lượng",
+            "Cách mạng tháng Tám"
+          ],
+          "synonyms": [
+            "tinh thần oanh liệt",
+            "biển máu",
+            "12 – 9 – 1930",
+            "Hưng Nguyên",
+            "nhân dân lao động"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Xô viết Nghệ – Tĩnh không có tác động gì tới Cách mạng tháng Tám"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-7-phong-trao-1930-1939-b7-q8",
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sourceQuestionId": "b7-q8",
+      "prompt": "Hãy nêu những bằng chứng lịch sử cho thấy phong trào dân chủ 1936 – 1939 đã huy động thành công sức mạnh quần chúng và giải thích bài học của Chủ tịch Hồ Chí Minh: “Việc gì đúng với nguyện vọng nhân dân thì được quần chúng nhân dân ủng hộ và hăng hái đấu tranh”.",
+      "rubricNodes": [
+        {
+          "id": "bai-7-b7-q8-evidence-mass",
+          "concept": "Nêu được ít nhất 2 bằng chứng lịch sử cụ thể về sức mạnh quần chúng: hàng trăm cuộc bãi công/bãi thị mỗi năm (1936–1938), Đông Dương Đại hội với khoảng 600 Uỷ ban Hành động ở Nam Kỳ (9–1936), mít tinh hơn 2 vạn người ngày 1–5–1938 tại khu Đấu xảo (Hà Nội)",
+          "requiredKeywords": [
+            "Đông Dương Đại hội",
+            "600 Uỷ ban Hành động",
+            "khu Đấu xảo",
+            "2 vạn người"
+          ],
+          "synonyms": [
+            "1 – 5 – 1938",
+            "Nguyễn An Ninh",
+            "bãi công",
+            "bãi thị",
+            "Mặt trận Dân chủ Đông Dương",
+            "mít tinh"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "phong trào 1936 – 1939 chỉ có vài chục người tham gia"
+          ]
+        },
+        {
+          "id": "bai-7-b7-q8-evidence-press-parliament",
+          "concept": "Nêu thêm hình thức đấu tranh công khai phong phú: thắng lợi nghị trường tại Viện Dân biểu Trung Kỳ (1937), Bắc Kỳ (1938) và mặt trận báo chí cách mạng – tiến bộ (Tiền phong, Dân chúng, Le Travail/Lao động)",
+          "requiredKeywords": [
+            "nghị trường",
+            "Viện Dân biểu",
+            "báo chí",
+            "Le Travail"
+          ],
+          "synonyms": [
+            "1937",
+            "1938",
+            "Tiền phong",
+            "Dân chúng",
+            "Lao động",
+            "Võ Nguyên Giáp",
+            "Trường Chinh"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "giai đoạn 1936 – 1939 không có đấu tranh nghị trường hay báo chí công khai"
+          ]
+        },
+        {
+          "id": "bai-7-b7-q8-lesson",
+          "concept": "Giải thích được bài học lòng dân: khẩu hiệu chống phát xít, chống chiến tranh, đòi tự do, dân chủ, cơm áo, hoà bình đáp ứng đúng nguyện vọng thiết thân của nhân dân nên đã giác ngộ và tập hợp thành lực lượng chính trị hùng hậu",
+          "requiredKeywords": [
+            "nguyện vọng nhân dân",
+            "tự do",
+            "dân chủ",
+            "cơm áo",
+            "hoà bình"
+          ],
+          "synonyms": [
+            "chống phát xít",
+            "mặt trận dân tộc thống nhất",
+            "lực lượng chính trị hùng hậu",
+            "quần chúng ủng hộ",
+            "giác ngộ chính trị"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "phong trào thành công mà không cần gắn với nguyện vọng của nhân dân"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
     }
   ]
 }

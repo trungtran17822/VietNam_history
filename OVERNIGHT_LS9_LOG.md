@@ -31,3 +31,10 @@
 - Nâng cấp `frontend/src/lib/storage.ts` tự động sắp xếp danh sách bài giảng theo đúng thứ tự chương trình.
 - Nâng cấp `scripts/build-knowledge-graph.mjs` (nhận diện động mọi bài `bai-*` và `chu-de-*`, tự nối `atlasPlaceIds` và bảo đảm `knowledge-graph.json <= 500 KB`) và `scripts/build-semantic-index.mjs` (bổ sung từ đồng nghĩa SGK Chương 2–7 & Biển Đông, tự nén tầng vector Int8 48-dim bảo đảm `<= 300 KB`).
 - Kiểm định `npm run verify:all`: **PASS 100% (exit 0)** (`index.html = 121.3 KB gzip`, `classroom.html = 115.5 KB gzip`, `verify:eval Top-1 = 100%`, `Sovereignty = 100%`).
+
+### Phase 2 — Lô 1 (Bài 5, Bài 6, Bài 7)
+- Đã biên dịch và kiểm định thành công:
+  - `bai-5-phong-trao-1918-1930.json` (74.6 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `ben-nha-rong`, `hoa-lo`)
+  - `bai-6-nguyen-ai-quoc-thanh-lap-dang.json` (83.6 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `kim-lien`, `ben-nha-rong`)
+  - `bai-7-phong-trao-1930-1939.json` (76.8 KB · Storytime POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `kim-lien`, `hoa-lo`, `nha-tu-con-dao`)
+- `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 25 rubrics).
