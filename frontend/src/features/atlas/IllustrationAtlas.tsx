@@ -2,7 +2,7 @@
 // and mounted directly onto the inner face of a 3D Đông Sơn (Ngọc Lũ) Bronze Drum pedestal,
 // with zero rectangular edges, native wheel-to-cursor zoom, floating Giấy Dó search drawer,
 // and a contained real-photo heritage modal.
-import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { Icon, Modal } from '../../components/ui';
 import { isFeatureEnabled } from '../../config/featureFlags';
 import { clusterViewportMarkers } from '@packages/motion-engine/index';
@@ -11,6 +11,19 @@ import { AtlasDetailModal, Attribution, KindMark, NOTICE, preloadPhotos, Provinc
 import { coverStyle, spotCentre, zoomTransform, type IllustrationManifest } from './illustration';
 import { ARCHIPELAGOS, KIND_LABEL, LANDMARKS, PROVINCES, placeOf, provinceName } from './places';
 import { decodeAtlasState, encodeAtlasState, filterLandmarks, KINDS, searchProvinces, type AtlasSearch, type AtlasState, type Kind } from './search';
+
+const LazyGeographyMetricsPanel = lazy(() =>
+  import('./GeographyMetricsPanel').then((m) => ({ default: m.GeographyMetricsPanel }))
+);
+
+type RegionFilter = 'ALL' | 'Bắc Bộ' | 'Trung Bộ' | 'Nam Bộ' | 'Biển đảo';
+const REGION_FILTERS: Array<{ id: RegionFilter; label: string }> = [
+  { id: 'ALL', label: 'Tất cả vùng' },
+  { id: 'Bắc Bộ', label: 'Bắc Bộ' },
+  { id: 'Trung Bộ', label: 'Trung Bộ' },
+  { id: 'Nam Bộ', label: 'Nam Bộ' },
+  { id: 'Biển đảo', label: 'Hoàng Sa – Trường Sa' }
+];
 
 const MANIFEST = illustration as unknown as IllustrationManifest;
 const IMAGE = `${import.meta.env.BASE_URL}atlas/illustration-v2.webp`;
@@ -83,7 +96,12 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   }
   const query = draft.value;
   const [active, setActive] = useState(0);
-  const [drawerOpen, setDrawerOpen] = useState(true);
+  // Collapse search drawer by default on mobile (< 768px) so the 3D map is unobstructed
+  const [drawerOpen, setDrawerOpen] = useState(() =>
+    typeof window !== 'undefined' ? window.innerWidth >= 768 : true
+  );
+  const [regionFilter, setRegionFilter] = useState<RegionFilter>('ALL');
+  const [metricsOpen, setMetricsOpen] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [pan, setPan] = useState({ x: 0, y: 0, scale: 1 });
@@ -115,26 +133,39 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
     return () => clearTimeout(t);
   }, [draftQuery, state, onSearch]);
 
+  const provinceRegionById = useMemo(() => new Map(PROVINCES.map((p) => [p.id, p.region])), []);
   const kinds = state.kinds;
   const options = useMemo<Option[]>(() => {
-    const landmarks = filterLandmarks(LANDMARKS, { kinds, query }, provinceName).map(({ item, score }) => ({
-      score,
-      id: item.id,
-      name: item.name,
-      kind: item.kind,
-      detail: [KIND_LABEL[item.kind], item.era, provinceName(item.provinceId)].filter(Boolean).join(' · '),
-    }));
+    const matchesRegion = (provinceId: string, isArch = false) => {
+      if (regionFilter === 'ALL') return true;
+      if (regionFilter === 'Biển đảo') return isArch;
+      return !isArch && provinceRegionById.get(provinceId) === regionFilter;
+    };
+    const landmarks = filterLandmarks(LANDMARKS, { kinds, query }, provinceName)
+      .filter(({ item }) => matchesRegion(item.provinceId, false))
+      .map(({ item, score }) => ({
+        score,
+        id: item.id,
+        name: item.name,
+        kind: item.kind,
+        detail: [KIND_LABEL[item.kind], item.era, provinceName(item.provinceId)].filter(Boolean).join(' · '),
+      }));
     const arch = (a: (typeof ARCHIPELAGOS)[number], score: number): Option => ({
       score,
       id: a.id,
       name: a.name,
       detail: `Quần đảo · thuộc ${provinceName(a.provinceId)}`,
     });
-    if (!query.trim()) return kinds.length ? landmarks : [...ARCHIPELAGOS.map((a) => arch(a, 1)), ...landmarks];
+    const visibleArchs = ARCHIPELAGOS.filter((a) => matchesRegion(a.provinceId, true));
+    if (!query.trim()) return kinds.length ? landmarks : [...visibleArchs.map((a) => arch(a, 1)), ...landmarks];
     const places = searchProvinces(
       [...PROVINCES, ...ARCHIPELAGOS.map((a) => ({ id: a.id, name: a.name, type: 'tinh' as const, region: provinceName(a.provinceId) }))],
       query
     )
+      .filter(({ item }) => {
+        const isArch = ARCHIPELAGOS.some((a) => a.id === item.id);
+        return matchesRegion(isArch ? ARCHIPELAGOS.find((a) => a.id === item.id)!.provinceId : item.id, isArch);
+      })
       .slice(0, 4)
       .map(({ item, score }) =>
         ARCHIPELAGOS.some((a) => a.id === item.id)
@@ -142,13 +173,13 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
           : { score, id: item.id, name: item.name, detail: unitTitle(item.id) }
       );
     return [...places, ...landmarks].sort((a, b) => b.score - a.score);
-  }, [query, kinds]);
+  }, [query, kinds, regionFilter, provinceRegionById]);
 
   useEffect(() => setActive(0), [options]);
   // The place a shared link opens is shown at once: warm its photos while the map settles.
   useEffect(() => { if (place) preloadPhotos(place); }, [place]);
 
-  const filtering = Boolean(query.trim()) || state.kinds.length > 0;
+  const filtering = Boolean(query.trim()) || state.kinds.length > 0 || regionFilter !== 'ALL';
   const lit = useMemo(() => new Set(options.filter((o) => !query.trim() || o.score >= STRONG).map((o) => o.id)), [options, query]);
 
   const choose = (id: string) => update({ place: id });
@@ -419,25 +450,25 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
       {!drawerOpen ? (
         <button
           type="button"
-          className="absolute left-4 top-4 z-20 inline-flex items-center gap-2 rounded-full border-2 border-[#C59B47] bg-[#F7F2E7] px-4 py-2.5 text-sm font-bold text-ink shadow-xl ring-1 ring-[#C59B47]/40 transition-transform hover:scale-[1.02]"
+          className="absolute left-3 top-3 z-[var(--z-atlas-popover)] inline-flex min-h-[44px] items-center gap-2 rounded-full border-2 border-[#C59B47] bg-[#F7F2E7] px-4 py-2.5 text-sm font-bold text-ink shadow-xl ring-1 ring-[#C59B47]/40 transition-transform hover:scale-[1.02] sm:left-4 sm:top-4"
           aria-expanded={false}
           aria-label="Mở rộng bảng tra cứu địa danh"
           onClick={() => setDrawerOpen(true)}
         >
           <Icon name="search" className="h-4 w-4 text-[#8C6A2E]" />
-          <span>Tra cứu địa danh</span>
+          <span>Tra cứu</span>
         </button>
       ) : (
         <aside
           aria-label="Tra cứu và lọc địa danh"
-          className="absolute left-4 top-4 z-30 flex max-h-[calc(100vh-110px)] w-80 max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-xl border-2 border-[#C59B47] bg-[#F7F2E7]/98 shadow-2xl ring-1 ring-[#C59B47]/40 sm:w-96"
+          className="absolute left-3 top-3 z-[var(--z-atlas-drawer)] flex max-h-[calc(100vh-110px)] w-80 max-w-[calc(100vw-1.5rem)] flex-col overflow-hidden rounded-xl border-2 border-[#C59B47] bg-[#F7F2E7]/98 shadow-2xl ring-1 ring-[#C59B47]/40 sm:left-4 sm:top-4 sm:w-96"
         >
           <div className="flex-none px-3.5 pb-3 pt-3">
             <div className="flex items-center justify-between gap-2">
               <h1 className="font-display text-lg font-bold text-ink">Atlas Việt Nam</h1>
               <button
                 type="button"
-                className="inline-flex items-center gap-1 rounded-lg border border-[#C59B47]/60 bg-card/80 px-2.5 py-1 text-xs font-semibold text-ink hover:bg-card"
+                className="inline-flex min-h-[44px] items-center gap-1 rounded-lg border border-[#C59B47]/60 bg-card/80 px-3 py-1.5 text-xs font-semibold text-ink hover:bg-card"
                 aria-expanded={true}
                 aria-label="Thu gọn bảng tra cứu"
                 onClick={() => setDrawerOpen(false)}
@@ -453,7 +484,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
               <input
                 id="atlas-q"
                 type="search"
-                className="field pl-10 placeholder:text-muted"
+                className="field min-h-[44px] pl-10 placeholder:text-muted"
                 placeholder="Tìm địa danh, tỉnh, thành phố…"
                 autoComplete="off"
                 role="combobox"
@@ -467,9 +498,27 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
                 onKeyDown={onKey}
               />
             </div>
-            <div className="mt-2.5 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] sm:flex-wrap" role="group" aria-label="Lọc theo loại địa danh">
+            {/* Quick Region / Geography Filter Pills */}
+            <div className="mt-2.5 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] sm:flex-wrap" role="group" aria-label="Lọc theo vùng địa lý">
+              {REGION_FILTERS.map((rf) => (
+                <button
+                  key={rf.id}
+                  type="button"
+                  aria-pressed={regionFilter === rf.id}
+                  onClick={() => setRegionFilter(rf.id)}
+                  className={`inline-flex min-h-[44px] flex-none items-center rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                    regionFilter === rf.id
+                      ? 'border-[#0A2920] bg-[#0A2920] text-white'
+                      : 'border-[#0A2920]/25 bg-white text-[#0A2920] hover:bg-[#0A2920]/5'
+                  }`}
+                >
+                  {rf.label}
+                </button>
+              ))}
+            </div>
+            <div className="mt-1.5 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] sm:flex-wrap" role="group" aria-label="Lọc theo loại địa danh">
               {KINDS.map((k) => (
-                <button key={k.id} type="button" className="chip inline-flex flex-none items-center gap-1 text-xs" aria-pressed={state.kinds.includes(k.id)} onClick={() => toggleKind(k.id)}>
+                <button key={k.id} type="button" className="chip inline-flex min-h-[44px] flex-none items-center gap-1 text-xs" aria-pressed={state.kinds.includes(k.id)} onClick={() => toggleKind(k.id)}>
                   <KindMark kind={k.id} /> {k.label}
                 </button>
               ))}
@@ -505,26 +554,53 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
         </aside>
       )}
 
-      {/* Top-Right Camera Reset & Fullscreen Map Lightbox */}
-      <div className="absolute right-4 top-4 z-20 flex flex-wrap items-center gap-2">
+      {/* Top-Right Camera Reset, Grade 9 Geography SVG Metrics & Fullscreen Map Lightbox */}
+      <div className="absolute right-3 top-3 z-[var(--z-atlas-popover)] flex flex-wrap items-center justify-end gap-2 sm:right-4 sm:top-4">
         {(place || pan.scale > 1 || pan.x !== 0 || pan.y !== 0) && (
-          <button type="button" className="btn-cam-pill active inline-flex items-center gap-1.5 shadow-lg" onClick={resetZoom}>
+          <button type="button" className="btn-cam-pill active inline-flex min-h-[44px] items-center gap-1.5 shadow-lg" onClick={resetZoom}>
             <Icon name="back" /> Thu nhỏ toàn cảnh
           </button>
         )}
-        <button type="button" className="btn-cam-pill inline-flex items-center gap-1.5 bg-[#F7F2E7]/90 shadow-md" onClick={() => setLightboxOpen(true)}>
+        <button
+          type="button"
+          className={`btn-cam-pill inline-flex min-h-[44px] items-center gap-1.5 shadow-md ${
+            metricsOpen ? 'active bg-[#0A2920] text-white' : 'bg-[#0A2920] text-white hover:bg-[#144234]'
+          }`}
+          aria-expanded={metricsOpen}
+          onClick={() => setMetricsOpen((v) => !v)}
+        >
+          Số liệu Địa lí 9
+        </button>
+        <button type="button" className="btn-cam-pill inline-flex min-h-[44px] items-center gap-1.5 bg-[#F7F2E7]/90 shadow-md" onClick={() => setLightboxOpen(true)}>
           <Icon name="map" /> Toàn đồ
         </button>
       </div>
 
+      {metricsOpen && (
+        <Suspense fallback={null}>
+          <LazyGeographyMetricsPanel
+            onClose={() => setMetricsOpen(false)}
+            onSelectPlace={(pid) => {
+              setMetricsOpen(false);
+              choose(pid);
+            }}
+            onSelectRegion={(reg) => {
+              setRegionFilter(reg as RegionFilter);
+              setDrawerOpen(true);
+              setMetricsOpen(false);
+            }}
+          />
+        </Suspense>
+      )}
+
       {/* Bottom-Right Compact (i) Attribution & Disclaimer Button. The OSM credit (ODbL) is shown permanently
           beside it, not only inside the popover: the borders and islands are an OpenStreetMap derivative. */}
-      <div className="absolute bottom-4 right-4 z-30 flex flex-col items-end gap-1.5">
+      <div className="absolute bottom-4 right-4 z-[var(--z-atlas-popover)] flex flex-col items-end gap-1.5">
         <Attribution className="rounded-full border border-[#C59B47]/60 bg-[#F7F2E7]/96 px-2.5 py-1 shadow-md" />
         <div className="relative">
           <button
             type="button"
-            className="grid h-9 w-9 place-items-center rounded-full border border-[#C59B47] bg-[#F7F2E7]/96 text-ink shadow-lg hover:bg-[#F7F2E7]"
+            className="grid h-11 w-11 place-items-center rounded-full border border-[#C59B47] bg-[#F7F2E7]/96 text-ink shadow-lg hover:bg-[#F7F2E7]"
             aria-label="Thông tin bản đồ và bản quyền"
             aria-expanded={infoOpen}
             onClick={() => setInfoOpen((v) => !v)}

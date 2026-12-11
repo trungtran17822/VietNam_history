@@ -8,12 +8,29 @@
  */
 import type {
   ClassAttemptTelemetry,
+  CompiledAtlas,
   CompiledLesson,
   GraphDeepLink,
   KnowledgeGraph
 } from '@schemas/index';
+import { buildGeographyQuestionsFromAtlas } from './geographyQuestions';
+
+export { buildGeographyQuestionsFromAtlas, type GeographyQuestionSeed } from './geographyQuestions';
+export {
+  generateExamVariants,
+  type ExamSubjectFilter,
+  type GenerateExamParams,
+  type GeneratedExamQuestion,
+  type GeneratedExamVariant
+} from './examGenerator';
 
 export type FsrsRating = 1 | 2 | 3 | 4; // 1=Again, 2=Hard, 3=Good, 4=Easy
+export type SubjectFilter = 'all' | 'history' | 'geography';
+
+export interface QuickReviewSessionOptions {
+  subject?: SubjectFilter;
+  atlas?: CompiledAtlas | null;
+}
 
 export interface FsrsReviewState {
   nodeId: string;
@@ -43,6 +60,7 @@ export interface QuickReviewQuestion {
   nodeId: string;
   lessonId: string;
   lessonTitle: string;
+  subject: 'history' | 'geography';
   prompt: string;
   bloomLevel: 'remember' | 'understand' | 'apply';
   options: QuickReviewOption[];
@@ -164,8 +182,10 @@ export function generateQuickReviewSession(
   graph: KnowledgeGraph,
   limit = 5,
   lessons: CompiledLesson[] = [],
-  now: Date = new Date()
+  now: Date = new Date(),
+  options?: QuickReviewSessionOptions
 ): QuickReviewQuestion[] {
+  const subject: SubjectFilter = options?.subject ?? 'all';
   const fsrsMap: Record<string, Partial<FsrsReviewState>> =
     'fsrsCards' in progress && progress.fsrsCards
       ? (progress as ReviewProgressInput).fsrsCards
@@ -187,14 +207,10 @@ export function generateQuickReviewSession(
     }
   }
 
-  const candidates: QuickReviewQuestion[] = [];
-
-  for (const lesson of lessons) {
-    for (const cp of lesson.checkpoints ?? []) {
-      if (cp.type !== 'multiple_choice' || !cp.options || cp.options.length < 2) continue;
-      const nodeId = `${lesson.id}:${cp.id}`;
-      const saved = fsrsMap[nodeId];
-      const r = saved && (saved.reps ?? 0) > 0
+  const scoreNode = (nodeId: string, baseBoost: number) => {
+    const saved = fsrsMap[nodeId];
+    const r =
+      saved && (saved.reps ?? 0) > 0
         ? computeRetrievability(
             {
               stability: saved.stability ?? 0.5,
@@ -204,45 +220,69 @@ export function generateQuickReviewSession(
             now
           )
         : 0;
-      const lapses = saved?.lapses ?? 0;
-      const dueMs = saved?.nextReviewAt || saved?.dueAt ? Date.parse(saved.nextReviewAt ?? saved.dueAt!) : 0;
-      const isOverdue = saved && (saved.reps ?? 0) > 0 && dueMs <= now.getTime();
-      const isUnseen = !saved || (saved.reps ?? 0) === 0;
+    const lapses = saved?.lapses ?? 0;
+    const dueMs = saved?.nextReviewAt || saved?.dueAt ? Date.parse(saved.nextReviewAt ?? saved.dueAt!) : 0;
+    const isOverdue = saved && (saved.reps ?? 0) > 0 && dueMs <= now.getTime();
+    const isUnseen = !saved || (saved.reps ?? 0) === 0;
 
-      // Higher urgency = failed recently / high lapses / overdue / low retrievability / Grade 9 SGK core
-      let urgency = 0;
-      if (recentWrong.has(nodeId)) urgency += 50;
-      urgency += lapses * 25;
-      if (isOverdue) urgency += 35 + (1 - r) * 30;
-      else if (isUnseen) urgency += 22;
-      else urgency += (1 - r) * 20;
-      if (lesson.id.startsWith('bai-')) urgency += 6; // Prioritize Grade 9 SGK lessons
+    let urgency = baseBoost;
+    if (recentWrong.has(nodeId)) urgency += 50;
+    urgency += lapses * 25;
+    if (isOverdue) urgency += 35 + (1 - r) * 30;
+    else if (isUnseen) urgency += 22;
+    else urgency += (1 - r) * 20;
+    return { r, lapses, urgency: Number(urgency.toFixed(2)) };
+  };
 
-      const sceneId = cp.sectionId || (lesson.runtimeV2?.sections as Array<{ id?: string }> | undefined)?.[0]?.id;
+  const candidates: QuickReviewQuestion[] = [];
 
+  if (subject === 'all' || subject === 'history') {
+    for (const lesson of lessons) {
+      for (const cp of lesson.checkpoints ?? []) {
+        if (cp.type !== 'multiple_choice' || !cp.options || cp.options.length < 2) continue;
+        const nodeId = `${lesson.id}:${cp.id}`;
+        const { r, lapses, urgency } = scoreNode(nodeId, lesson.id.startsWith('bai-') ? 6 : 0);
+        const sceneId = cp.sectionId || (lesson.runtimeV2?.sections as Array<{ id?: string }> | undefined)?.[0]?.id;
+
+        candidates.push({
+          nodeId,
+          lessonId: lesson.id,
+          lessonTitle: lesson.title,
+          subject: 'history',
+          prompt: cp.prompt,
+          bloomLevel: cp.bloomLevel,
+          options: cp.options,
+          deepLink: {
+            targetType: 'lesson',
+            id: lesson.id,
+            ...(sceneId ? { sceneId } : {})
+          },
+          atlasLink: atlasByLesson.get(lesson.id),
+          retrievability: r,
+          lapses,
+          urgencyScore: urgency
+        });
+      }
+    }
+  }
+
+  if ((subject === 'all' || subject === 'geography') && options?.atlas) {
+    const geoSeeds = buildGeographyQuestionsFromAtlas(options.atlas);
+    for (const seed of geoSeeds) {
+      const isSovereignty = seed.nodeId.includes('sovereignty');
+      const { r, lapses, urgency } = scoreNode(seed.nodeId, isSovereignty ? 7 : 5);
       candidates.push({
-        nodeId,
-        lessonId: lesson.id,
-        lessonTitle: lesson.title,
-        prompt: cp.prompt,
-        bloomLevel: cp.bloomLevel,
-        options: cp.options,
-        deepLink: {
-          targetType: 'lesson',
-          id: lesson.id,
-          ...(sceneId ? { sceneId } : {})
-        },
-        atlasLink: atlasByLesson.get(lesson.id),
+        ...seed,
         retrievability: r,
         lapses,
-        urgencyScore: Number(urgency.toFixed(2))
+        urgencyScore: urgency
       });
     }
   }
 
   candidates.sort((a, b) => b.urgencyScore - a.urgencyScore || a.nodeId.localeCompare(b.nodeId));
 
-  // Diversify across lessons when urgency ties so a 5-question quick review covers multiple topics
+  // Diversify across lessons/subjects when urgency ties so a 5-question quick review covers multiple topics
   const selected: QuickReviewQuestion[] = [];
   const perLessonCount = new Map<string, number>();
 

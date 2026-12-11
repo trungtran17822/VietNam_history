@@ -42,7 +42,10 @@ export function DevDebugHud() {
   const [override, setOverride] = useState<HardwareTier | null>(() => getTierOverride());
   const [telemetry, setTelemetry] = useState<MotionTelemetrySnapshot>(() => getMotionTelemetry());
   const [heapText, setHeapText] = useState<string>('N/A');
-  const [minimized, setMinimized] = useState(false);
+  // Auto-minimize into a compact touch pill on mobile viewports (< 768px) so primary controls stay unobstructed
+  const [minimized, setMinimized] = useState<boolean>(() =>
+    typeof window !== 'undefined' ? window.innerWidth < 768 : false
+  );
   const [webgpuOptIn, setWebgpuOptIn] = useState<boolean>(() => isWebGpuEmbeddingsEnabled());
   const [modelCacheLabel, setModelCacheLabel] = useState<string>('0 file');
 
@@ -91,9 +94,10 @@ export function DevDebugHud() {
       <button
         type="button"
         onClick={() => setMinimized(false)}
-        className="fixed bottom-3 left-3 z-[95] rounded-full border border-[#C59B47] bg-[#0A2920] px-3 py-1.5 font-mono text-xs font-semibold text-white shadow-lg"
+        aria-label="Mở bảng thông số Dev Debug HUD"
+        className="dev-debug-hud no-print fixed bottom-3 left-3 z-[var(--z-hud)] inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-[#C59B47] bg-[#0A2920] px-3.5 py-2 font-mono text-xs font-semibold text-white shadow-lg"
       >
-        HUD · T{activeTier} · {telemetry.renderState}
+        HUD · T{activeTier}
       </button>
     );
   }
@@ -101,7 +105,7 @@ export function DevDebugHud() {
   return (
     <aside
       aria-label="Dev Debug HUD"
-      className="fixed bottom-3 left-3 z-[95] w-72 max-w-[calc(100vw-1.5rem)] rounded-xl border border-[#C59B47] bg-[#0A2920]/96 p-3 font-mono text-[11px] text-white shadow-2xl"
+      className="dev-debug-hud no-print fixed bottom-3 left-3 z-[var(--z-hud)] w-72 max-w-[calc(100vw-1.5rem)] rounded-xl border border-[#C59B47] bg-[#0A2920]/96 p-3 font-mono text-[11px] text-white shadow-2xl"
     >
       <div className="flex items-center justify-between border-b border-white/15 pb-1.5">
         <span className="font-bold tracking-wide text-[#E6C77A]">CHẠM SỬ · DEV HUD</span>

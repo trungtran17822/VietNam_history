@@ -1,8 +1,8 @@
 {
   "project": "cham-su",
   "branch": "feat/scale-architecture-v1",
-  "stage": "8/8",
-  "updatedAt": "2026-12-11T23:25:00+07:00",
+  "stage": "9/9",
+  "updatedAt": "2026-12-11T23:35:00+07:00",
   "baseline": {
     "buildCommand": "npm run build",
     "outputDirectory": "frontend/dist",
@@ -106,12 +106,19 @@
       "commitMessage": "perf(phase-11): compress heavy media assets deduplicate dist and optimize lazy chunk splitting",
       "completedAt": "2026-12-11T23:25:00+07:00"
     },
-    "11": "done"
+    "11": "done",
+    "phase_12": {
+      "name": "Mobile/iPad UX Polish, HITL Review Workflow & Geography Grade 9 Depth",
+      "status": "done",
+      "commitMessage": "feat(phase-12): polish mobile ipad ux add hitl teacher review workflow and enrich grade-9 geography",
+      "completedAt": "2026-12-11T23:35:00+07:00"
+    },
+    "12": "done"
   },
   "finalVerification": {
     "verifyAll": "pass (exit 0)",
     "verifyAdversarial": "6/6 pass",
-    "vitestUnit": "175/175 pass (16 files)",
+    "vitestUnit": "179/179 pass (17 files)",
     "backendUnit": "21/21 pass",
     "atlasTests": "30/30 pass",
     "groundingAudit": "4/4 SGK Grade 9 pass",
@@ -129,9 +136,9 @@
       "semanticIndexInt8": 168.33,
       "ttsManifestScenes": 46,
       "compiledManifestFiles": 15,
-      "totalDist": 20950.56,
-      "totalDistEstGzip": 17940.48,
-      "assetsDir": 2688.44,
+      "totalDist": 20994.09,
+      "totalDistEstGzip": 17960.96,
+      "assetsDir": 2731.97,
       "lessonPageChunkRaw": 39.44,
       "silkMapAppChunkRaw": 85.67,
       "vendorThreeLazyChunkRaw": 535.02

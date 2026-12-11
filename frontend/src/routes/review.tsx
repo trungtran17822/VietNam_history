@@ -7,10 +7,11 @@
  */
 import { Link, createFileRoute, useNavigate } from '@tanstack/react-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { CompiledLesson, KnowledgeGraph } from '@schemas/index';
+import type { CompiledAtlas, CompiledLesson, KnowledgeGraph } from '@schemas/index';
 import { isFeatureEnabled } from '../config/featureFlags';
 import {
   getBundledLessonIds,
+  loadCompiledAtlas,
   loadCompiledKnowledgeGraph,
   loadCompiledLesson
 } from '../data/contentLoader';
@@ -26,7 +27,8 @@ import {
   computeRetrievability,
   generateQuickReviewSession,
   reviewCard,
-  type QuickReviewQuestion
+  type QuickReviewQuestion,
+  type SubjectFilter
 } from '@packages/adaptive-engine/index';
 import { workerClient } from '@packages/edge-ai/workerClient';
 import type { SemanticHit } from '@packages/edge-ai/hybridScorer';
@@ -56,7 +58,9 @@ function QuickReviewPage() {
   const edgeAiEnabled = isFeatureEnabled('enableEdgeAiWorker');
 
   const [loading, setLoading] = useState(true);
+  const [subject, setSubject] = useState<SubjectFilter>('all');
   const [lessons, setLessons] = useState<CompiledLesson[]>([]);
+  const [atlas, setAtlas] = useState<CompiledAtlas | null>(null);
   const [graph, setGraph] = useState<KnowledgeGraph | null>(null);
   const [fsrsCards, setFsrsCards] = useState<Record<string, FsrsCardState>>({});
   const [questions, setQuestions] = useState<QuickReviewQuestion[]>([]);
@@ -68,19 +72,28 @@ function QuickReviewPage() {
   const [searchLatency, setSearchLatency] = useState<number | null>(null);
   const questionStartRef = useRef<number>(Date.now());
 
-  const loadSession = async () => {
+  const loadSession = async (nextSubject: SubjectFilter = subject) => {
     setLoading(true);
     try {
       const ids = getBundledLessonIds();
-      const [loadedLessons, loadedGraph, storedCards] = await Promise.all([
-        Promise.all(ids.map((id) => loadCompiledLesson(id))),
-        loadCompiledKnowledgeGraph(),
+      const [loadedLessons, loadedAtlas, loadedGraph, storedCards] = await Promise.all([
+        lessons.length ? Promise.resolve(lessons) : Promise.all(ids.map((id) => loadCompiledLesson(id))),
+        atlas ? Promise.resolve(atlas) : loadCompiledAtlas(),
+        graph ? Promise.resolve(graph) : loadCompiledKnowledgeGraph(),
         getAllFsrsCards()
       ]);
       const cardMap: Record<string, FsrsCardState> = {};
       for (const c of storedCards) cardMap[c.nodeId] = c;
-      const session = generateQuickReviewSession({ fsrsCards: cardMap }, loadedGraph, 5, loadedLessons);
+      const session = generateQuickReviewSession(
+        { fsrsCards: cardMap },
+        loadedGraph,
+        5,
+        loadedLessons,
+        new Date(),
+        { subject: nextSubject, atlas: loadedAtlas }
+      );
       setLessons(loadedLessons);
+      setAtlas(loadedAtlas);
       setGraph(loadedGraph);
       setFsrsCards(cardMap);
       setQuestions(session);
@@ -237,11 +250,39 @@ function QuickReviewPage() {
         </div>
         <button
           type="button"
-          className="rounded-lg border border-[#0A2920] bg-white px-3.5 py-2 text-xs font-semibold text-[#0A2920] hover:bg-[#0A2920] hover:text-white"
-          onClick={() => void loadSession()}
+          className="min-h-[44px] rounded-lg border border-[#0A2920] bg-white px-4 py-2.5 text-xs font-semibold text-[#0A2920] hover:bg-[#0A2920] hover:text-white"
+          onClick={() => void loadSession(subject)}
         >
           Tạo phiên 5 câu mới
         </button>
+      </div>
+
+      {/* Subject Filter: Tất cả / Lịch sử / Địa lý (44px touch targets) */}
+      <div className="mt-4 flex flex-wrap items-center gap-2" role="group" aria-label="Lọc môn ôn tập">
+        {(
+          [
+            ['all', 'Tất cả (Lịch sử & Địa lí)'],
+            ['history', 'Lịch sử'],
+            ['geography', 'Địa lí 9 (Atlas & Biển đảo)']
+          ] as const
+        ).map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            aria-pressed={subject === id}
+            onClick={() => {
+              setSubject(id);
+              void loadSession(id);
+            }}
+            className={`min-h-[44px] rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
+              subject === id
+                ? 'border-[#0A2920] bg-[#0A2920] text-white'
+                : 'border-[#0A2920]/30 bg-white text-[#0A2920] hover:bg-[#0A2920]/5'
+            }`}
+          >
+            {label}
+          </button>
+        ))}
       </div>
 
       {/* Offline Edge-AI Worker Semantic Lookup (Int8 Index < 15ms) */}
@@ -319,9 +360,14 @@ function QuickReviewPage() {
         ) : currentQuestion ? (
           <div>
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-3 text-xs">
-              <span className="rounded-full bg-[#0A2920] px-3 py-1 font-bold text-white">
-                Câu {qIndex + 1} / {questions.length}
-              </span>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="rounded-full bg-[#0A2920] px-3 py-1 font-bold text-white">
+                  Câu {qIndex + 1} / {questions.length}
+                </span>
+                <span className="rounded-full border border-[#0A2920]/30 bg-[#F7F2E7] px-2.5 py-1 font-bold text-[#0A2920]">
+                  {currentQuestion.subject === 'geography' ? 'Địa lí' : 'Lịch sử'}
+                </span>
+              </div>
               <span className="font-medium text-[#0A2920]">
                 {currentQuestion.lessonTitle} · Mức Bloom: <strong className="uppercase">{currentQuestion.bloomLevel}</strong>
               </span>
@@ -335,7 +381,7 @@ function QuickReviewPage() {
               {currentQuestion.prompt}
             </h2>
 
-            <div className="mt-4 grid gap-2.5">
+            <div className="mt-4 grid gap-3">
               {currentQuestion.options.map((opt) => {
                 const chosen = pickedOptionId === opt.id;
                 const revealed = Boolean(pickedOptionId);
@@ -351,7 +397,7 @@ function QuickReviewPage() {
                     type="button"
                     disabled={revealed}
                     onClick={() => void handleChooseOption(opt.id)}
-                    className={`w-full rounded-xl border-2 px-4 py-3 text-left text-sm transition-colors ${style}`}
+                    className={`min-h-[48px] w-full rounded-xl border-2 px-4 py-3 text-left text-sm transition-colors ${style}`}
                   >
                     {opt.text}
                   </button>
@@ -379,16 +425,18 @@ function QuickReviewPage() {
                   <div className="mt-3 flex flex-wrap items-center gap-2">
                     <button
                       type="button"
-                      className="rounded-lg bg-[#0A2920] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#144234]"
+                      className="min-h-[44px] rounded-lg bg-[#0A2920] px-4 py-2 text-xs font-semibold text-white hover:bg-[#144234]"
                       onClick={() => openRemediationDeepLink(currentQuestion)}
                     >
-                      Xem lại trên Sa bàn / Bài học →
+                      {currentQuestion.deepLink.targetType === 'atlas'
+                        ? 'Xem lại trên Atlas Việt Nam →'
+                        : 'Xem lại trên Sa bàn / Bài học →'}
                     </button>
-                    {currentQuestion.atlasLink && (
+                    {currentQuestion.atlasLink && currentQuestion.deepLink.targetType !== 'atlas' && (
                       <Link
                         to="/atlas"
                         search={{ place: currentQuestion.atlasLink.id }}
-                        className="rounded-lg border border-[#0A2920] bg-white px-3.5 py-2 text-xs font-semibold text-[#0A2920] no-underline hover:bg-[#0A2920] hover:text-white"
+                        className="inline-flex min-h-[44px] items-center rounded-lg border border-[#0A2920] bg-white px-4 py-2 text-xs font-semibold text-[#0A2920] no-underline hover:bg-[#0A2920] hover:text-white"
                       >
                         Xem lại trên Atlas Việt Nam →
                       </Link>
@@ -399,7 +447,7 @@ function QuickReviewPage() {
                 <div className="mt-4 flex justify-end">
                   <button
                     type="button"
-                    className="rounded-lg bg-[#0A2920] px-4 py-2 text-sm font-semibold text-white hover:bg-[#144234]"
+                    className="min-h-[44px] rounded-lg bg-[#0A2920] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#144234]"
                     onClick={handleNext}
                   >
                     {qIndex + 1 < questions.length ? 'Câu tiếp theo →' : 'Xem kết quả phiên ôn tập'}

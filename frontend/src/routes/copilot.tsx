@@ -7,8 +7,13 @@
  *    auto-render SVG bar chart from `atlas.json` metricsTables, and print clean exam + answer key.
  */
 import { Link, createFileRoute } from '@tanstack/react-router';
-import { useEffect, useMemo, useState } from 'react';
-import type { CompiledAtlas, CompiledLesson, LessonCheckpoint } from '@schemas/index';
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import type { CompiledAtlas, CompiledLesson } from '@schemas/index';
+import {
+  generateExamVariants,
+  type ExamSubjectFilter,
+  type GeneratedExamVariant
+} from '@packages/adaptive-engine/index';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { requireUser } from '../lib/guards';
 import {
@@ -17,6 +22,10 @@ import {
   loadCompiledLesson
 } from '../data/contentLoader';
 import { Icon } from '../components/ui';
+
+const LazyHitlReviewPanel = lazy(() =>
+  import('../components/HitlReviewPanel').then((m) => ({ default: m.HitlReviewPanel }))
+);
 
 export const Route = createFileRoute('/copilot')({
   beforeLoad: requireUser('teacher'),
@@ -41,30 +50,6 @@ interface SavedDeck {
   stops: DeckStop[];
 }
 
-interface GeneratedExamQuestion {
-  lessonTitle: string;
-  bloomLevel: 'remember' | 'understand' | 'apply';
-  prompt: string;
-  options: Array<{ label: string; text: string; isCorrect: boolean }>;
-  correctLabel: string;
-}
-
-interface GeneratedExamVariant {
-  code: string;
-  questions: GeneratedExamQuestion[];
-}
-
-function seededShuffle<T>(items: readonly T[], seed: number): T[] {
-  const arr = [...items];
-  let s = seed >>> 0;
-  for (let i = arr.length - 1; i > 0; i--) {
-    s = (Math.imul(1664525, s) + 1013904223) >>> 0;
-    const j = s % (i + 1);
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
-
 function loadSavedDecks(): SavedDeck[] {
   try {
     const raw = localStorage.getItem(DECKS_STORAGE_KEY);
@@ -84,7 +69,7 @@ function persistDecks(decks: SavedDeck[]): void {
 
 function TeacherCopilotPage() {
   const enabled = isFeatureEnabled('enableTeacherCopilot');
-  const [activeTab, setActiveTab] = useState<'deck' | 'exam'>('deck');
+  const [activeTab, setActiveTab] = useState<'deck' | 'exam' | 'hitl'>('deck');
   const [lessons, setLessons] = useState<CompiledLesson[]>([]);
   const [atlas, setAtlas] = useState<CompiledAtlas | null>(null);
   const [loading, setLoading] = useState(true);
@@ -96,6 +81,7 @@ function TeacherCopilotPage() {
   const [presentingIdx, setPresentingIdx] = useState<number | null>(null);
 
   // Constraint-Based Exam Generator state
+  const [examSubject, setExamSubject] = useState<ExamSubjectFilter>('all');
   const [selectedLessonIds, setSelectedLessonIds] = useState<string[]>([
     'bai-1-lien-xo',
     'bai-2-chau-au-my',
@@ -221,75 +207,18 @@ function TeacherCopilotPage() {
   };
 
   const handleGenerateExam = () => {
-    const pool: Array<{ lessonTitle: string; cp: LessonCheckpoint }> = [];
-    for (const l of lessons) {
-      if (!selectedLessonIds.includes(l.id)) continue;
-      for (const cp of l.checkpoints) {
-        if (cp.type === 'multiple_choice' && cp.options && cp.options.length >= 2) {
-          pool.push({ lessonTitle: l.title, cp });
-        }
-      }
-    }
-    if (pool.length === 0) return;
-
-    const totalRatio = Math.max(1, ratioRemember + ratioUnderstand + ratioApply);
-    const targetRemember = Math.round((questionCount * ratioRemember) / totalRatio);
-    const targetUnderstand = Math.round((questionCount * ratioUnderstand) / totalRatio);
-    const targetApply = Math.max(0, questionCount - targetRemember - targetUnderstand);
-
-    const byBloom = {
-      remember: pool.filter((p) => p.cp.bloomLevel === 'remember'),
-      understand: pool.filter((p) => p.cp.bloomLevel === 'understand'),
-      apply: pool.filter((p) => p.cp.bloomLevel === 'apply')
-    };
-
-    const variants: GeneratedExamVariant[] = [];
-    const LETTERS = ['A', 'B', 'C', 'D', 'E'];
-
-    for (let v = 0; v < variantCount; v++) {
-      const seed = 101 + v * 37 + questionCount * 13;
-      const picked: Array<{ lessonTitle: string; cp: LessonCheckpoint }> = [];
-      const seen = new Set<string>();
-
-      const take = (source: typeof pool, count: number, offset: number) => {
-        for (const item of seededShuffle(source, seed + offset)) {
-          if (picked.length >= questionCount || count <= 0) break;
-          const key = `${item.lessonTitle}:${item.cp.id}`;
-          if (seen.has(key)) continue;
-          seen.add(key);
-          picked.push(item);
-          count--;
-        }
-      };
-
-      take(byBloom.remember, targetRemember, 1);
-      take(byBloom.understand, targetUnderstand, 2);
-      take(byBloom.apply, targetApply, 3);
-      // Fill remainder from full pool if a Bloom bucket had fewer checkpoints
-      take(pool, questionCount - picked.length, 4);
-
-      const shuffledQuestions = seededShuffle(picked, seed + 99).map((item, qi) => {
-        const opts = seededShuffle(item.cp.options ?? [], seed + qi * 17).map((o, oi) => ({
-          label: LETTERS[oi] ?? String(oi + 1),
-          text: o.text,
-          isCorrect: o.isCorrect
-        }));
-        const correct = opts.find((o) => o.isCorrect)?.label ?? 'A';
-        return {
-          lessonTitle: item.lessonTitle,
-          bloomLevel: item.cp.bloomLevel,
-          prompt: item.cp.prompt,
-          options: opts,
-          correctLabel: correct
-        };
-      });
-
-      variants.push({
-        code: String(101 + v),
-        questions: shuffledQuestions
-      });
-    }
-
+    const variants = generateExamVariants({
+      lessons,
+      selectedLessonIds,
+      atlas,
+      subject: examSubject,
+      questionCount,
+      ratioRemember,
+      ratioUnderstand,
+      ratioApply,
+      variantCount
+    });
+    if (variants.length === 0) return;
     setExamVariants(variants);
     setActiveVariantIdx(0);
   };
@@ -319,10 +248,10 @@ function TeacherCopilotPage() {
             Trình lắp ghép bài giảng tương tác (Lesson Deck) & Sinh đề kiểm tra 5–15 phút chuẩn dữ liệu biên dịch.
           </p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
           <button
             type="button"
-            className={`rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
+            className={`min-h-[44px] rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
               activeTab === 'deck'
                 ? 'bg-[#0A2920] text-white'
                 : 'border border-[#0A2920]/30 bg-white text-[#0A2920] hover:bg-[#0A2920]/10'
@@ -333,7 +262,7 @@ function TeacherCopilotPage() {
           </button>
           <button
             type="button"
-            className={`rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
+            className={`min-h-[44px] rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
               activeTab === 'exam'
                 ? 'bg-[#0A2920] text-white'
                 : 'border border-[#0A2920]/30 bg-white text-[#0A2920] hover:bg-[#0A2920]/10'
@@ -342,11 +271,26 @@ function TeacherCopilotPage() {
           >
             2. Sinh đề 5–15 phút
           </button>
+          <button
+            type="button"
+            className={`min-h-[44px] rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
+              activeTab === 'hitl'
+                ? 'bg-[#0A2920] text-white'
+                : 'border border-[#0A2920]/30 bg-white text-[#0A2920] hover:bg-[#0A2920]/10'
+            }`}
+            onClick={() => setActiveTab('hitl')}
+          >
+            3. Kiểm duyệt học liệu (HITL)
+          </button>
         </div>
       </div>
 
       {loading ? (
         <p className="mt-8 text-center text-sm muted">Đang tải dữ liệu bài học và Atlas từ `content/compiled/`…</p>
+      ) : activeTab === 'hitl' ? (
+        <Suspense fallback={<p className="mt-8 text-center text-sm muted">Đang tải bảng kiểm duyệt HITL…</p>}>
+          <LazyHitlReviewPanel lessons={lessons} />
+        </Suspense>
       ) : activeTab === 'deck' ? (
         <section className="no-print mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
           {/* Catalog picker */}
@@ -516,33 +460,62 @@ function TeacherCopilotPage() {
             </h2>
 
             <div className="mt-3">
-              <p className="text-xs font-semibold text-[#0A2920]">Chọn chuyên đề từ gói bài học chuẩn:</p>
-              <div className="mt-2 flex flex-wrap gap-2">
-                {lessons
-                  .filter((l) => l.checkpoints.some((c) => c.type === 'multiple_choice'))
-                  .map((l) => {
-                    const checked = selectedLessonIds.includes(l.id);
-                    return (
-                      <button
-                        key={l.id}
-                        type="button"
-                        onClick={() =>
-                          setSelectedLessonIds((prev) =>
-                            checked ? prev.filter((id) => id !== l.id) : [...prev, l.id]
-                          )
-                        }
-                        className={`rounded-full border px-3 py-1 text-xs font-medium ${
-                          checked
-                            ? 'border-[#0A2920] bg-[#0A2920] text-white'
-                            : 'border-[#0A2920]/30 bg-white text-[#0A2920]'
-                        }`}
-                      >
-                        {l.title}
-                      </button>
-                    );
-                  })}
+              <p className="text-xs font-semibold text-[#0A2920]">Bộ lọc môn học:</p>
+              <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label="Lọc môn sinh đề">
+                {(
+                  [
+                    ['all', 'Tất cả (Lịch sử & Địa lí)'],
+                    ['history', 'Chỉ Lịch sử'],
+                    ['geography', 'Chỉ Địa lí 9 (Atlas & Hoàng Sa – Trường Sa)']
+                  ] as const
+                ).map(([id, label]) => (
+                  <button
+                    key={id}
+                    type="button"
+                    aria-pressed={examSubject === id}
+                    onClick={() => setExamSubject(id)}
+                    className={`min-h-[44px] rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
+                      examSubject === id
+                        ? 'border-[#0A2920] bg-[#0A2920] text-white'
+                        : 'border-[#0A2920]/30 bg-white text-[#0A2920] hover:bg-[#0A2920]/5'
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
               </div>
             </div>
+
+            {examSubject !== 'geography' && (
+              <div className="mt-4">
+                <p className="text-xs font-semibold text-[#0A2920]">Chọn chuyên đề Lịch sử từ gói bài học chuẩn:</p>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {lessons
+                    .filter((l) => l.checkpoints.some((c) => c.type === 'multiple_choice'))
+                    .map((l) => {
+                      const checked = selectedLessonIds.includes(l.id);
+                      return (
+                        <button
+                          key={l.id}
+                          type="button"
+                          onClick={() =>
+                            setSelectedLessonIds((prev) =>
+                              checked ? prev.filter((id) => id !== l.id) : [...prev, l.id]
+                            )
+                          }
+                          className={`min-h-[44px] rounded-full border px-3.5 py-2 text-xs font-medium ${
+                            checked
+                              ? 'border-[#0A2920] bg-[#0A2920] text-white'
+                              : 'border-[#0A2920]/30 bg-white text-[#0A2920]'
+                          }`}
+                        >
+                          {l.title}
+                        </button>
+                      );
+                    })}
+                </div>
+              </div>
+            )}
 
             <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               <label className="text-xs">
@@ -635,12 +608,12 @@ function TeacherCopilotPage() {
                   <span>In kèm bảng đáp án</span>
                 </label>
               </div>
-              <div className="flex gap-2">
+              <div className="flex flex-wrap gap-2">
                 <button
                   type="button"
-                  disabled={selectedLessonIds.length === 0}
+                  disabled={examSubject !== 'geography' && selectedLessonIds.length === 0}
                   onClick={handleGenerateExam}
-                  className="rounded-lg bg-[#0A2920] px-4 py-2 text-sm font-semibold text-white hover:bg-[#144234] disabled:opacity-40"
+                  className="min-h-[44px] rounded-lg bg-[#0A2920] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#144234] disabled:opacity-40"
                 >
                   Sinh đề chuẩn SGK
                 </button>
@@ -648,7 +621,7 @@ function TeacherCopilotPage() {
                   <button
                     type="button"
                     onClick={() => window.print()}
-                    className="rounded-lg border border-[#0A2920] bg-white px-4 py-2 text-sm font-semibold text-[#0A2920] hover:bg-[#0A2920]/10"
+                    className="min-h-[44px] rounded-lg border border-[#0A2920] bg-white px-4 py-2.5 text-sm font-semibold text-[#0A2920] hover:bg-[#0A2920]/10"
                   >
                     In đề & Đáp án
                   </button>
@@ -744,7 +717,7 @@ function TeacherCopilotPage() {
               </ol>
 
               {showAnswerKey && (
-                <div className="mt-8 border-t-2 border-dashed border-[#0A2920]/40 pt-4">
+                <div className="exam-answer-key mt-8 border-t-2 border-dashed border-[#0A2920]/40 pt-4">
                   <h4 className="text-sm font-bold uppercase text-[#0A2920]">
                     Bảng đáp án — Mã đề {activeVariant.code}
                   </h4>
@@ -768,7 +741,7 @@ function TeacherCopilotPage() {
       {/* Fullscreen Clean Classroom Presentation Overlay for Lesson Deck */}
       {presentingIdx !== null && stops[presentingIdx] && (
         <div
-          className="fixed inset-0 z-[90] flex flex-col bg-[#0A2920] text-white"
+          className="no-print fixed inset-0 z-[var(--z-presentation)] flex flex-col bg-[#0A2920] text-white"
           role="dialog"
           aria-modal="true"
           aria-label="Chế độ trình chiếu Lesson Deck"

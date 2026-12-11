@@ -149,11 +149,11 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
         </figcaption>
       </figure>
 
-      <div className="flex flex-wrap items-center justify-between gap-2 bg-[#0A2920] px-4 py-2.5 text-xs">
+      <div className="flex flex-wrap items-center justify-between gap-2 bg-[#0A2920] px-4 py-3 text-xs">
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
-            className="rounded-lg border border-white/25 bg-white/10 px-2.5 py-1.5 font-semibold text-white hover:bg-white/20 disabled:opacity-40"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-lg border border-white/25 bg-white/10 px-3 py-2 font-semibold text-white hover:bg-white/20 disabled:opacity-40"
             disabled={sceneIdx <= 0}
             onClick={() => setSceneIdx((i) => Math.max(0, i - 1))}
           >
@@ -161,7 +161,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
           </button>
           <button
             type="button"
-            className="rounded-lg bg-[#C59B47] px-3 py-1.5 font-semibold text-[#0A2920] hover:bg-[#d8b162]"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg bg-[#C59B47] px-4 py-2 font-semibold text-[#0A2920] hover:bg-[#d8b162]"
             onClick={() => {
               if (!playing && sceneIdx >= scenes.length - 1) setSceneIdx(0);
               setPlaying((p) => !p);
@@ -171,7 +171,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
           </button>
           <button
             type="button"
-            className="rounded-lg border border-white/25 bg-white/10 px-2.5 py-1.5 font-semibold text-white hover:bg-white/20 disabled:opacity-40"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-lg border border-white/25 bg-white/10 px-3 py-2 font-semibold text-white hover:bg-white/20 disabled:opacity-40"
             disabled={sceneIdx >= scenes.length - 1}
             onClick={() => setSceneIdx((i) => Math.min(scenes.length - 1, i + 1))}
           >
@@ -182,7 +182,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
             <>
               <button
                 type="button"
-                className={`rounded-lg border px-2.5 py-1.5 font-semibold transition-colors ${
+                className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border px-3 py-2 font-semibold transition-colors ${
                   ttsOn
                     ? 'border-emerald-300 bg-emerald-800/80 text-white'
                     : 'border-white/25 bg-white/10 text-white hover:bg-white/20'
@@ -201,7 +201,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
               {ttsOn && ttsState === 'speaking' && (
                 <button
                   type="button"
-                  className="rounded-lg border border-white/25 bg-white/10 px-2 py-1.5 text-white hover:bg-white/20"
+                  className="inline-flex min-h-[44px] items-center rounded-lg border border-white/25 bg-white/10 px-3 py-2 text-white hover:bg-white/20"
                   onClick={() => ttsEngine.pause()}
                 >
                   Tạm nghỉ giọng
@@ -210,7 +210,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
               {ttsOn && ttsState === 'paused' && (
                 <button
                   type="button"
-                  className="rounded-lg border border-white/25 bg-white/10 px-2 py-1.5 text-white hover:bg-white/20"
+                  className="inline-flex min-h-[44px] items-center rounded-lg border border-white/25 bg-white/10 px-3 py-2 text-white hover:bg-white/20"
                   onClick={() => ttsEngine.resume()}
                 >
                   Đọc tiếp
@@ -224,7 +224,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
                   setTtsRate(next);
                   ttsEngine.setRate(next);
                 }}
-                className="rounded-lg border border-white/25 bg-[#071D17] px-2 py-1.5 text-xs text-white"
+                className="min-h-[44px] rounded-lg border border-white/25 bg-[#071D17] px-3 py-2 text-xs text-white"
               >
                 <option value="0.85">0,85×</option>
                 <option value="1">1×</option>

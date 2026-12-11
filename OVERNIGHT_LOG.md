@@ -1,7 +1,27 @@
-# OVERNIGHT LOG — Chạm Sử Scale Architecture (100% Hoàn Thiện Phase 0–11)
+# OVERNIGHT LOG — Chạm Sử Scale Architecture (100% Hoàn Thiện Phase 0–12)
 
 - **Nhánh thực thi**: `feat/scale-architecture-v1` (local-only, không push)
-- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất Phase 11**: 2026-12-11 23:25 (+07:00)
+- **Thời điểm bắt đầu**: 2026-12-10 23:07 (+07:00) · **Hoàn tất Phase 12**: 2026-12-11 23:35 (+07:00)
+
+---
+
+## TỔNG KẾT PHASE 12 (MOBILE/IPAD UX POLISH, HITL REVIEW WORKFLOW & GEOGRAPHY GRADE 9 DEPTH)
+
+1. **Chuẩn Hóa Responsive Mobile (375px) & iPad (768px) (`frontend/src/`)**:
+   - `frontend/src/styles.css`: Khai báo thang `z-index` chuẩn (`--z-atlas-marker: 15` đến `--z-transition: 100`), khóa `overflow-x: clip`, chuẩn hóa touch target tối thiểu `44×44px` trên cảm ứng, và nâng cấp `@media print` ẩn tuyệt đối Header/Footer/Debug HUD/QA Funnel, in nền trắng chữ đen sắc nét kèm ngắt trang riêng cho `.exam-answer-key`.
+   - `DevDebugHud.tsx`: Tự động thu gọn thành nút pill `44×44px` ở góc trái dưới trên màn hình `< 768px`, bấm vào mới bung bảng thông số.
+   - `QaFunnelBox.tsx` & `MicroRubricBox.tsx`: Trên mobile `< 768px`, mở dạng **Bottom Drawer** với thanh gửi cố định đáy (`env(safe-area-inset-bottom)`) chống bàn phím ảo che nút Gửi và không gây tràn ngang.
+   - `ProceduralPovPlayer.tsx`, `IllustrationAtlas.tsx`, `AtlasParts.tsx`, `review.tsx`, `copilot.tsx`: Đảm bảo vùng chạm `>= 44×44px`, tự thu gọn ngăn tìm kiếm Atlas trên mobile `< 768px`, và giữ `0` `backdrop-blur` trên toàn bộ `frontend/src/`.
+2. **Quy Trình Kiểm Duyệt HITL Cho Giáo Viên Bộ Môn**:
+   - `frontend/src/components/HitlReviewPanel.tsx` (tải lười trong Tab 3 **Kiểm duyệt học liệu (HITL)** của Teacher Co-Pilot `#/copilot`, bọc `enableTeacherCopilot`): Hiển thị toàn bộ **19 bộ Micro-Rubric** & các mục `verifiedByHitl: false` / `draft_needs_hitl`, đối chiếu trực tiếp `rubricNodes`, từ khóa, đồng nghĩa, `contradictionTriggers` cạnh trích dẫn nguồn SGK; cho phép đánh dấu **Đạt chuẩn SGK** / **Cần chỉnh sửa**, lưu nháp cục bộ và xuất tệp `hitl-approval-patch.json` (tuyệt đối không tự ý ghi đè dữ liệu biên dịch).
+   - `tools/content-compiler/hitl-review.mjs` (liệt kê hàng đợi HITL chỉ đọc) và `tools/content-compiler/apply-hitl-approval.mjs` (kiểm tra tên chuyên gia + ISO timestamp, chỉ áp dụng mục `decision === "approved"`, tự động chạy lại `build-semantic-index.mjs`, `generate-checksums.mjs`, `validate-content.mjs`; đã test `--dry-run` PASS mà không chạm 19 rubric nháp).
+3. **Nâng Chiều Sâu Địa Lý Lớp 9 Từ Dữ Liệu Atlas Kiểm Chứng**:
+   - `frontend/src/features/atlas/GeographyMetricsPanel.tsx`: Biểu đồ SVG thuần siêu nhẹ (0 thư viện biểu đồ) đọc trực tiếp `metricsTables[]` (`3 vùng miền`, `127 địa danh`) và `sovereigntyLock` (**Quần đảo Hoàng Sa** – TP. Đà Nẵng, **Quần đảo Trường Sa** – Tỉnh Khánh Hòa).
+   - `IllustrationAtlas.tsx` & `AtlasParts.tsx`: Thêm bộ lọc nhanh theo **Vùng địa lý** (`Bắc Bộ`, `Trung Bộ`, `Nam Bộ`, `Hoàng Sa – Trường Sa`) và thẻ **"Liên hệ sự kiện lịch sử tại địa danh này"** truy vấn trực tiếp từ `knowledge-graph.json`.
+   - `packages/adaptive-engine/geographyQuestions.ts`, `examGenerator.ts`, `review.tsx` & `copilot.tsx`: Bổ sung bộ lọc môn (**Tất cả / Lịch sử / Địa lý**) trong **Ôn tập 5 phút** và **Sinh đề 5–15 phút**, sinh câu hỏi Địa lý 100% từ `atlas.json` (bảo toàn khóa chủ quyền Hoàng Sa – Trường Sa).
+4. **Kiểm Định**:
+   - `npm run verify:all`: **PASS (exit 0)** — Initial JS gzip **không đổi**: `index.html = 121.3 KB`, `classroom.html = 115.3 KB` (`<= 200 KB`), tổng `dist/ = 20.50 MB`.
+   - Unit/Integration: **179/179 Vitest (gồm `phase12-geography-hitl.test.ts` 4/4) + 21/21 Backend + 30/30 Atlas + 6/6 Adversarial PASS 100%**.
 
 ---
 

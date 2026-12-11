@@ -501,22 +501,80 @@ html:active-view-transition .cinematic-transition.active { view-transition-name:
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
 
+/* Standardized stacking scale & Mobile/iPad touch ergonomics (Phase 12) */
+:root {
+  --z-atlas-marker: 15;
+  --z-atlas-popover: 25;
+  --z-atlas-drawer: 35;
+  --z-header: 40;
+  --z-menu: 50;
+  --z-drawer: 60;
+  --z-modal: 70;
+  --z-lightbox: 80;
+  --z-presentation: 85;
+  --z-toast: 90;
+  --z-hud: 95;
+  --z-transition: 100;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+@media (max-width: 767px) {
+  .btn,
+  .chip,
+  .tab,
+  .btn-cam-pill {
+    min-height: 44px;
+  }
+}
+
 /* Print stylesheet for Teacher Co-Pilot Exam Generator (@media print) */
 @media print {
   .global-notice-strip,
   .app-header,
   .app-footer,
-  .no-print {
+  .no-print,
+  .dev-debug-hud,
+  .qa-funnel-box,
+  [aria-label="Dev Debug HUD"],
+  [aria-label="Hỏi đáp nhanh 3 tầng chuẩn SGK"] {
     display: none !important;
   }
+  html,
   body {
     background: #ffffff !important;
     color: #000000 !important;
+    overflow: visible !important;
   }
   .exam-print-sheet {
     border: none !important;
     box-shadow: none !important;
+    background: #ffffff !important;
+    color: #000000 !important;
     margin: 0 !important;
     padding: 0 !important;
+  }
+  .exam-print-sheet header,
+  .exam-print-sheet figure,
+  .exam-print-sheet li,
+  .exam-print-sheet p,
+  .exam-print-sheet span {
+    background-color: transparent !important;
+    color: #000000 !important;
+  }
+  .exam-print-sheet .exam-answer-key {
+    break-before: page;
+    page-break-before: always;
+    margin-top: 0 !important;
+    padding-top: 12pt !important;
+    border-top: 2px solid #000000 !important;
   }
 }
