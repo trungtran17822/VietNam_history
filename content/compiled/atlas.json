@@ -544,7 +544,8 @@
       "lessonIds": [
         "bai-8-cach-mang-thang-tam-1945",
         "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
-        "bai-15-khang-chien-chong-phap-1946-1950"
+        "bai-15-khang-chien-chong-phap-1946-1950",
+        "bai-19-viet-nam-1976-1991"
       ]
     },
     {
@@ -671,7 +672,8 @@
       "priority": 4,
       "clusterGroup": "hue",
       "lessonIds": [
-        "bai-8-cach-mang-thang-tam-1945"
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-18-viet-nam-1965-1975"
       ]
     },
     {
@@ -1583,7 +1585,10 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Tri_Citadel_gate.jpg?width=1280"
       ],
       "priority": 3,
-      "clusterGroup": "quang-tri"
+      "clusterGroup": "quang-tri",
+      "lessonIds": [
+        "bai-18-viet-nam-1965-1975"
+      ]
     },
     {
       "id": "den-hung",
@@ -2382,7 +2387,8 @@
       "priority": 2,
       "clusterGroup": "quang-tri",
       "lessonIds": [
-        "bai-16-khang-chien-chong-phap-1951-1954"
+        "bai-16-khang-chien-chong-phap-1951-1954",
+        "bai-17-viet-nam-1954-1965"
       ]
     },
     {
@@ -2414,7 +2420,10 @@
       ],
       "illustrative": true,
       "priority": 2,
-      "clusterGroup": "quang-tri"
+      "clusterGroup": "quang-tri",
+      "lessonIds": [
+        "bai-17-viet-nam-1954-1965"
+      ]
     },
     {
       "id": "nghia-trang-truong-son",
@@ -2446,7 +2455,10 @@
       ],
       "illustrative": true,
       "priority": 2,
-      "clusterGroup": "quang-tri"
+      "clusterGroup": "quang-tri",
+      "lessonIds": [
+        "bai-17-viet-nam-1954-1965"
+      ]
     },
     {
       "id": "dia-dao-cu-chi",
@@ -2496,7 +2508,11 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Duoc_memorial_temple_Cu_Chi.jpg?width=1280"
       ],
       "priority": 2,
-      "clusterGroup": "ho-chi-minh"
+      "clusterGroup": "ho-chi-minh",
+      "lessonIds": [
+        "bai-17-viet-nam-1954-1965",
+        "bai-18-viet-nam-1965-1975"
+      ]
     },
     {
       "id": "dinh-doc-lap",
@@ -2515,7 +2531,8 @@
       "era": "1975",
       "summary": "Dinh thự từng là nơi ở và làm việc của Tổng thống Việt Nam Cộng hòa. Trưa 30/4/1975, xe tăng Quân Giải phóng tiến vào dinh, kết thúc Chiến dịch Hồ Chí Minh. Là di tích quốc gia đặc biệt.",
       "lessonIds": [
-        "chien-dich-ho-chi-minh-1975"
+        "chien-dich-ho-chi-minh-1975",
+        "bai-18-viet-nam-1965-1975"
       ],
       "qid": "Q933384",
       "sources": [
@@ -3321,7 +3338,10 @@
       ],
       "illustrative": true,
       "priority": 1,
-      "clusterGroup": "an-giang"
+      "clusterGroup": "an-giang",
+      "lessonIds": [
+        "bai-19-viet-nam-1976-1991"
+      ]
     },
     {
       "id": "mui-ca-mau",
@@ -3448,7 +3468,10 @@
       "illustrative": true,
       "verifiedImage": false,
       "priority": 3,
-      "clusterGroup": "ha-tinh"
+      "clusterGroup": "ha-tinh",
+      "lessonIds": [
+        "bai-18-viet-nam-1965-1975"
+      ]
     },
     {
       "id": "van-thanh-mieu-vinh-long",

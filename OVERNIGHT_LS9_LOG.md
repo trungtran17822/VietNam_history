@@ -59,3 +59,10 @@
   - `bai-15-khang-chien-chong-phap-1946-1950.json` (82.0 KB · Diorama 3D + POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `hoang-thanh-thang-long`, `atk-dinh-hoa`, `tan-trao`, `pac-bo`, `chi-lang`)
   - `bai-16-khang-chien-chong-phap-1951-1954.json` (90.7 KB · Diorama 3D + POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `dien-bien-phu`, `deo-pha-din`, `atk-dinh-hoa`, `hien-luong`)
 - `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 43 rubrics).
+
+### Phase 2 — Lô 5 (Bài 17, Bài 18, Bài 19)
+- Đã biên dịch và kiểm định thành công:
+  - `bai-17-viet-nam-1954-1965.json` (88.0 KB · Diorama 3D + POV · 12 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `hien-luong`, `dia-dao-vinh-moc`, `nghia-trang-truong-son`, `dia-dao-cu-chi`)
+  - `bai-18-viet-nam-1965-1975.json` (98.1 KB · Diorama 3D + POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `thanh-co-quang-tri`, `nga-ba-dong-loc`, `dia-dao-cu-chi`, `dinh-doc-lap`, `kinh-thanh-hue`)
+  - `bai-19-viet-nam-1976-1991.json` (94.4 KB · Storytime POV · 15 cảnh · 8 câu hỏi · 2 Micro-Rubrics · Atlas: `phu-quoc`, `hoang-sa`, `truong-sa`, `hoang-thanh-thang-long`)
+- `fact-check.mjs`: **0 Red Flags** (3/3 bài). `npm run verify:content`: **PASS** (`knowledge-graph.json = 365.73 KB <= 500 KB`, `semantic-index.json = 230.39 KB <= 300 KB`, tổng 49 rubrics).

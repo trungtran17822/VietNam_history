@@ -4,11 +4,11 @@
   "sourcePdf": "docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf",
   "totalSgkHistoryAndSeaLessons": 25,
   "existingPreservedCount": 4,
-  "pendingCount": 9,
-  "doneCount": 12,
+  "pendingCount": 6,
+  "doneCount": 15,
   "quarantinedCount": 0,
   "batchesTotal": 7,
-  "phase": "phase-2-batch-4-done",
+  "phase": "phase-2-batch-5-done",
   "lessons": [
     {
       "lessonNumber": 1,
@@ -260,7 +260,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-17-viet-nam-1954-1965.md",
       "mode": "diorama_3d_plus_pov",
       "batch": 5,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 88,
+      "povScenes": 12,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 18,
@@ -272,7 +276,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-18-viet-nam-1965-1975.md",
       "mode": "diorama_3d_plus_pov",
       "batch": 5,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 98.1,
+      "povScenes": 15,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 19,
@@ -284,7 +292,11 @@
       "rawFile": "content/raw-sgk/ls9/bai-19-viet-nam-1976-1991.md",
       "mode": "storytime_pov",
       "batch": 5,
-      "status": "pending"
+      "status": "done",
+      "compiledKb": 94.4,
+      "povScenes": 15,
+      "questionsCount": 8,
+      "rubricsCount": 2
     },
     {
       "lessonNumber": 20,

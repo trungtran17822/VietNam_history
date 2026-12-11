@@ -2484,6 +2484,381 @@
       ],
       "verifiedByHitl": false,
       "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-17-viet-nam-1954-1965-b17-q7",
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sourceQuestionId": "b17-q7",
+      "prompt": "Em hãy phân tích vai trò của những thành tựu xây dựng miền Bắc xã hội chủ nghĩa (1954–1965) đối với cuộc đấu tranh chống Mỹ, cứu nước ở miền Nam.",
+      "rubricNodes": [
+        {
+          "id": "b17-q7-n1",
+          "concept": "Thành tựu xây dựng kinh tế – xã hội miền Bắc (1954–1965)",
+          "requiredKeywords": [
+            "cải cách ruộng đất",
+            "hợp tác xã",
+            "5 tấn lúa",
+            "công nghiệp nặng",
+            "Bắc – Hưng – Hải"
+          ],
+          "synonyms": [
+            "kế hoạch 5 năm lần thứ nhất",
+            "gang thép Thái Nguyên",
+            "giáo dục y tế miễn phí",
+            "sửa sai năm 1957"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "miền Bắc không xây dựng chủ nghĩa xã hội",
+            "miền Bắc bị Mỹ chiếm đóng năm 1954"
+          ]
+        },
+        {
+          "id": "b17-q7-n2",
+          "concept": "Vai trò hậu phương lớn chi viện sức người, sức của qua đường Trường Sơn",
+          "requiredKeywords": [
+            "hậu phương lớn",
+            "đường Trường Sơn",
+            "1959",
+            "chi viện",
+            "tiền tuyến miền Nam"
+          ],
+          "synonyms": [
+            "vũ khí lương thực thuốc men",
+            "bộ đội chi viện",
+            "Đại hội III tháng 9-1960"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "miền Bắc tách rời không chi viện miền Nam",
+            "đường Trường Sơn mở năm 1975"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-17-viet-nam-1954-1965-b17-q8",
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sourceQuestionId": "b17-q8",
+      "prompt": "Theo em, vì sao quân dân miền Nam đánh bại được chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965) dù chênh lệch lớn về vũ khí và phương tiện chiến tranh?",
+      "rubricNodes": [
+        {
+          "id": "b17-q8-n1",
+          "concept": "Thắng lợi quân sự đánh bại chiến thuật trực thăng vận, thiết xa vận",
+          "requiredKeywords": [
+            "Ấp Bắc",
+            "1963",
+            "Bình Giã",
+            "Ba Gia",
+            "trực thăng vận"
+          ],
+          "synonyms": [
+            "thiết xa vận",
+            "An Lão",
+            "2-1-1963",
+            "Mặt trận Dân tộc Giải phóng"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "quân Mỹ trực tiếp đổ bộ ồ ạt trong Chiến tranh đặc biệt 1961",
+            "Ấp Bắc thất bại"
+          ]
+        },
+        {
+          "id": "b17-q8-n2",
+          "concept": "Phong trào phá ấp chiến lược làm phá sản quốc sách bình định",
+          "requiredKeywords": [
+            "ấp chiến lược",
+            "13 800",
+            "bình định",
+            "giải phóng nông thôn"
+          ],
+          "synonyms": [
+            "phá ấp về làng",
+            "8 000 ấp năm 1962",
+            "12 700 ấp năm 1964"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Mỹ thành công lập toàn bộ ấp chiến lược"
+          ]
+        },
+        {
+          "id": "b17-q8-n3",
+          "concept": "Đấu tranh chính trị đô thị làm khủng hoảng, sụp đổ chính quyền Ngô Đình Diệm",
+          "requiredKeywords": [
+            "đấu tranh chính trị",
+            "Thích Quảng Đức",
+            "Ngô Đình Diệm",
+            "1963"
+          ],
+          "synonyms": [
+            "đô thị Sài Gòn Huế",
+            "1-11-1963",
+            "đảo chính lật đổ"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "chính quyền Ngô Đình Diệm tồn tại tới năm 1975"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-18-viet-nam-1965-1975-b18-q7",
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sourceQuestionId": "b18-q7",
+      "prompt": "Em hãy trình bày vai trò hậu phương lớn của miền Bắc (1965–1975) và giải thích vì sao thắng lợi 12 ngày đêm “Điện Biên Phủ trên không” (12 – 1972) cùng sự chi viện của miền Bắc có ý nghĩa sống còn đối với Đại thắng Xuân 1975.",
+      "rubricNodes": [
+        {
+          "id": "b18-q7-n1",
+          "concept": "Đánh bại hai lần chiến tranh phá hoại và kì tích Điện Biên Phủ trên không (12-1972)",
+          "requiredKeywords": [
+            "Điện Biên Phủ trên không",
+            "1972",
+            "B52",
+            "Hiệp định Pa-ri",
+            "3 243 máy bay"
+          ],
+          "synonyms": [
+            "12 ngày đêm",
+            "61 B52",
+            "27-1-1973",
+            "18 đến 29-12-1972"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Mỹ thắng ở Hà Nội tháng 12-1972",
+            "Hiệp định Pa-ri kí năm 1954"
+          ]
+        },
+        {
+          "id": "b18-q7-n2",
+          "concept": "Chi viện sức người, sức của quyết định cho Đại thắng Xuân 1975",
+          "requiredKeywords": [
+            "hậu phương lớn",
+            "26 vạn tấn",
+            "120 nghìn",
+            "chi viện",
+            "Xuân 1975"
+          ],
+          "synonyms": [
+            "vũ khí lương thực thuốc men",
+            "một ngày bằng 20 năm",
+            "bảo đảm vật chất kĩ thuật"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "miền Bắc ngừng chi viện sau năm 1968"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-18-viet-nam-1965-1975-b18-q8",
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sourceQuestionId": "b18-q8",
+      "prompt": "Dựa vào Tư liệu 18.18 (báo Guardian ngày 1 – 5 – 1975) và kiến thức Bài 18, em có đồng ý với nhận định “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm” không? Từ đó nêu nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Mỹ, cứu nước.",
+      "rubricNodes": [
+        {
+          "id": "b18-q8-n1",
+          "concept": "Đánh giá phương châm Chiến dịch Hồ Chí Minh và giá trị hoà bình 30-4-1975",
+          "requiredKeywords": [
+            "Chiến dịch Hồ Chí Minh",
+            "30-4-1975",
+            "tổn thất ít nhất",
+            "hoà bình",
+            "Dinh Độc Lập"
+          ],
+          "synonyms": [
+            "báo Guardian",
+            "Sài Gòn nguyên vẹn",
+            "vẫy chào quân giải phóng",
+            "11 giờ 30 phút"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Sài Gòn bị tàn phá hoàn toàn ngày 30-4-1975"
+          ]
+        },
+        {
+          "id": "b18-q8-n2",
+          "concept": "Nguyên nhân thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước",
+          "requiredKeywords": [
+            "lãnh đạo của Đảng",
+            "yêu nước",
+            "hậu phương miền Bắc",
+            "đoàn kết",
+            "ủng hộ quốc tế"
+          ],
+          "synonyms": [
+            "Chủ tịch Hồ Chí Minh",
+            "Liên Xô Trung Quốc",
+            "Lào Cam-pu-chia",
+            "con người Việt Nam dũng cảm thông minh"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "thắng lợi chỉ nhờ yếu tố bên ngoài"
+          ]
+        },
+        {
+          "id": "b18-q8-n3",
+          "concept": "Ý nghĩa lịch sử đối với dân tộc và thế giới",
+          "requiredKeywords": [
+            "thống nhất đất nước",
+            "độc lập",
+            "chủ nghĩa xã hội",
+            "giải phóng dân tộc"
+          ],
+          "synonyms": [
+            "kết thúc 21 năm chống Mỹ",
+            "cổ vũ phong trào thế giới",
+            "kỉ nguyên mới"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "đất nước vẫn bị chia cắt sau năm 1975"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-19-viet-nam-1976-1991-b19-q7",
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sourceQuestionId": "b19-q7",
+      "prompt": "Em hãy trình bày ý nghĩa lịch sử của cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979), biên giới phía Bắc (1979–1989) và bảo vệ chủ quyền đối với Quần đảo Hoàng Sa và Quần đảo Trường Sa.",
+      "rubricNodes": [
+        {
+          "id": "b19-q7-n1",
+          "concept": "Bảo vệ biên giới Tây Nam (1975–1979) và nghĩa vụ quốc tế giúp Cam-pu-chia",
+          "requiredKeywords": [
+            "biên giới Tây Nam",
+            "Pôn Pốt",
+            "Ba Chúc",
+            "Phnôm Pênh",
+            "1979"
+          ],
+          "synonyms": [
+            "7-1-1979",
+            "thoát khỏi diệt chủng",
+            "Phú Quốc Thổ Chu",
+            "tự vệ chính nghĩa"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Việt Nam xâm lược Cam-pu-chia",
+            "không có thảm sát Ba Chúc"
+          ]
+        },
+        {
+          "id": "b19-q7-n2",
+          "concept": "Bảo vệ biên giới phía Bắc (1979–1989) và toàn vẹn lãnh thổ",
+          "requiredKeywords": [
+            "biên giới phía Bắc",
+            "17-2-1979",
+            "Vị Xuyên",
+            "toàn vẹn lãnh thổ"
+          ],
+          "synonyms": [
+            "Tổng động viên 5-3-1979",
+            "600 000 quân",
+            "1984–1985",
+            "độc lập chủ quyền"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "không xảy ra chiến sự biên giới phía Bắc năm 1979"
+          ]
+        },
+        {
+          "id": "b19-q7-n3",
+          "concept": "Khẳng định và bảo vệ chủ quyền Quần đảo Hoàng Sa và Quần đảo Trường Sa",
+          "requiredKeywords": [
+            "Quần đảo Hoàng Sa",
+            "Quần đảo Trường Sa",
+            "14-3-1988",
+            "Gạc Ma",
+            "64 chiến sĩ"
+          ],
+          "synonyms": [
+            "Đà Nẵng",
+            "Khánh Hoà",
+            "Cô Lin Len Đao",
+            "HQ 505",
+            "chủ quyền biển đảo"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Hoàng Sa không thuộc Việt Nam",
+            "Trường Sa không thuộc Việt Nam",
+            "Hoàng Sa thuộc Trung Quốc",
+            "Trường Sa thuộc Trung Quốc"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-19-viet-nam-1976-1991-b19-q8",
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sourceQuestionId": "b19-q8",
+      "prompt": "Theo em, thành tựu nổi bật nhất của bước đầu công cuộc Đổi mới (1986–1991) là gì? Em đánh giá như thế nào về cả thành tựu lẫn hạn chế của giai đoạn này?",
+      "rubricNodes": [
+        {
+          "id": "b19-q8-n1",
+          "concept": "Đường lối Đổi mới Đại hội VI (12-1986) và thành tựu bước ngoặt lương thực 1989",
+          "requiredKeywords": [
+            "Đại hội VI",
+            "1986",
+            "Nguyễn Văn Linh",
+            "1,5 triệu tấn gạo",
+            "1989"
+          ],
+          "synonyms": [
+            "ba chương trình kinh tế",
+            "xuất khẩu gạo",
+            "kinh tế nhiều thành phần",
+            "đổi mới toàn diện"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "Đổi mới bắt đầu năm 1975",
+            "Việt Nam vẫn thiếu gạo năm 1989"
+          ]
+        },
+        {
+          "id": "b19-q8-n2",
+          "concept": "Đánh giá khách quan những hạn chế giai đoạn 1986–1991",
+          "requiredKeywords": [
+            "lạm phát",
+            "mất cân đối",
+            "thiếu việc làm",
+            "Đại hội VII",
+            "1991"
+          ],
+          "synonyms": [
+            "tiền lương chưa hợp lí",
+            "khó khăn kinh tế",
+            "tiếp tục đổi mới"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "giai đoạn 1986-1991 không còn hạn chế nào"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
     }
   ]
 }

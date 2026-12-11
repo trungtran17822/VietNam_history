@@ -1,0 +1,1614 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bai-18-viet-nam-1965-1975",
+  "title": "Bài 18. Việt Nam từ năm 1965 đến năm 1975",
+  "grade": "Khối 9",
+  "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 18, trang 93–102 (NXB Giáo dục Việt Nam)",
+  "era": "1965–1975",
+  "revision": 1,
+  "timeline": [
+    {
+      "year": "1965",
+      "event": "Thuỷ quân lục chiến Mỹ đổ bộ lên Đà Nẵng (8 – 3 – 1965) mở đầu “Chiến tranh cục bộ”; quân Giải phóng thắng lớn ở Núi Thành (5 – 1965) và Vạn Tường (8 – 1965)",
+      "sectionId": "sec-1",
+      "timeLabel": "Năm 1965"
+    },
+    {
+      "year": "17 – 7 – 1966",
+      "event": "Chủ tịch Hồ Chí Minh ra Lời kêu gọi đồng bào và chiến sĩ cả nước: “Không có gì quý hơn độc lập tự do”",
+      "sectionId": "sec-3",
+      "timeLabel": "17 – 7 – 1966"
+    },
+    {
+      "year": "30 – 1 đến 31 – 1 – 1968",
+      "event": "Tổng tiến công và nổi dậy Tết Mậu Thân 1968 trên khắp đô thị miền Nam, làm chủ thành phố Huế đến 25 – 2 – 1968; ngày 1 – 11 – 1968 Mỹ chấm dứt ném bom miền Bắc lần thứ nhất",
+      "sectionId": "sec-1",
+      "timeLabel": "Năm 1968"
+    },
+    {
+      "year": "1969–1971",
+      "event": "Mỹ thực hiện “Việt Nam hoá chiến tranh”; quân ta giải phóng 5 tỉnh Đông Bắc Cam-pu-chia (4 đến 6 – 1970) và liên quân Việt – Lào đập tan cuộc hành quân “Lam Sơn – 719” (2 đến 3 – 1971)",
+      "sectionId": "sec-2",
+      "timeLabel": "1969–1971"
+    },
+    {
+      "year": "1972",
+      "event": "Tiến công chiến lược năm 1972 chọc thủng ba phòng tuyến Quảng Trị, Tây Nguyên, Đông Nam Bộ; 81 ngày đêm giữ Thành cổ Quảng Trị (28 – 6 đến 16 – 9 – 1972)",
+      "sectionId": "sec-2",
+      "timeLabel": "Xuân – Hè 1972"
+    },
+    {
+      "year": "18 đến 29 – 12 – 1972",
+      "event": "12 ngày đêm “Điện Biên Phủ trên không” bảo vệ Hà Nội, bắn rơi 61 máy bay B52 của Mỹ",
+      "sectionId": "sec-3",
+      "timeLabel": "Tháng 12 – 1972"
+    },
+    {
+      "year": "27 – 1 – 1973",
+      "event": "Kí Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam; ngày 29 – 3 – 1973 lính Mỹ cuối cùng rút khỏi miền Nam",
+      "sectionId": "sec-3",
+      "timeLabel": "Đầu năm 1973"
+    },
+    {
+      "year": "1974–1975",
+      "event": "Chiến thắng Phước Long (cuối 1974 – đầu 1975); Tổng tiến công Xuân 1975 từ Tây Nguyên (4 – 3 đến 24 – 3), Huế (26 – 3), Đà Nẵng (29 – 3) đến Chiến dịch Hồ Chí Minh toàn thắng trưa 30 – 4 – 1975",
+      "sectionId": "sec-4",
+      "timeLabel": "1974–1975"
+    }
+  ],
+  "scenes3D": [
+    {
+      "id": "bai-18-viet-nam-1965-1975-scene-main",
+      "title": "Sa bàn tổng hợp kháng chiến chống Mỹ và Tổng tiến công Xuân 1975 (1965–1975)",
+      "terrain": "urban",
+      "kit": "vietnam",
+      "schematicNotice": "Sa bàn lược đồ hoá tiến trình quân sự 1965–1975: Vạn Tường (1965), Tết Mậu Thân (1968), Thành cổ Quảng Trị 81 ngày đêm (1972), “Điện Biên Phủ trên không” Hà Nội (12 – 1972) và Tổng tiến công Xuân 1975 (Buôn Ma Thuột → Huế – Đà Nẵng → Chiến dịch Hồ Chí Minh 30 – 4 – 1975).",
+      "hasRoutes": true,
+      "labelCount": 6,
+      "featureCount": 6
+    }
+  ],
+  "fallback2D": {
+    "mode": "interactive_map",
+    "coverImage": "lessons/bai-18-viet-nam-1965-1975.webp",
+    "summary": "Giai đoạn 1965–1975, quân dân hai miền Nam – Bắc lần lượt đánh bại chiến lược “Chiến tranh cục bộ” (Vạn Tường 1965, Tết Mậu Thân 1968) và “Việt Nam hoá chiến tranh” (Đường 9 – Nam Lào 1971, Tiến công chiến lược và 81 ngày đêm Thành cổ Quảng Trị 1972); đánh thắng hai cuộc chiến tranh phá hoại miền Bắc đỉnh cao là 12 ngày đêm “Điện Biên Phủ trên không” (12 – 1972), buộc Mỹ kí Hiệp định Pa-ri (27 – 1 – 1973); rồi tiến hành Tổng tiến công và nổi dậy Xuân 1975 với đỉnh cao Chiến dịch Hồ Chí Minh toàn thắng trưa 30 – 4 – 1975.",
+    "stepImages": [
+      "lessons/bai-18-viet-nam-1965-1975-step-1.webp",
+      "lessons/bai-18-viet-nam-1965-1975-step-2.webp",
+      "lessons/bai-18-viet-nam-1965-1975-step-3.webp",
+      "lessons/bai-18-viet-nam-1965-1975-step-4.webp",
+      "lessons/bai-18-viet-nam-1965-1975-step-5.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "b18-c1-b1",
+        "order": 0,
+        "timeLabel": "Năm 1965",
+        "title": "Chương 1 · Nguyên nhân: Quân Mỹ đổ bộ Đà Nẵng và triển khai “Chiến tranh cục bộ”",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-1.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c1-b2",
+        "order": 1,
+        "timeLabel": "1965–1968",
+        "title": "Chương 1 · Diễn biến: Từ Núi Thành, Vạn Tường đến đêm Giao thừa Tết Mậu Thân 1968",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-1.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c1-b3",
+        "order": 2,
+        "timeLabel": "1968–1969",
+        "title": "Chương 1 · Hậu quả: Làm rung chuyển nước Mỹ, buộc Mỹ ngưng ném bom và đàm phán",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-1.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c2-b1",
+        "order": 3,
+        "timeLabel": "1969–1970",
+        "title": "Chương 2 · Nguyên nhân: Ních-xơn mở chiến lược “Việt Nam hoá chiến tranh” lan rộng Đông Dương",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-2.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c2-b2",
+        "order": 4,
+        "timeLabel": "1970–1972",
+        "title": "Chương 2 · Diễn biến: Đường 9 – Nam Lào, Tiến công chiến lược và 81 ngày đêm Thành cổ Quảng Trị",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-2.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c2-b3",
+        "order": 5,
+        "timeLabel": "Cuối năm 1972",
+        "title": "Chương 2 · Hậu quả: Giáng đòn nặng nề vào “Việt Nam hoá chiến tranh”",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-2.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c3-b1",
+        "order": 6,
+        "timeLabel": "1965–1972",
+        "title": "Chương 3 · Nguyên nhân: Mỹ hai lần đánh phá miền Bắc hòng cắt đứt hậu phương lớn",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-3.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c3-b2",
+        "order": 7,
+        "timeLabel": "18 đến 29 – 12 – 1972",
+        "title": "Chương 3 · Diễn biến: 12 ngày đêm “Điện Biên Phủ trên không” và mạch chi viện “một ngày bằng 20 năm”",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-3.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c3-b3",
+        "order": 8,
+        "timeLabel": "27 – 1 – 1973",
+        "title": "Chương 3 · Hậu quả: Mỹ buộc kí Hiệp định Pa-ri và rút quân về nước",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-3.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c4-b1",
+        "order": 9,
+        "timeLabel": "1973–1975",
+        "title": "Chương 4 · Nguyên nhân: Chiến thắng Phước Long và thời cơ giải phóng miền Nam",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-4.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c4-b2",
+        "order": 10,
+        "timeLabel": "4 – 3 đến 30 – 4 – 1975",
+        "title": "Chương 4 · Diễn biến: Buôn Ma Thuột, Huế – Đà Nẵng và năm cánh quân Chiến dịch Hồ Chí Minh",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-4.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c4-b3",
+        "order": 11,
+        "timeLabel": "30 – 4 – 1975",
+        "title": "Chương 4 · Hậu quả: Cờ Cách mạng tung bay trên nóc Dinh Độc Lập, non sông thống nhất",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-4.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c5-b1",
+        "order": 12,
+        "timeLabel": "1954–1975",
+        "title": "Chương 5 · Nguyên nhân: Bốn nhân tố quyết định thắng lợi của cuộc kháng chiến",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-5.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c5-b2",
+        "order": 13,
+        "timeLabel": "1969–1975",
+        "title": "Chương 5 · Diễn biến: Sức mạnh con người Việt Nam và tình đoàn kết quốc tế",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-5.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      },
+      {
+        "id": "b18-c5-b3",
+        "order": 14,
+        "timeLabel": "1975–1976",
+        "title": "Chương 5 · Hậu quả: Mở ra kỉ nguyên độc lập, thống nhất và tầm vóc thời đại",
+        "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-5.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl"
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "b18-c1-b1",
+        "timeSec": 0,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c1-b2",
+        "timeSec": 11,
+        "zoom": 1.1,
+        "panX": 0.05,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c1-b3",
+        "timeSec": 24,
+        "zoom": 1.04,
+        "panX": -0.02,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c2-b1",
+        "timeSec": 35,
+        "zoom": 1,
+        "panX": 0.05,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c2-b2",
+        "timeSec": 46,
+        "zoom": 1.12,
+        "panX": -0.04,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c2-b3",
+        "timeSec": 59,
+        "zoom": 1.04,
+        "panX": 0.03,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c3-b1",
+        "timeSec": 70,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c3-b2",
+        "timeSec": 81,
+        "zoom": 1.12,
+        "panX": 0.05,
+        "panY": -0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c3-b3",
+        "timeSec": 94,
+        "zoom": 1.05,
+        "panX": -0.02,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c4-b1",
+        "timeSec": 105,
+        "zoom": 1,
+        "panX": 0.04,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c4-b2",
+        "timeSec": 116,
+        "zoom": 1.14,
+        "panX": -0.05,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c4-b3",
+        "timeSec": 129,
+        "zoom": 1.06,
+        "panX": 0.02,
+        "panY": -0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c5-b1",
+        "timeSec": 140,
+        "zoom": 1,
+        "panX": -0.04,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c5-b2",
+        "timeSec": 151,
+        "zoom": 1.08,
+        "panX": 0.04,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b18-c5-b3",
+        "timeSec": 162,
+        "zoom": 1.04,
+        "panX": 0,
+        "panY": 0,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "b18-c1-b1",
+        "startSec": 0,
+        "endSec": 11,
+        "text": "Ngày 8 – 3 – 1965, tôi ghi lại tin thuỷ quân lục chiến Mỹ đổ bộ lên bãi biển Xuân Thiều (Đà Nẵng), mở đầu chiến lược “Chiến tranh cục bộ” với hai căn cứ lớn Đà Nẵng và Chu Lai."
+      },
+      {
+        "sceneId": "b18-c1-b2",
+        "startSec": 11,
+        "endSec": 24,
+        "text": "Từ Núi Thành (5 – 1965), Vạn Tường (8 – 1965) đến hai mùa khô 1965–1967 rồi đêm 30 rạng 31 – 1 – 1968, chúng tôi đồng loạt đánh vào Toà đại sứ quán Mỹ, Dinh Độc Lập và làm chủ Huế suốt 26 ngày."
+      },
+      {
+        "sceneId": "b18-c1-b3",
+        "startSec": 24,
+        "endSec": 35,
+        "text": "Cuộc Tổng tiến công Xuân 1968 làm rung chuyển nước Mỹ, buộc Mỹ ngưng ném bom miền Bắc, ngồi vào bàn đàm phán và chuyển sang “phi Mỹ hoá” chiến tranh."
+      },
+      {
+        "sceneId": "b18-c2-b1",
+        "startSec": 35,
+        "endSec": 46,
+        "text": "Năm 1969, Tổng thống Ních-xơn chuyển sang “Việt Nam hoá chiến tranh” khi quân Mỹ lên đỉnh 543 400 người, đẩy quân đội Sài Gòn ra tuyến đầu với hoả lực không quân Mỹ."
+      },
+      {
+        "sceneId": "b18-c2-b2",
+        "startSec": 46,
+        "endSec": 59,
+        "text": "Chúng tôi phối hợp giải phóng 5 tỉnh Đông Bắc Cam-pu-chia (1970), đập tan “Lam Sơn – 719” (1971), mở Tiến công chiến lược 1972 và giữ Thành cổ Quảng Trị suốt 81 ngày đêm rực lửa."
+      },
+      {
+        "sceneId": "b18-c2-b3",
+        "startSec": 59,
+        "endSec": 70,
+        "text": "Hơn 4 000 anh hùng liệt sĩ nằm lại bên dòng Thạch Hãn đã xoay chuyển cục diện, giáng đòn chí mạng vào “Việt Nam hoá chiến tranh” của Ních-xơn."
+      },
+      {
+        "sceneId": "b18-c3-b1",
+        "startSec": 70,
+        "endSec": 81,
+        "text": "Trên hậu phương miền Bắc, Mỹ hai lần gây chiến tranh phá hoại; lần thứ nhất (1965–1968) ta bắn rơi 3 243 máy bay, 143 tàu chiến dưới lời thề “Không có gì quý hơn độc lập tự do”."
+      },
+      {
+        "sceneId": "b18-c3-b2",
+        "startSec": 81,
+        "endSec": 94,
+        "text": "Đêm 18 đến 29 – 12 – 1972, tôi đứng giữa Hà Nội chứng kiến tên lửa phòng không lập kì tích “Điện Biên Phủ trên không”, bắn rơi 61 máy bay B52, trong khi hậu phương vẫn chi viện 26 vạn tấn hàng và 120 nghìn chiến sĩ."
+      },
+      {
+        "sceneId": "b18-c3-b3",
+        "startSec": 94,
+        "endSec": 105,
+        "text": "Thua trên bầu trời Hà Nội, ngày 27 – 1 – 1973 Mỹ buộc phải kí Hiệp định Pa-ri và ngày 29 – 3 – 1973 những lính Mỹ cuối cùng cuốn cờ rút khỏi miền Nam."
+      },
+      {
+        "sceneId": "b18-c4-b1",
+        "startSec": 105,
+        "endSec": 116,
+        "text": "Cuối 1974 – đầu 1975, chiến thắng Phước Long cho tôi thấy thế và lực đã nghiêng hẳn về ta; Bộ Chính trị xác định giải phóng miền Nam trong 1975–1976 hoặc ngay năm 1975 nếu thời cơ đến."
+      },
+      {
+        "sceneId": "b18-c4-b2",
+        "startSec": 116,
+        "endSec": 129,
+        "text": "Từ 4 – 3 – 1975, tôi theo đoàn quân đánh nghi binh Pleiku, Kon Tum, giải phóng Buôn Ma Thuột (11 – 3), Tây Nguyên (24 – 3), Huế (26 – 3), Đà Nẵng (29 – 3), các đảo Trường Sa rồi tiến thần tốc vào Sài Gòn ngày 26 – 4."
+      },
+      {
+        "sceneId": "b18-c4-b3",
+        "startSec": 129,
+        "endSec": 140,
+        "text": "10 giờ 45 phút ngày 30 – 4 – 1975 xe tăng tiến vào Dinh Độc Lập; 11 giờ 30 phút cờ Cách mạng tung bay, Tổng thống Dương Văn Minh tuyên bố đầu hàng, Chiến dịch Hồ Chí Minh toàn thắng."
+      },
+      {
+        "sceneId": "b18-c5-b1",
+        "startSec": 140,
+        "endSec": 151,
+        "text": "Nhìn lại chặng đường 21 năm, tôi thấm thía bốn nguyên nhân thắng lợi: đường lối độc lập tự chủ của Đảng, lòng yêu nước dũng cảm của nhân dân, hậu phương miền Bắc và tình đoàn kết quốc tế."
+      },
+      {
+        "sceneId": "b18-c5-b2",
+        "startSec": 151,
+        "endSec": 162,
+        "text": "Tôi vẫn nhớ câu nói của Đại tướng Võ Nguyên Giáp tháng 5 – 1975 rằng con người Việt Nam quyết định thắng lợi, nhớ Chủ tịch Cu-ba Phi-đen Cát-xtơ-rô ở Quảng Trị (9 – 1973) và lá cờ Mặt trận trên nóc nhà thờ Đức Bà Pa-ri (19 – 1 – 1969)."
+      },
+      {
+        "sceneId": "b18-c5-b3",
+        "startSec": 162,
+        "endSec": 173,
+        "text": "Đại thắng mùa Xuân 1975 thu non sông về một mối, mở ra kỉ nguyên độc lập, thống nhất, đi lên chủ nghĩa xã hội và đi vào lịch sử thế giới như chiến công vĩ đại của thế kỉ XX."
+      }
+    ],
+    "narrationText": "Tôi là Trần Quang Dũng, phóng viên chiến trường đi dọc tuyến lửa Trường Sơn suốt mười năm 1965–1975. Ngày 8 – 3 – 1965, thuỷ quân lục chiến Mỹ đổ bộ lên bãi biển Xuân Thiều (Đà Nẵng), mở đầu chiến lược “Chiến tranh cục bộ” dựa vào hai căn cứ lớn Đà Nẵng và Chu Lai. Nhưng chỉ ít tháng sau, bộ đội ta thắng chớp nhoáng ở Núi Thành (5 – 1965), rồi đánh tan cuộc hành quân Mỹ ở Vạn Tường (8 – 1965), mở đầu cao trào đánh Mỹ qua hai mùa khô 1965–1966 và 1966–1967 dù quân Mỹ tăng lên tới 485 600 người năm 1967. Đêm 30 rạng sáng 31 – 1 – 1968, cuộc Tổng tiến công và nổi dậy Tết Mậu Thân bất ngờ đánh thẳng vào Toà đại sứ quán Mỹ (bị chiếm đóng 6 giờ), Bộ Tổng Tham mưu, Dinh Độc Lập, sân bay Tân Sơn Nhất và làm chủ thành phố Huế từ 31 – 1 đến 25 – 2 – 1968. Đòn tiến công làm rung chuyển nước Mỹ, buộc Mỹ ngưng ném bom miền Bắc, ngồi vào bàn đàm phán và chuyển sang “phi Mỹ hoá” chiến tranh.\n\nNăm 1969, Tổng thống Ních-xơn triển khai “Việt Nam hoá chiến tranh” khi quân Mỹ lên đỉnh 543 400 người rồi rút dần còn 184 000 năm 1972, dùng quân đội Sài Gòn làm chủ lực với hoả lực không quân Mỹ. Tôi theo chân đồng đội phối hợp cùng lực lượng cách mạng Cam-pu-chia giải phóng 5 tỉnh Đông Bắc Cam-pu-chia (4 đến 6 – 1970) và cùng liên quân Việt – Lào đập tan cuộc hành quân “Lam Sơn – 719” của hơn 4 vạn quân Mỹ – Sài Gòn ở Đường 9 – Nam Lào (2 đến 3 – 1971). Mùa xuân 1972, quân Giải phóng chọc thủng ba phòng tuyến Quảng Trị, Tây Nguyên, Đông Nam Bộ. Không thể nào quên 81 ngày đêm giữ Thành cổ Quảng Trị từ 28 – 6 đến 16 – 9 – 1972, nơi hơn 4 000 anh hùng liệt sĩ đã hi sinh bên dòng sông Thạch Hãn, làm xoay chuyển cục diện và giáng đòn nặng nề vào “Việt Nam hoá chiến tranh”.\n\nTrở ra miền Bắc, tôi chứng kiến ý chí sắt đá dưới Lời kêu gọi ngày 17 – 7 – 1966 của Chủ tịch Hồ Chí Minh: “Không có gì quý hơn độc lập tự do”. Trong chiến tranh phá hoại lần thứ nhất (1965–1968), miền Bắc bắn rơi 3 243 máy bay, bắn chìm 143 tàu chiến, buộc Mỹ ngừng ném bom ngày 1 – 11 – 1968. Khi Ních-xơn gây chiến tranh phá hoại lần thứ hai từ tháng 4 – 1972 và tung B52 đánh phá Hà Nội từ 18 đến 29 – 12 – 1972, quân dân miền Bắc đã lập kì tích “Điện Biên Phủ trên không”, bắn rơi 61 máy bay B52. Thua trên bầu trời Hà Nội, Mỹ buộc phải kí Hiệp định Pa-ri ngày 27 – 1 – 1973 và đến ngày 29 – 3 – 1973 những lính Mỹ cuối cùng rút khỏi miền Nam. Cùng lúc đó, hậu phương miền Bắc dồn sức “một ngày bằng 20 năm”, chi viện khoảng 26 vạn tấn vũ khí, thuốc men, lương thực và 120 nghìn cán bộ chiến sĩ cho trận quyết chiến cuối cùng.\n\nCuối năm 1974, đầu năm 1975, chiến thắng Phước Long chứng minh thế và lực đã nghiêng hẳn về ta. Ngày 4 – 3 – 1975, ta đánh nghi binh ở Pleiku, Kon Tum rồi tiến công Buôn Ma Thuột (11 – 3), giải phóng hoàn toàn Tây Nguyên ngày 24 – 3. Thời cơ đến nhanh, Bộ Chính trị quyết định giải phóng miền Nam ngay trong năm 1975 dưới mật lệnh “Thần tốc, thần tốc hơn nữa”: giải phóng Huế (26 – 3), Đà Nẵng (29 – 3), các tỉnh miền Trung, Nam Trung Bộ cùng các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca. Ngày 14 – 4, chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh với phương châm giành thắng lợi trọn vẹn với tổn thất ít nhất. 17 giờ ngày 26 – 4, năm cánh quân đồng loạt tiến vào Sài Gòn; 10 giờ 45 phút ngày 30 – 4 xe tăng tiến vào Dinh Độc Lập; 11 giờ 30 phút lá cờ Cách mạng tung bay, Tổng thống Dương Văn Minh tuyên bố đầu hàng.\n\nĐứng giữa Sài Gòn hoà bình trong tiếng vẫy chào của đồng bào, tôi thấu hiểu bốn nguyên nhân thắng lợi: sự lãnh đạo độc lập, tự chủ của Đảng; con người Việt Nam yêu nước, dũng cảm, thông minh như Đại tướng Võ Nguyên Giáp ghi lại tháng 5 – 1975; sức mạnh hậu phương miền Bắc; và sự ủng hộ quốc tế sâu nặng từ các nước xã hội chủ nghĩa cùng bạn bè yêu chuộng hoà bình như Chủ tịch Cu-ba Phi-đen Cát-xtơ-rô ở Quảng Trị (9 – 1973) hay lá cờ Mặt trận trên nóc nhà thờ Đức Bà Pa-ri (19 – 1 – 1969). Thắng lợi 30 – 4 – 1975 thu non sông về một mối, mở ra kỉ nguyên độc lập, thống nhất, đi lên chủ nghĩa xã hội và cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên toàn thế giới.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "b18-q1",
+      "prompt": "Chiến thắng quân sự nào vào tháng 8 – 1965 đã mở đầu cao trào đánh Mỹ trên khắp chiến trường miền Nam trong chiến lược “Chiến tranh cục bộ”?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b18-q1-a",
+          "text": "Chiến thắng Vạn Tường (Quảng Ngãi)",
+          "isCorrect": true,
+          "explanation": "Đúng theo SGK Bài 18 (trang 94): sau chiến thắng Núi Thành (5 – 1965), tháng 8 – 1965 quân Giải phóng thắng lớn ở Vạn Tường, mở đầu cao trào đánh Mỹ."
+        },
+        {
+          "id": "b18-q1-b",
+          "text": "Chiến thắng Phước Long",
+          "isCorrect": false,
+          "explanation": "Chiến thắng Phước Long diễn ra vào cuối năm 1974 – đầu năm 1975, mở đường cho chủ trương giải phóng hoàn toàn miền Nam."
+        },
+        {
+          "id": "b18-q1-c",
+          "text": "Chiến thắng Đường 9 – Nam Lào",
+          "isCorrect": false,
+          "explanation": "Chiến thắng đập tan cuộc hành quân “Lam Sơn – 719” ở Đường 9 – Nam Lào diễn ra vào tháng 2 đến tháng 3 – 1971 trong giai đoạn chống “Việt Nam hoá chiến tranh”."
+        },
+        {
+          "id": "b18-q1-d",
+          "text": "Chiến thắng Buôn Ma Thuột",
+          "isCorrect": false,
+          "explanation": "Chiến thắng Buôn Ma Thuột (11 – 3 – 1975) là đòn mở màn then chốt của cuộc Tổng tiến công và nổi dậy Xuân 1975."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b18-q2",
+      "prompt": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân (1968) đã tạo ra bước ngoặt nào đối với cuộc chiến tranh của Mỹ tại Việt Nam?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b18-q2-a",
+          "text": "Buộc Mỹ phải ngưng ném bom miền Bắc, cử đại diện đàm phán và bắt đầu thực hiện “phi Mỹ hoá” chiến tranh",
+          "isCorrect": true,
+          "explanation": "Đúng theo SGK trang 95: cuộc tiến công làm “rung chuyển” nước Mỹ, buộc Mỹ ngưng ném bom miền Bắc, đàm phán với Chính phủ Việt Nam Dân chủ Cộng hoà và chuyển sang “Việt Nam hoá chiến tranh” (1969)."
+        },
+        {
+          "id": "b18-q2-b",
+          "text": "Buộc Mỹ kí ngay Hiệp định Pa-ri và rút hết quân đội vào tháng 3 – 1968",
+          "isCorrect": false,
+          "explanation": "Hiệp định Pa-ri chỉ được kí ngày 27 – 1 – 1973 và quân Mỹ rút hết vào ngày 29 – 3 – 1973."
+        },
+        {
+          "id": "b18-q2-c",
+          "text": "Khiến Mỹ bắt đầu đổ bộ thuỷ quân lục chiến lên Đà Nẵng mở đầu “Chiến tranh cục bộ”",
+          "isCorrect": false,
+          "explanation": "Mỹ đổ bộ lên bãi biển Xuân Thiều (Đà Nẵng) ngày 8 – 3 – 1965, trước Tết Mậu Thân gần ba năm."
+        },
+        {
+          "id": "b18-q2-d",
+          "text": "Giải phóng hoàn toàn Sài Gòn và kết thúc chiến tranh ngay trong năm 1968",
+          "isCorrect": false,
+          "explanation": "Sài Gòn chỉ hoàn toàn giải phóng trưa 30 – 4 – 1975 sau Chiến dịch Hồ Chí Minh."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b18-q3",
+      "prompt": "Trận “Điện Biên Phủ trên không” (18 đến 29 – 12 – 1972) có ý nghĩa quyết định trực tiếp như thế nào?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "b18-q3-a",
+          "text": "Buộc Mỹ phải chấm dứt chiến tranh phá hoại miền Bắc lần thứ nhất vào ngày 1 – 11 – 1968",
+          "isCorrect": false,
+          "explanation": "Ngày 1 – 11 – 1968 là mốc kết thúc chiến tranh phá hoại lần thứ nhất, trước trận “Điện Biên Phủ trên không” bốn năm."
+        },
+        {
+          "id": "b18-q3-b",
+          "text": "Đập tan cuộc tập kích bằng B52 vào Hà Nội, bắn rơi 61 máy bay B52, buộc Mỹ phải kí Hiệp định Pa-ri (27 – 1 – 1973)",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK trang 98 và biểu đồ Hình 18.12: thua trên bầu trời Hà Nội (61 chiếc B52 bị bắn rơi), Mỹ buộc phải kí Hiệp định Pa-ri ngày 27 – 1 – 1973."
+        },
+        {
+          "id": "b18-q3-c",
+          "text": "Đập tan cuộc hành quân “Lam Sơn – 719” của hơn 4 vạn quân Mỹ – Sài Gòn ở Đường 9 – Nam Lào",
+          "isCorrect": false,
+          "explanation": "Trận Đường 9 – Nam Lào diễn ra vào tháng 2–3/1971 trên chiến trường Lào – Việt, không phải trận phòng không Hà Nội."
+        },
+        {
+          "id": "b18-q3-d",
+          "text": "Chọc thủng ba phòng tuyến Quảng Trị, Tây Nguyên và Đông Nam Bộ",
+          "isCorrect": false,
+          "explanation": "Đó là kết quả của cuộc Tiến công chiến lược mùa xuân – hè năm 1972 ở miền Nam (tháng 3 đến tháng 6 – 1972)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b18-q4",
+      "prompt": "Trong cuộc Tổng tiến công và nổi dậy Xuân 1975, việc quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum rồi tiến công Buôn Ma Thuột đã mang lại kết quả trực tiếp gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b18-q4-a",
+          "text": "Quân đội Sài Gòn buộc phải rút khỏi địa bàn chiến lược quan trọng; ngày 24 – 3 – 1975 Tây Nguyên hoàn toàn giải phóng, mở ra thời cơ chiến lược đến nhanh",
+          "isCorrect": true,
+          "explanation": "Đúng theo SGK trang 99–100: từ ngày 4 – 3 đánh nghi binh ở Pleiku, Kon Tum, tiến công Buôn Ma Thuột (11 – 3) đến 24 – 3 giải phóng hoàn toàn Tây Nguyên, tạo bước ngoặt quyết định giải phóng miền Nam ngay trong năm 1975."
+        },
+        {
+          "id": "b18-q4-b",
+          "text": "Buộc Bộ Chính trị phải kéo dài kế hoạch giải phóng miền Nam đến hết năm 1976",
+          "isCorrect": false,
+          "explanation": "Ngược lại: do thời cơ đến nhanh sau thắng lợi Tây Nguyên, Bộ Chính trị đã rút ngắn kế hoạch hai năm để giải phóng hoàn toàn miền Nam ngay trong năm 1975."
+        },
+        {
+          "id": "b18-q4-c",
+          "text": "Buộc Tổng thống Dương Văn Minh tuyên bố đầu hàng ngay ngày 24 – 3 – 1975",
+          "isCorrect": false,
+          "explanation": "Tổng thống Dương Văn Minh tuyên bố đầu hàng vào trưa ngày 30 – 4 – 1975 tại Sài Gòn."
+        },
+        {
+          "id": "b18-q4-d",
+          "text": "Buộc những lính Mỹ cuối cùng phải rút khỏi miền Nam Việt Nam",
+          "isCorrect": false,
+          "explanation": "Những lính Mỹ cuối cùng đã rút khỏi miền Nam từ ngày 29 – 3 – 1973 theo Hiệp định Pa-ri."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b18-q5",
+      "prompt": "Dựa vào biểu đồ Hình 18.3 (SGK trang 94), số quân Mỹ trực tiếp tham chiến ở Việt Nam đạt mức cao nhất vào năm nào và vì sao sau đó lại giảm mạnh đến năm 1972?",
+      "type": "multiple_choice",
+      "bloomLevel": "apply",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b18-q5-a",
+          "text": "Đạt đỉnh năm 1965 (184 300 quân) rồi giảm ngay vì Mỹ kí Hiệp định Pa-ri",
+          "isCorrect": false,
+          "explanation": "Năm 1965 mới là năm đầu đưa quân vào (184 300 quân); số quân Mỹ tiếp tục tăng mạnh đến năm 1969."
+        },
+        {
+          "id": "b18-q5-b",
+          "text": "Đạt đỉnh năm 1969 (543 400 quân) rồi giảm còn 184 000 năm 1972 do Mỹ buộc phải chuyển sang chiến lược “Việt Nam hoá chiến tranh” để giảm xương máu người Mỹ",
+          "isCorrect": true,
+          "explanation": "Chính xác theo biểu đồ Hình 18.3 (trang 94) và Mục 1b (trang 95): sau đòn Tết Mậu Thân 1968, từ 1969 Ních-xơn thực hiện “Việt Nam hoá chiến tranh”, rút dần quân Mỹ để quân đội Sài Gòn giữ vai trò chủ yếu."
+        },
+        {
+          "id": "b18-q5-c",
+          "text": "Đạt đỉnh năm 1962 (11 300 quân) và tăng đều cho đến năm 1972",
+          "isCorrect": false,
+          "explanation": "Năm 1962 chỉ có 11 300 quân (mức thấp nhất trên biểu đồ), và sau 1969 quân Mỹ giảm mạnh chứ không tăng đều."
+        },
+        {
+          "id": "b18-q5-d",
+          "text": "Đạt đỉnh năm 1972 (543 400 quân) để chuẩn bị cho trận đánh tại Thành cổ Quảng Trị",
+          "isCorrect": false,
+          "explanation": "Năm 1972 quân Mỹ chỉ còn 184 000; mức 543 400 quân là của năm 1969."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b18-q6",
+      "prompt": "Hãy sắp xếp các sự kiện lịch sử giai đoạn 1965–1975 theo đúng trình tự thời gian:",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b18-q6-a",
+          "text": "Chiến thắng Vạn Tường (8 – 1965) → Tổng tiến công Tết Mậu Thân (1 – 1968) → 81 ngày đêm Thành cổ Quảng Trị (6 đến 9 – 1972) → “Điện Biên Phủ trên không” (12 – 1972) → Hiệp định Pa-ri (27 – 1 – 1973) → Chiến dịch Hồ Chí Minh toàn thắng (30 – 4 – 1975)",
+          "isCorrect": true,
+          "explanation": "Hoàn toàn khớp trình tự lịch sử trong SGK Bài 18 từ năm 1965 đến ngày 30 – 4 – 1975."
+        },
+        {
+          "id": "b18-q6-b",
+          "text": "Tổng tiến công Tết Mậu Thân (1 – 1968) → Chiến thắng Vạn Tường (8 – 1965) → Hiệp định Pa-ri (27 – 1 – 1973) → “Điện Biên Phủ trên không” (12 – 1972) → 81 ngày đêm Thành cổ Quảng Trị (1972) → Chiến dịch Hồ Chí Minh (30 – 4 – 1975)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Vạn Tường (1965) trước Mậu Thân (1968), và Quảng Trị cùng “Điện Biên Phủ trên không” (1972) diễn ra trước Hiệp định Pa-ri (1 – 1973)."
+        },
+        {
+          "id": "b18-q6-c",
+          "text": "Chiến thắng Vạn Tường (8 – 1965) → 81 ngày đêm Thành cổ Quảng Trị (1972) → Tổng tiến công Tết Mậu Thân (1 – 1968) → “Điện Biên Phủ trên không” (12 – 1972) → Chiến dịch Hồ Chí Minh (30 – 4 – 1975) → Hiệp định Pa-ri (27 – 1 – 1973)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Tết Mậu Thân (1968) trước Quảng Trị (1972), và Hiệp định Pa-ri (1973) trước Chiến dịch Hồ Chí Minh (1975)."
+        },
+        {
+          "id": "b18-q6-d",
+          "text": "Chiến thắng Vạn Tường (8 – 1965) → Tổng tiến công Tết Mậu Thân (1 – 1968) → “Điện Biên Phủ trên không” (12 – 1972) → 81 ngày đêm Thành cổ Quảng Trị (6 đến 9 – 1972) → Hiệp định Pa-ri (27 – 1 – 1973) → Chiến dịch Hồ Chí Minh (30 – 4 – 1975)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự hai sự kiện năm 1972: 81 ngày đêm Thành cổ Quảng Trị (28 – 6 đến 16 – 9 – 1972) diễn ra trước 12 ngày đêm “Điện Biên Phủ trên không” (18 đến 29 – 12 – 1972)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b18-q7",
+      "prompt": "Em hãy trình bày vai trò hậu phương lớn của miền Bắc (1965–1975) và giải thích vì sao thắng lợi 12 ngày đêm “Điện Biên Phủ trên không” (12 – 1972) cùng sự chi viện của miền Bắc có ý nghĩa sống còn đối với Đại thắng Xuân 1975.",
+      "type": "open_discussion",
+      "bloomLevel": "understand",
+      "sectionId": "sec-3",
+      "guide": "Gợi mở: Nêu thắng lợi của miền Bắc đánh bại hai lần chiến tranh phá hoại (lần 1 bắn rơi 3 243 máy bay, 143 tàu chiến; lần 2 lập kì tích “Điện Biên Phủ trên không” bắn rơi 61 B52, buộc Mỹ kí Hiệp định Pa-ri 27 – 1 – 1973); phân tích sự chi viện “một ngày bằng 20 năm” (khoảng 26 vạn tấn vũ khí, thuốc men, lương thực và 120 nghìn cán bộ chiến sĩ) bảo đảm vật chất – kĩ thuật cho Tổng tiến công Xuân 1975 và tiếp quản vùng giải phóng.",
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b18-q8",
+      "prompt": "Dựa vào Tư liệu 18.18 (báo Guardian ngày 1 – 5 – 1975) và kiến thức Bài 18, em có đồng ý với nhận định “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm” không? Từ đó nêu nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Mỹ, cứu nước.",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "sec-5",
+      "guide": "Gợi mở: Liên hệ phương châm Chiến dịch Hồ Chí Minh (“giành thắng lợi trọn vẹn với tổn thất ít nhất”) và cảnh người dân Sài Gòn vẫy chào đoàn quân giải phóng, ngày đầu tiên “vẫn ổn” trên báo Guardian để làm nổi bật giá trị hoà bình. Trình bày đủ 4 nguyên nhân thắng lợi (lãnh đạo của Đảng, con người Việt Nam yêu nước – dũng cảm – thông minh, hậu phương miền Bắc, ủng hộ quốc tế) và ý nghĩa lịch sử đối với dân tộc (độc lập, thống nhất, đi lên CNXH) và thế giới (cổ vũ phong trào giải phóng dân tộc, hoà bình, tiến bộ).",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 18, trang 93–102 (NXB Giáo dục Việt Nam)",
+    "sourceFile": "content/raw-sgk/ls9/bai-18-viet-nam-1965-1975.md",
+    "pages": "trang 93–102",
+    "reviewFlags": [
+      "Tất cả niên đại, số liệu (3 243 máy bay, 143 tàu chiến, 61 B52, 26 vạn tấn hàng, 120 nghìn cán bộ chiến sĩ, 543 400 quân Mỹ năm 1969, hơn 4 000 liệt sĩ Thành cổ Quảng Trị) khớp nguyên văn SGK trang 93–102.",
+      "Sa bàn 3D dùng địa hình urban, kit vietnam và aSpecialKind tank để mô phỏng trực quan cao trào 1965–1975 kết thúc tại Dinh Độc Lập 30 – 4 – 1975."
+    ]
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 1,
+    "id": "bai-18-viet-nam-1965-1975",
+    "title": "Bài 18. Việt Nam từ năm 1965 đến năm 1975",
+    "subtitle": "Đánh bại “Chiến tranh cục bộ”, “Việt Nam hoá chiến tranh” và Đại thắng mùa Xuân 1975",
+    "commander": "Bộ Chính trị Trung ương Đảng và Bộ Chỉ huy Quân đội nhân dân Việt Nam",
+    "opponent": "Quân đội Mỹ, quân Đồng minh và quân đội Sài Gòn",
+    "year": "1965–1975",
+    "era": "1965–1975",
+    "atlasPlaceIds": [
+      "thanh-co-quang-tri",
+      "nga-ba-dong-loc",
+      "dia-dao-cu-chi",
+      "dinh-doc-lap",
+      "kinh-thanh-hue"
+    ],
+    "teacher": "Tổ Lịch sử – Chạm Sử",
+    "class": "Lớp 9",
+    "date": "2026-12-11",
+    "subject": "Lịch sử",
+    "grade": "Khối 9",
+    "period": "Tiết 18 · 45 phút",
+    "objectives": "Mô tả được các thắng lợi quân sự tiêu biểu của nhân dân miền Nam giai đoạn 1965–1975 (đánh bại “Chiến tranh cục bộ”, “Việt Nam hoá chiến tranh”; Tổng tiến công 1968, 1972; Chiến dịch Hồ Chí Minh 1975); giới thiệu được thành tựu miền Bắc chống chiến tranh phá hoại và chi viện miền Nam; nêu được nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Mỹ, cứu nước.",
+    "focusQuestion": "Những thắng lợi tiêu biểu nào của quân dân hai miền Nam – Bắc giai đoạn 1965–1975 đã làm phá sản các chiến lược chiến tranh của Mỹ và đưa tới Đại thắng mùa Xuân 1975?",
+    "status": "Nháp",
+    "isPilot": false,
+    "disclaimer": "Nội dung biên soạn bám sát SGK Lịch sử và Địa lí 9 (Chân trời sáng tạo), đang chờ chuyên gia duyệt (HITL).",
+    "simulationDisclaimer": "MÔ PHỎNG LƯỢC ĐỒ CHIẾN LƯỢC MINH HOẠ PHỤC VỤ TƯ DUY PHẢN BIỆN SỬ HỌC, KHÔNG THAY THẾ SỐ LIỆU THỰC TẾ.",
+    "introSummary": "Mười năm 1965–1975 là chặng đường quyết liệt nhất của cuộc kháng chiến chống Mỹ, cứu nước: từ Vạn Tường (1965), Tết Mậu Thân (1968), 81 ngày đêm Thành cổ Quảng Trị và 12 ngày đêm “Điện Biên Phủ trên không” (1972) đến Hiệp định Pa-ri (1973) và đỉnh cao Chiến dịch Hồ Chí Minh toàn thắng trưa 30 – 4 – 1975.",
+    "explorationMode": "diorama_3d",
+    "sourceCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 18, trang 93–102 (NXB Giáo dục Việt Nam)",
+    "timeline": [
+      {
+        "year": "1965",
+        "event": "Mỹ đổ bộ Đà Nẵng (8 – 3 – 1965) mở đầu “Chiến tranh cục bộ”; quân Giải phóng thắng lớn ở Núi Thành (5 – 1965) và Vạn Tường (8 – 1965)"
+      },
+      {
+        "year": "17 – 7 – 1966",
+        "event": "Chủ tịch Hồ Chí Minh ra Lời kêu gọi: “Không có gì quý hơn độc lập tự do”"
+      },
+      {
+        "year": "30 – 1 đến 31 – 1 – 1968",
+        "event": "Tổng tiến công và nổi dậy Tết Mậu Thân 1968; ngày 1 – 11 – 1968 Mỹ ngừng ném bom miền Bắc lần thứ nhất"
+      },
+      {
+        "year": "1969–1971",
+        "event": "Mỹ thực hiện “Việt Nam hoá chiến tranh”; ta giải phóng 5 tỉnh Đông Bắc Cam-pu-chia (1970) và đập tan “Lam Sơn – 719” ở Đường 9 – Nam Lào (1971)"
+      },
+      {
+        "year": "1972",
+        "event": "Tiến công chiến lược năm 1972 và 81 ngày đêm giữ Thành cổ Quảng Trị (28 – 6 đến 16 – 9 – 1972)"
+      },
+      {
+        "year": "18 đến 29 – 12 – 1972",
+        "event": "12 ngày đêm “Điện Biên Phủ trên không” ở Hà Nội, bắn rơi 61 máy bay B52"
+      },
+      {
+        "year": "27 – 1 – 1973",
+        "event": "Kí Hiệp định Pa-ri; ngày 29 – 3 – 1973 những lính Mỹ cuối cùng rút khỏi miền Nam"
+      },
+      {
+        "year": "1974–1975",
+        "event": "Chiến thắng Phước Long; Tổng tiến công Xuân 1975 (Tây Nguyên, Huế – Đà Nẵng) và Chiến dịch Hồ Chí Minh toàn thắng 30 – 4 – 1975"
+      }
+    ],
+    "reviewFlags": [
+      "Mọi niên đại và số liệu đối chiếu nguyên văn bai-18-viet-nam-1965-1975.md.",
+      "Sa bàn 3D có đủ 6 địa danh trọng điểm, 6 thực thể địa hình và 3 tuyến tiến công chiến lược với aSpecialKind là tank."
+    ],
+    "factions": {
+      "a": {
+        "name": "Quân và dân Việt Nam",
+        "color": "#a8412f"
+      },
+      "b": {
+        "name": "Quân đội Mỹ và chính quyền Sài Gòn",
+        "color": "#3e5c76"
+      }
+    },
+    "sections": [
+      {
+        "id": "sec-1",
+        "title": "1. Đánh bại chiến lược “Chiến tranh cục bộ” (1965–1968)",
+        "narration": "Từ tháng 3 – 1965, Mỹ đổ bộ quân chiến đấu vào Đà Nẵng và Chu Lai, tiến hành “Chiến tranh cục bộ” với lực lượng tăng lên 485 600 quân năm 1967. Quân dân miền Nam giành thắng lợi chớp nhoáng ở Núi Thành (5 – 1965), Vạn Tường (8 – 1965) mở đầu cao trào đánh Mỹ, tiếp đó thắng lớn hai mùa khô 1965–1966 và 1966–1967. Đêm 30 rạng sáng 31 – 1 – 1968, cuộc Tổng tiến công và nổi dậy Tết Mậu Thân bất ngờ đánh vào các cơ quan đầu não tại Sài Gòn (Toà đại sứ quán Mỹ bị chiếm 6 giờ, Bộ Tổng Tham mưu, Dinh Độc Lập, sân bay Tân Sơn Nhất) và làm chủ Huế từ 31 – 1 đến 25 – 2 – 1968, làm rung chuyển nước Mỹ, buộc Mỹ ngưng ném bom miền Bắc, ngồi vào bàn đàm phán và chuyển sang “phi Mỹ hoá” chiến tranh.",
+        "caption": "Vạn Tường (1965) và Tết Mậu Thân (1968) làm phá sản chiến lược “Chiến tranh cục bộ”.",
+        "timelineRange": 0.2,
+        "timeLabel": "1965–1968",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 18, trang 93–95",
+          "chapter": "Mục 1a",
+          "quote": "Chiến thắng Vạn Tường đã mở đầu cao trào đánh Mỹ trên khắp chiến trường miền Nam... các cuộc tiến công và nổi dậy trong năm 1968 đã làm “rung chuyển” nước Mỹ.",
+          "note": "Kèm Tư liệu 18.5 (New York Times 31 – 1 – 1968) và biểu đồ Hình 18.3."
+        }
+      },
+      {
+        "id": "sec-2",
+        "title": "2. Đánh bại chiến lược “Việt Nam hoá chiến tranh” (1969–1973)",
+        "narration": "Năm 1969, Tổng thống R. Ních-xơn thực hiện “Việt Nam hoá chiến tranh” nhằm giảm xương máu người Mỹ (quân Mỹ từ đỉnh 543 400 năm 1969 giảm còn 184 000 năm 1972), lấy quân đội Sài Gòn làm chủ lực kết hợp hoả lực, không quân Mỹ. Quân ta phối hợp giải phóng năm tỉnh Đông Bắc Cam-pu-chia (4 đến 6 – 1970) và cùng liên quân Việt – Lào đập tan cuộc hành quân “Lam Sơn – 719” của hơn 4 vạn quân Mỹ – Sài Gòn ở Đường 9 – Nam Lào (2 đến 3 – 1971). Năm 1972, cuộc Tiến công chiến lược chọc thủng ba phòng tuyến Quảng Trị, Tây Nguyên, Đông Nam Bộ; quân dân ta anh dũng chiến đấu 81 ngày đêm giữ Thành cổ Quảng Trị (28 – 6 đến 16 – 9 – 1972) với hơn 4 000 liệt sĩ nằm lại bên dòng sông Thạch Hãn, giáng đòn nặng nề vào “Việt Nam hoá chiến tranh”.",
+        "caption": "Đường 9 – Nam Lào (1971), Tiến công chiến lược và 81 ngày đêm Thành cổ Quảng Trị (1972) làm xoay chuyển cục diện.",
+        "timelineRange": 0.42,
+        "timeLabel": "1969–1972",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 18, trang 95–96",
+          "chapter": "Mục 1b",
+          "quote": "Quân đội nhân dân Việt Nam đã anh dũng chiến đấu 81 ngày đêm giữ thành cổ từ ngày 28 – 6 đến 16 – 9 – 1972.",
+          "note": "Kèm bức điện của Đại tướng Võ Nguyên Giáp ngày 15 – 9 – 1972."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "3. Miền Bắc chống hai cuộc chiến tranh phá hoại và làm nghĩa vụ hậu phương (1965–1973)",
+        "narration": "Trong chiến tranh phá hoại lần thứ nhất (1965–1968), dưới Lời kêu gọi ngày 17 – 7 – 1966 của Chủ tịch Hồ Chí Minh (“Không có gì quý hơn độc lập tự do”), miền Bắc bắn rơi 3 243 máy bay, bắn chìm 143 tàu chiến, buộc Mỹ chấm dứt ném bom ngày 1 – 11 – 1968. Tháng 4 – 1972, Ních-xơn phát động chiến tranh phá hoại lần thứ hai và mở cuộc tập kích B52 vào Hà Nội (18 đến 29 – 12 – 1972). Quân dân miền Bắc lập kì tích “Điện Biên Phủ trên không”, bắn rơi 61 máy bay B52, buộc Mỹ kí Hiệp định Pa-ri (27 – 1 – 1973). Hậu phương miền Bắc còn dồn sức chi viện “một ngày bằng 20 năm” với khoảng 26 vạn tấn vũ khí, thuốc men, lương thực và 120 nghìn cán bộ chiến sĩ cho tiền tuyến miền Nam.",
+        "caption": "12 ngày đêm “Điện Biên Phủ trên không” buộc Mỹ kí Hiệp định Pa-ri và hậu phương miền Bắc dồn sức cho trận cuối.",
+        "timelineRange": 0.65,
+        "timeLabel": "1965–1973",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 18, trang 96–98",
+          "chapter": "Mục 2",
+          "quote": "12 ngày đêm liên tục chiến đấu, quân dân miền Bắc đã đánh trả Mỹ những đòn đích đáng, đập tan kế hoạch của Ních-xơn, lập nên kì tích “Điện Biên Phủ trên không”.",
+          "note": "Kèm Tư liệu 18.8, biểu đồ Hình 18.12 và Hình 18.14."
+        }
+      },
+      {
+        "id": "sec-4",
+        "title": "4. Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973–1975)",
+        "narration": "Ngày 29 – 3 – 1973, những lính Mỹ cuối cùng rút khỏi miền Nam nhưng quân đội Sài Gòn vẫn vi phạm Hiệp định Pa-ri. Sau chiến thắng Phước Long (cuối 1974 – đầu 1975), Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975–1976 và sẵn sàng giải phóng ngay năm 1975 nếu thời cơ đến. Ngày 4 – 3 – 1975, ta đánh nghi binh ở Pleiku, Kon Tum rồi tiến công Buôn Ma Thuột (11 – 3), giải phóng hoàn toàn Tây Nguyên ngày 24 – 3. Thời cơ đến nhanh, ta giải phóng thần tốc Huế (26 – 3), Đà Nẵng (29 – 3), miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca. Ngày 14 – 4 đặt tên Chiến dịch Hồ Chí Minh với phương châm giành thắng lợi trọn vẹn với tổn thất ít nhất và mật lệnh “Thần tốc, thần tốc hơn nữa”. 17 giờ ngày 26 – 4 chiến dịch bắt đầu; 10 giờ 45 ngày 30 – 4 xe tăng tiến vào Dinh Độc Lập; 11 giờ 30 ngày 30 – 4 – 1975 cờ Cách mạng tung bay, Tổng thống Dương Văn Minh tuyên bố đầu hàng.",
+        "caption": "Tổng tiến công Xuân 1975 và Chiến dịch Hồ Chí Minh toàn thắng trưa 30 – 4 – 1975.",
+        "timelineRange": 0.85,
+        "timeLabel": "1973–1975",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 18, trang 98–100",
+          "chapter": "Mục 3",
+          "quote": "11 giờ 30 phút ngày 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập. Tổng thống Dương Văn Minh của Chính quyền Sài Gòn tuyên bố đầu hàng.",
+          "note": "Kèm Lược đồ Hình 18.16, Hình 18.17 và Tư liệu 18.18 (báo Guardian 1 – 5 – 1975)."
+        }
+      },
+      {
+        "id": "sec-5",
+        "title": "5. Nguyên nhân thắng lợi và ý nghĩa lịch sử (1954–1975)",
+        "narration": "Bốn nguyên nhân quyết định thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước là: sự lãnh đạo của Đảng với đường lối chính trị, quân sự độc lập, tự chủ; nhân dân Việt Nam yêu nước, dũng cảm, thông minh; hậu phương miền Bắc đáp ứng yêu cầu cuộc chiến; và sự ủng hộ của các nước xã hội chủ nghĩa cùng nhân dân yêu chuộng hoà bình trên thế giới (như Chủ tịch Cu-ba Phi-đen Cát-xtơ-rô tháng 9 – 1973 tại Quảng Trị, lá cờ Mặt trận trên nóc nhà thờ Đức Bà Pa-ri ngày 19 – 1 – 1969). Thắng lợi đã hoàn thành sự nghiệp giải phóng dân tộc, thu non sông về một mối, mở ra kỉ nguyên độc lập, thống nhất, đi lên chủ nghĩa xã hội; đồng thời tác động mạnh tới nước Mỹ và thế giới, cổ vũ phong trào giải phóng dân tộc vì hoà bình, dân chủ và tiến bộ.",
+        "caption": "Bốn nguyên nhân thắng lợi và tầm vóc dân tộc, thời đại của Đại thắng mùa Xuân 1975.",
+        "timelineRange": 1,
+        "timeLabel": "1954–1975",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 18, trang 101–102",
+          "chapter": "Mục 3 (cuối bài)",
+          "quote": "Quyết định thắng lợi là con người Việt Nam yêu nước, dũng cảm, thông minh.",
+          "note": "Kèm Sơ đồ 18.20, Tư liệu 18.21, 18.24 (Asahi Shimbun 1 – 5 – 1975) và Tư liệu 18.25 (Đại hội IV, 20 – 12 – 1976)."
+        }
+      }
+    ],
+    "keyNotes": [
+      "1965–1968: Chiến thắng Núi Thành (5 – 1965), Vạn Tường (8 – 1965), hai mùa khô 1965–1967 và Tổng tiến công Tết Mậu Thân (1968) làm phá sản “Chiến tranh cục bộ”.",
+      "1969–1972: Đánh bại “Việt Nam hoá chiến tranh” với giải phóng 5 tỉnh Đông Bắc Cam-pu-chia (1970), Đường 9 – Nam Lào (1971), Tiến công chiến lược và 81 ngày đêm Thành cổ Quảng Trị (1972).",
+      "Miền Bắc thắng hai cuộc chiến tranh phá hoại: bắn rơi 3 243 máy bay, 143 tàu chiến (1965–1968) và lập kì tích 12 ngày đêm “Điện Biên Phủ trên không” (18 đến 29 – 12 – 1972), bắn rơi 61 máy bay B52.",
+      "Ngày 27 – 1 – 1973 kí Hiệp định Pa-ri; ngày 29 – 3 – 1973 những lính Mỹ cuối cùng rút khỏi miền Nam.",
+      "Hậu phương miền Bắc chi viện “một ngày bằng 20 năm”: khoảng 26 vạn tấn vũ khí, thuốc men, lương thực và 120 nghìn cán bộ chiến sĩ.",
+      "Tổng tiến công Xuân 1975: Phước Long → Tây Nguyên (4 – 3 đến 24 – 3) → Huế (26 – 3), Đà Nẵng (29 – 3), các đảo Trường Sa → Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975) toàn thắng.",
+      "Bốn nguyên nhân thắng lợi: lãnh đạo của Đảng; nhân dân yêu nước, dũng cảm, thông minh; hậu phương miền Bắc; ủng hộ của các nước xã hội chủ nghĩa và nhân dân yêu chuộng hoà bình thế giới."
+    ],
+    "privateNotes": "Sổ tay Sư phạm Nội bộ (Giáo viên):\n- Kết nối biểu đồ số quân Mỹ (Hình 18.3), biểu đồ B52 (Hình 18.12) và biểu đồ sức người hậu phương miền Bắc (Hình 18.14) để học sinh thấy mối quan hệ nhân quả giữa các chiến trường.\n- Tổ chức thảo luận câu hỏi Tư liệu 18.18 (báo Guardian ngày 1 – 5 – 1975) gắn với giá trị của hoà bình trong chiến thắng 30 – 4 – 1975.",
+    "questions": [
+      {
+        "id": "b18-q1",
+        "text": "Chiến thắng quân sự nào vào tháng 8 – 1965 đã mở đầu cao trào đánh Mỹ trên khắp chiến trường miền Nam trong chiến lược “Chiến tranh cục bộ”?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b18-q1-a",
+            "text": "Chiến thắng Vạn Tường (Quảng Ngãi)",
+            "isCorrect": true,
+            "explanation": "Đúng theo SGK Bài 18 (trang 94): sau chiến thắng Núi Thành (5 – 1965), tháng 8 – 1965 quân Giải phóng thắng lớn ở Vạn Tường, mở đầu cao trào đánh Mỹ."
+          },
+          {
+            "id": "b18-q1-b",
+            "text": "Chiến thắng Phước Long",
+            "isCorrect": false,
+            "explanation": "Chiến thắng Phước Long diễn ra vào cuối năm 1974 – đầu năm 1975, mở đường cho chủ trương giải phóng hoàn toàn miền Nam."
+          },
+          {
+            "id": "b18-q1-c",
+            "text": "Chiến thắng Đường 9 – Nam Lào",
+            "isCorrect": false,
+            "explanation": "Chiến thắng đập tan cuộc hành quân “Lam Sơn – 719” ở Đường 9 – Nam Lào diễn ra vào tháng 2 đến tháng 3 – 1971 trong giai đoạn chống “Việt Nam hoá chiến tranh”."
+          },
+          {
+            "id": "b18-q1-d",
+            "text": "Chiến thắng Buôn Ma Thuột",
+            "isCorrect": false,
+            "explanation": "Chiến thắng Buôn Ma Thuột (11 – 3 – 1975) là đòn mở màn then chốt của cuộc Tổng tiến công và nổi dậy Xuân 1975."
+          }
+        ]
+      },
+      {
+        "id": "b18-q2",
+        "text": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân (1968) đã tạo ra bước ngoặt nào đối với cuộc chiến tranh của Mỹ tại Việt Nam?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b18-q2-a",
+            "text": "Buộc Mỹ phải ngưng ném bom miền Bắc, cử đại diện đàm phán và bắt đầu thực hiện “phi Mỹ hoá” chiến tranh",
+            "isCorrect": true,
+            "explanation": "Đúng theo SGK trang 95: cuộc tiến công làm “rung chuyển” nước Mỹ, buộc Mỹ ngưng ném bom miền Bắc, đàm phán với Chính phủ Việt Nam Dân chủ Cộng hoà và chuyển sang “Việt Nam hoá chiến tranh” (1969)."
+          },
+          {
+            "id": "b18-q2-b",
+            "text": "Buộc Mỹ kí ngay Hiệp định Pa-ri và rút hết quân đội vào tháng 3 – 1968",
+            "isCorrect": false,
+            "explanation": "Hiệp định Pa-ri chỉ được kí ngày 27 – 1 – 1973 và quân Mỹ rút hết vào ngày 29 – 3 – 1973."
+          },
+          {
+            "id": "b18-q2-c",
+            "text": "Khiến Mỹ bắt đầu đổ bộ thuỷ quân lục chiến lên Đà Nẵng mở đầu “Chiến tranh cục bộ”",
+            "isCorrect": false,
+            "explanation": "Mỹ đổ bộ lên bãi biển Xuân Thiều (Đà Nẵng) ngày 8 – 3 – 1965, trước Tết Mậu Thân gần ba năm."
+          },
+          {
+            "id": "b18-q2-d",
+            "text": "Giải phóng hoàn toàn Sài Gòn và kết thúc chiến tranh ngay trong năm 1968",
+            "isCorrect": false,
+            "explanation": "Sài Gòn chỉ hoàn toàn giải phóng trưa 30 – 4 – 1975 sau Chiến dịch Hồ Chí Minh."
+          }
+        ]
+      },
+      {
+        "id": "b18-q3",
+        "text": "Trận “Điện Biên Phủ trên không” (18 đến 29 – 12 – 1972) có ý nghĩa quyết định trực tiếp như thế nào?",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b18-q3-a",
+            "text": "Buộc Mỹ phải chấm dứt chiến tranh phá hoại miền Bắc lần thứ nhất vào ngày 1 – 11 – 1968",
+            "isCorrect": false,
+            "explanation": "Ngày 1 – 11 – 1968 là mốc kết thúc chiến tranh phá hoại lần thứ nhất, trước trận “Điện Biên Phủ trên không” bốn năm."
+          },
+          {
+            "id": "b18-q3-b",
+            "text": "Đập tan cuộc tập kích bằng B52 vào Hà Nội, bắn rơi 61 máy bay B52, buộc Mỹ phải kí Hiệp định Pa-ri (27 – 1 – 1973)",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK trang 98 và biểu đồ Hình 18.12: thua trên bầu trời Hà Nội (61 chiếc B52 bị bắn rơi), Mỹ buộc phải kí Hiệp định Pa-ri ngày 27 – 1 – 1973."
+          },
+          {
+            "id": "b18-q3-c",
+            "text": "Đập tan cuộc hành quân “Lam Sơn – 719” của hơn 4 vạn quân Mỹ – Sài Gòn ở Đường 9 – Nam Lào",
+            "isCorrect": false,
+            "explanation": "Trận Đường 9 – Nam Lào diễn ra vào tháng 2–3/1971 trên chiến trường Lào – Việt, không phải trận phòng không Hà Nội."
+          },
+          {
+            "id": "b18-q3-d",
+            "text": "Chọc thủng ba phòng tuyến Quảng Trị, Tây Nguyên và Đông Nam Bộ",
+            "isCorrect": false,
+            "explanation": "Đó là kết quả của cuộc Tiến công chiến lược mùa xuân – hè năm 1972 ở miền Nam (tháng 3 đến tháng 6 – 1972)."
+          }
+        ]
+      },
+      {
+        "id": "b18-q4",
+        "text": "Trong cuộc Tổng tiến công và nổi dậy Xuân 1975, việc quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum rồi tiến công Buôn Ma Thuột đã mang lại kết quả trực tiếp gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b18-q4-a",
+            "text": "Quân đội Sài Gòn buộc phải rút khỏi địa bàn chiến lược quan trọng; ngày 24 – 3 – 1975 Tây Nguyên hoàn toàn giải phóng, mở ra thời cơ chiến lược đến nhanh",
+            "isCorrect": true,
+            "explanation": "Đúng theo SGK trang 99–100: từ ngày 4 – 3 đánh nghi binh ở Pleiku, Kon Tum, tiến công Buôn Ma Thuột (11 – 3) đến 24 – 3 giải phóng hoàn toàn Tây Nguyên, tạo bước ngoặt quyết định giải phóng miền Nam ngay trong năm 1975."
+          },
+          {
+            "id": "b18-q4-b",
+            "text": "Buộc Bộ Chính trị phải kéo dài kế hoạch giải phóng miền Nam đến hết năm 1976",
+            "isCorrect": false,
+            "explanation": "Ngược lại: do thời cơ đến nhanh sau thắng lợi Tây Nguyên, Bộ Chính trị đã rút ngắn kế hoạch hai năm để giải phóng hoàn toàn miền Nam ngay trong năm 1975."
+          },
+          {
+            "id": "b18-q4-c",
+            "text": "Buộc Tổng thống Dương Văn Minh tuyên bố đầu hàng ngay ngày 24 – 3 – 1975",
+            "isCorrect": false,
+            "explanation": "Tổng thống Dương Văn Minh tuyên bố đầu hàng vào trưa ngày 30 – 4 – 1975 tại Sài Gòn."
+          },
+          {
+            "id": "b18-q4-d",
+            "text": "Buộc những lính Mỹ cuối cùng phải rút khỏi miền Nam Việt Nam",
+            "isCorrect": false,
+            "explanation": "Những lính Mỹ cuối cùng đã rút khỏi miền Nam từ ngày 29 – 3 – 1973 theo Hiệp định Pa-ri."
+          }
+        ]
+      },
+      {
+        "id": "b18-q5",
+        "text": "Dựa vào biểu đồ Hình 18.3 (SGK trang 94), số quân Mỹ trực tiếp tham chiến ở Việt Nam đạt mức cao nhất vào năm nào và vì sao sau đó lại giảm mạnh đến năm 1972?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b18-q5-a",
+            "text": "Đạt đỉnh năm 1965 (184 300 quân) rồi giảm ngay vì Mỹ kí Hiệp định Pa-ri",
+            "isCorrect": false,
+            "explanation": "Năm 1965 mới là năm đầu đưa quân vào (184 300 quân); số quân Mỹ tiếp tục tăng mạnh đến năm 1969."
+          },
+          {
+            "id": "b18-q5-b",
+            "text": "Đạt đỉnh năm 1969 (543 400 quân) rồi giảm còn 184 000 năm 1972 do Mỹ buộc phải chuyển sang chiến lược “Việt Nam hoá chiến tranh” để giảm xương máu người Mỹ",
+            "isCorrect": true,
+            "explanation": "Chính xác theo biểu đồ Hình 18.3 (trang 94) và Mục 1b (trang 95): sau đòn Tết Mậu Thân 1968, từ 1969 Ních-xơn thực hiện “Việt Nam hoá chiến tranh”, rút dần quân Mỹ để quân đội Sài Gòn giữ vai trò chủ yếu."
+          },
+          {
+            "id": "b18-q5-c",
+            "text": "Đạt đỉnh năm 1962 (11 300 quân) và tăng đều cho đến năm 1972",
+            "isCorrect": false,
+            "explanation": "Năm 1962 chỉ có 11 300 quân (mức thấp nhất trên biểu đồ), và sau 1969 quân Mỹ giảm mạnh chứ không tăng đều."
+          },
+          {
+            "id": "b18-q5-d",
+            "text": "Đạt đỉnh năm 1972 (543 400 quân) để chuẩn bị cho trận đánh tại Thành cổ Quảng Trị",
+            "isCorrect": false,
+            "explanation": "Năm 1972 quân Mỹ chỉ còn 184 000; mức 543 400 quân là của năm 1969."
+          }
+        ]
+      },
+      {
+        "id": "b18-q6",
+        "text": "Hãy sắp xếp các sự kiện lịch sử giai đoạn 1965–1975 theo đúng trình tự thời gian:",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b18-q6-a",
+            "text": "Chiến thắng Vạn Tường (8 – 1965) → Tổng tiến công Tết Mậu Thân (1 – 1968) → 81 ngày đêm Thành cổ Quảng Trị (6 đến 9 – 1972) → “Điện Biên Phủ trên không” (12 – 1972) → Hiệp định Pa-ri (27 – 1 – 1973) → Chiến dịch Hồ Chí Minh toàn thắng (30 – 4 – 1975)",
+            "isCorrect": true,
+            "explanation": "Hoàn toàn khớp trình tự lịch sử trong SGK Bài 18 từ năm 1965 đến ngày 30 – 4 – 1975."
+          },
+          {
+            "id": "b18-q6-b",
+            "text": "Tổng tiến công Tết Mậu Thân (1 – 1968) → Chiến thắng Vạn Tường (8 – 1965) → Hiệp định Pa-ri (27 – 1 – 1973) → “Điện Biên Phủ trên không” (12 – 1972) → 81 ngày đêm Thành cổ Quảng Trị (1972) → Chiến dịch Hồ Chí Minh (30 – 4 – 1975)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Vạn Tường (1965) trước Mậu Thân (1968), và Quảng Trị cùng “Điện Biên Phủ trên không” (1972) diễn ra trước Hiệp định Pa-ri (1 – 1973)."
+          },
+          {
+            "id": "b18-q6-c",
+            "text": "Chiến thắng Vạn Tường (8 – 1965) → 81 ngày đêm Thành cổ Quảng Trị (1972) → Tổng tiến công Tết Mậu Thân (1 – 1968) → “Điện Biên Phủ trên không” (12 – 1972) → Chiến dịch Hồ Chí Minh (30 – 4 – 1975) → Hiệp định Pa-ri (27 – 1 – 1973)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Tết Mậu Thân (1968) trước Quảng Trị (1972), và Hiệp định Pa-ri (1973) trước Chiến dịch Hồ Chí Minh (1975)."
+          },
+          {
+            "id": "b18-q6-d",
+            "text": "Chiến thắng Vạn Tường (8 – 1965) → Tổng tiến công Tết Mậu Thân (1 – 1968) → “Điện Biên Phủ trên không” (12 – 1972) → 81 ngày đêm Thành cổ Quảng Trị (6 đến 9 – 1972) → Hiệp định Pa-ri (27 – 1 – 1973) → Chiến dịch Hồ Chí Minh (30 – 4 – 1975)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự hai sự kiện năm 1972: 81 ngày đêm Thành cổ Quảng Trị (28 – 6 đến 16 – 9 – 1972) diễn ra trước 12 ngày đêm “Điện Biên Phủ trên không” (18 đến 29 – 12 – 1972)."
+          }
+        ]
+      },
+      {
+        "id": "b18-q7",
+        "text": "Em hãy trình bày vai trò hậu phương lớn của miền Bắc (1965–1975) và giải thích vì sao thắng lợi 12 ngày đêm “Điện Biên Phủ trên không” (12 – 1972) cùng sự chi viện của miền Bắc có ý nghĩa sống còn đối với Đại thắng Xuân 1975.",
+        "type": "open_discussion",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở: Nêu thắng lợi của miền Bắc đánh bại hai lần chiến tranh phá hoại (lần 1 bắn rơi 3 243 máy bay, 143 tàu chiến; lần 2 lập kì tích “Điện Biên Phủ trên không” bắn rơi 61 B52, buộc Mỹ kí Hiệp định Pa-ri 27 – 1 – 1973); phân tích sự chi viện “một ngày bằng 20 năm” (khoảng 26 vạn tấn vũ khí, thuốc men, lương thực và 120 nghìn cán bộ chiến sĩ) bảo đảm vật chất – kĩ thuật cho Tổng tiến công Xuân 1975 và tiếp quản vùng giải phóng."
+      },
+      {
+        "id": "b18-q8",
+        "text": "Dựa vào Tư liệu 18.18 (báo Guardian ngày 1 – 5 – 1975) và kiến thức Bài 18, em có đồng ý với nhận định “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm” không? Từ đó nêu nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Mỹ, cứu nước.",
+        "type": "open_discussion",
+        "sectionId": "sec-5",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở: Liên hệ phương châm Chiến dịch Hồ Chí Minh (“giành thắng lợi trọn vẹn với tổn thất ít nhất”) và cảnh người dân Sài Gòn vẫy chào đoàn quân giải phóng, ngày đầu tiên “vẫn ổn” trên báo Guardian để làm nổi bật giá trị hoà bình. Trình bày đủ 4 nguyên nhân thắng lợi (lãnh đạo của Đảng, con người Việt Nam yêu nước – dũng cảm – thông minh, hậu phương miền Bắc, ủng hộ quốc tế) và ý nghĩa lịch sử đối với dân tộc (độc lập, thống nhất, đi lên CNXH) và thế giới (cổ vũ phong trào giải phóng dân tộc, hoà bình, tiến bộ)."
+      }
+    ],
+    "comparisonMetrics": [
+      {
+        "id": "campaign_speed",
+        "label": "Tốc độ nắm bắt thời cơ Xuân 1975",
+        "unit": " / 100",
+        "origFormatted": "96 / 100"
+      },
+      {
+        "id": "city_preservation",
+        "label": "Mức độ giữ vẹn nguyên đô thị & giảm tổn thất",
+        "unit": " / 100",
+        "origFormatted": "94 / 100"
+      },
+      {
+        "id": "strategic_coordination",
+        "label": "Hiệp đồng hai miền Nam – Bắc",
+        "unit": " / 100",
+        "origFormatted": "95 / 100"
+      }
+    ],
+    "baseline": {
+      "durationHours": 1368,
+      "casualties": 1000,
+      "positionScore": 95,
+      "ratingText": "Đại thắng mùa Xuân – Chiến dịch Hồ Chí Minh toàn thắng 30 – 4 – 1975",
+      "minDurationHours": 0,
+      "minCasualties": 0
+    },
+    "simulation": {
+      "schematicNotice": "Sa bàn lược đồ hoá tiến trình quân sự 1965–1975: Vạn Tường (1965), Tết Mậu Thân (1968), Thành cổ Quảng Trị 81 ngày đêm (1972), “Điện Biên Phủ trên không” Hà Nội (12 – 1972) và Tổng tiến công Xuân 1975 (Buôn Ma Thuột → Huế – Đà Nẵng → Chiến dịch Hồ Chí Minh 30 – 4 – 1975).",
+      "unitCounts": {
+        "aInfantry": 48,
+        "aSpecial": 6,
+        "bInfantry": 44,
+        "bArtillery": 6
+      },
+      "keyframes": [
+        {
+          "time": 0,
+          "preset": "overview"
+        },
+        {
+          "time": 0.25,
+          "preset": "follow_troops"
+        },
+        {
+          "time": 0.52,
+          "preset": "top_down"
+        },
+        {
+          "time": 0.82,
+          "preset": "close_up"
+        },
+        {
+          "time": 1,
+          "preset": "overview"
+        }
+      ],
+      "outcomes": {
+        "perfect": "Nắm chắc thời cơ “thần tốc, thần tốc hơn nữa” sau Tây Nguyên, Huế – Đà Nẵng và đồng loạt tiến công bằng năm cánh quân: Chiến dịch Hồ Chí Minh toàn thắng trưa 30 – 4 – 1975 với tổn thất ít nhất.",
+        "positive": "Miền Nam vẫn được giải phóng nhưng tốc độ tiến công chậm lại, tạo cơ hội cho đối phương co cụm phòng thủ kéo dài.",
+        "moderate": "Kế hoạch bị giãn dài sang cuối năm 1975 hoặc năm 1976 khiến đối phương lập lại phòng tuyến mới quanh Sài Gòn.",
+        "challenging": "Bỏ lỡ thời cơ chiến lược khiến chiến tranh kéo dài, tăng thương vong cho lực lượng vũ trang và người dân đô thị."
+      },
+      "scene": {
+        "terrain": "urban",
+        "kit": "vietnam",
+        "labels": [
+          {
+            "text": "Hà Nội – 12 ngày đêm (12-1972)",
+            "at": [
+              -78,
+              -70
+            ],
+            "info": "Kì tích “Điện Biên Phủ trên không” (18 đến 29 – 12 – 1972), bắn rơi 61 máy bay B52, buộc Mỹ kí Hiệp định Pa-ri (27 – 1 – 1973)."
+          },
+          {
+            "text": "Thành cổ Quảng Trị (1972)",
+            "at": [
+              16,
+              -64
+            ],
+            "info": "81 ngày đêm chiến đấu kiên cường (28 – 6 đến 16 – 9 – 1972) với hơn 4 000 anh hùng liệt sĩ bên dòng sông Thạch Hãn."
+          },
+          {
+            "text": "Huế – Đà Nẵng (3-1975)",
+            "at": [
+              68,
+              -32
+            ],
+            "info": "Giải phóng Huế (26 – 3) và Đà Nẵng (29 – 3 – 1975), nối tiếp khí thế Tết Mậu Thân 1968 và thúc đẩy bước tiến thần tốc."
+          },
+          {
+            "text": "Vạn Tường (8-1965)",
+            "at": [
+              82,
+              4
+            ],
+            "info": "Chiến thắng tháng 8 – 1965 tại Quảng Ngãi đập tan cuộc hành quân của Mỹ, mở đầu cao trào đánh Mỹ ở miền Nam."
+          },
+          {
+            "text": "Buôn Ma Thuột – Tây Nguyên (3-1975)",
+            "at": [
+              -46,
+              12
+            ],
+            "info": "Đòn điểm huyệt sau trận nghi binh ở Pleiku, Kon Tum (4 – 3), giải phóng Buôn Ma Thuột (11 – 3) và Tây Nguyên (24 – 3 – 1975)."
+          },
+          {
+            "text": "Sài Gòn – Dinh Độc Lập (30-4-1975)",
+            "at": [
+              4,
+              56
+            ],
+            "info": "Đích đến của năm cánh quân Chiến dịch Hồ Chí Minh; 11 giờ 30 phút ngày 30 – 4 – 1975 cờ Cách mạng tung bay trên nóc Dinh Độc Lập."
+          }
+        ],
+        "features": [
+          {
+            "type": "river",
+            "points": [
+              [
+                -102,
+                -38
+              ],
+              [
+                -22,
+                -46
+              ],
+              [
+                34,
+                -52
+              ],
+              [
+                68,
+                12
+              ],
+              [
+                28,
+                72
+              ]
+            ],
+            "size": 8
+          },
+          {
+            "type": "road",
+            "points": [
+              [
+                -78,
+                -68
+              ],
+              [
+                16,
+                -62
+              ],
+              [
+                66,
+                -30
+              ],
+              [
+                -42,
+                12
+              ],
+              [
+                4,
+                54
+              ]
+            ],
+            "size": 3
+          },
+          {
+            "type": "fort",
+            "at": [
+              16,
+              -60
+            ],
+            "size": 12,
+            "faction": "a"
+          },
+          {
+            "type": "fort",
+            "at": [
+              4,
+              56
+            ],
+            "size": 14,
+            "faction": "b"
+          },
+          {
+            "type": "airfield",
+            "at": [
+              68,
+              -28
+            ],
+            "size": 14,
+            "faction": "b"
+          },
+          {
+            "type": "camp",
+            "at": [
+              -46,
+              14
+            ],
+            "size": 16,
+            "faction": "a"
+          }
+        ],
+        "routes": [
+          {
+            "faction": "a",
+            "points": [
+              [
+                -46,
+                12
+              ],
+              [
+                -28,
+                32
+              ],
+              [
+                -10,
+                46
+              ],
+              [
+                2,
+                54
+              ]
+            ],
+            "from": 0.55,
+            "to": 0.96
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                16,
+                -60
+              ],
+              [
+                66,
+                -30
+              ],
+              [
+                74,
+                4
+              ],
+              [
+                40,
+                34
+              ],
+              [
+                6,
+                54
+              ]
+            ],
+            "from": 0.25,
+            "to": 0.96
+          },
+          {
+            "faction": "b",
+            "points": [
+              [
+                76,
+                -24
+              ],
+              [
+                52,
+                -4
+              ],
+              [
+                24,
+                24
+              ],
+              [
+                8,
+                50
+              ]
+            ],
+            "from": 0.08,
+            "to": 0.65
+          }
+        ],
+        "formations": {
+          "a": {
+            "from": [
+              -54,
+              -18
+            ],
+            "to": [
+              2,
+              44
+            ]
+          },
+          "b": {
+            "from": [
+              46,
+              -8
+            ],
+            "to": [
+              6,
+              54
+            ]
+          }
+        },
+        "aSpecialKind": "tank"
+      }
+    },
+    "question": {
+      "character": {
+        "name": "Trần Quang Dũng",
+        "dynasty": "Nhân chứng hư cấu · Phóng viên chiến trường đi từ Trường Sơn tới Dinh Độc Lập (1965–1975)",
+        "greeting": "Tôi là Dũng, vừa chuyển bức điện “Thần tốc, thần tốc hơn nữa” từ mặt trận Tây Nguyên về hướng Sài Gòn.",
+        "speech": "Sau khi Tây Nguyên được giải phóng ngày 24 – 3 – 1975, thời cơ chiến lược mở ra nhanh hơn dự kiến ban đầu cho hai năm 1975–1976. Bạn sẽ chọn phương án chỉ đạo nào cho trận quyết chiến cuối cùng?"
+      },
+      "originalLabel": "Quyết định lịch sử mùa Xuân 1975",
+      "variables": [
+        {
+          "id": "spring_1975_tempo",
+          "title": "Quyết sách nắm bắt thời cơ sau chiến thắng Tây Nguyên (3 – 1975)",
+          "description": "Đứng trước sự tan rã nhanh của quân đội Sài Gòn ở Tây Nguyên và miền Trung, nên rút ngắn kế hoạch để tiến công thần tốc hay giữ kế hoạch hai năm 1975–1976?",
+          "options": [
+            {
+              "id": "seize_opportunity_1975",
+              "isOriginal": true,
+              "name": "Tiến công “thần tốc”, giải phóng hoàn toàn miền Nam ngay trong năm 1975 bằng năm cánh quân Chiến dịch Hồ Chí Minh (lựa chọn lịch sử)",
+              "shortName": "Thần tốc giải phóng ngay 1975",
+              "desc": "Giải phóng liên tiếp Huế, Đà Nẵng, miền Trung, các đảo Trường Sa rồi mở Chiến dịch Hồ Chí Minh (26 đến 30 – 4) với phương châm tổn thất ít nhất.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Bám sát SGK Bài 18 trang 99–100: thời cơ chiến lược đến nhanh, Chiến dịch Hồ Chí Minh toàn thắng trưa 30 – 4 – 1975, thành phố Sài Gòn được bảo toàn."
+            },
+            {
+              "id": "hold_two_year_plan",
+              "isOriginal": false,
+              "name": "Dừng lại củng cố Tây Nguyên và giữ nguyên tiến độ kế hoạch hai năm 1975–1976",
+              "shortName": "Giữ kế hoạch hai năm 1975–1976",
+              "desc": "Không đẩy nhanh tiến độ sang Huế – Đà Nẵng và Sài Gòn trong tháng 4 – 1975.",
+              "timeDelta": 2160,
+              "casualtyDelta": 950,
+              "positionScoreDelta": -20,
+              "assumptions": "Giả định mô phỏng: để đối phương có thời gian củng cố lại phòng tuyến quanh Sài Gòn và kéo dài chiến tranh thêm nhiều tháng, làm tăng thương vong."
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Mùa Xuân 1975 cho thấy tầm quan trọng sống còn của tư duy chiến lược linh hoạt: kế hoạch đúng là kế hoạch biết nắm bắt thời cơ khi tương quan lực lượng thay đổi.",
+      "variableFeedbacks": {
+        "spring_1975_tempo": {
+          "seize_opportunity_1975": "Quyết định “Thần tốc, thần tốc hơn nữa” và năm cánh quân đồng loạt đánh vào đầu não Sài Gòn đã rút ngắn chiến tranh, giữ trọn vẹn thành phố và mang lại hoà bình trưa 30 – 4 – 1975.",
+          "hold_two_year_plan": "Giữ nguyên kế hoạch hai năm khiến thời cơ trôi qua, đối phương kịp tổ chức lại lực lượng phòng ngự và chiến tranh kéo dài với tổn thất lớn hơn nhiều."
+        }
+      },
+      "encouragingConclusion": "Chiến thắng 30 – 4 – 1975 là kết tinh của trí tuệ, lòng yêu nước và sức mạnh đoàn kết của cả dân tộc Việt Nam cùng bạn bè quốc tế."
+    },
+    "povPersona": {
+      "name": "Trần Quang Dũng",
+      "role": "Phóng viên chiến trường và chiến sĩ công binh trên tuyến lửa Trường Sơn",
+      "era": "1965–1975",
+      "location": "Từ Trường Sơn, Vạn Tường, Huế, Quảng Trị, Hà Nội đến Dinh Độc Lập (Sài Gòn)",
+      "voiceStyle": "Hào sảng, chân thực, giàu chiều sâu nhân văn của người chứng kiến cả đau thương lẫn ngày toàn thắng",
+      "avatarCue": "pov-witness-quang-dung",
+      "openingLine": "Tôi đeo chiếc máy ảnh cũ xẻ dọc Trường Sơn suốt mười năm khói lửa, từ ngày quân Mỹ đổ bộ Đà Nẵng 1965 đến khoảnh khắc cờ Cách mạng tung bay trên nóc Dinh Độc Lập."
+    },
+    "povChapters": [
+      {
+        "id": "b18-ch1",
+        "order": 1,
+        "chapterTitle": "Chương 1. Đập tan “Chiến tranh cục bộ” và Tết Mậu Thân 1968",
+        "timeLabel": "1965–1968",
+        "setting": "Đà Nẵng, Vạn Tường (Quảng Ngãi), Sài Gòn và Kinh thành Huế",
+        "mood": "nghiem_tuc",
+        "beats": [
+          {
+            "sceneId": "b18-c1-b1",
+            "beatType": "Nguyên nhân",
+            "label": "Mỹ trực tiếp đổ quân vào miền Nam",
+            "narration": "Sau thất bại ở “Chiến tranh đặc biệt”, ngày 8 – 3 – 1965 thuỷ quân lục chiến Mỹ đổ bộ lên bãi biển Xuân Thiều (Đà Nẵng), biến Đà Nẵng và Chu Lai thành hai căn cứ lớn của chiến lược “Chiến tranh cục bộ”. Số quân Mỹ tăng vọt từ 184 300 (1965) lên 485 600 người (1967).",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-1.webp",
+            "infographicCue": "8 – 3 – 1965: Mỹ đổ bộ Đà Nẵng · 1967: 485 600 quân Mỹ",
+            "sgkFact": "Mỹ đưa quân Mỹ và quân Đồng minh vào trực tiếp tham chiến cùng quân đội Sài Gòn trong “Chiến tranh cục bộ”."
+          },
+          {
+            "sceneId": "b18-c1-b2",
+            "beatType": "Diễn biến",
+            "label": "Từ Vạn Tường (1965) đến Tết Mậu Thân (1968)",
+            "narration": "Tôi chứng kiến chiến thắng chớp nhoáng ở Núi Thành (5 – 1965), chiến thắng Vạn Tường (8 – 1965) mở đầu cao trào đánh Mỹ và thắng lợi hai mùa khô 1965–1967. Đêm 30 rạng sáng 31 – 1 – 1968, cuộc Tổng tiến công Tết Mậu Thân đánh thẳng vào Toà đại sứ quán Mỹ (chiếm 6 giờ), Dinh Độc Lập, Bộ Tổng Tham mưu, Tân Sơn Nhất và làm chủ Huế đến ngày 25 – 2 – 1968.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-1.webp",
+            "infographicCue": "8 – 1965: Vạn Tường · 31 – 1 – 1968: Tổng tiến công Tết Mậu Thân",
+            "sgkFact": "Báo New York Times ngày 31 – 1 – 1968 thừa nhận Toà đại sứ quán Mỹ bị chiếm đóng trong 6 giờ."
+          },
+          {
+            "sceneId": "b18-c1-b3",
+            "beatType": "Hậu quả",
+            "label": "“Rung chuyển” nước Mỹ",
+            "narration": "Dù quân ta có tổn thất do thiếu sót trong chỉ đạo, đòn Mậu Thân 1968 đã làm “rung chuyển” nước Mỹ: Mỹ buộc phải ngưng ném bom miền Bắc, ngồi vào bàn đàm phán và bắt đầu “phi Mỹ hoá” chiến tranh, khép lại chiến lược “Chiến tranh cục bộ”.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-1.webp",
+            "infographicCue": "1968: Mỹ ngưng ném bom miền Bắc · Đàm phán Pa-ri",
+            "sgkFact": "Đến năm 1969, Mỹ thay thế “Chiến tranh cục bộ” bằng chiến lược “Việt Nam hoá chiến tranh”."
+          }
+        ]
+      },
+      {
+        "id": "b18-ch2",
+        "order": 2,
+        "chapterTitle": "Chương 2. Đánh bại “Việt Nam hoá chiến tranh” và 81 ngày đêm Quảng Trị",
+        "timeLabel": "1969–1972",
+        "setting": "Đường 9 – Nam Lào và Thành cổ Quảng Trị bên sông Thạch Hãn",
+        "mood": "nghiem_tuc",
+        "beats": [
+          {
+            "sceneId": "b18-c2-b1",
+            "beatType": "Nguyên nhân",
+            "label": "Ních-xơn triển khai “Việt Nam hoá chiến tranh”",
+            "narration": "Từ năm 1969, Tổng thống R. Ních-xơn chuyển sang “Việt Nam hoá chiến tranh” để giảm xương máu người Mỹ: quân Mỹ rút dần từ 543 400 (1969) xuống 184 000 (1972), giao vai trò chủ lực cho quân đội Sài Gòn dưới sự yểm trợ của không quân và cố vấn Mỹ, mở rộng chiến tranh ra toàn Đông Dương.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-2.webp",
+            "infographicCue": "1969: 543 400 quân Mỹ → 1972: 184 000 quân Mỹ",
+            "sgkFact": "Chiến lược “Việt Nam hoá chiến tranh” dùng quân đội Sài Gòn làm lực lượng chủ yếu có hoả lực và không quân Mỹ phối hợp."
+          },
+          {
+            "sceneId": "b18-c2-b2",
+            "beatType": "Diễn biến",
+            "label": "Đường 9 – Nam Lào và 81 ngày đêm Thành cổ Quảng Trị",
+            "narration": "Tôi theo chân đồng đội phối hợp giải phóng 5 tỉnh Đông Bắc Cam-pu-chia (4 đến 6 – 1970), rồi cùng liên quân Việt – Lào đập tan cuộc hành quân “Lam Sơn – 719” của hơn 4 vạn quân Mỹ – Sài Gòn ở Đường 9 – Nam Lào (2 đến 3 – 1971). Mùa xuân 1972, ta chọc thủng ba phòng tuyến Quảng Trị, Tây Nguyên, Đông Nam Bộ và kiên cường bám trụ 81 ngày đêm giữ Thành cổ Quảng Trị (28 – 6 đến 16 – 9 – 1972).",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-2.webp",
+            "infographicCue": "1971: Đường 9 – Nam Lào · 1972: 81 ngày đêm Thành cổ Quảng Trị",
+            "sgkFact": "Hơn 4 000 anh hùng liệt sĩ đã anh dũng chiến đấu, nằm lại Thành cổ Quảng Trị bên dòng sông Thạch Hãn."
+          },
+          {
+            "sceneId": "b18-c2-b3",
+            "beatType": "Hậu quả",
+            "label": "Xoay chuyển cục diện chiến trường",
+            "narration": "Cuộc Tiến công chiến lược năm 1972 đã xoay chuyển hẳn cục diện chiến trường và giáng đòn nặng nề vào “Việt Nam hoá chiến tranh”. Bị dồn vào chân tường, Ních-xơn ngoan cố tiếp tục viện trợ Sài Gòn và ném bom trở lại miền Bắc.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-2.webp",
+            "infographicCue": "1972: Giáng đòn chí mạng vào “Việt Nam hoá chiến tranh”",
+            "sgkFact": "Đại tướng Võ Nguyên Giáp điện khen cán bộ chiến sĩ Thành cổ Quảng Trị ngày 15 – 9 – 1972."
+          }
+        ]
+      },
+      {
+        "id": "b18-ch3",
+        "order": 3,
+        "chapterTitle": "Chương 3. “Điện Biên Phủ trên không” và hậu phương lớn miền Bắc",
+        "timeLabel": "1965–1973",
+        "setting": "Bầu trời Hà Nội, phố Khâm Thiên và tuyến vận tải Trường Sơn",
+        "mood": "hao_hung",
+        "beats": [
+          {
+            "sceneId": "b18-c3-b1",
+            "beatType": "Nguyên nhân",
+            "label": "Hai cuộc chiến tranh phá hoại miền Bắc",
+            "narration": "Từ 1965 đến 1972, Mỹ hai lần đánh phá miền Bắc nhằm huỷ diệt tiềm lực kinh tế – quốc phòng và cắt nguồn chi viện cho miền Nam. Dưới Lời kêu gọi ngày 17 – 7 – 1966 của Chủ tịch Hồ Chí Minh “Không có gì quý hơn độc lập tự do”, trong lần thứ nhất (1965–1968), miền Bắc bắn rơi 3 243 máy bay và bắn chìm 143 tàu chiến, buộc Mỹ ngừng ném bom ngày 1 – 11 – 1968.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-3.webp",
+            "infographicCue": "1965–1968: Bắn rơi 3 243 máy bay · Bắn chìm 143 tàu chiến",
+            "sgkFact": "Ngày 17 – 7 – 1966, Chủ tịch Hồ Chí Minh ra Lời kêu gọi khẳng định: “Không có gì quý hơn độc lập tự do”."
+          },
+          {
+            "sceneId": "b18-c3-b2",
+            "beatType": "Diễn biến",
+            "label": "12 ngày đêm bảo vệ Hà Nội và chi viện “một ngày bằng 20 năm”",
+            "narration": "Tháng 12 – 1972, tôi có mặt tại Hà Nội chứng kiến những đêm bầu trời rực lửa tên lửa phòng không từ 18 đến 29 – 12 – 1972. Dù phố Khâm Thiên bị bom Mỹ tàn phá tối 26 – 12, quân dân miền Bắc đã bắn rơi 61 máy bay B52, lập nên kì tích “Điện Biên Phủ trên không”. Đồng thời, hậu phương vẫn dồn sức chi viện khoảng 26 vạn tấn hàng và 120 nghìn cán bộ chiến sĩ cho miền Nam.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-3.webp",
+            "infographicCue": "12 – 1972: Bắn rơi 61 B52 · Chi viện 26 vạn tấn hàng & 120 nghìn quân",
+            "sgkFact": "Biểu đồ Hình 18.12: 61 máy bay B52 (15,1%) bị bắn rơi trong 12 ngày đêm “Điện Biên Phủ trên không”."
+          },
+          {
+            "sceneId": "b18-c3-b3",
+            "beatType": "Hậu quả",
+            "label": "Hiệp định Pa-ri (27 – 1 – 1973)",
+            "narration": "Thất bại thảm hại trên bầu trời Hà Nội buộc Mỹ phải đặt bút kí Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam ngày 27 – 1 – 1973, và ngày 29 – 3 – 1973 những người lính Mỹ cuối cùng cuốn cờ rời khỏi miền Nam.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-3.webp",
+            "infographicCue": "27 – 1 – 1973: Kí Hiệp định Pa-ri · 29 – 3 – 1973: Mỹ rút quân",
+            "sgkFact": "Hiệp định Pa-ri (27 – 1 – 1973) mở ra tương quan lực lượng mới cực kì thuận lợi cho cách mạng miền Nam."
+          }
+        ]
+      },
+      {
+        "id": "b18-ch4",
+        "order": 4,
+        "chapterTitle": "Chương 4. Tổng tiến công Xuân 1975 và Chiến dịch Hồ Chí Minh",
+        "timeLabel": "1974–1975",
+        "setting": "Tây Nguyên, Huế, Đà Nẵng, quần đảo Trường Sa và Dinh Độc Lập (Sài Gòn)",
+        "mood": "hao_hung",
+        "beats": [
+          {
+            "sceneId": "b18-c4-b1",
+            "beatType": "Nguyên nhân",
+            "label": "Phước Long và chủ trương giải phóng miền Nam",
+            "narration": "Sau Hiệp định Pa-ri, quân đội Sài Gòn liên tiếp vi phạm và lấn chiếm vùng giải phóng. Cuối năm 1974 – đầu năm 1975, chiến thắng vang dội ở Phước Long sát Sài Gòn chứng minh thế và lực đã thuộc về ta; Bộ Chính trị đề ra kế hoạch giải phóng miền Nam trong 1975–1976 và sẵn sàng giải phóng ngay năm 1975 nếu thời cơ đến.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-4.webp",
+            "infographicCue": "Cuối 1974 – đầu 1975: Chiến thắng Phước Long",
+            "sgkFact": "Bộ Chính trị nhấn mạnh: nếu thời cơ đến sẽ giải phóng miền Nam ngay vào đầu hoặc cuối năm 1975."
+          },
+          {
+            "sceneId": "b18-c4-b2",
+            "beatType": "Diễn biến",
+            "label": "Tây Nguyên → Huế – Đà Nẵng → Chiến dịch Hồ Chí Minh",
+            "narration": "Ngày 4 – 3 – 1975, ta đánh nghi binh ở Pleiku, Kon Tum rồi đánh thẳng Buôn Ma Thuột (11 – 3), giải phóng Tây Nguyên ngày 24 – 3. Dưới mật lệnh “Thần tốc, thần tốc hơn nữa” của Đại tướng Võ Nguyên Giáp, ta giải phóng Huế (26 – 3), Đà Nẵng (29 – 3), miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca. Từ 17 giờ ngày 26 – 4, năm cánh quân Chiến dịch Hồ Chí Minh đồng loạt tiến vào Sài Gòn với phương châm tổn thất ít nhất.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-4.webp",
+            "infographicCue": "11 – 3: Buôn Ma Thuột · 26 – 3: Huế · 29 – 3: Đà Nẵng · 26 – 4: Chiến dịch Hồ Chí Minh",
+            "sgkFact": "Ngày 14 – 4 – 1975, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh."
+          },
+          {
+            "sceneId": "b18-c4-b3",
+            "beatType": "Hậu quả",
+            "label": "11 giờ 30 phút ngày 30 – 4 – 1975",
+            "narration": "10 giờ 45 phút ngày 30 – 4 – 1975, xe tăng quân Giải phóng tiến vào Dinh Độc Lập; 11 giờ 30 phút, tôi vỡ oà ghi lại khoảnh khắc lá cờ Cách mạng tung bay trên nóc Dinh và Tổng thống Dương Văn Minh tuyên bố đầu hàng. Trên đường Tự Do (Đồng Khởi), đám đông vẫy tay chào đoàn quân đúng như báo Guardian mô tả: “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm”.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-4.webp",
+            "infographicCue": "30 – 4 – 1975 (11g30): Chiến dịch Hồ Chí Minh toàn thắng",
+            "sgkFact": "Chiến dịch Hồ Chí Minh toàn thắng, kết thúc 21 năm kháng chiến chống Mỹ, cứu nước."
+          }
+        ]
+      },
+      {
+        "id": "b18-ch5",
+        "order": 5,
+        "chapterTitle": "Chương 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử",
+        "timeLabel": "1954–1976",
+        "setting": "Sài Gòn hoà bình, Quảng Trị và diễn đàn quốc tế",
+        "mood": "hy_vong",
+        "beats": [
+          {
+            "sceneId": "b18-c5-b1",
+            "beatType": "Nguyên nhân",
+            "label": "Bốn nhân tố làm nên chiến thắng",
+            "narration": "Khi khói súng tan đi, tôi suy ngẫm bốn nguyên nhân đưa dân tộc tới ngày toàn thắng: sự lãnh đạo sáng suốt của Đảng với đường lối chính trị – quân sự độc lập, tự chủ; nhân dân Việt Nam yêu nước, dũng cảm, thông minh; hậu phương miền Bắc vững chắc; và sự ủng hộ quý báu của các nước xã hội chủ nghĩa cùng nhân dân yêu chuộng hoà bình thế giới.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-5.webp",
+            "infographicCue": "Sơ đồ 18.20: 4 nguyên nhân thắng lợi quyết định",
+            "sgkFact": "Bốn nguyên nhân trong Sơ đồ 18.20 (SGK trang 101) kết hợp sức mạnh dân tộc với sức mạnh thời đại."
+          },
+          {
+            "sceneId": "b18-c5-b2",
+            "beatType": "Diễn biến",
+            "label": "Con người Việt Nam và bạn bè năm châu",
+            "narration": "Đầu tháng 5 – 1975 tại Sài Gòn, Đại tướng Võ Nguyên Giáp viết trên tấm bản đồ rằng vũ khí hiện đại đến đâu cũng không cứu được kẻ thù, mà quyết định thắng lợi là con người Việt Nam yêu nước, dũng cảm, thông minh. Cùng với đó là tình cảm son sắt của bạn bè thế giới: câu nói của Chủ tịch Cu-ba Phi-đen Cát-xtơ-rô tại Quảng Trị (9 – 1973) và lá cờ Mặt trận tung bay trên nóc nhà thờ Đức Bà Pa-ri (19 – 1 – 1969).",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-5.webp",
+            "infographicCue": "19 – 1 – 1969: Pa-ri · 9 – 1973: Phi-đen Cát-xtơ-rô ở Quảng Trị",
+            "sgkFact": "Chủ tịch Cu-ba Phi-đen Cát-xtơ-rô khẳng định: “Vì Việt Nam, Cu-ba sẵn sàng hiến dâng cả máu của mình”."
+          },
+          {
+            "sceneId": "b18-c5-b3",
+            "beatType": "Hậu quả",
+            "label": "Kỉ nguyên mới của dân tộc và tầm vóc thế kỉ XX",
+            "narration": "Cuộc kháng chiến chống Mỹ, cứu nước kết thúc thắng lợi đã thu non sông về một mối, mở ra kỉ nguyên đất nước độc lập, thống nhất, đi lên chủ nghĩa xã hội. Tờ báo Asahi Shimbun của Nhật Bản ngày 1 – 5 – 1975 khẳng định thời các nước lớn dùng sức mạnh bóp nghẹt chủ nghĩa dân tộc đã chấm dứt; và Đại hội IV (20 – 12 – 1976) ghi nhận đây là một chiến công vĩ đại của thế kỉ XX.",
+            "visualCue": "lessons/bai-18-viet-nam-1965-1975-step-5.webp",
+            "infographicCue": "1975: Độc lập – Thống nhất – Đi lên CNXH · Tầm vóc thế kỉ XX",
+            "sgkFact": "Thắng lợi cổ vũ mạnh mẽ phong trào giải phóng dân tộc và đấu tranh vì hoà bình, dân chủ, tiến bộ trên thế giới."
+          }
+        ]
+      }
+    ]
+  }
+}
