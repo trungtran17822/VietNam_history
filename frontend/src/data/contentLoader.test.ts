@@ -13,6 +13,7 @@ import {
   loadCompiledRubrics,
   loadLessonRubrics
 } from './contentLoader';
+import { buildUniqueFallbackSvgDataUri, getLessonCoverUrl } from '../lib/illustration';
 
 describe('contentLoader & Contract-First Zod schemas', () => {
   it('loads and validates all compiled lessons against LessonSchema', async () => {
@@ -27,10 +28,19 @@ describe('contentLoader & Contract-First Zod schemas', () => {
     );
     expect(ids.length).toBeGreaterThanOrEqual(10);
 
+    const seenCovers = new Set<string>();
+    const seenFallbacks = new Set<string>();
     for (const id of ids) {
       const lesson = await loadCompiledLesson(id);
       const parsed = LessonSchema.safeParse(lesson);
       expect(parsed.success, id).toBe(true);
+      expect(lesson.fallback2D.coverImage, `${id} must not use default-heritage`).not.toContain('default-heritage');
+      expect(seenCovers.has(lesson.fallback2D.coverImage), `${id} duplicate coverImage`).toBe(false);
+      seenCovers.add(lesson.fallback2D.coverImage);
+      expect(getLessonCoverUrl(lesson), `${id} cover url`).toContain(lesson.id);
+      const svgFallback = buildUniqueFallbackSvgDataUri(lesson);
+      expect(seenFallbacks.has(svgFallback), `${id} duplicate svg fallback`).toBe(false);
+      seenFallbacks.add(svgFallback);
     }
   });
 

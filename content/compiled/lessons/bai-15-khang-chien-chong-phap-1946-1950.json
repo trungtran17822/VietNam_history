@@ -94,13 +94,13 @@
   ],
   "fallback2D": {
     "mode": "interactive_map",
-    "coverImage": "lessons/default-heritage.webp",
+    "coverImage": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
     "summary": "Đêm 19 – 12 – 1946, cuộc kháng chiến toàn quốc bùng nổ với đường lối toàn dân, toàn diện, trường kì, tự lực cánh sinh. Qua 60 ngày đêm bảo vệ Hà Nội, chiến thắng Việt Bắc thu – đông 1947 đập tan chiến lược \"đánh nhanh thắng nhanh\" và chiến thắng Biên giới thu – đông 1950 khai thông biên giới Việt – Trung, Việt Nam giành thế chủ động trên chiến trường chính Bắc Bộ.",
     "stepImages": [
-      "lessons/default-heritage.webp",
-      "lessons/default-heritage.webp",
-      "lessons/default-heritage.webp",
-      "lessons/default-heritage.webp"
+      "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
+      "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
+      "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
+      "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp"
     ],
     "status": "draft_needs_hitl"
   },
@@ -111,7 +111,7 @@
         "order": 0,
         "timeLabel": "12 – 1946",
         "title": "Chương 1 · Nguyên nhân: Thực dân Pháp gây chiến và gửi tối hậu thư 18 – 12 – 1946",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -120,7 +120,7 @@
         "order": 1,
         "timeLabel": "19 – 12 – 1946",
         "title": "Chương 1 · Diễn biến: 20 giờ 3 phút pháo đài Láng nổ súng và Lời kêu gọi toàn quốc kháng chiến",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 13,
         "status": "draft_needs_hitl"
       },
@@ -129,7 +129,7 @@
         "order": 2,
         "timeLabel": "12 – 1946 đến 3 – 1947",
         "title": "Chương 1 · Hậu quả: Xác lập đường lối toàn dân, toàn diện, trường kì, tự lực cánh sinh",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -138,7 +138,7 @@
         "order": 3,
         "timeLabel": "Đêm 19 – 12 – 1946",
         "title": "Chương 2 · Nguyên nhân: Nhiệm vụ kìm chân quân Pháp ngay trong lòng Hà Nội",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -147,7 +147,7 @@
         "order": 4,
         "timeLabel": "19 – 12 – 1946 đến 17 – 2 – 1947",
         "title": "Chương 2 · Diễn biến: 60 ngày đêm đục tường nhà phố cổ và quyết tử bảo vệ Thủ đô",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 14,
         "status": "draft_needs_hitl"
       },
@@ -156,7 +156,7 @@
         "order": 5,
         "timeLabel": "17 – 2 – 1947",
         "title": "Chương 2 · Hậu quả: Trung đoàn Thủ đô rút quân an toàn, bảo toàn hậu phương kháng chiến",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 11,
         "status": "draft_needs_hitl"
       },
@@ -165,7 +165,7 @@
         "order": 6,
         "timeLabel": "7 – 10 đến 9 – 10 – 1947",
         "title": "Chương 3 · Nguyên nhân: 12 000 quân Pháp mở hai gọng kìm vây Việt Bắc",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -174,7 +174,7 @@
         "order": 7,
         "timeLabel": "24 – 10 đến 30 – 10 – 1947",
         "title": "Chương 3 · Diễn biến: Sấm rền Sông Lô – Đoan Hùng và phục kích đèo Bông Lau",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 14,
         "status": "draft_needs_hitl"
       },
@@ -183,7 +183,7 @@
         "order": 8,
         "timeLabel": "19 – 12 – 1947",
         "title": "Chương 3 · Hậu quả: Bảo toàn cơ quan đầu não, đập tan \"đánh nhanh thắng nhanh\"",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -192,7 +192,7 @@
         "order": 9,
         "timeLabel": "5 – 1949 đến 6 – 1950",
         "title": "Chương 4 · Nguyên nhân: Kế hoạch Rơ-ve khoá biên giới và thời cơ mới năm 1950",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 13,
         "status": "draft_needs_hitl"
       },
@@ -201,7 +201,7 @@
         "order": 10,
         "timeLabel": "16 – 9 đến 22 – 10 – 1950",
         "title": "Chương 4 · Diễn biến: Đánh chiếm Đông Khê, gương Trần Cừ và giải phóng Đường số 4",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 14,
         "status": "draft_needs_hitl"
       },
@@ -210,7 +210,7 @@
         "order": 11,
         "timeLabel": "Cuối năm 1950",
         "title": "Chương 4 · Hậu quả: Giải phóng 40 000 km² biên giới, giành thế chủ động Bắc Bộ",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       }
@@ -1502,6 +1502,7 @@
           }
         ]
       }
-    ]
+    ],
+    "coverImage": "lessons/bai-15-khang-chien-chong-phap-1946-1950.webp"
   }
 }

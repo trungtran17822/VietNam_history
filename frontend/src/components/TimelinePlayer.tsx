@@ -3,6 +3,7 @@
 // rewind, slider, speed). It never loads three.js. Element ids mirror Player.tsx.
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import { modeLabel, type Lesson } from '../lib/lesson-schema';
+import { buildUniqueFallbackSvgDataUri, getLessonCoverUrl } from '../lib/illustration';
 import { chapterAt, stepAt, stepProgress, timelineSteps } from '../lib/timeline';
 import { Icon } from './ui';
 
@@ -84,8 +85,8 @@ export function TimelinePlayer({ lesson, prefix, badge, initialProgress = 0, onP
   const label = modeLabel(lesson);
   const base = import.meta.env.BASE_URL;
   const stepImg = `${base}lessons/${lesson.id}-step-${index + 1}.webp`;
-  const coverImg = `${base}lessons/${lesson.id}.webp`;
-  const fallbackImg = `${base}lessons/default-heritage.webp`;
+  const coverImg = getLessonCoverUrl(lesson) ?? buildUniqueFallbackSvgDataUri(lesson);
+  const fallbackImg = buildUniqueFallbackSvgDataUri(lesson);
   const [imgSrc, setImgSrc] = useState(stepImg);
 
   useEffect(() => {

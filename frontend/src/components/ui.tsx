@@ -40,7 +40,11 @@ const PATHS = {
   sliders: 'M4 7h10M18 7h2M4 17h4M12 17h8M14 4.5v5M8 14.5v5',
   info: 'M12 11v5M12 7.5h.01M12 3a9 9 0 100 18 9 9 0 000-18z',
   stepPrev: 'M6 5v14M18 6l-8 6 8 6z',
-  stepNext: 'M18 5v14M6 6l8 6-8 6z'
+  stepNext: 'M18 5v14M6 6l8 6-8 6z',
+  cube: 'M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12L4 7.5',
+  film: 'M4 6.5h16v11H4zM8 6.5v11M16 6.5v11M4 10h4M16 10h4M4 14h4M16 14h4',
+  layers: 'M12 4l8 4.5-8 4.5-8-4.5L12 4zM4 13l8 4.5 8-4.5M4 17l8 4.5 8-4.5',
+  clock: 'M12 3.5a8.5 8.5 0 100 17 8.5 8.5 0 000-17zM12 7.5v5l3.5 2'
 } as const;
 export type IconName = keyof typeof PATHS;
 

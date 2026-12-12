@@ -77,10 +77,10 @@
   "scenes3D": [],
   "fallback2D": {
     "mode": "timeline_documentary",
-    "coverImage": "lessons/default-heritage.webp",
+    "coverImage": "lessons/bai-9-chien-tranh-lanh.webp",
     "summary": "Chiến tranh lạnh (1947 – 1989) là tình trạng căng thẳng, đối đầu kéo dài hơn 40 năm giữa hai siêu cường Mỹ và Liên Xô cùng hai phe tư bản chủ nghĩa và xã hội chủ nghĩa. Tuy không có giao tranh trực tiếp giữa Mỹ và Liên Xô, cuộc đối đầu đã tạo ra các liên minh kinh tế – quân sự (kế hoạch Mác-san, NATO, SEV, Vác-sa-va), chạy đua vũ trang hạt nhân, nhiều cuộc chiến tranh cục bộ đẫm máu và chỉ chấm dứt vào năm 1989.",
     "stepImages": [
-      "lessons/default-heritage.webp"
+      "lessons/bai-9-chien-tranh-lanh.webp"
     ],
     "status": "draft_needs_hitl"
   },
@@ -91,7 +91,7 @@
         "order": 0,
         "timeLabel": "1945 – 1947",
         "title": "Chương 1 · Nguyên nhân: Từ đồng minh ở I-an-ta đến bất đồng sâu sắc hậu chiến",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -100,7 +100,7 @@
         "order": 1,
         "timeLabel": "3 – 1947 và 9 – 1947",
         "title": "Chương 1 · Diễn biến: Học thuyết Tru-man và tuyên bố hai phe tại Sa-ra-ke Pô-re-ba",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -109,7 +109,7 @@
         "order": 2,
         "timeLabel": "Từ 1947",
         "title": "Chương 1 · Hậu quả: Quan hệ Mỹ – Liên Xô rơi vào tình trạng Chiến tranh lạnh",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -118,7 +118,7 @@
         "order": 3,
         "timeLabel": "1948 – 1949",
         "title": "Chương 2 · Nguyên nhân: Cuộc giằng co ảnh hưởng ở châu Âu hậu chiến",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -127,7 +127,7 @@
         "order": 4,
         "timeLabel": "1948 – 1955",
         "title": "Chương 2 · Diễn biến: Kế hoạch Mác-san, NATO đối đầu SEV và khối Vác-sa-va",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 13,
         "status": "draft_needs_hitl"
       },
@@ -136,7 +136,7 @@
         "order": 5,
         "timeLabel": "1949 – 1963",
         "title": "Chương 2 · Hậu quả: Nước Đức bị chia cắt và Bức tường Béc-lin biểu tượng đối đầu",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -145,7 +145,7 @@
         "order": 6,
         "timeLabel": "Thập niên 1950 – 1960",
         "title": "Chương 3 · Nguyên nhân: Không giao tranh trực tiếp nhưng bùng phát điểm nóng khu vực",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -154,7 +154,7 @@
         "order": 7,
         "timeLabel": "1950 – 1965",
         "title": "Chương 3 · Diễn biến: Chiến tranh Triều Tiên, Khủng hoảng Cu-ba và chiến tranh Việt Nam",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 13,
         "status": "draft_needs_hitl"
       },
@@ -163,7 +163,7 @@
         "order": 8,
         "timeLabel": "1951 – 1962",
         "title": "Chương 3 · Hậu quả: Hàng triệu sinh mạng ngã xuống và nguy cơ chiến tranh hạt nhân",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -172,7 +172,7 @@
         "order": 9,
         "timeLabel": "1947 – 1989",
         "title": "Chương 4 · Nguyên nhân: Gánh nặng chạy đua vũ trang và chi phí quốc phòng khổng lồ",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -181,7 +181,7 @@
         "order": 10,
         "timeLabel": "1989",
         "title": "Chương 4 · Diễn biến: Bức tường Béc-lin sụp đổ và tuyên bố kết thúc tại Man-ta",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -190,7 +190,7 @@
         "order": 11,
         "timeLabel": "Sau 1989",
         "title": "Chương 4 · Hậu quả: Khép lại hơn 40 năm căng thẳng và bài học gìn giữ hoà bình",
-        "visualCue": "lessons/default-heritage.webp",
+        "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       }
@@ -1191,6 +1191,7 @@
           }
         ]
       }
-    ]
+    ],
+    "coverImage": "lessons/bai-9-chien-tranh-lanh.webp"
   }
 }

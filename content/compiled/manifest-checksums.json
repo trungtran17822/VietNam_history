@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 36,
-  "totalBytes": 3462973,
+  "totalBytes": 3468970,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -13,128 +13,128 @@
       "bytes": 374506
     },
     "lessons/bai-1-lien-xo.json": {
-      "sha256": "325886573839886002ce6d10930a664ee860987044f62fa74ff6c5bc03e077c3",
-      "bytes": 45606
+      "sha256": "1e1da8ebcde8a1c85b8a9a5d3b467187a94ef226806046c9b4fae9813d257d32",
+      "bytes": 45654
     },
     "lessons/bai-10-lien-xo-dong-au-1945-1991.json": {
-      "sha256": "330fee42e6722c061ab4c5697c4df660e2784bd18610e2009f64b53dc5daa811",
-      "bytes": 95192
+      "sha256": "3d423f1c0ee894c55d2d900ff63af04d8ad5289250e6a8999ef952fa80bc6ce5",
+      "bytes": 95531
     },
     "lessons/bai-11-my-tay-au-1945-1991.json": {
-      "sha256": "f92a37d992a5b754c6d8bc5d7bbc9af8bcaec8a0340277ebb78c3e05cf03cea1",
-      "bytes": 83470
+      "sha256": "75d87dff4e2776bec052d25f9c56f583f76172d9af4abd0680b0a2d0355d96c0",
+      "bytes": 83671
     },
     "lessons/bai-12-my-la-tinh-1945-1991.json": {
-      "sha256": "dbbaa9a41168f1d6f460203b36d41fb44a96a9eaea4907fe2d939202b75e59ca",
-      "bytes": 80589
+      "sha256": "fd2f80744883d89fc01f542526b994da6bcb9415f681042f551fbcb913bc3b25",
+      "bytes": 80805
     },
     "lessons/bai-13-chau-a-1945-1991.json": {
-      "sha256": "c65915e52a6542d0085213ba77cdc060e7f80ef02a4f38c48a54818ffdcf5e40",
-      "bytes": 100036
+      "sha256": "1f100813252be18333d22cd7787ffe53f04771a15663863fb6ab7a7f88b7f65d",
+      "bytes": 100213
     },
     "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.json": {
-      "sha256": "4662768853242a46a53429e202b2932ad5edee27795c3f2e1f1d0f0341648a23",
-      "bytes": 77026
+      "sha256": "c5be4567594a7a8014617337bdb74ea98749f798e28fcae675f8972d998a2b40",
+      "bytes": 77581
     },
     "lessons/bai-15-khang-chien-chong-phap-1946-1950.json": {
-      "sha256": "c9d79adc12ac95db05834e5229e648043764d115bb256de186aed2c181364628",
-      "bytes": 83930
+      "sha256": "11a202b38b4ba3f90e040ece0d7d91490795209053e24128fc4822f3d606c239",
+      "bytes": 84395
     },
     "lessons/bai-16-khang-chien-chong-phap-1951-1954.json": {
-      "sha256": "2a5324117c30a599f3b6027658b6e98f368df347fa2e0ef5197ddbed1fd955a4",
-      "bytes": 92878
+      "sha256": "237aecda8893094a86894336537746a0e98f0dd2bc96deb08116ad690fd33ca1",
+      "bytes": 93393
     },
     "lessons/bai-17-viet-nam-1954-1965.json": {
-      "sha256": "ee771886041e7c732f6258b66bdc711726aa29b1ae007227ff6a5bb8fda24836",
-      "bytes": 90106
+      "sha256": "2d9ff09e245bc834f057db2159868997bfb1c4ade1bd22167f95afc532b9737d",
+      "bytes": 90166
     },
     "lessons/bai-18-viet-nam-1965-1975.json": {
-      "sha256": "5dc94fc2f87f6f4665a5f586720580d58196bb879b0a5e81a49f4c2a747e0b45",
-      "bytes": 100478
+      "sha256": "7cb34497881524fb02db6156f113e6dd1816fc960fc85dbc241971354094cd3f",
+      "bytes": 100538
     },
     "lessons/bai-19-viet-nam-1976-1991.json": {
-      "sha256": "face23ea03596d30234bd69aa30807716bf302c9083ec4f517f3e2558848790a",
-      "bytes": 96703
+      "sha256": "eb06ebd9bf7e449860482153061c97e08ffdf1a094135ec17867ccad6fc5bd1f",
+      "bytes": 96763
     },
     "lessons/bai-2-chau-au-my.json": {
-      "sha256": "8d98989d6a8d271a7a35d7b5e5a5613353f69764ae830af093f8183eac4f61ca",
-      "bytes": 55289
+      "sha256": "7dc1070eecbd38124648d3304f9b3195e3b63578802579bd602c87ff3786d69f",
+      "bytes": 55340
     },
     "lessons/bai-20-trat-tu-the-gioi-moi-1991-nay.json": {
-      "sha256": "4980ac08619be76989b6f518ce626ffe4b0d1462c91108116c71bf51be701059",
-      "bytes": 78672
+      "sha256": "2782dcb145c9189e867158608cef6fd8bad96e17bbef9a939eca0b3eb375fe6c",
+      "bytes": 79023
     },
     "lessons/bai-21-nga-my-1991-nay.json": {
-      "sha256": "8758696670ec18085b95e3643cac99c0a888699f5271ccc1d76bef9559043098",
-      "bytes": 82112
+      "sha256": "481862a66efba66ac0bfea3084a003df4912433f35a2c92c3203c6847a0ee67f",
+      "bytes": 82253
     },
     "lessons/bai-22-chau-a-1991-nay.json": {
-      "sha256": "d1adaa6db34d9256d75e177d431d42c3ebea34f9ef43a63c0f983534b49f712e",
-      "bytes": 91576
+      "sha256": "8f73e64b0294d19db27994a0982534f9cf8cedf8e28417b096149bda3c313015",
+      "bytes": 91735
     },
     "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.json": {
-      "sha256": "73ea110f1d756be66e5d5a8a4626880c1e1148b89f0375dc58a97c78799f6d97",
-      "bytes": 77703
+      "sha256": "6de8ee40916814374ab16211351031f96c1f4e92beb31bd6add0873bfdb0aa2b",
+      "bytes": 78009
     },
     "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.json": {
-      "sha256": "d8a83a687621b57ffb056ec10cecfa109941ebd2f0a112993bbc1b27fabc6538",
-      "bytes": 77050
+      "sha256": "315c5e3bdb1eb6dd6edebda5910afffdc29d927513327d6f7f68963c5b43dc7b",
+      "bytes": 77371
     },
     "lessons/bai-3-chau-a.json": {
-      "sha256": "5462aa75b56e8ebfeedc3d76b8a459a48173a8358ff526f23751438f6ccbd2f7",
-      "bytes": 60231
+      "sha256": "4bd1c5bbae9d5a21c4849de88293e03df0491473924f782d4c46f0de486e0ff6",
+      "bytes": 60278
     },
     "lessons/bai-4-chien-tranh-the-gioi-2.json": {
-      "sha256": "4da2c8f327968dc8a5db49d1f7037227a91036b05d7939933e430fc93008bb2a",
-      "bytes": 74576
+      "sha256": "1d245cda5f60327a0496dc4f28431ab3a6b73542338f10233ea4933657bf1d5d",
+      "bytes": 74639
     },
     "lessons/bai-5-phong-trao-1918-1930.json": {
-      "sha256": "71e036920b9c047db46bd065da4ef13bde1733ed3aa8bb9c98e1798f587e3a4b",
-      "bytes": 76421
+      "sha256": "a9d88fc00e9871d81aac6297e1fc139031392ff339315e1c1aa712af28d90065",
+      "bytes": 76622
     },
     "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.json": {
-      "sha256": "8f55e55261a040753125ad047739b2390089dc1bb4ed34790d8fc91851c6b904",
-      "bytes": 85633
+      "sha256": "83f407e261a9c4ab409788ddfeb187c7f074d92c18992baf99fb8b0ee8d55f89",
+      "bytes": 86026
     },
     "lessons/bai-7-phong-trao-1930-1939.json": {
-      "sha256": "50e2d3fd1fdbdedad51a7139a0c0cb8393bd7cf17faad327eb0a5fc361fefa65",
-      "bytes": 78683
+      "sha256": "8baaf5ab1941998e9080b9acd2e3ede549b565cd1557cae62be4b3a986def83b",
+      "bytes": 78884
     },
     "lessons/bai-8-cach-mang-thang-tam-1945.json": {
-      "sha256": "da93964542da68129d6ab1c36f6050f432d59e5c54f69fd82abff7b601218b00",
-      "bytes": 98903
+      "sha256": "f7b89ac5026dd4205500cf1abb079b80d6d3b8d4a7d27a1499ad7469035fd1ba",
+      "bytes": 99206
     },
     "lessons/bai-9-chien-tranh-lanh.json": {
-      "sha256": "945a05631633e6c7a72ec516104a3486a0802bb1bbd1be0736d7e73b84d1389d",
-      "bytes": 77840
+      "sha256": "011917c18d8fac55b902a501f103a274453b8c96716b6da4537ba2f529af997a",
+      "bytes": 77981
     },
     "lessons/chi-lang-xuong-giang-1427.json": {
-      "sha256": "155ec91cf4e5218bd0051e0d68822cd73f6cc3002eb60d113c19d50ebe2baa83",
-      "bytes": 48945
+      "sha256": "5873e79f98877f140d00b8b0c072f1db5d5b41b6cee508c3c9c83fc8d8bae668",
+      "bytes": 49005
     },
     "lessons/chien-dich-ho-chi-minh-1975.json": {
-      "sha256": "0df04840a187c384d843012ba83e8cd7cfb728824e5b0e4db46923e0b3bea577",
-      "bytes": 46157
+      "sha256": "41fdff5d04cbbdd928923140d24320c501f9be7b8207fce907542e753bad8dee",
+      "bytes": 46219
     },
     "lessons/chu-de-3-chu-quyen-bien-dong.json": {
-      "sha256": "ae440caf7332360a33cb743c834531e7a4b3aa190d6191498ed72cce9f2b7983",
-      "bytes": 97348
+      "sha256": "e68e4e4be93f0411278f8a219ae0b2be31e304ba7f25f3034fbd4a7126fd2fbe",
+      "bytes": 97615
     },
     "lessons/dien-bien-phu-1954.json": {
-      "sha256": "0b0743032728677f1a18c20666ec6ff6f1de71b971856e6776259615ad47d64c",
-      "bytes": 50384
+      "sha256": "2ae44563d0f335045f3d7c8984874a8f0acb5354adb68a23c40c7de2ef51ca9d",
+      "bytes": 50437
     },
     "lessons/khang-chien-mong-nguyen-vuon-khong.json": {
-      "sha256": "6110e0584f0391f31892a81c77a9fecf6be6e902c503bdc74c6d2b76350f3be6",
-      "bytes": 44189
+      "sha256": "ab8a88c015aac2775ed82218a44613b192bdcdda5daa9a4ae61d1612cda81571",
+      "bytes": 44258
     },
     "lessons/ngoc-hoi-ha-hoi-1789.json": {
-      "sha256": "335134576af8a3984ac6ab41409d40ebc78531244aea7076d15d92e612f66d29",
-      "bytes": 50701
+      "sha256": "fa1c931efcd29a0423f53329cdc53ad91767ef14b18876a2ac68241c5fdabd95",
+      "bytes": 50756
     },
     "lessons/rach-gam-xoai-mut-1785.json": {
-      "sha256": "3b0942f8fd44524dcc6dfa42f456a4b626993cd3e5e2ee97662b873e42820b03",
-      "bytes": 39075
+      "sha256": "a857097bf89caebcf1246550728ab1a5089e882029dda135df3d07b8dbbd06fe",
+      "bytes": 39132
     },
     "rubrics.json": {
       "sha256": "0a89ad4b21650c2e163efa3b926823548e4706f99936dc3fa439031dc43abf79",

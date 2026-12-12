@@ -258,6 +258,41 @@ if (!fs.existsSync(lessonsDir)) {
 
     compiledLessons.set(lesson.id, { lesson, filePath });
   }
+
+  // 1A-bis. Enforce 100% unique, existing cover artwork across all compiled lessons
+  const seenCoverPaths = new Map();
+  const seenCoverHashes = new Map();
+  for (const [id, { lesson }] of compiledLessons.entries()) {
+    const coverRel = String(lesson.fallback2D?.coverImage ?? '').replace(/^\.\//, '').replace(/^\/+/, '');
+    if (!coverRel) {
+      fail(`lessons/${id}.json: missing fallback2D.coverImage`);
+      continue;
+    }
+    if (coverRel.includes('default-heritage')) {
+      fail(`lessons/${id}.json: coverImage must not use shared default-heritage placeholder ("${coverRel}")`);
+      continue;
+    }
+    if (seenCoverPaths.has(coverRel)) {
+      fail(
+        `DUPLICATE COVER PATH: lessons/${id}.json shares "${coverRel}" with lessons/${seenCoverPaths.get(coverRel)}.json`
+      );
+    } else {
+      seenCoverPaths.set(coverRel, id);
+    }
+    const diskPath = path.join(rootDir, 'frontend', 'public', coverRel);
+    if (!fs.existsSync(diskPath)) {
+      fail(`lessons/${id}.json: coverImage file not found on disk at frontend/public/${coverRel}`);
+      continue;
+    }
+    const coverHash = crypto.createHash('sha256').update(fs.readFileSync(diskPath)).digest('hex');
+    if (seenCoverHashes.has(coverHash)) {
+      fail(
+        `DUPLICATE COVER HASH: lessons/${id}.json (${coverRel}) has identical file bytes to lessons/${seenCoverHashes.get(coverHash)}.json`
+      );
+    } else {
+      seenCoverHashes.set(coverHash, id);
+    }
+  }
 }
 
 // 1B. Validate compiled atlas

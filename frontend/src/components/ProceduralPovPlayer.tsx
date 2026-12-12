@@ -9,6 +9,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { ProceduralPov } from '@schemas/index';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { loadCompiledLesson } from '../data/contentLoader';
+import { buildUniqueFallbackSvgDataUri, getLessonCoverUrl } from '../lib/illustration';
 import { resourceArbiter } from '@packages/motion-engine/resourceArbiter';
 import { ttsEngine, type TtsPlaybackState } from '@packages/edge-ai/ttsEngine';
 import { Icon } from './ui';
@@ -104,7 +105,10 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
   if (!pov || !activeScene) return null;
 
   const base = import.meta.env.BASE_URL;
-  const imgSrc = imgFallback ? `${base}lessons/default-heritage.webp` : `${base}${activeScene.visualCue}`;
+  const uniqueFallback = buildUniqueFallbackSvgDataUri({ id: lessonId, title });
+  const coverFallback = getLessonCoverUrl({ id: lessonId, title }) ?? uniqueFallback;
+  const cueUrl = activeScene.visualCue ? `${base}${activeScene.visualCue}` : coverFallback;
+  const imgSrc = imgFallback ? uniqueFallback : cueUrl;
   const zoom = reducedMotion ? 1 : playing ? Math.min(1.14, (activeKeyframe?.zoom ?? 1.04) + 0.06) : activeKeyframe?.zoom ?? 1.02;
   const panX = reducedMotion ? 0 : (activeKeyframe?.panX ?? 0) * 24;
   const panY = reducedMotion ? 0 : (activeKeyframe?.panY ?? 0) * 16;

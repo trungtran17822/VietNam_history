@@ -87,7 +87,7 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
   if (record?.status === 'ready') {
     return (
       <span
-        className="inline-flex items-center gap-1.5 rounded-lg border border-[#0A2920]/30 bg-[#0A2920] px-3 py-2 text-xs font-semibold text-white shadow-sm"
+        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#C8A96A]/70 bg-[#0C0E12]/70 px-3.5 py-2 text-xs font-semibold text-[#F7F3EA] shadow-sm"
         title={
           isLanIndexedDb
             ? 'Chế độ LAN HTTP: bài học, Atlas và semantic-index đã được kiểm định SHA-256 và lưu trực tiếp vào IndexedDB'
@@ -128,9 +128,9 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
           ? 'Tải bài học, Atlas và chỉ mục tìm kiếm vào IndexedDB (tương thích HTTP LAN không cần Service Worker)'
           : 'Tải gói bài học kiểm định SHA-256 để học ngoại tuyến'
       }
-      className="inline-flex items-center gap-1.5 rounded-lg border border-[#0A2920] bg-white px-3 py-2 text-xs font-semibold text-[#0A2920] transition-colors hover:bg-[#0A2920] hover:text-white disabled:opacity-60"
+      className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#C8A96A]/75 bg-[#F7F3EA] px-3.5 py-2 text-xs font-semibold text-[#0A2920] transition-colors hover:bg-[#E6C77A] disabled:opacity-60"
     >
-      {busy ? 'Đang kiểm SHA-256…' : isLanIndexedDb ? 'Tải LAN Offline (IndexedDB)' : 'Tải học ngoại tuyến'}
+      {busy ? 'Đang kiểm SHA-256…' : isLanIndexedDb ? 'Lưu LAN Offline' : 'Lưu học ngoại tuyến'}
     </button>
   );
 }
