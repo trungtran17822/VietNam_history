@@ -176,37 +176,47 @@ export interface ClassificationInput {
   initialFps: number;
 }
 
-/** Pure deterministic classifier so unit tests can verify every tier boundary cleanly. */
+/** Pure deterministic classifier so unit tests can verify every tier boundary cleanly.
+ *  Policy: Auto-Tier 3 (disabling WebGL <canvas> for 2D SVG fallback) ONLY triggers when WebGL2
+ *  is unavailable. When WebGL2 exists but hardware/renderer is constrained (e.g. SwiftShader on CI,
+ *  low RAM/CPU/FPS), we downgrade to Tier 2 (lightweight 3D <canvas>, DPR <= 1, shadows off).
+ *  Users/teachers can still manually select Tier 3 via `setTierOverride(3)`.
+ */
 export function classifyHardware(input: ClassificationInput): { tier: HardwareTier; reasons: string[] } {
-  const tier3Reasons: string[] = [];
-  const tier2Reasons: string[] = [];
+  const constrainedReasons: string[] = [];
 
-  if (!input.webgl2) tier3Reasons.push('Không hỗ trợ WebGL2');
   if (input.webgl2 && input.maxTextureSize > 0 && input.maxTextureSize < 2048) {
-    tier3Reasons.push(`MAX_TEXTURE_SIZE thấp (${input.maxTextureSize}px)`);
+    constrainedReasons.push(`MAX_TEXTURE_SIZE thấp (${input.maxTextureSize}px)`);
   }
-  if (input.softwareRenderer) tier3Reasons.push('Đang dùng bộ dựng phần mềm (software rasterizer)');
+  if (input.softwareRenderer) {
+    constrainedReasons.push('Đang dùng bộ dựng phần mềm (software rasterizer)');
+  }
   if (input.deviceMemoryGB !== null && input.deviceMemoryGB <= 2) {
-    tier3Reasons.push(`RAM thiết bị rất thấp (${input.deviceMemoryGB} GB)`);
+    constrainedReasons.push(`RAM thiết bị rất thấp (${input.deviceMemoryGB} GB)`);
   }
   if (input.hardwareConcurrency <= 2) {
-    tier3Reasons.push(`Ít luồng CPU (${input.hardwareConcurrency} lõi)`);
+    constrainedReasons.push(`Ít luồng CPU (${input.hardwareConcurrency} lõi)`);
   }
   if (input.initialFps > 0 && input.initialFps < 18) {
-    tier3Reasons.push(`FPS khởi tạo rất thấp (${input.initialFps} FPS)`);
+    constrainedReasons.push(`FPS khởi tạo rất thấp (${input.initialFps} FPS)`);
   }
 
-  if (tier3Reasons.length > 0) {
-    return { tier: 3, reasons: tier3Reasons };
+  if (!input.webgl2) {
+    return {
+      tier: 3,
+      reasons: ['Không hỗ trợ WebGL2', ...constrainedReasons]
+    };
   }
 
-  if (input.deviceMemoryGB !== null && input.deviceMemoryGB <= 4) {
+  const tier2Reasons: string[] = [...constrainedReasons];
+
+  if (input.deviceMemoryGB !== null && input.deviceMemoryGB > 2 && input.deviceMemoryGB <= 4) {
     tier2Reasons.push(`RAM thiết bị trung bình thấp (${input.deviceMemoryGB} GB)`);
   }
-  if (input.hardwareConcurrency <= 4) {
+  if (input.hardwareConcurrency > 2 && input.hardwareConcurrency <= 4) {
     tier2Reasons.push(`CPU phổ thông (${input.hardwareConcurrency} lõi)`);
   }
-  if (input.maxTextureSize > 0 && input.maxTextureSize < 4096) {
+  if (input.maxTextureSize >= 2048 && input.maxTextureSize < 4096) {
     tier2Reasons.push(`MAX_TEXTURE_SIZE giới hạn (${input.maxTextureSize}px)`);
   }
   if (['slow-2g', '2g', '3g'].includes(input.effectiveConnectionType)) {
@@ -215,7 +225,7 @@ export function classifyHardware(input: ClassificationInput): { tier: HardwareTi
   if (input.prefersReducedMotion) {
     tier2Reasons.push('Người dùng bật chế độ giảm chuyển động (prefers-reduced-motion)');
   }
-  if (input.initialFps > 0 && input.initialFps < 38) {
+  if (input.initialFps >= 18 && input.initialFps < 38) {
     tier2Reasons.push(`FPS khởi tạo trung bình (${input.initialFps} FPS)`);
   }
 

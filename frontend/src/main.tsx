@@ -105,9 +105,14 @@ if (
   window.isSecureContext &&
   'serviceWorker' in navigator
 ) {
-  window.addEventListener('load', () => {
+  const registerSw = () => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {
       /* Graceful fallback: LAN Offline (IndexedDB) remains active */
     });
-  });
+  };
+  if (document.readyState === 'complete') {
+    registerSw();
+  } else {
+    window.addEventListener('load', registerSw, { once: true });
+  }
 }

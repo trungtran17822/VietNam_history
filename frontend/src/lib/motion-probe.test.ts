@@ -45,6 +45,21 @@ describe('hardware-probe & motion-engine', () => {
     });
     expect(t3.tier).toBe(3);
     expect(t3.reasons.length).toBeGreaterThanOrEqual(3);
+
+    // Software WebGL (e.g. SwiftShader on headless CI) keeps WebGL2 <canvas> alive in Tier 2
+    const t2SwiftShader = classifyHardware({
+      webgl2: true,
+      maxTextureSize: 4096,
+      softwareRenderer: true,
+      webgpu: false,
+      deviceMemoryGB: null,
+      hardwareConcurrency: 2,
+      effectiveConnectionType: '4g',
+      prefersReducedMotion: false,
+      initialFps: 14
+    });
+    expect(t2SwiftShader.tier).toBe(2);
+    expect(t2SwiftShader.reasons.length).toBeGreaterThanOrEqual(2);
   });
 
   it('culls out-of-viewport Atlas markers and clusters overlapping ones by priority', () => {
