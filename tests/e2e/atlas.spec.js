@@ -10,12 +10,22 @@ const CAPTION = 'Ảnh minh hoạ do AI tạo, chưa kiểm duyệt: hình dạn
 
 async function ensureDrawerCollapsed(page) {
   const collapseBtn = page.getByRole('button', { name: 'Thu gọn bảng tra cứu' });
-  if (await collapseBtn.isVisible()) await collapseBtn.click();
+  const expandBtn = page.getByRole('button', { name: 'Mở rộng bảng tra cứu địa danh' });
+  await collapseBtn.or(expandBtn).first().waitFor({ state: 'visible', timeout: 15_000 });
+  if (await collapseBtn.isVisible()) {
+    await collapseBtn.click();
+    await expect(expandBtn).toBeVisible();
+  }
 }
 
 async function ensureDrawerExpanded(page) {
+  const input = page.locator('#atlas-q');
   const expandBtn = page.getByRole('button', { name: 'Mở rộng bảng tra cứu địa danh' });
-  if (await expandBtn.isVisible()) await expandBtn.click();
+  await input.or(expandBtn).first().waitFor({ state: 'visible', timeout: 15_000 });
+  if (await expandBtn.isVisible()) {
+    await expandBtn.click();
+    await expect(input).toBeVisible();
+  }
 }
 
 test('atlas: the illustration, hotspots, labels and no 3D', async ({ page }) => {
