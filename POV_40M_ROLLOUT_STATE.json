@@ -310,22 +310,34 @@
     {
       "batch": 8,
       "range": "29-31",
-      "status": "pending",
+      "status": "done",
       "lessons": [
         {
           "id": "rach-gam-xoai-mut-1785",
           "mode": "hybrid_3d_plus_pov",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Trần Văn Đạt",
+          "scenes40m": 15,
+          "avgWords": 166,
+          "estimatedTotalMin": 40
         },
         {
           "id": "chi-lang-xuong-giang-1427",
           "mode": "hybrid_3d_plus_pov",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Lê Đình Kiên",
+          "scenes40m": 18,
+          "avgWords": 174,
+          "estimatedTotalMin": 40
         },
         {
           "id": "khang-chien-mong-nguyen-vuon-khong",
           "mode": "hybrid_3d_plus_pov",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Phạm Hữu Nghĩa",
+          "scenes40m": 18,
+          "avgWords": 169,
+          "estimatedTotalMin": 40
         }
       ]
     }

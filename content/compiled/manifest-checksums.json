@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 37,
-  "totalBytes": 6689416,
+  "totalBytes": 6968485,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -109,8 +109,8 @@
       "bytes": 183118
     },
     "lessons/chi-lang-xuong-giang-1427.json": {
-      "sha256": "5873e79f98877f140d00b8b0c072f1db5d5b41b6cee508c3c9c83fc8d8bae668",
-      "bytes": 49005
+      "sha256": "a9e22c9f529311ec2c3eb785ac8829ff95e0392df25a7d1e585562618aa2ed3f",
+      "bytes": 149980
     },
     "lessons/chien-dich-ho-chi-minh-1975.json": {
       "sha256": "cb547c42b1ec0ac4534422fdc0d3264347cd6f7d556598901b4ef8dc91e50ffa",
@@ -125,16 +125,16 @@
       "bytes": 139970
     },
     "lessons/khang-chien-mong-nguyen-vuon-khong.json": {
-      "sha256": "ab8a88c015aac2775ed82218a44613b192bdcdda5daa9a4ae61d1612cda81571",
-      "bytes": 44258
+      "sha256": "1cf010974e75ba7f9a5084ad758001981e47601f7014c440eeedada1971d7dd0",
+      "bytes": 141953
     },
     "lessons/ngoc-hoi-ha-hoi-1789.json": {
       "sha256": "002143821a426bec9a25b3933d9f6be4567c9dd847919e6b9d0c965d3c5cd099",
       "bytes": 130085
     },
     "lessons/rach-gam-xoai-mut-1785.json": {
-      "sha256": "a857097bf89caebcf1246550728ab1a5089e882029dda135df3d07b8dbbd06fe",
-      "bytes": 39132
+      "sha256": "5b5cf4b2d5bf6eafde35304fe2e4fe7c1eaa4757581ae8cdf8cf7b3d5457fe43",
+      "bytes": 119531
     },
     "practice-bank.json": {
       "sha256": "2072d19fc417b8c3eecabe509363b371460827f6dddea56d353552964de0b7fa",
