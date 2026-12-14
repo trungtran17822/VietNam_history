@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam)",
   "era": "1918–1945",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1918 (11)",
@@ -84,36 +84,64 @@
         "order": 0,
         "timeLabel": "1918–1923",
         "title": "Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919)",
-        "visualCue": "lessons/bai-2-chau-au-my-step-1.webp",
+        "visualCue": "lessons/bai-2-chau-au-my.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1918 (12), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+        "chapterCheckpoint": {
+          "prompt": "Quốc tế Cộng sản được thành lập vào thời gian và địa điểm nào? (Gợi ý thảo luận lớp học sau Chương 1. Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919))",
+          "discussionHint": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "sec-2",
         "order": 1,
         "timeLabel": "1929–1933",
         "title": "Mục 2. Cuộc đại suy thoái kinh tế (1929–1933)",
-        "visualCue": "lessons/bai-2-chau-au-my-step-2.webp",
+        "visualCue": "lessons/bai-2-chau-au-my.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1920, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-va dưới sự lãnh đạo của V. I. Lênin.",
+        "chapterCheckpoint": {
+          "prompt": "Sau chiến tranh thế giới thứ nhất, phong trào cách mạng ở châu Âu mạnh nhất ở những nước nào? (Gợi ý thảo luận lớp học sau Chương 2. Mục 2. Cuộc đại suy thoái kinh tế (1929–1933))",
+          "discussionHint": "Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-va dưới sự lãnh đạo của V. I. Lênin.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "sec-3",
         "order": 2,
         "timeLabel": "1922–1936",
         "title": "Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu",
-        "visualCue": "lessons/bai-2-chau-au-my-step-3.webp",
+        "visualCue": "lessons/bai-2-chau-au-my.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1923, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu.",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện nào đánh dấu khởi đầu cuộc đại suy thoái kinh tế 1929–1933? (Gợi ý thảo luận lớp học sau Chương 3. Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu)",
+          "discussionHint": "Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "sec-4",
         "order": 3,
         "timeLabel": "1918–1939",
         "title": "Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939)",
-        "visualCue": "lessons/bai-2-chau-au-my-step-4.webp",
+        "visualCue": "lessons/bai-2-chau-au-my.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1932, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929.",
+        "chapterCheckpoint": {
+          "prompt": "Năm 1922, sự kiện nào diễn ra ở I-ta-li-a? (Gợi ý thảo luận lớp học sau Chương 4. Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939))",
+          "discussionHint": "Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -463,7 +491,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-2-chau-au-my",
     "era": "1918–1945",
     "title": "Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
@@ -950,6 +978,891 @@
       },
       "encouragingConclusion": "Mỗi quyết sách kinh tế đều gắn liền với số phận của hàng triệu người dân và sự ổn định của nền hoà bình thế giới."
     },
-    "coverImage": "lessons/bai-2-chau-au-my.webp"
+    "coverImage": "lessons/bai-2-chau-au-my.webp",
+    "povConfig": {
+      "filmTitle": "Nhật ký của Cla-ra: Châu Âu & Nước Mỹ giữa hai cuộc thế chiến (1918–1945)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 19,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 6,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Cla-ra Mơ-lơ",
+        "role": "Phóng viên kinh tế quốc tế tại Pa-ri & Niu Oóc",
+        "era": "1918–1945",
+        "location": "Châu Âu & Nước Mỹ"
+      },
+      "scenes": [
+        {
+          "year": "1918 (11)",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1918 (11), tôi chứng kiến Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1918 (11), tôi chứng kiến Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1918 (11)",
+            "subtext": "Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1918 (11)",
+              "detail": "Sau chiến tranh thế giới thứ nhất, chịu ảnh hưởng của Cách mạng tháng Mười Nga và hậu quả chiến tranh, các nước châu Âu như Anh, Pháp, Đức đều gặp khó khăn lớn: kinh tế tàn phá, thất nghiệp cao, lạm phát tăng vọt, mâu thuẫn xã hội căng thẳng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1918 (12)",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1918 (12), tôi chứng kiến Đảng Cộng sản Đức thành lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1918 (12), tôi chứng kiến Đảng Cộng sản Đức thành lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1918 (12)",
+            "subtext": "Đảng Cộng sản Đức thành lập"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1918 (12)",
+              "detail": "Lê-nin cùng một số nhà cách mạng quốc tế tổ chức đại hội thành lập Quốc tế Cộng sản tại Mát-xcơ-va (tháng 3-1919). Tổ chức này lãnh đạo các đảng cộng sản nhiều nước đấu tranh chống chủ nghĩa đế quốc và chủ nghĩa phát xít...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1919 (3)",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1919 (3), tôi chứng kiến Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiến đấu\" ở I-ta-li-a. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1919 (3), tôi chứng kiến Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiến đấu\" ở I-ta-li-a. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1919 (3)",
+            "subtext": "Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiế"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1920",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Cuộc đại suy thoái kinh tế (1929–1933) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1920, tôi chứng kiến Đảng Cộng sản Pháp và Anh ra đời; Hít-le thành lập Đảng Quốc xã Đức. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1920, tôi chứng kiến Đảng Cộng sản Pháp và Anh ra đời; Hít-le thành lập Đảng Quốc xã Đức. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1920",
+            "subtext": "Đảng Cộng sản Pháp và Anh ra đời; Hít-le thành lập Đảng Quốc xã Đức"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1919 (3)",
+              "detail": "Sau thời kì thịnh vượng ngắn ngủi những năm 1920, kinh tế tư bản rơi vào khủng hoảng trầm trọng, bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc (năm 1929) rồi lan nhanh sang châu Âu và toàn thế giới đến năm 1933–1934.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1921",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Mục 2. Cuộc đại suy thoái kinh tế (1929–1933) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1921, tôi chứng kiến Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít I-ta-li-a thành lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1921, tôi chứng kiến Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít I-ta-li-a thành lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1921",
+            "subtext": "Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1920",
+              "detail": "Chỉ số sản xuất công nghiệp khoảng năm 1932 (so với năm 1929 = 100%): Hoa Kỳ: 55; Đức: 58; Thế giới: 65; Pháp: 78; Vương quốc Anh: 85.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1922",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Cuộc đại suy thoái kinh tế (1929–1933) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1922, tôi chứng kiến Mút-xô-li-ni làm Thủ tướng I-ta-li-a, chế độ phát xít được thiết lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1922, tôi chứng kiến Mút-xô-li-ni làm Thủ tướng I-ta-li-a, chế độ phát xít được thiết lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "1922",
+            "subtext": "Mút-xô-li-ni làm Thủ tướng I-ta-li-a, chế độ phát xít được thiết lập"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-va dưới sự lãnh đạo của V. I. Lênin.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1923",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1923, tôi chứng kiến Lạm phát nặng ở Đức (đồng tiền mất giá). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1923, tôi chứng kiến Lạm phát nặng ở Đức (đồng tiền mất giá). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1923",
+            "subtext": "Lạm phát nặng ở Đức (đồng tiền mất giá)"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1921",
+              "detail": "Để thoát khỏi đại suy thoái, các nước tư bản phân hoá theo hai hướng: Anh và Pháp chọn cải cách kinh tế – xã hội; trong khi Đức và I-ta-li-a đẩy mạnh phát xít hoá bộ máy nhà nước và tái vũ trang để gây chiến chia lại thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 11
+        },
+        {
+          "year": "1929",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1929, tôi chứng kiến Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1929, tôi chứng kiến Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1929",
+            "subtext": "Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1922",
+              "detail": "Năm 1933 Hít-le, lãnh đạo Đảng Công nhân quốc gia xã hội chủ nghĩa Đức (Đảng Quốc xã), trở thành Thủ tướng... Năm 1936, liên minh phát xít Đức – I-ta-li-a ra đời.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 11
+        },
+        {
+          "year": "1932",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1932, tôi chứng kiến Hơn 6 triệu người thất nghiệp ở Đức; Ru-dơ-ven đắc cử Tổng thống Mỹ, chuẩn bị \"Thoả thuận mới\". Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1932, tôi chứng kiến Hơn 6 triệu người thất nghiệp ở Đức; Ru-dơ-ven đắc cử Tổng thống Mỹ, chuẩn bị \"Thoả thuận mới\". Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "1932",
+            "subtext": "Hơn 6 triệu người thất nghiệp ở Đức; Ru-dơ-ven đắc cử Tổng thống Mỹ, chuẩn"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 11
+        },
+        {
+          "year": "1933",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1933, tôi chứng kiến Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1933, tôi chứng kiến Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1933",
+            "subtext": "Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1929",
+              "detail": "Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản giàu mạnh nhất, dù vẫn tồn tại bất công xã hội và nạn phân biệt chủng tộc đối với người da đen (năm 1921 Đảng Cộng sản Mỹ thành lập).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 11
+        },
+        {
+          "year": "1934",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1934, tôi chứng kiến Khủng hoảng chính trị ở Pháp. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1934, tôi chứng kiến Khủng hoảng chính trị ở Pháp. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "winter_siege",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1934",
+            "subtext": "Khủng hoảng chính trị ở Pháp"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1932",
+              "detail": "Năm 1932, Ru-dơ-ven đắc cử Tổng thống và thực hiện các cải cách kinh tế – xã hội gọi chung là \"Thoả thuận mới\" (New Deal)... Nhà nước trực tiếp quản lí, can thiệp sâu vào ngân hàng, thị trường chứng khoán. Đầu tư công vào các công trình lớn để tạo việc làm...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 11
+        },
+        {
+          "year": "1936",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1936, tôi chứng kiến Liên minh phát xít Đức – I-ta-li-a (Trục Béc-lin – Rô-ma). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước sang mốc 1936, tôi chứng kiến Liên minh phát xít Đức – I-ta-li-a (Trục Béc-lin – Rô-ma). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "1936",
+            "subtext": "Liên minh phát xít Đức – I-ta-li-a (Trục Béc-lin – Rô-ma)"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1918 (11)",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Cla-ra Mơ-lơ, Phóng viên kinh tế quốc tế tại Pa-ri & Niu Oóc. Trên những con phố công nghiệp ồn ã từ Pa-ri sang phố Uôn ở Niu Oóc, tôi bắt đầu ghi chép lại giai đoạn 1918–1923. Sau chiến tranh thế giới thứ nhất, chịu ảnh hưởng của Cách mạng tháng Mười Nga và hậu quả chiến tranh, các nước châu Âu như Anh, Pháp, Đức đều gặp khó khăn lớn: kinh tế tàn phá, thất nghiệp cao, lạm phát tăng vọt, mâu thuẫn xã hội căng thẳng. Phong trào cách mạng nổ ra mạnh nhất ở Đức và Hung-ga-ri. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1918 (11): Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát.",
+          "narration": "Tôi là Cla-ra Mơ-lơ, Phóng viên kinh tế quốc tế tại Pa-ri & Niu Oóc. Trên những con phố công nghiệp ồn ã từ Pa-ri sang phố Uôn ở Niu Oóc, tôi bắt đầu ghi chép lại giai đoạn 1918–1923. Sau chiến tranh thế giới thứ nhất, chịu ảnh hưởng của Cách mạng tháng Mười Nga và hậu quả chiến tranh, các nước châu Âu như Anh, Pháp, Đức đều gặp khó khăn lớn: kinh tế tàn phá, thất nghiệp cao, lạm phát tăng vọt, mâu thuẫn xã hội căng thẳng. Phong trào cách mạng nổ ra mạnh nhất ở Đức và Hung-ga-ri. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1918 (11): Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước vào 1918–1923, tôi chứng kiến bối cảnh dẫn tới mục 1. phong trào cách mạng (1918–1923) và sự thành lập quốc tế cộng sản (1919). Sau chiến tranh thế giới thứ nhất, chịu ảnh hưởng của Cách mạng tháng Mười Nga và hậu quả chiến tranh, các nước châu.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1918 (11)",
+            "subtext": "Sau chiến tranh thế giới thứ nhất, chịu ảnh hưởng của Cách mạng tháng Mười N"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1918 (11)",
+              "detail": "Sau chiến tranh thế giới thứ nhất, chịu ảnh hưởng của Cách mạng tháng Mười Nga và hậu quả chiến tranh, các nước châu Âu như Anh, Pháp, Đức đều gặp khó khăn lớn: kinh tế tàn phá, thất nghiệp cao, lạm phát tăng vọt, mâu thuẫn xã hội căng thẳng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 82
+        },
+        {
+          "year": "1918 (12)",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1918–1923, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tháng 11-1918, nhân dân Đức buộc Hoàng đế thoái vị. Tháng 12-1918, Đảng Cộng sản Đức thành lập. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1918 (11): Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1918 (12): Đảng Cộng sản Đức thành lập. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Lê-nin cùng một số nhà cách mạng quốc tế tổ chức đại hội thành lập Quốc tế Cộng sản tại Mát-xcơ-va (tháng 3-1919). Tổ chức này lãnh đạo các đảng cộng sản nhiều nước đấu tranh chống chủ nghĩa đế quốc và chủ nghĩa phát xít...”.",
+          "narration": "Giữa tâm điểm của 1918–1923, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tháng 11-1918, nhân dân Đức buộc Hoàng đế thoái vị. Tháng 12-1918, Đảng Cộng sản Đức thành lập. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1918 (11): Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân chủ sụp đổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1918 (12): Đảng Cộng sản Đức thành lập. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Lê-nin cùng một số nhà cách mạng quốc tế tổ chức đại hội thành lập Quốc tế Cộng sản tại Mát-xcơ-va (tháng 3-1919). Tổ chức này lãnh đạo các đảng cộng sản nhiều nước đấu tranh chống chủ nghĩa đế quốc và chủ nghĩa phát xít...”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1918 (12), chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Tháng 11-1918, nhân dân Đức buộc Hoàng đế thoái vị. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1918 (12)",
+            "subtext": "Mốc 1918 (11): Quần chúng ở Đức nổi dậy, Hoàng đế Đức thoái vị, chế độ quân "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1918 (12)",
+              "detail": "Lê-nin cùng một số nhà cách mạng quốc tế tổ chức đại hội thành lập Quốc tế Cộng sản tại Mát-xcơ-va (tháng 3-1919). Tổ chức này lãnh đạo các đảng cộng sản nhiều nước đấu tranh chống chủ nghĩa đế quốc và chủ nghĩa phát xít...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "1918 (12)",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1918–1923, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chính quyền Xô viết xuất hiện ở Đức và Hung-ga-ri. Tháng 3-1919, Lênin cùng các nhà cách mạng quốc tế thành lập Quốc tế Cộng sản (Quốc tế thứ ba) tại Mát-xcơ-va để thống nhất đường lối cách mạng vô sản, lãnh đạo các đảng cộng sản đấu tranh chống chủ nghĩa đế quốc và chủ nghĩa phát xít. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cao trào cách mạng 1918–1923 bùng nổ ở châu Âu và Quốc tế Cộng sản thành lập tại Mát-xcơ-va.",
+          "narration": "Khi khép lại chặng đường 1918–1923, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chính quyền Xô viết xuất hiện ở Đức và Hung-ga-ri. Tháng 3-1919, Lênin cùng các nhà cách mạng quốc tế thành lập Quốc tế Cộng sản (Quốc tế thứ ba) tại Mát-xcơ-va để thống nhất đường lối cách mạng vô sản, lãnh đạo các đảng cộng sản đấu tranh chống chủ nghĩa đế quốc và chủ nghĩa phát xít. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cao trào cách mạng 1918–1923 bùng nổ ở châu Âu và Quốc tế Cộng sản thành lập tại Mát-xcơ-va.",
+          "quickSummaryNarration": "Khép lại chặng 1918 (12), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Quốc tế Cộng sản được thành lập vào thời gian và địa điểm nào? (Gợi ý thảo luận lớp học sau Chương 1. Mục 1. Phong trào cách mạng (1918–1923) và sự thành lập Quốc tế Cộng sản (1919))",
+            "discussionHint": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "1919 (3)",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 2. Cuộc đại suy thoái kinh tế (1929–1933)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Cuộc đại suy thoái kinh tế (1929–1933) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. cuộc đại suy thoái kinh tế (1929–1933), tôi — Cla-ra Mơ-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1929–1933. Sau thời kì thịnh vượng ngắn ngủi những năm 1920, kinh tế tư bản rơi vào khủng hoảng trầm trọng, bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc (năm 1929) rồi lan nhanh sang châu Âu và toàn thế giới đến năm 1933–1934. Hàng chục triệu người thất nghiệp, hàng loạt nhà máy và nông trại phá sản. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1919 (3): Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiến đấu\" ở I-ta-li-a. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát đối lập: cải cách dân chủ ở Mỹ (Thoả thuận mới), Anh, Pháp.",
+          "narration": "Bước sang chương 2. cuộc đại suy thoái kinh tế (1929–1933), tôi — Cla-ra Mơ-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1929–1933. Sau thời kì thịnh vượng ngắn ngủi những năm 1920, kinh tế tư bản rơi vào khủng hoảng trầm trọng, bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc (năm 1929) rồi lan nhanh sang châu Âu và toàn thế giới đến năm 1933–1934. Hàng chục triệu người thất nghiệp, hàng loạt nhà máy và nông trại phá sản. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1919 (3): Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiến đấu\" ở I-ta-li-a. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát đối lập: cải cách dân chủ ở Mỹ (Thoả thuận mới), Anh, Pháp.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước vào 1929–1933, tôi chứng kiến bối cảnh dẫn tới mục 2. cuộc đại suy thoái kinh tế (1929–1933). Sau thời kì thịnh vượng ngắn ngủi những năm 1920, kinh tế tư bản rơi vào khủng hoảng trầm trọng, bắt đầu từ sự sụp đổ của thị trường chứng khoán.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1919 (3)",
+            "subtext": "Sau thời kì thịnh vượng ngắn ngủi những năm 1920, kinh tế tư bản rơi vào khủ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1919 (3)",
+              "detail": "Sau thời kì thịnh vượng ngắn ngủi những năm 1920, kinh tế tư bản rơi vào khủng hoảng trầm trọng, bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc (năm 1929) rồi lan nhanh sang châu Âu và toàn thế giới đến năm 1933–1934.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1920",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 2. Cuộc đại suy thoái kinh tế (1929–1933)",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Mục 2. Cuộc đại suy thoái kinh tế (1929–1933) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1929–1933, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1932, chỉ số sản xuất công nghiệp của Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65%, Pháp còn 78%, Anh còn 85%. Khủng hoảng làm lung lay nền tảng chính trị – xã hội của nhiều quốc gia. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1919 (3): Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiến đấu\" ở I-ta-li-a. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1920: Đảng Cộng sản Pháp và Anh ra đời; Hít-le thành lập Đảng Quốc xã Đức. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Chỉ số sản xuất công nghiệp khoảng năm 1932 (so với năm 1929 = 100%): Hoa Kỳ: 55; Đức: 58; Thế giới: 65; Pháp: 78; Vương quốc Anh: 85.”.",
+          "narration": "Giữa tâm điểm của 1929–1933, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1932, chỉ số sản xuất công nghiệp của Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65%, Pháp còn 78%, Anh còn 85%. Khủng hoảng làm lung lay nền tảng chính trị – xã hội của nhiều quốc gia. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1919 (3): Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"Các nhóm chiến đấu\" ở I-ta-li-a. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1920: Đảng Cộng sản Pháp và Anh ra đời; Hít-le thành lập Đảng Quốc xã Đức. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Chỉ số sản xuất công nghiệp khoảng năm 1932 (so với năm 1929 = 100%): Hoa Kỳ: 55; Đức: 58; Thế giới: 65; Pháp: 78; Vương quốc Anh: 85.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1920, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Năm 1932, chỉ số sản xuất công nghiệp của Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65%, Pháp còn 78%, Anh còn 85%.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1920",
+            "subtext": "Mốc 1919 (3): Thành lập Quốc tế Cộng sản tại Mát-xcơ-va; Mút-xô-li-ni lập \"C"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1920",
+              "detail": "Chỉ số sản xuất công nghiệp khoảng năm 1932 (so với năm 1929 = 100%): Hoa Kỳ: 55; Đức: 58; Thế giới: 65; Pháp: 78; Vương quốc Anh: 85.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-va dưới sự lãnh đạo của V. I. Lênin.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 70
+        },
+        {
+          "year": "1920",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 2. Cuộc đại suy thoái kinh tế (1929–1933)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Cuộc đại suy thoái kinh tế (1929–1933) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1929–1933, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-va dưới sự lãnh đạo của V. I. Lênin. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cuộc đại suy thoái kinh tế 1929–1933 làm sụt giảm nghiêm trọng chỉ số sản xuất công nghiệp toàn cầu. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Chỉ số sản xuất công nghiệp khoảng năm 1932 (so với năm 1929 = 100%): Hoa Kỳ: 55; Đức: 58; Thế giới: 65; Pháp: 78; Vương quốc Anh: 85.”.",
+          "narration": "Khi khép lại chặng đường 1929–1933, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-va dưới sự lãnh đạo của V. I. Lênin. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cuộc đại suy thoái kinh tế 1929–1933 làm sụt giảm nghiêm trọng chỉ số sản xuất công nghiệp toàn cầu. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Chỉ số sản xuất công nghiệp khoảng năm 1932 (so với năm 1929 = 100%): Hoa Kỳ: 55; Đức: 58; Thế giới: 65; Pháp: 78; Vương quốc Anh: 85.”.",
+          "quickSummaryNarration": "Khép lại chặng 1920, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-va dưới sự lãnh đạo của V. I. Lênin.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-v"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-va dưới sự lãnh đạo của V. I. Lênin.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sau chiến tranh thế giới thứ nhất, phong trào cách mạng ở châu Âu mạnh nhất ở những nước nào? (Gợi ý thảo luận lớp học sau Chương 2. Mục 2. Cuộc đại suy thoái kinh tế (1929–1933))",
+            "discussionHint": "Tháng 3-1919, Quốc tế Cộng sản (Quốc tế thứ ba) được thành lập tại Mát-xcơ-va dưới sự lãnh đạo của V. I. Lênin.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 73
+        },
+        {
+          "year": "1921",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. sự hình thành chủ nghĩa phát xít ở châu âu, tôi — Cla-ra Mơ-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1922–1936. Để thoát khỏi đại suy thoái, các nước tư bản phân hoá theo hai hướng: Anh và Pháp chọn cải cách kinh tế – xã hội; trong khi Đức và I-ta-li-a đẩy mạnh phát xít hoá bộ máy nhà nước và tái vũ trang để gây chiến chia lại thế giới. Tại I-ta-li-a, Mút-xô-li-ni lập Đảng Quốc gia phát xít và trở thành Thủ tướng năm 1922. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1921: Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít I-ta-li-a thành lập. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát đối lập: cải cách.",
+          "narration": "Bước sang chương 3. sự hình thành chủ nghĩa phát xít ở châu âu, tôi — Cla-ra Mơ-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1922–1936. Để thoát khỏi đại suy thoái, các nước tư bản phân hoá theo hai hướng: Anh và Pháp chọn cải cách kinh tế – xã hội; trong khi Đức và I-ta-li-a đẩy mạnh phát xít hoá bộ máy nhà nước và tái vũ trang để gây chiến chia lại thế giới. Tại I-ta-li-a, Mút-xô-li-ni lập Đảng Quốc gia phát xít và trở thành Thủ tướng năm 1922. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1921: Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít I-ta-li-a thành lập. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát đối lập: cải cách.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước vào 1922–1936, tôi chứng kiến bối cảnh dẫn tới mục 3. sự hình thành chủ nghĩa phát xít ở châu âu. Để thoát khỏi đại suy thoái, các nước tư bản phân hoá theo hai hướng: Anh và Pháp chọn cải cách kinh tế – xã hội; trong khi.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1921",
+            "subtext": "Để thoát khỏi đại suy thoái, các nước tư bản phân hoá theo hai hướng: Anh và"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1921",
+              "detail": "Để thoát khỏi đại suy thoái, các nước tư bản phân hoá theo hai hướng: Anh và Pháp chọn cải cách kinh tế – xã hội; trong khi Đức và I-ta-li-a đẩy mạnh phát xít hoá bộ máy nhà nước và tái vũ trang để gây chiến chia lại thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 82
+        },
+        {
+          "year": "1922",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1922–1936, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tại Đức, năm 1933 Hít-le lên làm Thủ tướng, giải tán các đảng đối lập, lập trại tập trung và công khai mục tiêu \"chinh phục không gian sinh tồn\" cùng chính sách bài Do Thái tàn bạo. Năm 1936, liên minh phát xít Đức – I-ta-li-a hình thành, đẩy nhân loại vào nguy cơ chiến tranh thế giới. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1921: Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít I-ta-li-a thành lập. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1922: Mút-xô-li-ni làm Thủ tướng I-ta-li-a, chế độ phát xít được thiết lập. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1923: Lạm phát nặng ở Đức (đồng tiền mất giá).",
+          "narration": "Giữa tâm điểm của 1922–1936, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tại Đức, năm 1933 Hít-le lên làm Thủ tướng, giải tán các đảng đối lập, lập trại tập trung và công khai mục tiêu \"chinh phục không gian sinh tồn\" cùng chính sách bài Do Thái tàn bạo. Năm 1936, liên minh phát xít Đức – I-ta-li-a hình thành, đẩy nhân loại vào nguy cơ chiến tranh thế giới. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1921: Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia phát xít I-ta-li-a thành lập. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1922: Mút-xô-li-ni làm Thủ tướng I-ta-li-a, chế độ phát xít được thiết lập. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1923: Lạm phát nặng ở Đức (đồng tiền mất giá).",
+          "quickSummaryNarration": "Giữa tâm điểm 1922, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Tại Đức, năm 1933 Hít-le lên làm Thủ tướng, giải tán các đảng đối lập, lập trại tập trung và công khai mục tiêu \"chinh phục không gian sinh tồn\" cùng chính sách bài Do.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1922",
+            "subtext": "Mốc 1921: Đảng Cộng sản I-ta-li-a và Đảng Cộng sản Mỹ ra đời; Đảng Quốc gia "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1922",
+              "detail": "Năm 1933 Hít-le, lãnh đạo Đảng Công nhân quốc gia xã hội chủ nghĩa Đức (Đảng Quốc xã), trở thành Thủ tướng... Năm 1936, liên minh phát xít Đức – I-ta-li-a ra đời.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 67
+        },
+        {
+          "year": "1923",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1922–1936, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chủ nghĩa phát xít hình thành ở I-ta-li-a và Đức, tái vũ trang đe doạ hoà bình thế giới. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Năm 1933 Hít-le, lãnh đạo Đảng Công nhân quốc gia xã hội chủ nghĩa Đức (Đảng Quốc xã), trở thành Thủ tướng... Năm 1936, liên minh phát xít Đức – I-ta-li-a ra đời.”.",
+          "narration": "Khi khép lại chặng đường 1922–1936, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chủ nghĩa phát xít hình thành ở I-ta-li-a và Đức, tái vũ trang đe doạ hoà bình thế giới. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Năm 1933 Hít-le, lãnh đạo Đảng Công nhân quốc gia xã hội chủ nghĩa Đức (Đảng Quốc xã), trở thành Thủ tướng... Năm 1936, liên minh phát xít Đức – I-ta-li-a ra đời.”.",
+          "quickSummaryNarration": "Khép lại chặng 1923, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện nào đánh dấu khởi đầu cuộc đại suy thoái kinh tế 1929–1933? (Gợi ý thảo luận lớp học sau Chương 3. Mục 3. Sự hình thành chủ nghĩa phát xít ở châu Âu)",
+            "discussionHint": "Đại suy thoái 1929–1933 bắt đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc và lan rộng ra toàn cầu.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 75
+        },
+        {
+          "year": "1929",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. nước mỹ giữa hai cuộc chiến tranh thế giới (1918–1939), tôi — Cla-ra Mơ-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1918–1939. Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản giàu mạnh nhất, dù vẫn tồn tại bất công xã hội và nạn phân biệt chủng tộc đối với người da đen (năm 1921 Đảng Cộng sản Mỹ thành lập). Năm 1929, đại suy thoái nổ ra khiến hàng triệu người mất việc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1929: Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát đối lập: cải cách dân chủ ở Mỹ (Thoả thuận mới), Anh, Pháp hoặc phát xít hoá gây.",
+          "narration": "Bước sang chương 4. nước mỹ giữa hai cuộc chiến tranh thế giới (1918–1939), tôi — Cla-ra Mơ-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1918–1939. Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản giàu mạnh nhất, dù vẫn tồn tại bất công xã hội và nạn phân biệt chủng tộc đối với người da đen (năm 1921 Đảng Cộng sản Mỹ thành lập). Năm 1929, đại suy thoái nổ ra khiến hàng triệu người mất việc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1929: Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát đối lập: cải cách dân chủ ở Mỹ (Thoả thuận mới), Anh, Pháp hoặc phát xít hoá gây.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước vào 1918–1939, tôi chứng kiến bối cảnh dẫn tới mục 4. nước mỹ giữa hai cuộc chiến tranh thế giới (1918–1939). Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản giàu mạnh nhất, dù vẫn tồn tại bất công xã hội và.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1929",
+            "subtext": "Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản già"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1929",
+              "detail": "Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản giàu mạnh nhất, dù vẫn tồn tại bất công xã hội và nạn phân biệt chủng tộc đối với người da đen (năm 1921 Đảng Cộng sản Mỹ thành lập).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 82
+        },
+        {
+          "year": "1932",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939)",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1918–1939, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1932, Ru-dơ-ven đắc cử Tổng thống và ban hành chính sách \"Thoả thuận mới\" (New Deal): nhà nước trực tiếp can thiệp sâu vào ngân hàng, thị trường chứng khoán; đầu tư công vào các công trình lớn tạo việc làm (tiêu biểu như đập thuỷ lợi Bon-nơ-viu ở bang Ô-rê-gơn tạo việc làm cho khoảng 30 000 lao động) và chú trọng an sinh xã hội. \"Thoả thuận mới\" giúp nước Mỹ vượt qua khủng hoảng và duy trì nền dân chủ tư sản. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1929: Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1932: Hơn 6 triệu người thất nghiệp ở Đức; Ru-dơ-ven đắc cử Tổng thống Mỹ, chuẩn bị \"Thoả thuận mới\".",
+          "narration": "Giữa tâm điểm của 1918–1939, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1932, Ru-dơ-ven đắc cử Tổng thống và ban hành chính sách \"Thoả thuận mới\" (New Deal): nhà nước trực tiếp can thiệp sâu vào ngân hàng, thị trường chứng khoán; đầu tư công vào các công trình lớn tạo việc làm (tiêu biểu như đập thuỷ lợi Bon-nơ-viu ở bang Ô-rê-gơn tạo việc làm cho khoảng 30 000 lao động) và chú trọng an sinh xã hội. \"Thoả thuận mới\" giúp nước Mỹ vượt qua khủng hoảng và duy trì nền dân chủ tư sản. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1929: Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1932: Hơn 6 triệu người thất nghiệp ở Đức; Ru-dơ-ven đắc cử Tổng thống Mỹ, chuẩn bị \"Thoả thuận mới\".",
+          "quickSummaryNarration": "Giữa tâm điểm 1932, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Năm 1932, Ru-dơ-ven đắc cử Tổng thống và ban hành chính sách \"Thoả thuận mới\" (New Deal): nhà nước trực tiếp can thiệp sâu vào ngân hàng, thị trường chứng khoán; đầu tư công vào.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "winter_siege",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1932",
+            "subtext": "Mốc 1929: Thị trường chứng khoán Niu Oóc sụp đổ; đại suy thoái bắt đầu."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1932",
+              "detail": "Năm 1932, Ru-dơ-ven đắc cử Tổng thống và thực hiện các cải cách kinh tế – xã hội gọi chung là \"Thoả thuận mới\" (New Deal)... Nhà nước trực tiếp quản lí, can thiệp sâu vào ngân hàng, thị trường chứng khoán. Đầu tư công vào các công trình lớn để tạo việc làm...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 69
+        },
+        {
+          "year": "1932",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1918–1939, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Tổng thống Ru-dơ-ven thực hiện chính sách \"Thoả thuận mới\" phục hồi kinh tế và ổn định nước Mỹ. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chế độ phát xít được thiết lập ở I-ta-li-a (1922) và Đức (1933); liên minh phát xít Đức – I-ta-li-a hình thành năm 1936. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Năm 1932, Ru-dơ-ven đắc cử Tổng thống và thực hiện các cải cách kinh tế – xã hội gọi chung là \"Thoả thuận mới\" (New Deal)... Nhà nước trực tiếp quản lí, can thiệp sâu vào ngân hàng, thị trường chứng khoán.",
+          "narration": "Khi khép lại chặng đường 1918–1939, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Tổng thống Ru-dơ-ven thực hiện chính sách \"Thoả thuận mới\" phục hồi kinh tế và ổn định nước Mỹ. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chế độ phát xít được thiết lập ở I-ta-li-a (1922) và Đức (1933); liên minh phát xít Đức – I-ta-li-a hình thành năm 1936. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Năm 1932, Ru-dơ-ven đắc cử Tổng thống và thực hiện các cải cách kinh tế – xã hội gọi chung là \"Thoả thuận mới\" (New Deal)... Nhà nước trực tiếp quản lí, can thiệp sâu vào ngân hàng, thị trường chứng khoán.",
+          "quickSummaryNarration": "Khép lại chặng 1932, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Năm 1922, sự kiện nào diễn ra ở I-ta-li-a? (Gợi ý thảo luận lớp học sau Chương 4. Mục 4. Nước Mỹ giữa hai cuộc chiến tranh thế giới (1918–1939))",
+            "discussionHint": "Chỉ số sản xuất công nghiệp năm 1932: Mỹ giảm còn 55%, Đức còn 58%, toàn thế giới giảm còn 65% so với năm 1929.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 79
+        },
+        {
+          "year": "1933",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Châu Âu và nước Mỹ từ năm 1918 đến năm 1945 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — châu âu và nước mỹ từ năm 1918 đến năm 1945, tôi — Cla-ra Mơ-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1918–1945. Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản giàu mạnh nhất, dù vẫn tồn tại bất công xã hội và nạn phân biệt chủng tộc đối với người da đen (năm 1921 Đảng Cộng sản Mỹ thành lập). Năm 1929, đại suy thoái nổ ra khiến hàng triệu người mất việc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1933: Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát đối lập: cải cách dân chủ ở.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — châu âu và nước mỹ từ năm 1918 đến năm 1945, tôi — Cla-ra Mơ-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1918–1945. Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản giàu mạnh nhất, dù vẫn tồn tại bất công xã hội và nạn phân biệt chủng tộc đối với người da đen (năm 1921 Đảng Cộng sản Mỹ thành lập). Năm 1929, đại suy thoái nổ ra khiến hàng triệu người mất việc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1933: Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918–1945 tại châu Âu và nước Mỹ chứng kiến những biến động sâu sắc: cao trào cách mạng bùng nổ sau Chiến tranh thế giới thứ nhất và Quốc tế Cộng sản ra đời; cuộc đại suy thoái 1929–1933 tàn phá kinh tế toàn cầu dẫn tới hai lối thoát đối lập: cải cách dân chủ ở.",
+          "quickSummaryNarration": "Tôi là Cla-ra Mơ-lơ: bước vào 1918–1945, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — châu âu và nước mỹ từ năm 1918 đến năm 1945. Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản giàu mạnh nhất.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1933",
+            "subtext": "Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản già"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1933",
+              "detail": "Sau chiến tranh thế giới thứ nhất, Mỹ phồn vinh và trở thành nước tư bản giàu mạnh nhất, dù vẫn tồn tại bất công xã hội và nạn phân biệt chủng tộc đối với người da đen (năm 1921 Đảng Cộng sản Mỹ thành lập).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 82
+        },
+        {
+          "year": "1934",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Châu Âu và nước Mỹ từ năm 1918 đến năm 1945 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1918–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1932, Ru-dơ-ven đắc cử Tổng thống và ban hành chính sách \"Thoả thuận mới\" (New Deal): nhà nước trực tiếp can thiệp sâu vào ngân hàng, thị trường chứng khoán; đầu tư công vào các công trình lớn tạo việc làm (tiêu biểu như đập thuỷ lợi Bon-nơ-viu ở bang Ô-rê-gơn tạo việc làm cho khoảng 30 000 lao động) và chú trọng an sinh xã hội. \"Thoả thuận mới\" giúp nước Mỹ vượt qua khủng hoảng và duy trì nền dân chủ tư sản. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1933: Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1934: Khủng hoảng chính trị ở Pháp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1936: Liên minh phát xít Đức – I-ta-li-a (Trục Béc-lin – Rô-ma).",
+          "narration": "Giữa tâm điểm của 1918–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1932, Ru-dơ-ven đắc cử Tổng thống và ban hành chính sách \"Thoả thuận mới\" (New Deal): nhà nước trực tiếp can thiệp sâu vào ngân hàng, thị trường chứng khoán; đầu tư công vào các công trình lớn tạo việc làm (tiêu biểu như đập thuỷ lợi Bon-nơ-viu ở bang Ô-rê-gơn tạo việc làm cho khoảng 30 000 lao động) và chú trọng an sinh xã hội. \"Thoả thuận mới\" giúp nước Mỹ vượt qua khủng hoảng và duy trì nền dân chủ tư sản. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1933: Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1934: Khủng hoảng chính trị ở Pháp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1936: Liên minh phát xít Đức – I-ta-li-a (Trục Béc-lin – Rô-ma).",
+          "quickSummaryNarration": "Giữa tâm điểm 1934, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Năm 1932, Ru-dơ-ven đắc cử Tổng thống và ban hành chính sách \"Thoả thuận mới\" (New Deal): nhà nước trực tiếp can thiệp sâu vào ngân hàng, thị trường chứng khoán; đầu tư công vào.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1934",
+            "subtext": "Mốc 1933: Hít-le làm Thủ tướng Đức; đại suy thoái kết thúc ở nhiều nước."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1934",
+              "detail": "Năm 1932, Ru-dơ-ven đắc cử Tổng thống và thực hiện các cải cách kinh tế – xã hội gọi chung là \"Thoả thuận mới\" (New Deal)... Nhà nước trực tiếp quản lí, can thiệp sâu vào ngân hàng, thị trường chứng khoán. Đầu tư công vào các công trình lớn để tạo việc làm...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chế độ phát xít được thiết lập ở I-ta-li-a (1922) và Đức (1933); liên minh phát xít Đức – I-ta-li-a hình thành năm 1936.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 73
+        },
+        {
+          "year": "1936",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Châu Âu và nước Mỹ từ năm 1918 đến năm 1945 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1918–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chế độ phát xít được thiết lập ở I-ta-li-a (1922) và Đức (1933); liên minh phát xít Đức – I-ta-li-a hình thành năm 1936. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Tổng thống Ru-dơ-ven thực hiện chính sách \"Thoả thuận mới\" phục hồi kinh tế và ổn định nước Mỹ. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Tại Mỹ, Tổng thống Ru-dơ-ven thực hiện \"Thoả thuận mới\" từ năm 1932, can thiệp sâu vào kinh tế để phục hồi đất nước. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Năm 1932, Ru-dơ-ven đắc cử Tổng thống và thực hiện các cải cách kinh tế – xã hội gọi chung là \"Thoả thuận mới\" (New Deal)... Nhà nước trực tiếp quản lí, can thiệp sâu vào ngân hàng, thị trường chứng khoán.",
+          "narration": "Khi khép lại chặng đường 1918–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chế độ phát xít được thiết lập ở I-ta-li-a (1922) và Đức (1933); liên minh phát xít Đức – I-ta-li-a hình thành năm 1936. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Tổng thống Ru-dơ-ven thực hiện chính sách \"Thoả thuận mới\" phục hồi kinh tế và ổn định nước Mỹ. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Tại Mỹ, Tổng thống Ru-dơ-ven thực hiện \"Thoả thuận mới\" từ năm 1932, can thiệp sâu vào kinh tế để phục hồi đất nước. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Năm 1932, Ru-dơ-ven đắc cử Tổng thống và thực hiện các cải cách kinh tế – xã hội gọi chung là \"Thoả thuận mới\" (New Deal)... Nhà nước trực tiếp quản lí, can thiệp sâu vào ngân hàng, thị trường chứng khoán.",
+          "quickSummaryNarration": "Khép lại chặng 1936, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chế độ phát xít được thiết lập ở I-ta-li-a (1922) và Đức (1933); liên minh phát xít Đức – I-ta-li-a hình thành năm 1936.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-2-chau-au-my.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Chế độ phát xít được thiết lập ở I-ta-li-a (1922) và Đức (1933); liên minh p"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Chế độ phát xít được thiết lập ở I-ta-li-a (1922) và Đức (1933); liên minh phát xít Đức – I-ta-li-a hình thành năm 1936.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Hít-le trở thành Thủ tướng Đức vào năm nào và là lãnh đạo đảng nào? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Châu Âu và nước Mỹ từ năm 1918 đến năm 1945)",
+            "discussionHint": "Chế độ phát xít được thiết lập ở I-ta-li-a (1922) và Đức (1933); liên minh phát xít Đức – I-ta-li-a hình thành năm 1936.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 2, trang 12–16 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 78
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 19,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 6,
+    "totalMin": 40
   }
 }

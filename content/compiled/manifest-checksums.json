@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 37,
-  "totalBytes": 3732030,
+  "totalBytes": 4113571,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -13,8 +13,8 @@
       "bytes": 374506
     },
     "lessons/bai-1-lien-xo.json": {
-      "sha256": "68dc3925bc55cd2a3bfd663d4782e97dfef545ad4debdfeaba9f0447037bb6d7",
-      "bytes": 58025
+      "sha256": "1d0e31bb2a19f85366ea8dc2404d9a3ec1e45ad79f3b4b627c3c6bf8361e777e",
+      "bytes": 126541
     },
     "lessons/bai-10-lien-xo-dong-au-1945-1991.json": {
       "sha256": "3d423f1c0ee894c55d2d900ff63af04d8ad5289250e6a8999ef952fa80bc6ce5",
@@ -57,8 +57,8 @@
       "bytes": 96763
     },
     "lessons/bai-2-chau-au-my.json": {
-      "sha256": "7dc1070eecbd38124648d3304f9b3195e3b63578802579bd602c87ff3786d69f",
-      "bytes": 55340
+      "sha256": "7a4caa854100cd139c0edba29e428231e3e00c3394ae62239efbc46df9c8892d",
+      "bytes": 155141
     },
     "lessons/bai-20-trat-tu-the-gioi-moi-1991-nay.json": {
       "sha256": "2782dcb145c9189e867158608cef6fd8bad96e17bbef9a939eca0b3eb375fe6c",
@@ -81,12 +81,12 @@
       "bytes": 77371
     },
     "lessons/bai-3-chau-a.json": {
-      "sha256": "4bd1c5bbae9d5a21c4849de88293e03df0491473924f782d4c46f0de486e0ff6",
-      "bytes": 60278
+      "sha256": "f482cbe74d087d7641ee1cb1943136ded2a46bae04806c79d514ffc4bd3c7d3d",
+      "bytes": 161897
     },
     "lessons/bai-4-chien-tranh-the-gioi-2.json": {
-      "sha256": "1d245cda5f60327a0496dc4f28431ab3a6b73542338f10233ea4933657bf1d5d",
-      "bytes": 74639
+      "sha256": "26a236d3b4270e02c160842903ff37f53665c9ac39278c063dfdb5d72b3179a2",
+      "bytes": 186244
     },
     "lessons/bai-5-phong-trao-1918-1930.json": {
       "sha256": "a9d88fc00e9871d81aac6297e1fc139031392ff339315e1c1aa712af28d90065",

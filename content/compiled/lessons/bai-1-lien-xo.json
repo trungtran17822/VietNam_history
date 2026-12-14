@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 1, trang 8–11 (NXB Giáo dục Việt Nam)",
   "era": "1918–1945",
-  "revision": 3,
+  "revision": 4,
   "timeline": [
     {
       "year": "1918",
@@ -64,18 +64,32 @@
         "order": 0,
         "timeLabel": "1918–1922",
         "title": "Giai đoạn 1. Nước Nga Xô viết trước khi Liên Xô thành lập (1918–1922)",
-        "visualCue": "assets/pov/bai-1-lien-xo/scene-03.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-01.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1920, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Nhà nước Xô viết phải ban hành Chính sách cộng sản thời chiến (1919) trong bối cảnh nội chiến 1918–1920?",
+          "discussionHint": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+          "sgkCitation": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 8–9",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "sec-2",
         "order": 1,
         "timeLabel": "1922–1945",
         "title": "Giai đoạn 2. Liên Xô từ năm 1922 đến năm 1945",
-        "visualCue": "assets/pov/bai-1-lien-xo/scene-05.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-02.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1921, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 3-1921, V. I. Lênin khởi xướng Chính sách kinh tế mới (NEP), phục hồi sản xuất và củng cố liên minh công – nông.",
+        "chapterCheckpoint": {
+          "prompt": "Điểm khác biệt cốt lõi giữa Chính sách kinh tế mới (NEP, 1921) với Chính sách cộng sản thời chiến là gì và tác động ra sao?",
+          "discussionHint": "Tháng 3-1921, V. I. Lênin khởi xướng Chính sách kinh tế mới (NEP), phục hồi sản xuất và củng cố liên minh công – nông.",
+          "sgkCitation": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 9",
+          "estimatedMinutes": 2
+        }
       }
     ],
     "cameraKeyframes": [
@@ -362,7 +376,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 3,
+    "revision": 4,
     "id": "bai-1-lien-xo",
     "era": "1918–1945",
     "title": "Bài 1. Nước Nga và Liên Xô từ năm 1918 đến năm 1945",
@@ -772,11 +786,21 @@
     },
     "coverImage": "lessons/bai-1-lien-xo.webp",
     "povConfig": {
+      "filmTitle": "Nhật ký của A-lếch-xây: Nước Nga & Liên Xô (1918–1945)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 18,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 7,
+        "totalMin": 40
+      },
       "narrator": {
         "name": "A-lếch-xây",
         "role": "Phóng viên trẻ tại Mát-xcơ-va",
         "era": "1918–1945",
-        "location": "Mát-xcơ-va, Liên Xô",
+        "location": "Mát-xcơ-va, nước Nga & Liên Xô",
         "portraits": {
           "worried": "assets/pov/bai-1-lien-xo/alexei-worried.webp",
           "determined": "assets/pov/bai-1-lien-xo/alexei-determined.webp",
@@ -986,7 +1010,547 @@
           "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp"
         }
       ],
-      "filmTitle": "Nhật ký của A-lếch-xây (1918–1945)"
+      "scenes40m": [
+        {
+          "year": "1918",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Nước Nga vượt qua nội chiến và Cộng sản thời chiến (1918–1920)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Nước Nga vượt qua nội chiến và Cộng sản thời chiến (1918–1920) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là A-lếch-xây, Phóng viên trẻ tại Mát-xcơ-va. Bên bàn gỗ nhỏ gần quảng trường đỏ phủ tuyết tại Mát-xcơ-va, tôi bắt đầu ghi chép lại giai đoạn 1918–1920. Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Nông nghiệp và công nghiệp sa sút, thương mại bế tắc. Nội chiến nổ ra do lực lượng Bạch vệ chống phá cùng sự can thiệp của các nước đế quốc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1918: Nội chiến bắt đầu; thực hiện chính sách cộng sản thời chiến (triển khai từ năm 1919). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ năm 1918 đến năm 1945, nước Nga Xô viết và Liên bang Xô viết đã trải qua những giai đoạn phát triển trọng yếu: vượt qua nội chiến và sự can thiệp của đế quốc, thực hiện Chính sách kinh tế mới (NEP), thành lập Liên Xô năm 1922, hoàn thành hai kế hoạch 5 năm công nghiệp hoá và bước vào cuộc chiến tranh vệ quốc năm 1941.",
+          "narration": "Tôi là A-lếch-xây, Phóng viên trẻ tại Mát-xcơ-va. Bên bàn gỗ nhỏ gần quảng trường đỏ phủ tuyết tại Mát-xcơ-va, tôi bắt đầu ghi chép lại giai đoạn 1918–1920. Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Nông nghiệp và công nghiệp sa sút, thương mại bế tắc. Nội chiến nổ ra do lực lượng Bạch vệ chống phá cùng sự can thiệp của các nước đế quốc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1918: Nội chiến bắt đầu; thực hiện chính sách cộng sản thời chiến (triển khai từ năm 1919). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ năm 1918 đến năm 1945, nước Nga Xô viết và Liên bang Xô viết đã trải qua những giai đoạn phát triển trọng yếu: vượt qua nội chiến và sự can thiệp của đế quốc, thực hiện Chính sách kinh tế mới (NEP), thành lập Liên Xô năm 1922, hoàn thành hai kế hoạch 5 năm công nghiệp hoá và bước vào cuộc chiến tranh vệ quốc năm 1941.",
+          "quickSummaryNarration": "Tôi là A-lếch-xây: bước vào 1918–1920, tôi chứng kiến bối cảnh dẫn tới nước nga vượt qua nội chiến và cộng sản thời chiến (1918–1920). Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "nep_market",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-01.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1918",
+            "subtext": "Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1918",
+              "detail": "Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 8–9",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 8–9",
+          "durationSec": 77
+        },
+        {
+          "year": "1920",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Nước Nga vượt qua nội chiến và Cộng sản thời chiến (1918–1920)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Nước Nga vượt qua nội chiến và Cộng sản thời chiến (1918–1920) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1918–1920, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực cho Hồng quân. Sau nội chiến (đến năm 1921), đất nước bước vào hoà bình nhưng còn rất khó khăn. Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP) do V. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1918: Nội chiến bắt đầu; thực hiện chính sách cộng sản thời chiến (triển khai từ năm 1919). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1920: Nội chiến chấm dứt (theo dòng thời gian của bài).",
+          "narration": "Giữa tâm điểm của 1918–1920, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực cho Hồng quân. Sau nội chiến (đến năm 1921), đất nước bước vào hoà bình nhưng còn rất khó khăn. Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP) do V. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1918: Nội chiến bắt đầu; thực hiện chính sách cộng sản thời chiến (triển khai từ năm 1919). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1920: Nội chiến chấm dứt (theo dòng thời gian của bài).",
+          "quickSummaryNarration": "Giữa tâm điểm 1920, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "nep_market",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-02.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1920",
+            "subtext": "Mốc 1918: Nội chiến bắt đầu; thực hiện chính sách cộng sản thời chiến (triển"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1920",
+              "detail": "Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP), do V. I. Lênin khởi xướng... Cuối năm 1922, Liên Xô thành lập, gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Cộng hoà Ngoại Cáp-ca-dơ.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 8–9",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 8–9",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 8–9",
+          "durationSec": 66
+        },
+        {
+          "year": "1920",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Nước Nga vượt qua nội chiến và Cộng sản thời chiến (1918–1920)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Nước Nga vượt qua nội chiến và Cộng sản thời chiến (1918–1920) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1918–1920, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lênin khởi xướng: bãi bỏ trưng thu lương thực thừa thay bằng thu thuế; nhà nước giữ các ngành then chốt nhưng cho tư nhân thuê hoặc xây dựng nhà máy, nông trang quy mô nhỏ và khuyến khích đầu tư nước ngoài; tư nhân được tự do buôn bán. Nhờ đó, sản xuất hồi phục dần, chính trị và xã hội ổn định. Cuối năm 1922, Liên Xô thành lập gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Ngoại Cáp-ca-dơ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nước Nga vượt qua nội chiến, phục hồi kinh tế với NEP và thành lập Liên bang Xô viết cuối năm 1922.",
+          "narration": "Khi khép lại chặng đường 1918–1920, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lênin khởi xướng: bãi bỏ trưng thu lương thực thừa thay bằng thu thuế; nhà nước giữ các ngành then chốt nhưng cho tư nhân thuê hoặc xây dựng nhà máy, nông trang quy mô nhỏ và khuyến khích đầu tư nước ngoài; tư nhân được tự do buôn bán. Nhờ đó, sản xuất hồi phục dần, chính trị và xã hội ổn định. Cuối năm 1922, Liên Xô thành lập gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Ngoại Cáp-ca-dơ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nước Nga vượt qua nội chiến, phục hồi kinh tế với NEP và thành lập Liên bang Xô viết cuối năm 1922.",
+          "quickSummaryNarration": "Khép lại chặng 1920, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "nep_market",
+          "imageUrl": "lessons/bai-1-lien-xo.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 8–9",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao Nhà nước Xô viết phải ban hành Chính sách cộng sản thời chiến (1919) trong bối cảnh nội chiến 1918–1920?",
+            "discussionHint": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+            "sgkCitation": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 8–9",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 8–9",
+          "durationSec": 76
+        },
+        {
+          "year": "1921",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Chính sách kinh tế mới NEP — Bước ngoặt hồi sinh (1921)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Chính sách kinh tế mới NEP — Bước ngoặt hồi sinh (1921) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. chính sách kinh tế mới nep — bước ngoặt hồi sinh (1921), tôi — A-lếch-xây — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1921. Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Nông nghiệp và công nghiệp sa sút, thương mại bế tắc. Nội chiến nổ ra do lực lượng Bạch vệ chống phá cùng sự can thiệp của các nước đế quốc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1921: Thực hiện Chính sách kinh tế mới (NEP). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ năm 1918 đến năm 1945, nước Nga Xô viết và Liên bang Xô viết đã trải qua những giai đoạn phát triển trọng yếu: vượt qua nội chiến và sự can thiệp của đế quốc, thực hiện Chính sách kinh tế mới (NEP), thành lập Liên Xô năm 1922, hoàn thành hai kế hoạch 5 năm công nghiệp hoá và bước vào cuộc chiến tranh vệ quốc năm 1941.",
+          "narration": "Bước sang chương 2. chính sách kinh tế mới nep — bước ngoặt hồi sinh (1921), tôi — A-lếch-xây — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1921. Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Nông nghiệp và công nghiệp sa sút, thương mại bế tắc. Nội chiến nổ ra do lực lượng Bạch vệ chống phá cùng sự can thiệp của các nước đế quốc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1921: Thực hiện Chính sách kinh tế mới (NEP). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ năm 1918 đến năm 1945, nước Nga Xô viết và Liên bang Xô viết đã trải qua những giai đoạn phát triển trọng yếu: vượt qua nội chiến và sự can thiệp của đế quốc, thực hiện Chính sách kinh tế mới (NEP), thành lập Liên Xô năm 1922, hoàn thành hai kế hoạch 5 năm công nghiệp hoá và bước vào cuộc chiến tranh vệ quốc năm 1941.",
+          "quickSummaryNarration": "Tôi là A-lếch-xây: bước vào 1921, tôi chứng kiến bối cảnh dẫn tới chính sách kinh tế mới nep — bước ngoặt hồi sinh (1921). Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "nep_market",
+          "imageUrl": "lessons/bai-1-lien-xo.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1921",
+            "subtext": "Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1921",
+              "detail": "Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 9",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 9",
+          "durationSec": 75
+        },
+        {
+          "year": "1921",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Chính sách kinh tế mới NEP — Bước ngoặt hồi sinh (1921)",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Chính sách kinh tế mới NEP — Bước ngoặt hồi sinh (1921) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1921, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực cho Hồng quân. Sau nội chiến (đến năm 1921), đất nước bước vào hoà bình nhưng còn rất khó khăn. Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP) do V. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1921: Thực hiện Chính sách kinh tế mới (NEP). Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP), do V. I. Lênin khởi xướng... Cuối năm 1922, Liên Xô thành lập, gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Cộng hoà Ngoại Cáp-ca-dơ.”.",
+          "narration": "Giữa tâm điểm của 1921, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực cho Hồng quân. Sau nội chiến (đến năm 1921), đất nước bước vào hoà bình nhưng còn rất khó khăn. Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP) do V. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1921: Thực hiện Chính sách kinh tế mới (NEP). Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP), do V. I. Lênin khởi xướng... Cuối năm 1922, Liên Xô thành lập, gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Cộng hoà Ngoại Cáp-ca-dơ.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1921, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "nep_market",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-03.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1921",
+            "subtext": "Mốc 1921: Thực hiện Chính sách kinh tế mới (NEP)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1921",
+              "detail": "Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP), do V. I. Lênin khởi xướng... Cuối năm 1922, Liên Xô thành lập, gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Cộng hoà Ngoại Cáp-ca-dơ.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 9",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tháng 3-1921, V. I. Lênin khởi xướng Chính sách kinh tế mới (NEP), phục hồi sản xuất và củng cố liên minh công – nông.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 9",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 9",
+          "durationSec": 73
+        },
+        {
+          "year": "1921",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Chính sách kinh tế mới NEP — Bước ngoặt hồi sinh (1921)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Chính sách kinh tế mới NEP — Bước ngoặt hồi sinh (1921) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1921, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lênin khởi xướng: bãi bỏ trưng thu lương thực thừa thay bằng thu thuế; nhà nước giữ các ngành then chốt nhưng cho tư nhân thuê hoặc xây dựng nhà máy, nông trang quy mô nhỏ và khuyến khích đầu tư nước ngoài; tư nhân được tự do buôn bán. Nhờ đó, sản xuất hồi phục dần, chính trị và xã hội ổn định. Cuối năm 1922, Liên Xô thành lập gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Ngoại Cáp-ca-dơ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 3-1921, V. I. Lênin khởi xướng Chính sách kinh tế mới (NEP), phục hồi sản xuất và củng cố liên minh công – nông. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nước Nga vượt qua nội chiến, phục hồi kinh tế với NEP và thành lập Liên bang Xô viết cuối năm 1922.",
+          "narration": "Khi khép lại chặng đường 1921, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lênin khởi xướng: bãi bỏ trưng thu lương thực thừa thay bằng thu thuế; nhà nước giữ các ngành then chốt nhưng cho tư nhân thuê hoặc xây dựng nhà máy, nông trang quy mô nhỏ và khuyến khích đầu tư nước ngoài; tư nhân được tự do buôn bán. Nhờ đó, sản xuất hồi phục dần, chính trị và xã hội ổn định. Cuối năm 1922, Liên Xô thành lập gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Ngoại Cáp-ca-dơ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 3-1921, V. I. Lênin khởi xướng Chính sách kinh tế mới (NEP), phục hồi sản xuất và củng cố liên minh công – nông. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nước Nga vượt qua nội chiến, phục hồi kinh tế với NEP và thành lập Liên bang Xô viết cuối năm 1922.",
+          "quickSummaryNarration": "Khép lại chặng 1921, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 3-1921, V. I. Lênin khởi xướng Chính sách kinh tế mới (NEP), phục hồi sản xuất và củng cố liên minh công – nông.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "nep_market",
+          "imageUrl": "lessons/bai-1-lien-xo.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Tháng 3-1921, V. I. Lênin khởi xướng Chính sách kinh tế mới (NEP), phục hồi "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tháng 3-1921, V. I. Lênin khởi xướng Chính sách kinh tế mới (NEP), phục hồi sản xuất và củng cố liên minh công – nông.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 9",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Điểm khác biệt cốt lõi giữa Chính sách kinh tế mới (NEP, 1921) với Chính sách cộng sản thời chiến là gì và tác động ra sao?",
+            "discussionHint": "Tháng 3-1921, V. I. Lênin khởi xướng Chính sách kinh tế mới (NEP), phục hồi sản xuất và củng cố liên minh công – nông.",
+            "sgkCitation": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 9",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1, trang 9",
+          "durationSec": 77
+        },
+        {
+          "year": "1922",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (1922)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (1922) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. thành lập liên bang cộng hoà xã hội chủ nghĩa xô viết (1922), tôi — A-lếch-xây — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1922. Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Nông nghiệp và công nghiệp sa sút, thương mại bế tắc. Nội chiến nổ ra do lực lượng Bạch vệ chống phá cùng sự can thiệp của các nước đế quốc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1922: Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ năm 1918 đến năm 1945, nước Nga Xô viết và Liên bang Xô viết đã trải qua những giai đoạn phát triển trọng yếu: vượt qua nội chiến và sự can thiệp của đế quốc, thực hiện Chính sách kinh tế mới (NEP), thành lập Liên Xô năm 1922, hoàn thành hai kế hoạch 5 năm công nghiệp hoá và bước vào cuộc chiến tranh vệ quốc năm 1941.",
+          "narration": "Bước sang chương 3. thành lập liên bang cộng hoà xã hội chủ nghĩa xô viết (1922), tôi — A-lếch-xây — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1922. Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Nông nghiệp và công nghiệp sa sút, thương mại bế tắc. Nội chiến nổ ra do lực lượng Bạch vệ chống phá cùng sự can thiệp của các nước đế quốc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1922: Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ năm 1918 đến năm 1945, nước Nga Xô viết và Liên bang Xô viết đã trải qua những giai đoạn phát triển trọng yếu: vượt qua nội chiến và sự can thiệp của đế quốc, thực hiện Chính sách kinh tế mới (NEP), thành lập Liên Xô năm 1922, hoàn thành hai kế hoạch 5 năm công nghiệp hoá và bước vào cuộc chiến tranh vệ quốc năm 1941.",
+          "quickSummaryNarration": "Tôi là A-lếch-xây: bước vào 1922, tôi chứng kiến bối cảnh dẫn tới thành lập liên bang cộng hoà xã hội chủ nghĩa xô viết (1922). Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "nep_market",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-04.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1922",
+            "subtext": "Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1922",
+              "detail": "Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1–2, trang 9–10",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1–2, trang 9–10",
+          "durationSec": 78
+        },
+        {
+          "year": "1922",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (1922)",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (1922) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1922, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực cho Hồng quân. Sau nội chiến (đến năm 1921), đất nước bước vào hoà bình nhưng còn rất khó khăn. Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP) do V. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1922: Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô). Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP), do V. I. Lênin khởi xướng... Cuối năm 1922, Liên Xô thành lập, gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Cộng hoà Ngoại Cáp-ca-dơ.”.",
+          "narration": "Giữa tâm điểm của 1922, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực cho Hồng quân. Sau nội chiến (đến năm 1921), đất nước bước vào hoà bình nhưng còn rất khó khăn. Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP) do V. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1922: Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô). Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP), do V. I. Lênin khởi xướng... Cuối năm 1922, Liên Xô thành lập, gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Cộng hoà Ngoại Cáp-ca-dơ.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1922, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "nep_market",
+          "imageUrl": "lessons/bai-1-lien-xo.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1922",
+            "subtext": "Mốc 1922: Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1922",
+              "detail": "Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP), do V. I. Lênin khởi xướng... Cuối năm 1922, Liên Xô thành lập, gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Cộng hoà Ngoại Cáp-ca-dơ.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1–2, trang 9–10",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Cuối năm 1922, Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1–2, trang 9–10",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1–2, trang 9–10",
+          "durationSec": 75
+        },
+        {
+          "year": "1922",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (1922)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (1922) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1922, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lênin khởi xướng: bãi bỏ trưng thu lương thực thừa thay bằng thu thuế; nhà nước giữ các ngành then chốt nhưng cho tư nhân thuê hoặc xây dựng nhà máy, nông trang quy mô nhỏ và khuyến khích đầu tư nước ngoài; tư nhân được tự do buôn bán. Nhờ đó, sản xuất hồi phục dần, chính trị và xã hội ổn định. Cuối năm 1922, Liên Xô thành lập gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Ngoại Cáp-ca-dơ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Cuối năm 1922, Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nước Nga vượt qua nội chiến, phục hồi kinh tế với NEP và thành lập Liên bang Xô viết cuối năm 1922.",
+          "narration": "Khi khép lại chặng đường 1922, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lênin khởi xướng: bãi bỏ trưng thu lương thực thừa thay bằng thu thuế; nhà nước giữ các ngành then chốt nhưng cho tư nhân thuê hoặc xây dựng nhà máy, nông trang quy mô nhỏ và khuyến khích đầu tư nước ngoài; tư nhân được tự do buôn bán. Nhờ đó, sản xuất hồi phục dần, chính trị và xã hội ổn định. Cuối năm 1922, Liên Xô thành lập gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Ngoại Cáp-ca-dơ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Cuối năm 1922, Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nước Nga vượt qua nội chiến, phục hồi kinh tế với NEP và thành lập Liên bang Xô viết cuối năm 1922.",
+          "quickSummaryNarration": "Khép lại chặng 1922, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Cuối năm 1922, Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "nep_market",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-04.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Cuối năm 1922, Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô) chính t"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Cuối năm 1922, Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1–2, trang 9–10",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự ra đời của Liên bang Xô viết cuối năm 1922 với các nước cộng hoà đầu tiên có ý nghĩa gì đối với việc xây dựng và bảo vệ đất nước?",
+            "discussionHint": "Cuối năm 1922, Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập.",
+            "sgkCitation": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1–2, trang 9–10",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 1–2, trang 9–10",
+          "durationSec": 75
+        },
+        {
+          "year": "1928",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Hai kế hoạch 5 năm công nghiệp hoá & tập thể hoá (1925–1937)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Hai kế hoạch 5 năm công nghiệp hoá & tập thể hoá (1925–1937) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. hai kế hoạch 5 năm công nghiệp hoá & tập thể hoá (1925–1937), tôi — A-lếch-xây — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1925–1937. Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp hoá xã hội chủ nghĩa, trọng tâm là công nghiệp nặng, chuyển từ kinh tế nông nghiệp cá thể nhỏ sang kinh tế tập thể lớn. Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu vượt bậc: năm 1937, sản lượng công nghiệp nặng vươn lên đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ); nhà máy thuỷ điện Đni-ép xây dựng từ năm 1927 trở thành đập thuỷ điện lớn nhất châu Âu. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1928: Bắt đầu công nghiệp hoá (kế hoạch 5 năm lần thứ nhất, 1928–1932).",
+          "narration": "Bước sang chương 4. hai kế hoạch 5 năm công nghiệp hoá & tập thể hoá (1925–1937), tôi — A-lếch-xây — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1925–1937. Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp hoá xã hội chủ nghĩa, trọng tâm là công nghiệp nặng, chuyển từ kinh tế nông nghiệp cá thể nhỏ sang kinh tế tập thể lớn. Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu vượt bậc: năm 1937, sản lượng công nghiệp nặng vươn lên đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ); nhà máy thuỷ điện Đni-ép xây dựng từ năm 1927 trở thành đập thuỷ điện lớn nhất châu Âu. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1928: Bắt đầu công nghiệp hoá (kế hoạch 5 năm lần thứ nhất, 1928–1932).",
+          "quickSummaryNarration": "Tôi là A-lếch-xây: bước vào 1925–1937, tôi chứng kiến bối cảnh dẫn tới hai kế hoạch 5 năm công nghiệp hoá & tập thể hoá (1925–1937). Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp hoá xã hội chủ nghĩa, trọng tâm là công nghiệp nặng, chuyển từ kinh tế.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-05.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1928",
+            "subtext": "Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp h"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1928",
+              "detail": "Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp hoá xã hội chủ nghĩa, trọng tâm là công nghiệp nặng, chuyển từ kinh tế nông nghiệp cá thể nhỏ sang kinh tế tập thể lớn.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 10–11",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 10–11",
+          "durationSec": 66
+        },
+        {
+          "year": "1933–1937",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Hai kế hoạch 5 năm công nghiệp hoá & tập thể hoá (1925–1937)",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Hai kế hoạch 5 năm công nghiệp hoá & tập thể hoá (1925–1937) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1925–1937, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về nông nghiệp, tập thể hoá thành công với nông trang tập thể và nông trường quốc doanh. Về văn hoá – xã hội, Liên Xô xoá nạn mù chữ, phổ cập tiểu học cả nước và trung học cơ sở ở thành phố; xoá bỏ giai cấp bóc lột, củng cố khối liên minh công – nông. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1928: Bắt đầu công nghiệp hoá (kế hoạch 5 năm lần thứ nhất, 1928–1932). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1933–1937: Kế hoạch 5 năm lần thứ hai. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu và trở thành cường quốc công nghiệp đứng đầu châu Âu, đứng thứ hai thế giới (sau Mỹ)... Hạn chế: tập thể hoá nông nghiệp quá nhanh khi nông dân chưa sẵn sàng; đầu tư cho công nghiệp nhẹ quá thấp.”.",
+          "narration": "Giữa tâm điểm của 1925–1937, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về nông nghiệp, tập thể hoá thành công với nông trang tập thể và nông trường quốc doanh. Về văn hoá – xã hội, Liên Xô xoá nạn mù chữ, phổ cập tiểu học cả nước và trung học cơ sở ở thành phố; xoá bỏ giai cấp bóc lột, củng cố khối liên minh công – nông. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1928: Bắt đầu công nghiệp hoá (kế hoạch 5 năm lần thứ nhất, 1928–1932). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1933–1937: Kế hoạch 5 năm lần thứ hai. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu và trở thành cường quốc công nghiệp đứng đầu châu Âu, đứng thứ hai thế giới (sau Mỹ)... Hạn chế: tập thể hoá nông nghiệp quá nhanh khi nông dân chưa sẵn sàng; đầu tư cho công nghiệp nhẹ quá thấp.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1933–1937, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Về nông nghiệp, tập thể hoá thành công với nông trang tập thể và nông trường quốc doanh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-06.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1933–1937",
+            "subtext": "Mốc 1928: Bắt đầu công nghiệp hoá (kế hoạch 5 năm lần thứ nhất, 1928–1932)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1933–1937",
+              "detail": "Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu và trở thành cường quốc công nghiệp đứng đầu châu Âu, đứng thứ hai thế giới (sau Mỹ)... Hạn chế: tập thể hoá nông nghiệp quá nhanh khi nông dân chưa sẵn sàng; đầu tư cho công nghiệp nhẹ quá thấp.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 10–11",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Đến năm 1937, Liên Xô trở thành cường quốc công nghiệp đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ).",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 10–11",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 10–11",
+          "durationSec": 82
+        },
+        {
+          "year": "1933–1937",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Hai kế hoạch 5 năm công nghiệp hoá & tập thể hoá (1925–1937)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Hai kế hoạch 5 năm công nghiệp hoá & tập thể hoá (1925–1937) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1925–1937, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tuy nhiên, tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp. Năm 1941, khi phát xít Đức xâm lược, Liên Xô tạm dừng kế hoạch 5 năm lần thứ ba để tiến hành cuộc chiến tranh vệ quốc. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Đến năm 1937, Liên Xô trở thành cường quốc công nghiệp đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Công nghiệp hoá và tập thể hoá đưa Liên Xô thành cường quốc công nghiệp trước khi bước vào Chiến tranh vệ quốc (1941).",
+          "narration": "Khi khép lại chặng đường 1925–1937, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tuy nhiên, tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp. Năm 1941, khi phát xít Đức xâm lược, Liên Xô tạm dừng kế hoạch 5 năm lần thứ ba để tiến hành cuộc chiến tranh vệ quốc. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Đến năm 1937, Liên Xô trở thành cường quốc công nghiệp đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Công nghiệp hoá và tập thể hoá đưa Liên Xô thành cường quốc công nghiệp trước khi bước vào Chiến tranh vệ quốc (1941).",
+          "quickSummaryNarration": "Khép lại chặng 1933–1937, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đến năm 1937, Liên Xô trở thành cường quốc công nghiệp đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ).",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-1-lien-xo.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Đến năm 1937, Liên Xô trở thành cường quốc công nghiệp đứng đầu châu Âu và đ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Đến năm 1937, Liên Xô trở thành cường quốc công nghiệp đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ).",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 10–11",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Qua hai kế hoạch 5 năm (1928–1937), Liên Xô đạt những thành tựu nổi bật nào và còn tồn tại hạn chế gì theo SGK?",
+            "discussionHint": "Đến năm 1937, Liên Xô trở thành cường quốc công nghiệp đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ).",
+            "sgkCitation": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 10–11",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 10–11",
+          "durationSec": 66
+        },
+        {
+          "year": "1941",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Cuộc Chiến tranh vệ quốc vĩ đại và thắng lợi lịch sử (1941–1945)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Cuộc Chiến tranh vệ quốc vĩ đại và thắng lợi lịch sử (1941–1945) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. cuộc chiến tranh vệ quốc vĩ đại và thắng lợi lịch sử (1941–1945), tôi — A-lếch-xây — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1941–1945. Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp hoá xã hội chủ nghĩa, trọng tâm là công nghiệp nặng, chuyển từ kinh tế nông nghiệp cá thể nhỏ sang kinh tế tập thể lớn. Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu vượt bậc: năm 1937, sản lượng công nghiệp nặng vươn lên đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ); nhà máy thuỷ điện Đni-ép xây dựng từ năm 1927 trở thành đập thuỷ điện lớn nhất châu Âu. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1941: Bắt đầu cuộc chiến tranh vệ quốc (phát xít Đức xâm lược).",
+          "narration": "Bước sang chương 5. cuộc chiến tranh vệ quốc vĩ đại và thắng lợi lịch sử (1941–1945), tôi — A-lếch-xây — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1941–1945. Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp hoá xã hội chủ nghĩa, trọng tâm là công nghiệp nặng, chuyển từ kinh tế nông nghiệp cá thể nhỏ sang kinh tế tập thể lớn. Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu vượt bậc: năm 1937, sản lượng công nghiệp nặng vươn lên đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ); nhà máy thuỷ điện Đni-ép xây dựng từ năm 1927 trở thành đập thuỷ điện lớn nhất châu Âu. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1941: Bắt đầu cuộc chiến tranh vệ quốc (phát xít Đức xâm lược).",
+          "quickSummaryNarration": "Tôi là A-lếch-xây: bước vào 1941–1945, tôi chứng kiến bối cảnh dẫn tới cuộc chiến tranh vệ quốc vĩ đại và thắng lợi lịch sử (1941–1945). Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp hoá xã hội chủ nghĩa, trọng tâm là công nghiệp nặng, chuyển từ kinh tế.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1941",
+            "subtext": "Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp h"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1941",
+              "detail": "Tháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp hoá xã hội chủ nghĩa, trọng tâm là công nghiệp nặng, chuyển từ kinh tế nông nghiệp cá thể nhỏ sang kinh tế tập thể lớn.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 11",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 11",
+          "durationSec": 66
+        },
+        {
+          "year": "1945",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Cuộc Chiến tranh vệ quốc vĩ đại và thắng lợi lịch sử (1941–1945)",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Cuộc Chiến tranh vệ quốc vĩ đại và thắng lợi lịch sử (1941–1945) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1941–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về nông nghiệp, tập thể hoá thành công với nông trang tập thể và nông trường quốc doanh. Về văn hoá – xã hội, Liên Xô xoá nạn mù chữ, phổ cập tiểu học cả nước và trung học cơ sở ở thành phố; xoá bỏ giai cấp bóc lột, củng cố khối liên minh công – nông. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1941: Bắt đầu cuộc chiến tranh vệ quốc (phát xít Đức xâm lược). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945: Chiến tranh vệ quốc kết thúc thắng lợi. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu và trở thành cường quốc công nghiệp đứng đầu châu Âu, đứng thứ hai thế giới (sau Mỹ)... Hạn chế: tập thể hoá nông nghiệp quá nhanh khi nông dân chưa sẵn sàng; đầu tư cho công nghiệp nhẹ quá thấp.”.",
+          "narration": "Giữa tâm điểm của 1941–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về nông nghiệp, tập thể hoá thành công với nông trang tập thể và nông trường quốc doanh. Về văn hoá – xã hội, Liên Xô xoá nạn mù chữ, phổ cập tiểu học cả nước và trung học cơ sở ở thành phố; xoá bỏ giai cấp bóc lột, củng cố khối liên minh công – nông. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1941: Bắt đầu cuộc chiến tranh vệ quốc (phát xít Đức xâm lược). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945: Chiến tranh vệ quốc kết thúc thắng lợi. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu và trở thành cường quốc công nghiệp đứng đầu châu Âu, đứng thứ hai thế giới (sau Mỹ)... Hạn chế: tập thể hoá nông nghiệp quá nhanh khi nông dân chưa sẵn sàng; đầu tư cho công nghiệp nhẹ quá thấp.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1945, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Về nông nghiệp, tập thể hoá thành công với nông trang tập thể và nông trường quốc doanh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1945",
+            "subtext": "Mốc 1941: Bắt đầu cuộc chiến tranh vệ quốc (phát xít Đức xâm lược)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1945",
+              "detail": "Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu và trở thành cường quốc công nghiệp đứng đầu châu Âu, đứng thứ hai thế giới (sau Mỹ)... Hạn chế: tập thể hoá nông nghiệp quá nhanh khi nông dân chưa sẵn sàng; đầu tư cho công nghiệp nhẹ quá thấp.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 11",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Hạn chế lịch sử: Tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 11",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 11",
+          "durationSec": 82
+        },
+        {
+          "year": "1945",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Cuộc Chiến tranh vệ quốc vĩ đại và thắng lợi lịch sử (1941–1945)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Cuộc Chiến tranh vệ quốc vĩ đại và thắng lợi lịch sử (1941–1945) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1941–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tuy nhiên, tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp. Năm 1941, khi phát xít Đức xâm lược, Liên Xô tạm dừng kế hoạch 5 năm lần thứ ba để tiến hành cuộc chiến tranh vệ quốc. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hạn chế lịch sử: Tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Công nghiệp hoá và tập thể hoá đưa Liên Xô thành cường quốc công nghiệp trước khi bước vào Chiến tranh vệ quốc (1941).",
+          "narration": "Khi khép lại chặng đường 1941–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tuy nhiên, tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp. Năm 1941, khi phát xít Đức xâm lược, Liên Xô tạm dừng kế hoạch 5 năm lần thứ ba để tiến hành cuộc chiến tranh vệ quốc. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hạn chế lịch sử: Tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Công nghiệp hoá và tập thể hoá đưa Liên Xô thành cường quốc công nghiệp trước khi bước vào Chiến tranh vệ quốc (1941).",
+          "quickSummaryNarration": "Khép lại chặng 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hạn chế lịch sử: Tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-1-lien-xo.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Hạn chế lịch sử: Tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Hạn chế lịch sử: Tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp.",
+              "pageRef": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 11",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao Liên Xô phải tạm dừng kế hoạch 5 năm lần thứ ba vào năm 1941 và chiến thắng năm 1945 có ý nghĩa như thế nào?",
+            "discussionHint": "Hạn chế lịch sử: Tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp.",
+            "sgkCitation": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 11",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "SGK Lịch sử & Địa lí 9 (CTST), Bài 1, mục 2, trang 11",
+          "durationSec": 66
+        }
+      ]
     }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 18,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 7,
+    "totalMin": 40
   }
 }

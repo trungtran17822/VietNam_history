@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam)",
   "era": "1939–1945",
-  "revision": 2,
+  "revision": 3,
   "timeline": [
     {
       "year": "1938",
@@ -120,45 +120,85 @@
         "order": 0,
         "timeLabel": "1938–1939",
         "title": "Mục 1. Nguyên nhân bùng nổ",
-        "visualCue": "lessons/bai-4-chien-tranh-the-gioi-2-step-1.webp",
+        "visualCue": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1939 (23-8), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+        "chapterCheckpoint": {
+          "prompt": "Chính sách nào của Anh, Pháp trước chiến tranh góp phần tạo điều kiện cho Đức bành trướng? (Gợi ý thảo luận lớp học sau Chương 1. Mục 1. Nguyên nhân bùng nổ)",
+          "discussionHint": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 0
+        }
       },
       {
         "id": "sec-2",
         "order": 1,
         "timeLabel": "1939–1941",
         "title": "Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941)",
-        "visualCue": "lessons/bai-4-chien-tranh-the-gioi-2-step-2.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-07.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1941 (22-6), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến tranh thế giới thứ hai chính thức bùng nổ.",
+        "chapterCheckpoint": {
+          "prompt": "Chính sách đối ngoại chủ đạo của Mỹ đối với châu Âu trước năm 1941 là gì? (Gợi ý thảo luận lớp học sau Chương 2. Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941))",
+          "discussionHint": "Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến tranh thế giới thứ hai chính thức bùng nổ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 1
+        }
       },
       {
         "id": "sec-3",
         "order": 2,
         "timeLabel": "1942–1945",
         "title": "Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945)",
-        "visualCue": "lessons/bai-4-chien-tranh-the-gioi-2-step-3.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-08.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1942 (11) – 1943 (2), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến.",
+        "chapterCheckpoint": {
+          "prompt": "Ngày 23-8-1939, sự kiện ngoại giao nổi bật nào đã diễn ra? (Gợi ý thảo luận lớp học sau Chương 3. Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945))",
+          "discussionHint": "Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 2
+        }
       },
       {
         "id": "sec-4",
         "order": 3,
         "timeLabel": "1939–1945",
         "title": "Mục 3. Hậu quả của Chiến tranh thế giới thứ hai",
-        "visualCue": "lessons/bai-4-chien-tranh-the-gioi-2-step-4.webp",
+        "visualCue": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1945 (30-4), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu.",
+        "chapterCheckpoint": {
+          "prompt": "Chiến tranh thế giới thứ hai bùng nổ khi nào và bằng sự kiện gì? (Gợi ý thảo luận lớp học sau Chương 4. Mục 3. Hậu quả của Chiến tranh thế giới thứ hai)",
+          "discussionHint": "Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
       },
       {
         "id": "sec-5",
         "order": 4,
         "timeLabel": "1945",
         "title": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh",
-        "visualCue": "lessons/bai-4-chien-tranh-the-gioi-2-step-5.webp",
+        "visualCue": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1945 (15-8), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện nào buộc nước Mỹ phải từ bỏ chính sách biệt lập và chính thức tham chiến? (Gợi ý thảo luận lớp học sau Chương 5. Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh)",
+          "discussionHint": "Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       }
     ],
     "cameraKeyframes": [
@@ -599,7 +639,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 2,
+    "revision": 3,
     "id": "bai-4-chien-tranh-the-gioi-2",
     "era": "1939–1945",
     "factions": {
@@ -1440,6 +1480,1046 @@
       },
       "encouragingConclusion": "Trận Xta-lin-grát là biểu tượng bất diệt cho ý chí kiên cường bảo vệ Tổ quốc và chiến thắng của công lí trước chủ nghĩa phát xít."
     },
-    "coverImage": "lessons/bai-4-chien-tranh-the-gioi-2.webp"
+    "coverImage": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+    "povConfig": {
+      "filmTitle": "Hồ sơ chiến trường của Éc-nét: Thế chiến thứ hai (1939–1945)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 18,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 7,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Éc-nét Vô-lơ",
+        "role": "Thông tín viên mặt trận châu Âu – Thái Bình Dương",
+        "era": "1939–1945",
+        "location": "Châu Âu, Xta-lin-grát & Thái Bình Dương"
+      },
+      "scenes": [
+        {
+          "year": "1938",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1. Nguyên nhân bùng nổ — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1938, tôi chứng kiến Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thôn tính một phần Tiệp Khắc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1938, tôi chứng kiến Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thôn tính một phần Tiệp Khắc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1938",
+            "subtext": "Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thô"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1938",
+              "detail": "Sau chiến tranh thế giới thứ nhất, mâu thuẫn sâu sắc về thị trường và thuộc địa giữa các nước đế quốc càng bị khoét sâu bởi cuộc đại suy thoái 1929–1933.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1939 (3)",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Mục 1. Nguyên nhân bùng nổ — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1939 (3), tôi chứng kiến Đức chiếm hoàn toàn Tiệp Khắc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1939 (3), tôi chứng kiến Đức chiếm hoàn toàn Tiệp Khắc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1939 (3)",
+            "subtext": "Đức chiếm hoàn toàn Tiệp Khắc"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1939 (3)",
+              "detail": "Khi đối phó với Đức, Anh và Pháp theo đường lối thoả hiệp, còn Mỹ giữ chính sách biệt lập... Ngày 1-9-1939 Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến với Đức, chiến tranh bùng nổ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1939 (23-8)",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1. Nguyên nhân bùng nổ — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1939 (23-8), tôi chứng kiến Liên Xô kí Hiệp ước không xâm phạm nhau với Đức. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1939 (23-8), tôi chứng kiến Liên Xô kí Hiệp ước không xâm phạm nhau với Đức. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1939 (23-8)",
+            "subtext": "Liên Xô kí Hiệp ước không xâm phạm nhau với Đức"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1939 (1-9)",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1939 (1-9), tôi chứng kiến Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ hai bùng nổ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1939 (1-9), tôi chứng kiến Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ hai bùng nổ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1939 (1-9)",
+            "subtext": "Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1939 (1-9)",
+              "detail": "Tháng 5-1940, quân Đức tổng tấn công ở phía tây, đánh chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy, rồi oanh tạc Luân Đôn nhưng không khuất phục được nước Anh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1940 (5)",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1940 (5), tôi chứng kiến Đức tổng tấn công ở phía tây, chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy; sau đó oanh tạc Anh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1940 (5), tôi chứng kiến Đức tổng tấn công ở phía tây, chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy; sau đó oanh tạc Anh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1940 (5)",
+            "subtext": "Đức tổng tấn công ở phía tây, chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạc"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1940 (5)",
+              "detail": "22-6-1941: Đức tấn công Liên Xô; trận chiến khốc liệt nhất diễn ra ở Lê-nin-grát và ngoại ô Mát-xcơ-va... 7-12-1941 tấn công Trân Châu Cảng, buộc Mỹ từ bỏ chính sách biệt lập và tham chiến.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1941 (22-6)",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1941 (22-6), tôi chứng kiến Đức tấn công Liên Xô. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1941 (22-6), tôi chứng kiến Đức tấn công Liên Xô. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "1941 (22-6)",
+            "subtext": "Đức tấn công Liên Xô"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến tranh thế giới thứ hai chính thức bùng nổ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1941 (7-12)",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1941 (7-12), tôi chứng kiến Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1941 (7-12), tôi chứng kiến Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1941 (7-12)",
+            "subtext": "Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1941 (7-12)",
+              "detail": "Ngày 1-1-1942, 26 quốc gia đứng đầu là Liên Xô, Mỹ, Anh kí Tuyên ngôn Liên hợp quốc chống phát xít, Khối Đồng minh chính thức ra đời.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1942 (1-1)",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1942 (1-1), tôi chứng kiến 26 quốc gia kí Tuyên ngôn Liên hợp quốc tại Oa-sinh-tơn, Khối Đồng minh ra đời. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1942 (1-1), tôi chứng kiến 26 quốc gia kí Tuyên ngôn Liên hợp quốc tại Oa-sinh-tơn, Khối Đồng minh ra đời. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1942 (1-1)",
+            "subtext": "26 quốc gia kí Tuyên ngôn Liên hợp quốc tại Oa-sinh-tơn, Khối Đồng minh ra"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1942 (6)",
+              "detail": "Trận Xta-lin-grát (11-1942 đến 2-1943): Liên Xô phản công thắng lợi, bao vây Tập đoàn quân số 6 của Đức; đây là bước ngoặt của chiến tranh. Lược đồ 4.4 thể hiện: mặt trận ngày 19-11-1942, mặt trận ngày 30-11-1942, các đạo quân Liên Xô phản công, đạo quân Đức giải vây, Tập đoàn quân số 6 của Đức bị bao vây.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1942 (6)",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1942 (6), tôi chứng kiến Nhật thất bại trước hải quân Mỹ ở đảo Mít-uây. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1942 (6), tôi chứng kiến Nhật thất bại trước hải quân Mỹ ở đảo Mít-uây. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "1942 (6)",
+            "subtext": "Nhật thất bại trước hải quân Mỹ ở đảo Mít-uây"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1942 (11) – 1943 (2)",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 3. Hậu quả của Chiến tranh thế giới thứ hai — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1942 (11) – 1943 (2), tôi chứng kiến Liên Xô phản công, thắng lợi ở Xta-lin-grát, tạo bước ngoặt cuộc chiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1942 (11) – 1943 (2), tôi chứng kiến Liên Xô phản công, thắng lợi ở Xta-lin-grát, tạo bước ngoặt cuộc chiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1942 (11) – 1943 (2)",
+            "subtext": "Liên Xô phản công, thắng lợi ở Xta-lin-grát, tạo bước ngoặt cuộc chiến"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1943 (giữa năm)",
+              "detail": "Chiến tranh thế giới thứ hai để lại hậu quả vô cùng thảm khốc cho nhân loại: khoảng gần 60 triệu người chết, 90 triệu người tàn tật, thiệt hại vật chất ước tính gấp 10 lần chiến tranh thế giới thứ nhất.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 11
+        },
+        {
+          "year": "1943 (giữa năm)",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Mục 3. Hậu quả của Chiến tranh thế giới thứ hai — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1943 (giữa năm), tôi chứng kiến Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1943 (giữa năm), tôi chứng kiến Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1943 (giữa năm)",
+            "subtext": "Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1944 (6-6)",
+              "detail": "Khoảng gần 60 triệu người chết, 90 triệu người tàn tật; thiệt hại vật chất gấp khoảng 10 lần chiến tranh thế giới thứ nhất... Hơn 6 triệu người Do Thái bị sát hại, hơn một nửa bị giết trong các trại tập trung của Đức Quốc xã. Thuật ngữ \"Holocaust\" chỉ nạn diệt chủng này.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 11
+        },
+        {
+          "year": "1944 (6-6)",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Mục 3. Hậu quả của Chiến tranh thế giới thứ hai — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1944 (6-6), tôi chứng kiến Liên quân Anh – Mỹ đổ bộ Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1944 (6-6), tôi chứng kiến Liên quân Anh – Mỹ đổ bộ Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "1944 (6-6)",
+            "subtext": "Liên quân Anh – Mỹ đổ bộ Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 11
+        },
+        {
+          "year": "1945 (30-4)",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (30-4), tôi chứng kiến Hồng quân Liên Xô tiến vào Béc-lin. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (30-4), tôi chứng kiến Hồng quân Liên Xô tiến vào Béc-lin. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1945 (30-4)",
+            "subtext": "Hồng quân Liên Xô tiến vào Béc-lin"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1945 (9-5)",
+              "detail": "Thắng lợi vĩ đại trước chủ nghĩa phát xít là kết tinh của tinh thần chiến đấu quả cảm vì chính nghĩa của nhân dân toàn thế giới, sự hi sinh to lớn của Hồng quân Liên Xô và liên quân Đồng minh cùng phong trào kháng chiến kiên cường ở các nước bị chiếm đóng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 11
+        },
+        {
+          "year": "1945 (9-5)",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (9-5), tôi chứng kiến Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (9-5), tôi chứng kiến Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1945 (9-5)",
+            "subtext": "Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1945 (8-8)",
+              "detail": "Liên Xô và các nước Đồng minh là lực lượng trụ cột, giữ vai trò quyết định; chiến công của Hồng quân làm suy yếu quân sự, kinh tế Đức, tạo điều kiện cho Đồng minh phản công. Liên Xô chịu nhiều mất mát nhất, khoảng 27 triệu người Xô viết thiệt mạng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 11
+        },
+        {
+          "year": "1945 (6 và 9-8)",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (6 và 9-8), tôi chứng kiến Mỹ thả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (6 và 9-8), tôi chứng kiến Mỹ thả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "1945 (6 và 9-8)",
+            "subtext": "Mỹ thả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 11
+        },
+        {
+          "year": "1945 (8-8)",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (8-8), tôi chứng kiến Hồng quân Liên Xô tấn công quân Nhật ở Đông Bắc Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (8-8), tôi chứng kiến Hồng quân Liên Xô tấn công quân Nhật ở Đông Bắc Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "1945 (8-8)",
+            "subtext": "Hồng quân Liên Xô tấn công quân Nhật ở Đông Bắc Trung Quốc"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 11
+        },
+        {
+          "year": "1945 (15-8)",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (15-8), tôi chứng kiến Nhật chấp nhận đầu hàng không điều kiện, chiến tranh thế giới thứ hai kết thúc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước sang mốc 1945 (15-8), tôi chứng kiến Nhật chấp nhận đầu hàng không điều kiện, chiến tranh thế giới thứ hai kết thúc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "1945 (15-8)",
+            "subtext": "Nhật chấp nhận đầu hàng không điều kiện, chiến tranh thế giới thứ hai kết "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1938",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1. Nguyên nhân bùng nổ",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1. Nguyên nhân bùng nổ — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Éc-nét Vô-lơ, Thông tín viên mặt trận châu Âu – Thái Bình Dương. Giữa tiếng còi báo động phòng không và những bản tin điện báo khẩn cấp từ các mặt trận, tôi bắt đầu ghi chép lại giai đoạn 1938–1939. Sau chiến tranh thế giới thứ nhất, mâu thuẫn sâu sắc về thị trường và thuộc địa giữa các nước đế quốc càng bị khoét sâu bởi cuộc đại suy thoái 1929–1933. Các nước phát xít Đức, I-ta-li-a, Nhật Bản ráo riết chuẩn bị chiến tranh chia lại thế giới. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1938: Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thôn tính một phần Tiệp Khắc. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Chiến tranh thế giới thứ hai (1939–1945) là thảm hoạ đẫm máu nhất trong lịch sử nhân loại, bắt nguồn từ tham vọng phân chia lại thế giới của khối phát xít Đức – I-ta-li-a – Nhật Bản và chính sách dung dưỡng thoả hiệp của các nước phương Tây.",
+          "narration": "Tôi là Éc-nét Vô-lơ, Thông tín viên mặt trận châu Âu – Thái Bình Dương. Giữa tiếng còi báo động phòng không và những bản tin điện báo khẩn cấp từ các mặt trận, tôi bắt đầu ghi chép lại giai đoạn 1938–1939. Sau chiến tranh thế giới thứ nhất, mâu thuẫn sâu sắc về thị trường và thuộc địa giữa các nước đế quốc càng bị khoét sâu bởi cuộc đại suy thoái 1929–1933. Các nước phát xít Đức, I-ta-li-a, Nhật Bản ráo riết chuẩn bị chiến tranh chia lại thế giới. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1938: Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thôn tính một phần Tiệp Khắc. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Chiến tranh thế giới thứ hai (1939–1945) là thảm hoạ đẫm máu nhất trong lịch sử nhân loại, bắt nguồn từ tham vọng phân chia lại thế giới của khối phát xít Đức – I-ta-li-a – Nhật Bản và chính sách dung dưỡng thoả hiệp của các nước phương Tây.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước vào 1938–1939, tôi chứng kiến bối cảnh dẫn tới mục 1. nguyên nhân bùng nổ. Sau chiến tranh thế giới thứ nhất, mâu thuẫn sâu sắc về thị trường và thuộc địa giữa các nước đế quốc càng bị khoét sâu bởi cuộc đại suy thoái 1929–1933.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1938",
+            "subtext": "Sau chiến tranh thế giới thứ nhất, mâu thuẫn sâu sắc về thị trường và thuộc "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1938",
+              "detail": "Sau chiến tranh thế giới thứ nhất, mâu thuẫn sâu sắc về thị trường và thuộc địa giữa các nước đế quốc càng bị khoét sâu bởi cuộc đại suy thoái 1929–1933.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 79
+        },
+        {
+          "year": "1939 (3)",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1. Nguyên nhân bùng nổ",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Mục 1. Nguyên nhân bùng nổ — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1938–1939, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trước nguy cơ chiến tranh, Anh và Pháp thực hiện chính sách thoả hiệp nhân nhượng; còn Mỹ giữ chính sách biệt lập đối với châu Âu. Sự nhân nhượng tại Hội nghị Muy-ních (30-9-1938) đã tạo điều kiện cho Hít-le sáp nhập Áo, chiếm Tiệp Khắc và mưu đồ tiêu diệt Liên Xô. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1938: Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thôn tính một phần Tiệp Khắc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1939 (3): Đức chiếm hoàn toàn Tiệp Khắc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1939 (23-8): Liên Xô kí Hiệp ước không xâm phạm nhau với Đức.",
+          "narration": "Giữa tâm điểm của 1938–1939, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trước nguy cơ chiến tranh, Anh và Pháp thực hiện chính sách thoả hiệp nhân nhượng; còn Mỹ giữ chính sách biệt lập đối với châu Âu. Sự nhân nhượng tại Hội nghị Muy-ních (30-9-1938) đã tạo điều kiện cho Hít-le sáp nhập Áo, chiếm Tiệp Khắc và mưu đồ tiêu diệt Liên Xô. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1938: Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho Đức thôn tính một phần Tiệp Khắc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1939 (3): Đức chiếm hoàn toàn Tiệp Khắc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1939 (23-8): Liên Xô kí Hiệp ước không xâm phạm nhau với Đức.",
+          "quickSummaryNarration": "Giữa tâm điểm 1939 (3), chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Trước nguy cơ chiến tranh, Anh và Pháp thực hiện chính sách thoả hiệp nhân nhượng; còn Mỹ giữ chính sách biệt lập đối với châu Âu.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1939 (3)",
+            "subtext": "Mốc 1938: Đức sáp nhập Áo; 30-9: Hội nghị Muy-ních, Anh – Pháp thoả hiệp cho"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1939 (3)",
+              "detail": "Khi đối phó với Đức, Anh và Pháp theo đường lối thoả hiệp, còn Mỹ giữ chính sách biệt lập... Ngày 1-9-1939 Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến với Đức, chiến tranh bùng nổ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "1939 (23-8)",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1. Nguyên nhân bùng nổ",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1. Nguyên nhân bùng nổ — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1938–1939, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Để tự bảo vệ trước nguy cơ chiến tranh, ngày 23-8-1939 Liên Xô kí Hiệp ước không xâm phạm nhau với Đức. Ngày 1-9-1939 Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến với Đức, Chiến tranh thế giới thứ hai chính thức bùng nổ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chính sách thoả hiệp nhân nhượng của phương Tây tạo cơ hội cho Hít-le phát động chiến tranh thế giới.",
+          "narration": "Khi khép lại chặng đường 1938–1939, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Để tự bảo vệ trước nguy cơ chiến tranh, ngày 23-8-1939 Liên Xô kí Hiệp ước không xâm phạm nhau với Đức. Ngày 1-9-1939 Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến với Đức, Chiến tranh thế giới thứ hai chính thức bùng nổ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chính sách thoả hiệp nhân nhượng của phương Tây tạo cơ hội cho Hít-le phát động chiến tranh thế giới.",
+          "quickSummaryNarration": "Khép lại chặng 1939 (23-8), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách t"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Chính sách nào của Anh, Pháp trước chiến tranh góp phần tạo điều kiện cho Đức bành trướng? (Gợi ý thảo luận lớp học sau Chương 1. Mục 1. Nguyên nhân bùng nổ)",
+            "discussionHint": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 0
+          },
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "1939 (1-9)",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. giai đoạn 1: chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941), tôi — Éc-nét Vô-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1939–1941. Tháng 5-1940, quân Đức tổng tấn công ở phía tây, đánh chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy, rồi oanh tạc Luân Đôn nhưng không khuất phục được nước Anh. Ngày 22-6-1941, phát xít Đức bội ước bất ngờ tấn công Liên Xô; quân dân Liên Xô kiên cường phòng ngự tại Lê-nin-grát và ngoại vi Mát-xcơ-va. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1939 (1-9): Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ hai bùng nổ. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Chiến tranh thế giới thứ hai (1939–1945) là thảm hoạ đẫm máu nhất trong lịch sử nhân loại, bắt nguồn từ tham vọng phân chia lại thế giới của khối phát xít Đức – I-ta-li-a – Nhật Bản và chính sách dung dưỡng thoả hiệp của các nước phương Tây.",
+          "narration": "Bước sang chương 2. giai đoạn 1: chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941), tôi — Éc-nét Vô-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1939–1941. Tháng 5-1940, quân Đức tổng tấn công ở phía tây, đánh chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy, rồi oanh tạc Luân Đôn nhưng không khuất phục được nước Anh. Ngày 22-6-1941, phát xít Đức bội ước bất ngờ tấn công Liên Xô; quân dân Liên Xô kiên cường phòng ngự tại Lê-nin-grát và ngoại vi Mát-xcơ-va. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1939 (1-9): Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ hai bùng nổ. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Chiến tranh thế giới thứ hai (1939–1945) là thảm hoạ đẫm máu nhất trong lịch sử nhân loại, bắt nguồn từ tham vọng phân chia lại thế giới của khối phát xít Đức – I-ta-li-a – Nhật Bản và chính sách dung dưỡng thoả hiệp của các nước phương Tây.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước vào 1939–1941, tôi chứng kiến bối cảnh dẫn tới mục 2. giai đoạn 1: chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941). Tháng 5-1940, quân Đức tổng tấn công ở phía tây, đánh chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy, rồi oanh.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1939 (1-9)",
+            "subtext": "Tháng 5-1940, quân Đức tổng tấn công ở phía tây, đánh chiếm Hà Lan, Bỉ, Lúc-"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1939 (1-9)",
+              "detail": "Tháng 5-1940, quân Đức tổng tấn công ở phía tây, đánh chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy, rồi oanh tạc Luân Đôn nhưng không khuất phục được nước Anh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 79
+        },
+        {
+          "year": "1940 (5)",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941)",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1939–1941, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tại châu Á – Thái Bình Dương, ngày 7-12-1941 Nhật Bản bất ngờ tập kích hạm đội Mỹ ở Trân Châu Cảng, buộc Mỹ từ bỏ chính sách biệt lập và chính thức tham chiến. Chiến tranh bùng phát dữ dội trên khắp châu Âu, Bắc Phi và châu Á – Thái Bình Dương. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1939 (1-9): Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ hai bùng nổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1940 (5): Đức tổng tấn công ở phía tây, chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy; sau đó oanh tạc Anh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1941 (22-6): Đức tấn công Liên Xô.",
+          "narration": "Giữa tâm điểm của 1939–1941, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tại châu Á – Thái Bình Dương, ngày 7-12-1941 Nhật Bản bất ngờ tập kích hạm đội Mỹ ở Trân Châu Cảng, buộc Mỹ từ bỏ chính sách biệt lập và chính thức tham chiến. Chiến tranh bùng phát dữ dội trên khắp châu Âu, Bắc Phi và châu Á – Thái Bình Dương. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1939 (1-9): Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh thế giới thứ hai bùng nổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1940 (5): Đức tổng tấn công ở phía tây, chiếm Hà Lan, Bỉ, Lúc-xăm-bua, Pháp, Đan Mạch, Na Uy; sau đó oanh tạc Anh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1941 (22-6): Đức tấn công Liên Xô.",
+          "quickSummaryNarration": "Giữa tâm điểm 1940 (5), chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Tại châu Á – Thái Bình Dương, ngày 7-12-1941 Nhật Bản bất ngờ tập kích hạm đội Mỹ ở Trân Châu Cảng, buộc Mỹ từ bỏ chính sách biệt lập và chính thức tham.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1940 (5)",
+            "subtext": "Mốc 1939 (1-9): Đức tấn công Ba Lan; 3-9: Anh, Pháp tuyên chiến, chiến tranh"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1940 (5)",
+              "detail": "22-6-1941: Đức tấn công Liên Xô; trận chiến khốc liệt nhất diễn ra ở Lê-nin-grát và ngoại ô Mát-xcơ-va... 7-12-1941 tấn công Trân Châu Cảng, buộc Mỹ từ bỏ chính sách biệt lập và tham chiến.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến tranh thế giới thứ hai chính thức bùng nổ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 68
+        },
+        {
+          "year": "1941 (22-6)",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1939–1941, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến tranh thế giới thứ hai chính thức bùng nổ. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Phát xít Đức tấn công Liên Xô (22-6-1941) và Nhật Bản tập kích Trân Châu Cảng (7-12-1941). Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “22-6-1941: Đức tấn công Liên Xô; trận chiến khốc liệt nhất diễn ra ở Lê-nin-grát và ngoại ô Mát-xcơ-va... 7-12-1941 tấn công Trân Châu Cảng, buộc Mỹ từ bỏ chính sách biệt lập và tham chiến.”.",
+          "narration": "Khi khép lại chặng đường 1939–1941, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến tranh thế giới thứ hai chính thức bùng nổ. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Phát xít Đức tấn công Liên Xô (22-6-1941) và Nhật Bản tập kích Trân Châu Cảng (7-12-1941). Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “22-6-1941: Đức tấn công Liên Xô; trận chiến khốc liệt nhất diễn ra ở Lê-nin-grát và ngoại ô Mát-xcơ-va... 7-12-1941 tấn công Trân Châu Cảng, buộc Mỹ từ bỏ chính sách biệt lập và tham chiến.”.",
+          "quickSummaryNarration": "Khép lại chặng 1941 (22-6), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến tranh thế giới thứ hai chính thức bùng nổ.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến tranh thế giới thứ hai chính thức bùng nổ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Chính sách đối ngoại chủ đạo của Mỹ đối với châu Âu trước năm 1941 là gì? (Gợi ý thảo luận lớp học sau Chương 2. Mục 2. Giai đoạn 1: Chiến tranh bùng nổ và lan rộng ra toàn thế giới (1939–1941))",
+            "discussionHint": "Ngày 1-9-1939, Đức tấn công Ba Lan; ngày 3-9, Anh và Pháp tuyên chiến, Chiến tranh thế giới thứ hai chính thức bùng nổ.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 1
+          },
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 75
+        },
+        {
+          "year": "1941 (7-12)",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. mục 2. giai đoạn 2: quân đồng minh phản công, chiến tranh kết thúc (1942–1945), tôi — Éc-nét Vô-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1942–1945. Ngày 1-1-1942, 26 quốc gia đứng đầu là Liên Xô, Mỹ, Anh kí Tuyên ngôn Liên hợp quốc chống phát xít, Khối Đồng minh chính thức ra đời. Từ tháng 11-1942 đến tháng 2-1943, Hồng quân Liên Xô phản công thắng lợi rực rỡ tại Xta-lin-grát: từ hai phòng tuyến ngày 19-11 và 30-11-1942, các cánh quân Liên Xô khép chặt vòng vây bao vây Tập đoàn quân số 6 của Đức và bẻ gãy mũi giải vây, tạo bước ngoặt căn bản của cuộc chiến. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1941 (7-12): Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến.",
+          "narration": "Bước sang chương 3. mục 2. giai đoạn 2: quân đồng minh phản công, chiến tranh kết thúc (1942–1945), tôi — Éc-nét Vô-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1942–1945. Ngày 1-1-1942, 26 quốc gia đứng đầu là Liên Xô, Mỹ, Anh kí Tuyên ngôn Liên hợp quốc chống phát xít, Khối Đồng minh chính thức ra đời. Từ tháng 11-1942 đến tháng 2-1943, Hồng quân Liên Xô phản công thắng lợi rực rỡ tại Xta-lin-grát: từ hai phòng tuyến ngày 19-11 và 30-11-1942, các cánh quân Liên Xô khép chặt vòng vây bao vây Tập đoàn quân số 6 của Đức và bẻ gãy mũi giải vây, tạo bước ngoặt căn bản của cuộc chiến. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1941 (7-12): Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước vào 1942–1945, tôi chứng kiến bối cảnh dẫn tới mục 2. giai đoạn 2: quân đồng minh phản công, chiến tranh kết thúc (1942–1945). Ngày 1-1-1942, 26 quốc gia đứng đầu là Liên Xô, Mỹ, Anh kí Tuyên ngôn Liên hợp quốc chống phát xít, Khối Đồng minh chính.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1941 (7-12)",
+            "subtext": "Ngày 1-1-1942, 26 quốc gia đứng đầu là Liên Xô, Mỹ, Anh kí Tuyên ngôn Liên h"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1941 (7-12)",
+              "detail": "Ngày 1-1-1942, 26 quốc gia đứng đầu là Liên Xô, Mỹ, Anh kí Tuyên ngôn Liên hợp quốc chống phát xít, Khối Đồng minh chính thức ra đời.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 66
+        },
+        {
+          "year": "1942 (6)",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945)",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1942–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 6-6-1944, liên quân Anh – Mỹ với khoảng 160 000 quân đổ bộ Noóc-măng-đi mở mặt trận thứ hai ở Tây Âu. Ngày 30-4-1945, Hồng quân cắm cờ chiến thắng tại Béc-lin; ngày 9-5-1945 phát xít Đức kí văn kiện đầu hàng không điều kiện. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1941 (7-12): Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1942 (1-1): 26 quốc gia kí Tuyên ngôn Liên hợp quốc tại Oa-sinh-tơn, Khối Đồng minh ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1942 (6): Nhật thất bại trước hải quân Mỹ ở đảo Mít-uây.",
+          "narration": "Giữa tâm điểm của 1942–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 6-6-1944, liên quân Anh – Mỹ với khoảng 160 000 quân đổ bộ Noóc-măng-đi mở mặt trận thứ hai ở Tây Âu. Ngày 30-4-1945, Hồng quân cắm cờ chiến thắng tại Béc-lin; ngày 9-5-1945 phát xít Đức kí văn kiện đầu hàng không điều kiện. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1941 (7-12): Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1942 (1-1): 26 quốc gia kí Tuyên ngôn Liên hợp quốc tại Oa-sinh-tơn, Khối Đồng minh ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1942 (6): Nhật thất bại trước hải quân Mỹ ở đảo Mít-uây.",
+          "quickSummaryNarration": "Giữa tâm điểm 1942 (6), chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ngày 6-6-1944, liên quân Anh – Mỹ với khoảng 160 000 quân đổ bộ Noóc-măng-đi mở mặt trận thứ hai ở Tây Âu.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1942 (6)",
+            "subtext": "Mốc 1941 (7-12): Nhật tấn công Trân Châu Cảng (Hawaii), Mỹ tham chiến."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1942 (6)",
+              "detail": "Trận Xta-lin-grát (11-1942 đến 2-1943): Liên Xô phản công thắng lợi, bao vây Tập đoàn quân số 6 của Đức; đây là bước ngoặt của chiến tranh. Lược đồ 4.4 thể hiện: mặt trận ngày 19-11-1942, mặt trận ngày 30-11-1942, các đạo quân Liên Xô phản công, đạo quân Đức giải vây, Tập đoàn quân số 6 của Đức bị bao vây.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 66
+        },
+        {
+          "year": "1942 (11) – 1943 (2)",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1942–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Sau khi Mỹ ném bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki và Liên Xô đè bẹp đạo quân Nhật ở Đông Bắc Trung Quốc, ngày 15-8-1945 Nhật Bản chấp nhận đầu hàng không điều kiện, chiến tranh thế giới thứ hai kết thúc. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trận phản công Xta-lin-grát tạo bước ngoặt xoay chuyển cục diện đưa Khối Đồng minh tới thắng lợi hoàn toàn. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít.",
+          "narration": "Khi khép lại chặng đường 1942–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Sau khi Mỹ ném bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki và Liên Xô đè bẹp đạo quân Nhật ở Đông Bắc Trung Quốc, ngày 15-8-1945 Nhật Bản chấp nhận đầu hàng không điều kiện, chiến tranh thế giới thứ hai kết thúc. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trận phản công Xta-lin-grát tạo bước ngoặt xoay chuyển cục diện đưa Khối Đồng minh tới thắng lợi hoàn toàn. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít.",
+          "quickSummaryNarration": "Khép lại chặng 1942 (11) – 1943 (2), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kí"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Ngày 23-8-1939, sự kiện ngoại giao nổi bật nào đã diễn ra? (Gợi ý thảo luận lớp học sau Chương 3. Mục 2. Giai đoạn 2: Quân Đồng minh phản công, chiến tranh kết thúc (1942–1945))",
+            "discussionHint": "Ngày 22-6-1941 phát xít Đức tấn công Liên Xô; ngày 7-12-1941 Nhật Bản tập kích Trân Châu Cảng, lôi cuốn Mỹ vào cuộc chiến.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 2
+          },
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 72
+        },
+        {
+          "year": "1943 (giữa năm)",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 3. Hậu quả của Chiến tranh thế giới thứ hai",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 3. Hậu quả của Chiến tranh thế giới thứ hai — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. mục 3. hậu quả của chiến tranh thế giới thứ hai, tôi — Éc-nét Vô-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1939–1945. Chiến tranh thế giới thứ hai để lại hậu quả vô cùng thảm khốc cho nhân loại: khoảng gần 60 triệu người chết, 90 triệu người tàn tật, thiệt hại vật chất ước tính gấp 10 lần chiến tranh thế giới thứ nhất. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1943 (giữa năm): Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Chiến tranh thế giới thứ hai (1939–1945) là thảm hoạ đẫm máu nhất trong lịch sử nhân loại, bắt nguồn từ tham vọng phân chia lại thế giới của khối phát xít Đức – I-ta-li-a – Nhật Bản và chính sách dung dưỡng thoả hiệp của các nước phương Tây. Cuộc chiến đã xoay chuyển cục diện sau chiến thắng vĩ đại tại Xta-lin-grát và kết thúc với sự đầu hàng không điều kiện của các thế lực phát xít năm 1945.",
+          "narration": "Bước sang chương 4. mục 3. hậu quả của chiến tranh thế giới thứ hai, tôi — Éc-nét Vô-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1939–1945. Chiến tranh thế giới thứ hai để lại hậu quả vô cùng thảm khốc cho nhân loại: khoảng gần 60 triệu người chết, 90 triệu người tàn tật, thiệt hại vật chất ước tính gấp 10 lần chiến tranh thế giới thứ nhất. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1943 (giữa năm): Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Chiến tranh thế giới thứ hai (1939–1945) là thảm hoạ đẫm máu nhất trong lịch sử nhân loại, bắt nguồn từ tham vọng phân chia lại thế giới của khối phát xít Đức – I-ta-li-a – Nhật Bản và chính sách dung dưỡng thoả hiệp của các nước phương Tây. Cuộc chiến đã xoay chuyển cục diện sau chiến thắng vĩ đại tại Xta-lin-grát và kết thúc với sự đầu hàng không điều kiện của các thế lực phát xít năm 1945.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước vào 1939–1945, tôi chứng kiến bối cảnh dẫn tới mục 3. hậu quả của chiến tranh thế giới thứ hai. Chiến tranh thế giới thứ hai để lại hậu quả vô cùng thảm khốc cho nhân loại: khoảng gần 60 triệu người chết, 90 triệu người tàn tật, thiệt.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1943 (giữa năm)",
+            "subtext": "Chiến tranh thế giới thứ hai để lại hậu quả vô cùng thảm khốc cho nhân loại:"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1943 (giữa năm)",
+              "detail": "Chiến tranh thế giới thứ hai để lại hậu quả vô cùng thảm khốc cho nhân loại: khoảng gần 60 triệu người chết, 90 triệu người tàn tật, thiệt hại vật chất ước tính gấp 10 lần chiến tranh thế giới thứ nhất.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 81
+        },
+        {
+          "year": "1944 (6-6)",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 3. Hậu quả của Chiến tranh thế giới thứ hai",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Mục 3. Hậu quả của Chiến tranh thế giới thứ hai — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1939–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hơn một nửa số người thiệt mạng là thường dân vô tội do vũ khí huỷ diệt và chiến sự tàn phá. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1943 (giữa năm): Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1944 (6-6): Liên quân Anh – Mỹ đổ bộ Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945 (30-4): Hồng quân Liên Xô tiến vào Béc-lin. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Khoảng gần 60 triệu người chết, 90 triệu người tàn tật; thiệt hại vật chất gấp khoảng 10 lần chiến tranh thế giới thứ nhất... Hơn 6 triệu người Do Thái bị sát hại, hơn một nửa bị giết trong các trại tập trung của Đức Quốc xã. Thuật ngữ \"Holocaust\" chỉ nạn diệt chủng này.”.",
+          "narration": "Giữa tâm điểm của 1939–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hơn một nửa số người thiệt mạng là thường dân vô tội do vũ khí huỷ diệt và chiến sự tàn phá. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1943 (giữa năm): Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1944 (6-6): Liên quân Anh – Mỹ đổ bộ Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945 (30-4): Hồng quân Liên Xô tiến vào Béc-lin. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Khoảng gần 60 triệu người chết, 90 triệu người tàn tật; thiệt hại vật chất gấp khoảng 10 lần chiến tranh thế giới thứ nhất... Hơn 6 triệu người Do Thái bị sát hại, hơn một nửa bị giết trong các trại tập trung của Đức Quốc xã. Thuật ngữ \"Holocaust\" chỉ nạn diệt chủng này.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1944 (6-6), chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Hơn một nửa số người thiệt mạng là thường dân vô tội do vũ khí huỷ diệt và chiến sự tàn phá.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1944 (6-6)",
+            "subtext": "Mốc 1943 (giữa năm): Đức và I-ta-li-a thua ở Bắc Phi; Mút-xô-li-ni bị lật đổ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1944 (6-6)",
+              "detail": "Khoảng gần 60 triệu người chết, 90 triệu người tàn tật; thiệt hại vật chất gấp khoảng 10 lần chiến tranh thế giới thứ nhất... Hơn 6 triệu người Do Thái bị sát hại, hơn một nửa bị giết trong các trại tập trung của Đức Quốc xã. Thuật ngữ \"Holocaust\" chỉ nạn diệt chủng này.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 80
+        },
+        {
+          "year": "1945 (30-4)",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 3. Hậu quả của Chiến tranh thế giới thứ hai",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Mục 3. Hậu quả của Chiến tranh thế giới thứ hai — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1939–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chủ nghĩa phát xít Đức đã gây nên tội ác diệt chủng Holocaust dã man, cướp đi sinh mạng của hơn 6 triệu người Do Thái trong các trại tập trung tàn bạo, để lại vết thương sâu sắc trong lương tri loài người. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hậu quả tàn khốc của chiến tranh và tội ác diệt chủng Holocaust nhắc nhở trách nhiệm bảo vệ hoà bình. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+          "narration": "Khi khép lại chặng đường 1939–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chủ nghĩa phát xít Đức đã gây nên tội ác diệt chủng Holocaust dã man, cướp đi sinh mạng của hơn 6 triệu người Do Thái trong các trại tập trung tàn bạo, để lại vết thương sâu sắc trong lương tri loài người. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hậu quả tàn khốc của chiến tranh và tội ác diệt chủng Holocaust nhắc nhở trách nhiệm bảo vệ hoà bình. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+          "quickSummaryNarration": "Khép lại chặng 1945 (30-4), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Chiến tranh thế giới thứ hai bùng nổ khi nào và bằng sự kiện gì? (Gợi ý thảo luận lớp học sau Chương 4. Mục 3. Hậu quả của Chiến tranh thế giới thứ hai)",
+            "discussionHint": "Ngày 1-1-1942, Khối Đồng minh ra đời với 26 quốc gia kí Tuyên ngôn Liên hợp quốc chống phát xít.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 73
+        },
+        {
+          "year": "1945 (9-5)",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của liên xô và đồng minh, tôi — Éc-nét Vô-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945. Thắng lợi vĩ đại trước chủ nghĩa phát xít là kết tinh của tinh thần chiến đấu quả cảm vì chính nghĩa của nhân dân toàn thế giới, sự hi sinh to lớn của Hồng quân Liên Xô và liên quân Đồng minh cùng phong trào kháng chiến kiên cường ở các nước bị chiếm đóng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1945 (9-5): Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Chiến tranh thế giới thứ hai (1939–1945) là thảm hoạ đẫm máu nhất trong lịch sử nhân loại, bắt nguồn từ tham vọng phân chia lại thế giới của khối phát xít Đức – I-ta-li-a – Nhật Bản và chính sách dung dưỡng thoả hiệp của các nước phương Tây.",
+          "narration": "Bước sang chương 5. nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của liên xô và đồng minh, tôi — Éc-nét Vô-lơ — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945. Thắng lợi vĩ đại trước chủ nghĩa phát xít là kết tinh của tinh thần chiến đấu quả cảm vì chính nghĩa của nhân dân toàn thế giới, sự hi sinh to lớn của Hồng quân Liên Xô và liên quân Đồng minh cùng phong trào kháng chiến kiên cường ở các nước bị chiếm đóng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1945 (9-5): Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Chiến tranh thế giới thứ hai (1939–1945) là thảm hoạ đẫm máu nhất trong lịch sử nhân loại, bắt nguồn từ tham vọng phân chia lại thế giới của khối phát xít Đức – I-ta-li-a – Nhật Bản và chính sách dung dưỡng thoả hiệp của các nước phương Tây.",
+          "quickSummaryNarration": "Tôi là Éc-nét Vô-lơ: bước vào 1945, tôi chứng kiến bối cảnh dẫn tới mục 4. nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của liên xô và đồng minh. Thắng lợi vĩ đại trước chủ nghĩa phát xít là kết tinh của tinh thần chiến đấu quả cảm vì chính nghĩa.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-4-chien-tranh-the-gioi-2.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1945 (9-5)",
+            "subtext": "Thắng lợi vĩ đại trước chủ nghĩa phát xít là kết tinh của tinh thần chiến đấ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1945 (9-5)",
+              "detail": "Thắng lợi vĩ đại trước chủ nghĩa phát xít là kết tinh của tinh thần chiến đấu quả cảm vì chính nghĩa của nhân dân toàn thế giới, sự hi sinh to lớn của Hồng quân Liên Xô và liên quân Đồng minh cùng phong trào kháng chiến kiên cường ở các nước bị chiếm đóng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 77
+        },
+        {
+          "year": "1945 (8-8)",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trong đó, Liên Xô là lực lượng trụ cột giữ vai trò quyết định đánh bại cỗ máy chiến tranh phát xít, chịu tổn thất nặng nề nhất với khoảng 27 triệu người thiệt mạng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945 (9-5): Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945 (6 và 9-8): Mỹ thả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945 (8-8): Hồng quân Liên Xô tấn công quân Nhật ở Đông Bắc Trung Quốc. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Liên Xô và các nước Đồng minh là lực lượng trụ cột, giữ vai trò quyết định; chiến công của Hồng quân làm suy yếu quân sự, kinh tế Đức, tạo điều kiện cho Đồng minh phản công.",
+          "narration": "Giữa tâm điểm của 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trong đó, Liên Xô là lực lượng trụ cột giữ vai trò quyết định đánh bại cỗ máy chiến tranh phát xít, chịu tổn thất nặng nề nhất với khoảng 27 triệu người thiệt mạng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945 (9-5): Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết thúc ở châu Âu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945 (6 và 9-8): Mỹ thả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945 (8-8): Hồng quân Liên Xô tấn công quân Nhật ở Đông Bắc Trung Quốc. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Liên Xô và các nước Đồng minh là lực lượng trụ cột, giữ vai trò quyết định; chiến công của Hồng quân làm suy yếu quân sự, kinh tế Đức, tạo điều kiện cho Đồng minh phản công.",
+          "quickSummaryNarration": "Giữa tâm điểm 1945 (8-8), chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Trong đó, Liên Xô là lực lượng trụ cột giữ vai trò quyết định đánh bại cỗ máy chiến tranh phát xít, chịu tổn thất nặng nề nhất với khoảng 27 triệu người thiệt.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1945 (8-8)",
+            "subtext": "Mốc 1945 (9-5): Đức kí hiệp định đầu hàng không điều kiện, chiến tranh kết t"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1945 (8-8)",
+              "detail": "Liên Xô và các nước Đồng minh là lực lượng trụ cột, giữ vai trò quyết định; chiến công của Hồng quân làm suy yếu quân sự, kinh tế Đức, tạo điều kiện cho Đồng minh phản công. Liên Xô chịu nhiều mất mát nhất, khoảng 27 triệu người Xô viết thiệt mạng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 80
+        },
+        {
+          "year": "1945 (15-8)",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chiến thắng đã cứu loài người khỏi thảm hoạ phát xít, bảo vệ nền hoà bình, an ninh quốc tế và mở đường cho phong trào giải phóng dân tộc bùng nổ, tạo thời cơ lịch sử để nhân dân Việt Nam tiến hành Cách mạng tháng Tám năm 1945 thắng lợi. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Liên Xô và Khối Đồng minh giữ vai trò trụ cột đánh bại chủ nghĩa phát xít, mở ra thời cơ độc lập cho các dân tộc.",
+          "narration": "Khi khép lại chặng đường 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chiến thắng đã cứu loài người khỏi thảm hoạ phát xít, bảo vệ nền hoà bình, an ninh quốc tế và mở đường cho phong trào giải phóng dân tộc bùng nổ, tạo thời cơ lịch sử để nhân dân Việt Nam tiến hành Cách mạng tháng Tám năm 1945 thắng lợi. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Liên Xô và Khối Đồng minh giữ vai trò trụ cột đánh bại chủ nghĩa phát xít, mở ra thời cơ độc lập cho các dân tộc.",
+          "quickSummaryNarration": "Khép lại chặng 1945 (15-8), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện nào buộc nước Mỹ phải từ bỏ chính sách biệt lập và chính thức tham chiến? (Gợi ý thảo luận lớp học sau Chương 5. Mục 4. Nguyên nhân thắng lợi, ý nghĩa lịch sử, vai trò của Liên Xô và Đồng minh)",
+            "discussionHint": "Trận Xta-lin-grát (11-1942 đến 2-1943) bao vây Tập đoàn quân số 6 của Đức là bước ngoặt quyết định xoay chuyển cục diện chiến tranh.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 4
+          },
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 4, trang 20–25 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 66
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 18,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 7,
+    "totalMin": 40
   }
 }

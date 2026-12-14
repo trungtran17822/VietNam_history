@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam)",
   "era": "1918–1945",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1919 (4-5)",
@@ -89,36 +89,64 @@
         "order": 0,
         "timeLabel": "1918–1940",
         "title": "Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới",
-        "visualCue": "lessons/bai-3-chau-a-step-1.webp",
+        "visualCue": "lessons/bai-3-chau-a.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1920, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+        "chapterCheckpoint": {
+          "prompt": "Năm 1931, Nhật Bản chiếm vùng nào của Trung Quốc? (Gợi ý thảo luận lớp học sau Chương 1. Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới)",
+          "discussionHint": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "sec-2",
         "order": 1,
         "timeLabel": "1919–1937",
         "title": "Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc",
-        "visualCue": "lessons/bai-3-chau-a-step-2.webp",
+        "visualCue": "lessons/bai-3-chau-a.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1925, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng xâm chiếm Đông Nam Á.",
+        "chapterCheckpoint": {
+          "prompt": "Từ tháng 7-1937, Nhật Bản có hành động quân sự lớn nào? (Gợi ý thảo luận lớp học sau Chương 2. Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc)",
+          "discussionHint": "Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng xâm chiếm Đông Nam Á.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "sec-3",
         "order": 2,
         "timeLabel": "1925–1930",
         "title": "Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ",
-        "visualCue": "lessons/bai-3-chau-a-step-3.webp",
+        "visualCue": "lessons/bai-3-chau-a.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1927, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921.",
+        "chapterCheckpoint": {
+          "prompt": "Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm mục đích gì? (Gợi ý thảo luận lớp học sau Chương 3. Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ)",
+          "discussionHint": "Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "sec-4",
         "order": 3,
         "timeLabel": "1920–1945",
         "title": "Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á",
-        "visualCue": "lessons/bai-3-chau-a-step-4.webp",
+        "visualCue": "lessons/bai-3-chau-a.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1931 (18-9), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật.",
+        "chapterCheckpoint": {
+          "prompt": "Điểm giống nhau cơ bản giữa giới quân phiệt Nhật và phát xít châu Âu là gì? (Gợi ý thảo luận lớp học sau Chương 4. Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á)",
+          "discussionHint": "Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -536,7 +564,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-3-chau-a",
     "era": "1918–1945",
     "title": "Bài 3. Châu Á từ năm 1918 đến năm 1945",
@@ -1095,6 +1123,918 @@
       },
       "encouragingConclusion": "Đoàn kết toàn dân và phương thức đấu tranh linh hoạt là bài học vô giá cho mọi phong trào độc lập dân tộc."
     },
-    "coverImage": "lessons/bai-3-chau-a.webp"
+    "coverImage": "lessons/bai-3-chau-a.webp",
+    "povConfig": {
+      "filmTitle": "Hải trình của Minh Hải: Châu Á thức tỉnh (1918–1945)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 19,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 6,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Trần Minh Hải",
+        "role": "Thuyền viên thương cảng Đông Á – Đông Nam Á",
+        "era": "1918–1945",
+        "location": "Thượng Hải, Tô-ky-ô & Đông Nam Á"
+      },
+      "scenes": [
+        {
+          "year": "1919 (4-5)",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1919 (4-5), tôi chứng kiến Phong trào Ngũ tứ ở Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1919 (4-5), tôi chứng kiến Phong trào Ngũ tứ ở Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1919 (4-5)",
+            "subtext": "Phong trào Ngũ tứ ở Trung Quốc"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1919 (4-5)",
+              "detail": "Sau chiến tranh thế giới thứ nhất, kinh tế Nhật Bản phát triển ổn định ngắn ngủi rồi bộc lộ dấu hiệu khủng hoảng từ năm 1927 trong ngành tài chính – ngân hàng, kéo dài trầm trọng đến năm 1930.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1920",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1920, tôi chứng kiến Đảng Cộng sản In-đô-nê-xi-a thành lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1920, tôi chứng kiến Đảng Cộng sản In-đô-nê-xi-a thành lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1920",
+            "subtext": "Đảng Cộng sản In-đô-nê-xi-a thành lập"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1920",
+              "detail": "Quân đội giành quyền kiểm soát chính phủ và chủ trương giải quyết khó khăn kinh tế bằng xâm lược, bành trướng sang các nước láng giềng... năm 1931 chiếm vùng Đông Bắc Trung Quốc; ngày 9-3-1932 lập Mãn Châu quốc; từ tháng 7-1937 mở rộng chiến tranh ra toàn Trung Quốc...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1921",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1921, tôi chứng kiến Đảng Cộng sản Trung Quốc ra đời. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1921, tôi chứng kiến Đảng Cộng sản Trung Quốc ra đời. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1921",
+            "subtext": "Đảng Cộng sản Trung Quốc ra đời"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1922",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1922, tôi chứng kiến Đảng Cộng sản Nhật Bản thành lập, hoạt động công khai. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1922, tôi chứng kiến Đảng Cộng sản Nhật Bản thành lập, hoạt động công khai. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1922",
+            "subtext": "Đảng Cộng sản Nhật Bản thành lập, hoạt động công khai"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1921",
+              "detail": "Ngày 4-5-1919, phong trào Ngũ tứ bùng nổ mạnh mẽ trong giới học sinh, sinh viên, công nhân phản đối quyết định bất công của Hội nghị Véc-xai trao đặc quyền ở Sơn Đông cho Nhật Bản; phong trào thúc đẩy truyền bá sâu rộng chủ nghĩa Mác – Lê-nin.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1925",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1925, tôi chứng kiến Đảng Cộng sản Ấn Độ thành lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1925, tôi chứng kiến Đảng Cộng sản Ấn Độ thành lập. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1925",
+            "subtext": "Đảng Cộng sản Ấn Độ thành lập"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1922",
+              "detail": "Phong trào Ngũ tứ (4-5-1919) của sinh viên, học sinh, trí thức, công nhân, thị dân... Năm 1921, Đảng Cộng sản Trung Quốc ra đời... Năm 1937, trước sự xâm lược của Nhật, hai bên đình chiến và lập Mặt trận dân tộc thống nhất chống Nhật.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1926–1927",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1926–1927, tôi chứng kiến Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1926–1927, tôi chứng kiến Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "1926–1927",
+            "subtext": "Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a)"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng xâm chiếm Đông Nam Á.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1927",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1927, tôi chứng kiến Kinh tế Nhật có dấu hiệu khủng hoảng; liên minh Quốc – Cộng ở Trung Quốc tan vỡ, nội chiến bùng phát. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1927, tôi chứng kiến Kinh tế Nhật có dấu hiệu khủng hoảng; liên minh Quốc – Cộng ở Trung Quốc tan vỡ, nội chiến bùng phát. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1927",
+            "subtext": "Kinh tế Nhật có dấu hiệu khủng hoảng; liên minh Quốc – Cộng ở Trung Quốc t"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1926–1927",
+              "detail": "Tại Ấn Độ, Đảng Quốc đại dưới sự dẫn dắt của lãnh tụ Gan-đi đã vận động nhân dân đấu tranh giành độc lập bằng con đường hoà bình, bất bạo động, tẩy chay hàng hoá của Anh và phát triển kinh tế dân tộc.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1930",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1930, tôi chứng kiến Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình \"Muối\" ở Ấn Độ; Đảng Cộng sản thành lập ở Việt Nam và Mã Lai.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1930, tôi chứng kiến Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình \"Muối\" ở Ấn Độ; Đảng Cộng sản thành lập ở Việt Nam và Mã Lai.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1930",
+            "subtext": "Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1927",
+              "detail": "Ngày 12-3-1930, Gan-đi bắt đầu cuộc đi bộ gần 400 km đến bờ biển phía Tây để phản đối luật Anh cấm người Ấn tự thu hoạch muối và đánh thuế muối quá cao. Cách đấu tranh bất bạo động này thôi thúc nhiều người Ấn Độ bất tuân lệnh chính quyền thuộc địa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1930–1931",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1930–1931, tôi chứng kiến Xô viết Nghệ – Tĩnh (Việt Nam). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1930–1931, tôi chứng kiến Xô viết Nghệ – Tĩnh (Việt Nam). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "1930–1931",
+            "subtext": "Xô viết Nghệ – Tĩnh (Việt Nam)"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1931 (18-9)",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1931 (18-9), tôi chứng kiến Quân Nhật chiếm Phụng Thiên, bắt đầu xâm chiếm vùng Đông Bắc Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1931 (18-9), tôi chứng kiến Quân Nhật chiếm Phụng Thiên, bắt đầu xâm chiếm vùng Đông Bắc Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1931 (18-9)",
+            "subtext": "Quân Nhật chiếm Phụng Thiên, bắt đầu xâm chiếm vùng Đông Bắc Trung Quốc"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1930",
+              "detail": "Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự tham gia của đông đảo công nhân, nông dân, trí thức và tư sản dân tộc.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1932",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1932, tôi chứng kiến Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang quân chủ lập hiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1932, tôi chứng kiến Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang quân chủ lập hiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1932",
+            "subtext": "Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1930–1931",
+              "detail": "Các đảng cộng sản lần lượt thành lập: In-đô-nê-xi-a (1920), Việt Nam (1930), Mã Lai (1930)... Tiêu biểu: khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (1926–1927), Xô viết Nghệ – Tĩnh (1930–1931)... Từ năm 1940, nhân dân Đông Nam Á chống lại sự xâm lược và đô hộ của phát xít Nhật.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1937 (tháng 7)",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1937 (tháng 7), tôi chứng kiến Nhật mở rộng xâm lược toàn Trung Quốc; Quốc – Cộng đình chiến, lập Mặt trận dân tộc thống nhất chống Nhật. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1937 (tháng 7), tôi chứng kiến Nhật mở rộng xâm lược toàn Trung Quốc; Quốc – Cộng đình chiến, lập Mặt trận dân tộc thống nhất chống Nhật. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "1937 (tháng 7)",
+            "subtext": "Nhật mở rộng xâm lược toàn Trung Quốc; Quốc – Cộng đình chiến, lập Mặt trậ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1940",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Châu Á từ năm 1918 đến năm 1945 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Minh Hải: bước sang mốc 1940, tôi chứng kiến Nhật công bố Thuyết Đại Đông Á; nhân dân Đông Nam Á đấu tranh chống Nhật xâm lược, đô hộ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước sang mốc 1940, tôi chứng kiến Nhật công bố Thuyết Đại Đông Á; nhân dân Đông Nam Á đấu tranh chống Nhật xâm lược, đô hộ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1940",
+            "subtext": "Nhật công bố Thuyết Đại Đông Á; nhân dân Đông Nam Á đấu tranh chống Nhật x"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1932",
+              "detail": "Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự tham gia của đông đảo công nhân, nông dân, trí thức và tư sản dân tộc.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1919 (4-5)",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Minh Hải, Thuyền viên thương cảng Đông Á – Đông Nam Á. Từ boong tàu thương mại cập các hải cảng lớn dọc bờ biển châu Á, tôi bắt đầu ghi chép lại giai đoạn 1918–1940. Sau chiến tranh thế giới thứ nhất, kinh tế Nhật Bản phát triển ổn định ngắn ngủi rồi bộc lộ dấu hiệu khủng hoảng từ năm 1927 trong ngành tài chính – ngân hàng, kéo dài trầm trọng đến năm 1930. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1919 (4-5): Phong trào Ngũ tứ ở Trung Quốc. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ (phong trào bất bạo động của Gan-đi) và Đông Nam Á.",
+          "narration": "Tôi là Trần Minh Hải, Thuyền viên thương cảng Đông Á – Đông Nam Á. Từ boong tàu thương mại cập các hải cảng lớn dọc bờ biển châu Á, tôi bắt đầu ghi chép lại giai đoạn 1918–1940. Sau chiến tranh thế giới thứ nhất, kinh tế Nhật Bản phát triển ổn định ngắn ngủi rồi bộc lộ dấu hiệu khủng hoảng từ năm 1927 trong ngành tài chính – ngân hàng, kéo dài trầm trọng đến năm 1930. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1919 (4-5): Phong trào Ngũ tứ ở Trung Quốc. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ (phong trào bất bạo động của Gan-đi) và Đông Nam Á.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước vào 1918–1940, tôi chứng kiến bối cảnh dẫn tới mục 1. nhật bản giữa hai cuộc chiến tranh thế giới. Sau chiến tranh thế giới thứ nhất, kinh tế Nhật Bản phát triển ổn định ngắn ngủi rồi bộc lộ dấu hiệu khủng hoảng từ năm 1927 trong.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1919 (4-5)",
+            "subtext": "Sau chiến tranh thế giới thứ nhất, kinh tế Nhật Bản phát triển ổn định ngắn "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1919 (4-5)",
+              "detail": "Sau chiến tranh thế giới thứ nhất, kinh tế Nhật Bản phát triển ổn định ngắn ngủi rồi bộc lộ dấu hiệu khủng hoảng từ năm 1927 trong ngành tài chính – ngân hàng, kéo dài trầm trọng đến năm 1930.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 76
+        },
+        {
+          "year": "1920",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1918–1940, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giới quân phiệt Nhật giành quyền kiểm soát chính phủ và chọn Hoàng đế làm biểu tượng quyền lực để huy động dân chúng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1919 (4-5): Phong trào Ngũ tứ ở Trung Quốc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1920: Đảng Cộng sản In-đô-nê-xi-a thành lập. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Quân đội giành quyền kiểm soát chính phủ và chủ trương giải quyết khó khăn kinh tế bằng xâm lược, bành trướng sang các nước láng giềng... năm 1931 chiếm vùng Đông Bắc Trung Quốc; ngày 9-3-1932 lập Mãn Châu quốc; từ tháng 7-1937 mở rộng chiến tranh ra toàn Trung Quốc...”.",
+          "narration": "Giữa tâm điểm của 1918–1940, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giới quân phiệt Nhật giành quyền kiểm soát chính phủ và chọn Hoàng đế làm biểu tượng quyền lực để huy động dân chúng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1919 (4-5): Phong trào Ngũ tứ ở Trung Quốc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1920: Đảng Cộng sản In-đô-nê-xi-a thành lập. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Quân đội giành quyền kiểm soát chính phủ và chủ trương giải quyết khó khăn kinh tế bằng xâm lược, bành trướng sang các nước láng giềng... năm 1931 chiếm vùng Đông Bắc Trung Quốc; ngày 9-3-1932 lập Mãn Châu quốc; từ tháng 7-1937 mở rộng chiến tranh ra toàn Trung Quốc...”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1920, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Giới quân phiệt Nhật giành quyền kiểm soát chính phủ và chọn Hoàng đế làm biểu tượng quyền lực để huy động dân chúng.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1920",
+            "subtext": "Mốc 1919 (4-5): Phong trào Ngũ tứ ở Trung Quốc."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1920",
+              "detail": "Quân đội giành quyền kiểm soát chính phủ và chủ trương giải quyết khó khăn kinh tế bằng xâm lược, bành trướng sang các nước láng giềng... năm 1931 chiếm vùng Đông Bắc Trung Quốc; ngày 9-3-1932 lập Mãn Châu quốc; từ tháng 7-1937 mở rộng chiến tranh ra toàn Trung Quốc...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "1920",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1918–1940, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Để giải quyết bế tắc kinh tế, Nhật Bản đẩy mạnh xâm lược bành trướng: ngày 18-9-1931 chiếm Phụng Thiên, thôn tính vùng Đông Bắc Trung Quốc; ngày 9-3-1932 dựng nên chính quyền bù nhìn \"Mãn Châu quốc\"; từ tháng 7-1937 mở rộng chiến tranh ra toàn lãnh thổ Trung Quốc; và năm 1940 công bố Thuyết Đại Đông Á làm bình phong xâm lược các nước Đông Nam Á. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Quân đội Nhật Bản tiến vào Phụng Thiên (1931) và mở rộng xâm lược bành trướng khắp châu Á.",
+          "narration": "Khi khép lại chặng đường 1918–1940, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Để giải quyết bế tắc kinh tế, Nhật Bản đẩy mạnh xâm lược bành trướng: ngày 18-9-1931 chiếm Phụng Thiên, thôn tính vùng Đông Bắc Trung Quốc; ngày 9-3-1932 dựng nên chính quyền bù nhìn \"Mãn Châu quốc\"; từ tháng 7-1937 mở rộng chiến tranh ra toàn lãnh thổ Trung Quốc; và năm 1940 công bố Thuyết Đại Đông Á làm bình phong xâm lược các nước Đông Nam Á. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Quân đội Nhật Bản tiến vào Phụng Thiên (1931) và mở rộng xâm lược bành trướng khắp châu Á.",
+          "quickSummaryNarration": "Khép lại chặng 1920, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu qu"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Năm 1931, Nhật Bản chiếm vùng nào của Trung Quốc? (Gợi ý thảo luận lớp học sau Chương 1. Mục 1. Nhật Bản giữa hai cuộc chiến tranh thế giới)",
+            "discussionHint": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 68
+        },
+        {
+          "year": "1921",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. phong trào giải phóng dân tộc ở trung quốc, tôi — Trần Minh Hải — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1919–1937. Ngày 4-5-1919, phong trào Ngũ tứ bùng nổ mạnh mẽ trong giới học sinh, sinh viên, công nhân phản đối quyết định bất công của Hội nghị Véc-xai trao đặc quyền ở Sơn Đông cho Nhật Bản; phong trào thúc đẩy truyền bá sâu rộng chủ nghĩa Mác – Lê-nin. Năm 1921, Đảng Cộng sản Trung Quốc ra đời, phối hợp cùng Quốc dân đảng chống các thế lực quân phiệt. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1921: Đảng Cộng sản Trung Quốc ra đời. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ (phong trào bất bạo động của.",
+          "narration": "Bước sang chương 2. phong trào giải phóng dân tộc ở trung quốc, tôi — Trần Minh Hải — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1919–1937. Ngày 4-5-1919, phong trào Ngũ tứ bùng nổ mạnh mẽ trong giới học sinh, sinh viên, công nhân phản đối quyết định bất công của Hội nghị Véc-xai trao đặc quyền ở Sơn Đông cho Nhật Bản; phong trào thúc đẩy truyền bá sâu rộng chủ nghĩa Mác – Lê-nin. Năm 1921, Đảng Cộng sản Trung Quốc ra đời, phối hợp cùng Quốc dân đảng chống các thế lực quân phiệt. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1921: Đảng Cộng sản Trung Quốc ra đời. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ (phong trào bất bạo động của.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước vào 1919–1937, tôi chứng kiến bối cảnh dẫn tới mục 2. phong trào giải phóng dân tộc ở trung quốc. Ngày 4-5-1919, phong trào Ngũ tứ bùng nổ mạnh mẽ trong giới học sinh, sinh viên, công nhân phản đối quyết định bất công của Hội nghị Véc-xai.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1921",
+            "subtext": "Ngày 4-5-1919, phong trào Ngũ tứ bùng nổ mạnh mẽ trong giới học sinh, sinh v"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1921",
+              "detail": "Ngày 4-5-1919, phong trào Ngũ tứ bùng nổ mạnh mẽ trong giới học sinh, sinh viên, công nhân phản đối quyết định bất công của Hội nghị Véc-xai trao đặc quyền ở Sơn Đông cho Nhật Bản; phong trào thúc đẩy truyền bá sâu rộng chủ nghĩa Mác – Lê-nin.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1922",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1919–1937, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1927, liên minh Quốc – Cộng tan vỡ dẫn đến nội chiến. Đến tháng 7-1937, trước hiểm hoạ xâm lược toàn diện của phát xít Nhật, hai bên quyết định đình chiến và thành lập Mặt trận dân tộc thống nhất chống Nhật để bảo vệ đất nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1921: Đảng Cộng sản Trung Quốc ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1922: Đảng Cộng sản Nhật Bản thành lập, hoạt động công khai. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1925: Đảng Cộng sản Ấn Độ thành lập. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Phong trào Ngũ tứ (4-5-1919) của sinh viên, học sinh, trí thức, công nhân, thị dân... Năm 1921, Đảng Cộng sản Trung Quốc ra đời... Năm 1937, trước sự xâm lược của Nhật, hai bên đình chiến và lập Mặt trận dân tộc thống nhất chống Nhật.”.",
+          "narration": "Giữa tâm điểm của 1919–1937, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1927, liên minh Quốc – Cộng tan vỡ dẫn đến nội chiến. Đến tháng 7-1937, trước hiểm hoạ xâm lược toàn diện của phát xít Nhật, hai bên quyết định đình chiến và thành lập Mặt trận dân tộc thống nhất chống Nhật để bảo vệ đất nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1921: Đảng Cộng sản Trung Quốc ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1922: Đảng Cộng sản Nhật Bản thành lập, hoạt động công khai. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1925: Đảng Cộng sản Ấn Độ thành lập. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Phong trào Ngũ tứ (4-5-1919) của sinh viên, học sinh, trí thức, công nhân, thị dân... Năm 1921, Đảng Cộng sản Trung Quốc ra đời... Năm 1937, trước sự xâm lược của Nhật, hai bên đình chiến và lập Mặt trận dân tộc thống nhất chống Nhật.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1922, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Năm 1927, liên minh Quốc – Cộng tan vỡ dẫn đến nội chiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1922",
+            "subtext": "Mốc 1921: Đảng Cộng sản Trung Quốc ra đời."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1922",
+              "detail": "Phong trào Ngũ tứ (4-5-1919) của sinh viên, học sinh, trí thức, công nhân, thị dân... Năm 1921, Đảng Cộng sản Trung Quốc ra đời... Năm 1937, trước sự xâm lược của Nhật, hai bên đình chiến và lập Mặt trận dân tộc thống nhất chống Nhật.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng xâm chiếm Đông Nam Á.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1925",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1919–1937, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng xâm chiếm Đông Nam Á. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Phong trào Ngũ tứ 1919 và Mặt trận dân tộc thống nhất chống phát xít Nhật thành lập năm 1937. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Phong trào Ngũ tứ (4-5-1919) của sinh viên, học sinh, trí thức, công nhân, thị dân... Năm 1921, Đảng Cộng sản Trung Quốc ra đời... Năm 1937, trước sự xâm lược của Nhật, hai bên đình chiến và lập Mặt trận dân tộc thống nhất chống Nhật.”.",
+          "narration": "Khi khép lại chặng đường 1919–1937, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng xâm chiếm Đông Nam Á. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Phong trào Ngũ tứ 1919 và Mặt trận dân tộc thống nhất chống phát xít Nhật thành lập năm 1937. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Phong trào Ngũ tứ (4-5-1919) của sinh viên, học sinh, trí thức, công nhân, thị dân... Năm 1921, Đảng Cộng sản Trung Quốc ra đời... Năm 1937, trước sự xâm lược của Nhật, hai bên đình chiến và lập Mặt trận dân tộc thống nhất chống Nhật.”.",
+          "quickSummaryNarration": "Khép lại chặng 1925, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng xâm chiếm Đông Nam Á.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng xâm chiếm Đông Nam Á.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Từ tháng 7-1937, Nhật Bản có hành động quân sự lớn nào? (Gợi ý thảo luận lớp học sau Chương 2. Mục 2. Phong trào giải phóng dân tộc ở Trung Quốc)",
+            "discussionHint": "Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm phục vụ mưu đồ bành trướng xâm chiếm Đông Nam Á.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 81
+        },
+        {
+          "year": "1926–1927",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. mục 2. phong trào giải phóng dân tộc ở ấn độ, tôi — Trần Minh Hải — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1925–1930. Tại Ấn Độ, Đảng Quốc đại dưới sự dẫn dắt của lãnh tụ Gan-đi đã vận động nhân dân đấu tranh giành độc lập bằng con đường hoà bình, bất bạo động, tẩy chay hàng hoá của Anh và phát triển kinh tế dân tộc. Năm 1925, Đảng Cộng sản Ấn Độ thành lập thúc đẩy phong trào chống thực dân Anh. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1926–1927: Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ (phong trào bất bạo động của Gan-đi) và Đông Nam Á.",
+          "narration": "Bước sang chương 3. mục 2. phong trào giải phóng dân tộc ở ấn độ, tôi — Trần Minh Hải — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1925–1930. Tại Ấn Độ, Đảng Quốc đại dưới sự dẫn dắt của lãnh tụ Gan-đi đã vận động nhân dân đấu tranh giành độc lập bằng con đường hoà bình, bất bạo động, tẩy chay hàng hoá của Anh và phát triển kinh tế dân tộc. Năm 1925, Đảng Cộng sản Ấn Độ thành lập thúc đẩy phong trào chống thực dân Anh. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1926–1927: Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ (phong trào bất bạo động của Gan-đi) và Đông Nam Á.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước vào 1925–1930, tôi chứng kiến bối cảnh dẫn tới mục 2. phong trào giải phóng dân tộc ở ấn độ. Tại Ấn Độ, Đảng Quốc đại dưới sự dẫn dắt của lãnh tụ Gan-đi đã vận động nhân dân đấu tranh giành độc lập bằng con đường hoà.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1926–1927",
+            "subtext": "Tại Ấn Độ, Đảng Quốc đại dưới sự dẫn dắt của lãnh tụ Gan-đi đã vận động nhân"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1926–1927",
+              "detail": "Tại Ấn Độ, Đảng Quốc đại dưới sự dẫn dắt của lãnh tụ Gan-đi đã vận động nhân dân đấu tranh giành độc lập bằng con đường hoà bình, bất bạo động, tẩy chay hàng hoá của Anh và phát triển kinh tế dân tộc.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1927",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1925–1930, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 12-3-1930, Gan-đi dẫn đầu cuộc đi bộ biểu tình bất bạo động gần 400 km ra bờ biển phía Tây để tự làm muối, phản đối chính quyền thuộc địa độc quyền và đánh thuế muối nặng nề. Cuộc đi bộ \"Muối\" đã thức tỉnh tinh thần phản kháng và thôi thúc đông đảo quần chúng bất tuân lệnh chính quyền thực dân Anh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1926–1927: Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1927: Kinh tế Nhật có dấu hiệu khủng hoảng; liên minh Quốc – Cộng ở Trung Quốc tan vỡ, nội chiến bùng phát. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Ngày 12-3-1930, Gan-đi bắt đầu cuộc đi bộ gần 400 km đến bờ biển phía Tây để phản đối luật Anh cấm người Ấn tự thu hoạch muối và đánh thuế muối quá cao.",
+          "narration": "Giữa tâm điểm của 1925–1930, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 12-3-1930, Gan-đi dẫn đầu cuộc đi bộ biểu tình bất bạo động gần 400 km ra bờ biển phía Tây để tự làm muối, phản đối chính quyền thuộc địa độc quyền và đánh thuế muối nặng nề. Cuộc đi bộ \"Muối\" đã thức tỉnh tinh thần phản kháng và thôi thúc đông đảo quần chúng bất tuân lệnh chính quyền thực dân Anh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1926–1927: Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1927: Kinh tế Nhật có dấu hiệu khủng hoảng; liên minh Quốc – Cộng ở Trung Quốc tan vỡ, nội chiến bùng phát. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Ngày 12-3-1930, Gan-đi bắt đầu cuộc đi bộ gần 400 km đến bờ biển phía Tây để phản đối luật Anh cấm người Ấn tự thu hoạch muối và đánh thuế muối quá cao.",
+          "quickSummaryNarration": "Giữa tâm điểm 1927, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ngày 12-3-1930, Gan-đi dẫn đầu cuộc đi bộ biểu tình bất bạo động gần 400 km ra bờ biển phía Tây để tự làm muối, phản đối chính quyền thuộc địa độc quyền và đánh.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1927",
+            "subtext": "Mốc 1926–1927: Khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (In-đô-nê-xi-a)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1927",
+              "detail": "Ngày 12-3-1930, Gan-đi bắt đầu cuộc đi bộ gần 400 km đến bờ biển phía Tây để phản đối luật Anh cấm người Ấn tự thu hoạch muối và đánh thuế muối quá cao. Cách đấu tranh bất bạo động này thôi thúc nhiều người Ấn Độ bất tuân lệnh chính quyền thuộc địa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 80
+        },
+        {
+          "year": "1927",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1925–1930, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Lãnh tụ Gan-đi dẫn đầu cuộc đi bộ \"Muối\" gần 400 km (12-3-1930) đấu tranh bất bạo động. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Ngày 12-3-1930, Gan-đi bắt đầu cuộc đi bộ gần 400 km đến bờ biển phía Tây để phản đối luật Anh cấm người Ấn tự thu hoạch muối và đánh thuế muối quá cao.",
+          "narration": "Khi khép lại chặng đường 1925–1930, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Lãnh tụ Gan-đi dẫn đầu cuộc đi bộ \"Muối\" gần 400 km (12-3-1930) đấu tranh bất bạo động. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Ngày 12-3-1930, Gan-đi bắt đầu cuộc đi bộ gần 400 km đến bờ biển phía Tây để phản đối luật Anh cấm người Ấn tự thu hoạch muối và đánh thuế muối quá cao.",
+          "quickSummaryNarration": "Khép lại chặng 1927, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác –"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Năm 1940, Nhật Bản công bố Thuyết Đại Đông Á nhằm mục đích gì? (Gợi ý thảo luận lớp học sau Chương 3. Mục 2. Phong trào giải phóng dân tộc ở Ấn Độ)",
+            "discussionHint": "Phong trào Ngũ tứ (4-5-1919) ở Trung Quốc mở đường truyền bá chủ nghĩa Mác – Lê-nin; Đảng Cộng sản Trung Quốc thành lập năm 1921.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 75
+        },
+        {
+          "year": "1930",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. phong trào giải phóng dân tộc ở đông nam á, tôi — Trần Minh Hải — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1920–1945. Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự tham gia của đông đảo công nhân, nông dân, trí thức và tư sản dân tộc. Các đảng cộng sản liên tiếp ra đời: In-đô-nê-xi-a (1920), Việt Nam (1930), Mã Lai (1930). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1930: Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình \"Muối\" ở Ấn Độ; Đảng Cộng sản thành lập ở Việt Nam và Mã Lai. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ.",
+          "narration": "Bước sang chương 4. phong trào giải phóng dân tộc ở đông nam á, tôi — Trần Minh Hải — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1920–1945. Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự tham gia của đông đảo công nhân, nông dân, trí thức và tư sản dân tộc. Các đảng cộng sản liên tiếp ra đời: In-đô-nê-xi-a (1920), Việt Nam (1930), Mã Lai (1930). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1930: Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình \"Muối\" ở Ấn Độ; Đảng Cộng sản thành lập ở Việt Nam và Mã Lai. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước vào 1920–1945, tôi chứng kiến bối cảnh dẫn tới mục 2. phong trào giải phóng dân tộc ở đông nam á. Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự tham gia của đông đảo công.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1930",
+            "subtext": "Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á d"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1930",
+              "detail": "Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự tham gia của đông đảo công nhân, nông dân, trí thức và tư sản dân tộc.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1930–1931",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1920–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhiều phong trào đấu tranh kiên cường bùng nổ, tiêu biểu là cuộc khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (1926–1927) và phong trào Xô viết Nghệ – Tĩnh (1930–1931) tại Việt Nam. Tại Thái Lan, năm 1932 nổ ra cuộc cách mạng chuyển từ chế độ quân chủ chuyên chế sang quân chủ lập hiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1930: Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình \"Muối\" ở Ấn Độ; Đảng Cộng sản thành lập ở Việt Nam và Mã Lai. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1930–1931: Xô viết Nghệ – Tĩnh (Việt Nam). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1931 (18-9): Quân Nhật chiếm Phụng Thiên, bắt đầu xâm chiếm vùng Đông Bắc Trung Quốc.",
+          "narration": "Giữa tâm điểm của 1920–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhiều phong trào đấu tranh kiên cường bùng nổ, tiêu biểu là cuộc khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (1926–1927) và phong trào Xô viết Nghệ – Tĩnh (1930–1931) tại Việt Nam. Tại Thái Lan, năm 1932 nổ ra cuộc cách mạng chuyển từ chế độ quân chủ chuyên chế sang quân chủ lập hiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1930: Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc biểu tình \"Muối\" ở Ấn Độ; Đảng Cộng sản thành lập ở Việt Nam và Mã Lai. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1930–1931: Xô viết Nghệ – Tĩnh (Việt Nam). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1931 (18-9): Quân Nhật chiếm Phụng Thiên, bắt đầu xâm chiếm vùng Đông Bắc Trung Quốc.",
+          "quickSummaryNarration": "Giữa tâm điểm 1930–1931, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Nhiều phong trào đấu tranh kiên cường bùng nổ, tiêu biểu là cuộc khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (1926–1927) và phong trào Xô viết Nghệ – Tĩnh (1930–1931) tại Việt Nam.",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1930–1931",
+            "subtext": "Mốc 1930: Kinh tế Nhật khủng hoảng kéo dài; ngày 12-3 Gan-đi bắt đầu cuộc bi"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1930–1931",
+              "detail": "Các đảng cộng sản lần lượt thành lập: In-đô-nê-xi-a (1920), Việt Nam (1930), Mã Lai (1930)... Tiêu biểu: khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (1926–1927), Xô viết Nghệ – Tĩnh (1930–1931)... Từ năm 1940, nhân dân Đông Nam Á chống lại sự xâm lược và đô hộ của phát xít Nhật.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 71
+        },
+        {
+          "year": "1931 (18-9)",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1920–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Từ năm 1940, nhân dân toàn khu vực Đông Nam Á kiên quyết đứng lên chống lại ách chiếm đóng và đô hộ của phát xít Nhật. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sự ra đời của các Đảng Cộng sản và phong trào giải phóng dân tộc chống thực dân, phát xít ở Đông Nam Á. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Tại Ấn Độ, lãnh tụ Gan-đi dẫn đầu phong trào đấu tranh bất bạo động với cuộc đi bộ \"Muối\" gần 400 km ngày 12-3-1930.",
+          "narration": "Khi khép lại chặng đường 1920–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Từ năm 1940, nhân dân toàn khu vực Đông Nam Á kiên quyết đứng lên chống lại ách chiếm đóng và đô hộ của phát xít Nhật. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sự ra đời của các Đảng Cộng sản và phong trào giải phóng dân tộc chống thực dân, phát xít ở Đông Nam Á. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Tại Ấn Độ, lãnh tụ Gan-đi dẫn đầu phong trào đấu tranh bất bạo động với cuộc đi bộ \"Muối\" gần 400 km ngày 12-3-1930.",
+          "quickSummaryNarration": "Khép lại chặng 1931 (18-9), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Điểm giống nhau cơ bản giữa giới quân phiệt Nhật và phát xít châu Âu là gì? (Gợi ý thảo luận lớp học sau Chương 4. Mục 2. Phong trào giải phóng dân tộc ở Đông Nam Á)",
+            "discussionHint": "Năm 1937, Đảng Cộng sản và Quốc dân đảng Trung Quốc đình chiến, thành lập Mặt trận dân tộc thống nhất chống Nhật.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 69
+        },
+        {
+          "year": "1932",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Châu Á từ năm 1918 đến năm 1945",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Châu Á từ năm 1918 đến năm 1945 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — châu á từ năm 1918 đến năm 1945, tôi — Trần Minh Hải — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1918–1945. Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự tham gia của đông đảo công nhân, nông dân, trí thức và tư sản dân tộc. Các đảng cộng sản liên tiếp ra đời: In-đô-nê-xi-a (1920), Việt Nam (1930), Mã Lai (1930). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1932: Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang quân chủ lập hiến. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ (phong trào.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — châu á từ năm 1918 đến năm 1945, tôi — Trần Minh Hải — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1918–1945. Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự tham gia của đông đảo công nhân, nông dân, trí thức và tư sản dân tộc. Các đảng cộng sản liên tiếp ra đời: In-đô-nê-xi-a (1920), Việt Nam (1930), Mã Lai (1930). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1932: Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang quân chủ lập hiến. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Châu Á giai đoạn 1918–1945 chuyển biến dữ dội: Nhật Bản khủng hoảng kinh tế dẫn tới giới quân phiệt kiểm soát chính phủ và phát động chiến tranh xâm lược; đồng thời ngọn lửa đấu tranh giải phóng dân tộc bùng cháy mạnh mẽ ở Trung Quốc (phong trào Ngũ tứ, Mặt trận chống Nhật), Ấn Độ (phong trào.",
+          "quickSummaryNarration": "Tôi là Trần Minh Hải: bước vào 1918–1945, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — châu á từ năm 1918 đến năm 1945. Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1932",
+            "subtext": "Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á d"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1932",
+              "detail": "Sau Chiến tranh thế giới thứ nhất, phong trào độc lập dân tộc ở Đông Nam Á dâng cao với sự tham gia của đông đảo công nhân, nông dân, trí thức và tư sản dân tộc.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1937 (tháng 7)",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Châu Á từ năm 1918 đến năm 1945",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Châu Á từ năm 1918 đến năm 1945 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1918–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhiều phong trào đấu tranh kiên cường bùng nổ, tiêu biểu là cuộc khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (1926–1927) và phong trào Xô viết Nghệ – Tĩnh (1930–1931) tại Việt Nam. Tại Thái Lan, năm 1932 nổ ra cuộc cách mạng chuyển từ chế độ quân chủ chuyên chế sang quân chủ lập hiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1932: Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang quân chủ lập hiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1937 (tháng 7): Nhật mở rộng xâm lược toàn Trung Quốc; Quốc – Cộng đình chiến, lập Mặt trận dân tộc thống nhất chống Nhật. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1940: Nhật công bố Thuyết Đại Đông Á; nhân dân Đông Nam Á đấu tranh chống Nhật xâm lược, đô hộ.",
+          "narration": "Giữa tâm điểm của 1918–1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhiều phong trào đấu tranh kiên cường bùng nổ, tiêu biểu là cuộc khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (1926–1927) và phong trào Xô viết Nghệ – Tĩnh (1930–1931) tại Việt Nam. Tại Thái Lan, năm 1932 nổ ra cuộc cách mạng chuyển từ chế độ quân chủ chuyên chế sang quân chủ lập hiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1932: Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chuyển sang quân chủ lập hiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1937 (tháng 7): Nhật mở rộng xâm lược toàn Trung Quốc; Quốc – Cộng đình chiến, lập Mặt trận dân tộc thống nhất chống Nhật. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1940: Nhật công bố Thuyết Đại Đông Á; nhân dân Đông Nam Á đấu tranh chống Nhật xâm lược, đô hộ.",
+          "quickSummaryNarration": "Giữa tâm điểm 1937 (tháng 7), chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Nhiều phong trào đấu tranh kiên cường bùng nổ, tiêu biểu là cuộc khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (1926–1927) và phong trào Xô viết Nghệ – Tĩnh (1930–1931) tại Việt.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1937 (tháng 7)",
+            "subtext": "Mốc 1932: Ngày 9-3, Nhật lập \"Mãn Châu quốc\"; ở Thái Lan nổ ra cách mạng chu"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1937 (tháng 7)",
+              "detail": "Các đảng cộng sản lần lượt thành lập: In-đô-nê-xi-a (1920), Việt Nam (1930), Mã Lai (1930)... Tiêu biểu: khởi nghĩa vũ trang ở Gia-va và Xu-ma-tra (1926–1927), Xô viết Nghệ – Tĩnh (1930–1931)... Từ năm 1940, nhân dân Đông Nam Á chống lại sự xâm lược và đô hộ của phát xít Nhật.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tại Ấn Độ, lãnh tụ Gan-đi dẫn đầu phong trào đấu tranh bất bạo động với cuộc đi bộ \"Muối\" gần 400 km ngày 12-3-1930.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 76
+        },
+        {
+          "year": "1940",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Châu Á từ năm 1918 đến năm 1945",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Châu Á từ năm 1918 đến năm 1945 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1918–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Từ năm 1940, nhân dân toàn khu vực Đông Nam Á kiên quyết đứng lên chống lại ách chiếm đóng và đô hộ của phát xít Nhật. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tại Ấn Độ, lãnh tụ Gan-đi dẫn đầu phong trào đấu tranh bất bạo động với cuộc đi bộ \"Muối\" gần 400 km ngày 12-3-1930. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sự ra đời của các Đảng Cộng sản và phong trào giải phóng dân tộc chống thực dân, phát xít ở Đông Nam Á. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Ở Đông Nam Á, các Đảng Cộng sản lần lượt ra đời (In-đô-nê-xi-a 1920, Việt Nam 1930, Mã Lai 1930) lãnh đạo cao trào chống thực dân, phát xít.",
+          "narration": "Khi khép lại chặng đường 1918–1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Từ năm 1940, nhân dân toàn khu vực Đông Nam Á kiên quyết đứng lên chống lại ách chiếm đóng và đô hộ của phát xít Nhật. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tại Ấn Độ, lãnh tụ Gan-đi dẫn đầu phong trào đấu tranh bất bạo động với cuộc đi bộ \"Muối\" gần 400 km ngày 12-3-1930. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sự ra đời của các Đảng Cộng sản và phong trào giải phóng dân tộc chống thực dân, phát xít ở Đông Nam Á. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Ở Đông Nam Á, các Đảng Cộng sản lần lượt ra đời (In-đô-nê-xi-a 1920, Việt Nam 1930, Mã Lai 1930) lãnh đạo cao trào chống thực dân, phát xít.",
+          "quickSummaryNarration": "Khép lại chặng 1940, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tại Ấn Độ, lãnh tụ Gan-đi dẫn đầu phong trào đấu tranh bất bạo động với cuộc đi bộ \"Muối\" gần 400 km ngày 12-3-1930.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-3-chau-a.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Tại Ấn Độ, lãnh tụ Gan-đi dẫn đầu phong trào đấu tranh bất bạo động với cuộc"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Tại Ấn Độ, lãnh tụ Gan-đi dẫn đầu phong trào đấu tranh bất bạo động với cuộc đi bộ \"Muối\" gần 400 km ngày 12-3-1930.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Phong trào Ngũ tứ ở Trung Quốc bùng nổ vào ngày tháng năm nào? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Châu Á từ năm 1918 đến năm 1945)",
+            "discussionHint": "Tại Ấn Độ, lãnh tụ Gan-đi dẫn đầu phong trào đấu tranh bất bạo động với cuộc đi bộ \"Muối\" gần 400 km ngày 12-3-1930.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 3, trang 17–19 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 71
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 19,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 6,
+    "totalMin": 40
   }
 }
