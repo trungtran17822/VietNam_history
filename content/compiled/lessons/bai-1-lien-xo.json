@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 1, trang 8–11 (NXB Giáo dục Việt Nam)",
   "era": "1918–1945",
-  "revision": 2,
+  "revision": 3,
   "timeline": [
     {
       "year": "1918",
@@ -46,14 +46,14 @@
     "coverImage": "lessons/bai-1-lien-xo.webp",
     "summary": "Từ năm 1918 đến năm 1945, nước Nga Xô viết và Liên bang Xô viết đã trải qua những giai đoạn phát triển trọng yếu: vượt qua nội chiến và sự can thiệp của đế quốc, thực hiện Chính sách kinh tế mới (NEP), thành lập Liên Xô năm 1922, hoàn thành hai kế hoạch 5 năm công nghiệp hoá và bước vào cuộc chiến tranh vệ quốc năm 1941.",
     "stepImages": [
-      "lessons/bai-1-lien-xo-step-1.webp",
-      "lessons/bai-1-lien-xo-step-2.webp",
-      "lessons/bai-1-lien-xo-step-3.webp",
-      "lessons/bai-1-lien-xo-step-4.webp",
-      "lessons/bai-1-lien-xo-step-5.webp",
-      "lessons/bai-1-lien-xo-step-6.webp",
-      "lessons/bai-1-lien-xo-step-7.webp",
-      "lessons/bai-1-lien-xo-step-8.webp"
+      "assets/pov/bai-1-lien-xo/scene-01.webp",
+      "assets/pov/bai-1-lien-xo/scene-02.webp",
+      "assets/pov/bai-1-lien-xo/scene-03.webp",
+      "assets/pov/bai-1-lien-xo/scene-04.webp",
+      "assets/pov/bai-1-lien-xo/scene-05.webp",
+      "assets/pov/bai-1-lien-xo/scene-06.webp",
+      "assets/pov/bai-1-lien-xo/scene-07.webp",
+      "assets/pov/bai-1-lien-xo/scene-08.webp"
     ],
     "status": "draft_needs_hitl"
   },
@@ -64,7 +64,7 @@
         "order": 0,
         "timeLabel": "1918–1922",
         "title": "Giai đoạn 1. Nước Nga Xô viết trước khi Liên Xô thành lập (1918–1922)",
-        "visualCue": "lessons/bai-1-lien-xo-step-1.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-03.webp",
         "durationSec": 12,
         "status": "draft_needs_hitl"
       },
@@ -73,7 +73,7 @@
         "order": 1,
         "timeLabel": "1922–1945",
         "title": "Giai đoạn 2. Liên Xô từ năm 1922 đến năm 1945",
-        "visualCue": "lessons/bai-1-lien-xo-step-2.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-05.webp",
         "durationSec": 13,
         "status": "draft_needs_hitl"
       }
@@ -362,7 +362,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 2,
+    "revision": 3,
     "id": "bai-1-lien-xo",
     "era": "1918–1945",
     "title": "Bài 1. Nước Nga và Liên Xô từ năm 1918 đến năm 1945",
@@ -776,7 +776,13 @@
         "name": "A-lếch-xây",
         "role": "Phóng viên trẻ tại Mát-xcơ-va",
         "era": "1918–1945",
-        "location": "Mát-xcơ-va, Liên Xô"
+        "location": "Mát-xcơ-va, Liên Xô",
+        "portraits": {
+          "worried": "assets/pov/bai-1-lien-xo/alexei-worried.webp",
+          "determined": "assets/pov/bai-1-lien-xo/alexei-determined.webp",
+          "passionate": "assets/pov/bai-1-lien-xo/alexei-passionate.webp",
+          "hopeful": "assets/pov/bai-1-lien-xo/alexei-hopeful.webp"
+        }
       },
       "scenes": [
         {
@@ -795,10 +801,14 @@
             {
               "label": "Cộng sản thời chiến (tr. 8)",
               "detail": "Nhà nước kiểm soát toàn bộ công nghiệp, trưng thu lương thực thừa của nông dân và áp dụng chế độ lao động bắt buộc nhằm bảo đảm hậu cần cho Hồng quân trong nội chiến.",
-              "pageRef": "SGK Bài 1, tr. 8"
+              "pageRef": "SGK Bài 1, tr. 8",
+              "x": 68,
+              "y": 46
             }
           ],
-          "durationSec": 11
+          "durationSec": 11,
+          "phaseLabel": "Nguyên nhân",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-01.webp"
         },
         {
           "year": "1920",
@@ -816,10 +826,14 @@
             {
               "label": "Bối cảnh sau nội chiến (tr. 8–9)",
               "detail": "Đất nước bước vào thời kì hoà bình nhưng kinh tế kiệt quệ nặng nề, đòi hỏi một chính sách kinh tế mới phù hợp hơn để phục hồi sản xuất.",
-              "pageRef": "SGK Bài 1, tr. 8–9"
+              "pageRef": "SGK Bài 1, tr. 8–9",
+              "x": 58,
+              "y": 50
             }
           ],
-          "durationSec": 10
+          "durationSec": 10,
+          "phaseLabel": "Chuyển giao",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-02.webp"
         },
         {
           "year": "1921",
@@ -837,10 +851,14 @@
             {
               "label": "Chính sách kinh tế mới NEP (tr. 9)",
               "detail": "Do V. I. Lênin khởi xướng: bãi bỏ trưng thu thay bằng thu thuế lương thực; Nhà nước giữ ngành then chốt, cho tư nhân thuê/xây xưởng nhỏ, khuyến khích đầu tư nước ngoài và tự do buôn bán.",
-              "pageRef": "SGK Bài 1, tr. 9"
+              "pageRef": "SGK Bài 1, tr. 9",
+              "x": 64,
+              "y": 48
             }
           ],
-          "durationSec": 12
+          "durationSec": 12,
+          "phaseLabel": "Bước ngoặt",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-03.webp"
         },
         {
           "year": "1922",
@@ -858,10 +876,14 @@
             {
               "label": "Liên bang Xô viết (tr. 9)",
               "detail": "Cuối năm 1922, Liên bang Cộng hoà xã hội chủ nghĩa Xô viết chính thức thành lập trên cơ sở liên minh tự nguyện của các nước cộng hoà Xô viết đầu tiên.",
-              "pageRef": "SGK Bài 1, tr. 9"
+              "pageRef": "SGK Bài 1, tr. 9",
+              "x": 52,
+              "y": 42
             }
           ],
-          "durationSec": 11
+          "durationSec": 11,
+          "phaseLabel": "Thành lập",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-04.webp"
         },
         {
           "year": "1928",
@@ -879,10 +901,14 @@
             {
               "label": "Đập thuỷ điện Đni-ép (tr. 10)",
               "detail": "Khởi công từ năm 1927, nhà máy thuỷ điện Đni-ép trở thành đập thuỷ điện lớn nhất châu Âu — biểu tượng cho công cuộc công nghiệp hoá của Liên Xô.",
-              "pageRef": "SGK Bài 1, tr. 10"
+              "pageRef": "SGK Bài 1, tr. 10",
+              "x": 62,
+              "y": 44
             }
           ],
-          "durationSec": 11
+          "durationSec": 11,
+          "phaseLabel": "Công nghiệp hoá",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-05.webp"
         },
         {
           "year": "1933–1937",
@@ -900,10 +926,14 @@
             {
               "label": "Thành tựu & Hạn chế (tr. 10–11)",
               "detail": "Liên Xô xoá nạn mù chữ, phổ cập tiểu học, củng cố liên minh công – nông. Hạn chế: tập thể hoá diễn ra quá nhanh khi nông dân chưa sẵn sàng; đầu tư cho công nghiệp nhẹ quá thấp.",
-              "pageRef": "SGK Bài 1, tr. 10–11"
+              "pageRef": "SGK Bài 1, tr. 10–11",
+              "x": 66,
+              "y": 46
             }
           ],
-          "durationSec": 12
+          "durationSec": 12,
+          "phaseLabel": "Thành tựu & Hạn chế",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-06.webp"
         },
         {
           "year": "1941",
@@ -921,10 +951,14 @@
             {
               "label": "Bước vào Chiến tranh vệ quốc (tr. 11)",
               "detail": "Năm 1941, khi phát xít Đức tấn công xâm lược, Liên Xô tạm dừng kế hoạch 5 năm lần thứ ba để dốc toàn lực tiến hành cuộc chiến tranh vệ quốc.",
-              "pageRef": "SGK Bài 1, tr. 11"
+              "pageRef": "SGK Bài 1, tr. 11",
+              "x": 56,
+              "y": 44
             }
           ],
-          "durationSec": 10
+          "durationSec": 10,
+          "phaseLabel": "Thử thách",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-07.webp"
         },
         {
           "year": "1945",
@@ -942,12 +976,17 @@
             {
               "label": "Khép lại giai đoạn 1918–1945 (tr. 11)",
               "detail": "Chiến thắng năm 1945 khẳng định sức mạnh của đất nước Xô viết sau hơn hai thập kỉ xây dựng và bảo vệ Tổ quốc.",
-              "pageRef": "SGK Bài 1, tr. 11"
+              "pageRef": "SGK Bài 1, tr. 11",
+              "x": 54,
+              "y": 42
             }
           ],
-          "durationSec": 10
+          "durationSec": 10,
+          "phaseLabel": "Chiến thắng",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp"
         }
-      ]
+      ],
+      "filmTitle": "Nhật ký của A-lếch-xây (1918–1945)"
     }
   }
 }

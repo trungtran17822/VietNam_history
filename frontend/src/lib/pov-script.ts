@@ -1,8 +1,9 @@
 /**
- * First-Person POV Script Resolver for Storytime POV lessons.
- * - Reads authored `povConfig` directly from compiled lesson `runtimeV2` when present (e.g. Bài 1 Gold Standard).
- * - For all other timeline/Storytime lessons, deterministically wraps verified `timeline[]` & `sections[]`
- *   in a consistent first-person witness voice without fabricating any historical facts or years.
+ * First-Person POV Script Resolver for Full-Bleed Cinema Storytime POV lessons.
+ * - Reads authored `povConfig` directly from compiled lesson `runtimeV2` (with real 16:9 WebP scenes
+ *   and bust portraits when present, as in Bài 1 Gold Standard).
+ * - For all other Storytime lessons, uses the lesson's real cover WebP artwork with distinct per-scene
+ *   Ken Burns camera framing & cinematic color grading (NEVER crude geometric SVG blocks).
  */
 import type { Lesson } from './lesson-schema';
 import { chapterAt, stepProgress, timelineSteps } from './timeline';
@@ -23,15 +24,19 @@ export interface PovLoreChip {
   label: string;
   detail: string;
   pageRef: string;
+  x?: number; // percentage 15..85 on 16:9 stage
+  y?: number; // percentage 25..68 on 16:9 stage
 }
 
 export interface PovSceneData {
   year: string;
+  phaseLabel?: string;
   title: string;
   firstPersonLine: string;
   mood: PovMood;
   motion: PovMotion;
   visualTheme: PovVisualTheme;
+  imageUrl?: string;
   infographic?: {
     eyebrow: string;
     metric: string;
@@ -46,16 +51,19 @@ export interface PovNarratorProfile {
   role: string;
   era: string;
   location: string;
+  portraits?: Partial<Record<PovMood, string>>;
 }
 
 export interface LessonPovConfig {
   videoUrl?: string;
+  filmTitle?: string;
   narrator: PovNarratorProfile;
   scenes: PovSceneData[];
 }
 
 export interface ResolvedPovLesson {
   videoUrl?: string;
+  filmTitle: string;
   narrator: PovNarratorProfile;
   scenes: PovSceneData[];
 }
@@ -110,7 +118,7 @@ export type PovLessonInput = Pick<
 
 /**
  * Resolve first-person narrator & per-scene POV script strictly aligned with `timelineSteps(lesson)`.
- * Always returns the exact same scene count as `timelineSteps(lesson)` so scrubber/dots stay 1:1.
+ * Always returns the exact same scene count as `timelineSteps(lesson)` so top progress segments stay 1:1.
  */
 export function resolveLessonPovScript(lesson: PovLessonInput): ResolvedPovLesson {
   const steps = timelineSteps(lesson);
@@ -123,6 +131,8 @@ export function resolveLessonPovScript(lesson: PovLessonInput): ResolvedPovLesso
     era: lesson.era || 'Lịch sử lớp 9',
     location: 'Tư liệu SGK Chân trời sáng tạo'
   };
+
+  const filmTitle = authored?.filmTitle || `Nhật ký thời đại · ${lesson.title}`;
 
   const scenes: PovSceneData[] = steps.map((step, i) => {
     const custom = authored?.scenes?.[i];
@@ -139,6 +149,7 @@ export function resolveLessonPovScript(lesson: PovLessonInput): ResolvedPovLesso
 
     return {
       year: step.label,
+      phaseLabel: sec?.timeLabel || `Chặng ${i + 1}`,
       title: sec?.title || lesson.title,
       firstPersonLine: toFirstPersonLine(step.label, step.text, sec?.caption),
       mood: inferMoodFromText(step.text),
@@ -156,7 +167,9 @@ export function resolveLessonPovScript(lesson: PovLessonInput): ResolvedPovLesso
             {
               label: sec.source.chapter || 'Trích dẫn SGK',
               detail: sec.source.quote,
-              pageRef: sec.source.book || lesson.sourceCitation || 'SGK Lịch sử & Địa lí 9'
+              pageRef: sec.source.book || lesson.sourceCitation || 'SGK Lịch sử & Địa lí 9',
+              x: 62,
+              y: 44
             }
           ]
         : []
@@ -165,6 +178,7 @@ export function resolveLessonPovScript(lesson: PovLessonInput): ResolvedPovLesso
 
   return {
     videoUrl: authored?.videoUrl || lesson.videoUrl,
+    filmTitle,
     narrator,
     scenes
   };

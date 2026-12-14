@@ -69,6 +69,7 @@ function extractPovScenes(lesson) {
         year: s.year,
         title: s.title,
         text: s.firstPersonLine,
+        imageUrl: s.imageUrl || null,
         motion: s.motion || 'zoom_in_slow',
         durationSec: s.durationSec || 11
       }))
@@ -92,8 +93,9 @@ function extractPovScenes(lesson) {
   };
 }
 
-function resolveSceneImage(lessonId, sceneIndex) {
+function resolveSceneImage(lessonId, sceneIndex, customImageUrl) {
   const candidates = [
+    ...(customImageUrl ? [path.join(rootDir, 'frontend', 'public', customImageUrl.replace(/^\.\//, ''))] : []),
     path.join(publicLessonsDir, `${lessonId}-step-${sceneIndex}.webp`),
     path.join(publicLessonsDir, `${lessonId}.webp`)
   ];
@@ -147,7 +149,7 @@ function main() {
         startSec,
         endSec,
         audioFile: path.join(workDir, `scene-${String(s.index).padStart(2, '0')}.mp3`),
-        imageFile: resolveSceneImage(lesson.id, s.index)
+        imageFile: resolveSceneImage(lesson.id, s.index, s.imageUrl)
       };
     })
   };
