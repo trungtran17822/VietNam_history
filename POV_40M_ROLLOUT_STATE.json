@@ -52,27 +52,43 @@
     {
       "batch": 2,
       "range": "5-8",
-      "status": "pending",
+      "status": "done",
       "lessons": [
         {
           "id": "bai-5-phong-trao-1918-1930",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Nguyễn Văn Tâm",
+          "scenes40m": 15,
+          "avgWords": 179,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Lê Thanh Sơn",
+          "scenes40m": 15,
+          "avgWords": 185,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-7-phong-trao-1930-1939",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Hoàng Thị Mai",
+          "scenes40m": 15,
+          "avgWords": 184,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-8-cach-mang-thang-tam-1945",
           "mode": "hybrid_3d_plus_pov",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Phạm Quốc Hùng",
+          "scenes40m": 15,
+          "avgWords": 182,
+          "estimatedTotalMin": 40
         }
       ]
     },

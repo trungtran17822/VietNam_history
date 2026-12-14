@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–36 (NXB Giáo dục Việt Nam)",
   "era": "1930–1939",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1929",
@@ -75,34 +75,62 @@
         "title": "Chương 1 · Nguyên nhân — Cơn bão khủng hoảng kinh tế 1929 – 1933 và ách bóc lột thực dân",
         "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1929, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực dân Pháp châm ngòi cho phong trào cách mạng 1930 – 1931 dưới sự lãnh đạo của.",
+        "chapterCheckpoint": {
+          "prompt": "Đỉnh cao của phong trào cách mạng Việt Nam giai đoạn 1930 – 1931 là sự kiện nào? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930))",
+          "discussionHint": "Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực dân Pháp châm ngòi cho phong trào cách mạng 1930 – 1931 dưới sự lãnh đạo của Đảng.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "ch1-b2",
         "order": 1,
         "timeLabel": "5–1930",
         "title": "Chương 1 · Diễn biến — Cờ Đảng và truyền đơn rợp trời khắp ba miền từ tháng 5 – 1930",
-        "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
+        "visualCue": "atlas/photos/kim-lien/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1931, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đời của Chính quyền Xô viết lần đầu tiên ở Việt Nam.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung nào sau đây thuộc chính sách kinh tế của Chính quyền Xô viết ở Nghệ – Tĩnh (1930 – 1931)? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931))",
+          "discussionHint": "Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đời của Chính quyền Xô viết lần đầu tiên ở Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "ch1-b3",
         "order": 2,
         "timeLabel": "1930",
         "title": "Chương 1 · Hậu quả — Sức mạnh liên minh công – nông hội tụ về Nghệ – Tĩnh",
-        "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
+        "visualCue": "atlas/photos/hoa-lo/0.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1935, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chính quyền Xô viết thực hiện chính sách toàn diện vì dân: xoá luật lệ cũ, lập đội tự vệ đỏ, bỏ thuế vô lí, chia ruộng đất và thóc công, mở lớp học.",
+        "chapterCheckpoint": {
+          "prompt": "Bối cảnh quốc tế trực tiếp tác động đến việc Đảng Cộng sản Đông Dương thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi tên thành Mặt trận Dân chủ Đông Dương (1938) là gì? (Gợi ý thảo luận lớp học sau Chương 3. 2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938))",
+          "discussionHint": "Chính quyền Xô viết thực hiện chính sách toàn diện vì dân: xoá luật lệ cũ, lập đội tự vệ đỏ, bỏ thuế vô lí, chia ruộng đất và thóc công, mở lớp học Quốc ngữ, xoá hủ tục.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch2-b1",
         "order": 3,
         "timeLabel": "9–1930",
         "title": "Chương 2 · Nguyên nhân — Cuộc nổi dậy quyết liệt của nông dân Nghệ – Tĩnh và sự ra đời Chính quyền Xô viết",
-        "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
+        "visualCue": "atlas/photos/nha-tu-con-dao/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1937, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 12 – 9 – 1930, thực dân Pháp ném bom vào đoàn biểu tình nông dân Hưng Nguyên; dù bị dập tắt trong biển máu, phong trào đã rèn luyện lực lượng cho.",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các sự kiện lịch sử sau theo đúng trình tự thời gian từ năm 1930 đến năm 1938: (Gợi ý thảo luận lớp học sau Chương 4. 2b. Đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938)",
+          "discussionHint": "Ngày 12 – 9 – 1930, thực dân Pháp ném bom vào đoàn biểu tình nông dân Hưng Nguyên; dù bị dập tắt trong biển máu, phong trào đã rèn luyện lực lượng cho Cách mạng tháng Tám.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch2-b2",
@@ -111,7 +139,14 @@
         "title": "Chương 2 · Diễn biến — Chính sách của Xô viết và ngày bi thương 12 – 9 – 1930 ở Hưng Nguyên",
         "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau.",
+        "chapterCheckpoint": {
+          "prompt": "Ai là người phát động phong trào Đông Dương Đại hội (1936) và nhanh chóng nhận được sự ủng hộ của Đảng Cộng sản Đông Dương? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939)",
+          "discussionHint": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch2-b3",
@@ -120,34 +155,62 @@
         "title": "Chương 2 · Hậu quả — Rèn luyện lực lượng cho Cách mạng tháng Tám sau này",
         "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau.",
+        "chapterCheckpoint": {
+          "prompt": "Ai là người phát động phong trào Đông Dương Đại hội (1936) và nhanh chóng nhận được sự ủng hộ của Đảng Cộng sản Đông Dương? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939)",
+          "discussionHint": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch3-b1",
         "order": 6,
         "timeLabel": "7–1935 – 1936",
         "title": "Chương 3 · Nguyên nhân — Đại hội VII Quốc tế Cộng sản và Mặt trận nhân dân Pháp lên cầm quyền",
-        "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
+        "visualCue": "atlas/photos/kim-lien/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau.",
+        "chapterCheckpoint": {
+          "prompt": "Ai là người phát động phong trào Đông Dương Đại hội (1936) và nhanh chóng nhận được sự ủng hộ của Đảng Cộng sản Đông Dương? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939)",
+          "discussionHint": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch3-b2",
         "order": 7,
         "timeLabel": "1936–1938",
         "title": "Chương 3 · Diễn biến — Mặt trận Dân chủ Đông Dương và 600 Uỷ ban Hành động trong Đông Dương Đại hội",
-        "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
+        "visualCue": "atlas/photos/hoa-lo/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau.",
+        "chapterCheckpoint": {
+          "prompt": "Ai là người phát động phong trào Đông Dương Đại hội (1936) và nhanh chóng nhận được sự ủng hộ của Đảng Cộng sản Đông Dương? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939)",
+          "discussionHint": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch3-b3",
         "order": 8,
         "timeLabel": "1936–1938",
         "title": "Chương 3 · Hậu quả — Trăm cuộc bãi công, bãi thị đòi cơm áo, tự do, hoà bình",
-        "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
+        "visualCue": "atlas/photos/nha-tu-con-dao/0.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau.",
+        "chapterCheckpoint": {
+          "prompt": "Ai là người phát động phong trào Đông Dương Đại hội (1936) và nhanh chóng nhận được sự ủng hộ của Đảng Cộng sản Đông Dương? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939)",
+          "discussionHint": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch4-b1",
@@ -156,7 +219,14 @@
         "title": "Chương 4 · Nguyên nhân — Mở rộng mặt trận nghị trường, báo chí công khai và văn học hiện thực",
         "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau.",
+        "chapterCheckpoint": {
+          "prompt": "Ai là người phát động phong trào Đông Dương Đại hội (1936) và nhanh chóng nhận được sự ủng hộ của Đảng Cộng sản Đông Dương? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939)",
+          "discussionHint": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch4-b2",
@@ -165,16 +235,30 @@
         "title": "Chương 4 · Diễn biến — Cuộc mít tinh hơn 2 vạn người tại khu Đấu xảo, Hà Nội",
         "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau.",
+        "chapterCheckpoint": {
+          "prompt": "Ai là người phát động phong trào Đông Dương Đại hội (1936) và nhanh chóng nhận được sự ủng hộ của Đảng Cộng sản Đông Dương? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939)",
+          "discussionHint": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch4-b3",
         "order": 11,
         "timeLabel": "1936–1939",
         "title": "Chương 4 · Hậu quả — Bài học lòng dân và đội quân chính trị hùng hậu của cách mạng",
-        "visualCue": "lessons/bai-7-phong-trao-1930-1939.webp",
+        "visualCue": "atlas/photos/kim-lien/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau.",
+        "chapterCheckpoint": {
+          "prompt": "Ai là người phát động phong trào Đông Dương Đại hội (1936) và nhanh chóng nhận được sự ủng hộ của Đảng Cộng sản Đông Dương? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939)",
+          "discussionHint": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -590,7 +674,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-7-phong-trao-1930-1939",
     "era": "1930–1939",
     "title": "Bài 7. Phong trào cách mạng Việt Nam thời kì 1930 – 1939",
@@ -1145,6 +1229,783 @@
       },
       "encouragingConclusion": "Cả hai cuộc tổng diễn tập 1930 – 1931 và 1936 – 1939 đều rèn luyện bản lĩnh và lực lượng trực tiếp cho thắng lợi của Cách mạng tháng Tám sau này."
     },
-    "coverImage": "lessons/bai-7-phong-trao-1930-1939.webp"
+    "coverImage": "lessons/bai-7-phong-trao-1930-1939.webp",
+    "povConfig": {
+      "filmTitle": "Ghi chép của cô giáo Mai: Từ Xô viết Nghệ – Tĩnh đến Mặt trận Dân chủ (1930–1939)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 19,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 6,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Hoàng Thị Mai",
+        "role": "Cô giáo làng tại Nghệ An – Hà Tĩnh",
+        "era": "1930–1939",
+        "location": "Nghệ – Tĩnh & Hà Nội"
+      },
+      "scenes": [
+        {
+          "year": "1929",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Hoàng Thị Mai: bước sang mốc 1929, tôi chứng kiến Khủng hoảng kinh tế thế giới (1929 – 1933) tác động tới Việt Nam; phong trào đấu tranh chống chính quyền thực dân diễn ra khắp ba miền.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước sang mốc 1929, tôi chứng kiến Khủng hoảng kinh tế thế giới (1929 – 1933) tác động tới Việt Nam; phong trào đấu tranh chống chính quyền thực dân diễn ra khắp ba miền.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-7-phong-trao-1930-1939.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1929",
+            "subtext": "Khủng hoảng kinh tế thế giới (1929 – 1933) tác động tới Việt Nam; phong tr"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1929",
+              "detail": "Cuộc khủng hoảng kinh tế thế giới (1929 – 1933) tác động mạnh đến Việt Nam; thực dân Pháp tăng cường bóc lột và đàn áp những người yêu nước.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1930",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Hoàng Thị Mai: bước sang mốc 1930, tôi chứng kiến Từ tháng 5 – 1930 phong trào bùng nổ dưới sự lãnh đạo của Đảng; tháng 9 – 1930 thành lập Chính quyền Xô viết Nghệ – Tĩnh; ngày 12 – 9 – 1930 thực dân Pháp ném bom đoàn biểu tình.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước sang mốc 1930, tôi chứng kiến Từ tháng 5 – 1930 phong trào bùng nổ dưới sự lãnh đạo của Đảng; tháng 9 – 1930 thành lập Chính quyền Xô viết Nghệ – Tĩnh; ngày 12 – 9 – 1930 thực dân Pháp ném bom đoàn biểu tình.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1930",
+            "subtext": "Từ tháng 5 – 1930 phong trào bùng nổ dưới sự lãnh đạo của Đảng; tháng 9 – "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1929",
+              "detail": "Từ tháng 5 – 1930, phong trào phát triển mạnh mẽ với nhiều cuộc đấu tranh của công nhân, nông dân và các tầng lớp nhân dân lao động khác.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1931",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Hoàng Thị Mai: bước sang mốc 1931, tôi chứng kiến Phong trào 1930 – 1931 bị đàn áp trong biển máu nhưng rèn luyện lực lượng cho Cách mạng tháng Tám sau này. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước sang mốc 1931, tôi chứng kiến Phong trào 1930 – 1931 bị đàn áp trong biển máu nhưng rèn luyện lực lượng cho Cách mạng tháng Tám sau này. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/hoa-lo/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1931",
+            "subtext": "Phong trào 1930 – 1931 bị đàn áp trong biển máu nhưng rèn luyện lực lượng "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực dân Pháp châm ngòi cho phong trào cách mạng 1930 – 1931 dưới sự lãnh đạo của Đảng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1935",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Hoàng Thị Mai: bước sang mốc 1935, tôi chứng kiến Tháng 7 – 1935, Đại hội VII Quốc tế Cộng sản chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước sang mốc 1935, tôi chứng kiến Tháng 7 – 1935, Đại hội VII Quốc tế Cộng sản chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/nha-tu-con-dao/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1935",
+            "subtext": "Tháng 7 – 1935, Đại hội VII Quốc tế Cộng sản chủ trương lập Mặt trận nhân "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1930",
+              "detail": "Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh phát triển tới đỉnh cao ở Nam Đàn, Thanh Chương, Nghi Lộc, Hưng Nguyên, Can Lộc, Thạch Hà..., đưa tới sự ra đời của Chính quyền Xô viết.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1936",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Hoàng Thị Mai: bước sang mốc 1936, tôi chứng kiến Mặt trận nhân dân Pháp cầm quyền; thành lập Mặt trận Dân tộc phản đế Đông Dương; tháng 9 – 1936 có khoảng 600 Uỷ ban Hành động ở Nam Kỳ trong Đông Dương Đại hội; báo Le Travail (1936 – 1937).",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước sang mốc 1936, tôi chứng kiến Mặt trận nhân dân Pháp cầm quyền; thành lập Mặt trận Dân tộc phản đế Đông Dương; tháng 9 – 1936 có khoảng 600 Uỷ ban Hành động ở Nam Kỳ trong Đông Dương Đại hội; báo Le Travail (1936 – 1937).",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-7-phong-trao-1930-1939.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1936",
+            "subtext": "Mặt trận nhân dân Pháp cầm quyền; thành lập Mặt trận Dân tộc phản đế Đông "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1931",
+              "detail": "Phong trào tuy thất bại, nhưng nó rèn luyện lực lượng cho cuộc Cách mạng tháng Tám thắng lợi sau này.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1937",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Hoàng Thị Mai: bước sang mốc 1937, tôi chứng kiến Đấu tranh nghị trường giành thắng lợi trong kì tranh cử vào Viện Dân biểu Trung Kỳ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước sang mốc 1937, tôi chứng kiến Đấu tranh nghị trường giành thắng lợi trong kì tranh cử vào Viện Dân biểu Trung Kỳ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-7-phong-trao-1930-1939.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "1937",
+            "subtext": "Đấu tranh nghị trường giành thắng lợi trong kì tranh cử vào Viện Dân biểu "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đời của Chính quyền Xô viết lần đầu tiên ở Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1938",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Hoàng Thị Mai: bước sang mốc 1938, tôi chứng kiến Đổi tên thành Mặt trận Dân chủ Đông Dương; thắng lợi vào Viện Dân biểu Bắc Kỳ; cuộc mít tinh hơn 2 vạn người ngày 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội); Bước đường cùng (Nguyễn Công Hoan).",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước sang mốc 1938, tôi chứng kiến Đổi tên thành Mặt trận Dân chủ Đông Dương; thắng lợi vào Viện Dân biểu Bắc Kỳ; cuộc mít tinh hơn 2 vạn người ngày 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội); Bước đường cùng (Nguyễn Công Hoan).",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1938",
+            "subtext": "Đổi tên thành Mặt trận Dân chủ Đông Dương; thắng lợi vào Viện Dân biểu Bắc"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1935",
+              "detail": "Trước nguy cơ chiến tranh phát xít, Đại hội VII Quốc tế Cộng sản (7 – 1935) chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh; năm 1936, Mặt trận nhân dân Pháp thắng cử lên cầm quyền và thi hành một số chính sách tiến bộ ở thuộc địa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1939",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Hoàng Thị Mai: bước sang mốc 1939, tôi chứng kiến Kết thúc cao trào dân chủ 1936 – 1939 với đội quân chính trị hùng hậu được giác ngộ; Tắt đèn (Ngô Tất Tố). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước sang mốc 1939, tôi chứng kiến Kết thúc cao trào dân chủ 1936 – 1939 với đội quân chính trị hùng hậu được giác ngộ; Tắt đèn (Ngô Tất Tố). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoa-lo/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1939",
+            "subtext": "Kết thúc cao trào dân chủ 1936 – 1939 với đội quân chính trị hùng hậu được"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1935",
+              "detail": "Đến tháng 9 – 1936, ở Nam Kỳ có khoảng 600 Uỷ ban Hành động được lập ra, tập hợp yêu sách, dân nguyện gửi Chính phủ Mặt trận Nhân dân Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1929",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Hoàng Thị Mai, Cô giáo làng tại Nghệ An – Hà Tĩnh. Giữa tiếng trống ngũ liên vang dậy làng quê Nghệ – Tĩnh và khí thế mít-tinh đòi dân sinh dân chủ, tôi bắt đầu ghi chép lại giai đoạn 1929–5–1930. Cuộc khủng hoảng kinh tế thế giới (1929 – 1933) tác động mạnh đến Việt Nam; thực dân Pháp tăng cường bóc lột và đàn áp những người yêu nước. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1929: Khủng hoảng kinh tế thế giới (1929 – 1933) tác động tới Việt Nam; phong trào đấu tranh chống chính quyền thực dân diễn ra khắp ba miền. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 7. Phong trào cách mạng Việt Nam thời kì 1930 – 1939\". Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Trong thập niên 1930 – 1939, ngay sau khi Đảng ra đời, nhân dân Việt Nam đã trải qua hai phong trào cách mạng tiêu biểu: cao trào 1930 – 1931 với đỉnh cao Xô viết Nghệ – Tĩnh và phong trào dân chủ 1936 – 1939 với.",
+          "narration": "Tôi là Hoàng Thị Mai, Cô giáo làng tại Nghệ An – Hà Tĩnh. Giữa tiếng trống ngũ liên vang dậy làng quê Nghệ – Tĩnh và khí thế mít-tinh đòi dân sinh dân chủ, tôi bắt đầu ghi chép lại giai đoạn 1929–5–1930. Cuộc khủng hoảng kinh tế thế giới (1929 – 1933) tác động mạnh đến Việt Nam; thực dân Pháp tăng cường bóc lột và đàn áp những người yêu nước. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1929: Khủng hoảng kinh tế thế giới (1929 – 1933) tác động tới Việt Nam; phong trào đấu tranh chống chính quyền thực dân diễn ra khắp ba miền. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 7. Phong trào cách mạng Việt Nam thời kì 1930 – 1939\". Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Trong thập niên 1930 – 1939, ngay sau khi Đảng ra đời, nhân dân Việt Nam đã trải qua hai phong trào cách mạng tiêu biểu: cao trào 1930 – 1931 với đỉnh cao Xô viết Nghệ – Tĩnh và phong trào dân chủ 1936 – 1939 với.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước vào 1929–5–1930, tôi chứng kiến bối cảnh dẫn tới 1a. bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930). Cuộc khủng hoảng kinh tế thế giới (1929 – 1933) tác động mạnh đến Việt Nam; thực dân Pháp tăng cường bóc lột.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-7-phong-trao-1930-1939.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1929",
+            "subtext": "Cuộc khủng hoảng kinh tế thế giới (1929 – 1933) tác động mạnh đến Việt Nam; "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1929",
+              "detail": "Cuộc khủng hoảng kinh tế thế giới (1929 – 1933) tác động mạnh đến Việt Nam; thực dân Pháp tăng cường bóc lột và đàn áp những người yêu nước.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+          "durationSec": 82
+        },
+        {
+          "year": "1929",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1929–5–1930, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Từ năm 1929, phong trào đấu tranh đã diễn ra khắp cả ba miền Bắc – Trung – Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1929: Khủng hoảng kinh tế thế giới (1929 – 1933) tác động tới Việt Nam; phong trào đấu tranh chống chính quyền thực dân diễn ra khắp ba miền. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 2. Việt Nam từ năm 1918 đến năm 1945\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\". Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Từ tháng 5 – 1930, phong trào phát triển mạnh mẽ với nhiều cuộc đấu tranh của công nhân, nông dân và các tầng lớp nhân dân lao động khác.”.",
+          "narration": "Giữa tâm điểm của 1929–5–1930, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Từ năm 1929, phong trào đấu tranh đã diễn ra khắp cả ba miền Bắc – Trung – Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1929: Khủng hoảng kinh tế thế giới (1929 – 1933) tác động tới Việt Nam; phong trào đấu tranh chống chính quyền thực dân diễn ra khắp ba miền. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 2. Việt Nam từ năm 1918 đến năm 1945\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\". Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Từ tháng 5 – 1930, phong trào phát triển mạnh mẽ với nhiều cuộc đấu tranh của công nhân, nông dân và các tầng lớp nhân dân lao động khác.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1929, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Từ năm 1929, phong trào đấu tranh đã diễn ra khắp cả ba miền Bắc – Trung – Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1929",
+            "subtext": "Mốc 1929: Khủng hoảng kinh tế thế giới (1929 – 1933) tác động tới Việt Nam; "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1929",
+              "detail": "Từ tháng 5 – 1930, phong trào phát triển mạnh mẽ với nhiều cuộc đấu tranh của công nhân, nông dân và các tầng lớp nhân dân lao động khác.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực dân Pháp châm ngòi cho phong trào cách mạng 1930 – 1931 dưới sự lãnh đạo của Đảng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+          "durationSec": 72
+        },
+        {
+          "year": "1929",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1929–5–1930, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Năm 1930, dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, đặc biệt từ tháng 5 – 1930, nhiều địa phương xuất hiện cờ Đảng, truyền đơn đòi tăng lương, giảm giờ làm cho công nhân và giảm sưu thuế cho nông dân. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực dân Pháp châm ngòi cho phong trào cách mạng 1930 – 1931 dưới sự lãnh đạo của Đảng. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Khủng hoảng kinh tế 1929 – 1933 và cao trào đấu tranh dưới cờ Đảng từ tháng 5 – 1930. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Mô tả được những nét chủ yếu của phong trào cách mạng giai đoạn 1930 – 1931 và 1936 – 1939.",
+          "narration": "Khi khép lại chặng đường 1929–5–1930, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Năm 1930, dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, đặc biệt từ tháng 5 – 1930, nhiều địa phương xuất hiện cờ Đảng, truyền đơn đòi tăng lương, giảm giờ làm cho công nhân và giảm sưu thuế cho nông dân. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực dân Pháp châm ngòi cho phong trào cách mạng 1930 – 1931 dưới sự lãnh đạo của Đảng. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Khủng hoảng kinh tế 1929 – 1933 và cao trào đấu tranh dưới cờ Đảng từ tháng 5 – 1930. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Mô tả được những nét chủ yếu của phong trào cách mạng giai đoạn 1930 – 1931 và 1936 – 1939.",
+          "quickSummaryNarration": "Khép lại chặng 1929, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực dân Pháp châm ngòi cho phong trào cách mạng 1930 – 1931 dưới sự lãnh đạo của.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/hoa-lo/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực d"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực dân Pháp châm ngòi cho phong trào cách mạng 1930 – 1931 dưới sự lãnh đạo của Đảng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Đỉnh cao của phong trào cách mạng Việt Nam giai đoạn 1930 – 1931 là sự kiện nào? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Bối cảnh khủng hoảng và sự bùng nổ phong trào cách mạng (1929 – 1930))",
+            "discussionHint": "Khủng hoảng kinh tế thế giới (1929 – 1933) và ách bóc lột, đàn áp của thực dân Pháp châm ngòi cho phong trào cách mạng 1930 – 1931 dưới sự lãnh đạo của Đảng.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 33–34 — Mục 1",
+          "durationSec": 77
+        },
+        {
+          "year": "1930",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. đỉnh cao xô viết nghệ – tĩnh và ý nghĩa lịch sử (1930 – 1931), tôi — Hoàng Thị Mai — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 9–1930 – 1931. Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh phát triển tới đỉnh cao ở Nam Đàn, Thanh Chương, Nghi Lộc, Hưng Nguyên, Can Lộc, Thạch Hà..., đưa tới sự ra đời của Chính quyền Xô viết. Chính quyền Xô viết xoá bỏ chính quyền và luật lệ cũ, lập đội tự vệ đỏ, bảo đảm tự do dân chủ; bãi bỏ thuế vô lí, chia ruộng đất, tiền, thóc công cho dân; mở lớp học Quốc ngữ, xoá bỏ hủ tục. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1930: Từ tháng 5 – 1930 phong trào bùng nổ dưới sự lãnh đạo của Đảng; tháng 9 – 1930 thành lập Chính quyền Xô viết Nghệ – Tĩnh; ngày 12 – 9 – 1930 thực dân Pháp ném bom đoàn biểu tình nông dân Hưng Nguyên.",
+          "narration": "Bước sang chương 2. đỉnh cao xô viết nghệ – tĩnh và ý nghĩa lịch sử (1930 – 1931), tôi — Hoàng Thị Mai — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 9–1930 – 1931. Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh phát triển tới đỉnh cao ở Nam Đàn, Thanh Chương, Nghi Lộc, Hưng Nguyên, Can Lộc, Thạch Hà..., đưa tới sự ra đời của Chính quyền Xô viết. Chính quyền Xô viết xoá bỏ chính quyền và luật lệ cũ, lập đội tự vệ đỏ, bảo đảm tự do dân chủ; bãi bỏ thuế vô lí, chia ruộng đất, tiền, thóc công cho dân; mở lớp học Quốc ngữ, xoá bỏ hủ tục. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1930: Từ tháng 5 – 1930 phong trào bùng nổ dưới sự lãnh đạo của Đảng; tháng 9 – 1930 thành lập Chính quyền Xô viết Nghệ – Tĩnh; ngày 12 – 9 – 1930 thực dân Pháp ném bom đoàn biểu tình nông dân Hưng Nguyên.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước vào 9–1930 – 1931, tôi chứng kiến bối cảnh dẫn tới 1b. đỉnh cao xô viết nghệ – tĩnh và ý nghĩa lịch sử (1930 – 1931). Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh phát triển tới đỉnh cao ở Nam Đàn, Thanh.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/nha-tu-con-dao/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1930",
+            "subtext": "Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh phát triển tới đỉnh cao ở"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1930",
+              "detail": "Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh phát triển tới đỉnh cao ở Nam Đàn, Thanh Chương, Nghi Lộc, Hưng Nguyên, Can Lộc, Thạch Hà..., đưa tới sự ra đời của Chính quyền Xô viết.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+          "durationSec": 76
+        },
+        {
+          "year": "1931",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931)",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 9–1930 – 1931, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 12 – 9 – 1930, thực dân Pháp cho máy bay ném bom vào cuộc biểu tình nông dân huyện Hưng Nguyên làm hàng trăm người chết và bị thương, dìm phong trào trong biển máu. Tuy thất bại, Xô viết Nghệ – Tĩnh chứng tỏ năng lực cách mạng của nhân dân lao động và rèn luyện lực lượng cho Cách mạng tháng Tám sau này. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1930: Từ tháng 5 – 1930 phong trào bùng nổ dưới sự lãnh đạo của Đảng; tháng 9 – 1930 thành lập Chính quyền Xô viết Nghệ – Tĩnh; ngày 12 – 9 – 1930 thực dân Pháp ném bom đoàn biểu tình nông dân Hưng Nguyên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1931: Phong trào 1930 – 1931 bị đàn áp trong biển máu nhưng rèn luyện lực lượng cho Cách mạng tháng Tám sau này.",
+          "narration": "Giữa tâm điểm của 9–1930 – 1931, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 12 – 9 – 1930, thực dân Pháp cho máy bay ném bom vào cuộc biểu tình nông dân huyện Hưng Nguyên làm hàng trăm người chết và bị thương, dìm phong trào trong biển máu. Tuy thất bại, Xô viết Nghệ – Tĩnh chứng tỏ năng lực cách mạng của nhân dân lao động và rèn luyện lực lượng cho Cách mạng tháng Tám sau này. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1930: Từ tháng 5 – 1930 phong trào bùng nổ dưới sự lãnh đạo của Đảng; tháng 9 – 1930 thành lập Chính quyền Xô viết Nghệ – Tĩnh; ngày 12 – 9 – 1930 thực dân Pháp ném bom đoàn biểu tình nông dân Hưng Nguyên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1931: Phong trào 1930 – 1931 bị đàn áp trong biển máu nhưng rèn luyện lực lượng cho Cách mạng tháng Tám sau này.",
+          "quickSummaryNarration": "Giữa tâm điểm 1931, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ngày 12 – 9 – 1930, thực dân Pháp cho máy bay ném bom vào cuộc biểu tình nông dân huyện Hưng Nguyên làm hàng trăm người chết và bị thương, dìm phong trào trong.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-7-phong-trao-1930-1939.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1931",
+            "subtext": "Mốc 1930: Từ tháng 5 – 1930 phong trào bùng nổ dưới sự lãnh đạo của Đảng; th"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1931",
+              "detail": "Phong trào tuy thất bại, nhưng nó rèn luyện lực lượng cho cuộc Cách mạng tháng Tám thắng lợi sau này.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đời của Chính quyền Xô viết lần đầu tiên ở Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+          "durationSec": 78
+        },
+        {
+          "year": "1931",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 9–1930 – 1931, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đời của Chính quyền Xô viết lần đầu tiên ở Việt Nam. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chính quyền Xô viết Nghệ – Tĩnh, chính sách vì dân và cuộc đàn áp ngày 12 – 9 – 1930. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Chính quyền Xô viết ban hành và thực hiện các chính sách về chính trị, kinh tế, văn hoá – xã hội nhằm mang lại quyền tự do dân chủ cho nhân dân.",
+          "narration": "Khi khép lại chặng đường 9–1930 – 1931, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đời của Chính quyền Xô viết lần đầu tiên ở Việt Nam. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chính quyền Xô viết Nghệ – Tĩnh, chính sách vì dân và cuộc đàn áp ngày 12 – 9 – 1930. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Chính quyền Xô viết ban hành và thực hiện các chính sách về chính trị, kinh tế, văn hoá – xã hội nhằm mang lại quyền tự do dân chủ cho nhân dân.",
+          "quickSummaryNarration": "Khép lại chặng 1931, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đời của Chính quyền Xô viết lần đầu tiên ở Việt Nam.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-7-phong-trao-1930-1939.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đờ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đời của Chính quyền Xô viết lần đầu tiên ở Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Nội dung nào sau đây thuộc chính sách kinh tế của Chính quyền Xô viết ở Nghệ – Tĩnh (1930 – 1931)? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Đỉnh cao Xô viết Nghệ – Tĩnh và ý nghĩa lịch sử (1930 – 1931))",
+            "discussionHint": "Tháng 9 – 1930, phong trào công – nông Nghệ – Tĩnh đạt đỉnh cao với sự ra đời của Chính quyền Xô viết lần đầu tiên ở Việt Nam.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 34 — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "1935",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. 2a. bối cảnh mới, mặt trận dân chủ đông dương và đông dương đại hội (1935 – 1938), tôi — Hoàng Thị Mai — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1935–1938. Trước nguy cơ chiến tranh phát xít, Đại hội VII Quốc tế Cộng sản (7 – 1935) chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh; năm 1936, Mặt trận nhân dân Pháp thắng cử lên cầm quyền và thi hành một số chính sách tiến bộ ở thuộc địa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1935: Tháng 7 – 1935, Đại hội VII Quốc tế Cộng sản chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 7.4: Chính sách của Chính quyền Xô viết.",
+          "narration": "Bước sang chương 3. 2a. bối cảnh mới, mặt trận dân chủ đông dương và đông dương đại hội (1935 – 1938), tôi — Hoàng Thị Mai — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1935–1938. Trước nguy cơ chiến tranh phát xít, Đại hội VII Quốc tế Cộng sản (7 – 1935) chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh; năm 1936, Mặt trận nhân dân Pháp thắng cử lên cầm quyền và thi hành một số chính sách tiến bộ ở thuộc địa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1935: Tháng 7 – 1935, Đại hội VII Quốc tế Cộng sản chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 7.4: Chính sách của Chính quyền Xô viết.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước vào 1935–1938, tôi chứng kiến bối cảnh dẫn tới 2a. bối cảnh mới, mặt trận dân chủ đông dương và đông dương đại hội (1935 – 1938). Trước nguy cơ chiến tranh phát xít, Đại hội VII Quốc tế Cộng sản (7 – 1935) chủ trương lập Mặt.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1935",
+            "subtext": "Trước nguy cơ chiến tranh phát xít, Đại hội VII Quốc tế Cộng sản (7 – 1935) "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1935",
+              "detail": "Trước nguy cơ chiến tranh phát xít, Đại hội VII Quốc tế Cộng sản (7 – 1935) chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh; năm 1936, Mặt trận nhân dân Pháp thắng cử lên cầm quyền và thi hành một số chính sách tiến bộ ở thuộc địa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+          "durationSec": 66
+        },
+        {
+          "year": "1935",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938)",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1935–1938, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đảng Cộng sản Đông Dương lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi tên thành Mặt trận Dân chủ Đông Dương (1938), đòi tự do, dân chủ, cơm áo và hoà bình. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1935: Tháng 7 – 1935, Đại hội VII Quốc tế Cộng sản chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: – Về chính trị: xoá bỏ chính quyền và luật lệ cũ, lập các đội tự vệ đỏ, đảm bảo các quyền tự do, dân chủ, bình đẳng...;. Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: – Về kinh tế: bãi bỏ các thứ thuế vô lí, tịch thu ruộng đất, tiền, thóc công chia cho dân...;.",
+          "narration": "Giữa tâm điểm của 1935–1938, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đảng Cộng sản Đông Dương lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi tên thành Mặt trận Dân chủ Đông Dương (1938), đòi tự do, dân chủ, cơm áo và hoà bình. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1935: Tháng 7 – 1935, Đại hội VII Quốc tế Cộng sản chủ trương lập Mặt trận nhân dân chống phát xít, chống chiến tranh. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: – Về chính trị: xoá bỏ chính quyền và luật lệ cũ, lập các đội tự vệ đỏ, đảm bảo các quyền tự do, dân chủ, bình đẳng...;. Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: – Về kinh tế: bãi bỏ các thứ thuế vô lí, tịch thu ruộng đất, tiền, thóc công chia cho dân...;.",
+          "quickSummaryNarration": "Giữa tâm điểm 1935, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Đảng Cộng sản Đông Dương lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi tên thành Mặt trận Dân chủ Đông Dương (1938), đòi tự do, dân chủ, cơm áo và hoà.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoa-lo/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1935",
+            "subtext": "Mốc 1935: Tháng 7 – 1935, Đại hội VII Quốc tế Cộng sản chủ trương lập Mặt tr"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1935",
+              "detail": "Đến tháng 9 – 1936, ở Nam Kỳ có khoảng 600 Uỷ ban Hành động được lập ra, tập hợp yêu sách, dân nguyện gửi Chính phủ Mặt trận Nhân dân Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chính quyền Xô viết thực hiện chính sách toàn diện vì dân: xoá luật lệ cũ, lập đội tự vệ đỏ, bỏ thuế vô lí, chia ruộng đất và thóc công, mở lớp học Quốc ngữ, xoá hủ tục.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+          "durationSec": 70
+        },
+        {
+          "year": "1935",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1935–1938, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trong phong trào Đông Dương Đại hội do Nguyễn An Ninh phát động, đến tháng 9 – 1936 ở Nam Kỳ đã có khoảng 600 Uỷ ban Hành động; từ 1936 đến 1938 mỗi năm có hàng trăm cuộc bãi công, bãi thị. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chính quyền Xô viết thực hiện chính sách toàn diện vì dân: xoá luật lệ cũ, lập đội tự vệ đỏ, bỏ thuế vô lí, chia ruộng đất và thóc công, mở lớp học Quốc ngữ, xoá hủ tục. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Mặt trận Dân chủ Đông Dương và 600 Uỷ ban Hành động trong Đông Dương Đại hội. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Về văn hoá – xã hội: tổ chức các lớp học Quốc ngữ, xoá bỏ hủ tục, tệ nạn...",
+          "narration": "Khi khép lại chặng đường 1935–1938, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trong phong trào Đông Dương Đại hội do Nguyễn An Ninh phát động, đến tháng 9 – 1936 ở Nam Kỳ đã có khoảng 600 Uỷ ban Hành động; từ 1936 đến 1938 mỗi năm có hàng trăm cuộc bãi công, bãi thị. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chính quyền Xô viết thực hiện chính sách toàn diện vì dân: xoá luật lệ cũ, lập đội tự vệ đỏ, bỏ thuế vô lí, chia ruộng đất và thóc công, mở lớp học Quốc ngữ, xoá hủ tục. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Mặt trận Dân chủ Đông Dương và 600 Uỷ ban Hành động trong Đông Dương Đại hội. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Về văn hoá – xã hội: tổ chức các lớp học Quốc ngữ, xoá bỏ hủ tục, tệ nạn...",
+          "quickSummaryNarration": "Khép lại chặng 1935, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chính quyền Xô viết thực hiện chính sách toàn diện vì dân: xoá luật lệ cũ, lập đội tự vệ đỏ, bỏ thuế vô lí, chia ruộng đất và thóc công, mở lớp học.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/nha-tu-con-dao/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Chính quyền Xô viết thực hiện chính sách toàn diện vì dân: xoá luật lệ cũ, l"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Chính quyền Xô viết thực hiện chính sách toàn diện vì dân: xoá luật lệ cũ, lập đội tự vệ đỏ, bỏ thuế vô lí, chia ruộng đất và thóc công, mở lớp học Quốc ngữ, xoá hủ tục.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Bối cảnh quốc tế trực tiếp tác động đến việc Đảng Cộng sản Đông Dương thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi tên thành Mặt trận Dân chủ Đông Dương (1938) là gì? (Gợi ý thảo luận lớp học sau Chương 3. 2a. Bối cảnh mới, Mặt trận Dân chủ Đông Dương và Đông Dương Đại hội (1935 – 1938))",
+            "discussionHint": "Chính quyền Xô viết thực hiện chính sách toàn diện vì dân: xoá luật lệ cũ, lập đội tự vệ đỏ, bỏ thuế vô lí, chia ruộng đất và thóc công, mở lớp học Quốc ngữ, xoá hủ tục.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35 — Mục 2",
+          "durationSec": 76
+        },
+        {
+          "year": "1936",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2b. Đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "2b. Đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938, tôi — Hoàng Thị Mai — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1936–1939. Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng lợi vào Viện Dân biểu Trung Kỳ (1937) và Bắc Kỳ (1938). Cuộc mít tinh kỉ niệm ngày Quốc tế Lao động 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội) quy tụ hơn 2 vạn người. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1936: Mặt trận nhân dân Pháp cầm quyền; thành lập Mặt trận Dân tộc phản đế Đông Dương; tháng 9 – 1936 có khoảng 600 Uỷ ban Hành động ở Nam Kỳ trong Đông Dương Đại hội; báo Le Travail (1936 – 1937); Số đỏ (Vũ Trọng Phụng). Ghi chép thực tế quanh tôi cho thấy rõ: – Dựa vào thông tin trong bài, hãy xây dựng một đường thời gian về diễn biến chính của phong trào dân chủ giai đoạn 1936 – 1939.",
+          "narration": "Bước sang chương 4. đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938, tôi — Hoàng Thị Mai — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1936–1939. Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng lợi vào Viện Dân biểu Trung Kỳ (1937) và Bắc Kỳ (1938). Cuộc mít tinh kỉ niệm ngày Quốc tế Lao động 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội) quy tụ hơn 2 vạn người. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1936: Mặt trận nhân dân Pháp cầm quyền; thành lập Mặt trận Dân tộc phản đế Đông Dương; tháng 9 – 1936 có khoảng 600 Uỷ ban Hành động ở Nam Kỳ trong Đông Dương Đại hội; báo Le Travail (1936 – 1937); Số đỏ (Vũ Trọng Phụng). Ghi chép thực tế quanh tôi cho thấy rõ: – Dựa vào thông tin trong bài, hãy xây dựng một đường thời gian về diễn biến chính của phong trào dân chủ giai đoạn 1936 – 1939.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước vào 1936–1939, tôi chứng kiến bối cảnh dẫn tới 2b. đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938. Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng lợi vào Viện Dân biểu.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-7-phong-trao-1930-1939.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1936",
+            "subtext": "Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1936",
+              "detail": "Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng lợi vào Viện Dân biểu Trung Kỳ (1937) và Bắc Kỳ (1938).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "durationSec": 79
+        },
+        {
+          "year": "1937",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2b. Đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "2b. Đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1936–1939, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Báo chí cách mạng và tiến bộ như Tiền phong, Dân chúng, Lao động (Le Travail với Võ Nguyên Giáp, Trần Huy Liệu, Hải Triều, Đặng Xuân Khu – Trường Chinh...) cùng sách chính trị phổ thông giới thiệu chủ nghĩa Mác – Lê-nin lưu hành rộng rãi, song hành cùng các tác phẩm văn học hiện thực Số đỏ (1936), Bước đường cùng (1938), Tắt đèn (1939). Quần chúng trở thành đội quân chính trị hùng hậu trong mặt trận dân tộc thống nhất. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1936: Mặt trận nhân dân Pháp cầm quyền; thành lập Mặt trận Dân tộc phản đế Đông Dương; tháng 9 – 1936 có khoảng 600 Uỷ ban Hành động ở Nam Kỳ trong Đông Dương Đại hội; báo Le Travail (1936 – 1937); Số đỏ (Vũ Trọng Phụng). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1937: Đấu tranh nghị trường giành thắng lợi trong kì tranh cử vào Viện Dân biểu Trung Kỳ.",
+          "narration": "Giữa tâm điểm của 1936–1939, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Báo chí cách mạng và tiến bộ như Tiền phong, Dân chúng, Lao động (Le Travail với Võ Nguyên Giáp, Trần Huy Liệu, Hải Triều, Đặng Xuân Khu – Trường Chinh...) cùng sách chính trị phổ thông giới thiệu chủ nghĩa Mác – Lê-nin lưu hành rộng rãi, song hành cùng các tác phẩm văn học hiện thực Số đỏ (1936), Bước đường cùng (1938), Tắt đèn (1939). Quần chúng trở thành đội quân chính trị hùng hậu trong mặt trận dân tộc thống nhất. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1936: Mặt trận nhân dân Pháp cầm quyền; thành lập Mặt trận Dân tộc phản đế Đông Dương; tháng 9 – 1936 có khoảng 600 Uỷ ban Hành động ở Nam Kỳ trong Đông Dương Đại hội; báo Le Travail (1936 – 1937); Số đỏ (Vũ Trọng Phụng). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1937: Đấu tranh nghị trường giành thắng lợi trong kì tranh cử vào Viện Dân biểu Trung Kỳ.",
+          "quickSummaryNarration": "Giữa tâm điểm 1937, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Báo chí cách mạng và tiến bộ như Tiền phong, Dân chúng, Lao động (Le Travail với Võ Nguyên Giáp, Trần Huy Liệu, Hải Triều, Đặng Xuân Khu – Trường Chinh...) cùng sách chính trị.",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-7-phong-trao-1930-1939.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1937",
+            "subtext": "Mốc 1936: Mặt trận nhân dân Pháp cầm quyền; thành lập Mặt trận Dân tộc phản "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1937",
+              "detail": "Việc gì đúng với nguyện vọng nhân dân thì được quần chúng nhân dân ủng hộ và hăng hái đấu tranh, và như vậy mới thật là một phong trào quần chúng...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Ngày 12 – 9 – 1930, thực dân Pháp ném bom vào đoàn biểu tình nông dân Hưng Nguyên; dù bị dập tắt trong biển máu, phong trào đã rèn luyện lực lượng cho Cách mạng tháng Tám.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1937",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2b. Đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "2b. Đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1936–1939, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 12 – 9 – 1930, thực dân Pháp ném bom vào đoàn biểu tình nông dân Hưng Nguyên; dù bị dập tắt trong biển máu, phong trào đã rèn luyện lực lượng cho Cách mạng tháng Tám. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nghị trường, báo chí cách mạng (Le Travail) và cuộc mít tinh hơn 2 vạn người tại khu Đấu xảo (1 – 5 – 1938). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trước tình hình đó, Đảng Cộng sản Đông Dương thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi tên thành Mặt trận Dân chủ Đông Dương (1938), nhằm tập hợp nhân dân đấu tranh chống chủ nghĩa phát xít và nguy cơ chiến tranh, chống chế độ phản động thuộc địa, đòi tự do, dân chủ, cơm áo và hoà bình.",
+          "narration": "Khi khép lại chặng đường 1936–1939, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 12 – 9 – 1930, thực dân Pháp ném bom vào đoàn biểu tình nông dân Hưng Nguyên; dù bị dập tắt trong biển máu, phong trào đã rèn luyện lực lượng cho Cách mạng tháng Tám. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nghị trường, báo chí cách mạng (Le Travail) và cuộc mít tinh hơn 2 vạn người tại khu Đấu xảo (1 – 5 – 1938). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trước tình hình đó, Đảng Cộng sản Đông Dương thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi tên thành Mặt trận Dân chủ Đông Dương (1938), nhằm tập hợp nhân dân đấu tranh chống chủ nghĩa phát xít và nguy cơ chiến tranh, chống chế độ phản động thuộc địa, đòi tự do, dân chủ, cơm áo và hoà bình.",
+          "quickSummaryNarration": "Khép lại chặng 1937, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 12 – 9 – 1930, thực dân Pháp ném bom vào đoàn biểu tình nông dân Hưng Nguyên; dù bị dập tắt trong biển máu, phong trào đã rèn luyện lực lượng cho.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Ngày 12 – 9 – 1930, thực dân Pháp ném bom vào đoàn biểu tình nông dân Hưng N"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Ngày 12 – 9 – 1930, thực dân Pháp ném bom vào đoàn biểu tình nông dân Hưng Nguyên; dù bị dập tắt trong biển máu, phong trào đã rèn luyện lực lượng cho Cách mạng tháng Tám.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Hãy sắp xếp các sự kiện lịch sử sau theo đúng trình tự thời gian từ năm 1930 đến năm 1938: (Gợi ý thảo luận lớp học sau Chương 4. 2b. Đấu tranh nghị trường, báo chí công khai và cuộc mít tinh 1 – 5 – 1938)",
+            "discussionHint": "Ngày 12 – 9 – 1930, thực dân Pháp ném bom vào đoàn biểu tình nông dân Hưng Nguyên; dù bị dập tắt trong biển máu, phong trào đã rèn luyện lực lượng cho Cách mạng tháng Tám.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "durationSec": 80
+        },
+        {
+          "year": "1938",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — phong trào cách mạng việt nam thời kì 1930 – 1939, tôi — Hoàng Thị Mai — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1930–1939. Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng lợi vào Viện Dân biểu Trung Kỳ (1937) và Bắc Kỳ (1938). Cuộc mít tinh kỉ niệm ngày Quốc tế Lao động 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội) quy tụ hơn 2 vạn người. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1938: Đổi tên thành Mặt trận Dân chủ Đông Dương; thắng lợi vào Viện Dân biểu Bắc Kỳ; cuộc mít tinh hơn 2 vạn người ngày 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội); Bước đường cùng (Nguyễn Công Hoan). Ghi chép thực tế quanh tôi cho thấy rõ: Hình 7.6. Đại diện cho giới văn nghệ sĩ và báo chí tại cuộc mít tinh ngày 1 – 5 – 1938 tại khu Đấu xảo, Hà Nội.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — phong trào cách mạng việt nam thời kì 1930 – 1939, tôi — Hoàng Thị Mai — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1930–1939. Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng lợi vào Viện Dân biểu Trung Kỳ (1937) và Bắc Kỳ (1938). Cuộc mít tinh kỉ niệm ngày Quốc tế Lao động 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội) quy tụ hơn 2 vạn người. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1938: Đổi tên thành Mặt trận Dân chủ Đông Dương; thắng lợi vào Viện Dân biểu Bắc Kỳ; cuộc mít tinh hơn 2 vạn người ngày 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội); Bước đường cùng (Nguyễn Công Hoan). Ghi chép thực tế quanh tôi cho thấy rõ: Hình 7.6. Đại diện cho giới văn nghệ sĩ và báo chí tại cuộc mít tinh ngày 1 – 5 – 1938 tại khu Đấu xảo, Hà Nội.",
+          "quickSummaryNarration": "Tôi là Hoàng Thị Mai: bước vào 1930–1939, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — phong trào cách mạng việt nam thời kì 1930 – 1939. Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng lợi vào.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoa-lo/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1938",
+            "subtext": "Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1938",
+              "detail": "Đấu tranh nghị trường lần đầu tiên xuất hiện ở Việt Nam và giành nhiều thắng lợi vào Viện Dân biểu Trung Kỳ (1937) và Bắc Kỳ (1938).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "durationSec": 78
+        },
+        {
+          "year": "1939",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1930–1939, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Báo chí cách mạng và tiến bộ như Tiền phong, Dân chúng, Lao động (Le Travail với Võ Nguyên Giáp, Trần Huy Liệu, Hải Triều, Đặng Xuân Khu – Trường Chinh...) cùng sách chính trị phổ thông giới thiệu chủ nghĩa Mác – Lê-nin lưu hành rộng rãi, song hành cùng các tác phẩm văn học hiện thực Số đỏ (1936), Bước đường cùng (1938), Tắt đèn (1939). Quần chúng trở thành đội quân chính trị hùng hậu trong mặt trận dân tộc thống nhất. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1938: Đổi tên thành Mặt trận Dân chủ Đông Dương; thắng lợi vào Viện Dân biểu Bắc Kỳ; cuộc mít tinh hơn 2 vạn người ngày 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội); Bước đường cùng (Nguyễn Công Hoan). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1939: Kết thúc cao trào dân chủ 1936 – 1939 với đội quân chính trị hùng hậu được giác ngộ; Tắt đèn (Ngô Tất Tố).",
+          "narration": "Giữa tâm điểm của 1930–1939, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Báo chí cách mạng và tiến bộ như Tiền phong, Dân chúng, Lao động (Le Travail với Võ Nguyên Giáp, Trần Huy Liệu, Hải Triều, Đặng Xuân Khu – Trường Chinh...) cùng sách chính trị phổ thông giới thiệu chủ nghĩa Mác – Lê-nin lưu hành rộng rãi, song hành cùng các tác phẩm văn học hiện thực Số đỏ (1936), Bước đường cùng (1938), Tắt đèn (1939). Quần chúng trở thành đội quân chính trị hùng hậu trong mặt trận dân tộc thống nhất. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1938: Đổi tên thành Mặt trận Dân chủ Đông Dương; thắng lợi vào Viện Dân biểu Bắc Kỳ; cuộc mít tinh hơn 2 vạn người ngày 1 – 5 – 1938 tại khu Đấu xảo (Hà Nội); Bước đường cùng (Nguyễn Công Hoan). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1939: Kết thúc cao trào dân chủ 1936 – 1939 với đội quân chính trị hùng hậu được giác ngộ; Tắt đèn (Ngô Tất Tố).",
+          "quickSummaryNarration": "Giữa tâm điểm 1939, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Báo chí cách mạng và tiến bộ như Tiền phong, Dân chúng, Lao động (Le Travail với Võ Nguyên Giáp, Trần Huy Liệu, Hải Triều, Đặng Xuân Khu – Trường Chinh...) cùng sách chính trị.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/nha-tu-con-dao/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1939",
+            "subtext": "Mốc 1938: Đổi tên thành Mặt trận Dân chủ Đông Dương; thắng lợi vào Viện Dân "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1939",
+              "detail": "Việc gì đúng với nguyện vọng nhân dân thì được quần chúng nhân dân ủng hộ và hăng hái đấu tranh, và như vậy mới thật là một phong trào quần chúng...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1939",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1930–1939, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nghị trường, báo chí cách mạng (Le Travail) và cuộc mít tinh hơn 2 vạn người tại khu Đấu xảo (1 – 5 – 1938). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Hình 7.7. Tờ báo *Le Travail* (*Lao động*) (1936 – 1937), nhà báo và ban biên tập có: Võ Nguyên Giáp, Trần Huy Liệu, Hải Triều, Đặng Xuân Khu (Trường Chinh),...",
+          "narration": "Khi khép lại chặng đường 1930–1939, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nghị trường, báo chí cách mạng (Le Travail) và cuộc mít tinh hơn 2 vạn người tại khu Đấu xảo (1 – 5 – 1938). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Hình 7.7. Tờ báo *Le Travail* (*Lao động*) (1936 – 1937), nhà báo và ban biên tập có: Võ Nguyên Giáp, Trần Huy Liệu, Hải Triều, Đặng Xuân Khu (Trường Chinh),...",
+          "quickSummaryNarration": "Khép lại chặng 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-7-phong-trao-1930-1939.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Ai là người phát động phong trào Đông Dương Đại hội (1936) và nhanh chóng nhận được sự ủng hộ của Đảng Cộng sản Đông Dương? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Phong trào cách mạng Việt Nam thời kì 1930 – 1939)",
+            "discussionHint": "Sau Đại hội VII Quốc tế Cộng sản (7 – 1935) và Mặt trận nhân dân Pháp lên cầm quyền (1936), Đảng thành lập Mặt trận Dân tộc phản đế Đông Dương (1936), sau đổi thành Mặt trận Dân chủ Đông Dương (1938).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 7, trang 35–36 — Mục 2",
+          "durationSec": 68
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 19,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 6,
+    "totalMin": 40
   }
 }

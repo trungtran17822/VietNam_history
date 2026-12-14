@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–42 (NXB Giáo dục Việt Nam)",
   "era": "1939–1945",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "9 – 1939",
@@ -104,52 +104,100 @@
         "title": "Chương 1 · Nguyên nhân: Bóng mây Chiến tranh thế giới và cảnh “một cổ hai tròng”",
         "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 11 – 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng” và nạn đói cuối năm 1944.",
+        "chapterCheckpoint": {
+          "prompt": "Tình cảnh “một cổ hai tròng” của nhân dân Việt Nam từ ngày 22 – 9 – 1940 là do phải chịu ách thống trị và bóc lột của những thế lực nào? (Gợi ý thảo luận lớp học sau Chương 1. 1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản)",
+          "discussionHint": "Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng” và nạn đói cuối năm 1944 – đầu năm 1945 làm khoảng 2 triệu người chết.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 0
+        }
       },
       {
         "id": "b8-pov-1-2",
         "order": 1,
         "timeLabel": "1941 – 1944",
         "title": "Chương 1 · Diễn biến: Pháp – Nhật vơ vét thóc gạo, nhổ lúa trồng cây công nghiệp",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/pac-bo/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 19 – 5 – 1941, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; ngày 19 – 5.",
+        "chapterCheckpoint": {
+          "prompt": "Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương lần thứ 8 (tháng 5 – 1941) đã quyết định thành lập tổ chức nào để tập hợp rộng rãi các tầng lớp nhân dân? (Gợi ý thảo luận lớp học sau Chương 2. 2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh)",
+          "discussionHint": "Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; ngày 19 – 5 – 1941 lập Mặt trận Việt Minh; ngày 22 – 12 – 1944 lập Đội Việt Nam Tuyên truyền Giải phóng quân.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 1
+        }
       },
       {
         "id": "b8-pov-1-3",
         "order": 2,
         "timeLabel": "Cuối 1944 – đầu 1945",
         "title": "Chương 1 · Hậu quả: Nạn đói cướp đi khoảng 2 triệu sinh mạng",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/tan-trao/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 9 – 12 – 3 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát động cao trào kháng Nhật, cứu nước với.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao ngay sau sự kiện Nhật đảo chính Pháp (9 – 3 – 1945), khẩu hiệu “Phá kho thóc Nhật, giải quyết nạn đói” nhanh chóng thu hút đông đảo quần chúng tham gia? (Gợi ý thảo luận lớp học sau Chương 3. 2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc)",
+          "discussionHint": "Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát động cao trào kháng Nhật, cứu nước với phong trào “Phá kho thóc Nhật, giải quyết nạn đói”.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 2
+        }
       },
       {
         "id": "b8-pov-2-1",
         "order": 3,
         "timeLabel": "11 – 1939",
         "title": "Chương 2 · Nguyên nhân: Chuyển hướng chiến lược đặt giải phóng dân tộc lên hàng đầu",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 4 – 6 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời, trở thành “bàn đạp” trực tiếp cho Tổng khởi nghĩa.",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các mốc diễn biến chính của Cách mạng tháng Tám năm 1945 theo đúng trình tự thời gian: (Gợi ý thảo luận lớp học sau Chương 4. 3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945)",
+          "discussionHint": "Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời, trở thành “bàn đạp” trực tiếp cho Tổng khởi nghĩa.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
       },
       {
         "id": "b8-pov-2-2",
         "order": 4,
         "timeLabel": "5 – 1941 đến 12 – 1944",
         "title": "Chương 2 · Diễn biến: Mặt trận Việt Minh và Đội Việt Nam Tuyên truyền Giải phóng quân",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/kinh-thanh-hue/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-2-3",
         "order": 5,
         "timeLabel": "1941 – 1944",
         "title": "Chương 2 · Hậu quả: Khối đại đoàn kết toàn dân hình thành từ mười chính sách cứu nước",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/ben-nha-rong/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-3-1",
@@ -158,7 +206,15 @@
         "title": "Chương 3 · Nguyên nhân: Nhật đảo chính Pháp và chỉ thị “Nhật – Pháp bắn nhau”",
         "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-3-2",
@@ -167,52 +223,100 @@
         "title": "Chương 3 · Diễn biến: Phá kho thóc Nhật, Việt Nam Giải phóng quân và Khu Giải phóng Việt Bắc",
         "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-3-3",
         "order": 8,
         "timeLabel": "6 – 1945",
         "title": "Chương 3 · Hậu quả: “Thủ đô” Tân Trào trở thành bàn đạp của Tổng khởi nghĩa",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/pac-bo/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-4-1",
         "order": 9,
         "timeLabel": "13 – 15 – 8 – 1945",
         "title": "Chương 4 · Nguyên nhân: Nhật đầu hàng Đồng minh, thời cơ nghìn năm có một",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/tan-trao/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-4-2",
         "order": 10,
         "timeLabel": "16 – 28 – 8 – 1945",
         "title": "Chương 4 · Diễn biến: Tổng khởi nghĩa từ Thái Nguyên, Hà Nội đến Huế, Sài Gòn",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-4-3",
         "order": 11,
         "timeLabel": "2 – 9 – 1945",
         "title": "Chương 4 · Hậu quả: Tuyên ngôn Độc lập tại Quảng trường Ba Đình",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/kinh-thanh-hue/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-5-1",
         "order": 12,
         "timeLabel": "1930 – 1945",
         "title": "Chương 5 · Nguyên nhân: Sự kết hợp giữa nội lực 15 năm chuẩn bị và thời cơ khách quan",
-        "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+        "visualCue": "atlas/photos/ben-nha-rong/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-5-2",
@@ -221,7 +325,15 @@
         "title": "Chương 5 · Diễn biến: Vai trò lãnh đạo của Đảng Cộng sản Đông Dương và Hồ Chí Minh",
         "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       },
       {
         "id": "b8-pov-5-3",
@@ -230,7 +342,15 @@
         "title": "Chương 5 · Hậu quả: Ý nghĩa lịch sử đối với dân tộc Việt Nam và thế giới",
         "visualCue": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+        "chapterCheckpoint": {
+          "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+          "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       }
     ],
     "cameraKeyframes": [
@@ -685,7 +805,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-8-cach-mang-thang-tam-1945",
     "era": "1939–1945",
     "atlasPlaceIds": [
@@ -1585,6 +1705,884 @@
         ]
       }
     ],
-    "coverImage": "lessons/bai-8-cach-mang-thang-tam-1945.webp"
+    "coverImage": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+    "povConfig": {
+      "filmTitle": "Nhật ký mùa thu của Quốc Hùng: Cách mạng tháng Tám 1945",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 19,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 6,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Phạm Quốc Hùng",
+        "role": "Chiến sĩ tự vệ cứu quốc từ Tân Trào về Hà Nội",
+        "era": "1939–1945",
+        "location": "Pác Bó, Tân Trào, Hà Nội – Huế – Sài Gòn"
+      },
+      "scenes": [
+        {
+          "year": "9 – 1939",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 9 – 1939, tôi chứng kiến Chiến tranh thế giới thứ hai bùng nổ; thực dân Pháp thực thi chính sách “kinh tế chỉ huy” ở Đông Dương. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 9 – 1939, tôi chứng kiến Chiến tranh thế giới thứ hai bùng nổ; thực dân Pháp thực thi chính sách “kinh tế chỉ huy” ở Đông Dương. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "9 – 1939",
+            "subtext": "Chiến tranh thế giới thứ hai bùng nổ; thực dân Pháp thực thi chính sách “k"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 9 – 1939",
+              "detail": "Từ tháng 9 – 1939, khi Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở Đông Dương thủ tiêu các quyền lợi dân sinh, dân chủ, giải tán hội ái hữu, bắt giam người yêu nước và thực thi chính sách “kinh tế chỉ huy”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "11 – 1939",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 11 – 1939, tôi chứng kiến Hội nghị Ban Chấp hành Trung ương Đảng chủ trương chuyển hướng chiến lược, đặt giải phóng dân tộc lên hàng đầu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 11 – 1939, tôi chứng kiến Hội nghị Ban Chấp hành Trung ương Đảng chủ trương chuyển hướng chiến lược, đặt giải phóng dân tộc lên hàng đầu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/pac-bo/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "11 – 1939",
+            "subtext": "Hội nghị Ban Chấp hành Trung ương Đảng chủ trương chuyển hướng chiến lược,"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 11 – 1939",
+              "detail": "Ngày 22 – 9 – 1940, Nhật Bản xâm lược Việt Nam, thực dân Pháp nhanh chóng đầu hàng, đẩy nhân dân Việt Nam vào tình cảnh “một cổ hai tròng”... gây nên nạn đói khiến khoảng 2 triệu người dân Việt Nam chết vào cuối năm 1944, đầu năm 1945.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "22 – 9 – 1940",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 22 – 9 – 1940, tôi chứng kiến Nhật Bản xâm lược Việt Nam, Pháp nhanh chóng đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 22 – 9 – 1940, tôi chứng kiến Nhật Bản xâm lược Việt Nam, Pháp nhanh chóng đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/tan-trao/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "22 – 9 – 1940",
+            "subtext": "Nhật Bản xâm lược Việt Nam, Pháp nhanh chóng đầu hàng, đẩy nhân dân ta vào"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng” và nạn đói cuối năm 1944 – đầu năm 1945 làm khoảng 2 triệu người chết.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "19 – 5 – 1941",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 19 – 5 – 1941, tôi chứng kiến Mặt trận Việt Minh ra đời theo nghị quyết Hội nghị Trung ương lần thứ 8 (tháng 5 – 1941). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 19 – 5 – 1941, tôi chứng kiến Mặt trận Việt Minh ra đời theo nghị quyết Hội nghị Trung ương lần thứ 8 (tháng 5 – 1941). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "19 – 5 – 1941",
+            "subtext": "Mặt trận Việt Minh ra đời theo nghị quyết Hội nghị Trung ương lần thứ 8 (t"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 22 – 9 – 1940",
+              "detail": "Hai tháng sau khi Chiến tranh thế giới thứ hai bùng nổ, Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 11 – 1939) chủ trương chuyển hướng chiến lược, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "22 – 12 – 1944",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 22 – 12 – 1944, tôi chứng kiến Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập; nạn đói cuối năm 1944, đầu năm 1945 làm khoảng 2 triệu người chết.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 22 – 12 – 1944, tôi chứng kiến Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập; nạn đói cuối năm 1944, đầu năm 1945 làm khoảng 2 triệu người chết.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/kinh-thanh-hue/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "22 – 12 – 1944",
+            "subtext": "Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập; nạn đói cuối năm"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 19 – 5 – 1941",
+              "detail": "Ngày 19 – 5 – 1941, Mặt trận Việt Minh ra đời. Ngày 22 – 12 – 1944, Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "9 – 12 – 3 – 1945",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 9 – 12 – 3 – 1945, tôi chứng kiến Nhật đảo chính Pháp (9 – 3); Đảng ra chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta” (12 – 3), phát động cao trào kháng Nhật cứu nước.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 9 – 12 – 3 – 1945, tôi chứng kiến Nhật đảo chính Pháp (9 – 3); Đảng ra chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta” (12 – 3), phát động cao trào kháng Nhật cứu nước.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "9 – 12 – 3 – 1945",
+            "subtext": "Nhật đảo chính Pháp (9 – 3); Đảng ra chỉ thị “Nhật – Pháp bắn nhau và hành"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; ngày 19 – 5 – 1941 lập Mặt trận Việt Minh; ngày 22 – 12 – 1944 lập Đội Việt Nam Tuyên truyền Giải phóng quân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "15 – 20 – 4 – 1945",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 15 – 20 – 4 – 1945, tôi chứng kiến Hội nghị quân sự cách mạng Bắc Kỳ thống nhất lực lượng vũ trang thành Việt Nam Giải phóng quân, xây dựng 7 chiến khu.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 15 – 20 – 4 – 1945, tôi chứng kiến Hội nghị quân sự cách mạng Bắc Kỳ thống nhất lực lượng vũ trang thành Việt Nam Giải phóng quân, xây dựng 7 chiến khu.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "15 – 20 – 4 – 1945",
+            "subtext": "Hội nghị quân sự cách mạng Bắc Kỳ thống nhất lực lượng vũ trang thành Việt"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 22 – 12 – 1944",
+              "detail": "Ngày 9 – 3 – 1945, Nhật đảo chính lật đổ chính quyền thuộc địa Pháp trên toàn Đông Dương.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "4 – 6 – 1945",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 4 – 6 – 1945, tôi chứng kiến Thành lập Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào (gồm 6 tỉnh vùng Việt Bắc). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 4 – 6 – 1945, tôi chứng kiến Thành lập Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào (gồm 6 tỉnh vùng Việt Bắc). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "4 – 6 – 1945",
+            "subtext": "Thành lập Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào (gồm 6 tỉnh vùng V"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 9 – 12 – 3 – 1945",
+              "detail": "Ngày 12 – 3 – 1945, hội nghị ra chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta”... Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” là Tân Trào được thành lập.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "13 – 17 – 8 – 1945",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 13 – 17 – 8 – 1945, tôi chứng kiến Quân lệnh số 1 (đêm 13 – 8), Hội nghị toàn quốc của Đảng (14 – 15 – 8), Nhật đầu hàng (15 – 8), Đại hội Quốc dân Tân Trào (16 – 17 – 8).",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 13 – 17 – 8 – 1945, tôi chứng kiến Quân lệnh số 1 (đêm 13 – 8), Hội nghị toàn quốc của Đảng (14 – 15 – 8), Nhật đầu hàng (15 – 8), Đại hội Quốc dân Tân Trào (16 – 17 – 8).",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/pac-bo/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "13 – 17 – 8 – 1945",
+            "subtext": "Quân lệnh số 1 (đêm 13 – 8), Hội nghị toàn quốc của Đảng (14 – 15 – 8), Nh"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát động cao trào kháng Nhật, cứu nước với phong trào “Phá kho thóc Nhật, giải quyết nạn đói”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "18 – 28 – 8 – 1945",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 18 – 28 – 8 – 1945, tôi chứng kiến Bốn tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và Đồng Nai Thượng, Hà Tiên (28 – 8) giành chính quyền.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 18 – 28 – 8 – 1945, tôi chứng kiến Bốn tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và Đồng Nai Thượng, Hà Tiên (28 – 8) giành chính quyền.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/tan-trao/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "18 – 28 – 8 – 1945",
+            "subtext": "Bốn tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 15 – 20 – 4 – 1945",
+              "detail": "Tháng 8 – 1945, Chiến tranh thế giới thứ hai bước vào hồi kết; ngày 15 – 8 – 1945 phát xít Nhật đầu hàng Đồng minh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 11
+        },
+        {
+          "year": "2 – 9 – 1945",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng: bước sang mốc 2 – 9 – 1945, tôi chứng kiến Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình, khai sinh nước Việt Nam Dân chủ Cộng hoà.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước sang mốc 2 – 9 – 1945, tôi chứng kiến Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình, khai sinh nước Việt Nam Dân chủ Cộng hoà.",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "2 – 9 – 1945",
+            "subtext": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình, khai"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 4 – 6 – 1945",
+              "detail": "Hỡi đồng bào yêu quý! Giờ quyết định cho vận mệnh dân tộc ta đã đến. Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "9 – 1939",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Quốc Hùng, Chiến sĩ tự vệ cứu quốc từ Tân Trào về Hà Nội. Dưới tán cây đa Tân Trào rồi hòa vào biển cờ đỏ sao vàng rợp trời Ba Đình ngày 2-9-1945, tôi bắt đầu ghi chép lại giai đoạn 9 – 1939 đến đầu 1945. Từ tháng 9 – 1939, khi Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở Đông Dương thủ tiêu các quyền lợi dân sinh, dân chủ, giải tán hội ái hữu, bắt giam người yêu nước và thực thi chính sách “kinh tế chỉ huy”. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 9 – 1939: Chiến tranh thế giới thứ hai bùng nổ; thực dân Pháp thực thi chính sách “kinh tế chỉ huy” ở Đông Dương. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 8. Cách mạng tháng Tám năm 1945\".",
+          "narration": "Tôi là Phạm Quốc Hùng, Chiến sĩ tự vệ cứu quốc từ Tân Trào về Hà Nội. Dưới tán cây đa Tân Trào rồi hòa vào biển cờ đỏ sao vàng rợp trời Ba Đình ngày 2-9-1945, tôi bắt đầu ghi chép lại giai đoạn 9 – 1939 đến đầu 1945. Từ tháng 9 – 1939, khi Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở Đông Dương thủ tiêu các quyền lợi dân sinh, dân chủ, giải tán hội ái hữu, bắt giam người yêu nước và thực thi chính sách “kinh tế chỉ huy”. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 9 – 1939: Chiến tranh thế giới thứ hai bùng nổ; thực dân Pháp thực thi chính sách “kinh tế chỉ huy” ở Đông Dương. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 8. Cách mạng tháng Tám năm 1945\".",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước vào 9 – 1939 đến đầu 1945, tôi chứng kiến bối cảnh dẫn tới 1. việt nam dưới ách thống trị của pháp – nhật bản. Từ tháng 9 – 1939, khi Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở Đông Dương thủ tiêu.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "9 – 1939",
+            "subtext": "Từ tháng 9 – 1939, khi Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 9 – 1939",
+              "detail": "Từ tháng 9 – 1939, khi Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở Đông Dương thủ tiêu các quyền lợi dân sinh, dân chủ, giải tán hội ái hữu, bắt giam người yêu nước và thực thi chính sách “kinh tế chỉ huy”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "11 – 1939",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 9 – 1939 đến đầu 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 22 – 9 – 1940, Nhật Bản xâm lược Việt Nam, thực dân Pháp nhanh chóng đầu hàng, đẩy nhân dân Việt Nam vào tình cảnh “một cổ hai tròng”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 9 – 1939: Chiến tranh thế giới thứ hai bùng nổ; thực dân Pháp thực thi chính sách “kinh tế chỉ huy” ở Đông Dương. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 11 – 1939: Hội nghị Ban Chấp hành Trung ương Đảng chủ trương chuyển hướng chiến lược, đặt giải phóng dân tộc lên hàng đầu. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 2. Việt Nam từ năm 1918 đến năm 1945\".",
+          "narration": "Giữa tâm điểm của 9 – 1939 đến đầu 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 22 – 9 – 1940, Nhật Bản xâm lược Việt Nam, thực dân Pháp nhanh chóng đầu hàng, đẩy nhân dân Việt Nam vào tình cảnh “một cổ hai tròng”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 9 – 1939: Chiến tranh thế giới thứ hai bùng nổ; thực dân Pháp thực thi chính sách “kinh tế chỉ huy” ở Đông Dương. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 11 – 1939: Hội nghị Ban Chấp hành Trung ương Đảng chủ trương chuyển hướng chiến lược, đặt giải phóng dân tộc lên hàng đầu. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 2. Việt Nam từ năm 1918 đến năm 1945\".",
+          "quickSummaryNarration": "Giữa tâm điểm 11 – 1939, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ngày 22 – 9 – 1940, Nhật Bản xâm lược Việt Nam, thực dân Pháp nhanh chóng đầu hàng, đẩy nhân dân Việt Nam vào tình cảnh “một cổ hai tròng”.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/pac-bo/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "11 – 1939",
+            "subtext": "Mốc 9 – 1939: Chiến tranh thế giới thứ hai bùng nổ; thực dân Pháp thực thi c"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 11 – 1939",
+              "detail": "Ngày 22 – 9 – 1940, Nhật Bản xâm lược Việt Nam, thực dân Pháp nhanh chóng đầu hàng, đẩy nhân dân Việt Nam vào tình cảnh “một cổ hai tròng”... gây nên nạn đói khiến khoảng 2 triệu người dân Việt Nam chết vào cuối năm 1944, đầu năm 1945.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng” và nạn đói cuối năm 1944 – đầu năm 1945 làm khoảng 2 triệu người chết.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "11 – 1939",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 9 – 1939 đến đầu 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chính sách vơ vét gạo, bắp, than, bông vải và cưỡng bức nông dân nhổ lúa, hoa màu trồng cây công nghiệp phục vụ chiến tranh đã đẩy đại bộ phận nhân dân, kể cả trí thức, tư sản dân tộc tới “bước đường cùng”, gây nên nạn đói khủng khiếp khiến khoảng 2 triệu người chết vào cuối năm 1944, đầu năm 1945. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng” và nạn đói cuối năm 1944 – đầu năm 1945 làm khoảng 2 triệu người chết. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Ách thống trị “một cổ hai tròng” của Pháp – Nhật và thảm hoạ nạn đói cuối năm 1944 – đầu năm 1945.",
+          "narration": "Khi khép lại chặng đường 9 – 1939 đến đầu 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chính sách vơ vét gạo, bắp, than, bông vải và cưỡng bức nông dân nhổ lúa, hoa màu trồng cây công nghiệp phục vụ chiến tranh đã đẩy đại bộ phận nhân dân, kể cả trí thức, tư sản dân tộc tới “bước đường cùng”, gây nên nạn đói khủng khiếp khiến khoảng 2 triệu người chết vào cuối năm 1944, đầu năm 1945. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng” và nạn đói cuối năm 1944 – đầu năm 1945 làm khoảng 2 triệu người chết. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Ách thống trị “một cổ hai tròng” của Pháp – Nhật và thảm hoạ nạn đói cuối năm 1944 – đầu năm 1945.",
+          "quickSummaryNarration": "Khép lại chặng 11 – 1939, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng” và nạn đói cuối năm 1944.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/tan-trao/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng” và nạn đói cuối năm 1944 – đầu năm 1945 làm khoảng 2 triệu người chết.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Tình cảnh “một cổ hai tròng” của nhân dân Việt Nam từ ngày 22 – 9 – 1940 là do phải chịu ách thống trị và bóc lột của những thế lực nào? (Gợi ý thảo luận lớp học sau Chương 1. 1. Việt Nam dưới ách thống trị của Pháp – Nhật Bản)",
+            "discussionHint": "Từ ngày 22 – 9 – 1940, Nhật xâm lược Việt Nam và Pháp đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng” và nạn đói cuối năm 1944 – đầu năm 1945 làm khoảng 2 triệu người chết.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 0
+          },
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 37–38 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 77
+        },
+        {
+          "year": "22 – 9 – 1940",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. chuyển hướng chiến lược và sự ra đời của mặt trận việt minh, tôi — Phạm Quốc Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 11 – 1939 đến 12 – 1944. Hai tháng sau khi Chiến tranh thế giới thứ hai bùng nổ, Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 11 – 1939) chủ trương chuyển hướng chiến lược, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu. Tháng 5 – 1941, Hội nghị Trung ương lần thứ 8 khẳng định nhiệm vụ chủ yếu trước mắt là giải phóng dân tộc, tiếp tục tạm gác khẩu hiệu cách mạng ruộng đất, nêu khẩu hiệu giảm tô, thuế, chia lại ruộng đất công và xác định hình thái đi từ khởi nghĩa từng phần tiến lên tổng khởi nghĩa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 22 – 9 – 1940: Nhật Bản xâm lược Việt Nam, Pháp nhanh chóng đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng”.",
+          "narration": "Bước sang chương 2. chuyển hướng chiến lược và sự ra đời của mặt trận việt minh, tôi — Phạm Quốc Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 11 – 1939 đến 12 – 1944. Hai tháng sau khi Chiến tranh thế giới thứ hai bùng nổ, Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 11 – 1939) chủ trương chuyển hướng chiến lược, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu. Tháng 5 – 1941, Hội nghị Trung ương lần thứ 8 khẳng định nhiệm vụ chủ yếu trước mắt là giải phóng dân tộc, tiếp tục tạm gác khẩu hiệu cách mạng ruộng đất, nêu khẩu hiệu giảm tô, thuế, chia lại ruộng đất công và xác định hình thái đi từ khởi nghĩa từng phần tiến lên tổng khởi nghĩa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 22 – 9 – 1940: Nhật Bản xâm lược Việt Nam, Pháp nhanh chóng đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng”.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước vào 11 – 1939 đến 12 – 1944, tôi chứng kiến bối cảnh dẫn tới 2a. chuyển hướng chiến lược và sự ra đời của mặt trận việt minh. Hai tháng sau khi Chiến tranh thế giới thứ hai bùng nổ, Hội nghị Ban Chấp hành Trung ương.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "22 – 9 – 1940",
+            "subtext": "Hai tháng sau khi Chiến tranh thế giới thứ hai bùng nổ, Hội nghị Ban Chấp hà"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 22 – 9 – 1940",
+              "detail": "Hai tháng sau khi Chiến tranh thế giới thứ hai bùng nổ, Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 11 – 1939) chủ trương chuyển hướng chiến lược, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 76
+        },
+        {
+          "year": "19 – 5 – 1941",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 11 – 1939 đến 12 – 1944, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 19 – 5 – 1941, Mặt trận Việt Minh (Việt Nam độc lập đồng minh) ra đời. Ngày 22 – 12 – 1944, Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 22 – 9 – 1940: Nhật Bản xâm lược Việt Nam, Pháp nhanh chóng đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 19 – 5 – 1941: Mặt trận Việt Minh ra đời theo nghị quyết Hội nghị Trung ương lần thứ 8 (tháng 5 – 1941). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: cầu chiến tranh của Pháp – Nhật Bản đã gây nên nạn đói khiến khoảng 2 triệu người dân Việt Nam chết vào cuối năm 1944, đầu năm 1945.",
+          "narration": "Giữa tâm điểm của 11 – 1939 đến 12 – 1944, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 19 – 5 – 1941, Mặt trận Việt Minh (Việt Nam độc lập đồng minh) ra đời. Ngày 22 – 12 – 1944, Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 22 – 9 – 1940: Nhật Bản xâm lược Việt Nam, Pháp nhanh chóng đầu hàng, đẩy nhân dân ta vào cảnh “một cổ hai tròng”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 19 – 5 – 1941: Mặt trận Việt Minh ra đời theo nghị quyết Hội nghị Trung ương lần thứ 8 (tháng 5 – 1941). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: cầu chiến tranh của Pháp – Nhật Bản đã gây nên nạn đói khiến khoảng 2 triệu người dân Việt Nam chết vào cuối năm 1944, đầu năm 1945.",
+          "quickSummaryNarration": "Giữa tâm điểm 19 – 5 – 1941, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ngày 19 – 5 – 1941, Mặt trận Việt Minh (Việt Nam độc lập đồng minh) ra đời. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/kinh-thanh-hue/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "19 – 5 – 1941",
+            "subtext": "Mốc 22 – 9 – 1940: Nhật Bản xâm lược Việt Nam, Pháp nhanh chóng đầu hàng, đẩ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 19 – 5 – 1941",
+              "detail": "Ngày 19 – 5 – 1941, Mặt trận Việt Minh ra đời. Ngày 22 – 12 – 1944, Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; ngày 19 – 5 – 1941 lập Mặt trận Việt Minh; ngày 22 – 12 – 1944 lập Đội Việt Nam Tuyên truyền Giải phóng quân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 73
+        },
+        {
+          "year": "19 – 5 – 1941",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 11 – 1939 đến 12 – 1944, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; ngày 19 – 5 – 1941 lập Mặt trận Việt Minh; ngày 22 – 12 – 1944 lập Đội Việt Nam Tuyên truyền Giải phóng quân. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đảng chuyển hướng chiến lược, thành lập Mặt trận Việt Minh (19 – 5 – 1941) và lực lượng vũ trang cách mạng (22 – 12 – 1944). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tư liệu 8.2: *“Nước ta mỗi năm bán ra các nước hơn 1 triệu tấn gạo. Khi Nhật mới qua, nó bắt Tây vơ vét được bao nhiêu gạo phải nộp cho nó cả. Cho đến bắp, than, bông vải cũng thế”.*.",
+          "narration": "Khi khép lại chặng đường 11 – 1939 đến 12 – 1944, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; ngày 19 – 5 – 1941 lập Mặt trận Việt Minh; ngày 22 – 12 – 1944 lập Đội Việt Nam Tuyên truyền Giải phóng quân. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đảng chuyển hướng chiến lược, thành lập Mặt trận Việt Minh (19 – 5 – 1941) và lực lượng vũ trang cách mạng (22 – 12 – 1944). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tư liệu 8.2: *“Nước ta mỗi năm bán ra các nước hơn 1 triệu tấn gạo. Khi Nhật mới qua, nó bắt Tây vơ vét được bao nhiêu gạo phải nộp cho nó cả. Cho đến bắp, than, bông vải cũng thế”.*.",
+          "quickSummaryNarration": "Khép lại chặng 19 – 5 – 1941, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; ngày 19 – 5.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; ngày 19 – 5 – 1941 lập Mặt trận Việt Minh; ngày 22 – 12 – 1944 lập Đội Việt Nam Tuyên truyền Giải phóng quân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương lần thứ 8 (tháng 5 – 1941) đã quyết định thành lập tổ chức nào để tập hợp rộng rãi các tầng lớp nhân dân? (Gợi ý thảo luận lớp học sau Chương 2. 2a. Chuyển hướng chiến lược và sự ra đời của Mặt trận Việt Minh)",
+            "discussionHint": "Hội nghị Trung ương tháng 11 – 1939 và lần thứ 8 (tháng 5 – 1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; ngày 19 – 5 – 1941 lập Mặt trận Việt Minh; ngày 22 – 12 – 1944 lập Đội Việt Nam Tuyên truyền Giải phóng quân.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 1
+          },
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 38–39 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 80
+        },
+        {
+          "year": "22 – 12 – 1944",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. 2b. cao trào kháng nhật cứu nước và khu giải phóng việt bắc, tôi — Phạm Quốc Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 3 – 1945 đến 6 – 1945. Ngày 9 – 3 – 1945, Nhật đảo chính lật đổ chính quyền thuộc địa Pháp trên toàn Đông Dương. Ngày 12 – 3 – 1945, Ban Thường vụ Trung ương Đảng ra chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta”, xác định phát xít Nhật là kẻ thù chính và phát động cao trào kháng Nhật, cứu nước. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 22 – 12 – 1944: Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập; nạn đói cuối năm 1944, đầu năm 1945 làm khoảng 2 triệu người chết. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 8.5: Lễ thành lập Đội Việt Nam Tuyên truyền Giải phóng quân.",
+          "narration": "Bước sang chương 3. 2b. cao trào kháng nhật cứu nước và khu giải phóng việt bắc, tôi — Phạm Quốc Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 3 – 1945 đến 6 – 1945. Ngày 9 – 3 – 1945, Nhật đảo chính lật đổ chính quyền thuộc địa Pháp trên toàn Đông Dương. Ngày 12 – 3 – 1945, Ban Thường vụ Trung ương Đảng ra chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta”, xác định phát xít Nhật là kẻ thù chính và phát động cao trào kháng Nhật, cứu nước. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 22 – 12 – 1944: Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập; nạn đói cuối năm 1944, đầu năm 1945 làm khoảng 2 triệu người chết. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 8.5: Lễ thành lập Đội Việt Nam Tuyên truyền Giải phóng quân.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước vào 3 – 1945 đến 6 – 1945, tôi chứng kiến bối cảnh dẫn tới 2b. cao trào kháng nhật cứu nước và khu giải phóng việt bắc. Ngày 9 – 3 – 1945, Nhật đảo chính lật đổ chính quyền thuộc địa Pháp trên toàn Đông Dương.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "22 – 12 – 1944",
+            "subtext": "Ngày 9 – 3 – 1945, Nhật đảo chính lật đổ chính quyền thuộc địa Pháp trên toà"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 22 – 12 – 1944",
+              "detail": "Ngày 9 – 3 – 1945, Nhật đảo chính lật đổ chính quyền thuộc địa Pháp trên toàn Đông Dương.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 70
+        },
+        {
+          "year": "9 – 12 – 3 – 1945",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 3 – 1945 đến 6 – 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tháng 3 – 1945, khởi nghĩa từng phần nổ ra ở Tiên Du (Bắc Ninh), Bần Yên Nhân (Hưng Yên), Ba Tơ (Quảng Ngãi), cùng phong trào “Phá kho thóc Nhật, giải quyết nạn đói” lan rộng cả nước. Hội nghị quân sự cách mạng Bắc Kỳ (15 đến 20 – 4 – 1945) thống nhất các lực lượng vũ trang thành Việt Nam Giải phóng quân, xây dựng 7 chiến khu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 22 – 12 – 1944: Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập; nạn đói cuối năm 1944, đầu năm 1945 làm khoảng 2 triệu người chết. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 9 – 12 – 3 – 1945: Nhật đảo chính Pháp (9 – 3); Đảng ra chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta” (12 – 3), phát động cao trào kháng Nhật cứu nước.",
+          "narration": "Giữa tâm điểm của 3 – 1945 đến 6 – 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tháng 3 – 1945, khởi nghĩa từng phần nổ ra ở Tiên Du (Bắc Ninh), Bần Yên Nhân (Hưng Yên), Ba Tơ (Quảng Ngãi), cùng phong trào “Phá kho thóc Nhật, giải quyết nạn đói” lan rộng cả nước. Hội nghị quân sự cách mạng Bắc Kỳ (15 đến 20 – 4 – 1945) thống nhất các lực lượng vũ trang thành Việt Nam Giải phóng quân, xây dựng 7 chiến khu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 22 – 12 – 1944: Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập; nạn đói cuối năm 1944, đầu năm 1945 làm khoảng 2 triệu người chết. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 9 – 12 – 3 – 1945: Nhật đảo chính Pháp (9 – 3); Đảng ra chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta” (12 – 3), phát động cao trào kháng Nhật cứu nước.",
+          "quickSummaryNarration": "Giữa tâm điểm 9 – 12 – 3 – 1945, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Tháng 3 – 1945, khởi nghĩa từng phần nổ ra ở Tiên Du (Bắc Ninh), Bần Yên Nhân (Hưng Yên), Ba Tơ (Quảng Ngãi), cùng phong trào “Phá kho.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "9 – 12 – 3 – 1945",
+            "subtext": "Mốc 22 – 12 – 1944: Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 9 – 12 – 3 – 1945",
+              "detail": "Ngày 12 – 3 – 1945, hội nghị ra chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta”... Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” là Tân Trào được thành lập.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát động cao trào kháng Nhật, cứu nước với phong trào “Phá kho thóc Nhật, giải quyết nạn đói”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 80
+        },
+        {
+          "year": "9 – 12 – 3 – 1945",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 3 – 1945 đến 6 – 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc gồm 6 tỉnh với “thủ đô” Tân Trào ra đời, trở thành bàn đạp cho Tổng khởi nghĩa. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát động cao trào kháng Nhật, cứu nước với phong trào “Phá kho thóc Nhật, giải quyết nạn đói”. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cao trào kháng Nhật cứu nước, phá kho thóc Nhật và sự ra đời của Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trong tháng 3 – 1945, khởi nghĩa từng phần diễn ra ở một số địa phương như Tiên Du (Bắc Ninh), Bần Yên Nhân (Hưng Yên), Ba Tơ (Quảng Ngãi),...",
+          "narration": "Khi khép lại chặng đường 3 – 1945 đến 6 – 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc gồm 6 tỉnh với “thủ đô” Tân Trào ra đời, trở thành bàn đạp cho Tổng khởi nghĩa. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát động cao trào kháng Nhật, cứu nước với phong trào “Phá kho thóc Nhật, giải quyết nạn đói”. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cao trào kháng Nhật cứu nước, phá kho thóc Nhật và sự ra đời của Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trong tháng 3 – 1945, khởi nghĩa từng phần diễn ra ở một số địa phương như Tiên Du (Bắc Ninh), Bần Yên Nhân (Hưng Yên), Ba Tơ (Quảng Ngãi),...",
+          "quickSummaryNarration": "Khép lại chặng 9 – 12 – 3 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát động cao trào kháng Nhật, cứu nước với.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/pac-bo/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát động cao trào kháng Nhật, cứu nước với phong trào “Phá kho thóc Nhật, giải quyết nạn đói”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao ngay sau sự kiện Nhật đảo chính Pháp (9 – 3 – 1945), khẩu hiệu “Phá kho thóc Nhật, giải quyết nạn đói” nhanh chóng thu hút đông đảo quần chúng tham gia? (Gợi ý thảo luận lớp học sau Chương 3. 2b. Cao trào kháng Nhật cứu nước và Khu Giải phóng Việt Bắc)",
+            "discussionHint": "Sau khi Nhật đảo chính Pháp (9 – 3 – 1945), chỉ thị ngày 12 – 3 – 1945 phát động cao trào kháng Nhật, cứu nước với phong trào “Phá kho thóc Nhật, giải quyết nạn đói”.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 2
+          },
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 39–40 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 80
+        },
+        {
+          "year": "15 – 20 – 4 – 1945",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. 3. tổng khởi nghĩa tháng tám năm 1945 và ngày độc lập 2 – 9 – 1945, tôi — Phạm Quốc Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 13 – 8 đến 2 – 9 – 1945. Tháng 8 – 1945, Chiến tranh thế giới thứ hai bước vào hồi kết; ngày 15 – 8 – 1945 phát xít Nhật đầu hàng Đồng minh. Ngay đêm 13 – 8, Uỷ ban Khởi nghĩa toàn quốc thành lập và phát Quân lệnh số 1. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 15 – 20 – 4 – 1945: Hội nghị quân sự cách mạng Bắc Kỳ thống nhất lực lượng vũ trang thành Việt Nam Giải phóng quân, xây dựng 7 chiến khu. Ghi chép thực tế quanh tôi cho thấy rõ: Đánh giá nhận định: Khu giải phóng với \"thủ đô\" Tân Trào đóng vai trò \"bàn đạp\" cho thế trận tổng khởi nghĩa giành chính quyền tháng 8 năm 1945.",
+          "narration": "Bước sang chương 4. 3. tổng khởi nghĩa tháng tám năm 1945 và ngày độc lập 2 – 9 – 1945, tôi — Phạm Quốc Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 13 – 8 đến 2 – 9 – 1945. Tháng 8 – 1945, Chiến tranh thế giới thứ hai bước vào hồi kết; ngày 15 – 8 – 1945 phát xít Nhật đầu hàng Đồng minh. Ngay đêm 13 – 8, Uỷ ban Khởi nghĩa toàn quốc thành lập và phát Quân lệnh số 1. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 15 – 20 – 4 – 1945: Hội nghị quân sự cách mạng Bắc Kỳ thống nhất lực lượng vũ trang thành Việt Nam Giải phóng quân, xây dựng 7 chiến khu. Ghi chép thực tế quanh tôi cho thấy rõ: Đánh giá nhận định: Khu giải phóng với \"thủ đô\" Tân Trào đóng vai trò \"bàn đạp\" cho thế trận tổng khởi nghĩa giành chính quyền tháng 8 năm 1945.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước vào 13 – 8 đến 2 – 9 – 1945, tôi chứng kiến bối cảnh dẫn tới 3. tổng khởi nghĩa tháng tám năm 1945 và ngày độc lập 2 – 9 – 1945. Tháng 8 – 1945, Chiến tranh thế giới thứ hai bước vào hồi kết.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/tan-trao/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "15 – 20 – 4 – 1945",
+            "subtext": "Tháng 8 – 1945, Chiến tranh thế giới thứ hai bước vào hồi kết; ngày 15 – 8 –"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 15 – 20 – 4 – 1945",
+              "detail": "Tháng 8 – 1945, Chiến tranh thế giới thứ hai bước vào hồi kết; ngày 15 – 8 – 1945 phát xít Nhật đầu hàng Đồng minh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 73
+        },
+        {
+          "year": "4 – 6 – 1945",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 13 – 8 đến 2 – 9 – 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hội nghị toàn quốc của Đảng (14 – 15 – 8) và Đại hội Quốc dân Tân Trào (16 – 17 – 8) thông qua kế hoạch Tổng khởi nghĩa, 10 chính sách lớn của Việt Minh và cử ra Uỷ ban Dân tộc giải phóng Việt Nam. Từ ngày 14 – 8 nhiều xã, huyện khởi nghĩa; ngày 16 – 8 Giải phóng quân tiến về giải phóng thị xã Thái Nguyên; ngày 18 – 8 bốn tỉnh Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam giành chính quyền, cùng ngày Chủ tịch Hồ Chí Minh gửi Thư kêu gọi cả nước đứng lên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 15 – 20 – 4 – 1945: Hội nghị quân sự cách mạng Bắc Kỳ thống nhất lực lượng vũ trang thành Việt Nam Giải phóng quân, xây dựng 7 chiến khu.",
+          "narration": "Giữa tâm điểm của 13 – 8 đến 2 – 9 – 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hội nghị toàn quốc của Đảng (14 – 15 – 8) và Đại hội Quốc dân Tân Trào (16 – 17 – 8) thông qua kế hoạch Tổng khởi nghĩa, 10 chính sách lớn của Việt Minh và cử ra Uỷ ban Dân tộc giải phóng Việt Nam. Từ ngày 14 – 8 nhiều xã, huyện khởi nghĩa; ngày 16 – 8 Giải phóng quân tiến về giải phóng thị xã Thái Nguyên; ngày 18 – 8 bốn tỉnh Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam giành chính quyền, cùng ngày Chủ tịch Hồ Chí Minh gửi Thư kêu gọi cả nước đứng lên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 15 – 20 – 4 – 1945: Hội nghị quân sự cách mạng Bắc Kỳ thống nhất lực lượng vũ trang thành Việt Nam Giải phóng quân, xây dựng 7 chiến khu.",
+          "quickSummaryNarration": "Giữa tâm điểm 4 – 6 – 1945, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Hội nghị toàn quốc của Đảng (14 – 15 – 8) và Đại hội Quốc dân Tân Trào (16 – 17 – 8) thông qua kế hoạch Tổng khởi nghĩa, 10.",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "4 – 6 – 1945",
+            "subtext": "Mốc 15 – 20 – 4 – 1945: Hội nghị quân sự cách mạng Bắc Kỳ thống nhất lực lượ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 4 – 6 – 1945",
+              "detail": "Hỡi đồng bào yêu quý! Giờ quyết định cho vận mệnh dân tộc ta đã đến. Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời, trở thành “bàn đạp” trực tiếp cho Tổng khởi nghĩa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 74
+        },
+        {
+          "year": "4 – 6 – 1945",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 13 – 8 đến 2 – 9 – 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tiếp đó, Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hai tỉnh cuối cùng Đồng Nai Thượng, Hà Tiên (28 – 8) giành chính quyền thắng lợi. Chiều 2 – 9 – 1945 tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hoà. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời, trở thành “bàn đạp” trực tiếp cho Tổng khởi nghĩa. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Tổng khởi nghĩa thắng lợi thần tốc từ Tân Trào, Thái Nguyên tới Hà Nội, Huế, Sài Gòn và bản Tuyên ngôn Độc lập 2 – 9 – 1945.",
+          "narration": "Khi khép lại chặng đường 13 – 8 đến 2 – 9 – 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tiếp đó, Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hai tỉnh cuối cùng Đồng Nai Thượng, Hà Tiên (28 – 8) giành chính quyền thắng lợi. Chiều 2 – 9 – 1945 tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hoà. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời, trở thành “bàn đạp” trực tiếp cho Tổng khởi nghĩa. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Tổng khởi nghĩa thắng lợi thần tốc từ Tân Trào, Thái Nguyên tới Hà Nội, Huế, Sài Gòn và bản Tuyên ngôn Độc lập 2 – 9 – 1945.",
+          "quickSummaryNarration": "Khép lại chặng 4 – 6 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời, trở thành “bàn đạp” trực tiếp cho Tổng khởi nghĩa.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/kinh-thanh-hue/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời, trở"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời, trở thành “bàn đạp” trực tiếp cho Tổng khởi nghĩa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Hãy sắp xếp các mốc diễn biến chính của Cách mạng tháng Tám năm 1945 theo đúng trình tự thời gian: (Gợi ý thảo luận lớp học sau Chương 4. 3. Tổng khởi nghĩa tháng Tám năm 1945 và ngày Độc lập 2 – 9 – 1945)",
+            "discussionHint": "Ngày 4 – 6 – 1945, Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời, trở thành “bàn đạp” trực tiếp cho Tổng khởi nghĩa.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 40–41 (NXB Giáo dục Việt Nam) — Mục 3",
+          "durationSec": 76
+        },
+        {
+          "year": "13 – 17 – 8 – 1945",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. 4. nguyên nhân thắng lợi và ý nghĩa lịch sử của cách mạng tháng tám, tôi — Phạm Quốc Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1930 – 1945. Cách mạng tháng Tám năm 1945 giành thắng lợi nhờ hai nhóm nguyên nhân kết hợp chặt chẽ. Về chủ quan, đó là truyền thống yêu nước nồng nàn và khối đại đoàn kết toàn dân tộc dưới ngọn cờ Mặt trận Việt Minh, cùng sự lãnh đạo đúng đắn của Đảng Cộng sản Đông Dương đứng đầu là Hồ Chí Minh với 15 năm chuẩn bị (1930–1945) và tài năng chớp thời cơ. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 13 – 17 – 8 – 1945: Quân lệnh số 1 (đêm 13 – 8), Hội nghị toàn quốc của Đảng (14 – 15 – 8), Nhật đầu hàng (15 – 8), Đại hội Quốc dân Tân Trào (16 – 17 – 8), giải phóng Thái Nguyên (16 – 8). Ghi chép thực tế quanh tôi cho thấy rõ: 25 – 8 – 1945: Giành chính quyền ở Sài Gòn.",
+          "narration": "Bước sang chương 5. 4. nguyên nhân thắng lợi và ý nghĩa lịch sử của cách mạng tháng tám, tôi — Phạm Quốc Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1930 – 1945. Cách mạng tháng Tám năm 1945 giành thắng lợi nhờ hai nhóm nguyên nhân kết hợp chặt chẽ. Về chủ quan, đó là truyền thống yêu nước nồng nàn và khối đại đoàn kết toàn dân tộc dưới ngọn cờ Mặt trận Việt Minh, cùng sự lãnh đạo đúng đắn của Đảng Cộng sản Đông Dương đứng đầu là Hồ Chí Minh với 15 năm chuẩn bị (1930–1945) và tài năng chớp thời cơ. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 13 – 17 – 8 – 1945: Quân lệnh số 1 (đêm 13 – 8), Hội nghị toàn quốc của Đảng (14 – 15 – 8), Nhật đầu hàng (15 – 8), Đại hội Quốc dân Tân Trào (16 – 17 – 8), giải phóng Thái Nguyên (16 – 8). Ghi chép thực tế quanh tôi cho thấy rõ: 25 – 8 – 1945: Giành chính quyền ở Sài Gòn.",
+          "quickSummaryNarration": "Tôi là Phạm Quốc Hùng: bước vào 1930 – 1945, tôi chứng kiến bối cảnh dẫn tới 4. nguyên nhân thắng lợi và ý nghĩa lịch sử của cách mạng tháng tám. Cách mạng tháng Tám năm 1945 giành thắng lợi nhờ hai nhóm nguyên nhân kết hợp chặt chẽ.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "13 – 17 – 8 – 1945",
+            "subtext": "Cách mạng tháng Tám năm 1945 giành thắng lợi nhờ hai nhóm nguyên nhân kết hợ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 13 – 17 – 8 – 1945",
+              "detail": "Cách mạng tháng Tám năm 1945 giành thắng lợi nhờ hai nhóm nguyên nhân kết hợp chặt chẽ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 80
+        },
+        {
+          "year": "18 – 28 – 8 – 1945",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1930 – 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về khách quan, chiến thắng của Hồng quân Liên Xô và quân Đồng minh buộc phát xít Nhật đầu hàng không điều kiện tạo thời cơ thuận lợi. Cách mạng tháng Tám lật đổ ách thống trị Pháp – Nhật, xoá bỏ hoàn toàn chế độ phong kiến, thành lập Nhà nước Việt Nam Dân chủ Cộng hoà và cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở các nước thuộc địa, nhất là Lào và Cam-pu-chia. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 13 – 17 – 8 – 1945: Quân lệnh số 1 (đêm 13 – 8), Hội nghị toàn quốc của Đảng (14 – 15 – 8), Nhật đầu hàng (15 – 8), Đại hội Quốc dân Tân Trào (16 – 17 – 8), giải phóng Thái Nguyên (16 – 8).",
+          "narration": "Giữa tâm điểm của 1930 – 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về khách quan, chiến thắng của Hồng quân Liên Xô và quân Đồng minh buộc phát xít Nhật đầu hàng không điều kiện tạo thời cơ thuận lợi. Cách mạng tháng Tám lật đổ ách thống trị Pháp – Nhật, xoá bỏ hoàn toàn chế độ phong kiến, thành lập Nhà nước Việt Nam Dân chủ Cộng hoà và cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở các nước thuộc địa, nhất là Lào và Cam-pu-chia. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 13 – 17 – 8 – 1945: Quân lệnh số 1 (đêm 13 – 8), Hội nghị toàn quốc của Đảng (14 – 15 – 8), Nhật đầu hàng (15 – 8), Đại hội Quốc dân Tân Trào (16 – 17 – 8), giải phóng Thái Nguyên (16 – 8).",
+          "quickSummaryNarration": "Giữa tâm điểm 18 – 28 – 8 – 1945, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Về khách quan, chiến thắng của Hồng quân Liên Xô và quân Đồng minh buộc phát xít Nhật đầu hàng không điều kiện tạo thời cơ thuận lợi.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "18 – 28 – 8 – 1945",
+            "subtext": "Mốc 13 – 17 – 8 – 1945: Quân lệnh số 1 (đêm 13 – 8), Hội nghị toàn quốc của "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 18 – 28 – 8 – 1945",
+              "detail": "Lần đầu tiên trong lịch sử các dân tộc thuộc địa và nửa thuộc địa, một Đảng mới 15 tuổi đã lãnh đạo cách mạng thành công, nắm chính quyền toàn quốc.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 69
+        },
+        {
+          "year": "2 – 9 – 1945",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1930 – 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nguyên nhân thắng lợi, ý nghĩa dân tộc – quốc tế và vai trò lãnh đạo của Đảng Cộng sản Đông Dương. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tư liệu 8.12: Trích *Tuyên ngôn Độc lập* (1945) khẳng định quyền tự do, độc lập của nước Việt Nam và quyết tâm đem toàn bộ tinh thần, lực lượng, tính mạng, của cải giữ vững quyền tự do, độc lập ấy.",
+          "narration": "Khi khép lại chặng đường 1930 – 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nguyên nhân thắng lợi, ý nghĩa dân tộc – quốc tế và vai trò lãnh đạo của Đảng Cộng sản Đông Dương. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tư liệu 8.12: Trích *Tuyên ngôn Độc lập* (1945) khẳng định quyền tự do, độc lập của nước Việt Nam và quyết tâm đem toàn bộ tinh thần, lực lượng, tính mạng, của cải giữ vững quyền tự do, độc lập ấy.",
+          "quickSummaryNarration": "Khép lại chặng 2 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-8-cach-mang-thang-tam-1945.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Việc Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào ra đời ngày 4 – 6 – 1945 có vai trò như thế nào đối với Tổng khởi nghĩa tháng Tám? (Gợi ý thảo luận lớp học sau Chương 5. 4. Nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám)",
+            "discussionHint": "Chớp thời cơ Nhật đầu hàng (15 – 8 – 1945), nhân dân cả nước tổng khởi nghĩa thắng lợi ở Thái Nguyên (16 – 8), 4 tỉnh đầu tiên (18 – 8), Hà Nội (19 – 8), Huế (23 – 8), Sài Gòn (25 – 8) và hoàn tất cả nước ngày 28 – 8.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 4
+          },
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 8, trang 41–42 (NXB Giáo dục Việt Nam) — Mục 4",
+          "durationSec": 78
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 19,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 6,
+    "totalMin": 40
   }
 }

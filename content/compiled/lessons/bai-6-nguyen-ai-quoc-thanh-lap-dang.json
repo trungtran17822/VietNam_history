@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–32 (NXB Giáo dục Việt Nam)",
   "era": "1918–1930",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1917",
@@ -99,25 +99,46 @@
         "title": "Chương 1 · Nguyên nhân — Từ bản Yêu sách tám điểm gửi Hội nghị Véc-xai",
         "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1919, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện nào vào năm 1920 đánh dấu bước ngoặt tư tưởng giúp Nguyễn Ái Quốc tìm thấy con đường cứu nước đúng đắn và tham gia sáng lập Đảng Cộng sản Pháp? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920))",
+          "discussionHint": "Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "ch1-b2",
         "order": 1,
         "timeLabel": "1920",
         "title": "Chương 1 · Diễn biến — Ánh sáng Luận cương Lê-nin và lá phiếu tại Đại hội Tua",
-        "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+        "visualCue": "atlas/photos/kim-lien/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1921, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp.",
+        "chapterCheckpoint": {
+          "prompt": "Tác phẩm nào tập hợp các bài giảng của Nguyễn Ái Quốc trong các lớp đào tạo cán bộ và được xuất bản năm 1927 ở Quảng Châu (Trung Quốc)? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924))",
+          "discussionHint": "Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "ch1-b3",
         "order": 2,
         "timeLabel": "12–1920",
         "title": "Chương 1 · Hậu quả — Bước ngoặt tư tưởng từ chủ nghĩa yêu nước đến chủ nghĩa cộng sản",
-        "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+        "visualCue": "atlas/photos/ben-nha-rong/0.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1924, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo Người cùng khổ / Le Paria (1922), dự Hội nghị Quốc tế Nông dân (1923) và Đại hội.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao việc thành lập Hội Việt Nam Cách mạng Thanh niên (1925) được xem là một sáng tạo của Nguyễn Ái Quốc trong quá trình thành lập chính đảng cộng sản ở Việt Nam? (Gợi ý thảo luận lớp học sau Chương 3. 1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927))",
+          "discussionHint": "Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo Người cùng khổ / Le Paria (1922), dự Hội nghị Quốc tế Nông dân (1923) và Đại hội V Quốc tế Cộng sản (1924).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch2-b1",
@@ -126,7 +147,14 @@
         "title": "Chương 2 · Nguyên nhân — Liên kết các dân tộc bị áp bức qua Hội Liên hiệp thuộc địa",
         "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1927, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu.",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các sự kiện sau theo đúng trình tự thời gian từ năm 1919 đến năm 1930: (Gợi ý thảo luận lớp học sau Chương 4. 2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929))",
+          "discussionHint": "Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch2-b2",
@@ -135,25 +163,46 @@
         "title": "Chương 2 · Diễn biến — Báo Người cùng khổ (Le Paria) và tiếng nói tại Quốc tế Cộng sản",
         "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch2-b3",
         "order": 5,
         "timeLabel": "1924",
         "title": "Chương 2 · Hậu quả — Đặt cách mạng thuộc địa vào dòng chảy cách mạng thế giới",
-        "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+        "visualCue": "atlas/photos/kim-lien/0.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch3-b1",
         "order": 6,
         "timeLabel": "1925",
         "title": "Chương 3 · Nguyên nhân — Nhu cầu tổ chức tiền thân và đào tạo cán bộ tại Quảng Châu",
-        "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+        "visualCue": "atlas/photos/ben-nha-rong/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch3-b2",
@@ -162,7 +211,14 @@
         "title": "Chương 3 · Diễn biến — Hội Việt Nam Cách mạng Thanh niên, Bản án chế độ thực dân Pháp và Đường Kách mệnh",
         "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch3-b3",
@@ -171,25 +227,46 @@
         "title": "Chương 3 · Hậu quả — Hoàn tất chuẩn bị lí luận và đội ngũ cán bộ cho sự ra đời của Đảng",
         "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch4-b1",
         "order": 9,
         "timeLabel": "3–1929",
         "title": "Chương 4 · Nguyên nhân — Chi bộ cộng sản đầu tiên ở Bắc Kỳ thúc đẩy phong trào",
-        "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+        "visualCue": "atlas/photos/kim-lien/0.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch4-b2",
         "order": 10,
         "timeLabel": "6–9–1929",
         "title": "Chương 4 · Diễn biến — Ba tổ chức cộng sản nối tiếp ra đời trên cả ba miền",
-        "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+        "visualCue": "atlas/photos/ben-nha-rong/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch4-b3",
@@ -198,7 +275,14 @@
         "title": "Chương 4 · Hậu quả — Hoạt động riêng lẻ, công kích lẫn nhau và yêu cầu hợp nhất cấp bách",
         "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch5-b1",
@@ -207,25 +291,46 @@
         "title": "Chương 5 · Nguyên nhân — Phái viên Quốc tế Cộng sản triệu tập Hội nghị tại Cửu Long, Hương Cảng",
         "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch5-b2",
         "order": 13,
         "timeLabel": "6–1 đến 24–2–1930",
         "title": "Chương 5 · Diễn biến — Thành lập Đảng Cộng sản Việt Nam và thông qua Cương lĩnh chính trị đầu tiên",
-        "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+        "visualCue": "atlas/photos/kim-lien/0.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch5-b3",
         "order": 14,
         "timeLabel": "1930 & 1960",
         "title": "Chương 5 · Hậu quả — Bước ngoặt vĩ đại chấm dứt khủng hoảng đường lối cứu nước",
-        "visualCue": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+        "visualCue": "atlas/photos/ben-nha-rong/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+        "chapterCheckpoint": {
+          "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+          "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -683,7 +788,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
     "era": "1918–1930",
     "title": "Bài 6. Hoạt động của Nguyễn Ái Quốc và sự thành lập Đảng Cộng sản Việt Nam",
@@ -1297,6 +1402,891 @@
       },
       "encouragingConclusion": "Sự ra đời của Đảng Cộng sản Việt Nam mùa xuân năm 1930 là thành quả kết tinh giữa chủ nghĩa Mác – Lê-nin, phong trào công nhân và phong trào yêu nước Việt Nam."
     },
-    "coverImage": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp"
+    "coverImage": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+    "povConfig": {
+      "filmTitle": "Ký ức của Thanh Sơn: Hành trình Nguyễn Ái Quốc & Ngày thành lập Đảng",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 19,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 6,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Lê Thanh Sơn",
+        "role": "Thanh niên yêu nước học lớp huấn luyện tại Quảng Châu",
+        "era": "1918–1930",
+        "location": "Pa-ri, Quảng Châu & Hương Cảng"
+      },
+      "scenes": [
+        {
+          "year": "1917",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1917, tôi chứng kiến Nguyễn Tất Thành trở lại Pháp sau nhiều năm bôn ba tìm cách “cứu đồng bào”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1917, tôi chứng kiến Nguyễn Tất Thành trở lại Pháp sau nhiều năm bôn ba tìm cách “cứu đồng bào”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1917",
+            "subtext": "Nguyễn Tất Thành trở lại Pháp sau nhiều năm bôn ba tìm cách “cứu đồng bào”"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1917",
+              "detail": "Sau nhiều năm bôn ba tìm cách cứu đồng bào, Nguyễn Tất Thành trở lại Pháp (1917) và gia nhập Đảng Xã hội Pháp (1919).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1919",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1919, tôi chứng kiến Tham gia Đảng Xã hội Pháp; thay mặt nhóm những người An Nam yêu nước gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles).",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1919, tôi chứng kiến Tham gia Đảng Xã hội Pháp; thay mặt nhóm những người An Nam yêu nước gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles).",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1919",
+            "subtext": "Tham gia Đảng Xã hội Pháp; thay mặt nhóm những người An Nam yêu nước gửi b"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1919",
+              "detail": "1920: Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin; tham gia Đại hội Tua của Đảng Xã hội Pháp; bỏ phiếu tán thành việc gia nhập Quốc tế thứ ba; tham gia sáng lập Đảng Cộng sản Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1920",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1920, tôi chứng kiến Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin; dự Đại hội Tua (Tours) tháng 12 – 1920, bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1920, tôi chứng kiến Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin; dự Đại hội Tua (Tours) tháng 12 – 1920, bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1920",
+            "subtext": "Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1921",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1921, tôi chứng kiến Tham gia sáng lập Hội Liên hiệp thuộc địa. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1921, tôi chứng kiến Tham gia sáng lập Hội Liên hiệp thuộc địa. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1921",
+            "subtext": "Tham gia sáng lập Hội Liên hiệp thuộc địa"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1920",
+              "detail": "Năm 1921, Nguyễn Ái Quốc tham gia sáng lập Hội Liên hiệp thuộc địa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1922",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1922, tôi chứng kiến Xuất bản báo Người cùng khổ (Le Paria). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1922, tôi chứng kiến Xuất bản báo Người cùng khổ (Le Paria). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1922",
+            "subtext": "Xuất bản báo Người cùng khổ (Le Paria)"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1921",
+              "detail": "Báo Người cùng khổ, diễn đàn của những dân tộc thuộc địa, lên án các chính sách hà khắc, bóc lột của chính quyền thực dân, kêu gọi giải phóng con người.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1923",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1923, tôi chứng kiến Dự Hội nghị Quốc tế Nông dân và được bầu vào Ban Chấp hành. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1923, tôi chứng kiến Dự Hội nghị Quốc tế Nông dân và được bầu vào Ban Chấp hành. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "1923",
+            "subtext": "Dự Hội nghị Quốc tế Nông dân và được bầu vào Ban Chấp hành"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1924",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1924, tôi chứng kiến Tham dự và trình bày về cách mạng ở các nước thuộc địa tại Đại hội V của Quốc tế Cộng sản. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1924, tôi chứng kiến Tham dự và trình bày về cách mạng ở các nước thuộc địa tại Đại hội V của Quốc tế Cộng sản. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1924",
+            "subtext": "Tham dự và trình bày về cách mạng ở các nước thuộc địa tại Đại hội V của Q"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1922",
+              "detail": "Năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên và xuất bản tác phẩm Bản án chế độ thực dân Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1925",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1925, tôi chứng kiến Thành lập Hội Việt Nam Cách mạng Thanh niên; xuất bản Bản án chế độ thực dân Pháp. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1925, tôi chứng kiến Thành lập Hội Việt Nam Cách mạng Thanh niên; xuất bản Bản án chế độ thực dân Pháp. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1925",
+            "subtext": "Thành lập Hội Việt Nam Cách mạng Thanh niên; xuất bản Bản án chế độ thực d"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1923",
+              "detail": "Việc thành lập Hội Việt Nam Cách mạng Thanh niên là một sáng tạo của Nguyễn Ái Quốc trong quá trình thành lập chính đảng cộng sản ở Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1927",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1927, tôi chứng kiến Các bài giảng của Nguyễn Ái Quốc trong các lớp đào tạo cán bộ được tập hợp thành sách Đường Kách mệnh ở Quảng Châu (Trung Quốc). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1927, tôi chứng kiến Các bài giảng của Nguyễn Ái Quốc trong các lớp đào tạo cán bộ được tập hợp thành sách Đường Kách mệnh ở Quảng Châu (Trung Quốc). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "1927",
+            "subtext": "Các bài giảng của Nguyễn Ái Quốc trong các lớp đào tạo cán bộ được tập hợp"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo Người cùng khổ / Le Paria (1922), dự Hội nghị Quốc tế Nông dân (1923) và Đại hội V Quốc tế Cộng sản (1924).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1929",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1929, tôi chứng kiến Tháng 3 – 1929 lập chi bộ cộng sản đầu tiên ở Việt Nam; tháng 6 đến tháng 9 – 1929 xuất hiện 3 tổ chức cộng sản: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1929, tôi chứng kiến Tháng 3 – 1929 lập chi bộ cộng sản đầu tiên ở Việt Nam; tháng 6 đến tháng 9 – 1929 xuất hiện 3 tổ chức cộng sản: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1929",
+            "subtext": "Tháng 3 – 1929 lập chi bộ cộng sản đầu tiên ở Việt Nam; tháng 6 đến tháng "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1925",
+              "detail": "Cuối tháng 3 – 1929, một số hội viên Hội Việt Nam Cách mạng Thanh niên ở Bắc Kỳ lập chi bộ cộng sản đầu tiên tại Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1930",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1930, tôi chứng kiến Từ 6 – 1 đến 7 – 2 – 1930, Hội nghị thành lập Đảng Cộng sản Việt Nam tại Cửu Long, Hương Cảng (Trung Quốc); ngày 18 – 2 gửi báo cáo Quốc tế Cộng sản; ngày 24 – 2 .",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1930, tôi chứng kiến Từ 6 – 1 đến 7 – 2 – 1930, Hội nghị thành lập Đảng Cộng sản Việt Nam tại Cửu Long, Hương Cảng (Trung Quốc); ngày 18 – 2 gửi báo cáo Quốc tế Cộng sản; ngày 24 – 2 .",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1930",
+            "subtext": "Từ 6 – 1 đến 7 – 2 – 1930, Hội nghị thành lập Đảng Cộng sản Việt Nam tại C"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1927",
+              "detail": "Tháng 6 đến tháng 9 – 1929: Xuất hiện 3 tổ chức cộng sản: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng sản liên đoàn.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1960",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn: bước sang mốc 1960, tôi chứng kiến Đại hội đại biểu toàn quốc lần thứ III của Đảng quyết định lấy ngày 3 – 2 hằng năm là ngày kỉ niệm thành lập Đảng. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước sang mốc 1960, tôi chứng kiến Đại hội đại biểu toàn quốc lần thứ III của Đảng quyết định lấy ngày 3 – 2 hằng năm là ngày kỉ niệm thành lập Đảng. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "1960",
+            "subtext": "Đại hội đại biểu toàn quốc lần thứ III của Đảng quyết định lấy ngày 3 – 2 "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1917",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Thanh Sơn, Thanh niên yêu nước học lớp huấn luyện tại Quảng Châu. Bên những số báo Thanh niên in thạch còn thơm mùi mực và căn phòng họp bí mật mùa xuân 1930, tôi bắt đầu ghi chép lại giai đoạn 1917–1920. Sau nhiều năm bôn ba tìm cách cứu đồng bào, Nguyễn Tất Thành trở lại Pháp (1917) và gia nhập Đảng Xã hội Pháp (1919). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1917: Nguyễn Tất Thành trở lại Pháp sau nhiều năm bôn ba tìm cách “cứu đồng bào”. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 6. Hoạt động của Nguyễn Ái Quốc và sự thành lập Đảng Cộng sản Việt Nam\". Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918 – 1930 ghi dấu bước chuyển biến vĩ đại của Nguyễn Ái Quốc từ chủ nghĩa yêu nước đến chủ nghĩa Mác – Lê-nin, quá trình truyền bá lí luận qua báo Người cùng khổ, Hội Việt Nam Cách mạng Thanh niên, tác phẩm Đường Kách mệnh và Hội nghị hợp nhất đầu năm 1930 thành.",
+          "narration": "Tôi là Lê Thanh Sơn, Thanh niên yêu nước học lớp huấn luyện tại Quảng Châu. Bên những số báo Thanh niên in thạch còn thơm mùi mực và căn phòng họp bí mật mùa xuân 1930, tôi bắt đầu ghi chép lại giai đoạn 1917–1920. Sau nhiều năm bôn ba tìm cách cứu đồng bào, Nguyễn Tất Thành trở lại Pháp (1917) và gia nhập Đảng Xã hội Pháp (1919). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1917: Nguyễn Tất Thành trở lại Pháp sau nhiều năm bôn ba tìm cách “cứu đồng bào”. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 6. Hoạt động của Nguyễn Ái Quốc và sự thành lập Đảng Cộng sản Việt Nam\". Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918 – 1930 ghi dấu bước chuyển biến vĩ đại của Nguyễn Ái Quốc từ chủ nghĩa yêu nước đến chủ nghĩa Mác – Lê-nin, quá trình truyền bá lí luận qua báo Người cùng khổ, Hội Việt Nam Cách mạng Thanh niên, tác phẩm Đường Kách mệnh và Hội nghị hợp nhất đầu năm 1930 thành.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước vào 1917–1920, tôi chứng kiến bối cảnh dẫn tới 1a. bước ngoặt tìm đường cứu nước của nguyễn ái quốc (1917 – 1920). Sau nhiều năm bôn ba tìm cách cứu đồng bào, Nguyễn Tất Thành trở lại Pháp (1917) và gia nhập Đảng Xã hội Pháp (1919).",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1917",
+            "subtext": "Sau nhiều năm bôn ba tìm cách cứu đồng bào, Nguyễn Tất Thành trở lại Pháp (1"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1917",
+              "detail": "Sau nhiều năm bôn ba tìm cách cứu đồng bào, Nguyễn Tất Thành trở lại Pháp (1917) và gia nhập Đảng Xã hội Pháp (1919).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 82
+        },
+        {
+          "year": "1919",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1917–1920, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Dưới tên gọi Nguyễn Ái Quốc, Người gửi bản Yêu sách của nhân dân An Nam (1919) đến Hội nghị Véc-xai (Versailles). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1917: Nguyễn Tất Thành trở lại Pháp sau nhiều năm bôn ba tìm cách “cứu đồng bào”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1919: Tham gia Đảng Xã hội Pháp; thay mặt nhóm những người An Nam yêu nước gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 2. Việt Nam từ năm 1918 đến năm 1945\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\".",
+          "narration": "Giữa tâm điểm của 1917–1920, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Dưới tên gọi Nguyễn Ái Quốc, Người gửi bản Yêu sách của nhân dân An Nam (1919) đến Hội nghị Véc-xai (Versailles). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1917: Nguyễn Tất Thành trở lại Pháp sau nhiều năm bôn ba tìm cách “cứu đồng bào”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1919: Tham gia Đảng Xã hội Pháp; thay mặt nhóm những người An Nam yêu nước gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 2. Việt Nam từ năm 1918 đến năm 1945\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\".",
+          "quickSummaryNarration": "Giữa tâm điểm 1919, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Dưới tên gọi Nguyễn Ái Quốc, Người gửi bản Yêu sách của nhân dân An Nam (1919) đến Hội nghị Véc-xai (Versailles). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1919",
+            "subtext": "Mốc 1917: Nguyễn Tất Thành trở lại Pháp sau nhiều năm bôn ba tìm cách “cứu đ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1919",
+              "detail": "1920: Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin; tham gia Đại hội Tua của Đảng Xã hội Pháp; bỏ phiếu tán thành việc gia nhập Quốc tế thứ ba; tham gia sáng lập Đảng Cộng sản Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 67
+        },
+        {
+          "year": "1919",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1917–1920, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Năm 1920, Người đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin, dự Đại hội XVIII Đảng Xã hội Pháp ở thành phố Tua (Tours) tháng 12 – 1920, bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Từ Yêu sách ở Véc-xai (1919) đến Đại hội Tua (12 – 1920). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Nêu được những nét chính về hoạt động của Nguyễn Ái Quốc trong những năm 1918 – 1930.",
+          "narration": "Khi khép lại chặng đường 1917–1920, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Năm 1920, Người đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin, dự Đại hội XVIII Đảng Xã hội Pháp ở thành phố Tua (Tours) tháng 12 – 1920, bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Từ Yêu sách ở Véc-xai (1919) đến Đại hội Tua (12 – 1920). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Nêu được những nét chính về hoạt động của Nguyễn Ái Quốc trong những năm 1918 – 1930.",
+          "quickSummaryNarration": "Khép lại chặng 1919, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị V"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện nào vào năm 1920 đánh dấu bước ngoặt tư tưởng giúp Nguyễn Ái Quốc tìm thấy con đường cứu nước đúng đắn và tham gia sáng lập Đảng Cộng sản Pháp? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Bước ngoặt tìm đường cứu nước của Nguyễn Ái Quốc (1917 – 1920))",
+            "discussionHint": "Năm 1919, Nguyễn Ái Quốc gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Véc-xai (Versailles).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 72
+        },
+        {
+          "year": "1920",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. hoạt động tuyên truyền và quốc tế của nguyễn ái quốc (1921 – 1924), tôi — Lê Thanh Sơn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1921–1924. Năm 1921, Nguyễn Ái Quốc tham gia sáng lập Hội Liên hiệp thuộc địa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1920: Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin; dự Đại hội Tua (Tours) tháng 12 – 1920, bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp. Ghi chép thực tế quanh tôi cho thấy rõ: Hình 6.2. Nguyễn Ái Quốc phát biểu tại Đại hội XVIII Đảng Xã hội Pháp ở thành phố Tua (Tours) tháng 12 – 1920. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918 – 1930 ghi dấu bước chuyển biến vĩ đại của Nguyễn Ái Quốc từ chủ nghĩa yêu nước đến chủ nghĩa Mác – Lê-nin, quá trình truyền bá lí luận qua báo Người cùng khổ, Hội Việt Nam Cách mạng.",
+          "narration": "Bước sang chương 2. hoạt động tuyên truyền và quốc tế của nguyễn ái quốc (1921 – 1924), tôi — Lê Thanh Sơn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1921–1924. Năm 1921, Nguyễn Ái Quốc tham gia sáng lập Hội Liên hiệp thuộc địa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1920: Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin; dự Đại hội Tua (Tours) tháng 12 – 1920, bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp. Ghi chép thực tế quanh tôi cho thấy rõ: Hình 6.2. Nguyễn Ái Quốc phát biểu tại Đại hội XVIII Đảng Xã hội Pháp ở thành phố Tua (Tours) tháng 12 – 1920. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918 – 1930 ghi dấu bước chuyển biến vĩ đại của Nguyễn Ái Quốc từ chủ nghĩa yêu nước đến chủ nghĩa Mác – Lê-nin, quá trình truyền bá lí luận qua báo Người cùng khổ, Hội Việt Nam Cách mạng.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước vào 1921–1924, tôi chứng kiến bối cảnh dẫn tới 1b. hoạt động tuyên truyền và quốc tế của nguyễn ái quốc (1921 – 1924). Năm 1921, Nguyễn Ái Quốc tham gia sáng lập Hội Liên hiệp thuộc địa.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1920",
+            "subtext": "Năm 1921, Nguyễn Ái Quốc tham gia sáng lập Hội Liên hiệp thuộc địa."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1920",
+              "detail": "Năm 1921, Nguyễn Ái Quốc tham gia sáng lập Hội Liên hiệp thuộc địa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+          "durationSec": 82
+        },
+        {
+          "year": "1921",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924)",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1921–1924, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1922, Người xuất bản báo Người cùng khổ (Le Paria) – diễn đàn của những dân tộc thuộc địa, lên án chính sách hà khắc của thực dân và đánh dấu bước chuyển biến tư tưởng cách mạng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1920: Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin; dự Đại hội Tua (Tours) tháng 12 – 1920, bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1921: Tham gia sáng lập Hội Liên hiệp thuộc địa. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Sơ đồ 6.4. Hoạt động chính của Nguyễn Ái Quốc trong những năm 1919 – 1930:.",
+          "narration": "Giữa tâm điểm của 1921–1924, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1922, Người xuất bản báo Người cùng khổ (Le Paria) – diễn đàn của những dân tộc thuộc địa, lên án chính sách hà khắc của thực dân và đánh dấu bước chuyển biến tư tưởng cách mạng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1920: Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lê-nin; dự Đại hội Tua (Tours) tháng 12 – 1920, bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1921: Tham gia sáng lập Hội Liên hiệp thuộc địa. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Sơ đồ 6.4. Hoạt động chính của Nguyễn Ái Quốc trong những năm 1919 – 1930:.",
+          "quickSummaryNarration": "Giữa tâm điểm 1921, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Năm 1922, Người xuất bản báo Người cùng khổ (Le Paria) – diễn đàn của những dân tộc thuộc địa, lên án chính sách hà khắc của thực dân và đánh dấu bước chuyển biến.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1921",
+            "subtext": "Mốc 1920: Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1921",
+              "detail": "Báo Người cùng khổ, diễn đàn của những dân tộc thuộc địa, lên án các chính sách hà khắc, bóc lột của chính quyền thực dân, kêu gọi giải phóng con người.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+          "durationSec": 70
+        },
+        {
+          "year": "1921",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1921–1924, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Năm 1923, Người dự Hội nghị Quốc tế Nông dân và được bầu vào Ban Chấp hành; năm 1924, Người dự và trình bày về cách mạng các nước thuộc địa tại Đại hội V của Quốc tế Cộng sản. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hội Liên hiệp thuộc địa (1921), báo Le Paria (1922) và Quốc tế Cộng sản (1923–1924). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: 1920: Đọc *Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa* của Lê-nin; tham gia Đại hội Tua của Đảng Xã hội Pháp; bỏ phiếu tán thành việc gia nhập Quốc tế thứ ba; tham gia sáng.",
+          "narration": "Khi khép lại chặng đường 1921–1924, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Năm 1923, Người dự Hội nghị Quốc tế Nông dân và được bầu vào Ban Chấp hành; năm 1924, Người dự và trình bày về cách mạng các nước thuộc địa tại Đại hội V của Quốc tế Cộng sản. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hội Liên hiệp thuộc địa (1921), báo Le Paria (1922) và Quốc tế Cộng sản (1923–1924). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: 1920: Đọc *Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa* của Lê-nin; tham gia Đại hội Tua của Đảng Xã hội Pháp; bỏ phiếu tán thành việc gia nhập Quốc tế thứ ba; tham gia sáng.",
+          "quickSummaryNarration": "Khép lại chặng 1921, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ ph"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Tác phẩm nào tập hợp các bài giảng của Nguyễn Ái Quốc trong các lớp đào tạo cán bộ và được xuất bản năm 1927 ở Quảng Châu (Trung Quốc)? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Hoạt động tuyên truyền và quốc tế của Nguyễn Ái Quốc (1921 – 1924))",
+            "discussionHint": "Năm 1920, Người đọc Luận cương của Lê-nin, dự Đại hội Tua (12 – 1920), bỏ phiếu gia nhập Quốc tế thứ ba và tham gia sáng lập Đảng Cộng sản Pháp.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 30 — Mục 1",
+          "durationSec": 82
+        },
+        {
+          "year": "1922",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. 1c. sáng lập hội việt nam cách mạng thanh niên và xuất bản đường kách mệnh (1925 – 1927), tôi — Lê Thanh Sơn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1925–1927. Năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên và xuất bản tác phẩm Bản án chế độ thực dân Pháp. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1922: Xuất bản báo Người cùng khổ (Le Paria). Ghi chép thực tế quanh tôi cho thấy rõ: 1930: Triệu tập và chủ trì Hội nghị thành lập Đảng Cộng sản Việt Nam. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918 – 1930 ghi dấu bước chuyển biến vĩ đại của Nguyễn Ái Quốc từ chủ nghĩa yêu nước đến chủ nghĩa Mác – Lê-nin, quá trình truyền bá lí luận qua báo Người cùng khổ, Hội Việt Nam Cách mạng Thanh niên, tác phẩm Đường Kách mệnh và Hội nghị hợp nhất đầu năm 1930 thành lập Đảng Cộng sản Việt Nam.",
+          "narration": "Bước sang chương 3. 1c. sáng lập hội việt nam cách mạng thanh niên và xuất bản đường kách mệnh (1925 – 1927), tôi — Lê Thanh Sơn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1925–1927. Năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên và xuất bản tác phẩm Bản án chế độ thực dân Pháp. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1922: Xuất bản báo Người cùng khổ (Le Paria). Ghi chép thực tế quanh tôi cho thấy rõ: 1930: Triệu tập và chủ trì Hội nghị thành lập Đảng Cộng sản Việt Nam. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1918 – 1930 ghi dấu bước chuyển biến vĩ đại của Nguyễn Ái Quốc từ chủ nghĩa yêu nước đến chủ nghĩa Mác – Lê-nin, quá trình truyền bá lí luận qua báo Người cùng khổ, Hội Việt Nam Cách mạng Thanh niên, tác phẩm Đường Kách mệnh và Hội nghị hợp nhất đầu năm 1930 thành lập Đảng Cộng sản Việt Nam.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước vào 1925–1927, tôi chứng kiến bối cảnh dẫn tới 1c. sáng lập hội việt nam cách mạng thanh niên và xuất bản đường kách mệnh (1925 – 1927). Năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên và xuất bản tác phẩm Bản.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1922",
+            "subtext": "Năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên và xuất"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1922",
+              "detail": "Năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên và xuất bản tác phẩm Bản án chế độ thực dân Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 79
+        },
+        {
+          "year": "1923",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927)",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1925–1927, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1927, các bài giảng của Người trong các lớp đào tạo cán bộ được tập hợp xuất bản thành cuốn sách Đường Kách mệnh ở Quảng Châu (Trung Quốc), hoàn tất việc chuẩn bị tư tưởng, lí luận và cán bộ cho sự ra đời của Đảng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1922: Xuất bản báo Người cùng khổ (Le Paria). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1923: Dự Hội nghị Quốc tế Nông dân và được bầu vào Ban Chấp hành. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1924: Tham dự và trình bày về cách mạng ở các nước thuộc địa tại Đại hội V của Quốc tế Cộng sản. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 6.3: Tám yêu sách của nhân dân An Nam.",
+          "narration": "Giữa tâm điểm của 1925–1927, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1927, các bài giảng của Người trong các lớp đào tạo cán bộ được tập hợp xuất bản thành cuốn sách Đường Kách mệnh ở Quảng Châu (Trung Quốc), hoàn tất việc chuẩn bị tư tưởng, lí luận và cán bộ cho sự ra đời của Đảng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1922: Xuất bản báo Người cùng khổ (Le Paria). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1923: Dự Hội nghị Quốc tế Nông dân và được bầu vào Ban Chấp hành. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1924: Tham dự và trình bày về cách mạng ở các nước thuộc địa tại Đại hội V của Quốc tế Cộng sản. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 6.3: Tám yêu sách của nhân dân An Nam.",
+          "quickSummaryNarration": "Giữa tâm điểm 1923, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Năm 1927, các bài giảng của Người trong các lớp đào tạo cán bộ được tập hợp xuất bản thành cuốn sách Đường Kách mệnh ở Quảng Châu (Trung Quốc), hoàn tất việc chuẩn bị.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1923",
+            "subtext": "Mốc 1922: Xuất bản báo Người cùng khổ (Le Paria)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1923",
+              "detail": "Việc thành lập Hội Việt Nam Cách mạng Thanh niên là một sáng tạo của Nguyễn Ái Quốc trong quá trình thành lập chính đảng cộng sản ở Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo Người cùng khổ / Le Paria (1922), dự Hội nghị Quốc tế Nông dân (1923) và Đại hội V Quốc tế Cộng sản (1924).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 72
+        },
+        {
+          "year": "1924",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1925–1927, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo Người cùng khổ / Le Paria (1922), dự Hội nghị Quốc tế Nông dân (1923) và Đại hội V Quốc tế Cộng sản (1924). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hội Việt Nam Cách mạng Thanh niên (1925) và Đường Kách mệnh (1927). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Người Tây người Việt hai phương cùng đồng.*. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu.",
+          "narration": "Khi khép lại chặng đường 1925–1927, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo Người cùng khổ / Le Paria (1922), dự Hội nghị Quốc tế Nông dân (1923) và Đại hội V Quốc tế Cộng sản (1924). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hội Việt Nam Cách mạng Thanh niên (1925) và Đường Kách mệnh (1927). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Người Tây người Việt hai phương cùng đồng.*. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu.",
+          "quickSummaryNarration": "Khép lại chặng 1924, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo Người cùng khổ / Le Paria (1922), dự Hội nghị Quốc tế Nông dân (1923) và Đại hội.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo Người cùng khổ / Le Paria (1922), dự Hội nghị Quốc tế Nông dân (1923) và Đại hội V Quốc tế Cộng sản (1924).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao việc thành lập Hội Việt Nam Cách mạng Thanh niên (1925) được xem là một sáng tạo của Nguyễn Ái Quốc trong quá trình thành lập chính đảng cộng sản ở Việt Nam? (Gợi ý thảo luận lớp học sau Chương 3. 1c. Sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Đường Kách mệnh (1925 – 1927))",
+            "discussionHint": "Giai đoạn 1921 – 1924, Người sáng lập Hội Liên hiệp thuộc địa (1921), ra báo Người cùng khổ / Le Paria (1922), dự Hội nghị Quốc tế Nông dân (1923) và Đại hội V Quốc tế Cộng sản (1924).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 29–30 — Mục 1",
+          "durationSec": 72
+        },
+        {
+          "year": "1925",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. 2a. sự ra đời của ba tổ chức cộng sản ở việt nam (1929), tôi — Lê Thanh Sơn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1929. Cuối tháng 3 – 1929, một số hội viên Hội Việt Nam Cách mạng Thanh niên ở Bắc Kỳ lập chi bộ cộng sản đầu tiên tại Việt Nam. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1925: Thành lập Hội Việt Nam Cách mạng Thanh niên; xuất bản Bản án chế độ thực dân Pháp. Ghi chép thực tế quanh tôi cho thấy rõ: *Việc thành lập Hội Việt Nam Cách mạng Thanh niên là một sáng tạo của Nguyễn Ái Quốc trong quá trình thành lập chính đảng cộng sản ở Việt Nam. Thông qua các hoạt động truyền bá lí luận giải phóng dân tộc, giác ngộ tư tưởng và đào tạo cán bộ cách mạng, Hội đã góp phần hoàn tất quá trình chuẩn bị những điều kiện cần thiết cho sự ra đời của Đảng Cộng sản Việt Nam.*.",
+          "narration": "Bước sang chương 4. 2a. sự ra đời của ba tổ chức cộng sản ở việt nam (1929), tôi — Lê Thanh Sơn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1929. Cuối tháng 3 – 1929, một số hội viên Hội Việt Nam Cách mạng Thanh niên ở Bắc Kỳ lập chi bộ cộng sản đầu tiên tại Việt Nam. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1925: Thành lập Hội Việt Nam Cách mạng Thanh niên; xuất bản Bản án chế độ thực dân Pháp. Ghi chép thực tế quanh tôi cho thấy rõ: *Việc thành lập Hội Việt Nam Cách mạng Thanh niên là một sáng tạo của Nguyễn Ái Quốc trong quá trình thành lập chính đảng cộng sản ở Việt Nam. Thông qua các hoạt động truyền bá lí luận giải phóng dân tộc, giác ngộ tư tưởng và đào tạo cán bộ cách mạng, Hội đã góp phần hoàn tất quá trình chuẩn bị những điều kiện cần thiết cho sự ra đời của Đảng Cộng sản Việt Nam.*.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước vào 1929, tôi chứng kiến bối cảnh dẫn tới 2a. sự ra đời của ba tổ chức cộng sản ở việt nam (1929). Cuối tháng 3 – 1929, một số hội viên Hội Việt Nam Cách mạng Thanh niên ở Bắc Kỳ lập chi bộ cộng sản đầu.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1925",
+            "subtext": "Cuối tháng 3 – 1929, một số hội viên Hội Việt Nam Cách mạng Thanh niên ở Bắc"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1925",
+              "detail": "Cuối tháng 3 – 1929, một số hội viên Hội Việt Nam Cách mạng Thanh niên ở Bắc Kỳ lập chi bộ cộng sản đầu tiên tại Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+          "durationSec": 76
+        },
+        {
+          "year": "1927",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929)",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1929, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Từ tháng 6 đến tháng 9 – 1929, trên cơ sở Hội Việt Nam Cách mạng Thanh niên và Tân Việt Cách mạng đảng, ba tổ chức cộng sản nối tiếp nhau ra đời: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng sản liên đoàn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1925: Thành lập Hội Việt Nam Cách mạng Thanh niên; xuất bản Bản án chế độ thực dân Pháp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1927: Các bài giảng của Nguyễn Ái Quốc trong các lớp đào tạo cán bộ được tập hợp thành sách Đường Kách mệnh ở Quảng Châu (Trung Quốc). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 6.5.",
+          "narration": "Giữa tâm điểm của 1929, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Từ tháng 6 đến tháng 9 – 1929, trên cơ sở Hội Việt Nam Cách mạng Thanh niên và Tân Việt Cách mạng đảng, ba tổ chức cộng sản nối tiếp nhau ra đời: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng sản liên đoàn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1925: Thành lập Hội Việt Nam Cách mạng Thanh niên; xuất bản Bản án chế độ thực dân Pháp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1927: Các bài giảng của Nguyễn Ái Quốc trong các lớp đào tạo cán bộ được tập hợp thành sách Đường Kách mệnh ở Quảng Châu (Trung Quốc). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 6.5.",
+          "quickSummaryNarration": "Giữa tâm điểm 1927, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Từ tháng 6 đến tháng 9 – 1929, trên cơ sở Hội Việt Nam Cách mạng Thanh niên và Tân Việt Cách mạng đảng, ba tổ chức cộng sản nối tiếp nhau ra đời: Đông.",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1927",
+            "subtext": "Mốc 1925: Thành lập Hội Việt Nam Cách mạng Thanh niên; xuất bản Bản án chế đ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1927",
+              "detail": "Tháng 6 đến tháng 9 – 1929: Xuất hiện 3 tổ chức cộng sản: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng sản liên đoàn.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+          "durationSec": 66
+        },
+        {
+          "year": "1927",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1929, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tuy thúc đẩy phong trào, việc hoạt động riêng lẻ, tranh giành ảnh hưởng và công kích lẫn nhau tạo ra nguy cơ chia rẽ phong trào cách mạng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chi bộ cộng sản đầu tiên (3 – 1929) và ba tổ chức cộng sản (6 – 9 – 1929). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Đọc tư liệu 6.8 và thông tin trong bài, hãy rút ra nhận xét của em về vai trò của Nguyễn Ái Quốc trong quá trình thành lập Đảng Cộng sản Việt Nam.",
+          "narration": "Khi khép lại chặng đường 1929, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tuy thúc đẩy phong trào, việc hoạt động riêng lẻ, tranh giành ảnh hưởng và công kích lẫn nhau tạo ra nguy cơ chia rẽ phong trào cách mạng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chi bộ cộng sản đầu tiên (3 – 1929) và ba tổ chức cộng sản (6 – 9 – 1929). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Đọc tư liệu 6.8 và thông tin trong bài, hãy rút ra nhận xét của em về vai trò của Nguyễn Ái Quốc trong quá trình thành lập Đảng Cộng sản Việt Nam.",
+          "quickSummaryNarration": "Khép lại chặng 1927, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản á"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Hãy sắp xếp các sự kiện sau theo đúng trình tự thời gian từ năm 1919 đến năm 1930: (Gợi ý thảo luận lớp học sau Chương 4. 2a. Sự ra đời của ba tổ chức cộng sản ở Việt Nam (1929))",
+            "discussionHint": "Năm 1925, Người sáng lập Hội Việt Nam Cách mạng Thanh niên và xuất bản Bản án chế độ thực dân Pháp; năm 1927 xuất bản sách Đường Kách mệnh ở Quảng Châu.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31 — Mục 2",
+          "durationSec": 75
+        },
+        {
+          "year": "1929",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. 2b. hội nghị thành lập đảng cộng sản việt nam và ý nghĩa lịch sử (1930), tôi — Lê Thanh Sơn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1930. Từ ngày 6 – 1 đến ngày 7 – 2 – 1930, với cương vị phái viên Quốc tế Cộng sản, Nguyễn Ái Quốc triệu tập và chủ trì Hội nghị hợp nhất tại Cửu Long, Hương Cảng (Trung Quốc), thành lập Đảng Cộng sản Việt Nam và thông qua Chính cương vắn tắt, Sách lược vắn tắt, Điều lệ vắn tắt (Cương lĩnh chính trị đầu tiên). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1929: Tháng 3 – 1929 lập chi bộ cộng sản đầu tiên ở Việt Nam; tháng 6 đến tháng 9 – 1929 xuất hiện 3 tổ chức cộng sản: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng sản liên đoàn. Ghi chép thực tế quanh tôi cho thấy rõ: 24 – 2 – 1930: Đông Dương Cộng sản liên đoàn gia nhập Đảng Cộng sản Việt Nam.",
+          "narration": "Bước sang chương 5. 2b. hội nghị thành lập đảng cộng sản việt nam và ý nghĩa lịch sử (1930), tôi — Lê Thanh Sơn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1930. Từ ngày 6 – 1 đến ngày 7 – 2 – 1930, với cương vị phái viên Quốc tế Cộng sản, Nguyễn Ái Quốc triệu tập và chủ trì Hội nghị hợp nhất tại Cửu Long, Hương Cảng (Trung Quốc), thành lập Đảng Cộng sản Việt Nam và thông qua Chính cương vắn tắt, Sách lược vắn tắt, Điều lệ vắn tắt (Cương lĩnh chính trị đầu tiên). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1929: Tháng 3 – 1929 lập chi bộ cộng sản đầu tiên ở Việt Nam; tháng 6 đến tháng 9 – 1929 xuất hiện 3 tổ chức cộng sản: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng sản liên đoàn. Ghi chép thực tế quanh tôi cho thấy rõ: 24 – 2 – 1930: Đông Dương Cộng sản liên đoàn gia nhập Đảng Cộng sản Việt Nam.",
+          "quickSummaryNarration": "Tôi là Lê Thanh Sơn: bước vào 1930, tôi chứng kiến bối cảnh dẫn tới 2b. hội nghị thành lập đảng cộng sản việt nam và ý nghĩa lịch sử (1930). Từ ngày 6 – 1 đến ngày 7 – 2 – 1930, với cương vị phái viên Quốc tế Cộng sản, Nguyễn Ái.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1929",
+            "subtext": "Từ ngày 6 – 1 đến ngày 7 – 2 – 1930, với cương vị phái viên Quốc tế Cộng sản"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1929",
+              "detail": "Từ ngày 6 – 1 đến ngày 7 – 2 – 1930, với cương vị phái viên Quốc tế Cộng sản, Nguyễn Ái Quốc triệu tập và chủ trì Hội nghị hợp nhất tại Cửu Long, Hương Cảng (Trung Quốc), thành lập Đảng Cộng sản Việt Nam và thông qua Chính cương vắn tắt, Sách lược vắn tắt, Điều lệ vắn tắt (Cương lĩnh chính trị đầu tiên).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "durationSec": 79
+        },
+        {
+          "year": "1930",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930)",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1930, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 18 – 2 – 1930, Người viết báo cáo gửi Quốc tế Cộng sản; ngày 24 – 2 – 1930, Đông Dương Cộng sản liên đoàn gia nhập Đảng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1929: Tháng 3 – 1929 lập chi bộ cộng sản đầu tiên ở Việt Nam; tháng 6 đến tháng 9 – 1929 xuất hiện 3 tổ chức cộng sản: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng sản liên đoàn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1930: Từ 6 – 1 đến 7 – 2 – 1930, Hội nghị thành lập Đảng Cộng sản Việt Nam tại Cửu Long, Hương Cảng (Trung Quốc); ngày 18 – 2 gửi báo cáo Quốc tế Cộng sản; ngày 24 – 2 – 1930 Đông Dương Cộng sản liên đoàn gia nhập Đảng Cộng sản Việt Nam.",
+          "narration": "Giữa tâm điểm của 1930, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 18 – 2 – 1930, Người viết báo cáo gửi Quốc tế Cộng sản; ngày 24 – 2 – 1930, Đông Dương Cộng sản liên đoàn gia nhập Đảng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1929: Tháng 3 – 1929 lập chi bộ cộng sản đầu tiên ở Việt Nam; tháng 6 đến tháng 9 – 1929 xuất hiện 3 tổ chức cộng sản: Đông Dương Cộng sản đảng, An Nam Cộng sản đảng và Đông Dương Cộng sản liên đoàn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1930: Từ 6 – 1 đến 7 – 2 – 1930, Hội nghị thành lập Đảng Cộng sản Việt Nam tại Cửu Long, Hương Cảng (Trung Quốc); ngày 18 – 2 gửi báo cáo Quốc tế Cộng sản; ngày 24 – 2 – 1930 Đông Dương Cộng sản liên đoàn gia nhập Đảng Cộng sản Việt Nam.",
+          "quickSummaryNarration": "Giữa tâm điểm 1930, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ngày 18 – 2 – 1930, Người viết báo cáo gửi Quốc tế Cộng sản; ngày 24 – 2 – 1930, Đông Dương Cộng sản liên đoàn gia nhập Đảng.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/kim-lien/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1930",
+            "subtext": "Mốc 1929: Tháng 3 – 1929 lập chi bộ cộng sản đầu tiên ở Việt Nam; tháng 6 đế"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1930",
+              "detail": "Đảng ra đời là bước ngoặt vĩ đại trong lịch sử của giai cấp công nhân và cách mạng Việt Nam, chấm dứt thời kì cách mạng Việt Nam khủng hoảng về giai cấp lãnh đạo và đường lối cứu nước.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "durationSec": 74
+        },
+        {
+          "year": "1960",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1930, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Đảng ra đời là bước ngoặt vĩ đại, chấm dứt khủng hoảng về giai cấp lãnh đạo và đường lối cứu nước, gắn cách mạng Việt Nam với cách mạng thế giới. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hội nghị hợp nhất tại Hương Cảng (1930) và ý nghĩa lịch sử vĩ đại. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tư liệu 6.8: Ngày 18 – 2 – 1930, Nguyễn Ái Quốc viết báo cáo gửi Quốc tế Cộng sản (bằng tiếng Anh), trong đó có đoạn viết: *“Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng trong nước, tôi đã hoàn thành nhiệm vụ và.",
+          "narration": "Khi khép lại chặng đường 1930, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Đảng ra đời là bước ngoặt vĩ đại, chấm dứt khủng hoảng về giai cấp lãnh đạo và đường lối cứu nước, gắn cách mạng Việt Nam với cách mạng thế giới. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hội nghị hợp nhất tại Hương Cảng (1930) và ý nghĩa lịch sử vĩ đại. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tư liệu 6.8: Ngày 18 – 2 – 1930, Nguyễn Ái Quốc viết báo cáo gửi Quốc tế Cộng sản (bằng tiếng Anh), trong đó có đoạn viết: *“Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng trong nước, tôi đã hoàn thành nhiệm vụ và.",
+          "quickSummaryNarration": "Khép lại chặng 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "winter_siege",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng s"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Tình hình nào ở trong nước cuối năm 1929 đã đặt ra yêu cầu cấp bách phải triệu tập Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930? (Gợi ý thảo luận lớp học sau Chương 5. 2b. Hội nghị thành lập Đảng Cộng sản Việt Nam và ý nghĩa lịch sử (1930))",
+            "discussionHint": "Năm 1929, chi bộ cộng sản đầu tiên thành lập (3 – 1929) và ba tổ chức cộng sản ra đời (6 – 9 – 1929) nhưng hoạt động riêng lẻ, có nguy cơ chia rẽ.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 6, trang 31–32 — Mục 2",
+          "durationSec": 82
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 19,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 6,
+    "totalMin": 40
   }
 }

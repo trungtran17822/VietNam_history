@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 37,
-  "totalBytes": 4113571,
+  "totalBytes": 4536475,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -89,20 +89,20 @@
       "bytes": 186244
     },
     "lessons/bai-5-phong-trao-1918-1930.json": {
-      "sha256": "a9d88fc00e9871d81aac6297e1fc139031392ff339315e1c1aa712af28d90065",
-      "bytes": 76622
+      "sha256": "7274c0bb070326efccded36ecc3d75ab077d75a066ac26adc5d17decc5c61a69",
+      "bytes": 176908
     },
     "lessons/bai-6-nguyen-ai-quoc-thanh-lap-dang.json": {
-      "sha256": "83f407e261a9c4ab409788ddfeb187c7f074d92c18992baf99fb8b0ee8d55f89",
-      "bytes": 86026
+      "sha256": "fc3ae510a1f32c7445b490e1296c2f2952967cd2e87805528a9c49f03e6bf4ad",
+      "bytes": 196309
     },
     "lessons/bai-7-phong-trao-1930-1939.json": {
-      "sha256": "8baaf5ab1941998e9080b9acd2e3ede549b565cd1557cae62be4b3a986def83b",
-      "bytes": 78884
+      "sha256": "054143fa48d7ed07d5874f1d38f289439f8dbe36f5fb4ef57671aefd1394be95",
+      "bytes": 178986
     },
     "lessons/bai-8-cach-mang-thang-tam-1945.json": {
-      "sha256": "f7b89ac5026dd4205500cf1abb079b80d6d3b8d4a7d27a1499ad7469035fd1ba",
-      "bytes": 99206
+      "sha256": "a0620c94c60e7c83241c61c0251170600d1780084662122264d42495223c3bc2",
+      "bytes": 211439
     },
     "lessons/bai-9-chien-tranh-lanh.json": {
       "sha256": "011917c18d8fac55b902a501f103a274453b8c96716b6da4537ba2f529af997a",
