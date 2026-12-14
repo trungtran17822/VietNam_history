@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023)",
   "era": "1975",
-  "revision": 2,
+  "revision": 3,
   "timeline": [
     {
       "year": "Cuối 1974 – đầu 1975",
@@ -69,45 +69,85 @@
         "order": 0,
         "timeLabel": "Cuối 1974 – đầu 1975",
         "title": "Thời cơ sau chiến thắng Phước Long",
-        "visualCue": "lessons/chien-dich-ho-chi-minh-1975-step-1.webp",
+        "visualCue": "lessons/chien-dich-ho-chi-minh-1975.webp",
         "durationSec": 10,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Cuối 1974 – đầu 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum trước khi tiến công Buôn Ma Thuột? (Gợi ý thảo luận lớp học sau Chương 1. Thời cơ sau chiến thắng Phước Long)",
+          "discussionHint": "Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 0
+        }
       },
       {
         "id": "hcm-2",
         "order": 1,
         "timeLabel": "4 – 3 đến 24 – 3 – 1975",
         "title": "Mở màn ở Tây Nguyên",
-        "visualCue": "lessons/chien-dich-ho-chi-minh-1975-step-2.webp",
+        "visualCue": "atlas/photos/dinh-doc-lap/0.webp",
         "durationSec": 10,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 4 – 3 đến 24 – 3 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99).",
+        "chapterCheckpoint": {
+          "prompt": "Phương châm của Bộ Chỉ huy Chiến dịch Hồ Chí Minh theo SGK là gì? (Gợi ý thảo luận lớp học sau Chương 2. Mở màn ở Tây Nguyên)",
+          "discussionHint": "Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 1
+        }
       },
       {
         "id": "hcm-3",
         "order": 2,
         "timeLabel": "Cuối tháng 3 – đầu tháng 4 – 1975",
         "title": "Thời cơ đến nhanh: giải phóng “thần tốc”",
-        "visualCue": "lessons/chien-dich-ho-chi-minh-1975-step-3.webp",
+        "visualCue": "landing/media/doc-lap.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Cuối tháng 3 – đầu tháng 4 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca.",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện nào đánh dấu Chiến dịch Hồ Chí Minh toàn thắng? (Gợi ý thảo luận lớp học sau Chương 3. Thời cơ đến nhanh: giải phóng “thần tốc”)",
+          "discussionHint": "Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 2
+        }
       },
       {
         "id": "hcm-4",
         "order": 3,
         "timeLabel": "14 – 4 – 1975",
         "title": "Quyết định mở Chiến dịch Hồ Chí Minh",
-        "visualCue": "lessons/chien-dich-ho-chi-minh-1975-step-4.webp",
+        "visualCue": "landing/media/ho-chi-minh.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 14 – 4 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr.",
+        "chapterCheckpoint": {
+          "prompt": "Báo Guardian ngày 1 – 5 – 1975 đặt tít “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm”. Em có đồng ý với nhận định đó không? Vì sao? (Gợi ý thảo luận lớp học sau Chương 4. Quyết định mở Chiến dịch Hồ Chí Minh)",
+          "discussionHint": "Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
       },
       {
         "id": "hcm-5",
         "order": 4,
         "timeLabel": "26 – 4 đến 30 – 4 – 1975",
         "title": "Năm cánh quân tiến vào Sài Gòn",
-        "visualCue": "lessons/chien-dich-ho-chi-minh-1975-step-5.webp",
+        "visualCue": "lessons/chien-dich-ho-chi-minh-1975.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 26 – 4 đến 30 – 4 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum trước khi tiến công Buôn Ma Thuột? (Gợi ý thảo luận lớp học sau Chương 5. Năm cánh quân tiến vào Sài Gòn)",
+          "discussionHint": "Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc lập, thống nhất (SGK tr. 102).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
       }
     ],
     "cameraKeyframes": [
@@ -290,7 +330,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 2,
+    "revision": 3,
     "id": "chien-dich-ho-chi-minh-1975",
     "era": "1975",
     "atlasPlaceIds": [
@@ -1051,6 +1091,722 @@
       },
       "encouragingConclusion": "Chiến thắng 30 – 4 – 1975 khép lại cuộc kháng chiến và mở ra thời kì đất nước thống nhất. Hiểu vì sao các quyết định được đưa ra cũng là hiểu thêm giá trị của hòa bình hôm nay."
     },
-    "coverImage": "lessons/chien-dich-ho-chi-minh-1975.webp"
+    "coverImage": "lessons/chien-dich-ho-chi-minh-1975.webp",
+    "povConfig": {
+      "filmTitle": "Hành quân thần tốc của Văn Hùng: Chiến dịch Hồ Chí Minh (1975)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 18,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 7,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Nguyễn Văn Hùng",
+        "role": "Chiến sĩ bộ binh cánh quân tiến vào Sài Gòn",
+        "era": "1975",
+        "location": "Tây Nguyên, Huế – Đà Nẵng & Sài Gòn"
+      },
+      "scenes": [
+        {
+          "year": "Cuối 1974 – đầu 1975",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Thời cơ sau chiến thắng Phước Long",
+          "firstPersonLine": "Tôi là Nguyễn Văn Hùng: bước sang mốc Cuối 1974 – đầu 1975, tôi chứng kiến Sau Hiệp định Pa-ri (27 – 1 – 1973), quân Mỹ rút khỏi miền Nam nhưng quân đội Sài Gòn vẫn lấn chiếm vùng giải phóng. Cuối năm 1974, đầu năm 1975, quân Giải phóng thắng lớn ở.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước sang mốc Cuối 1974 – đầu 1975, tôi chứng kiến Sau Hiệp định Pa-ri (27 – 1 – 1973), quân Mỹ rút khỏi miền Nam nhưng quân đội Sài Gòn vẫn lấn chiếm vùng giải phóng. Cuối năm 1974, đầu năm 1975, quân Giải phóng thắng lớn ở.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/chien-dich-ho-chi-minh-1975.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Cuối 1974 – đầu 1975",
+            "subtext": "Sau Hiệp định Pa-ri (27 – 1 – 1973), quân Mỹ rút khỏi miền Nam nhưng quân "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Cuối 1974 – đầu 1975",
+              "detail": "Sau Hiệp định Pa-ri (27 – 1 – 1973), quân Mỹ rút khỏi miền Nam nhưng quân đội Sài Gòn vẫn lấn chiếm vùng giải phóng.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 11
+        },
+        {
+          "year": "4 – 3 đến 24 – 3 – 1975",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Mở màn ở Tây Nguyên",
+          "firstPersonLine": "Tôi là Nguyễn Văn Hùng: bước sang mốc 4 – 3 đến 24 – 3 – 1975, tôi chứng kiến Ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, rồi tiến công Buôn Ma Thuột. Quân đội Sài Gòn phải rút khỏi địa bàn chiến lược này.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước sang mốc 4 – 3 đến 24 – 3 – 1975, tôi chứng kiến Ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, rồi tiến công Buôn Ma Thuột. Quân đội Sài Gòn phải rút khỏi địa bàn chiến lược này.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "4 – 3 đến 24 – 3 – 1975",
+            "subtext": "Ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, rồi t"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Cuối 1974 – đầu 1975",
+              "detail": "Sau chiến thắng Phước Long, so sánh thế và lực có lợi cho cách mạng, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nhấn mạnh: nếu thời cơ đến sẽ giải phóng miền Nam ngay vào đầu hoặc cuối năm 1975.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 11
+        },
+        {
+          "year": "Cuối tháng 3 – đầu tháng 4 – 1975",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Thời cơ đến nhanh: giải phóng “thần tốc”",
+          "firstPersonLine": "Tôi là Nguyễn Văn Hùng: bước sang mốc Cuối tháng 3 – đầu tháng 4 – 1975, tôi chứng kiến Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng hoàn toàn miền Nam. Huế, Đà Nẵng, các tỉnh miền Trung và Nam Trung Bộ, các đảo Song Tử.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước sang mốc Cuối tháng 3 – đầu tháng 4 – 1975, tôi chứng kiến Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng hoàn toàn miền Nam. Huế, Đà Nẵng, các tỉnh miền Trung và Nam Trung Bộ, các đảo Song Tử.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "landing/media/doc-lap.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Cuối tháng 3 – đầu tháng 4 – 1975",
+            "subtext": "Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 11
+        },
+        {
+          "year": "14 – 4 – 1975",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Quyết định mở Chiến dịch Hồ Chí Minh",
+          "firstPersonLine": "Tôi là Nguyễn Văn Hùng: bước sang mốc 14 – 4 – 1975, tôi chứng kiến Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh. Phương châm của Bộ Chỉ huy chiến dịch: trong trận quyết chiến chiến.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước sang mốc 14 – 4 – 1975, tôi chứng kiến Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh. Phương châm của Bộ Chỉ huy chiến dịch: trong trận quyết chiến chiến.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "landing/media/ho-chi-minh.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "14 – 4 – 1975",
+            "subtext": "Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Đ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 4 – 3 đến 24 – 3 – 1975",
+              "detail": "Ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, rồi tiến công Buôn Ma Thuột.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 11
+        },
+        {
+          "year": "26 – 4 đến 30 – 4 – 1975",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Năm cánh quân tiến vào Sài Gòn",
+          "firstPersonLine": "Tôi là Nguyễn Văn Hùng: bước sang mốc 26 – 4 đến 30 – 4 – 1975, tôi chứng kiến 17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu. Năm cánh quân Giải phóng tiến vào Sài Gòn, chiếm các cơ quan đầu não của Chính quyền Sài Gòn. 10.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước sang mốc 26 – 4 đến 30 – 4 – 1975, tôi chứng kiến 17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu. Năm cánh quân Giải phóng tiến vào Sài Gòn, chiếm các cơ quan đầu não của Chính quyền Sài Gòn. 10.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/chien-dich-ho-chi-minh-1975.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "26 – 4 đến 30 – 4 – 1975",
+            "subtext": "17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu. Năm cánh quân Giải phó"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 4 – 3 đến 24 – 3 – 1975",
+              "detail": "Thực hiện kế hoạch giải phóng miền Nam, ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, sau đó tiến công Buôn Ma Thuột. Quân đội Sài Gòn buộc phải rút khỏi địa bàn chiến lược quan trọng này. Ngày 24 – 3, Tây Nguyên hoàn toàn giải phóng.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "Cuối 1974 – đầu 1975",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Thời cơ sau chiến thắng Phước Long",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Thời cơ sau chiến thắng Phước Long — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Nguyễn Văn Hùng, Chiến sĩ bộ binh cánh quân tiến vào Sài Gòn. Ngồi trên xe tải tiến quân thần tốc qua năm hướng hợp vây hướng thẳng về Dinh Độc Lập trưa 30-4-1975, tôi bắt đầu ghi chép lại giai đoạn Cuối 1974 – đầu 1975. Sau Hiệp định Pa-ri (27 – 1 – 1973), quân Mỹ rút khỏi miền Nam nhưng quân đội Sài Gòn vẫn lấn chiếm vùng giải phóng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối 1974 – đầu 1975: Thời cơ sau chiến thắng Phước Long. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng.",
+          "narration": "Tôi là Nguyễn Văn Hùng, Chiến sĩ bộ binh cánh quân tiến vào Sài Gòn. Ngồi trên xe tải tiến quân thần tốc qua năm hướng hợp vây hướng thẳng về Dinh Độc Lập trưa 30-4-1975, tôi bắt đầu ghi chép lại giai đoạn Cuối 1974 – đầu 1975. Sau Hiệp định Pa-ri (27 – 1 – 1973), quân Mỹ rút khỏi miền Nam nhưng quân đội Sài Gòn vẫn lấn chiếm vùng giải phóng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối 1974 – đầu 1975: Thời cơ sau chiến thắng Phước Long. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước vào Cuối 1974 – đầu 1975, tôi chứng kiến bối cảnh dẫn tới thời cơ sau chiến thắng phước long. Sau Hiệp định Pa-ri (27 – 1 – 1973), quân Mỹ rút khỏi miền Nam nhưng quân đội Sài Gòn vẫn lấn chiếm vùng giải phóng.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/chien-dich-ho-chi-minh-1975.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Cuối 1974 – đầu 1975",
+            "subtext": "Sau Hiệp định Pa-ri (27 – 1 – 1973), quân Mỹ rút khỏi miền Nam nhưng quân độ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Cuối 1974 – đầu 1975",
+              "detail": "Sau Hiệp định Pa-ri (27 – 1 – 1973), quân Mỹ rút khỏi miền Nam nhưng quân đội Sài Gòn vẫn lấn chiếm vùng giải phóng.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 73
+        },
+        {
+          "year": "Cuối 1974 – đầu 1975",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Thời cơ sau chiến thắng Phước Long",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Thời cơ sau chiến thắng Phước Long — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Cuối 1974 – đầu 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Cuối năm 1974, đầu năm 1975, quân Giải phóng thắng lớn ở Phước Long, một tỉnh nằm sát Sài Gòn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối 1974 – đầu 1975: Thời cơ sau chiến thắng Phước Long. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Sau chiến thắng Phước Long, so sánh thế và lực có lợi cho cách mạng, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nhấn mạnh: nếu thời cơ đến sẽ giải phóng miền Nam ngay vào đầu hoặc cuối năm 1975.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+          "narration": "Giữa tâm điểm của Cuối 1974 – đầu 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Cuối năm 1974, đầu năm 1975, quân Giải phóng thắng lớn ở Phước Long, một tỉnh nằm sát Sài Gòn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối 1974 – đầu 1975: Thời cơ sau chiến thắng Phước Long. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Sau chiến thắng Phước Long, so sánh thế và lực có lợi cho cách mạng, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nhấn mạnh: nếu thời cơ đến sẽ giải phóng miền Nam ngay vào đầu hoặc cuối năm 1975.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+          "quickSummaryNarration": "Giữa tâm điểm Cuối 1974 – đầu 1975, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Cuối năm 1974, đầu năm 1975, quân Giải phóng thắng lớn ở Phước Long, một tỉnh nằm sát Sài Gòn.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Cuối 1974 – đầu 1975",
+            "subtext": "Mốc Cuối 1974 – đầu 1975: Thời cơ sau chiến thắng Phước Long."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Cuối 1974 – đầu 1975",
+              "detail": "Sau chiến thắng Phước Long, so sánh thế và lực có lợi cho cách mạng, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nhấn mạnh: nếu thời cơ đến sẽ giải phóng miền Nam ngay vào đầu hoặc cuối năm 1975.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 77
+        },
+        {
+          "year": "Cuối 1974 – đầu 1975",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Thời cơ sau chiến thắng Phước Long",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Thời cơ sau chiến thắng Phước Long — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Cuối 1974 – đầu 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. So sánh thế và lực đã có lợi cho cách mạng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Phước Long: phép thử cho thấy thế và lực đã thay đổi. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99).",
+          "narration": "Khi khép lại chặng đường Cuối 1974 – đầu 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. So sánh thế và lực đã có lợi cho cách mạng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Phước Long: phép thử cho thấy thế và lực đã thay đổi. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99).",
+          "quickSummaryNarration": "Khép lại chặng Cuối 1974 – đầu 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "landing/media/doc-lap.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam tron"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum trước khi tiến công Buôn Ma Thuột? (Gợi ý thảo luận lớp học sau Chương 1. Thời cơ sau chiến thắng Phước Long)",
+            "discussionHint": "Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 0
+          },
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 66
+        },
+        {
+          "year": "4 – 3 đến 24 – 3 – 1975",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mở màn ở Tây Nguyên",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Mở màn ở Tây Nguyên — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. mở màn ở tây nguyên, tôi — Nguyễn Văn Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 4 – 3 đến 24 – 3 – 1975. Ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, rồi tiến công Buôn Ma Thuột. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 4 – 3 đến 24 – 3 – 1975: Mở màn ở Tây Nguyên. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng. Ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu; trưa 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.",
+          "narration": "Bước sang chương 2. mở màn ở tây nguyên, tôi — Nguyễn Văn Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 4 – 3 đến 24 – 3 – 1975. Ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, rồi tiến công Buôn Ma Thuột. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 4 – 3 đến 24 – 3 – 1975: Mở màn ở Tây Nguyên. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng. Ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu; trưa 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước vào 4 – 3 đến 24 – 3 – 1975, tôi chứng kiến bối cảnh dẫn tới mở màn ở tây nguyên. Ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, rồi tiến công Buôn Ma Thuột.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "landing/media/ho-chi-minh.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "4 – 3 đến 24 – 3 – 1975",
+            "subtext": "Ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, rồi tiế"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 4 – 3 đến 24 – 3 – 1975",
+              "detail": "Ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, rồi tiến công Buôn Ma Thuột.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 78
+        },
+        {
+          "year": "4 – 3 đến 24 – 3 – 1975",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mở màn ở Tây Nguyên",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Mở màn ở Tây Nguyên — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 4 – 3 đến 24 – 3 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Quân đội Sài Gòn phải rút khỏi địa bàn chiến lược này; ngày 24 – 3, Tây Nguyên hoàn toàn giải phóng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 4 – 3 đến 24 – 3 – 1975: Mở màn ở Tây Nguyên. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Thực hiện kế hoạch giải phóng miền Nam, ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, sau đó tiến công Buôn Ma Thuột. Quân đội Sài Gòn buộc phải rút khỏi địa bàn chiến lược quan trọng này. Ngày 24 – 3, Tây Nguyên hoàn toàn giải phóng.”.",
+          "narration": "Giữa tâm điểm của 4 – 3 đến 24 – 3 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Quân đội Sài Gòn phải rút khỏi địa bàn chiến lược này; ngày 24 – 3, Tây Nguyên hoàn toàn giải phóng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 4 – 3 đến 24 – 3 – 1975: Mở màn ở Tây Nguyên. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Thực hiện kế hoạch giải phóng miền Nam, ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, sau đó tiến công Buôn Ma Thuột. Quân đội Sài Gòn buộc phải rút khỏi địa bàn chiến lược quan trọng này. Ngày 24 – 3, Tây Nguyên hoàn toàn giải phóng.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 4 – 3 đến 24 – 3 – 1975, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Quân đội Sài Gòn phải rút khỏi địa bàn chiến lược này; ngày 24 – 3, Tây Nguyên hoàn toàn giải phóng.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/chien-dich-ho-chi-minh-1975.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "4 – 3 đến 24 – 3 – 1975",
+            "subtext": "Mốc 4 – 3 đến 24 – 3 – 1975: Mở màn ở Tây Nguyên."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 4 – 3 đến 24 – 3 – 1975",
+              "detail": "Thực hiện kế hoạch giải phóng miền Nam, ngày 4 – 3 – 1975, quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum, sau đó tiến công Buôn Ma Thuột. Quân đội Sài Gòn buộc phải rút khỏi địa bàn chiến lược quan trọng này. Ngày 24 – 3, Tây Nguyên hoàn toàn giải phóng.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 66
+        },
+        {
+          "year": "4 – 3 đến 24 – 3 – 1975",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mở màn ở Tây Nguyên",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Mở màn ở Tây Nguyên — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 4 – 3 đến 24 – 3 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đánh nghi binh ở phía bắc, đòn chính ở Buôn Ma Thuột. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100).",
+          "narration": "Khi khép lại chặng đường 4 – 3 đến 24 – 3 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đánh nghi binh ở phía bắc, đòn chính ở Buôn Ma Thuột. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100).",
+          "quickSummaryNarration": "Khép lại chặng 4 – 3 đến 24 – 3 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99).",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/chien-dich-ho-chi-minh-1975.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Phương châm của Bộ Chỉ huy Chiến dịch Hồ Chí Minh theo SGK là gì? (Gợi ý thảo luận lớp học sau Chương 2. Mở màn ở Tây Nguyên)",
+            "discussionHint": "Tây Nguyên (4 – 3 đến 24 – 3): nghi binh ở Pleiku, Kon Tum, đòn chính ở Buôn Ma Thuột (SGK tr. 99).",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 1
+          },
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 99",
+          "durationSec": 66
+        },
+        {
+          "year": "Cuối tháng 3 – đầu tháng 4 – 1975",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Thời cơ đến nhanh: giải phóng “thần tốc”",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Thời cơ đến nhanh: giải phóng “thần tốc” — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. thời cơ đến nhanh: giải phóng “thần tốc”, tôi — Nguyễn Văn Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Cuối tháng 3 – đầu tháng 4 – 1975. Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng hoàn toàn miền Nam. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối tháng 3 – đầu tháng 4 – 1975: Thời cơ đến nhanh: giải phóng “thần tốc”. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng. Ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu; trưa 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.",
+          "narration": "Bước sang chương 3. thời cơ đến nhanh: giải phóng “thần tốc”, tôi — Nguyễn Văn Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Cuối tháng 3 – đầu tháng 4 – 1975. Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng hoàn toàn miền Nam. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối tháng 3 – đầu tháng 4 – 1975: Thời cơ đến nhanh: giải phóng “thần tốc”. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng. Ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu; trưa 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước vào Cuối tháng 3 – đầu tháng 4 – 1975, tôi chứng kiến bối cảnh dẫn tới thời cơ đến nhanh: giải phóng “thần tốc”. Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng hoàn toàn miền Nam.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "Cuối tháng 3 – đầu tháng 4 – 1975",
+            "subtext": "Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng h"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Cuối tháng 3 – đầu tháng 4 – 1975",
+              "detail": "Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng hoàn toàn miền Nam.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "durationSec": 80
+        },
+        {
+          "year": "Cuối tháng 3 – đầu tháng 4 – 1975",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Thời cơ đến nhanh: giải phóng “thần tốc”",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Thời cơ đến nhanh: giải phóng “thần tốc” — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Cuối tháng 3 – đầu tháng 4 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Huế, Đà Nẵng, các tỉnh miền Trung và Nam Trung Bộ, các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca... Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối tháng 3 – đầu tháng 4 – 1975: Thời cơ đến nhanh: giải phóng “thần tốc”. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng hoàn toàn miền Nam. Lần lượt, Huế, Đà Nẵng, các tỉnh miền Trung và Nam Trung Bộ, các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca,... được giải phóng “thần tốc”.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100).",
+          "narration": "Giữa tâm điểm của Cuối tháng 3 – đầu tháng 4 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Huế, Đà Nẵng, các tỉnh miền Trung và Nam Trung Bộ, các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca... Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối tháng 3 – đầu tháng 4 – 1975: Thời cơ đến nhanh: giải phóng “thần tốc”. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng hoàn toàn miền Nam. Lần lượt, Huế, Đà Nẵng, các tỉnh miền Trung và Nam Trung Bộ, các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca,... được giải phóng “thần tốc”.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100).",
+          "quickSummaryNarration": "Giữa tâm điểm Cuối tháng 3 – đầu tháng 4 – 1975, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Huế, Đà Nẵng, các tỉnh miền Trung và Nam Trung Bộ, các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca...",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "landing/media/doc-lap.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "Cuối tháng 3 – đầu tháng 4 – 1975",
+            "subtext": "Mốc Cuối tháng 3 – đầu tháng 4 – 1975: Thời cơ đến nhanh: giải phóng “thần t"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Cuối tháng 3 – đầu tháng 4 – 1975",
+              "detail": "Nhận thấy thời cơ chiến lược đến nhanh, Bộ Chính trị quyết định giải phóng hoàn toàn miền Nam. Lần lượt, Huế, Đà Nẵng, các tỉnh miền Trung và Nam Trung Bộ, các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca,... được giải phóng “thần tốc”.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "durationSec": 80
+        },
+        {
+          "year": "Cuối tháng 3 – đầu tháng 4 – 1975",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Thời cơ đến nhanh: giải phóng “thần tốc”",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Thời cơ đến nhanh: giải phóng “thần tốc” — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Cuối tháng 3 – đầu tháng 4 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. lần lượt được giải phóng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kế hoạch hai năm được rút lại: nắm lấy thời cơ ngay trong năm 1975. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100).",
+          "narration": "Khi khép lại chặng đường Cuối tháng 3 – đầu tháng 4 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. lần lượt được giải phóng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kế hoạch hai năm được rút lại: nắm lấy thời cơ ngay trong năm 1975. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100).",
+          "quickSummaryNarration": "Khép lại chặng Cuối tháng 3 – đầu tháng 4 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "landing/media/ho-chi-minh.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đả"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện nào đánh dấu Chiến dịch Hồ Chí Minh toàn thắng? (Gợi ý thảo luận lớp học sau Chương 3. Thời cơ đến nhanh: giải phóng “thần tốc”)",
+            "discussionHint": "Thời cơ đến nhanh: Huế, Đà Nẵng, các tỉnh miền Trung, Nam Trung Bộ và các đảo Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca được giải phóng “thần tốc” (SGK tr. 100).",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 2
+          },
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "durationSec": 67
+        },
+        {
+          "year": "14 – 4 – 1975",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Quyết định mở Chiến dịch Hồ Chí Minh",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Quyết định mở Chiến dịch Hồ Chí Minh — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. quyết định mở chiến dịch hồ chí minh, tôi — Nguyễn Văn Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 14 – 4 – 1975. Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 14 – 4 – 1975: Quyết định mở Chiến dịch Hồ Chí Minh. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng. Ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu; trưa 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.",
+          "narration": "Bước sang chương 4. quyết định mở chiến dịch hồ chí minh, tôi — Nguyễn Văn Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 14 – 4 – 1975. Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 14 – 4 – 1975: Quyết định mở Chiến dịch Hồ Chí Minh. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng. Ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu; trưa 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước vào 14 – 4 – 1975, tôi chứng kiến bối cảnh dẫn tới quyết định mở chiến dịch hồ chí minh. Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/chien-dich-ho-chi-minh-1975.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "14 – 4 – 1975",
+            "subtext": "Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Địn"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 14 – 4 – 1975",
+              "detail": "Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "durationSec": 79
+        },
+        {
+          "year": "14 – 4 – 1975",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Quyết định mở Chiến dịch Hồ Chí Minh",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Quyết định mở Chiến dịch Hồ Chí Minh — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 14 – 4 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Phương châm của Bộ Chỉ huy chiến dịch: trong trận quyết chiến chiến lược cuối cùng, giành thắng lợi trọn vẹn với tổn thất ít nhất. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 14 – 4 – 1975: Quyết định mở Chiến dịch Hồ Chí Minh. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh. Bộ Chỉ huy chiến dịch đề ra phương châm: trong trận quyết chiến chiến lược cuối cùng, giành thắng lợi trọn vẹn với tổn thất ít nhất.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100).",
+          "narration": "Giữa tâm điểm của 14 – 4 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Phương châm của Bộ Chỉ huy chiến dịch: trong trận quyết chiến chiến lược cuối cùng, giành thắng lợi trọn vẹn với tổn thất ít nhất. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 14 – 4 – 1975: Quyết định mở Chiến dịch Hồ Chí Minh. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh. Bộ Chỉ huy chiến dịch đề ra phương châm: trong trận quyết chiến chiến lược cuối cùng, giành thắng lợi trọn vẹn với tổn thất ít nhất.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100).",
+          "quickSummaryNarration": "Giữa tâm điểm 14 – 4 – 1975, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Phương châm của Bộ Chỉ huy chiến dịch: trong trận quyết chiến chiến lược cuối cùng, giành thắng lợi trọn vẹn với tổn thất ít nhất.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/chien-dich-ho-chi-minh-1975.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "14 – 4 – 1975",
+            "subtext": "Mốc 14 – 4 – 1975: Quyết định mở Chiến dịch Hồ Chí Minh."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 14 – 4 – 1975",
+              "detail": "Ngày 14 – 4, Bộ Chính trị quyết định chiến dịch giải phóng Sài Gòn – Gia Định mang tên Chiến dịch Hồ Chí Minh. Bộ Chỉ huy chiến dịch đề ra phương châm: trong trận quyết chiến chiến lược cuối cùng, giành thắng lợi trọn vẹn với tổn thất ít nhất.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "durationSec": 79
+        },
+        {
+          "year": "14 – 4 – 1975",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Quyết định mở Chiến dịch Hồ Chí Minh",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Quyết định mở Chiến dịch Hồ Chí Minh — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 14 – 4 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bức điện của tướng Võ Nguyên Giáp gửi các đơn vị nhấn mạnh: “Thần tốc, thần tốc hơn nữa”. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Thắng lợi trọn vẹn, tổn thất ít nhất: một phương châm cho trận cuối cùng. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc lập, thống nhất (SGK tr. 102).",
+          "narration": "Khi khép lại chặng đường 14 – 4 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bức điện của tướng Võ Nguyên Giáp gửi các đơn vị nhấn mạnh: “Thần tốc, thần tốc hơn nữa”. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Thắng lợi trọn vẹn, tổn thất ít nhất: một phương châm cho trận cuối cùng. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc lập, thống nhất (SGK tr. 102).",
+          "quickSummaryNarration": "Khép lại chặng 14 – 4 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Báo Guardian ngày 1 – 5 – 1975 đặt tít “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm”. Em có đồng ý với nhận định đó không? Vì sao? (Gợi ý thảo luận lớp học sau Chương 4. Quyết định mở Chiến dịch Hồ Chí Minh)",
+            "discussionHint": "Chiến dịch Hồ Chí Minh (26 – 4 đến 30 – 4 – 1975): năm cánh quân, phương châm “thắng lợi trọn vẹn với tổn thất ít nhất” (SGK tr. 100).",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "durationSec": 70
+        },
+        {
+          "year": "26 – 4 đến 30 – 4 – 1975",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Năm cánh quân tiến vào Sài Gòn",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Năm cánh quân tiến vào Sài Gòn — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. năm cánh quân tiến vào sài gòn, tôi — Nguyễn Văn Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 26 – 4 đến 30 – 4 – 1975. 17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu. Năm cánh quân Giải phóng tiến vào Sài Gòn, chiếm các cơ quan đầu não của Chính quyền Sài Gòn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 26 – 4 đến 30 – 4 – 1975: Năm cánh quân tiến vào Sài Gòn. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng.",
+          "narration": "Bước sang chương 5. năm cánh quân tiến vào sài gòn, tôi — Nguyễn Văn Hùng — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 26 – 4 đến 30 – 4 – 1975. 17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu. Năm cánh quân Giải phóng tiến vào Sài Gòn, chiếm các cơ quan đầu não của Chính quyền Sài Gòn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 26 – 4 đến 30 – 4 – 1975: Năm cánh quân tiến vào Sài Gòn. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Sau chiến thắng Phước Long, Bộ Chính trị đề ra chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, và nếu thời cơ đến thì giải phóng ngay trong năm 1975. Ngày 4 – 3 – 1975, cuộc tiến công mở màn ở Tây Nguyên. Thời cơ đến nhanh: Huế, Đà Nẵng và các tỉnh miền Trung lần lượt được giải phóng.",
+          "quickSummaryNarration": "Tôi là Nguyễn Văn Hùng: bước vào 26 – 4 đến 30 – 4 – 1975, tôi chứng kiến bối cảnh dẫn tới năm cánh quân tiến vào sài gòn. 17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "landing/media/doc-lap.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "26 – 4 đến 30 – 4 – 1975",
+            "subtext": "17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 26 – 4 đến 30 – 4 – 1975",
+              "detail": "17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "durationSec": 73
+        },
+        {
+          "year": "26 – 4 đến 30 – 4 – 1975",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Năm cánh quân tiến vào Sài Gòn",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Năm cánh quân tiến vào Sài Gòn — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 26 – 4 đến 30 – 4 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. 10 giờ 45 phút ngày 30 – 4, xe tăng quân Giải phóng tiến vào Dinh Độc Lập; 11 giờ 30 phút, lá cờ Cách mạng tung bay trên nóc Dinh. Tổng thống Dương Văn Minh tuyên bố đầu hàng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 26 – 4 đến 30 – 4 – 1975: Năm cánh quân tiến vào Sài Gòn. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu. Năm cánh quân Giải phóng tiến vào Sài Gòn, chiếm các cơ quan đầu não của Chính quyền Sài Gòn. 10 giờ 45 phút ngày 30 – 4, xe tăng quân Giải phóng tiến vào Dinh Độc Lập. 11 giờ 30 phút ngày 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.”.",
+          "narration": "Giữa tâm điểm của 26 – 4 đến 30 – 4 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. 10 giờ 45 phút ngày 30 – 4, xe tăng quân Giải phóng tiến vào Dinh Độc Lập; 11 giờ 30 phút, lá cờ Cách mạng tung bay trên nóc Dinh. Tổng thống Dương Văn Minh tuyên bố đầu hàng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 26 – 4 đến 30 – 4 – 1975: Năm cánh quân tiến vào Sài Gòn. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu. Năm cánh quân Giải phóng tiến vào Sài Gòn, chiếm các cơ quan đầu não của Chính quyền Sài Gòn. 10 giờ 45 phút ngày 30 – 4, xe tăng quân Giải phóng tiến vào Dinh Độc Lập. 11 giờ 30 phút ngày 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 26 – 4 đến 30 – 4 – 1975, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. 10 giờ 45 phút ngày 30 – 4, xe tăng quân Giải phóng tiến vào Dinh Độc Lập; 11 giờ 30 phút, lá cờ Cách mạng tung.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "landing/media/ho-chi-minh.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "26 – 4 đến 30 – 4 – 1975",
+            "subtext": "Mốc 26 – 4 đến 30 – 4 – 1975: Năm cánh quân tiến vào Sài Gòn."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 26 – 4 đến 30 – 4 – 1975",
+              "detail": "17 giờ ngày 26 – 4, Chiến dịch Hồ Chí Minh bắt đầu. Năm cánh quân Giải phóng tiến vào Sài Gòn, chiếm các cơ quan đầu não của Chính quyền Sài Gòn. 10 giờ 45 phút ngày 30 – 4, xe tăng quân Giải phóng tiến vào Dinh Độc Lập. 11 giờ 30 phút ngày 30 – 4 – 1975, lá cờ Cách mạng tung bay trên nóc Dinh Độc Lập.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc lập, thống nhất (SGK tr. 102).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "durationSec": 77
+        },
+        {
+          "year": "26 – 4 đến 30 – 4 – 1975",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Năm cánh quân tiến vào Sài Gòn",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Năm cánh quân tiến vào Sài Gòn — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 26 – 4 đến 30 – 4 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chiến dịch Hồ Chí Minh toàn thắng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc lập, thống nhất (SGK tr. 102). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: 11 giờ 30 phút ngày 30 – 4 – 1975: cờ Cách mạng trên nóc Dinh Độc Lập. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+          "narration": "Khi khép lại chặng đường 26 – 4 đến 30 – 4 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Chiến dịch Hồ Chí Minh toàn thắng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc lập, thống nhất (SGK tr. 102). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: 11 giờ 30 phút ngày 30 – 4 – 1975: cờ Cách mạng trên nóc Dinh Độc Lập. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+          "quickSummaryNarration": "Khép lại chặng 26 – 4 đến 30 – 4 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/chien-dich-ho-chi-minh-1975.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sôn"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc lập, thống nhất (SGK tr. 102).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao quân Giải phóng đánh nghi binh ở Pleiku, Kon Tum trước khi tiến công Buôn Ma Thuột? (Gợi ý thảo luận lớp học sau Chương 5. Năm cánh quân tiến vào Sài Gòn)",
+            "discussionHint": "Ý nghĩa: kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước, thu non sông về một mối, mở ra kỉ nguyên đất nước độc lập, thống nhất (SGK tr. 102).",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 4
+          },
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam, 2023) — Chương 4, Bài 18 “Việt Nam từ năm 1965 đến năm 1975”, mục 3 “Hoàn thành giải phóng miền Nam, thống nhất đất nước (1973 – 1975)”, tr. 100",
+          "durationSec": 69
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 18,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 7,
+    "totalMin": 40
   }
 }

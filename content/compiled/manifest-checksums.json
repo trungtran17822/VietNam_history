@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 37,
-  "totalBytes": 6302579,
+  "totalBytes": 6689416,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -113,24 +113,24 @@
       "bytes": 49005
     },
     "lessons/chien-dich-ho-chi-minh-1975.json": {
-      "sha256": "41fdff5d04cbbdd928923140d24320c501f9be7b8207fce907542e753bad8dee",
-      "bytes": 46219
+      "sha256": "cb547c42b1ec0ac4534422fdc0d3264347cd6f7d556598901b4ef8dc91e50ffa",
+      "bytes": 138165
     },
     "lessons/chu-de-3-chu-quyen-bien-dong.json": {
-      "sha256": "e68e4e4be93f0411278f8a219ae0b2be31e304ba7f25f3034fbd4a7126fd2fbe",
-      "bytes": 97615
+      "sha256": "e5015f30e5621b0510ce8caef52322408aba0a88f3ef1358bd44e5625d49704b",
+      "bytes": 223644
     },
     "lessons/dien-bien-phu-1954.json": {
-      "sha256": "2ae44563d0f335045f3d7c8984874a8f0acb5354adb68a23c40c7de2ef51ca9d",
-      "bytes": 50437
+      "sha256": "0593c8a1dd8426d98f7bc2af2fe10d5a73665b3db0fa9c4793b33572deab083d",
+      "bytes": 139970
     },
     "lessons/khang-chien-mong-nguyen-vuon-khong.json": {
       "sha256": "ab8a88c015aac2775ed82218a44613b192bdcdda5daa9a4ae61d1612cda81571",
       "bytes": 44258
     },
     "lessons/ngoc-hoi-ha-hoi-1789.json": {
-      "sha256": "fa1c931efcd29a0423f53329cdc53ad91767ef14b18876a2ac68241c5fdabd95",
-      "bytes": 50756
+      "sha256": "002143821a426bec9a25b3933d9f6be4567c9dd847919e6b9d0c965d3c5cd099",
+      "bytes": 130085
     },
     "lessons/rach-gam-xoai-mut-1785.json": {
       "sha256": "a857097bf89caebcf1246550728ab1a5089e882029dda135df3d07b8dbbd06fe",
