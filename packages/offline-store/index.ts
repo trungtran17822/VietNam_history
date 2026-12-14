@@ -7,9 +7,40 @@
  *   `corrupted_retry_required`.
  */
 import { ClassAttemptTelemetrySchema, type ClassAttemptTelemetry } from '@schemas/index';
+import type { ExamGoalConfig, GeneratedStudentExam } from '@packages/adaptive-engine/index';
 import { computeSha256Hex, computeSha256PureJsHex } from './sha256';
+import {
+  MAX_STUDENT_EXAMS,
+  STUDY_HUB_RECORD_ID,
+  createAndSaveStudentExamWithAdapter,
+  createEmptyStudyHubState,
+  loadStudyHubStateWithAdapter,
+  recordStudentExamAttemptWithAdapter,
+  recordStudyHubActivityWithAdapter,
+  resetInMemoryStudyHubCache,
+  saveStudyHubExamGoalWithAdapter,
+  saveStudyHubStateWithAdapter,
+  type CreateStudentExamResult,
+  type RecordStudentExamAttemptInput,
+  type SavedStudentExamEnvelope,
+  type StudentExamAttemptRecord,
+  type StudentStudyHubState,
+  type StudyHubStorageAdapter
+} from './studyHubStore';
 
-export { computeSha256Hex, computeSha256PureJsHex };
+export {
+  computeSha256Hex,
+  computeSha256PureJsHex,
+  MAX_STUDENT_EXAMS,
+  STUDY_HUB_RECORD_ID,
+  createEmptyStudyHubState,
+  resetInMemoryStudyHubCache,
+  type CreateStudentExamResult,
+  type RecordStudentExamAttemptInput,
+  type SavedStudentExamEnvelope,
+  type StudentExamAttemptRecord,
+  type StudentStudyHubState
+};
 
 export interface StoredLessonProgress {
   lessonId: string;
@@ -66,8 +97,8 @@ export interface QueuedTelemetryItem {
 }
 
 const DB_NAME = 'cham_su_offline_v1';
-const DB_VERSION = 2;
-const STORES = ['progress', 'fsrs', 'deltaSyncQueue', 'offlinePacks', 'cachedAssets'] as const;
+const DB_VERSION = 3;
+const STORES = ['progress', 'fsrs', 'deltaSyncQueue', 'offlinePacks', 'cachedAssets', 'studyHub'] as const;
 type StoreName = (typeof STORES)[number];
 
 const LS_PREFIX = 'cham_su_offline_fallback_';
@@ -91,6 +122,7 @@ function openDb(): Promise<IDBDatabase | null> {
         if (!db.objectStoreNames.contains('deltaSyncQueue')) db.createObjectStore('deltaSyncQueue', { keyPath: 'id' });
         if (!db.objectStoreNames.contains('offlinePacks')) db.createObjectStore('offlinePacks', { keyPath: 'packId' });
         if (!db.objectStoreNames.contains('cachedAssets')) db.createObjectStore('cachedAssets', { keyPath: 'key' });
+        if (!db.objectStoreNames.contains('studyHub')) db.createObjectStore('studyHub', { keyPath: 'id' });
       };
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => resolve(null);
@@ -202,6 +234,49 @@ export async function getFsrsCard(nodeId: string): Promise<FsrsCardState | null>
 
 export async function getAllFsrsCards(): Promise<FsrsCardState[]> {
   return idbGetAll<FsrsCardState>('fsrs');
+}
+
+// --- Student Study Hub Persistence (Zero-PII, Hard-Locked MAX 5 Exam Envelopes) ---
+
+const studyHubIdbAdapter: StudyHubStorageAdapter = {
+  read: () => idbGet<StudentStudyHubState>('studyHub', STUDY_HUB_RECORD_ID),
+  write: (state) => idbPut('studyHub', STUDY_HUB_RECORD_ID, state as unknown as Record<string, unknown>)
+};
+
+export async function loadStudyHubState(now: Date = new Date()): Promise<StudentStudyHubState> {
+  return loadStudyHubStateWithAdapter(studyHubIdbAdapter, now);
+}
+
+export async function saveStudyHubState(state: StudentStudyHubState): Promise<StudentStudyHubState> {
+  return saveStudyHubStateWithAdapter(studyHubIdbAdapter, state);
+}
+
+export async function createAndSaveStudentExam(
+  generated: GeneratedStudentExam,
+  now: Date = new Date()
+): Promise<CreateStudentExamResult> {
+  return createAndSaveStudentExamWithAdapter(studyHubIdbAdapter, generated, now);
+}
+
+export async function recordStudentExamAttempt(
+  examId: string,
+  input: RecordStudentExamAttemptInput,
+  now: Date = new Date()
+): Promise<StudentStudyHubState> {
+  return recordStudentExamAttemptWithAdapter(studyHubIdbAdapter, examId, input, now);
+}
+
+export async function recordStudyHubActivity(
+  now: Date = new Date()
+): Promise<{ state: StudentStudyHubState; shieldConsumed: boolean }> {
+  return recordStudyHubActivityWithAdapter(studyHubIdbAdapter, now);
+}
+
+export async function saveStudyHubExamGoal(
+  goal: ExamGoalConfig | null,
+  now: Date = new Date()
+): Promise<StudentStudyHubState> {
+  return saveStudyHubExamGoalWithAdapter(studyHubIdbAdapter, goal, now);
 }
 
 // --- Zero-PII Delta Sync Queue ---

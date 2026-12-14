@@ -6,33 +6,60 @@
  * - Displays per-topic mastery progress & wakes Dedicated Edge-AI Worker lazily (auto-terminates after 90s idle).
  */
 import { Link, createFileRoute, useNavigate } from '@tanstack/react-router';
-import { useEffect, useMemo, useRef, useState } from 'react';
-import type { CompiledAtlas, CompiledLesson, KnowledgeGraph } from '@schemas/index';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { Calendar, Flame, Shield, Sparkles } from 'lucide-react';
+import type { CompiledAtlas, CompiledLesson, GraphDeepLink, KnowledgeGraph, RubricBank } from '@schemas/index';
 import { isFeatureEnabled } from '../config/featureFlags';
 import {
   getBundledLessonIds,
   loadCompiledAtlas,
   loadCompiledKnowledgeGraph,
-  loadCompiledLesson
+  loadCompiledLesson,
+  loadCompiledRubrics
 } from '../data/contentLoader';
 import { saveLessonProgress } from '../lib/storage';
 import {
+  MAX_STUDENT_EXAMS,
+  createAndSaveStudentExam,
+  createEmptyStudyHubState,
   enqueueTelemetryAttempt,
   flushDeltaSyncQueue,
   getAllFsrsCards,
+  loadStudyHubState,
+  recordStudentExamAttempt,
+  recordStudyHubActivity,
   saveFsrsCard,
-  type FsrsCardState
+  saveStudyHubExamGoal,
+  type FsrsCardState,
+  type SavedStudentExamEnvelope,
+  type StudentStudyHubState
 } from '@packages/offline-store/index';
 import {
+  buildDailyFiveMinMission,
+  buildMasteryHeatmap,
+  buildStudyFlashcards,
   computeRetrievability,
   generateQuickReviewSession,
   reviewCard,
+  type ExamGoalConfig,
+  type GeneratedStudentExam,
   type QuickReviewQuestion,
+  type StudentExamMilestone,
   type SubjectFilter
 } from '@packages/adaptive-engine/index';
 import { workerClient } from '@packages/edge-ai/workerClient';
 import type { SemanticHit } from '@packages/edge-ai/hybridScorer';
 import { Icon } from '../components/ui';
+
+const LazyKnowledgeSummaryPanel = lazy(() =>
+  import('../components/study-hub/KnowledgeSummaryPanel').then((m) => ({ default: m.KnowledgeSummaryPanel }))
+);
+const LazyExamArenaPanel = lazy(() =>
+  import('../components/study-hub/ExamArenaPanel').then((m) => ({ default: m.ExamArenaPanel }))
+);
+const LazyExamRunnerModal = lazy(() =>
+  import('../components/study-hub/ExamRunnerModal').then((m) => ({ default: m.ExamRunnerModal }))
+);
 
 export const Route = createFileRoute('/review')({ component: QuickReviewPage });
 
@@ -58,10 +85,26 @@ function QuickReviewPage() {
   const edgeAiEnabled = isFeatureEnabled('enableEdgeAiWorker');
 
   const [loading, setLoading] = useState(true);
+  const [hubTab, setHubTab] = useState<'quick' | 'summary' | 'exams'>('quick');
   const [subject, setSubject] = useState<SubjectFilter>('all');
   const [lessons, setLessons] = useState<CompiledLesson[]>([]);
   const [atlas, setAtlas] = useState<CompiledAtlas | null>(null);
   const [graph, setGraph] = useState<KnowledgeGraph | null>(null);
+  const [rubrics, setRubrics] = useState<RubricBank | null>(null);
+  const [hubState, setHubState] = useState<StudentStudyHubState>(() => createEmptyStudyHubState());
+  const [editingGoal, setEditingGoal] = useState(false);
+  const [goalTitle, setGoalTitle] = useState('Thi Giữa kỳ Lịch sử & Địa lý 9');
+  const [goalMilestone, setGoalMilestone] = useState<StudentExamMilestone>('midterm');
+  const [goalDate, setGoalDate] = useState(() => {
+    const d = new Date();
+    d.setDate(d.getDate() + 7);
+    return d.toISOString().slice(0, 10);
+  });
+  const [runningExam, setRunningExam] = useState<{
+    envelope: SavedStudentExamEnvelope;
+    mode: 'full' | 'wrong_only';
+    runKey: number;
+  } | null>(null);
   const [fsrsCards, setFsrsCards] = useState<Record<string, FsrsCardState>>({});
   const [questions, setQuestions] = useState<QuickReviewQuestion[]>([]);
   const [qIndex, setQIndex] = useState(0);
@@ -76,11 +119,13 @@ function QuickReviewPage() {
     setLoading(true);
     try {
       const ids = getBundledLessonIds();
-      const [loadedLessons, loadedAtlas, loadedGraph, storedCards] = await Promise.all([
+      const [loadedLessons, loadedAtlas, loadedGraph, loadedRubrics, storedCards, loadedHub] = await Promise.all([
         lessons.length ? Promise.resolve(lessons) : Promise.all(ids.map((id) => loadCompiledLesson(id))),
         atlas ? Promise.resolve(atlas) : loadCompiledAtlas(),
         graph ? Promise.resolve(graph) : loadCompiledKnowledgeGraph(),
-        getAllFsrsCards()
+        rubrics ? Promise.resolve(rubrics) : loadCompiledRubrics(),
+        getAllFsrsCards(),
+        loadStudyHubState()
       ]);
       const cardMap: Record<string, FsrsCardState> = {};
       for (const c of storedCards) cardMap[c.nodeId] = c;
@@ -95,6 +140,13 @@ function QuickReviewPage() {
       setLessons(loadedLessons);
       setAtlas(loadedAtlas);
       setGraph(loadedGraph);
+      setRubrics(loadedRubrics);
+      setHubState(loadedHub);
+      if (loadedHub.examGoal) {
+        setGoalTitle(loadedHub.examGoal.title);
+        setGoalMilestone(loadedHub.examGoal.milestone);
+        setGoalDate(loadedHub.examGoal.targetDate);
+      }
       setFsrsCards(cardMap);
       setQuestions(session);
       setQIndex(0);
@@ -195,19 +247,69 @@ function QuickReviewPage() {
   };
 
   const openRemediationDeepLink = (q: QuickReviewQuestion) => {
-    if (q.deepLink.targetType === 'atlas') {
-      void navigate({ to: '/atlas', search: { place: q.deepLink.id } });
+    openGraphDeepLink(q.deepLink);
+  };
+
+  const openGraphDeepLink = (link: GraphDeepLink) => {
+    if (link.targetType === 'atlas') {
+      void navigate({ to: '/atlas', search: { place: link.id } });
       return;
     }
-    // Pre-position lesson chapter to the exact sceneId before navigating
-    const targetLesson = lessons.find((l) => l.id === q.deepLink.id);
+    const targetLesson = lessons.find((l) => l.id === link.id);
     const sections = (targetLesson?.runtimeV2?.sections as Array<{ id: string }> | undefined) ?? [];
-    const targetChapter = q.deepLink.sceneId
-      ? Math.max(0, sections.findIndex((s) => s.id === q.deepLink.sceneId))
+    const targetChapter = link.sceneId
+      ? Math.max(0, sections.findIndex((s) => s.id === link.sceneId))
       : 0;
     const progressRatio = sections.length > 1 ? targetChapter / (sections.length - 1) : 0;
-    saveLessonProgress(q.deepLink.id, { progress: progressRatio, chapter: targetChapter });
-    void navigate({ to: '/lesson/$id', params: { id: q.deepLink.id } });
+    saveLessonProgress(link.id, { progress: progressRatio, chapter: targetChapter });
+    void navigate({ to: '/lesson/$id', params: { id: link.id } });
+  };
+
+  const heatmap = useMemo(() => buildMasteryHeatmap(lessons, fsrsCards), [lessons, fsrsCards]);
+  const dueFlashcardCount = useMemo(
+    () => buildStudyFlashcards(lessons, graph, atlas, fsrsCards).filter((c) => c.isDue).length,
+    [lessons, graph, atlas, fsrsCards]
+  );
+  const dailyMission = useMemo(
+    () => buildDailyFiveMinMission(hubState.examGoal, heatmap, dueFlashcardCount, hubState.savedExams.length),
+    [hubState.examGoal, heatmap, dueFlashcardCount, hubState.savedExams.length]
+  );
+
+  const handleRateFlashcard = async (nodeId: string, remembered: boolean) => {
+    const rating = remembered ? 3 : 1;
+    const prev = fsrsCards[nodeId];
+    const nextState = reviewCard({ ...(prev ?? {}), nodeId }, rating);
+    const stored: FsrsCardState = {
+      nodeId: nextState.nodeId,
+      stability: nextState.stability,
+      difficulty: nextState.difficulty,
+      reps: nextState.reps,
+      lapses: nextState.lapses,
+      dueAt: nextState.dueAt,
+      lastReviewedAt: nextState.lastReviewedAt
+    };
+    await saveFsrsCard(stored);
+    setFsrsCards((m) => ({ ...m, [stored.nodeId]: stored }));
+    const { state: updatedHub } = await recordStudyHubActivity();
+    setHubState(updatedHub);
+  };
+
+  const handleCreateEnvelope = async (generated: GeneratedStudentExam) => {
+    const res = await createAndSaveStudentExam(generated);
+    setHubState(res.state);
+    if (!res.ok) return { ok: false, message: res.message };
+    return { ok: true };
+  };
+
+  const handleSaveGoal = async () => {
+    const goal: ExamGoalConfig = {
+      title: goalTitle.trim() || 'Kỳ kiểm tra Lịch sử & Địa lý 9',
+      milestone: goalMilestone,
+      targetDate: goalDate
+    };
+    const next = await saveStudyHubExamGoal(goal);
+    setHubState(next);
+    setEditingGoal(false);
   };
 
   const handleSemanticSearch = async (value: string) => {
@@ -238,24 +340,197 @@ function QuickReviewPage() {
 
   return (
     <main id="view-quick-review" className="app-view active mx-auto max-w-5xl px-4 pb-14 pt-8">
-      <div className="flex flex-wrap items-start justify-between gap-4">
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">
-            Lặp lại giãn cách FSRS · 100% Client-Side Offline
-          </p>
-          <h1 className="mt-1 font-serif text-3xl font-bold text-[#0A2920]">Ôn tập nhanh 5 phút</h1>
-          <p className="mt-1 text-sm muted">
-            Hệ thống tự chọn 5 câu hỏi đánh trúng nút kiến thức sắp quên hoặc từng làm sai, kèm liên kết chữa lỗi trực tiếp về Sa bàn & Atlas.
-          </p>
+      {/* Retention Top Strip (Heritage #0A2920 + #C8A96A, Zero backdrop-blur) */}
+      <section
+        aria-label="Thanh đỉnh Trạm Ôn Thi Di Sản"
+        className="no-print mb-6 rounded-3xl border border-[#C8A96A]/65 bg-[#0A2920] p-4 text-[#F7F3EA] shadow-sm sm:p-6"
+      >
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <div className="min-w-0">
+            <p className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-[#C8A96A]">
+              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+              Trạm Ôn Thi Di Sản · 100% Ngoại tuyến · 0đ API · Zero-PII
+            </p>
+            <h1 className="mt-1 font-serif text-2xl font-bold text-white sm:text-3xl">
+              Ôn tập nhanh 5 phút &amp; 5 Đề Mẫu
+            </h1>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-[#C8A96A]/60 bg-white/10 px-3 py-1 font-mono font-bold text-[#E6C77A]">
+              <Flame className="h-3.5 w-3.5" aria-hidden="true" />
+              Streak {hubState.retention.streakDays} ngày
+            </span>
+            <span className="inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-white/20 bg-white/8 px-3 py-1 font-semibold text-white">
+              <Shield className="h-3.5 w-3.5 text-[#C8A96A]" aria-hidden="true" />
+              {hubState.retention.freezeShieldAvailable ? 'Khiên bảo lưu sẵn sàng' : 'Đã dùng Khiên tuần này'}
+            </span>
+            <span className="inline-flex min-h-[38px] items-center rounded-full border border-[#C8A96A]/60 bg-[#C8A96A]/20 px-3 py-1 font-mono font-bold text-white">
+              Đã mở {Math.max(hubState.savedExams.length, hubState.totalExamsCreatedCount)}/{MAX_STUDENT_EXAMS} đề mẫu
+            </span>
+          </div>
         </div>
-        <button
-          type="button"
-          className="min-h-[44px] rounded-lg border border-[#0A2920] bg-white px-4 py-2.5 text-xs font-semibold text-[#0A2920] hover:bg-[#0A2920] hover:text-white"
-          onClick={() => void loadSession(subject)}
-        >
-          Tạo phiên 5 câu mới
-        </button>
+
+        {/* Exam Countdown & 5-Min Mission */}
+        <div className="mt-4 rounded-2xl border border-white/15 bg-black/15 p-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span className="inline-flex items-center gap-1.5 font-semibold text-[#E6C77A]">
+              <Calendar className="h-4 w-4 shrink-0" aria-hidden="true" />
+              {dailyMission.goalLabel}
+            </span>
+            <button
+              type="button"
+              onClick={() => setEditingGoal((v) => !v)}
+              className="min-h-[36px] rounded-lg border border-[#C8A96A]/55 bg-white/10 px-3 py-1 text-xs font-semibold text-white hover:bg-white/20"
+            >
+              {editingGoal ? 'Đóng' : 'Đặt ngày kiểm tra'}
+            </button>
+          </div>
+
+          {editingGoal && (
+            <div className="mt-3 grid grid-cols-1 gap-2 rounded-xl border border-white/15 bg-white/10 p-3 sm:grid-cols-4">
+              <input
+                type="text"
+                value={goalTitle}
+                onChange={(e) => setGoalTitle(e.target.value)}
+                aria-label="Tên kỳ kiểm tra"
+                placeholder="VD: Thi Giữa kỳ Sử - Địa"
+                className="min-h-[44px] rounded-lg border border-white/25 bg-white px-3 text-xs text-[#2A2622] sm:col-span-2"
+              />
+              <input
+                type="date"
+                value={goalDate}
+                onChange={(e) => setGoalDate(e.target.value)}
+                aria-label="Ngày thi mục tiêu"
+                className="min-h-[44px] rounded-lg border border-white/25 bg-white px-3 text-xs text-[#2A2622]"
+              />
+              <button
+                type="button"
+                onClick={() => void handleSaveGoal()}
+                className="min-h-[44px] rounded-lg bg-[#C8A96A] px-3 text-xs font-bold text-[#0A2920] hover:bg-[#d8bc82]"
+              >
+                Lưu mục tiêu
+              </button>
+            </div>
+          )}
+
+          <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+            {dailyMission.tasks.map((task) => (
+              <button
+                key={task.id}
+                type="button"
+                onClick={() => setHubTab(task.actionTab)}
+                className="flex min-h-[44px] flex-col items-start rounded-xl border border-white/15 bg-white/8 px-3 py-2 text-left transition-colors hover:border-[#C8A96A]"
+              >
+                <span className="text-xs font-bold text-white">{task.label}</span>
+                <span className="mt-0.5 line-clamp-1 text-[11px] text-white/75">{task.detail}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Study Hub Mode Switcher Tabs (44px touch targets) */}
+      <div className="no-print mb-5 flex flex-wrap items-center gap-2 border-b border-[#C8A96A]/55 pb-3" role="tablist" aria-label="Khu vực Trạm Ôn Thi Di Sản">
+        {(
+          [
+            ['quick', 'Ôn nhanh 5 phút (FSRS)'],
+            ['summary', 'Sổ tay Kiến thức 3 phút'],
+            ['exams', `Đấu trường 5 Đề mẫu (${Math.max(hubState.savedExams.length, hubState.totalExamsCreatedCount)}/${MAX_STUDENT_EXAMS})`]
+          ] as const
+        ).map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            role="tab"
+            aria-selected={hubTab === id}
+            onClick={() => {
+              setHubTab(id);
+              setRunningExam(null);
+            }}
+            className={`min-h-[44px] rounded-xl border px-4 py-2 text-xs font-bold transition-colors sm:text-sm ${
+              hubTab === id
+                ? 'border-[#0A2920] bg-[#0A2920] text-[#E6C77A]'
+                : 'border-[#C8A96A]/65 bg-[#F7F3EA] text-[#0A2920] hover:border-[#0A2920]'
+            }`}
+          >
+            {label}
+          </button>
+        ))}
       </div>
+
+      {/* Active Exam Runner View (Lazy) */}
+      {runningExam ? (
+        <Suspense fallback={<div className="rounded-2xl border border-[#C8A96A] bg-[#F7F3EA] p-8 text-center text-sm text-[#0A2920]">Đang mở phòng thi…</div>}>
+          <LazyExamRunnerModal
+            key={`${runningExam.envelope.id}-${runningExam.mode}-${runningExam.runKey}`}
+            envelope={runningExam.envelope}
+            mode={runningExam.mode}
+            unlockedBadges={hubState.retention.badges}
+            onCompleteAttempt={async (res) => {
+              const updated = await recordStudentExamAttempt(runningExam.envelope.id, res);
+              setHubState(updated);
+              const refreshedEnv = updated.savedExams.find((e) => e.id === runningExam.envelope.id);
+              if (refreshedEnv) {
+                setRunningExam((prev) => (prev ? { ...prev, envelope: refreshedEnv } : null));
+              }
+              return updated.retention.badges;
+            }}
+            onOpenDeepLink={openGraphDeepLink}
+            onExit={() => setRunningExam(null)}
+            onSwitchMode={(nextMode) =>
+              setRunningExam((prev) =>
+                prev ? { ...prev, mode: nextMode, runKey: prev.runKey + 1 } : null
+              )
+            }
+          />
+        </Suspense>
+      ) : hubTab === 'summary' ? (
+        <Suspense fallback={<div className="rounded-2xl border border-[#C8A96A] bg-[#F7F3EA] p-8 text-center text-sm text-[#0A2920]">Đang tải Sổ tay Kiến thức…</div>}>
+          <LazyKnowledgeSummaryPanel
+            lessons={lessons}
+            atlas={atlas}
+            graph={graph}
+            fsrsCards={fsrsCards}
+            onRateFlashcard={handleRateFlashcard}
+            onOpenDeepLink={openGraphDeepLink}
+          />
+        </Suspense>
+      ) : hubTab === 'exams' ? (
+        <Suspense fallback={<div className="rounded-2xl border border-[#C8A96A] bg-[#F7F3EA] p-8 text-center text-sm text-[#0A2920]">Đang tải Đấu trường 5 Đề mẫu…</div>}>
+          <LazyExamArenaPanel
+            lessons={lessons}
+            atlas={atlas}
+            rubrics={rubrics}
+            graph={graph}
+            fsrsCards={fsrsCards}
+            hubState={hubState}
+            onCreateEnvelope={handleCreateEnvelope}
+            onLaunchEnvelope={(envelope, mode) =>
+              setRunningExam({ envelope, mode, runKey: Date.now() })
+            }
+          />
+        </Suspense>
+      ) : (
+        <>
+          <div className="flex flex-wrap items-start justify-between gap-4">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">
+                Lặp lại giãn cách FSRS · 100% Client-Side Offline
+              </p>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-[#0A2920]">Phiên ôn nhanh 5 câu</h2>
+              <p className="mt-1 text-sm muted">
+                Hệ thống tự chọn 5 câu hỏi đánh trúng nút kiến thức sắp quên hoặc từng làm sai, kèm liên kết chữa lỗi trực tiếp về Sa bàn &amp; Atlas.
+              </p>
+            </div>
+            <button
+              type="button"
+              className="min-h-[44px] rounded-lg border border-[#0A2920] bg-white px-4 py-2.5 text-xs font-semibold text-[#0A2920] hover:bg-[#0A2920] hover:text-white"
+              onClick={() => void loadSession(subject)}
+            >
+              Tạo phiên 5 câu mới
+            </button>
+          </div>
 
       {/* Subject Filter: Tất cả / Lịch sử / Địa lý (44px touch targets) */}
       <div className="mt-4 flex flex-wrap items-center gap-2" role="group" aria-label="Lọc môn ôn tập">
@@ -486,6 +761,8 @@ function QuickReviewPage() {
           ))}
         </div>
       </section>
+        </>
+      )}
     </main>
   );
 }

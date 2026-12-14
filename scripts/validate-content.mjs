@@ -41,10 +41,13 @@ const REQUIRED_SCHEMA_FILES = [
   'graph.schema.ts',
   'rubric.schema.ts',
   'telemetry.schema.ts',
+  'practice.schema.ts',
   'index.ts'
 ];
 
 const BLOOM_LEVELS = new Set(['remember', 'understand', 'apply']);
+const MILESTONE_TAGS = new Set(['15p', '1tiet', 'giuaky', 'cuoiky']);
+const PRACTICE_BANK_FAIL_BYTES = 500 * 1024; // 500 KB
 const LANDMARK_KINDS = new Set(['chien-truong', 'kinh-do', 'unesco', 'di-tich', 'danh-thang']);
 const GRAPH_NODE_TYPES = new Set(['event', 'person', 'location', 'metric', 'concept']);
 const GRAPH_EDGE_RELATIONS = new Set(['caused_by', 'happened_at', 'involves', 'relates_to']);
@@ -380,6 +383,61 @@ if (fs.existsSync(graphPath)) {
       for (const e of graph.edges) {
         if (!GRAPH_EDGE_RELATIONS.has(e.relation) || !nodeIds.has(e.source) || !nodeIds.has(e.target)) {
           fail(`knowledge-graph.json: invalid edge "${e.id}"`);
+        }
+      }
+    }
+  }
+}
+
+// 1E. Validate compiled practice-bank.json if present
+const practiceBankPath = path.join(compiledDir, 'practice-bank.json');
+if (fs.existsSync(practiceBankPath)) {
+  const pbBytes = fs.statSync(practiceBankPath).size;
+  if (pbBytes > PRACTICE_BANK_FAIL_BYTES) {
+    fail(`practice-bank.json exceeds 500 KB limit: ${formatKB(pbBytes)}`);
+  }
+  const pb = readJson(practiceBankPath, 'compiled practice-bank');
+  if (pb) {
+    if (!Array.isArray(pb.lessonSummaries) || pb.lessonSummaries.length === 0) {
+      fail('practice-bank.json: lessonSummaries[] must be non-empty');
+    } else {
+      for (const s of pb.lessonSummaries) {
+        if (!compiledLessons.has(s.lessonId)) {
+          fail(`practice-bank.json: summary references unknown lessonId "${s.lessonId}"`);
+        }
+        if (
+          !s.cards?.context?.points?.length ||
+          !s.cards?.events?.points?.length ||
+          !s.cards?.significance?.points?.length
+        ) {
+          fail(`practice-bank.json: summary "${s.lessonId}" missing context/events/significance points`);
+        }
+      }
+    }
+    if (!Array.isArray(pb.questions) || pb.questions.length === 0) {
+      fail('practice-bank.json: questions[] must be non-empty');
+    } else {
+      const seenQ = new Set();
+      for (const q of pb.questions) {
+        if (!isNonEmptyString(q.id) || seenQ.has(q.id)) {
+          fail(`practice-bank.json: invalid or duplicate question id "${q.id}"`);
+          continue;
+        }
+        seenQ.add(q.id);
+        if (!compiledLessons.has(q.lessonId)) {
+          fail(`practice-bank.json: question "${q.id}" references unknown lessonId "${q.lessonId}"`);
+        }
+        if (!MILESTONE_TAGS.has(q.milestoneTag)) {
+          fail(`practice-bank.json: question "${q.id}" has invalid milestoneTag "${q.milestoneTag}"`);
+        }
+        if (!BLOOM_LEVELS.has(q.bloomLevel)) {
+          fail(`practice-bank.json: question "${q.id}" has invalid bloomLevel "${q.bloomLevel}"`);
+        }
+        if (!isNonEmptyString(q.explanation) || !isNonEmptyString(q.sourceSection)) {
+          fail(`practice-bank.json: question "${q.id}" missing explanation or sourceSection`);
+        }
+        if (!Array.isArray(q.options) || !q.options.some((o) => o.id === q.correctOptionId)) {
+          fail(`practice-bank.json: question "${q.id}" correctOptionId not found in options[]`);
         }
       }
     }

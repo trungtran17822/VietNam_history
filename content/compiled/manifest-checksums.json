@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
-  "fileCount": 36,
-  "totalBytes": 3468970,
+  "fileCount": 37,
+  "totalBytes": 3719659,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -135,6 +135,10 @@
     "lessons/rach-gam-xoai-mut-1785.json": {
       "sha256": "a857097bf89caebcf1246550728ab1a5089e882029dda135df3d07b8dbbd06fe",
       "bytes": 39132
+    },
+    "practice-bank.json": {
+      "sha256": "2072d19fc417b8c3eecabe509363b371460827f6dddea56d353552964de0b7fa",
+      "bytes": 250689
     },
     "rubrics.json": {
       "sha256": "0a89ad4b21650c2e163efa3b926823548e4706f99936dc3fa439031dc43abf79",

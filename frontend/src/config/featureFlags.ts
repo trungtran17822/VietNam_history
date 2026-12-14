@@ -13,6 +13,7 @@ export const FEATURE_FLAG_KEYS = [
   'enableEdgeAiWorker',
   'enableOnDeviceTts',
   'enableAdaptiveReview',
+  'enablePracticeHub',
   'enableTeacherCopilot',
   'enableQaFunnel',
   'enableMicroRubric'
@@ -30,6 +31,7 @@ export const DEFAULT_FEATURE_FLAGS: Readonly<FeatureFlags> = Object.freeze({
   enableEdgeAiWorker: true,
   enableOnDeviceTts: true,
   enableAdaptiveReview: true,
+  enablePracticeHub: true,
   enableTeacherCopilot: true,
   enableQaFunnel: true,
   enableMicroRubric: true

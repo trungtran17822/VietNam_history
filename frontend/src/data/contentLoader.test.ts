@@ -4,12 +4,16 @@ import {
   ClassAttemptTelemetrySchema,
   KnowledgeGraphSchema,
   LessonSchema,
+  MAX_SAVED_EXAMS,
+  PracticeBankSchema,
+  PracticeStorageStateSchema,
   RubricBankSchema
 } from '@schemas/index';
 import {
   getBundledLessonIds,
   loadCompiledAtlas,
   loadCompiledLesson,
+  loadCompiledPracticeBank,
   loadCompiledRubrics,
   loadLessonRubrics
 } from './contentLoader';
@@ -116,5 +120,58 @@ describe('contentLoader & Contract-First Zod schemas', () => {
       ]
     });
     expect(validGraph.success).toBe(true);
+  });
+
+  it('loads and validates compiled PracticeBank against PracticeBankSchema with 100% repo grounding', async () => {
+    const bank = await loadCompiledPracticeBank();
+    const parsed = PracticeBankSchema.safeParse(bank);
+    expect(parsed.success).toBe(true);
+
+    const bundledIds = new Set(getBundledLessonIds());
+    expect(bank.lessonSummaries.length).toBe(bundledIds.size);
+    expect(bank.questions.length).toBeGreaterThanOrEqual(35);
+    expect(bank.questions.length).toBeLessThanOrEqual(40);
+
+    const milestones = new Set<string>();
+    const blooms = new Set<string>();
+    for (const q of bank.questions) {
+      expect(bundledIds.has(q.lessonId), `Unknown lessonId ${q.lessonId}`).toBe(true);
+      expect(q.options.some((o) => o.id === q.correctOptionId), `Missing correct option for ${q.id}`).toBe(true);
+      expect(q.explanation.trim().length).toBeGreaterThan(0);
+      expect(q.sourceSection.trim().length).toBeGreaterThan(0);
+      milestones.add(q.milestoneTag);
+      blooms.add(q.bloomLevel);
+    }
+    expect(milestones).toEqual(new Set(['15p', '1tiet', 'giuaky', 'cuoiky']));
+    expect(blooms).toEqual(new Set(['remember', 'understand', 'apply']));
+
+    // Verify localStorage contract enforces max 5 exam slots & Zero-PII
+    const tooManySlots = Array.from({ length: MAX_SAVED_EXAMS + 1 }, (_, idx) => ({
+      id: `exam-${idx}`,
+      name: `Đề ${idx + 1}`,
+      milestoneTag: '15p' as const,
+      durationSec: 900,
+      difficultyMix: 'balanced' as const,
+      scopeLessonIds: ['bai-1-lien-xo'],
+      questionIds: ['bai-1-lien-xo:b1-q2'],
+      createdAt: '2026-12-14T00:00:00Z',
+      attemptsCount: 0,
+      bestScore: null,
+      bestCorrect: null,
+      lastAttempt: null
+    }));
+    const invalidStorage = PracticeStorageStateSchema.safeParse({
+      schemaVersion: 1,
+      readLessons: {},
+      savedExams: tooManySlots,
+      mistakeBank: {},
+      engagement: {
+        streak: { current: 0, longest: 0, lastActiveDate: null },
+        xp: 0,
+        rankId: 'tap_su',
+        unlockedBadges: []
+      }
+    });
+    expect(invalidStorage.success).toBe(false);
   });
 });

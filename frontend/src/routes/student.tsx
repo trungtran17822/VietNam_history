@@ -1,5 +1,8 @@
 import { Link, createFileRoute } from '@tanstack/react-router';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { MAX_STUDENT_EXAMS, getAllFsrsCards, loadStudyHubState } from '@packages/offline-store/index';
+import { computeRetrievability } from '@packages/adaptive-engine/index';
+import { isFeatureEnabled } from '../config/featureFlags';
 import { requireUser } from '../lib/guards';
 import { getLessonProgress, getStudentRun, getVisibleForStudent } from '../lib/storage';
 import { comparisonRows } from '../lib/comparison';
@@ -22,6 +25,31 @@ function StudentDashboard() {
   const [query, setQuery] = useState('');
   const [modeFilter, setModeFilter] = useState<ModeFilter>('all');
   const [chapterFilter, setChapterFilter] = useState<string>('all');
+  const [hubSnapshot, setHubSnapshot] = useState<{ streak: number; decaying: number; usedExams: number }>({
+    streak: 0,
+    decaying: 0,
+    usedExams: 0
+  });
+
+  useEffect(() => {
+    let alive = true;
+    Promise.all([loadStudyHubState(), getAllFsrsCards()])
+      .then(([hub, cards]) => {
+        if (!alive) return;
+        const decaying = cards.filter((c) => c.reps > 0 && computeRetrievability(c) < 0.72).length;
+        setHubSnapshot({
+          streak: hub.retention.streakDays,
+          decaying,
+          usedExams: Math.max(hub.savedExams.length, hub.totalExamsCreatedCount)
+        });
+      })
+      .catch(() => {
+        // Offline / private storage safe fallback
+      });
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   const featured = lessons.find((lesson) => lesson.isPilot) ?? lessons[0];
 
@@ -57,9 +85,16 @@ function StudentDashboard() {
           <h1>Bài đã học</h1>
           <p className="muted">Xem lại diễn biến, đọc nguồn tư liệu và thử cách làm của em.</p>
         </div>
-        <Link to="/review" className="btn btn-primary no-underline">
-          <Icon name="play" /> Ôn tập nhanh 5 phút
-        </Link>
+        <div className="flex flex-wrap items-center gap-2">
+          {isFeatureEnabled('enablePracticeHub') && (
+            <Link to="/practice" className="btn btn-secondary no-underline">
+              <Icon name="book" /> Tổng hợp &amp; Luyện đề
+            </Link>
+          )}
+          <Link to="/review" className="btn btn-primary no-underline">
+            <Icon name="play" /> Ôn tập nhanh 5 phút
+          </Link>
+        </div>
       </div>
 
       {featured && (
@@ -91,6 +126,36 @@ function StudentDashboard() {
       )}
 
       <AtlasCard />
+
+      {isFeatureEnabled('enableAdaptiveReview') && (
+        <Link
+          to="/review"
+          className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-[#C8A96A] bg-[#0A2920] p-4 text-[#F7F3EA] no-underline shadow-sm transition-colors hover:bg-[#10382C]"
+        >
+          <div className="min-w-0">
+            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#E6C77A]">
+              Trạm Ôn Thi Di Sản · 100% Ngoại tuyến · 0đ API
+            </p>
+            <p className="mt-0.5 font-serif text-lg font-bold text-white">
+              Trạm Ôn Thi Di Sản &amp; 5 Đề Mẫu
+            </p>
+            <p className="mt-0.5 text-xs text-white/80">
+              Sổ tay tóm tắt 3 phút, thẻ lật FSRS, 4 mốc đề (15p · 1 tiết · Giữa kỳ · Cuối kỳ) tối đa 30 câu/đề.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="rounded-full border border-[#C8A96A]/60 bg-white/10 px-3 py-1 font-mono font-bold text-[#E6C77A]">
+              Streak {hubSnapshot.streak} ngày
+            </span>
+            <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1 font-semibold text-white">
+              {hubSnapshot.decaying > 0 ? `${hubSnapshot.decaying} mục cần làm mới` : 'Trí nhớ ổn định'}
+            </span>
+            <span className="rounded-full bg-[#C8A96A] px-3 py-1 font-mono font-bold text-[#0A2920]">
+              {hubSnapshot.usedExams}/{MAX_STUDENT_EXAMS} đề
+            </span>
+          </div>
+        </Link>
+      )}
 
       <div className="mt-8 flex flex-wrap items-end justify-between gap-3">
         <div>

@@ -24,7 +24,7 @@
     "atlas:harness": "vite --config scripts/atlas/harness/vite.config.mjs",
     "atlas:shoot": "node scripts/atlas/harness/shoot.mjs",
     "atlas:review": "node scripts/atlas/photo-review.mjs",
-    "build:index": "node scripts/build-knowledge-graph.mjs && node scripts/build-semantic-index.mjs && node tools/content-compiler/generate-tts-manifest.mjs",
+    "build:index": "node scripts/build-knowledge-graph.mjs && node scripts/build-semantic-index.mjs && node scripts/build-practice-bank.mjs && node tools/content-compiler/generate-tts-manifest.mjs",
     "verify:content": "npm run build:index && node scripts/generate-checksums.mjs && node scripts/validate-content.mjs",
     "verify:adversarial": "node scripts/run-adversarial-tests.mjs",
     "verify:eval": "node scripts/eval-ai-quality.mjs",

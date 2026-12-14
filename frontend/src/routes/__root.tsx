@@ -105,6 +105,7 @@ function Header() {
   const nav = [
     { to: hub, label: user.role === 'teacher' ? 'Quản lý bài giảng' : 'Bài đã học' },
     { to: '/atlas', label: 'Atlas Việt Nam' },
+    ...(isFeatureEnabled('enablePracticeHub') ? [{ to: '/practice' as const, label: 'Tổng hợp & Luyện đề' }] : []),
     ...(isFeatureEnabled('enableAdaptiveReview') ? [{ to: '/review' as const, label: 'Ôn tập 5 phút' }] : []),
     ...(user.role === 'teacher' && isFeatureEnabled('enableTeacherCopilot')
       ? [{ to: '/copilot' as const, label: 'Teacher Co-Pilot' }]

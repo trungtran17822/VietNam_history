@@ -2,6 +2,7 @@ import type {
   CompiledAtlas,
   CompiledLesson,
   KnowledgeGraph,
+  PracticeBank,
   RubricBank,
   RubricItem
 } from '@schemas/index';
@@ -28,6 +29,7 @@ const compiledLessonCache = new Map<string, CompiledLesson>();
 let atlasCache: CompiledAtlas | null = null;
 let rubricsCache: RubricBank | null = null;
 let graphCache: KnowledgeGraph | null = null;
+let practiceBankCache: PracticeBank | null = null;
 
 async function fetchCompiledJson<T>(relPath: string): Promise<T> {
   const base = (import.meta.env.BASE_URL || './').replace(/\/?$/, '/');
@@ -140,4 +142,16 @@ export async function loadCompiledKnowledgeGraph(): Promise<KnowledgeGraph> {
     graphCache = mod.default as unknown as KnowledgeGraph;
   }
   return graphCache;
+}
+
+/** Lazily load the compiled Practice Bank (lesson summaries + curated exam questions). */
+export async function loadCompiledPracticeBank(): Promise<PracticeBank> {
+  if (practiceBankCache) return practiceBankCache;
+  if (import.meta.env.PROD) {
+    practiceBankCache = await fetchCompiledJson<PracticeBank>('practice-bank.json');
+  } else {
+    const mod = await import('@content/compiled/practice-bank.json');
+    practiceBankCache = mod.default as unknown as PracticeBank;
+  }
+  return practiceBankCache;
 }

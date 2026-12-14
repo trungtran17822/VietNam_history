@@ -23,6 +23,39 @@ export {
   type GeneratedExamQuestion,
   type GeneratedExamVariant
 } from './examGenerator';
+export {
+  STUDENT_EXAM_PRESETS,
+  generateStudentPracticeExam,
+  type CompetencyAxis,
+  type GenerateStudentExamParams,
+  type GeneratedStudentExam,
+  type StudentExamMilestone,
+  type StudentExamOption,
+  type StudentExamPreset,
+  type StudentExamQuestion
+} from './studentExamGenerator';
+export {
+  STUDY_HUB_BADGES,
+  buildDailyFiveMinMission,
+  buildLessonCheatSheet,
+  buildMasteryHeatmap,
+  buildStudyFlashcards,
+  buildTrapRadarCards,
+  computeFourAxisCompetency,
+  createDefaultRetentionState,
+  toIsoWeekKey,
+  toLocalDateString,
+  updateRetentionStreakWithShield,
+  type CheatSheetRow,
+  type DailyMissionPlan,
+  type ExamGoalConfig,
+  type FourAxisCompetency,
+  type LessonHeatmapCell,
+  type RetentionState,
+  type StudyFlashcard,
+  type StudyHubBadgeDef,
+  type TrapComparisonCard
+} from './studyHub';
 
 export type FsrsRating = 1 | 2 | 3 | 4; // 1=Again, 2=Hard, 3=Good, 4=Easy
 export type SubjectFilter = 'all' | 'history' | 'geography';
