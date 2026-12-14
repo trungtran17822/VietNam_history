@@ -181,27 +181,43 @@
     {
       "batch": 5,
       "range": "17-20",
-      "status": "pending",
+      "status": "done",
       "lessons": [
         {
           "id": "bai-17-viet-nam-1954-1965",
           "mode": "hybrid_3d_plus_pov",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Lê Thị Hoa",
+          "scenes40m": 15,
+          "avgWords": 178,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-18-viet-nam-1965-1975",
           "mode": "hybrid_3d_plus_pov",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Trương Quang Dũng",
+          "scenes40m": 15,
+          "avgWords": 180,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-19-viet-nam-1976-1991",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Đặng Văn Bình",
+          "scenes40m": 15,
+          "avgWords": 179,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-20-trat-tu-the-gioi-moi-1991-nay",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Nguyễn Thu Hà",
+          "scenes40m": 15,
+          "avgWords": 178,
+          "estimatedTotalMin": 40
         }
       ]
     },

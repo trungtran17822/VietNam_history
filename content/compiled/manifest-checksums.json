@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 37,
-  "totalBytes": 5459656,
+  "totalBytes": 5867510,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -45,24 +45,24 @@
       "bytes": 205645
     },
     "lessons/bai-17-viet-nam-1954-1965.json": {
-      "sha256": "2d9ff09e245bc834f057db2159868997bfb1c4ade1bd22167f95afc532b9737d",
-      "bytes": 90166
+      "sha256": "8975d41b81081cc34cd79fe420d3cadbcc64cec85c719a6b7fefeebe2e9c8ed6",
+      "bytes": 190292
     },
     "lessons/bai-18-viet-nam-1965-1975.json": {
-      "sha256": "7cb34497881524fb02db6156f113e6dd1816fc960fc85dbc241971354094cd3f",
-      "bytes": 100538
+      "sha256": "fb27431c290ae540e581be7cb716d9214abfdbbbee9dc52baa58874947e08f5d",
+      "bytes": 203520
     },
     "lessons/bai-19-viet-nam-1976-1991.json": {
-      "sha256": "eb06ebd9bf7e449860482153061c97e08ffdf1a094135ec17867ccad6fc5bd1f",
-      "bytes": 96763
+      "sha256": "66e063c383255c05ddbc3cf5ccd073476ac19bdc7a5ebab26a61d26b50e05a58",
+      "bytes": 203217
     },
     "lessons/bai-2-chau-au-my.json": {
       "sha256": "7a4caa854100cd139c0edba29e428231e3e00c3394ae62239efbc46df9c8892d",
       "bytes": 155141
     },
     "lessons/bai-20-trat-tu-the-gioi-moi-1991-nay.json": {
-      "sha256": "2782dcb145c9189e867158608cef6fd8bad96e17bbef9a939eca0b3eb375fe6c",
-      "bytes": 79023
+      "sha256": "db36bb372aada8bd5e0c7ef70769630c63a1f1382e706f28aa01c58a350b7e68",
+      "bytes": 177315
     },
     "lessons/bai-21-nga-my-1991-nay.json": {
       "sha256": "481862a66efba66ac0bfea3084a003df4912433f35a2c92c3203c6847a0ee67f",

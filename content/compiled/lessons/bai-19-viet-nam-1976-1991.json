@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–109 (NXB Giáo dục Việt Nam)",
   "era": "1976–1991",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "21 – 11 – 1975",
@@ -83,135 +83,240 @@
         "order": 0,
         "timeLabel": "Sau 30 – 4 – 1975",
         "title": "Chương 1 · Nguyên nhân: Yêu cầu thống nhất hai Chính phủ sau ngày non sông liền dải",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-1.webp",
+        "visualCue": "lessons/bai-19-viet-nam-1976-1991.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 11 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất.",
+        "chapterCheckpoint": {
+          "prompt": "Kì họp đầu tiên của Quốc hội khoá VI (tháng 7 – 1976 tại Hà Nội) đã thông qua những quyết định trọng đại nào cho nước Việt Nam thống nhất? (Gợi ý thảo luận lớp học sau Chương 1. 1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976))",
+          "discussionHint": "Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất đất nước về mặt Nhà nước với tên nước Cộng hoà xã hội chủ nghĩa Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b19-c1-b2",
         "order": 1,
         "timeLabel": "11 – 1975 đến 7 – 1976",
         "title": "Chương 1 · Diễn biến: Hiệp thương chính trị, Tổng tuyển cử 25 – 4 – 1976 và Quốc hội khoá VI",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-1.webp",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 4 – 1978, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận Bến Sỏi (22 – 12 – 1978), ngày 23 – 12 – 1978 ta.",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện nào ngày 7 – 1 – 1979 đánh dấu thắng lợi lịch sử của Quân đội nhân dân Việt Nam phối hợp cùng lực lượng cách mạng Cam-pu-chia? (Gợi ý thảo luận lớp học sau Chương 2. 2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979))",
+          "discussionHint": "Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận Bến Sỏi (22 – 12 – 1978), ngày 23 – 12 – 1978 ta phản công tự vệ và ngày 7 – 1 – 1979 phối hợp giải phóng Phnôm Pênh; năm 1989 rút bộ đội về nước.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b19-c1-b3",
         "order": 2,
         "timeLabel": "Tháng 7 – 1976",
         "title": "Chương 1 · Hậu quả: Nước Cộng hoà xã hội chủ nghĩa Việt Nam và sức mạnh thống nhất",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-1.webp",
+        "visualCue": "atlas/photos/phu-quoc/0.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 17 – 2 – 1979, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 – 3 – 1979 Tổng động viên; 18 – 3 – 1979.",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện ngày 14 – 3 – 1988 tại cụm đảo chìm Gạc Ma – Len Đao – Cô Lin thuộc Quần đảo Trường Sa đã diễn ra với kết quả nào sau đây? (Gợi ý thảo luận lớp học sau Chương 3. 3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa))",
+          "discussionHint": "Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 – 3 – 1979 Tổng động viên; 18 – 3 – 1979 Trung Quốc tuyên bố rút quân; mặt trận Vị Xuyên ác liệt nhất từ 10 – 1984 đến 3 – 1985.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c2-b1",
         "order": 3,
         "timeLabel": "1975–1978",
         "title": "Chương 2 · Nguyên nhân: Tập đoàn Pôn Pốt xâm phạm biên giới Tây Nam và thảm sát Ba Chúc",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-2.webp",
+        "visualCue": "atlas/photos/hoang-sa/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 12 – 1986, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chủ quyền biển đảo: thực thi liên tục chủ quyền Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà); ngày 14 – 3 – 1988, 64 chiến sĩ.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Đảng Cộng sản Việt Nam quyết định đề ra đường lối Đổi mới tại Đại hội toàn quốc lần thứ VI (tháng 12 – 1986)? (Gợi ý thảo luận lớp học sau Chương 4. 4. Tình hình chính trị, kinh tế, xã hội Việt Nam (1976–1985))",
+          "discussionHint": "Chủ quyền biển đảo: thực thi liên tục chủ quyền Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà); ngày 14 – 3 – 1988, 64 chiến sĩ anh dũng hi sinh bảo vệ Gạc Ma – Len Đao – Cô Lin, tàu HQ 505 giữ đảo Cô Lin và ta giữ được đảo Len Đao.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 107–108 — Mục 3",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c2-b2",
         "order": 4,
         "timeLabel": "12 – 1978 đến 1 – 1979",
         "title": "Chương 2 · Diễn biến: Phản công tự vệ và giải phóng Phnôm Pênh ngày 7 – 1 – 1979",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-2.webp",
+        "visualCue": "atlas/photos/truong-sa/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c2-b3",
         "order": 5,
         "timeLabel": "1979–1989",
         "title": "Chương 2 · Hậu quả: Giữ yên biên giới Tây Nam, cứu nhân dân Cam-pu-chia khỏi diệt chủng",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-2.webp",
+        "visualCue": "lessons/bai-19-viet-nam-1976-1991.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c3-b1",
         "order": 6,
         "timeLabel": "17 – 2 – 1979",
         "title": "Chương 3 · Nguyên nhân: 600 000 quân Trung Quốc tấn công biên giới phía Bắc và tranh chấp biển đảo",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-3.webp",
+        "visualCue": "lessons/bai-19-viet-nam-1976-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c3-b2",
         "order": 7,
         "timeLabel": "1979–1988",
         "title": "Chương 3 · Diễn biến: Mặt trận Vị Xuyên (1984–1985) và trận chiến Gạc Ma – Len Đao – Cô Lin (14 – 3 – 1988)",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-3.webp",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c3-b3",
         "order": 8,
         "timeLabel": "1975–1989",
         "title": "Chương 3 · Hậu quả: Khẳng định chủ quyền thiêng liêng trên đất liền và Quần đảo Hoàng Sa, Quần đảo Trường Sa",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-3.webp",
+        "visualCue": "atlas/photos/phu-quoc/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c4-b1",
         "order": 9,
         "timeLabel": "1976–1980",
         "title": "Chương 4 · Nguyên nhân: Cả nước đi lên chủ nghĩa xã hội qua hai kế hoạch 5 năm",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-4.webp",
+        "visualCue": "atlas/photos/hoang-sa/0.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c4-b2",
         "order": 10,
         "timeLabel": "1977–1985",
         "title": "Chương 4 · Diễn biến: Đoàn tàu Thống nhất, thuỷ điện Hoà Bình và sản lượng lương thực 17 triệu tấn",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-4.webp",
+        "visualCue": "atlas/photos/truong-sa/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c4-b3",
         "order": 11,
         "timeLabel": "Cuối năm 1985",
         "title": "Chương 4 · Hậu quả: Hạn chế của cơ chế bao cấp, tem phiếu đòi hỏi phải đổi mới",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-4.webp",
+        "visualCue": "lessons/bai-19-viet-nam-1976-1991.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c5-b1",
         "order": 12,
         "timeLabel": "Thập niên 80",
         "title": "Chương 5 · Nguyên nhân: Biến động quốc tế và nhu cầu bức thiết Đổi mới từ Đại hội VI (12 – 1986)",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-5.webp",
+        "visualCue": "lessons/bai-19-viet-nam-1976-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c5-b2",
         "order": 13,
         "timeLabel": "1986–1991",
         "title": "Chương 5 · Diễn biến: Tổng Bí thư Nguyễn Văn Linh, ba chương trình kinh tế và Đại hội VII (6 – 1991)",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-5.webp",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b19-c5-b3",
         "order": 14,
         "timeLabel": "1989–1991",
         "title": "Chương 5 · Hậu quả: Xuất khẩu 1,5 triệu tấn gạo năm 1989 và những thách thức cần tiếp tục vượt qua",
-        "visualCue": "lessons/bai-19-viet-nam-1976-1991-step-5.webp",
+        "visualCue": "atlas/photos/phu-quoc/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+          "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -668,7 +773,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-19-viet-nam-1976-1991",
     "title": "Bài 19. Việt Nam từ năm 1976 đến năm 1991",
     "subtitle": "Thống nhất đất nước, bảo vệ Tổ quốc – chủ quyền biển đảo và bước ngoặt Đổi mới",
@@ -1317,6 +1422,810 @@
         ]
       }
     ],
-    "coverImage": "lessons/bai-19-viet-nam-1976-1991.webp"
+    "coverImage": "lessons/bai-19-viet-nam-1976-1991.webp",
+    "povConfig": {
+      "filmTitle": "Sổ tay của kỹ sư Bình: Thống nhất, bảo vệ Tổ quốc & Khởi đầu Đổi mới (1976–1991)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 18,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 7,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Đặng Văn Bình",
+        "role": "Kỹ sư nông nghiệp tham gia công cuộc Đổi mới 1986",
+        "era": "1976–1991",
+        "location": "Hà Nội, biên giới Tổ quốc & đồng bằng sông Cửu Long"
+      },
+      "scenes": [
+        {
+          "year": "21 – 11 – 1975",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đặng Văn Bình: bước sang mốc 21 – 11 – 1975, tôi chứng kiến Hiệp thương chính trị thống nhất hai miền; ngày 25 – 4 – 1976 bầu cử Quốc hội chung. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước sang mốc 21 – 11 – 1975, tôi chứng kiến Hiệp thương chính trị thống nhất hai miền; ngày 25 – 4 – 1976 bầu cử Quốc hội chung. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-19-viet-nam-1976-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "21 – 11 – 1975",
+            "subtext": "Hiệp thương chính trị thống nhất hai miền; ngày 25 – 4 – 1976 bầu cử Quốc "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 21 – 11 – 1975",
+              "detail": "Sau ngày 30 – 4 – 1975, đất nước đã thống nhất về lãnh thổ nhưng vẫn tồn tại hai Chính phủ ở hai miền.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "7 – 1976",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Đặng Văn Bình: bước sang mốc 7 – 1976, tôi chứng kiến Quốc hội khoá VI họp tại Hà Nội, quyết định tên nước Cộng hoà xã hội chủ nghĩa Việt Nam và Thành phố Hồ Chí Minh.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước sang mốc 7 – 1976, tôi chứng kiến Quốc hội khoá VI họp tại Hà Nội, quyết định tên nước Cộng hoà xã hội chủ nghĩa Việt Nam và Thành phố Hồ Chí Minh.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "7 – 1976",
+            "subtext": "Quốc hội khoá VI họp tại Hà Nội, quyết định tên nước Cộng hoà xã hội chủ n"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 21 – 11 – 1975",
+              "detail": "Thống nhất đất nước vừa là nguyện vọng tha thiết bậc nhất của đồng bào cả nước,... tạo ra sức mạnh mới, những thuận lợi mới để phát triển kinh tế, văn hoá và củng cố quốc phòng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "4 – 1978",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Đặng Văn Bình: bước sang mốc 4 – 1978, tôi chứng kiến Thảm sát Ba Chúc (3 157 người dân); ngày 23 – 12 – 1978 Quân đội nhân dân Việt Nam phản công tự vệ biên giới Tây Nam.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước sang mốc 4 – 1978, tôi chứng kiến Thảm sát Ba Chúc (3 157 người dân); ngày 23 – 12 – 1978 Quân đội nhân dân Việt Nam phản công tự vệ biên giới Tây Nam.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/phu-quoc/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "4 – 1978",
+            "subtext": "Thảm sát Ba Chúc (3 157 người dân); ngày 23 – 12 – 1978 Quân đội nhân dân "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất đất nước về mặt Nhà nước với tên nước Cộng hoà xã hội chủ nghĩa Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "7 – 1 – 1979",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đặng Văn Bình: bước sang mốc 7 – 1 – 1979, tôi chứng kiến Phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô Phnôm Pênh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước sang mốc 7 – 1 – 1979, tôi chứng kiến Phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô Phnôm Pênh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-sa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "7 – 1 – 1979",
+            "subtext": "Phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô Phnôm Pênh"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 7 – 1976",
+              "detail": "Từ giữa năm 1975, quân Pôn Pốt ở Cam-pu-chia khiêu khích, đánh chiếm đảo Phú Quốc, đảo Thổ Chu (5 – 1975), mở rộng lấn chiếm từ năm 1977 và gây ra vụ thảm sát Ba Chúc (Tri Tôn, An Giang) tháng 4 – 1978 giết chết 3 157 người dân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "17 – 2 – 1979",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Đặng Văn Bình: bước sang mốc 17 – 2 – 1979, tôi chứng kiến 600 000 quân Trung Quốc tấn công biên giới phía Bắc; 5 – 3 ban bố Tổng động viên; 18 – 3 Trung Quốc tuyên bố rút quân.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước sang mốc 17 – 2 – 1979, tôi chứng kiến 600 000 quân Trung Quốc tấn công biên giới phía Bắc; 5 – 3 ban bố Tổng động viên; 18 – 3 Trung Quốc tuyên bố rút quân.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/truong-sa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "17 – 2 – 1979",
+            "subtext": "600 000 quân Trung Quốc tấn công biên giới phía Bắc; 5 – 3 ban bố Tổng độn"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 4 – 1978",
+              "detail": "Ngày 23 – 12 – 1978, Quân đội nhân dân Việt Nam mở cuộc phản công tự vệ trên toàn tuyến biên giới Tây Nam, quét sạch quân xâm lược ra khỏi bờ cõi... Ngày 7 – 1 – 1979, Thủ đô Phnôm Pênh hoàn toàn giải phóng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "1984–1985",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Đặng Văn Bình: bước sang mốc 1984–1985, tôi chứng kiến Chiến sự ác liệt nhất tại mặt trận Vị Xuyên (10 – 1984 đến 3 – 1985). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước sang mốc 1984–1985, tôi chứng kiến Chiến sự ác liệt nhất tại mặt trận Vị Xuyên (10 – 1984 đến 3 – 1985). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-19-viet-nam-1976-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "1984–1985",
+            "subtext": "Chiến sự ác liệt nhất tại mặt trận Vị Xuyên (10 – 1984 đến 3 – 1985)"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận Bến Sỏi (22 – 12 – 1978), ngày 23 – 12 – 1978 ta phản công tự vệ và ngày 7 – 1 – 1979 phối hợp giải phóng Phnôm Pênh; năm 1989 rút bộ đội về nước.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "12 – 1986",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đặng Văn Bình: bước sang mốc 12 – 1986, tôi chứng kiến Đại hội VI đề ra đường lối Đổi mới toàn diện, trọng tâm là kinh tế (Tổng Bí thư Nguyễn Văn Linh). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước sang mốc 12 – 1986, tôi chứng kiến Đại hội VI đề ra đường lối Đổi mới toàn diện, trọng tâm là kinh tế (Tổng Bí thư Nguyễn Văn Linh). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-19-viet-nam-1976-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "12 – 1986",
+            "subtext": "Đại hội VI đề ra đường lối Đổi mới toàn diện, trọng tâm là kinh tế (Tổng B"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 7 – 1 – 1979",
+              "detail": "Đêm 16 rạng sáng 17 – 2 – 1979, khoảng 600 000 quân Trung Quốc tràn qua biên giới phía Bắc từ Phong Thổ (Lai Châu) đến Móng Cái (Quảng Ninh).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+          "durationSec": 11
+        },
+        {
+          "year": "14 – 3 – 1988",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Đặng Văn Bình: bước sang mốc 14 – 3 – 1988, tôi chứng kiến Trận chiến bảo vệ Gạc Ma – Len Đao – Cô Lin (Quần đảo Trường Sa): 64 chiến sĩ hi sinh, giữ được Cô Lin và Len Đao.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước sang mốc 14 – 3 – 1988, tôi chứng kiến Trận chiến bảo vệ Gạc Ma – Len Đao – Cô Lin (Quần đảo Trường Sa): 64 chiến sĩ hi sinh, giữ được Cô Lin và Len Đao.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "14 – 3 – 1988",
+            "subtext": "Trận chiến bảo vệ Gạc Ma – Len Đao – Cô Lin (Quần đảo Trường Sa): 64 chiến"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 17 – 2 – 1979",
+              "detail": "Từ năm 1975, Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam tiếp tục quản lí và thực thi chủ quyền đối với hai quần đảo Hoàng Sa và Trường Sa... 64 chiến sĩ Quân đội nhân dân Việt Nam đã anh dũng hi sinh khi bảo vệ đảo.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+          "durationSec": 11
+        },
+        {
+          "year": "1989–1991",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Đặng Văn Bình: bước sang mốc 1989–1991, tôi chứng kiến Năm 1989 xuất khẩu 1,5 triệu tấn gạo và rút bộ đội khỏi Cam-pu-chia; tháng 6 – 1991 Đại hội VII phát triển đường lối Đổi mới. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước sang mốc 1989–1991, tôi chứng kiến Năm 1989 xuất khẩu 1,5 triệu tấn gạo và rút bộ đội khỏi Cam-pu-chia; tháng 6 – 1991 Đại hội VII phát triển đường lối Đổi mới. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/phu-quoc/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "1989–1991",
+            "subtext": "Năm 1989 xuất khẩu 1,5 triệu tấn gạo và rút bộ đội khỏi Cam-pu-chia; tháng"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 – 3 – 1979 Tổng động viên; 18 – 3 – 1979 Trung Quốc tuyên bố rút quân; mặt trận Vị Xuyên ác liệt nhất từ 10 – 1984 đến 3 – 1985.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "21 – 11 – 1975",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đặng Văn Bình, Kỹ sư nông nghiệp tham gia công cuộc Đổi mới 1986. Từ ngày Tổng tuyển cử thống nhất đất nước 1976 tới những mùa lúa bội thu đầu tiên sau Đại hội VI năm 1986, tôi bắt đầu ghi chép lại giai đoạn 1975–1976. Sau ngày 30 – 4 – 1975, đất nước đã thống nhất về lãnh thổ nhưng vẫn tồn tại hai Chính phủ ở hai miền. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 21 – 11 – 1975: Hiệp thương chính trị thống nhất hai miền; ngày 25 – 4 – 1976 bầu cử Quốc hội chung. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 19. Việt Nam từ năm 1976 đến năm 1991\". Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Mười lăm năm sau ngày thống nhất (1976–1991) là giai đoạn lịch sử đặc biệt hào hùng và bản lĩnh: hoàn thành thống nhất Nhà nước (1976), kiên cường bảo vệ từng tấc đất biên giới Tây Nam, biên giới phía Bắc và Quần đảo Hoàng Sa, Quần đảo Trường Sa, đồng thời dũng cảm khởi.",
+          "narration": "Tôi là Đặng Văn Bình, Kỹ sư nông nghiệp tham gia công cuộc Đổi mới 1986. Từ ngày Tổng tuyển cử thống nhất đất nước 1976 tới những mùa lúa bội thu đầu tiên sau Đại hội VI năm 1986, tôi bắt đầu ghi chép lại giai đoạn 1975–1976. Sau ngày 30 – 4 – 1975, đất nước đã thống nhất về lãnh thổ nhưng vẫn tồn tại hai Chính phủ ở hai miền. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 21 – 11 – 1975: Hiệp thương chính trị thống nhất hai miền; ngày 25 – 4 – 1976 bầu cử Quốc hội chung. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 19. Việt Nam từ năm 1976 đến năm 1991\". Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Mười lăm năm sau ngày thống nhất (1976–1991) là giai đoạn lịch sử đặc biệt hào hùng và bản lĩnh: hoàn thành thống nhất Nhà nước (1976), kiên cường bảo vệ từng tấc đất biên giới Tây Nam, biên giới phía Bắc và Quần đảo Hoàng Sa, Quần đảo Trường Sa, đồng thời dũng cảm khởi.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước vào 1975–1976, tôi chứng kiến bối cảnh dẫn tới 1. hoàn thành thống nhất đất nước về mặt nhà nước (1975–1976). Sau ngày 30 – 4 – 1975, đất nước đã thống nhất về lãnh thổ nhưng vẫn tồn tại hai Chính phủ ở hai miền.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-19-viet-nam-1976-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "21 – 11 – 1975",
+            "subtext": "Sau ngày 30 – 4 – 1975, đất nước đã thống nhất về lãnh thổ nhưng vẫn tồn tại"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 21 – 11 – 1975",
+              "detail": "Sau ngày 30 – 4 – 1975, đất nước đã thống nhất về lãnh thổ nhưng vẫn tồn tại hai Chính phủ ở hai miền.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+          "durationSec": 82
+        },
+        {
+          "year": "21 – 11 – 1975",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1975–1976, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Thực hiện Nghị quyết Hội nghị lần thứ 24 (29 – 9 – 1975), Việt Nam tổ chức Hiệp thương chính trị thống nhất hai miền (21 – 11 – 1975) và bầu cử Quốc hội chung trong cả nước (25 – 4 – 1976). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 21 – 11 – 1975: Hiệp thương chính trị thống nhất hai miền; ngày 25 – 4 – 1976 bầu cử Quốc hội chung. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 4. Việt Nam từ năm 1945 đến năm 1991\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\".",
+          "narration": "Giữa tâm điểm của 1975–1976, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Thực hiện Nghị quyết Hội nghị lần thứ 24 (29 – 9 – 1975), Việt Nam tổ chức Hiệp thương chính trị thống nhất hai miền (21 – 11 – 1975) và bầu cử Quốc hội chung trong cả nước (25 – 4 – 1976). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 21 – 11 – 1975: Hiệp thương chính trị thống nhất hai miền; ngày 25 – 4 – 1976 bầu cử Quốc hội chung. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 4. Việt Nam từ năm 1945 đến năm 1991\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\".",
+          "quickSummaryNarration": "Giữa tâm điểm 21 – 11 – 1975, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Thực hiện Nghị quyết Hội nghị lần thứ 24 (29 – 9 – 1975), Việt Nam tổ chức Hiệp thương chính trị thống nhất hai miền (21 – 11 – 1975).",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "21 – 11 – 1975",
+            "subtext": "Mốc 21 – 11 – 1975: Hiệp thương chính trị thống nhất hai miền; ngày 25 – 4 –"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 21 – 11 – 1975",
+              "detail": "Thống nhất đất nước vừa là nguyện vọng tha thiết bậc nhất của đồng bào cả nước,... tạo ra sức mạnh mới, những thuận lợi mới để phát triển kinh tế, văn hoá và củng cố quốc phòng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất đất nước về mặt Nhà nước với tên nước Cộng hoà xã hội chủ nghĩa Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "21 – 11 – 1975",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1975–1976, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tháng 7 – 1976, Quốc hội khoá VI họp kì đầu tiên tại Hà Nội, quyết định tên nước là Cộng hoà xã hội chủ nghĩa Việt Nam, đổi tên thành phố Sài Gòn – Gia Định là Thành phố Hồ Chí Minh, quy định Quốc huy, Quốc kì, Quốc ca và bầu ra bộ máy lãnh đạo cao nhất của nước Việt Nam thống nhất. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất đất nước về mặt Nhà nước với tên nước Cộng hoà xã hội chủ nghĩa Việt Nam. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất đất nước về mặt Nhà nước.",
+          "narration": "Khi khép lại chặng đường 1975–1976, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tháng 7 – 1976, Quốc hội khoá VI họp kì đầu tiên tại Hà Nội, quyết định tên nước là Cộng hoà xã hội chủ nghĩa Việt Nam, đổi tên thành phố Sài Gòn – Gia Định là Thành phố Hồ Chí Minh, quy định Quốc huy, Quốc kì, Quốc ca và bầu ra bộ máy lãnh đạo cao nhất của nước Việt Nam thống nhất. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất đất nước về mặt Nhà nước với tên nước Cộng hoà xã hội chủ nghĩa Việt Nam. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất đất nước về mặt Nhà nước.",
+          "quickSummaryNarration": "Khép lại chặng 21 – 11 – 1975, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/phu-quoc/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Q"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất đất nước về mặt Nhà nước với tên nước Cộng hoà xã hội chủ nghĩa Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Kì họp đầu tiên của Quốc hội khoá VI (tháng 7 – 1976 tại Hà Nội) đã thông qua những quyết định trọng đại nào cho nước Việt Nam thống nhất? (Gợi ý thảo luận lớp học sau Chương 1. 1. Hoàn thành thống nhất đất nước về mặt Nhà nước (1975–1976))",
+            "discussionHint": "Hiệp thương chính trị (21 – 11 – 1975), bầu cử Quốc hội (25 – 4 – 1976) và Quốc hội khoá VI (7 – 1976) hoàn thành thống nhất đất nước về mặt Nhà nước với tên nước Cộng hoà xã hội chủ nghĩa Việt Nam.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 103–104 — Mục 1",
+          "durationSec": 76
+        },
+        {
+          "year": "7 – 1976",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. cuộc đấu tranh bảo vệ biên giới tây nam (1975–1979), tôi — Đặng Văn Bình — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1975–1979. Từ giữa năm 1975, quân Pôn Pốt ở Cam-pu-chia khiêu khích, đánh chiếm đảo Phú Quốc, đảo Thổ Chu (5 – 1975), mở rộng lấn chiếm từ năm 1977 và gây ra vụ thảm sát Ba Chúc (Tri Tôn, An Giang) tháng 4 – 1978 giết chết 3 157 người dân. Ngày 22 – 12 – 1978, 19 sư đoàn Pôn Pốt tiến công Bến Sỏi (Tây Ninh) và dọc tuyến biên giới Tây Nam. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 7 – 1976: Quốc hội khoá VI họp tại Hà Nội, quyết định tên nước Cộng hoà xã hội chủ nghĩa Việt Nam và Thành phố Hồ Chí Minh. Ghi chép thực tế quanh tôi cho thấy rõ: Tháng 7 – 1976, Quốc hội khoá VI họp kì đầu tiên tại Hà Nội. Quốc hội thông qua chính sách đối nội, đối ngoại của nước Việt Nam thống nhất.",
+          "narration": "Bước sang chương 2. cuộc đấu tranh bảo vệ biên giới tây nam (1975–1979), tôi — Đặng Văn Bình — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1975–1979. Từ giữa năm 1975, quân Pôn Pốt ở Cam-pu-chia khiêu khích, đánh chiếm đảo Phú Quốc, đảo Thổ Chu (5 – 1975), mở rộng lấn chiếm từ năm 1977 và gây ra vụ thảm sát Ba Chúc (Tri Tôn, An Giang) tháng 4 – 1978 giết chết 3 157 người dân. Ngày 22 – 12 – 1978, 19 sư đoàn Pôn Pốt tiến công Bến Sỏi (Tây Ninh) và dọc tuyến biên giới Tây Nam. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 7 – 1976: Quốc hội khoá VI họp tại Hà Nội, quyết định tên nước Cộng hoà xã hội chủ nghĩa Việt Nam và Thành phố Hồ Chí Minh. Ghi chép thực tế quanh tôi cho thấy rõ: Tháng 7 – 1976, Quốc hội khoá VI họp kì đầu tiên tại Hà Nội. Quốc hội thông qua chính sách đối nội, đối ngoại của nước Việt Nam thống nhất.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước vào 1975–1979, tôi chứng kiến bối cảnh dẫn tới 2. cuộc đấu tranh bảo vệ biên giới tây nam (1975–1979). Từ giữa năm 1975, quân Pôn Pốt ở Cam-pu-chia khiêu khích, đánh chiếm đảo Phú Quốc, đảo Thổ Chu (5 – 1975), mở rộng lấn chiếm từ năm.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-sa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "7 – 1976",
+            "subtext": "Từ giữa năm 1975, quân Pôn Pốt ở Cam-pu-chia khiêu khích, đánh chiếm đảo Phú"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 7 – 1976",
+              "detail": "Từ giữa năm 1975, quân Pôn Pốt ở Cam-pu-chia khiêu khích, đánh chiếm đảo Phú Quốc, đảo Thổ Chu (5 – 1975), mở rộng lấn chiếm từ năm 1977 và gây ra vụ thảm sát Ba Chúc (Tri Tôn, An Giang) tháng 4 – 1978 giết chết 3 157 người dân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+          "durationSec": 78
+        },
+        {
+          "year": "4 – 1978",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979)",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1975–1979, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 23 – 12 – 1978, Quân đội nhân dân Việt Nam mở cuộc phản công tự vệ, quét sạch quân xâm lược khỏi bờ cõi. Theo yêu cầu của Mặt trận Dân tộc Cứu nước Cam-pu-chia, quân đội Việt Nam phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô Phnôm Pênh ngày 7 – 1 – 1979, cứu nhân dân Cam-pu-chia khỏi nạn diệt chủng; đến năm 1989 bộ đội Việt Nam trở về nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 7 – 1976: Quốc hội khoá VI họp tại Hà Nội, quyết định tên nước Cộng hoà xã hội chủ nghĩa Việt Nam và Thành phố Hồ Chí Minh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 4 – 1978: Thảm sát Ba Chúc (3 157 người dân); ngày 23 – 12 – 1978 Quân đội nhân dân Việt Nam phản công tự vệ biên giới Tây Nam.",
+          "narration": "Giữa tâm điểm của 1975–1979, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 23 – 12 – 1978, Quân đội nhân dân Việt Nam mở cuộc phản công tự vệ, quét sạch quân xâm lược khỏi bờ cõi. Theo yêu cầu của Mặt trận Dân tộc Cứu nước Cam-pu-chia, quân đội Việt Nam phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô Phnôm Pênh ngày 7 – 1 – 1979, cứu nhân dân Cam-pu-chia khỏi nạn diệt chủng; đến năm 1989 bộ đội Việt Nam trở về nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 7 – 1976: Quốc hội khoá VI họp tại Hà Nội, quyết định tên nước Cộng hoà xã hội chủ nghĩa Việt Nam và Thành phố Hồ Chí Minh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 4 – 1978: Thảm sát Ba Chúc (3 157 người dân); ngày 23 – 12 – 1978 Quân đội nhân dân Việt Nam phản công tự vệ biên giới Tây Nam.",
+          "quickSummaryNarration": "Giữa tâm điểm 4 – 1978, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ngày 23 – 12 – 1978, Quân đội nhân dân Việt Nam mở cuộc phản công tự vệ, quét sạch quân xâm lược khỏi bờ cõi.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/truong-sa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "4 – 1978",
+            "subtext": "Mốc 7 – 1976: Quốc hội khoá VI họp tại Hà Nội, quyết định tên nước Cộng hoà "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 4 – 1978",
+              "detail": "Ngày 23 – 12 – 1978, Quân đội nhân dân Việt Nam mở cuộc phản công tự vệ trên toàn tuyến biên giới Tây Nam, quét sạch quân xâm lược ra khỏi bờ cõi... Ngày 7 – 1 – 1979, Thủ đô Phnôm Pênh hoàn toàn giải phóng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận Bến Sỏi (22 – 12 – 1978), ngày 23 – 12 – 1978 ta phản công tự vệ và ngày 7 – 1 – 1979 phối hợp giải phóng Phnôm Pênh; năm 1989 rút bộ đội về nước.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+          "durationSec": 76
+        },
+        {
+          "year": "4 – 1978",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1975–1979, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận Bến Sỏi (22 – 12 – 1978), ngày 23 – 12 – 1978 ta phản công tự vệ và ngày 7 – 1 – 1979 phối hợp giải phóng Phnôm Pênh; năm 1989 rút bộ đội về nước. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Phản công tự vệ bảo vệ biên giới Tây Nam và giúp nhân dân Cam-pu-chia thoát nạn diệt chủng. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Hãy trình bày những sự kiện chủ yếu đã diễn ra trong cuộc chiến đấu bảo vệ chủ quyền biển đảo của Việt Nam vào năm 1988.",
+          "narration": "Khi khép lại chặng đường 1975–1979, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận Bến Sỏi (22 – 12 – 1978), ngày 23 – 12 – 1978 ta phản công tự vệ và ngày 7 – 1 – 1979 phối hợp giải phóng Phnôm Pênh; năm 1989 rút bộ đội về nước. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Phản công tự vệ bảo vệ biên giới Tây Nam và giúp nhân dân Cam-pu-chia thoát nạn diệt chủng. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Hãy trình bày những sự kiện chủ yếu đã diễn ra trong cuộc chiến đấu bảo vệ chủ quyền biển đảo của Việt Nam vào năm 1988.",
+          "quickSummaryNarration": "Khép lại chặng 4 – 1978, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận Bến Sỏi (22 – 12 – 1978), ngày 23 – 12 – 1978 ta.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-19-viet-nam-1976-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận Bến Sỏi (22 – 12 – 1978), ngày 23 – 12 – 1978 ta phản công tự vệ và ngày 7 – 1 – 1979 phối hợp giải phóng Phnôm Pênh; năm 1989 rút bộ đội về nước.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện nào ngày 7 – 1 – 1979 đánh dấu thắng lợi lịch sử của Quân đội nhân dân Việt Nam phối hợp cùng lực lượng cách mạng Cam-pu-chia? (Gợi ý thảo luận lớp học sau Chương 2. 2. Cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979))",
+            "discussionHint": "Biên giới Tây Nam: sau thảm sát Ba Chúc (4 – 1978, 3 157 người dân) và trận Bến Sỏi (22 – 12 – 1978), ngày 23 – 12 – 1978 ta phản công tự vệ và ngày 7 – 1 – 1979 phối hợp giải phóng Phnôm Pênh; năm 1989 rút bộ đội về nước.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 104–105 — Mục 2a",
+          "durationSec": 70
+        },
+        {
+          "year": "7 – 1 – 1979",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. 3. bảo vệ biên giới phía bắc (1979–1989) và chủ quyền biển đảo (hoàng sa, trường sa), tôi — Đặng Văn Bình — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1979–1989. Đêm 16 rạng sáng 17 – 2 – 1979, khoảng 600 000 quân Trung Quốc tràn qua biên giới phía Bắc từ Phong Thổ (Lai Châu) đến Móng Cái (Quảng Ninh). Quân dân sáu tỉnh biên giới đánh trả quyết liệt gần 20 ngày, làm phá sản kế hoạch “đánh nhanh, chiếm nhanh”. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 7 – 1 – 1979: Phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô Phnôm Pênh. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 19.5: Lược đồ cuộc tiến công của quân Trung Quốc (1979 – 1989) vào biên giới phía Bắc Việt Nam.",
+          "narration": "Bước sang chương 3. 3. bảo vệ biên giới phía bắc (1979–1989) và chủ quyền biển đảo (hoàng sa, trường sa), tôi — Đặng Văn Bình — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1979–1989. Đêm 16 rạng sáng 17 – 2 – 1979, khoảng 600 000 quân Trung Quốc tràn qua biên giới phía Bắc từ Phong Thổ (Lai Châu) đến Móng Cái (Quảng Ninh). Quân dân sáu tỉnh biên giới đánh trả quyết liệt gần 20 ngày, làm phá sản kế hoạch “đánh nhanh, chiếm nhanh”. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 7 – 1 – 1979: Phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô Phnôm Pênh. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 19.5: Lược đồ cuộc tiến công của quân Trung Quốc (1979 – 1989) vào biên giới phía Bắc Việt Nam.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước vào 1979–1989, tôi chứng kiến bối cảnh dẫn tới 3. bảo vệ biên giới phía bắc (1979–1989) và chủ quyền biển đảo (hoàng sa, trường sa). Đêm 16 rạng sáng 17 – 2 – 1979, khoảng 600 000 quân Trung Quốc tràn qua biên giới phía Bắc từ.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-19-viet-nam-1976-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "7 – 1 – 1979",
+            "subtext": "Đêm 16 rạng sáng 17 – 2 – 1979, khoảng 600 000 quân Trung Quốc tràn qua biên"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 7 – 1 – 1979",
+              "detail": "Đêm 16 rạng sáng 17 – 2 – 1979, khoảng 600 000 quân Trung Quốc tràn qua biên giới phía Bắc từ Phong Thổ (Lai Châu) đến Móng Cái (Quảng Ninh).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+          "durationSec": 66
+        },
+        {
+          "year": "17 – 2 – 1979",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa)",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1979–1989, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 5 – 3 – 1979 Việt Nam ban bố lệnh Tổng động viên; Hội nghị quốc tế tại Hen-xin-ki (6 đến 8 – 3 – 1979) ủng hộ Việt Nam; ngày 18 – 3 – 1979 Trung Quốc tuyên bố rút quân. Tuy vậy, chiến sự vẫn kéo dài 10 năm (1979–1989), ác liệt nhất tại mặt trận Vị Xuyên (Hà Tuyên) từ 10 – 1984 đến 3 – 1985 với lời thề “Sống bám đá, chết hoá đá, thành bất tử”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 7 – 1 – 1979: Phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô Phnôm Pênh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 17 – 2 – 1979: 600 000 quân Trung Quốc tấn công biên giới phía Bắc; 5 – 3 ban bố Tổng động viên; 18 – 3 Trung Quốc tuyên bố rút quân.",
+          "narration": "Giữa tâm điểm của 1979–1989, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 5 – 3 – 1979 Việt Nam ban bố lệnh Tổng động viên; Hội nghị quốc tế tại Hen-xin-ki (6 đến 8 – 3 – 1979) ủng hộ Việt Nam; ngày 18 – 3 – 1979 Trung Quốc tuyên bố rút quân. Tuy vậy, chiến sự vẫn kéo dài 10 năm (1979–1989), ác liệt nhất tại mặt trận Vị Xuyên (Hà Tuyên) từ 10 – 1984 đến 3 – 1985 với lời thề “Sống bám đá, chết hoá đá, thành bất tử”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 7 – 1 – 1979: Phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô Phnôm Pênh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 17 – 2 – 1979: 600 000 quân Trung Quốc tấn công biên giới phía Bắc; 5 – 3 ban bố Tổng động viên; 18 – 3 Trung Quốc tuyên bố rút quân.",
+          "quickSummaryNarration": "Giữa tâm điểm 17 – 2 – 1979, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ngày 5 – 3 – 1979 Việt Nam ban bố lệnh Tổng động viên; Hội nghị quốc tế tại Hen-xin-ki (6 đến 8 – 3 – 1979) ủng hộ Việt Nam.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "17 – 2 – 1979",
+            "subtext": "Mốc 7 – 1 – 1979: Phối hợp lực lượng cách mạng Cam-pu-chia giải phóng Thủ đô"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 17 – 2 – 1979",
+              "detail": "Từ năm 1975, Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam tiếp tục quản lí và thực thi chủ quyền đối với hai quần đảo Hoàng Sa và Trường Sa... 64 chiến sĩ Quân đội nhân dân Việt Nam đã anh dũng hi sinh khi bảo vệ đảo.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 – 3 – 1979 Tổng động viên; 18 – 3 – 1979 Trung Quốc tuyên bố rút quân; mặt trận Vị Xuyên ác liệt nhất từ 10 – 1984 đến 3 – 1985.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+          "durationSec": 75
+        },
+        {
+          "year": "17 – 2 – 1979",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1979–1989, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trên biển, từ năm 1975 Nhà nước thực thi chủ quyền đối với Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà). Sáng 14 – 3 – 1988, tại cụm đảo Gạc Ma – Len Đao – Cô Lin, quân Trung Quốc bắn chìm tàu HQ 604 và 605, 64 chiến sĩ Việt Nam anh dũng hi sinh; tàu HQ 505 lao lên bãi giữ đảo Cô Lin và ta giữ được đảo Len Đao. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 – 3 – 1979 Tổng động viên; 18 – 3 – 1979 Trung Quốc tuyên bố rút quân; mặt trận Vị Xuyên ác liệt nhất từ 10 – 1984 đến 3 – 1985.",
+          "narration": "Khi khép lại chặng đường 1979–1989, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trên biển, từ năm 1975 Nhà nước thực thi chủ quyền đối với Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà). Sáng 14 – 3 – 1988, tại cụm đảo Gạc Ma – Len Đao – Cô Lin, quân Trung Quốc bắn chìm tàu HQ 604 và 605, 64 chiến sĩ Việt Nam anh dũng hi sinh; tàu HQ 505 lao lên bãi giữ đảo Cô Lin và ta giữ được đảo Len Đao. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 – 3 – 1979 Tổng động viên; 18 – 3 – 1979 Trung Quốc tuyên bố rút quân; mặt trận Vị Xuyên ác liệt nhất từ 10 – 1984 đến 3 – 1985.",
+          "quickSummaryNarration": "Khép lại chặng 17 – 2 – 1979, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 – 3 – 1979 Tổng động viên; 18 – 3 – 1979.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/phu-quoc/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 –"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 – 3 – 1979 Tổng động viên; 18 – 3 – 1979 Trung Quốc tuyên bố rút quân; mặt trận Vị Xuyên ác liệt nhất từ 10 – 1984 đến 3 – 1985.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện ngày 14 – 3 – 1988 tại cụm đảo chìm Gạc Ma – Len Đao – Cô Lin thuộc Quần đảo Trường Sa đã diễn ra với kết quả nào sau đây? (Gợi ý thảo luận lớp học sau Chương 3. 3. Bảo vệ biên giới phía Bắc (1979–1989) và chủ quyền biển đảo (Hoàng Sa, Trường Sa))",
+            "discussionHint": "Biên giới phía Bắc: ngày 17 – 2 – 1979 đánh trả 600 000 quân Trung Quốc; 5 – 3 – 1979 Tổng động viên; 18 – 3 – 1979 Trung Quốc tuyên bố rút quân; mặt trận Vị Xuyên ác liệt nhất từ 10 – 1984 đến 3 – 1985.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 105–107 — Mục 2b & 2c",
+          "durationSec": 69
+        },
+        {
+          "year": "1984–1985",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Tình hình chính trị, kinh tế, xã hội Việt Nam (1976–1985)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "4. Tình hình chính trị, kinh tế, xã hội Việt Nam (1976–1985) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. tình hình chính trị, kinh tế, xã hội việt nam (1976–1985), tôi — Đặng Văn Bình — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1976–1985. Qua hai kế hoạch 5 năm (1976–1980 và 1981–1985), cả nước đạt nhiều thành tựu: đến 1980 tăng thêm gần 2 triệu ha đất nông nghiệp, khôi phục tuyến đường sắt Hà Nội – Thành phố Hồ Chí Minh (đoàn tàu Thống nhất 4 – 1 – 1977), cải tạo gần 1 500 nhà máy, khởi công thuỷ điện Hoà Bình (1979). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1984–1985: Chiến sự ác liệt nhất tại mặt trận Vị Xuyên (10 – 1984 đến 3 – 1985). Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 19.8: Vị trí Len Đao, Gạc Ma và Cô Lin trong cụm đảo Sinh Tồn thuộc quần đảo Trường Sa *(trên lược đồ: Đá Cô Lin, Đá Len Đao, Đá Gạc Ma; khoảng cách Đá Cô Lin – Đá Len Đao 6,5 hải lí, Đá Cô Lin – Đá Gạc Ma 3,6 hải lí, Đá Gạc Ma – Đá Len Đao 6 hải lí)*.",
+          "narration": "Bước sang chương 4. tình hình chính trị, kinh tế, xã hội việt nam (1976–1985), tôi — Đặng Văn Bình — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1976–1985. Qua hai kế hoạch 5 năm (1976–1980 và 1981–1985), cả nước đạt nhiều thành tựu: đến 1980 tăng thêm gần 2 triệu ha đất nông nghiệp, khôi phục tuyến đường sắt Hà Nội – Thành phố Hồ Chí Minh (đoàn tàu Thống nhất 4 – 1 – 1977), cải tạo gần 1 500 nhà máy, khởi công thuỷ điện Hoà Bình (1979). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1984–1985: Chiến sự ác liệt nhất tại mặt trận Vị Xuyên (10 – 1984 đến 3 – 1985). Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 19.8: Vị trí Len Đao, Gạc Ma và Cô Lin trong cụm đảo Sinh Tồn thuộc quần đảo Trường Sa *(trên lược đồ: Đá Cô Lin, Đá Len Đao, Đá Gạc Ma; khoảng cách Đá Cô Lin – Đá Len Đao 6,5 hải lí, Đá Cô Lin – Đá Gạc Ma 3,6 hải lí, Đá Gạc Ma – Đá Len Đao 6 hải lí)*.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước vào 1976–1985, tôi chứng kiến bối cảnh dẫn tới 4. tình hình chính trị, kinh tế, xã hội việt nam (1976–1985). Qua hai kế hoạch 5 năm (1976–1980 và 1981–1985), cả nước đạt nhiều thành tựu: đến 1980 tăng thêm gần 2 triệu ha đất nông nghiệp, khôi.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-sa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1984–1985",
+            "subtext": "Qua hai kế hoạch 5 năm (1976–1980 và 1981–1985), cả nước đạt nhiều thành tựu"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1984–1985",
+              "detail": "Qua hai kế hoạch 5 năm (1976–1980 và 1981–1985), cả nước đạt nhiều thành tựu: đến 1980 tăng thêm gần 2 triệu ha đất nông nghiệp, khôi phục tuyến đường sắt Hà Nội – Thành phố Hồ Chí Minh (đoàn tàu Thống nhất 4 – 1 – 1977), cải tạo gần 1 500 nhà máy, khởi công thuỷ điện Hoà Bình (1979).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 107–108 — Mục 3",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 107–108 — Mục 3",
+          "durationSec": 82
+        },
+        {
+          "year": "12 – 1986",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Tình hình chính trị, kinh tế, xã hội Việt Nam (1976–1985)",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "4. Tình hình chính trị, kinh tế, xã hội Việt Nam (1976–1985) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1976–1985, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giai đoạn 1981–1985, sản xuất lương thực tăng bình quân 17 triệu tấn/năm (so với 13,4 triệu tấn giai đoạn trước), công nghiệp tăng 9,5%/năm (so với 0,6%), số người đi học tăng từ 13 triệu (1976–1977) lên 15 triệu (1979–1980). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1984–1985: Chiến sự ác liệt nhất tại mặt trận Vị Xuyên (10 – 1984 đến 3 – 1985). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 12 – 1986: Đại hội VI đề ra đường lối Đổi mới toàn diện, trọng tâm là kinh tế (Tổng Bí thư Nguyễn Văn Linh). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 19.9: Tàu HQ 505 thời gian trước khi xảy ra trận chiến, 14 – 3 – 1988.",
+          "narration": "Giữa tâm điểm của 1976–1985, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giai đoạn 1981–1985, sản xuất lương thực tăng bình quân 17 triệu tấn/năm (so với 13,4 triệu tấn giai đoạn trước), công nghiệp tăng 9,5%/năm (so với 0,6%), số người đi học tăng từ 13 triệu (1976–1977) lên 15 triệu (1979–1980). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1984–1985: Chiến sự ác liệt nhất tại mặt trận Vị Xuyên (10 – 1984 đến 3 – 1985). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 12 – 1986: Đại hội VI đề ra đường lối Đổi mới toàn diện, trọng tâm là kinh tế (Tổng Bí thư Nguyễn Văn Linh). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 19.9: Tàu HQ 505 thời gian trước khi xảy ra trận chiến, 14 – 3 – 1988.",
+          "quickSummaryNarration": "Giữa tâm điểm 12 – 1986, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Giai đoạn 1981–1985, sản xuất lương thực tăng bình quân 17 triệu tấn/năm (so với 13,4 triệu tấn giai đoạn trước), công nghiệp tăng 9,5%/năm (so với 0,6%), số người đi học tăng.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/truong-sa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "12 – 1986",
+            "subtext": "Mốc 1984–1985: Chiến sự ác liệt nhất tại mặt trận Vị Xuyên (10 – 1984 đến 3 "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 12 – 1986",
+              "detail": "Nhìn chung, chúng ta chưa thực hiện được mục tiêu do Đại hội lần thứ V đề ra là về cơ bản ổn định tình hình kinh tế – xã hội, ổn định đời sống của nhân dân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 107–108 — Mục 3",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chủ quyền biển đảo: thực thi liên tục chủ quyền Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà); ngày 14 – 3 – 1988, 64 chiến sĩ anh dũng hi sinh bảo vệ Gạc Ma – Len Đao – Cô Lin, tàu HQ 505 giữ đảo Cô Lin và ta giữ được đảo Len Đao.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 107–108 — Mục 3",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 107–108 — Mục 3",
+          "durationSec": 66
+        },
+        {
+          "year": "12 – 1986",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Tình hình chính trị, kinh tế, xã hội Việt Nam (1976–1985)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "4. Tình hình chính trị, kinh tế, xã hội Việt Nam (1976–1985) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1976–1985, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tuy nhiên, do cơ chế kế hoạch hoá tập trung bao cấp cùng chế độ tem phiếu, đời sống nhân dân vẫn thiếu thốn và chưa đạt mục tiêu ổn định của Đại hội V. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chủ quyền biển đảo: thực thi liên tục chủ quyền Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà); ngày 14 – 3 – 1988, 64 chiến sĩ anh dũng hi sinh bảo vệ Gạc Ma – Len Đao – Cô Lin, tàu HQ 505 giữ đảo Cô Lin và ta giữ được đảo Len Đao. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Thành tựu khôi phục bước đầu và những khó khăn của cơ chế kế hoạch hoá tập trung bao cấp.",
+          "narration": "Khi khép lại chặng đường 1976–1985, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Tuy nhiên, do cơ chế kế hoạch hoá tập trung bao cấp cùng chế độ tem phiếu, đời sống nhân dân vẫn thiếu thốn và chưa đạt mục tiêu ổn định của Đại hội V. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chủ quyền biển đảo: thực thi liên tục chủ quyền Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà); ngày 14 – 3 – 1988, 64 chiến sĩ anh dũng hi sinh bảo vệ Gạc Ma – Len Đao – Cô Lin, tàu HQ 505 giữ đảo Cô Lin và ta giữ được đảo Len Đao. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Thành tựu khôi phục bước đầu và những khó khăn của cơ chế kế hoạch hoá tập trung bao cấp.",
+          "quickSummaryNarration": "Khép lại chặng 12 – 1986, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chủ quyền biển đảo: thực thi liên tục chủ quyền Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà); ngày 14 – 3 – 1988, 64 chiến sĩ.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-19-viet-nam-1976-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Chủ quyền biển đảo: thực thi liên tục chủ quyền Quần đảo Hoàng Sa (Đà Nẵng) "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Chủ quyền biển đảo: thực thi liên tục chủ quyền Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà); ngày 14 – 3 – 1988, 64 chiến sĩ anh dũng hi sinh bảo vệ Gạc Ma – Len Đao – Cô Lin, tàu HQ 505 giữ đảo Cô Lin và ta giữ được đảo Len Đao.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 107–108 — Mục 3",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao Đảng Cộng sản Việt Nam quyết định đề ra đường lối Đổi mới tại Đại hội toàn quốc lần thứ VI (tháng 12 – 1986)? (Gợi ý thảo luận lớp học sau Chương 4. 4. Tình hình chính trị, kinh tế, xã hội Việt Nam (1976–1985))",
+            "discussionHint": "Chủ quyền biển đảo: thực thi liên tục chủ quyền Quần đảo Hoàng Sa (Đà Nẵng) và Quần đảo Trường Sa (Khánh Hoà); ngày 14 – 3 – 1988, 64 chiến sĩ anh dũng hi sinh bảo vệ Gạc Ma – Len Đao – Cô Lin, tàu HQ 505 giữ đảo Cô Lin và ta giữ được đảo Len Đao.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 107–108 — Mục 3",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 107–108 — Mục 3",
+          "durationSec": 69
+        },
+        {
+          "year": "14 – 3 – 1988",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "5. Công cuộc Đổi mới từ năm 1986 đến năm 1991 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. công cuộc đổi mới từ năm 1986 đến năm 1991, tôi — Đặng Văn Bình — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1986–1991. Trước biến động thế giới (cách mạng khoa học – kĩ thuật, Trung Quốc cải cách mở cửa 1978, Liên Xô cải tổ 1985) và khó khăn sau 10 năm xây dựng chủ nghĩa xã hội, Đại hội VI (12 – 1986) đề ra đường lối Đổi mới toàn diện và đồng bộ, trọng tâm là đổi mới kinh tế: xoá bỏ cơ chế tập trung quan liêu bao cấp, hình thành cơ chế thị trường, phát triển kinh tế hàng hoá nhiều thành phần theo định hướng xã hội chủ nghĩa, mở rộng kinh tế đối ngoại, đi đôi với xây dựng Nhà nước pháp quyền và nền dân chủ xã hội chủ nghĩa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 14 – 3 – 1988: Trận chiến bảo vệ Gạc Ma – Len Đao – Cô Lin (Quần đảo Trường Sa): 64 chiến sĩ hi sinh, giữ được Cô Lin và Len Đao.",
+          "narration": "Bước sang chương 5. công cuộc đổi mới từ năm 1986 đến năm 1991, tôi — Đặng Văn Bình — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1986–1991. Trước biến động thế giới (cách mạng khoa học – kĩ thuật, Trung Quốc cải cách mở cửa 1978, Liên Xô cải tổ 1985) và khó khăn sau 10 năm xây dựng chủ nghĩa xã hội, Đại hội VI (12 – 1986) đề ra đường lối Đổi mới toàn diện và đồng bộ, trọng tâm là đổi mới kinh tế: xoá bỏ cơ chế tập trung quan liêu bao cấp, hình thành cơ chế thị trường, phát triển kinh tế hàng hoá nhiều thành phần theo định hướng xã hội chủ nghĩa, mở rộng kinh tế đối ngoại, đi đôi với xây dựng Nhà nước pháp quyền và nền dân chủ xã hội chủ nghĩa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 14 – 3 – 1988: Trận chiến bảo vệ Gạc Ma – Len Đao – Cô Lin (Quần đảo Trường Sa): 64 chiến sĩ hi sinh, giữ được Cô Lin và Len Đao.",
+          "quickSummaryNarration": "Tôi là Đặng Văn Bình: bước vào 1986–1991, tôi chứng kiến bối cảnh dẫn tới 5. công cuộc đổi mới từ năm 1986 đến năm 1991. Trước biến động thế giới (cách mạng khoa học – kĩ thuật, Trung Quốc cải cách mở cửa 1978, Liên Xô cải tổ 1985) và khó khăn sau.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-19-viet-nam-1976-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "14 – 3 – 1988",
+            "subtext": "Trước biến động thế giới (cách mạng khoa học – kĩ thuật, Trung Quốc cải cách"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 14 – 3 – 1988",
+              "detail": "Trước biến động thế giới (cách mạng khoa học – kĩ thuật, Trung Quốc cải cách mở cửa 1978, Liên Xô cải tổ 1985) và khó khăn sau 10 năm xây dựng chủ nghĩa xã hội, Đại hội VI (12 – 1986) đề ra đường lối Đổi mới toàn diện và đồng bộ, trọng tâm là đổi mới kinh tế: xoá bỏ cơ chế tập trung quan liêu bao cấp, hình thành cơ chế thị trường, phát triển kinh tế hàng hoá nhiều thành phần theo định hướng xã hội chủ nghĩa, mở rộng kinh tế đối ngoại, đi đôi với xây dựng Nhà nước pháp quyền và nền dân chủ xã hội chủ nghĩa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "durationSec": 79
+        },
+        {
+          "year": "1989–1991",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "5. Công cuộc Đổi mới từ năm 1986 đến năm 1991 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1986–1991, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tổng Bí thư Nguyễn Văn Linh (1915–1998) cùng loạt bài “Những việc cần làm ngay” lãnh đạo quyết liệt Đổi mới, tiếp tục được bổ sung tại Đại hội VII (6 – 1991). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 14 – 3 – 1988: Trận chiến bảo vệ Gạc Ma – Len Đao – Cô Lin (Quần đảo Trường Sa): 64 chiến sĩ hi sinh, giữ được Cô Lin và Len Đao. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1989–1991: Năm 1989 xuất khẩu 1,5 triệu tấn gạo và rút bộ đội khỏi Cam-pu-chia; tháng 6 – 1991 Đại hội VII phát triển đường lối Đổi mới. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: *Người dân mua sắm Tết theo chế độ tem phiếu vào những năm đầu thập niên 80 của thế kỉ XX*.",
+          "narration": "Giữa tâm điểm của 1986–1991, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tổng Bí thư Nguyễn Văn Linh (1915–1998) cùng loạt bài “Những việc cần làm ngay” lãnh đạo quyết liệt Đổi mới, tiếp tục được bổ sung tại Đại hội VII (6 – 1991). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 14 – 3 – 1988: Trận chiến bảo vệ Gạc Ma – Len Đao – Cô Lin (Quần đảo Trường Sa): 64 chiến sĩ hi sinh, giữ được Cô Lin và Len Đao. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1989–1991: Năm 1989 xuất khẩu 1,5 triệu tấn gạo và rút bộ đội khỏi Cam-pu-chia; tháng 6 – 1991 Đại hội VII phát triển đường lối Đổi mới. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: *Người dân mua sắm Tết theo chế độ tem phiếu vào những năm đầu thập niên 80 của thế kỉ XX*.",
+          "quickSummaryNarration": "Giữa tâm điểm 1989–1991, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Tổng Bí thư Nguyễn Văn Linh (1915–1998) cùng loạt bài “Những việc cần làm ngay” lãnh đạo quyết liệt Đổi mới, tiếp tục được bổ sung tại Đại hội VII (6 – 1991).",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1989–1991",
+            "subtext": "Mốc 14 – 3 – 1988: Trận chiến bảo vệ Gạc Ma – Len Đao – Cô Lin (Quần đảo Trư"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1989–1991",
+              "detail": "Từ chỗ nhân dân không đủ lương thực, đến năm 1989, Việt Nam đã có đủ gạo dự trữ và xuất khẩu 1,5 triệu tấn, trở thành một trong những nước xuất khẩu gạo hàng đầu trên thế giới (sau Thái Lan và Mỹ).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "durationSec": 71
+        },
+        {
+          "year": "1989–1991",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "5. Công cuộc Đổi mới từ năm 1986 đến năm 1991 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1986–1991, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Thực hiện ba chương trình kinh tế, năm 1989 Việt Nam đủ gạo dự trữ và xuất khẩu 1,5 triệu tấn gạo (đứng hàng đầu thế giới sau Thái Lan và Mỹ), hàng tiêu dùng đa dạng, kinh tế đối ngoại phát triển; tuy vẫn còn hạn chế về mất cân đối kinh tế, lạm phát cao, thiếu việc làm và tiền lương chưa hợp lí. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đại hội VI (12 – 1986) mở ra công cuộc Đổi mới với bước ngoặt xuất khẩu 1,5 triệu tấn gạo năm 1989.",
+          "narration": "Khi khép lại chặng đường 1986–1991, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Thực hiện ba chương trình kinh tế, năm 1989 Việt Nam đủ gạo dự trữ và xuất khẩu 1,5 triệu tấn gạo (đứng hàng đầu thế giới sau Thái Lan và Mỹ), hàng tiêu dùng đa dạng, kinh tế đối ngoại phát triển; tuy vẫn còn hạn chế về mất cân đối kinh tế, lạm phát cao, thiếu việc làm và tiền lương chưa hợp lí. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đại hội VI (12 – 1986) mở ra công cuộc Đổi mới với bước ngoặt xuất khẩu 1,5 triệu tấn gạo năm 1989.",
+          "quickSummaryNarration": "Khép lại chặng 1989–1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/phu-quoc/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Thành tựu nổi bật nào trong giai đoạn đầu thực hiện Đổi mới (1986–1991) đã giải quyết căn bản tình trạng thiếu ăn kéo dài trước đó? (Gợi ý thảo luận lớp học sau Chương 5. 5. Công cuộc Đổi mới từ năm 1986 đến năm 1991)",
+            "discussionHint": "Giai đoạn 1976–1985 đạt thành tựu về đường sắt Thống nhất (1977), thuỷ điện Hoà Bình (1979), 17 triệu tấn lương thực, 15 triệu người đi học nhưng gặp khủng hoảng dưới cơ chế bao cấp, tem phiếu.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 19, trang 108–109 — Mục 4",
+          "durationSec": 74
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 18,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 7,
+    "totalMin": 40
   }
 }
