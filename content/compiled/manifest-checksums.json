@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 37,
-  "totalBytes": 4986928,
+  "totalBytes": 5459656,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -29,20 +29,20 @@
       "bytes": 187012
     },
     "lessons/bai-13-chau-a-1945-1991.json": {
-      "sha256": "1f100813252be18333d22cd7787ffe53f04771a15663863fb6ab7a7f88b7f65d",
-      "bytes": 100213
+      "sha256": "2244d31af59285b4ffa1176bb54856a4d26eb26cca5ac9b00cd9580c7c901d52",
+      "bytes": 240706
     },
     "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.json": {
-      "sha256": "c5be4567594a7a8014617337bdb74ea98749f798e28fcae675f8972d998a2b40",
-      "bytes": 77581
+      "sha256": "a231ba1867204f5241289b506990a7dcb4adedd4aef881f7179f95a7e7a64600",
+      "bytes": 187938
     },
     "lessons/bai-15-khang-chien-chong-phap-1946-1950.json": {
-      "sha256": "11a202b38b4ba3f90e040ece0d7d91490795209053e24128fc4822f3d606c239",
-      "bytes": 84395
+      "sha256": "b6d878624b633ec71d746c6bd000f292d1425e56d910794c75a30421484f7ab2",
+      "bytes": 194021
     },
     "lessons/bai-16-khang-chien-chong-phap-1951-1954.json": {
-      "sha256": "237aecda8893094a86894336537746a0e98f0dd2bc96deb08116ad690fd33ca1",
-      "bytes": 93393
+      "sha256": "962da7b7bed4adad05f870517865c9ab27af4373c6535a05c0ebd76b9c885ca3",
+      "bytes": 205645
     },
     "lessons/bai-17-viet-nam-1954-1965.json": {
       "sha256": "2d9ff09e245bc834f057db2159868997bfb1c4ade1bd22167f95afc532b9737d",

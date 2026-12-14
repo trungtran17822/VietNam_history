@@ -138,27 +138,43 @@
     {
       "batch": 4,
       "range": "13-16",
-      "status": "pending",
+      "status": "done",
       "lessons": [
         {
           "id": "bai-13-chau-a-1945-1991",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Kên-ji Ta-na-ka",
+          "scenes40m": 15,
+          "avgWords": 184,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Trần Thị Lan",
+          "scenes40m": 15,
+          "avgWords": 179,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-15-khang-chien-chong-phap-1946-1950",
           "mode": "hybrid_3d_plus_pov",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Vũ Đình Khang",
+          "scenes40m": 15,
+          "avgWords": 177,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-16-khang-chien-chong-phap-1951-1954",
           "mode": "hybrid_3d_plus_pov",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Nguyễn Minh Tuấn",
+          "scenes40m": 15,
+          "avgWords": 167,
+          "estimatedTotalMin": 40
         }
       ]
     },
