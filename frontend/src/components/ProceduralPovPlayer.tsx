@@ -4,9 +4,9 @@
  * - Real WebP illustrated scenes with GPU Ken Burns transform, zero crude geometric blocks, zero heavy blur.
  * - Acquires RAM Time-Multiplexing slot via `resourceArbiter` (suspends Edge-AI Worker to 0MB).
  */
-import { ChevronLeft, ChevronRight, Pause, Play, Volume2, VolumeX } from 'lucide-react';
+import { ChevronLeft, ChevronRight, MessageSquare, Pause, Play, Volume2, VolumeX, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import type { ProceduralPov } from '@schemas/index';
+import type { ChapterCheckpoint, ProceduralPov } from '@schemas/index';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { loadCompiledLesson } from '../data/contentLoader';
 import { buildUniqueFallbackSvgDataUri, getLessonCoverUrl } from '../lib/illustration';
@@ -19,6 +19,9 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
   const [pov, setPov] = useState<ProceduralPov | null>(null);
   const [sceneIdx, setSceneIdx] = useState(0);
   const [playing, setPlaying] = useState(false);
+  const [pacingMode, setPacingMode] = useState<'class40m' | 'quick'>('class40m');
+  const [activeCheckpoint, setActiveCheckpoint] = useState<ChapterCheckpoint | null>(null);
+  const [showHint, setShowHint] = useState(false);
   const [imgFallback, setImgFallback] = useState(false);
   const ttsEnabled = isFeatureEnabled('enableOnDeviceTts');
   const [ttsOn, setTtsOn] = useState(false);
@@ -77,11 +80,18 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
 
   useEffect(() => {
     setImgFallback(false);
+    setActiveCheckpoint(null);
+    setShowHint(false);
   }, [lessonId, sceneIdx]);
 
+  const subtitleText =
+    pacingMode === 'quick'
+      ? activeScene?.quickSummaryNarration || activeSubtitle?.text || activeScene?.title || ''
+      : activeSubtitle?.text || activeScene?.title || '';
+
   useEffect(() => {
-    if (!ttsEnabled || !ttsOn || !activeScene) return;
-    const textToSpeak = `${activeScene.timeLabel}. ${activeSubtitle?.text ?? activeScene.title}`;
+    if (!ttsEnabled || !ttsOn || !activeScene || activeCheckpoint) return;
+    const textToSpeak = `${activeScene.timeLabel}. ${subtitleText}`;
     ttsEngine.setRate(ttsRate);
     void ttsEngine
       .loadManifest(`${import.meta.env.BASE_URL}compiled/tts-manifest.json`)
@@ -89,18 +99,25 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
     return () => {
       ttsEngine.stop();
     };
-  }, [ttsEnabled, ttsOn, ttsRate, lessonId, activeScene, activeSubtitle]);
+  }, [ttsEnabled, ttsOn, ttsRate, lessonId, activeScene, subtitleText, activeCheckpoint]);
 
   useEffect(() => {
-    if (!playing || !activeScene || scenes.length <= 1) return;
-    const ms = Math.max(4000, Math.round((activeScene.durationSec * 1000) / ttsRate));
+    if (!playing || !activeScene || activeCheckpoint || scenes.length <= 1) return;
+    const baseSec = pacingMode === 'quick' ? Math.min(12, activeScene.durationSec) : activeScene.durationSec;
+    const ms = Math.max(4000, Math.round((baseSec * 1000) / ttsRate));
     const timer = window.setTimeout(() => {
       if (document.hidden) return;
+      if (pacingMode === 'class40m' && activeScene.chapterCheckpoint) {
+        setPlaying(false);
+        setActiveCheckpoint(activeScene.chapterCheckpoint);
+        setShowHint(false);
+        return;
+      }
       if (sceneIdx >= scenes.length - 1) setPlaying(false);
       else setSceneIdx((i) => i + 1);
     }, ms);
     return () => window.clearTimeout(timer);
-  }, [playing, activeScene, sceneIdx, scenes.length, ttsRate]);
+  }, [playing, activeScene, activeCheckpoint, sceneIdx, scenes.length, ttsRate, pacingMode]);
 
   if (!pov || !activeScene) return null;
 
@@ -204,6 +221,18 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
 
           <button
             type="button"
+            aria-pressed={pacingMode === 'class40m'}
+            aria-label={pacingMode === 'class40m' ? 'Đang ở chế độ Tiết học 40p' : 'Đang ở chế độ Xem nhanh'}
+            onClick={() => setPacingMode((m) => (m === 'class40m' ? 'quick' : 'class40m'))}
+            className={`inline-flex h-10 min-w-[44px] items-center justify-center rounded-full px-2 font-mono text-[11px] font-bold ${
+              pacingMode === 'class40m' ? 'bg-[#C8A96A]/25 text-[#E5B869]' : 'text-[#F7F3EA]'
+            }`}
+          >
+            {pacingMode === 'class40m' ? '40p' : 'Nhanh'}
+          </button>
+
+          <button
+            type="button"
             aria-label="Đổi tốc độ phát"
             onClick={() => setRateIdx((i) => (i + 1) % RATES.length)}
             className="inline-flex h-10 min-w-[44px] items-center justify-center rounded-full px-2 font-mono text-[11px] font-bold text-[#F7F3EA]"
@@ -211,6 +240,55 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
             {String(ttsRate).replace('.', ',')}×
           </button>
         </div>
+
+        {pacingMode === 'class40m' && activeScene.chapterCheckpoint && !activeCheckpoint && (
+          <button
+            type="button"
+            onClick={() => {
+              setPlaying(false);
+              setActiveCheckpoint(activeScene.chapterCheckpoint!);
+            }}
+            className="absolute left-3 top-16 z-20 inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#E5B869] bg-[#0A2920]/92 px-3 py-1 text-[11px] font-semibold text-[#E5B869]"
+          >
+            <MessageSquare className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Thảo luận cuối chương</span>
+          </button>
+        )}
+
+        {activeCheckpoint && (
+          <div
+            role="dialog"
+            aria-label="Điểm dừng thảo luận cuối chương"
+            className="absolute inset-x-3 top-14 z-30 mx-auto max-w-md rounded-2xl border-2 border-[#C8A96A] bg-[#0A2920] p-4 text-[#F7F3EA] shadow-2xl"
+          >
+            <div className="flex items-start justify-between gap-2">
+              <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
+                Điểm dừng thảo luận · ~{activeCheckpoint.estimatedMinutes}p
+              </p>
+              <button
+                type="button"
+                aria-label="Đóng"
+                onClick={() => setActiveCheckpoint(null)}
+                className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10"
+              >
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
+            <p className="mt-2 font-serif text-sm leading-relaxed">{activeCheckpoint.prompt}</p>
+            <button
+              type="button"
+              onClick={() => setShowHint((v) => !v)}
+              className="mt-2 text-xs font-semibold text-[#E5B869] underline"
+            >
+              {showHint ? 'Ẩn gợi ý SGK' : 'Xem gợi ý SGK'}
+            </button>
+            {showHint && (
+              <p className="mt-1.5 rounded-lg bg-[#071C16] p-2.5 text-xs text-[#E8DEC9]">
+                {activeCheckpoint.discussionHint} ({activeCheckpoint.sgkCitation})
+              </p>
+            )}
+          </div>
+        )}
 
         {/* Edge Left/Right Arrows */}
         <button
@@ -238,7 +316,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
             {activeScene.title}
           </p>
           <p className="mt-0.5 line-clamp-2 font-serif text-sm leading-relaxed text-[#F7F3EA] drop-shadow-[0_1px_3px_rgba(0,0,0,0.95)]">
-            {activeSubtitle?.text ?? activeScene.title}
+            {subtitleText}
           </p>
         </figcaption>
       </figure>

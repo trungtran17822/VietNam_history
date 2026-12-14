@@ -35,6 +35,25 @@ export const Fallback2DSchema = z.object({
 });
 export type Fallback2D = z.infer<typeof Fallback2DSchema>;
 
+export const ChapterCheckpointSchema = z.object({
+  prompt: z.string().min(1),
+  discussionHint: z.string().min(1),
+  sgkCitation: z.string().min(1),
+  estimatedMinutes: z.number().positive(),
+  linked3DPhaseIndex: z.number().int().min(0).optional()
+});
+export type ChapterCheckpoint = z.infer<typeof ChapterCheckpointSchema>;
+
+export const ClassPacingSummarySchema = z.object({
+  warmupMin: z.number().min(0),
+  povNarrationMin: z.number().min(0),
+  hotspotExploreMin: z.number().min(0),
+  chapterDiscussionsMin: z.number().min(0),
+  wrapupPracticeMin: z.number().min(0),
+  totalMin: z.number().positive()
+});
+export type ClassPacingSummary = z.infer<typeof ClassPacingSummarySchema>;
+
 export const ProceduralPovSceneSchema = z.object({
   id: z.string().min(1),
   order: z.number().int().min(0),
@@ -42,6 +61,8 @@ export const ProceduralPovSceneSchema = z.object({
   title: z.string().min(1),
   visualCue: z.string().min(1),
   durationSec: z.number().positive(),
+  quickSummaryNarration: z.string().min(1).optional(),
+  chapterCheckpoint: ChapterCheckpointSchema.optional(),
   status: ContentStatusSchema.optional()
 });
 export type ProceduralPovScene = z.infer<typeof ProceduralPovSceneSchema>;
@@ -117,6 +138,8 @@ export const LessonSchema = z.object({
   scenes3D: z.array(Scene3DRefSchema),
   fallback2D: Fallback2DSchema,
   proceduralPov: ProceduralPovSchema,
+  lessonDurationTargetMin: z.number().int().min(15).max(90).optional(),
+  classPacingSummary: ClassPacingSummarySchema.optional(),
   checkpoints: z.array(LessonCheckpointSchema).min(1),
   textbookSource: TextbookSourceSchema,
   verifiedByHitl: z.boolean(),

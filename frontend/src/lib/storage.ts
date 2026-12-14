@@ -9,6 +9,7 @@ import {
 import { nfc, today } from './text';
 import type { Lesson, Scene, Status } from './lesson-schema';
 import type { SimulationResult } from './engine';
+import type { LessonPovConfig } from './pov-script';
 
 export const STORAGE_KEY = 'history_sim_lessons_db_v2';
 const SEEN_KEY = 'history_sim_seed_ids';
@@ -25,7 +26,12 @@ export type SourceReview = {
   reviewedAt?: string;
   reviewedBy?: string;
 };
-export type AppLesson = Lesson & { sourceReview?: SourceReview; aiEditPrompt?: string };
+export type AppLesson = Lesson & {
+  sourceReview?: SourceReview;
+  aiEditPrompt?: string;
+  videoUrl?: string;
+  povConfig?: LessonPovConfig;
+};
 
 // Plan fields a teacher owns: a newer bundled revision never overwrites them.
 const PLAN_FIELDS = ['status', 'date', 'class', 'teacher', 'privateNotes', 'period'] as const;

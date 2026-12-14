@@ -28,6 +28,9 @@ const LazyMicroRubricBox = lazy(() =>
 const LazyQaFunnelBox = lazy(() =>
   import('./QaFunnelBox').then((m) => ({ default: m.QaFunnelBox }))
 );
+const LazyTimelinePlayer = lazy(() =>
+  import('./TimelinePlayer').then((m) => ({ default: m.TimelinePlayer }))
+);
 
 function SectionSkeleton({ label }: { label: string }) {
   return (
@@ -119,6 +122,8 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
   const [placeNames, setPlaceNames] = useState<Record<string, string>>({});
   const [activeAnchor, setActiveAnchor] = useState<string>('visual');
   const [showTextDrawer, setShowTextDrawer] = useState(false);
+  const [visualMode, setVisualMode] = useState<'3d' | 'pov'>('3d');
+  const pendingSeekRef = useRef<number | null>(null);
 
   // Keep local state in sync when navigating between lessons via Prev/Next links
   useEffect(() => {
@@ -126,6 +131,8 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
     const nextSaved = getLessonProgress(initial.id);
     setChapter(Math.min(nextSaved.chapter, Math.max(0, initial.sections.length - 1)));
     setActiveAnchor('visual');
+    setVisualMode('3d');
+    pendingSeekRef.current = null;
   }, [initial]);
 
   const heroPrimaryUrl = useMemo(() => getLessonCoverUrl(lesson), [lesson]);
@@ -192,6 +199,16 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
     : [['keynotes', 'Ghi chú chính'], ['questions', 'Luyện tập & Tự luận'], ['simulation', 'Mô phỏng của em']];
 
   const hasAtlasLinks = Boolean(lesson.atlasPlaceIds?.length);
+  const showingFullBleedPov = timeline || visualMode === 'pov';
+
+  const handleJumpTo3DPhase = (phaseIndex: number) => {
+    const clamped = Math.max(0, Math.min(Math.max(0, sections.length - 1), phaseIndex));
+    setChapter(clamped);
+    const targetProgress =
+      clamped === 0 || !sections[clamped] ? 0 : sectionProgress(sections[clamped], clamped, sections.length);
+    pendingSeekRef.current = targetProgress;
+    setVisualMode('3d');
+  };
 
   return (
     <main id="view-lesson-workspace" className="app-view active mx-auto max-w-[90rem] overflow-x-clip px-4 pb-14 pt-5">
@@ -363,24 +380,95 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
         })}
       </nav>
 
-      {/* Section 1: Visual Interactive Stage (Full-bleed 16:9 Cinema POV for timeline lessons; 2-col for 3D) */}
+      {/* Dual-Mode Switcher for 3D Lessons: Default ALWAYS 'Sa bàn 3D' (preserves 59/59 E2E tests) */}
+      {!timeline && (
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#C8A96A]/65 bg-[#0A2920] px-3.5 py-2.5 text-[#F7F3EA] shadow-sm">
+          <div className="min-w-0">
+            <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-[#E5B869]">
+              Chế độ trải nghiệm sân khấu
+            </p>
+            <p className="text-xs text-[#E8DEC9]">
+              Kết hợp sa bàn chiến dịch 3D tương tác và Video Kể chuyện góc nhìn thứ nhất chuẩn tiết học 40 phút.
+            </p>
+          </div>
+          <div
+            role="tablist"
+            aria-label="Chuyển đổi giữa Sa bàn 3D và Video Kể chuyện POV"
+            className="inline-flex rounded-xl border border-[#C8A96A]/55 bg-[#071C16] p-1"
+          >
+            <button
+              type="button"
+              role="tab"
+              aria-selected={visualMode === '3d'}
+              data-stage-mode="3d"
+              onClick={() => setVisualMode('3d')}
+              className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors ${
+                visualMode === '3d'
+                  ? 'bg-[#C8A96A] text-[#0A2920] shadow-sm'
+                  : 'text-[#F7F3EA] hover:bg-white/10'
+              }`}
+            >
+              <Icon name="cube" className="h-4 w-4" />
+              <span>Sa bàn 3D</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={visualMode === 'pov'}
+              data-stage-mode="pov"
+              onClick={() => setVisualMode('pov')}
+              className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors ${
+                visualMode === 'pov'
+                  ? 'bg-[#C8A96A] text-[#0A2920] shadow-sm'
+                  : 'text-[#F7F3EA] hover:bg-white/10'
+              }`}
+            >
+              <Icon name="film" className="h-4 w-4" />
+              <span>Video Kể chuyện POV (40p)</span>
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Section 1: Visual Interactive Stage (Full-bleed 16:9 Cinema POV or 2-col for 3D) */}
       <div
         id="section-visual-stage"
-        className={`classroom-media-grid mt-6 grid scroll-mt-20 gap-5 ${
-          timeline ? 'grid-cols-1' : 'lg:grid-cols-[minmax(0,1fr)_23rem]'
+        className={`classroom-media-grid ${!timeline ? 'mt-4' : 'mt-6'} grid scroll-mt-20 gap-5 ${
+          showingFullBleedPov ? 'grid-cols-1' : 'lg:grid-cols-[minmax(0,1fr)_23rem]'
         }`}
       >
-        <section aria-label={timeline ? 'Trục thời gian' : 'Sa bàn'}>
-          <Player
-            key={lesson.id}
-            lesson={lesson}
-            prefix="lesson"
-            speed
-            initialProgress={saved.progress}
-            onProgress={onProgress}
-            onScene={(s) => (scene.current = s)}
-            badge={`${timeline ? 'Trục thời gian' : 'Sa bàn'}${lesson.era ? ` · ${lesson.era}` : ''}`}
-          />
+        <section aria-label={showingFullBleedPov ? 'Trục thời gian' : 'Sa bàn'}>
+          {!timeline && visualMode === 'pov' ? (
+            <Suspense fallback={<SectionSkeleton label="Đang tải Video Kể chuyện POV (40 phút)…" />}>
+              <LazyTimelinePlayer
+                key={`${lesson.id}-pov`}
+                lesson={lesson}
+                prefix="lesson-pov"
+                speed
+                initialPacingMode="class40m"
+                onProgress={onProgress}
+                onScene={(s) => (scene.current = s)}
+                onJumpTo3DPhase={handleJumpTo3DPhase}
+              />
+            </Suspense>
+          ) : (
+            <Player
+              key={lesson.id}
+              lesson={lesson}
+              prefix="lesson"
+              speed
+              initialProgress={pendingSeekRef.current ?? saved.progress}
+              onProgress={onProgress}
+              onScene={(s) => {
+                scene.current = s;
+                if (s && pendingSeekRef.current !== null) {
+                  s.seek(pendingSeekRef.current);
+                  pendingSeekRef.current = null;
+                }
+              }}
+              badge={`${timeline ? 'Trục thời gian' : 'Sa bàn'}${lesson.era ? ` · ${lesson.era}` : ''}`}
+            />
+          )}
           <p className="lesson-disclaimer mt-2 t-xs muted">
             {lesson.simulationDisclaimer || (timeline ? 'Trục thời gian tóm tắt từ tư liệu; nội dung chưa được chuyên gia thẩm định.' : 'Sa bàn là hình minh họa; vị trí, quân số và trang phục chưa được chuyên gia thẩm định.')}
           </p>

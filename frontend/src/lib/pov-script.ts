@@ -1,15 +1,20 @@
 /**
- * First-Person POV Script Resolver for Full-Bleed Cinema Storytime POV lessons.
- * - Reads authored `povConfig` directly from compiled lesson `runtimeV2` (with real 16:9 WebP scenes
- *   and bust portraits when present, as in Bài 1 Gold Standard).
- * - For all other Storytime lessons, uses the lesson's real cover WebP artwork with distinct per-scene
- *   Ken Burns camera framing & cinematic color grading (NEVER crude geometric SVG blocks).
+ * First-Person POV Script Resolver (v3.0 — 40-Minute Full-Bleed Cinema POV & 3D Hybrid Companion).
+ * - Supports 2 pacing modes:
+ *     * `quick`: concise 40–55 word first-person narration synced 1:1 with `timelineSteps(lesson)`.
+ *     * `class40m`: full 15–18 scene curriculum (5–6 Chapters × 3 Beats: Cause → Events → Consequence),
+ *       140–210 word first-person narration, interactive hotspots, and `chapterCheckpoint` discussion stops.
+ * - Uses real illustrated 16:9 `.webp` scenes / lesson cover artwork (ZERO crude geometric blocks).
  */
+import type { ChapterCheckpoint, ClassPacingSummary } from '@schemas/index';
 import type { Lesson } from './lesson-schema';
 import { chapterAt, stepProgress, timelineSteps } from './timeline';
 
 export type PovMood = 'worried' | 'determined' | 'passionate' | 'hopeful';
 export type PovMotion = 'zoom_in_slow' | 'pan_right_slow' | 'zoom_out_slow' | 'pan_left_slow';
+export type PovBeatType = 'cause' | 'events' | 'consequence';
+export type PovPacingMode = 'quick' | 'class40m';
+
 export type PovVisualTheme =
   | 'winter_siege'
   | 'ration_card'
@@ -24,15 +29,20 @@ export interface PovLoreChip {
   label: string;
   detail: string;
   pageRef: string;
-  x?: number; // percentage 15..85 on 16:9 stage
-  y?: number; // percentage 25..68 on 16:9 stage
+  x?: number;
+  y?: number;
 }
 
 export interface PovSceneData {
   year: string;
+  chapterIndex?: number;
+  chapterTitle?: string;
+  beatType?: PovBeatType;
   phaseLabel?: string;
   title: string;
   firstPersonLine: string;
+  narration?: string;
+  quickSummaryNarration?: string;
   mood: PovMood;
   motion: PovMotion;
   visualTheme: PovVisualTheme;
@@ -43,6 +53,9 @@ export interface PovSceneData {
     subtext?: string;
   };
   loreChips: PovLoreChip[];
+  chapterCheckpoint?: ChapterCheckpoint;
+  linked3DPhaseIndex?: number;
+  textbookSource?: string;
   durationSec?: number;
 }
 
@@ -57,15 +70,21 @@ export interface PovNarratorProfile {
 export interface LessonPovConfig {
   videoUrl?: string;
   filmTitle?: string;
+  lessonDurationTargetMin?: number;
+  classPacingSummary?: ClassPacingSummary;
   narrator: PovNarratorProfile;
   scenes: PovSceneData[];
+  scenes40m?: PovSceneData[];
 }
 
 export interface ResolvedPovLesson {
   videoUrl?: string;
   filmTitle: string;
+  lessonDurationTargetMin: number;
+  classPacingSummary: ClassPacingSummary;
   narrator: PovNarratorProfile;
   scenes: PovSceneData[];
+  has40mCurriculum: boolean;
 }
 
 const MOTIONS: readonly PovMotion[] = [
@@ -116,11 +135,24 @@ export type PovLessonInput = Pick<
   povConfig?: LessonPovConfig;
 };
 
+const DEFAULT_PACING: ClassPacingSummary = {
+  warmupMin: 3,
+  povNarrationMin: 20,
+  hotspotExploreMin: 5,
+  chapterDiscussionsMin: 7,
+  wrapupPracticeMin: 5,
+  totalMin: 40
+};
+
 /**
- * Resolve first-person narrator & per-scene POV script strictly aligned with `timelineSteps(lesson)`.
- * Always returns the exact same scene count as `timelineSteps(lesson)` so top progress segments stay 1:1.
+ * Resolve first-person narrator & POV scenes for the chosen pacing mode (`quick` vs `class40m`).
+ * - In `quick` mode, scene count strictly mirrors `timelineSteps(lesson)` (preserving E2E step parity).
+ * - In `class40m` mode, returns the full 15–18 scene 40-minute classroom curriculum (`scenes40m`) when available.
  */
-export function resolveLessonPovScript(lesson: PovLessonInput): ResolvedPovLesson {
+export function resolveLessonPovScript(
+  lesson: PovLessonInput,
+  mode: PovPacingMode = 'quick'
+): ResolvedPovLesson {
   const steps = timelineSteps(lesson);
   const count = steps.length;
   const authored = lesson.povConfig;
@@ -133,13 +165,35 @@ export function resolveLessonPovScript(lesson: PovLessonInput): ResolvedPovLesso
   };
 
   const filmTitle = authored?.filmTitle || `Nhật ký thời đại · ${lesson.title}`;
+  const has40mCurriculum = Boolean(authored?.scenes40m && authored.scenes40m.length >= 15);
+  const classPacingSummary = authored?.classPacingSummary ?? DEFAULT_PACING;
+  const lessonDurationTargetMin = authored?.lessonDurationTargetMin ?? 40;
+
+  if (mode === 'class40m' && authored?.scenes40m && authored.scenes40m.length > 0) {
+    return {
+      videoUrl: authored.videoUrl || lesson.videoUrl,
+      filmTitle,
+      lessonDurationTargetMin,
+      classPacingSummary,
+      narrator,
+      scenes: authored.scenes40m.map((sc) => ({
+        ...sc,
+        firstPersonLine: sc.narration || sc.firstPersonLine
+      })),
+      has40mCurriculum
+    };
+  }
 
   const scenes: PovSceneData[] = steps.map((step, i) => {
     const custom = authored?.scenes?.[i];
     if (custom) {
       return {
         ...custom,
-        year: step.label || custom.year
+        year: step.label || custom.year,
+        firstPersonLine:
+          mode === 'quick'
+            ? custom.quickSummaryNarration || custom.firstPersonLine
+            : custom.narration || custom.firstPersonLine
       };
     }
 
@@ -179,7 +233,10 @@ export function resolveLessonPovScript(lesson: PovLessonInput): ResolvedPovLesso
   return {
     videoUrl: authored?.videoUrl || lesson.videoUrl,
     filmTitle,
+    lessonDurationTargetMin,
+    classPacingSummary,
     narrator,
-    scenes
+    scenes,
+    has40mCurriculum
   };
 }

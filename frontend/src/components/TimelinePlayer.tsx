@@ -7,10 +7,13 @@
 // - Real 16:9 illustrated scenes (`.webp` / `.mp4`) + Ken Burns + bust portrait + seamless subtitles + hotspots.
 import {
   BookOpen,
+  Box,
   ChevronLeft,
   ChevronRight,
+  Clock,
   List,
   Maximize2,
+  MessageSquare,
   Minimize2,
   Pause,
   Play,
@@ -21,13 +24,16 @@ import {
   X
 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import type { ChapterCheckpoint } from '@schemas/index';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { modeLabel, type Lesson } from '../lib/lesson-schema';
 import { buildUniqueFallbackSvgDataUri, getLessonCoverUrl } from '../lib/illustration';
 import {
   resolveLessonPovScript,
   type LessonPovConfig,
+  type PovBeatType,
   type PovLoreChip,
+  type PovPacingMode,
   type PovVisualTheme
 } from '../lib/pov-script';
 import { chapterAt, stepAt, stepProgress, timelineSteps } from '../lib/timeline';
@@ -50,17 +56,29 @@ type Props = {
   prefix: string;
   badge?: ReactNode;
   initialProgress?: number;
+  initialPacingMode?: PovPacingMode;
   onProgress?: (progress: number) => void;
   onScene?: (scene: SceneHandle | null) => void;
+  onJumpTo3DPhase?: (phaseIndex: number) => void;
   extraControls?: ReactNode;
   speed?: boolean;
 };
 
 const SPEED_CYCLE = [1, 1.15, 1.3, 0.85] as const;
 
-function sceneDurationMs(text: string, overrideSec?: number): number {
-  if (overrideSec && overrideSec >= 5 && overrideSec <= 14) return Math.round(overrideSec * 1000);
+const BEAT_LABELS: Record<PovBeatType, string> = {
+  cause: 'Nguyên nhân',
+  events: 'Diễn biến',
+  consequence: 'Hậu quả'
+};
+
+function sceneDurationMs(text: string, pacingMode: PovPacingMode, overrideSec?: number): number {
   const words = text.trim().split(/\s+/).filter(Boolean).length;
+  if (pacingMode === 'class40m') {
+    if (overrideSec && overrideSec >= 15 && overrideSec <= 120) return Math.round(overrideSec * 1000);
+    return Math.min(85000, Math.max(45000, Math.round((words / 2.45) * 1000)));
+  }
+  if (overrideSec && overrideSec >= 5 && overrideSec <= 14) return Math.round(overrideSec * 1000);
   return Math.min(12500, Math.max(9500, 6200 + words * 185));
 }
 
@@ -111,15 +129,33 @@ export function TimelinePlayer({
   lesson,
   prefix,
   initialProgress = 0,
+  initialPacingMode = 'quick',
   onProgress,
   onScene,
+  onJumpTo3DPhase,
   speed
 }: Props) {
-  const steps = timelineSteps(lesson);
+  const [pacingMode, setPacingMode] = useState<PovPacingMode>(initialPacingMode);
+  useEffect(() => {
+    setPacingMode(initialPacingMode);
+  }, [lesson.id, initialPacingMode]);
+
+  const povScript = useMemo(() => resolveLessonPovScript(lesson, pacingMode), [lesson, pacingMode]);
+  const quickSteps = timelineSteps(lesson);
+  const using40m = pacingMode === 'class40m' && povScript.has40mCurriculum;
+  const steps = useMemo(
+    () =>
+      using40m
+        ? povScript.scenes.map((sc) => ({
+            label: sc.year,
+            text: sc.firstPersonLine
+          }))
+        : quickSteps,
+    [using40m, povScript.scenes, quickSteps]
+  );
   const count = steps.length;
-  const povScript = useMemo(() => resolveLessonPovScript(lesson), [lesson]);
   const [rawIndex, setIndex] = useState(() => stepAt(initialProgress, count));
-  const index = Math.min(rawIndex, count - 1);
+  const index = Math.min(rawIndex, Math.max(0, count - 1));
   const [playing, setPlaying] = useState(false);
   const [rateIdx, setRateIdx] = useState(0);
   const rate = SPEED_CYCLE[rateIdx] ?? 1;
@@ -127,6 +163,8 @@ export function TimelinePlayer({
   const [controlsDimmed, setControlsDimmed] = useState(false);
   const [openPopover, setOpenPopover] = useState<'none' | 'scenes' | 'sgk'>('none');
   const [activeLore, setActiveLore] = useState<PovLoreChip | null>(null);
+  const [activeCheckpoint, setActiveCheckpoint] = useState<ChapterCheckpoint | null>(null);
+  const [showCheckpointHint, setShowCheckpointHint] = useState(false);
   const [sceneElapsedPct, setSceneElapsedPct] = useState(0);
   const [videoMode, setVideoMode] = useState<'mp4' | 'pov'>(() => (povScript.videoUrl ? 'mp4' : 'pov'));
   const [videoFailed, setVideoFailed] = useState(false);
@@ -142,15 +180,29 @@ export function TimelinePlayer({
   const ttsEnabled = isFeatureEnabled('enableOnDeviceTts');
   const hasRealMp4 = Boolean(povScript.videoUrl) && !videoFailed;
   const showingMp4 = hasRealMp4 && videoMode === 'mp4';
-  const playbackPausedByOverlay = Boolean(activeLore) || openPopover !== 'none';
+  const playbackPausedByOverlay = Boolean(activeLore) || Boolean(activeCheckpoint) || openPopover !== 'none';
 
   const go = (next: number, focus = false) => {
     const i = Math.max(0, Math.min(count - 1, next));
     setIndex(i);
     setSceneElapsedPct(0);
     setActiveLore(null);
+    setActiveCheckpoint(null);
+    setShowCheckpointHint(false);
     report.current?.(stepProgress(i, count));
     if (focus) dots.current[i]?.focus();
+  };
+
+  const togglePacingMode = () => {
+    const nextMode: PovPacingMode = pacingMode === 'class40m' ? 'quick' : 'class40m';
+    setPlaying(false);
+    setPacingMode(nextMode);
+    setIndex(0);
+    setSceneElapsedPct(0);
+    setActiveLore(null);
+    setActiveCheckpoint(null);
+    setShowCheckpointHint(false);
+    setOpenPopover('none');
   };
 
   const api = useRef({ go });
@@ -166,9 +218,20 @@ export function TimelinePlayer({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [count]);
 
-  const step = steps[index];
+  const step = steps[index] ?? steps[0];
   const scene = povScript.scenes[index] ?? povScript.scenes[0];
-  const currentDurationMs = sceneDurationMs(scene?.firstPersonLine || step.text, scene?.durationSec);
+  const currentDurationMs = sceneDurationMs(
+    scene?.firstPersonLine || step.text,
+    using40m ? 'class40m' : 'quick',
+    scene?.durationSec
+  );
+
+  // Estimated classroom minute readout in 40-minute mode
+  const estimatedClassroomMin = useMemo(() => {
+    const p = povScript.classPacingSummary;
+    const span = Math.max(1, p.totalMin - p.warmupMin - p.wrapupPracticeMin);
+    return Math.min(p.totalMin, Math.max(1, Math.round(p.warmupMin + ((index + 1) / Math.max(1, count)) * span)));
+  }, [povScript.classPacingSummary, index, count]);
 
   // Auto-dim top-right floating pill after 3s of continuous playback
   useEffect(() => {
@@ -180,7 +243,7 @@ export function TimelinePlayer({
     return () => window.clearTimeout(timer);
   }, [playing, playbackPausedByOverlay, index]);
 
-  // Continuous intra-scene progress + auto-advance
+  // Continuous intra-scene progress + auto-advance (with 40m chapter discussion stop)
   useEffect(() => {
     if (!playing || showingMp4 || playbackPausedByOverlay) return;
     const effectiveMs = Math.max(3000, Math.round(currentDurationMs / rate));
@@ -193,6 +256,13 @@ export function TimelinePlayer({
     }, 100);
 
     const advance = window.setTimeout(() => {
+      if (using40m && scene?.chapterCheckpoint) {
+        setPlaying(false);
+        setSceneElapsedPct(100);
+        setActiveCheckpoint(scene.chapterCheckpoint);
+        setShowCheckpointHint(false);
+        return;
+      }
       if (index >= count - 1) {
         setPlaying(false);
         setSceneElapsedPct(100);
@@ -205,7 +275,7 @@ export function TimelinePlayer({
       window.clearInterval(tick);
       window.clearTimeout(advance);
     };
-  }, [playing, showingMp4, playbackPausedByOverlay, index, count, rate, currentDurationMs]);
+  }, [playing, showingMp4, playbackPausedByOverlay, index, count, rate, currentDurationMs, using40m, scene]);
 
   // Sync Vietnamese First-Person Narration
   useEffect(() => {
@@ -289,6 +359,8 @@ export function TimelinePlayer({
       toggleFullscreen();
     } else if (event.key === 'Escape') {
       setActiveLore(null);
+      setActiveCheckpoint(null);
+      setShowCheckpointHint(false);
       setOpenPopover('none');
       setCssFullViewport(false);
     }
@@ -452,7 +524,7 @@ export function TimelinePlayer({
             />
 
             {/* 3. TOP-LEFT MINIMAL CONTEXT TAG (Single clean row, no clunky boxes) */}
-            <div className="absolute left-3 top-6 z-20 flex max-w-[58%] flex-col gap-0.5 sm:left-4 sm:max-w-[55%]">
+            <div className="absolute left-3 top-6 z-20 flex max-w-[56%] flex-col gap-0.5 sm:left-4 sm:max-w-[54%]">
               <div className="flex flex-wrap items-center gap-1.5 text-xs drop-shadow-[0_1px_3px_rgba(0,0,0,0.95)]">
                 <span
                   id={`time-readout-${prefix}`}
@@ -463,14 +535,26 @@ export function TimelinePlayer({
                 <span className="font-mono text-[11px] font-semibold tabular-nums text-[#F7F3EA]">
                   • Cảnh {index + 1} / {count}
                 </span>
-                {scene?.phaseLabel && (
+                {using40m && (
+                  <span
+                    data-testid="pov-pacing-readout"
+                    className="inline-flex items-center gap-1 rounded border border-[#C8A96A]/55 bg-[#0A2920]/85 px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums text-[#E5B869]"
+                  >
+                    <Clock className="h-3 w-3" aria-hidden="true" />~{estimatedClassroomMin}/{povScript.classPacingSummary.totalMin}p
+                  </span>
+                )}
+                {scene?.beatType ? (
+                  <span className="hidden text-[11px] font-medium text-[#E8DEC9] md:inline">
+                    • {BEAT_LABELS[scene.beatType]}
+                  </span>
+                ) : scene?.phaseLabel ? (
                   <span className="hidden text-[11px] font-medium text-[#E8DEC9] md:inline">
                     • {scene.phaseLabel}
                   </span>
-                )}
+                ) : null}
               </div>
               <p className="timeline-mode-label truncate text-[11px] text-[#D8CCB4] drop-shadow-[0_1px_2px_rgba(0,0,0,0.95)]">
-                {label}
+                {using40m && scene?.chapterTitle ? `${scene.chapterTitle} — ${scene.title}` : label}
               </p>
             </div>
 
@@ -496,6 +580,28 @@ export function TimelinePlayer({
                   <Play className="ml-0.5 h-4 w-4 fill-current" aria-hidden="true" />
                 )}
               </button>
+
+              {povScript.has40mCurriculum && (
+                <button
+                  type="button"
+                  data-testid="pov-pacing-toggle"
+                  aria-pressed={using40m}
+                  aria-label={
+                    using40m
+                      ? 'Đang ở chế độ Tiết học 40 phút — bấm chuyển Xem nhanh'
+                      : 'Đang ở chế độ Xem nhanh — bấm chuyển Tiết học 40 phút'
+                  }
+                  onClick={togglePacingMode}
+                  className={`inline-flex h-10 min-w-[44px] items-center justify-center gap-1 rounded-full px-2.5 font-mono text-[11px] font-bold transition-colors ${
+                    using40m
+                      ? 'bg-[#C8A96A]/25 text-[#E5B869] hover:bg-[#C8A96A]/35'
+                      : 'text-[#F7F3EA] hover:bg-white/15'
+                  }`}
+                  title={using40m ? 'Chế độ Tiết học 40 phút (đủ chương + điểm thảo luận)' : 'Chế độ Xem nhanh'}
+                >
+                  <span>{using40m ? '40p' : 'Nhanh'}</span>
+                </button>
+              )}
 
               <button
                 id={`btn-rewind-${prefix}`}
@@ -601,11 +707,11 @@ export function TimelinePlayer({
               <div
                 role="dialog"
                 aria-label="Mục lục phân cảnh"
-                className="absolute right-3 top-18 z-40 max-h-[65%] w-72 max-w-[calc(100%-1.5rem)] overflow-y-auto rounded-2xl border border-[#C8A96A]/75 bg-[#0A2920] p-3 text-[#F7F3EA] shadow-2xl"
+                className="absolute right-3 top-18 z-40 max-h-[65%] w-76 max-w-[calc(100%-1.5rem)] overflow-y-auto rounded-2xl border border-[#C8A96A]/75 bg-[#0A2920] p-3 text-[#F7F3EA] shadow-2xl"
               >
                 <div className="mb-2 flex items-center justify-between border-b border-white/15 pb-2">
                   <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#E5B869]">
-                    Mục lục cảnh ({count})
+                    {using40m ? `Tiết học 40p (${count} cảnh)` : `Mục lục cảnh (${count})`}
                   </span>
                   <button
                     type="button"
@@ -632,7 +738,18 @@ export function TimelinePlayer({
                         }`}
                       >
                         <span className="shrink-0 font-mono text-[11px] font-bold">{sc.year || i + 1}</span>
-                        <span className="line-clamp-2 leading-snug">{sc.title}</span>
+                        <span className="min-w-0 flex-1">
+                          {sc.beatType && (
+                            <span
+                              className={`mr-1.5 inline-block rounded px-1 py-0.5 font-mono text-[9px] uppercase ${
+                                i === index ? 'bg-[#0A2920]/20 text-[#0A2920]' : 'bg-white/10 text-[#E5B869]'
+                              }`}
+                            >
+                              {BEAT_LABELS[sc.beatType]}
+                            </span>
+                          )}
+                          <span className="line-clamp-2 leading-snug">{sc.title}</span>
+                        </span>
                       </button>
                     </li>
                   ))}
@@ -652,7 +769,7 @@ export function TimelinePlayer({
                     <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
                       Tư liệu đối chiếu SGK
                     </p>
-                    <p className="text-xs font-bold text-white">{section?.title || lesson.title}</p>
+                    <p className="text-xs font-bold text-white">{scene?.title || section?.title || lesson.title}</p>
                   </div>
                   <button
                     type="button"
@@ -664,18 +781,20 @@ export function TimelinePlayer({
                   </button>
                 </div>
                 <p className="mt-2.5 text-xs leading-relaxed text-[#E8DEC9]">
-                  {section?.source?.quote || section?.caption || step.text}
+                  {using40m
+                    ? scene?.firstPersonLine || section?.source?.quote || step.text
+                    : section?.source?.quote || section?.caption || step.text}
                 </p>
-                {lesson.sourceCitation && (
+                {(scene?.textbookSource || lesson.sourceCitation) && (
                   <p className="mt-2.5 border-t border-white/15 pt-2 text-[11px] italic text-[#C8A96A]">
-                    {lesson.sourceCitation}
+                    {scene?.textbookSource || lesson.sourceCitation}
                   </p>
                 )}
               </div>
             )}
 
             {/* 5. LIVING MOTION INFOGRAPHIC CARD (Safe upper-right below pill) */}
-            {scene?.infographic && openPopover === 'none' && (
+            {scene?.infographic && openPopover === 'none' && !activeCheckpoint && (
               <div
                 key={`info-${index}`}
                 className="doc-subtitle-fade pointer-events-none absolute right-3 top-18 z-10 hidden max-w-[220px] rounded-xl border border-[#C8A96A]/65 bg-[#0A2920]/88 px-3 py-2 text-right shadow-lg md:block md:right-4"
@@ -695,18 +814,49 @@ export function TimelinePlayer({
             )}
 
             {/* 6. INTERACTIVE ARTIFACT HOTSPOTS RIGHT ON THE ILLUSTRATION */}
-            {scene?.loreChips?.map((chip, ci) => (
-              <button
-                key={`${index}-hs-${ci}`}
-                type="button"
-                onClick={() => setActiveLore(chip)}
-                style={{ left: `${chip.x ?? 62}%`, top: `${chip.y ?? 45}%` }}
-                className="absolute z-20 hidden -translate-x-1/2 -translate-y-1/2 items-center gap-1.5 rounded-full border border-[#E5B869] bg-[#0A2920]/90 px-3 py-1.5 text-[11px] font-semibold text-[#F7F3EA] shadow-lg transition-transform hover:scale-105 hover:bg-[#C8A96A] hover:text-[#0A2920] sm:inline-flex"
-              >
-                <Sparkles className="h-3.5 w-3.5 text-[#E5B869]" aria-hidden="true" />
-                <span>{chip.label}</span>
-              </button>
-            ))}
+            {!activeCheckpoint &&
+              scene?.loreChips?.map((chip, ci) => (
+                <button
+                  key={`${index}-hs-${ci}`}
+                  type="button"
+                  onClick={() => setActiveLore(chip)}
+                  style={{ left: `${chip.x ?? 62}%`, top: `${chip.y ?? 45}%` }}
+                  className="absolute z-20 hidden -translate-x-1/2 -translate-y-1/2 items-center gap-1.5 rounded-full border border-[#E5B869] bg-[#0A2920]/90 px-3 py-1.5 text-[11px] font-semibold text-[#F7F3EA] shadow-lg transition-transform hover:scale-105 hover:bg-[#C8A96A] hover:text-[#0A2920] sm:inline-flex"
+                >
+                  <Sparkles className="h-3.5 w-3.5 text-[#E5B869]" aria-hidden="true" />
+                  <span>{chip.label}</span>
+                </button>
+              ))}
+
+            {/* Quick 40-Minute Chapter Discussion Trigger + Optional 3D Phase Link */}
+            {using40m && scene?.chapterCheckpoint && !activeCheckpoint && openPopover === 'none' && (
+              <div className="absolute left-3 top-20 z-20 flex flex-wrap items-center gap-1.5 sm:left-4">
+                <button
+                  type="button"
+                  data-testid="pov-checkpoint-trigger"
+                  onClick={() => {
+                    setPlaying(false);
+                    setActiveCheckpoint(scene.chapterCheckpoint!);
+                    setShowCheckpointHint(false);
+                  }}
+                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#E5B869] bg-[#0A2920]/92 px-3 py-1.5 text-[11px] font-semibold text-[#E5B869] shadow-lg hover:bg-[#C8A96A] hover:text-[#0A2920]"
+                >
+                  <MessageSquare className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Thảo luận cuối chương ({scene.chapterCheckpoint.estimatedMinutes}p)</span>
+                </button>
+                {onJumpTo3DPhase && scene.chapterCheckpoint.linked3DPhaseIndex !== undefined && (
+                  <button
+                    type="button"
+                    data-testid="pov-jump-3d-pill"
+                    onClick={() => onJumpTo3DPhase(scene.chapterCheckpoint!.linked3DPhaseIndex!)}
+                    className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#C8A96A]/70 bg-[#0C0E12]/88 px-3 py-1.5 text-[11px] font-semibold text-[#F7F3EA] shadow-lg hover:border-[#E5B869] hover:bg-[#0A2920]"
+                  >
+                    <Box className="h-3.5 w-3.5 text-[#E5B869]" aria-hidden="true" />
+                    <span>Mở pha này trên Sa bàn 3D</span>
+                  </button>
+                )}
+              </div>
+            )}
 
             {/* Artifact Lore Popover Card */}
             {activeLore && (
@@ -728,6 +878,93 @@ export function TimelinePlayer({
                   </button>
                 </div>
                 <p className="mt-2 text-xs leading-relaxed text-[#F7F3EA] sm:text-sm">{activeLore.detail}</p>
+              </div>
+            )}
+
+            {/* 40-Minute Chapter Discussion Checkpoint Overlay */}
+            {activeCheckpoint && (
+              <div
+                role="dialog"
+                aria-label="Điểm dừng thảo luận cuối chương"
+                data-testid="pov-checkpoint-dialog"
+                className="absolute inset-x-3 top-14 z-40 mx-auto max-h-[78%] max-w-lg overflow-y-auto rounded-2xl border-2 border-[#C8A96A] bg-[#0A2920] p-4 text-[#F7F3EA] shadow-2xl sm:p-5"
+              >
+                <div className="flex items-start justify-between gap-2 border-b border-white/15 pb-2.5">
+                  <div>
+                    <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
+                      Điểm dừng thảo luận 40 phút · ~{activeCheckpoint.estimatedMinutes} phút
+                    </p>
+                    <h4 className="mt-0.5 font-serif text-sm font-bold text-white sm:text-base">
+                      {scene?.chapterTitle || `Tổng kết Chương ${(scene?.chapterIndex ?? 0) + 1}`}
+                    </h4>
+                  </div>
+                  <button
+                    type="button"
+                    aria-label="Đóng điểm dừng thảo luận"
+                    onClick={() => {
+                      setActiveCheckpoint(null);
+                      setShowCheckpointHint(false);
+                    }}
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#C8A96A]/55 bg-white/10 text-white hover:bg-white/20"
+                  >
+                    <X className="h-4 w-4" aria-hidden="true" />
+                  </button>
+                </div>
+
+                <p className="mt-3 font-serif text-sm leading-relaxed text-[#F7F3EA] sm:text-[0.95rem]">
+                  {activeCheckpoint.prompt}
+                </p>
+
+                <div className="mt-3">
+                  <button
+                    type="button"
+                    onClick={() => setShowCheckpointHint((v) => !v)}
+                    className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-[#C8A96A]/65 bg-white/10 px-3 py-1.5 text-xs font-semibold text-[#E5B869] hover:bg-white/15"
+                  >
+                    <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>{showCheckpointHint ? 'Ẩn gợi ý chốt SGK' : 'Xem gợi ý chốt SGK'}</span>
+                  </button>
+                  {showCheckpointHint && (
+                    <div className="mt-2.5 rounded-xl border border-[#C8A96A]/45 bg-[#071C16] p-3 text-xs leading-relaxed text-[#E8DEC9]">
+                      <p>{activeCheckpoint.discussionHint}</p>
+                      <p className="mt-1.5 font-mono text-[10px] text-[#C8A96A]">
+                        Nguồn: {activeCheckpoint.sgkCitation}
+                      </p>
+                    </div>
+                  )}
+                </div>
+
+                <div className="mt-4 flex flex-wrap items-center justify-end gap-2 border-t border-white/15 pt-3">
+                  {onJumpTo3DPhase && activeCheckpoint.linked3DPhaseIndex !== undefined && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setActiveCheckpoint(null);
+                        setShowCheckpointHint(false);
+                        onJumpTo3DPhase(activeCheckpoint.linked3DPhaseIndex!);
+                      }}
+                      className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-[#E5B869] bg-[#0C0E12] px-3.5 py-2 text-xs font-semibold text-[#E5B869] hover:bg-[#171B22]"
+                    >
+                      <Box className="h-4 w-4" aria-hidden="true" />
+                      <span>Mở pha này trên Sa bàn 3D</span>
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setActiveCheckpoint(null);
+                      setShowCheckpointHint(false);
+                      if (index < count - 1) {
+                        go(index + 1);
+                        setPlaying(true);
+                      }
+                    }}
+                    className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-[#C8A96A] px-4 py-2 text-xs font-bold text-[#0A2920] hover:bg-[#DEC07E]"
+                  >
+                    <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
+                    <span>{index < count - 1 ? 'Tiếp tục chương sau' : 'Hoàn tất tiết học'}</span>
+                  </button>
+                </div>
               </div>
             )}
 
