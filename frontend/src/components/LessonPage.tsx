@@ -118,6 +118,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
   const [tab, setTab] = useState(teacher ? 'content' : 'keynotes');
   const [placeNames, setPlaceNames] = useState<Record<string, string>>({});
   const [activeAnchor, setActiveAnchor] = useState<string>('visual');
+  const [showTextDrawer, setShowTextDrawer] = useState(false);
 
   // Keep local state in sync when navigating between lessons via Prev/Next links
   useEffect(() => {
@@ -362,8 +363,13 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
         })}
       </nav>
 
-      {/* Section 1: Visual Interactive Stage (3D Diorama / Storytime POV / Timeline + Live Chapters) */}
-      <div id="section-visual-stage" className="classroom-media-grid mt-6 grid scroll-mt-20 gap-5 lg:grid-cols-[minmax(0,1fr)_23rem]">
+      {/* Section 1: Visual Interactive Stage (Full-bleed 16:9 Cinema POV for timeline lessons; 2-col for 3D) */}
+      <div
+        id="section-visual-stage"
+        className={`classroom-media-grid mt-6 grid scroll-mt-20 gap-5 ${
+          timeline ? 'grid-cols-1' : 'lg:grid-cols-[minmax(0,1fr)_23rem]'
+        }`}
+      >
         <section aria-label={timeline ? 'Trục thời gian' : 'Sa bàn'}>
           <Player
             key={lesson.id}
@@ -392,14 +398,39 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           </div>
         </section>
 
-        <aside className="lesson-chapters-panel flex min-w-0 flex-col gap-3" aria-label="Các giai đoạn">
-          <div className="flex items-center justify-between gap-2">
-            <h2 className="t-lg font-semibold text-[#0A2920]">Diễn biến · {sections.length} giai đoạn</h2>
-            <span className="font-mono text-xs font-semibold tabular-nums text-[#7A5C3E]">
-              {sections.length ? `${chapter + 1}/${sections.length}` : '0/0'}
-            </span>
+        <aside
+          className={`lesson-chapters-panel flex min-w-0 flex-col gap-3 ${
+            timeline ? 'rounded-2xl border border-[#C8A96A]/60 bg-[#F7F3EA] p-4' : ''
+          }`}
+          aria-label="Các giai đoạn"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="t-lg font-semibold text-[#0A2920]">
+              {timeline ? `Mục lục cảnh & Tư liệu SGK · ${sections.length} giai đoạn` : `Diễn biến · ${sections.length} giai đoạn`}
+            </h2>
+            <div className="flex items-center gap-2">
+              <span className="font-mono text-xs font-semibold tabular-nums text-[#7A5C3E]">
+                {sections.length ? `${chapter + 1}/${sections.length}` : '0/0'}
+              </span>
+              {timeline && (
+                <button
+                  type="button"
+                  aria-expanded={showTextDrawer}
+                  onClick={() => setShowTextDrawer((v) => !v)}
+                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-[#0A2920]/30 bg-white px-3 py-1.5 text-xs font-semibold text-[#0A2920] hover:bg-[#0A2920] hover:text-white"
+                >
+                  <Icon name="book" className="h-3.5 w-3.5" />
+                  <span>{showTextDrawer ? 'Thu gọn tư liệu SGK' : 'Đọc tư liệu SGK đầy đủ'}</span>
+                </button>
+              )}
+            </div>
           </div>
-          <div className="lesson-chapter-list flex flex-col gap-1.5" id="lesson-chapter-list">
+          <div
+            className={`lesson-chapter-list ${
+              timeline ? 'grid grid-cols-1 gap-2 sm:grid-cols-2' : 'flex flex-col gap-1.5'
+            }`}
+            id="lesson-chapter-list"
+          >
             {sections.map((section, i) => (
               <button
                 key={section.id}
@@ -418,31 +449,33 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
             ))}
             {!sections.length && <p className="t-sm muted">Bài học chưa có giai đoạn nội dung.</p>}
           </div>
-          <article id="chapter-current" className="chapter-current relative overflow-hidden card p-4" aria-live="polite">
-            <DongSonWatermark className="absolute -bottom-6 -right-6 h-32 w-32 text-[var(--color-lacquer)] opacity-[0.045]" />
-            {current ? (
-              <>
-                <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-[#7A5C3E]">
-                  Giai đoạn {chapter + 1} · Lời dẫn
-                </h3>
-                <p className="mt-1.5 text-[0.95rem] leading-relaxed text-[#2A2622]">
-                  {current.narration ? <EditorialText text={current.narration} /> : 'Chưa có lời dẫn cho giai đoạn này.'}
-                </p>
-                {current.caption && (
-                  <blockquote className="mt-3 rounded-lg border-l-3 border-[#C8A96A] bg-[#F7F3EA] px-3 py-2 t-sm italic text-[#524B41]">
-                    {current.caption}
-                  </blockquote>
-                )}
-                {current.source && (
-                  <button type="button" className="btn btn-secondary btn-sm chapter-source-button mt-3" onClick={() => setSource(current.source!)}>
-                    <Icon name="book" /> Xem nguồn
-                  </button>
-                )}
-              </>
-            ) : (
-              <p className="t-sm muted">Chưa có lời dẫn hoặc chú thích cho bài học này.</p>
-            )}
-          </article>
+          {(!timeline || showTextDrawer) && (
+            <article id="chapter-current" className="chapter-current relative overflow-hidden card p-4" aria-live="polite">
+              <DongSonWatermark className="absolute -bottom-6 -right-6 h-32 w-32 text-[var(--color-lacquer)] opacity-[0.045]" />
+              {current ? (
+                <>
+                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-[#7A5C3E]">
+                    Giai đoạn {chapter + 1} · Lời dẫn SGK
+                  </h3>
+                  <p className="mt-1.5 text-[0.95rem] leading-relaxed text-[#2A2622]">
+                    {current.narration ? <EditorialText text={current.narration} /> : 'Chưa có lời dẫn cho giai đoạn này.'}
+                  </p>
+                  {current.caption && (
+                    <blockquote className="mt-3 rounded-lg border-l-3 border-[#C8A96A] bg-[#F7F3EA] px-3 py-2 t-sm italic text-[#524B41]">
+                      {current.caption}
+                    </blockquote>
+                  )}
+                  {current.source && (
+                    <button type="button" className="btn btn-secondary btn-sm chapter-source-button mt-3" onClick={() => setSource(current.source!)}>
+                      <Icon name="book" /> Xem nguồn
+                    </button>
+                  )}
+                </>
+              ) : (
+                <p className="t-sm muted">Chưa có lời dẫn hoặc chú thích cho bài học này.</p>
+              )}
+            </article>
+          )}
         </aside>
       </div>
 

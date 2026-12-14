@@ -13,7 +13,7 @@
       "audioPath": "audio/tts/bai-1-lien-xo/sec-1.opus",
       "available": false,
       "durationSec": 12,
-      "textSha256": "f51ad9489912e9f724cf4bc83848fccbd98ceffa6af7cf7ec3285e97b70b44fc",
+      "textSha256": "c4c6b6f26acffe96294ebf90b909d98776f6e9eac30cb4b0f9b2a3c9df0b54d8",
       "ffmpegCommand": "ffmpeg -y -i \"raw_bai-1-lien-xo_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-1-lien-xo\\sec-1.opus\""
     },
     {
@@ -22,7 +22,7 @@
       "audioPath": "audio/tts/bai-1-lien-xo/sec-2.opus",
       "available": false,
       "durationSec": 13,
-      "textSha256": "d530ee9688df7c19657531c784afe3cc7731b4c5ab1b327cd1d424f154abc05b",
+      "textSha256": "1d4b64bafc1feb882c9872ec33f86b13ac7cfd78b806bd73aeb57b8d392299ba",
       "ffmpegCommand": "ffmpeg -y -i \"raw_bai-1-lien-xo_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-1-lien-xo\\sec-2.opus\""
     },
     {

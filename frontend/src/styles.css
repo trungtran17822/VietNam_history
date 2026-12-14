@@ -495,6 +495,25 @@ html:active-view-transition .cinematic-transition.active { view-transition-name:
 @keyframes doc-fade-in { from { opacity: 0; } to { opacity: 1; } }
 @keyframes ken-burns-a { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.08) translate(-1.8%, -1.2%); } }
 @keyframes ken-burns-b { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.08) translate(1.8%, -1%); } }
+@keyframes pov-zoom-in { from { transform: scale(1) translate3d(0, 0, 0); } to { transform: scale(1.1) translate3d(-1.5%, -1%, 0); } }
+@keyframes pov-pan-right { from { transform: scale(1.08) translate3d(-2.5%, 0, 0); } to { transform: scale(1.08) translate3d(2.5%, -0.8%, 0); } }
+@keyframes pov-zoom-out { from { transform: scale(1.11) translate3d(1%, -1%, 0); } to { transform: scale(1.01) translate3d(0, 0, 0); } }
+@keyframes pov-pan-left { from { transform: scale(1.08) translate3d(2.5%, 0, 0); } to { transform: scale(1.08) translate3d(-2.5%, -0.8%, 0); } }
+@keyframes pov-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+@keyframes pov-blink { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.12); } }
+@keyframes pov-wave { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1.25); } }
+@keyframes pov-snow-drift { from { transform: translate3d(0, -10%, 0); } to { transform: translate3d(-18px, 100%, 0); } }
+
+.pov-motion-zoom_in_slow.is-playing { animation: pov-zoom-in 12s linear forwards; }
+.pov-motion-pan_right_slow.is-playing { animation: pov-pan-right 12s linear forwards; }
+.pov-motion-zoom_out_slow.is-playing { animation: pov-zoom-out 12s linear forwards; }
+.pov-motion-pan_left_slow.is-playing { animation: pov-pan-left 12s linear forwards; }
+.pov-avatar-breathe { animation: pov-breathe 3.2s ease-in-out infinite; }
+.pov-avatar-eyes { transform-box: fill-box; transform-origin: center; animation: pov-blink 4.5s ease-in-out infinite; }
+.pov-wave-bar { transform-origin: bottom; animation: pov-wave 520ms ease-in-out infinite; }
+.pov-wave-2 { animation-delay: 140ms; }
+.pov-wave-3 { animation-delay: 280ms; }
+.pov-snow-layer { background-image: radial-gradient(2px 2px at 20% 25%, rgba(255,255,255,0.55) 50%, transparent 100%), radial-gradient(1.5px 1.5px at 55% 65%, rgba(255,255,255,0.45) 50%, transparent 100%), radial-gradient(2px 2px at 82% 35%, rgba(255,255,255,0.5) 50%, transparent 100%), radial-gradient(1.5px 1.5px at 36% 80%, rgba(255,255,255,0.4) 50%, transparent 100%); background-size: 220px 220px; animation: pov-snow-drift 11s linear infinite; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; scale: none !important; }

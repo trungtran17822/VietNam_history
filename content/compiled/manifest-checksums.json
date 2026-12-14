@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 37,
-  "totalBytes": 3719659,
+  "totalBytes": 3730363,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -13,8 +13,8 @@
       "bytes": 374506
     },
     "lessons/bai-1-lien-xo.json": {
-      "sha256": "1e1da8ebcde8a1c85b8a9a5d3b467187a94ef226806046c9b4fae9813d257d32",
-      "bytes": 45654
+      "sha256": "2bb07c2c773f21c7bb700204f18ab5da2a28253b0209c3fe90e3c9e12ef0aa36",
+      "bytes": 56358
     },
     "lessons/bai-10-lien-xo-dong-au-1945-1991.json": {
       "sha256": "3d423f1c0ee894c55d2d900ff63af04d8ad5289250e6a8999ef952fa80bc6ce5",
@@ -149,7 +149,7 @@
       "bytes": 235924
     },
     "tts-manifest.json": {
-      "sha256": "c20707bb853257436853d5c848afd25091898fac6eaaae5de652b93e914fbf6b",
+      "sha256": "da3db85f3e540a32444b0bb8676cb91314db76ca546439ff9542bfd9c0afc570",
       "bytes": 170082
     }
   }

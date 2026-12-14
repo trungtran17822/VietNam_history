@@ -42,3 +42,6 @@ tools/lan-relay/.data/
 
 # Asset Compressor backups (tools/content-compiler/compress-assets.mjs --apply)
 .asset-backups/
+
+# Local POV MP4 render scratch directory
+tools/video-pipeline/.work/

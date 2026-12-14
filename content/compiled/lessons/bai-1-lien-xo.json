@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 1, trang 8–11 (NXB Giáo dục Việt Nam)",
   "era": "1918–1945",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1918",
@@ -101,13 +101,13 @@
         "sceneId": "sec-1",
         "startSec": 0,
         "endSec": 12,
-        "text": "Nước Nga vượt qua nội chiến, phục hồi kinh tế với NEP và thành lập Liên bang Xô viết cuối năm 1922."
+        "text": "Tôi là A-lếch-xây tại Mát-xcơ-va: chúng tôi vượt qua nội chiến 1918–1920, phục hồi kinh tế với NEP năm 1921 và chứng kiến ngày thành lập Liên Xô cuối năm 1922."
       },
       {
         "sceneId": "sec-2",
         "startSec": 12,
         "endSec": 25,
-        "text": "Công nghiệp hoá và tập thể hoá đưa Liên Xô thành cường quốc công nghiệp trước khi bước vào Chiến tranh vệ quốc (1941)."
+        "text": "Qua hai kế hoạch 5 năm, chúng tôi vươn lên đứng đầu châu Âu về công nghiệp năm 1937 trước khi bước vào cuộc Chiến tranh vệ quốc (1941–1945)."
       }
     ],
     "narrationText": "Chiến tranh thế giới thứ nhất tàn phá nặng nề kinh tế Nga. Nông nghiệp và công nghiệp sa sút, thương mại bế tắc. Nội chiến nổ ra do lực lượng Bạch vệ chống phá cùng sự can thiệp của các nước đế quốc. Nhà nước thực hiện chính sách cộng sản thời chiến (1919): nắm toàn bộ công nghiệp, trưng thu lương thực thừa và bắt buộc lao động đối với toàn dân nhằm bảo đảm lương thực cho Hồng quân. Sau nội chiến (đến năm 1921), đất nước bước vào hoà bình nhưng còn rất khó khăn. Tháng 3-1921, Đảng Bôn-sê-vích Nga quyết định thực hiện Chính sách kinh tế mới (NEP) do V. I. Lênin khởi xướng: bãi bỏ trưng thu lương thực thừa thay bằng thu thuế; nhà nước giữ các ngành then chốt nhưng cho tư nhân thuê hoặc xây dựng nhà máy, nông trang quy mô nhỏ và khuyến khích đầu tư nước ngoài; tư nhân được tự do buôn bán. Nhờ đó, sản xuất hồi phục dần, chính trị và xã hội ổn định. Cuối năm 1922, Liên Xô thành lập gồm các nước cộng hoà đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Ngoại Cáp-ca-dơ.\n\nTháng 12-1925, Đại hội XIV Đảng Bôn-sê-vích xác định đường lối công nghiệp hoá xã hội chủ nghĩa, trọng tâm là công nghiệp nặng, chuyển từ kinh tế nông nghiệp cá thể nhỏ sang kinh tế tập thể lớn. Qua hai kế hoạch 5 năm (1928–1932 và 1933–1937), Liên Xô đạt nhiều thành tựu vượt bậc: năm 1937, sản lượng công nghiệp nặng vươn lên đứng đầu châu Âu và đứng thứ hai thế giới (sau Mỹ); nhà máy thuỷ điện Đni-ép xây dựng từ năm 1927 trở thành đập thuỷ điện lớn nhất châu Âu. Về nông nghiệp, tập thể hoá thành công với nông trang tập thể và nông trường quốc doanh. Về văn hoá – xã hội, Liên Xô xoá nạn mù chữ, phổ cập tiểu học cả nước và trung học cơ sở ở thành phố; xoá bỏ giai cấp bóc lột, củng cố khối liên minh công – nông. Tuy nhiên, tập thể hoá nông nghiệp diễn ra quá nhanh khi nông dân chưa sẵn sàng, và đầu tư cho công nghiệp nhẹ còn quá thấp. Năm 1941, khi phát xít Đức xâm lược, Liên Xô tạm dừng kế hoạch 5 năm lần thứ ba để tiến hành cuộc chiến tranh vệ quốc.",
@@ -362,7 +362,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-1-lien-xo",
     "era": "1918–1945",
     "title": "Bài 1. Nước Nga và Liên Xô từ năm 1918 đến năm 1945",
@@ -770,6 +770,184 @@
       },
       "encouragingConclusion": "Lịch sử là bức tranh đa chiều. Việc hiểu rõ cả thành tựu vĩ đại và hạn chế lịch sử sẽ giúp các em rèn luyện tư duy khách quan, sâu sắc."
     },
-    "coverImage": "lessons/bai-1-lien-xo.webp"
+    "coverImage": "lessons/bai-1-lien-xo.webp",
+    "povConfig": {
+      "narrator": {
+        "name": "A-lếch-xây",
+        "role": "Phóng viên trẻ tại Mát-xcơ-va",
+        "era": "1918–1945",
+        "location": "Mát-xcơ-va, Liên Xô"
+      },
+      "scenes": [
+        {
+          "year": "1918",
+          "title": "Mùa đông nội chiến và chính sách cộng sản thời chiến",
+          "firstPersonLine": "Tôi là A-lếch-xây, phóng viên trẻ tại Mát-xcơ-va. Năm 1918, sau Chiến tranh thế giới thứ nhất, chúng tôi lại bước vào nội chiến trước Bạch vệ và sự can thiệp của các nước đế quốc. Để nuôi sống Hồng quân, từ năm 1919 Nhà nước thực hiện chính sách cộng sản thời chiến: nắm toàn bộ công nghiệp, trưng thu lương thực thừa và lao động bắt buộc toàn dân.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "winter_siege",
+          "infographic": {
+            "eyebrow": "Chính sách thời chiến",
+            "metric": "1918–1919",
+            "subtext": "Trưng thu lương thực thừa · Bảo vệ Hồng quân"
+          },
+          "loreChips": [
+            {
+              "label": "Cộng sản thời chiến (tr. 8)",
+              "detail": "Nhà nước kiểm soát toàn bộ công nghiệp, trưng thu lương thực thừa của nông dân và áp dụng chế độ lao động bắt buộc nhằm bảo đảm hậu cần cho Hồng quân trong nội chiến.",
+              "pageRef": "SGK Bài 1, tr. 8"
+            }
+          ],
+          "durationSec": 11
+        },
+        {
+          "year": "1920",
+          "title": "Khép lại nội chiến trong gian khó bộn bề",
+          "firstPersonLine": "Đến năm 1920, tiếng súng nội chiến lắng xuống, nhưng quanh tôi đồng ruộng vẫn hoang vắng, nhà máy thiếu nhiên liệu, thương mại bế tắc. Chúng tôi hiểu rằng những biện pháp thời chiến khắc nghiệt không thể tiếp tục kéo dài khi đất nước bước vào hoà bình.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "ration_card",
+          "infographic": {
+            "eyebrow": "Kết thúc nội chiến",
+            "metric": "1920",
+            "subtext": "Nông nghiệp, công nghiệp sa sút · Cần đổi mới"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh sau nội chiến (tr. 8–9)",
+              "detail": "Đất nước bước vào thời kì hoà bình nhưng kinh tế kiệt quệ nặng nề, đòi hỏi một chính sách kinh tế mới phù hợp hơn để phục hồi sản xuất.",
+              "pageRef": "SGK Bài 1, tr. 8–9"
+            }
+          ],
+          "durationSec": 10
+        },
+        {
+          "year": "1921",
+          "title": "Ánh sáng ấm áp từ Chính sách kinh tế mới (NEP)",
+          "firstPersonLine": "Tháng 3 năm 1921, tôi ghi lại khoảnh khắc đổi thay kỳ diệu ở các khu chợ Mát-xcơ-va: Đảng Bôn-sê-vích thực hiện Chính sách kinh tế mới (NEP) do V. I. Lênin khởi xướng. Trưng thu được thay bằng thu thuế lương thực, tư nhân được tự do buôn bán và thuê xưởng nhỏ. Nhờ vậy, sản xuất của chúng tôi nhanh chóng hồi phục, lòng dân ổn định.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "nep_market",
+          "infographic": {
+            "eyebrow": "Bước ngoặt NEP",
+            "metric": "Tháng 3-1921",
+            "subtext": "Thu thuế lương thực · Tư nhân tự do buôn bán"
+          },
+          "loreChips": [
+            {
+              "label": "Chính sách kinh tế mới NEP (tr. 9)",
+              "detail": "Do V. I. Lênin khởi xướng: bãi bỏ trưng thu thay bằng thu thuế lương thực; Nhà nước giữ ngành then chốt, cho tư nhân thuê/xây xưởng nhỏ, khuyến khích đầu tư nước ngoài và tự do buôn bán.",
+              "pageRef": "SGK Bài 1, tr. 9"
+            }
+          ],
+          "durationSec": 12
+        },
+        {
+          "year": "1922",
+          "title": "Ngày thành lập Liên bang Xô viết",
+          "firstPersonLine": "Cuối năm 1922, tôi có mặt tại đại hội lịch sử tuyên bố thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (Liên Xô). Bốn nước cộng hoà đầu tiên — Nga, Bê-lô-rút-xi-a, U-crai-na và các nước Ngoại Cáp-ca-dơ — cùng chung tay xây dựng một nhà nước liên bang thống nhất.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "union_founding",
+          "infographic": {
+            "eyebrow": "Thành lập Liên Xô",
+            "metric": "Cuối năm 1922",
+            "subtext": "Nga · Bê-lô-rút-xi-a · U-crai-na · Ngoại Cáp-ca-dơ"
+          },
+          "loreChips": [
+            {
+              "label": "Liên bang Xô viết (tr. 9)",
+              "detail": "Cuối năm 1922, Liên bang Cộng hoà xã hội chủ nghĩa Xô viết chính thức thành lập trên cơ sở liên minh tự nguyện của các nước cộng hoà Xô viết đầu tiên.",
+              "pageRef": "SGK Bài 1, tr. 9"
+            }
+          ],
+          "durationSec": 11
+        },
+        {
+          "year": "1928",
+          "title": "Khởi công Kế hoạch 5 năm lần thứ nhất",
+          "firstPersonLine": "Từ năm 1928, theo đường lối công nghiệp hoá của Đại hội XIV (12-1925), tôi theo chân hàng vạn công nhân tới các đại công trường của Kế hoạch 5 năm lần thứ nhất (1928–1932). Trọng tâm của chúng tôi là công nghiệp nặng và đại công trình thuỷ điện Đni-ép khởi công từ năm 1927.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "infographic": {
+            "eyebrow": "Công nghiệp hoá XHCN",
+            "metric": "1928–1932",
+            "subtext": "Kế hoạch 5 năm I · Đập thuỷ điện Đni-ép"
+          },
+          "loreChips": [
+            {
+              "label": "Đập thuỷ điện Đni-ép (tr. 10)",
+              "detail": "Khởi công từ năm 1927, nhà máy thuỷ điện Đni-ép trở thành đập thuỷ điện lớn nhất châu Âu — biểu tượng cho công cuộc công nghiệp hoá của Liên Xô.",
+              "pageRef": "SGK Bài 1, tr. 10"
+            }
+          ],
+          "durationSec": 11
+        },
+        {
+          "year": "1933–1937",
+          "title": "Cường quốc công nghiệp và những bài học nhìn thẳng",
+          "firstPersonLine": "Hoàn thành Kế hoạch 5 năm lần thứ hai (1933–1937), tôi tự hào viết tin Liên Xô vươn lên đứng đầu châu Âu và thứ hai thế giới về công nghiệp nặng; điện tăng từ 2,0 lên 48,3 tỉ kWh, thép từ 4,2 lên 18,3 triệu tấn, nạn mù chữ được xoá bỏ. Tuy vậy, tôi cũng ghi nhận thẳng thắn hạn chế: tập thể hoá nông nghiệp quá nhanh và đầu tư cho công nghiệp nhẹ còn thấp.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "infographic": {
+            "eyebrow": "Thành tựu 1937–1940",
+            "metric": "Đứng đầu châu Âu",
+            "subtext": "Điện: 2,0 → 48,3 tỉ kWh · Thép: 4,2 → 18,3 tr tấn"
+          },
+          "loreChips": [
+            {
+              "label": "Thành tựu & Hạn chế (tr. 10–11)",
+              "detail": "Liên Xô xoá nạn mù chữ, phổ cập tiểu học, củng cố liên minh công – nông. Hạn chế: tập thể hoá diễn ra quá nhanh khi nông dân chưa sẵn sàng; đầu tư cho công nghiệp nhẹ quá thấp.",
+              "pageRef": "SGK Bài 1, tr. 10–11"
+            }
+          ],
+          "durationSec": 12
+        },
+        {
+          "year": "1941",
+          "title": "Còi báo động vang lên: Chiến tranh vệ quốc bắt đầu",
+          "firstPersonLine": "Tháng 6 năm 1941, bầu trời thanh bình của chúng tôi bị xé toạc khi phát xít Đức bất ngờ xâm lược. Liên Xô buộc phải tạm dừng Kế hoạch 5 năm lần thứ ba, toàn dân bước vào cuộc Chiến tranh vệ quốc vĩ đại để bảo vệ Tổ quốc.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "infographic": {
+            "eyebrow": "Chiến tranh vệ quốc",
+            "metric": "1941",
+            "subtext": "Tạm dừng Kế hoạch 5 năm lần III · Chống phát xít Đức"
+          },
+          "loreChips": [
+            {
+              "label": "Bước vào Chiến tranh vệ quốc (tr. 11)",
+              "detail": "Năm 1941, khi phát xít Đức tấn công xâm lược, Liên Xô tạm dừng kế hoạch 5 năm lần thứ ba để dốc toàn lực tiến hành cuộc chiến tranh vệ quốc.",
+              "pageRef": "SGK Bài 1, tr. 11"
+            }
+          ],
+          "durationSec": 10
+        },
+        {
+          "year": "1945",
+          "title": "Bình minh chiến thắng năm 1945",
+          "firstPersonLine": "Năm 1945, tôi khép lại cuốn sổ tay phóng viên trong niềm xúc động khi cuộc Chiến tranh vệ quốc kết thúc thắng lợi. Từ một nước Nga kiệt quệ năm 1918, chúng tôi đã đứng vững qua thử thách nghiệt ngã nhất của thế kỉ XX để mở ra chương lịch sử mới.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "infographic": {
+            "eyebrow": "Toàn thắng",
+            "metric": "1945",
+            "subtext": "Chiến tranh vệ quốc kết thúc thắng lợi"
+          },
+          "loreChips": [
+            {
+              "label": "Khép lại giai đoạn 1918–1945 (tr. 11)",
+              "detail": "Chiến thắng năm 1945 khẳng định sức mạnh của đất nước Xô viết sau hơn hai thập kỉ xây dựng và bảo vệ Tổ quốc.",
+              "pageRef": "SGK Bài 1, tr. 11"
+            }
+          ],
+          "durationSec": 10
+        }
+      ]
+    }
   }
 }
