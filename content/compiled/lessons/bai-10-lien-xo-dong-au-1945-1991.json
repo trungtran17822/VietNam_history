@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–53 (NXB Giáo dục Việt Nam)",
   "era": "1945–1991",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1944 – 1945",
@@ -105,16 +105,30 @@
         "title": "Chương 1 · Nguyên nhân: Thiệt hại 2 600 tỉ rúp sau chiến tranh và yêu cầu tái thiết",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1946 – 1950, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn thành tái thiết qua kế hoạch 5 năm lần thứ 4 (1946–1950) với sản lượng.",
+        "chapterCheckpoint": {
+          "prompt": "Những thành tựu tiêu biểu nào khẳng định Liên Xô dẫn đầu thế giới về công nghiệp quốc phòng và hàng không vũ trụ trong giai đoạn 1949 – 1961? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70))",
+          "discussionHint": "Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn thành tái thiết qua kế hoạch 5 năm lần thứ 4 (1946–1950) với sản lượng than, điện, thép vượt kế hoạch.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b10-pov-1-2",
         "order": 1,
         "timeLabel": "1946 – 1965",
         "title": "Chương 1 · Diễn biến: Công nghiệp vượt kế hoạch, Spút-nhích 1 (1957) và Ga-ga-rin (1961)",
-        "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-08.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1957, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng không vũ trụ: thử bom nguyên tử (1949), phóng vệ tinh Spút-nhích 1 (1957), đưa Ga-ga-rin bay.",
+        "chapterCheckpoint": {
+          "prompt": "Trong giai đoạn 1950 – 1975, hai quốc gia Đông Âu nào đã vươn lên trở thành các nước công nghiệp phát triển trên thế giới? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80))",
+          "discussionHint": "Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng không vũ trụ: thử bom nguyên tử (1949), phóng vệ tinh Spút-nhích 1 (1957), đưa Ga-ga-rin bay vào Vũ Trụ trên tàu Vô-xtốc 1 (1961).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b10-pov-1-3",
@@ -123,7 +137,14 @@
         "title": "Chương 1 · Hậu quả: Cường quốc công nghiệp thứ hai thế giới, dẫn đầu hàng không vũ trụ",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1985, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn hoá – nghệ thuật Xô viết phát triển mạnh từ giữa thập niên 1950 đến thập niên 1970.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao từ thập niên 80 thế kỉ XX, nền kinh tế Liên Xô nhanh chóng rơi vào khủng hoảng khi giá dầu thế giới lao dốc? (Gợi ý thảo luận lớp học sau Chương 3. 2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80)",
+          "discussionHint": "Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn hoá – nghệ thuật Xô viết phát triển mạnh từ giữa thập niên 1950 đến thập niên 1970.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-2-1",
@@ -132,16 +153,30 @@
         "title": "Chương 2 · Nguyên nhân: Bộ máy Xô viết ổn định và nguồn lực chăm lo phúc lợi xã hội",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1990, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông.",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các sự kiện chính trong quá trình khủng hoảng và sụp đổ của chế độ xã hội chủ nghĩa ở Đông Âu và Liên Xô (1985 – 1991) theo đúng trình tự thời gian: (Gợi ý thảo luận lớp học sau Chương 4. Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990))",
+          "discussionHint": "Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông Đức thành nước công nghiệp phát triển.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-2-2",
         "order": 4,
         "timeLabel": "1954 – 1968",
         "title": "Chương 2 · Diễn biến: Hàng tiêu dùng tăng mạnh, Đại học Lô-mô-nô-xốp và đỉnh cao nghệ thuật",
-        "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-08.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-2-3",
@@ -150,7 +185,14 @@
         "title": "Chương 2 · Hậu quả: Phúc lợi y tế, dân trí cao và đóng góp lớn cho văn hoá nhân loại",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-3-1",
@@ -159,16 +201,30 @@
         "title": "Chương 3 · Nguyên nhân: Hồng quân giải phóng Đông Âu, lập các nhà nước dân chủ nhân dân",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-3-2",
         "order": 7,
         "timeLabel": "1945 – 1975",
         "title": "Chương 3 · Diễn biến: Kế hoạch 5 năm ở Đông Âu và vai trò động lực của khối SEV",
-        "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-08.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-3-3",
@@ -177,7 +233,14 @@
         "title": "Chương 3 · Hậu quả: Tiệp Khắc, Đông Đức thành nước công nghiệp phát triển và y tế miễn phí",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-4-1",
@@ -186,16 +249,30 @@
         "title": "Chương 4 · Nguyên nhân: Kinh tế thiên lệch, lệ thuộc dầu mỏ, tham nhũng và thiếu dân chủ",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-4-2",
         "order": 10,
         "timeLabel": "1985 – 1990",
         "title": "Chương 4 · Diễn biến: Cải tổ của M. Goóc-ba-chốp bế tắc và làn sóng biểu tình ở Đông Âu",
-        "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-08.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-4-3",
@@ -204,7 +281,14 @@
         "title": "Chương 4 · Hậu quả: Bức tường Béc-lin sụp đổ và chế độ xã hội chủ nghĩa chấm dứt ở Đông Âu",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-5-1",
@@ -213,16 +297,30 @@
         "title": "Chương 5 · Nguyên nhân: Hệ thống liên minh tan vỡ khi SEV và Vác-sa-va giải thể",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-5-2",
         "order": 13,
         "timeLabel": "8 – 12 – 1991",
         "title": "Chương 5 · Diễn biến: Đảo chính tháng 8 thất bại, thành lập SNG (21 – 12) và từ chức (25 – 12)",
-        "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+        "visualCue": "assets/pov/bai-1-lien-xo/scene-08.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b10-pov-5-3",
@@ -231,7 +329,14 @@
         "title": "Chương 5 · Hậu quả: Liên bang Xô viết tan rã và thay đổi căn bản bản đồ chính trị châu Âu",
         "visualCue": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+        "chapterCheckpoint": {
+          "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+          "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -686,7 +791,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-10-lien-xo-dong-au-1945-1991",
     "era": "1945–1991",
     "title": "Bài 10. Liên Xô và các nước Đông Âu từ năm 1945 đến năm 1991",
@@ -1330,6 +1435,918 @@
         ]
       }
     ],
-    "coverImage": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp"
+    "coverImage": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+    "povConfig": {
+      "filmTitle": "Hồi ức của I-ri-na: Liên Xô & Đông Âu từ đỉnh cao đến biến cố 1991",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 19,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 6,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "I-ri-na Pê-trô-va",
+        "role": "Kỹ sư hàng không vũ trụ tại Mát-xcơ-va",
+        "era": "1945–1991",
+        "location": "Liên Xô & các nước Đông Âu"
+      },
+      "scenes": [
+        {
+          "year": "1944 – 1945",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1944 – 1945, tôi chứng kiến Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (5 – 1945) và hỗ trợ lập các nhà nước dân chủ nhân dân Đông Âu.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1944 – 1945, tôi chứng kiến Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (5 – 1945) và hỗ trợ lập các nhà nước dân chủ nhân dân Đông Âu.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1944 – 1945",
+            "subtext": "Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (5"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1944 – 1945",
+              "detail": "Bước ra khỏi Chiến tranh thế giới thứ hai với tổng thiệt hại vật chất lên tới 2 600 tỉ rúp (bằng 30% tài sản quốc gia và 7 năm lao động), Liên Xô triển khai kế hoạch 5 năm lần thứ 4 (1946 – 1950) và hoàn thành vượt mức các chỉ tiêu chủ chốt: than đạt 261,1 triệu tấn, điện 91,2 tỉ kWh, thép 27,3 triệu tấn.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1946 – 1950",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1946 – 1950, tôi chứng kiến Liên Xô hoàn thành cơ bản công cuộc tái thiết qua kế hoạch 5 năm lần thứ 4. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1946 – 1950, tôi chứng kiến Liên Xô hoàn thành cơ bản công cuộc tái thiết qua kế hoạch 5 năm lần thứ 4. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1946 – 1950",
+            "subtext": "Liên Xô hoàn thành cơ bản công cuộc tái thiết qua kế hoạch 5 năm lần thứ 4"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1946 – 1950",
+              "detail": "Khôi phục và giữ vững vị thế cường quốc công nghiệp thứ hai thế giới (đến giữa thập niên 80), đồng thời dẫn đầu thế giới về công nghiệp quốc phòng và hàng không vũ trụ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1949",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1949, tôi chứng kiến Liên Xô thử thành công bom nguyên tử; nước Đức chia thành Tây Đức và Đông Đức. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1949, tôi chứng kiến Liên Xô thử thành công bom nguyên tử; nước Đức chia thành Tây Đức và Đông Đức. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1949",
+            "subtext": "Liên Xô thử thành công bom nguyên tử; nước Đức chia thành Tây Đức và Đông "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn thành tái thiết qua kế hoạch 5 năm lần thứ 4 (1946–1950) với sản lượng than, điện, thép vượt kế hoạch.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1950 – 1975",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1950 – 1975, tôi chứng kiến Đông Âu triển khai nhiều kế hoạch 5 năm, đạt tốc độ tăng trưởng kinh tế khá nhanh cùng khối SEV. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1950 – 1975, tôi chứng kiến Đông Âu triển khai nhiều kế hoạch 5 năm, đạt tốc độ tăng trưởng kinh tế khá nhanh cùng khối SEV. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1950 – 1975",
+            "subtext": "Đông Âu triển khai nhiều kế hoạch 5 năm, đạt tốc độ tăng trưởng kinh tế kh"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1949",
+              "detail": "Về chính trị, Liên Xô củng cố bộ máy nhà nước Xô viết các cấp (lập pháp là các Xô viết đại biểu nhân dân, hành pháp là Hội đồng Bộ trưởng, tư pháp là toà án, trọng tài, viện kiểm sát) dưới sự lãnh đạo toàn diện của Đảng Cộng sản; thực hiện đối ngoại bảo vệ hoà bình, ủng hộ phong trào giải phóng dân tộc và là trụ cột phe xã hội chủ nghĩa (đăng cai Đại hội Thanh niên và Sinh viên thế giới vì hoà bình lần thứ VI tháng 8 – 1957 tại Mát-xcơ-va với 34 000 người từ 130 quốc gia).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1957",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1957, tôi chứng kiến Đại hội Thanh niên và Sinh viên thế giới vì hoà bình lần thứ VI tại Mát-xcơ-va (8 – 1957); Liên Xô phóng vệ tinh Spút-nhích 1. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1957, tôi chứng kiến Đại hội Thanh niên và Sinh viên thế giới vì hoà bình lần thứ VI tại Mát-xcơ-va (8 – 1957); Liên Xô phóng vệ tinh Spút-nhích 1. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1957",
+            "subtext": "Đại hội Thanh niên và Sinh viên thế giới vì hoà bình lần thứ VI tại Mát-xc"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1950 – 1975",
+              "detail": "Xây dựng thành công hệ thống phúc lợi xã hội và y tế; bảo đảm việc làm và thu nhập ổn định cho người dân. Giáo dục quốc dân phát triển, dân trí cao.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1961",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1961, tôi chứng kiến Tàu vũ trụ Vô-xtốc 1 đưa Ga-ga-rin trở thành người đầu tiên bay vào Vũ Trụ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1961, tôi chứng kiến Tàu vũ trụ Vô-xtốc 1 đưa Ga-ga-rin trở thành người đầu tiên bay vào Vũ Trụ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "1961",
+            "subtext": "Tàu vũ trụ Vô-xtốc 1 đưa Ga-ga-rin trở thành người đầu tiên bay vào Vũ Trụ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng không vũ trụ: thử bom nguyên tử (1949), phóng vệ tinh Spút-nhích 1 (1957), đưa Ga-ga-rin bay vào Vũ Trụ trên tàu Vô-xtốc 1 (1961).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1985",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1985, tôi chứng kiến M. Goóc-ba-chốp nắm quyền lãnh đạo Đảng và tiến hành cải tổ toàn diện ở Liên Xô. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1985, tôi chứng kiến M. Goóc-ba-chốp nắm quyền lãnh đạo Đảng và tiến hành cải tổ toàn diện ở Liên Xô. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1985",
+            "subtext": "M. Goóc-ba-chốp nắm quyền lãnh đạo Đảng và tiến hành cải tổ toàn diện ở Li"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1961",
+              "detail": "Trong các năm 1944 – 1945, Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (tháng 5 – 1945) và hỗ trợ lực lượng chống phát xít ở Đông Âu lập các nhà nước dân chủ nhân dân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "Cuối 1988",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc Cuối 1988, tôi chứng kiến Khủng hoảng kinh tế – xã hội Đông Âu lên đỉnh cao, biểu tình lan rộng ở Ba Lan, Hung-ga-ri, Tiệp Khắc,... Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc Cuối 1988, tôi chứng kiến Khủng hoảng kinh tế – xã hội Đông Âu lên đỉnh cao, biểu tình lan rộng ở Ba Lan, Hung-ga-ri, Tiệp Khắc,... Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "Cuối 1988",
+            "subtext": "Khủng hoảng kinh tế – xã hội Đông Âu lên đỉnh cao, biểu tình lan rộng ở Ba"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1985",
+              "detail": "Tiệp Khắc và Cộng hoà Dân chủ Đức vươn lên thành các nước công nghiệp phát triển trên thế giới... Từ năm 1951 đến năm 1973, tỉ trọng của SEV trong sản xuất công nghiệp thế giới tăng từ 18% lên 33%.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "9 – 11 – 1989",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 9 – 11 – 1989, tôi chứng kiến Biên giới Đông Đức và Tây Đức mở cửa, Bức tường Béc-lin sụp đổ, nước Đức thống nhất; chế độ xã hội chủ nghĩa sụp đổ ở hầu hết Đông Âu.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 9 – 11 – 1989, tôi chứng kiến Biên giới Đông Đức và Tây Đức mở cửa, Bức tường Béc-lin sụp đổ, nước Đức thống nhất; chế độ xã hội chủ nghĩa sụp đổ ở hầu hết Đông Âu.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "9 – 11 – 1989",
+            "subtext": "Biên giới Đông Đức và Tây Đức mở cửa, Bức tường Béc-lin sụp đổ, nước Đức t"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn hoá – nghệ thuật Xô viết phát triển mạnh từ giữa thập niên 1950 đến thập niên 1970.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "1990",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1990, tôi chứng kiến M. Goóc-ba-chốp trở thành Tổng thống đầu tiên của Liên Xô; thu nhập quốc dân Liên Xô giảm tới 10%. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 1990, tôi chứng kiến M. Goóc-ba-chốp trở thành Tổng thống đầu tiên của Liên Xô; thu nhập quốc dân Liên Xô giảm tới 10%. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1990",
+            "subtext": "M. Goóc-ba-chốp trở thành Tổng thống đầu tiên của Liên Xô; thu nhập quốc d"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Cuối 1988",
+              "detail": "Từ thập niên 80, kinh tế Liên Xô bộc lộ khủng hoảng sâu sắc do phát triển thiếu đồng bộ, thiên lệch công nghiệp nặng khiến thiếu hàng tiêu dùng và lương thực, phải lệ thuộc xuất khẩu dầu mỏ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 11
+        },
+        {
+          "year": "28 – 6 và 1 – 7 – 1991",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 28 – 6 và 1 – 7 – 1991, tôi chứng kiến Hội đồng tương trợ kinh tế SEV giải tán (28 – 6) và Tổ chức hiệp ước Vác-sa-va giải thể (1 – 7).",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 28 – 6 và 1 – 7 – 1991, tôi chứng kiến Hội đồng tương trợ kinh tế SEV giải tán (28 – 6) và Tổ chức hiệp ước Vác-sa-va giải thể (1 – 7).",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "28 – 6 và 1 – 7 – 1991",
+            "subtext": "Hội đồng tương trợ kinh tế SEV giải tán (28 – 6) và Tổ chức hiệp ước Vác-s"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 9 – 11 – 1989",
+              "detail": "Năm 1985, M. Goóc-ba-chốp lên nắm quyền lãnh đạo Đảng, tiến hành cải tổ toàn diện... Năm 1989: Bức tường Béc-lin sụp đổ, nước Đức tái thống nhất; chế độ xã hội chủ nghĩa sụp đổ tại hầu hết các nước Đông Âu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 11
+        },
+        {
+          "year": "8 – 1991",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 8 – 1991, tôi chứng kiến Đảo chính lật đổ M. Goóc-ba-chốp thất bại; Đảng Cộng sản Liên Xô bị đình chỉ hoạt động. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 8 – 1991, tôi chứng kiến Đảo chính lật đổ M. Goóc-ba-chốp thất bại; Đảng Cộng sản Liên Xô bị đình chỉ hoạt động. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "8 – 1991",
+            "subtext": "Đảo chính lật đổ M. Goóc-ba-chốp thất bại; Đảng Cộng sản Liên Xô bị đình c"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông Đức thành nước công nghiệp phát triển.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 11
+        },
+        {
+          "year": "21 và 25 – 12 – 1991",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 21 và 25 – 12 – 1991, tôi chứng kiến 11 nước cộng hoà kí Hiệp định giải tán Liên bang Xô viết lập SNG (21 – 12); M. Goóc-ba-chốp từ chức Tổng thống (25 – 12).",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước sang mốc 21 và 25 – 12 – 1991, tôi chứng kiến 11 nước cộng hoà kí Hiệp định giải tán Liên bang Xô viết lập SNG (21 – 12); M. Goóc-ba-chốp từ chức Tổng thống (25 – 12).",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "21 và 25 – 12 – 1991",
+            "subtext": "11 nước cộng hoà kí Hiệp định giải tán Liên bang Xô viết lập SNG (21 – 12)"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 28 – 6 và 1 – 7 – 1991",
+              "detail": "Năm 1991 chứng kiến sự tan rã hoàn toàn của hệ thống liên minh và Nhà nước Liên bang Xô viết.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1944 – 1945",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là I-ri-na Pê-trô-va, Kỹ sư hàng không vũ trụ tại Mát-xcơ-va. Từ đêm phóng vệ tinh Xput-ních 1 rực sáng bầu trời tới những ngày cuối tháng 12-1991 đầy suy tư, tôi bắt đầu ghi chép lại giai đoạn 1945 – 1975. Bước ra khỏi Chiến tranh thế giới thứ hai với tổng thiệt hại vật chất lên tới 2 600 tỉ rúp (bằng 30% tài sản quốc gia và 7 năm lao động), Liên Xô triển khai kế hoạch 5 năm lần thứ 4 (1946 – 1950) và hoàn thành vượt mức các chỉ tiêu chủ chốt: than đạt 261,1 triệu tấn, điện 91,2 tỉ kWh, thép 27,3 triệu tấn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1944 – 1945: Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (5 – 1945) và hỗ trợ lập các nhà nước dân chủ nhân dân Đông Âu. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 10. Liên Xô và các nước Đông Âu từ năm 1945 đến năm 1991\".",
+          "narration": "Tôi là I-ri-na Pê-trô-va, Kỹ sư hàng không vũ trụ tại Mát-xcơ-va. Từ đêm phóng vệ tinh Xput-ních 1 rực sáng bầu trời tới những ngày cuối tháng 12-1991 đầy suy tư, tôi bắt đầu ghi chép lại giai đoạn 1945 – 1975. Bước ra khỏi Chiến tranh thế giới thứ hai với tổng thiệt hại vật chất lên tới 2 600 tỉ rúp (bằng 30% tài sản quốc gia và 7 năm lao động), Liên Xô triển khai kế hoạch 5 năm lần thứ 4 (1946 – 1950) và hoàn thành vượt mức các chỉ tiêu chủ chốt: than đạt 261,1 triệu tấn, điện 91,2 tỉ kWh, thép 27,3 triệu tấn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1944 – 1945: Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (5 – 1945) và hỗ trợ lập các nhà nước dân chủ nhân dân Đông Âu. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 10. Liên Xô và các nước Đông Âu từ năm 1945 đến năm 1991\".",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước vào 1945 – 1975, tôi chứng kiến bối cảnh dẫn tới 1a. liên xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70). Bước ra khỏi Chiến tranh thế giới thứ hai với tổng thiệt hại vật chất lên.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1944 – 1945",
+            "subtext": "Bước ra khỏi Chiến tranh thế giới thứ hai với tổng thiệt hại vật chất lên tớ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1944 – 1945",
+              "detail": "Bước ra khỏi Chiến tranh thế giới thứ hai với tổng thiệt hại vật chất lên tới 2 600 tỉ rúp (bằng 30% tài sản quốc gia và 7 năm lao động), Liên Xô triển khai kế hoạch 5 năm lần thứ 4 (1946 – 1950) và hoàn thành vượt mức các chỉ tiêu chủ chốt: than đạt 261,1 triệu tấn, điện 91,2 tỉ kWh, thép 27,3 triệu tấn.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 75
+        },
+        {
+          "year": "1946 – 1950",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1945 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Từ giữa thập niên 1950 đến nửa sau thập niên 1970, kinh tế tăng trưởng cao (năm 1965 đạt 242,9 triệu tấn dầu mỏ, 578 triệu tấn than, 91 triệu tấn thép, 507 tỉ kWh điện), giữ vững vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu về công nghiệp quốc phòng, hàng không vũ trụ với bom nguyên tử (1949), vệ tinh Spút-nhích 1 (1957) và tàu Vô-xtốc 1 đưa Ga-ga-rin bay vào Vũ Trụ (1961). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1944 – 1945: Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (5 – 1945) và hỗ trợ lập các nhà nước dân chủ nhân dân Đông Âu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1946 – 1950: Liên Xô hoàn thành cơ bản công cuộc tái thiết qua kế hoạch 5 năm lần thứ 4. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 3.",
+          "narration": "Giữa tâm điểm của 1945 – 1975, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Từ giữa thập niên 1950 đến nửa sau thập niên 1970, kinh tế tăng trưởng cao (năm 1965 đạt 242,9 triệu tấn dầu mỏ, 578 triệu tấn than, 91 triệu tấn thép, 507 tỉ kWh điện), giữ vững vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu về công nghiệp quốc phòng, hàng không vũ trụ với bom nguyên tử (1949), vệ tinh Spút-nhích 1 (1957) và tàu Vô-xtốc 1 đưa Ga-ga-rin bay vào Vũ Trụ (1961). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1944 – 1945: Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (5 – 1945) và hỗ trợ lập các nhà nước dân chủ nhân dân Đông Âu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1946 – 1950: Liên Xô hoàn thành cơ bản công cuộc tái thiết qua kế hoạch 5 năm lần thứ 4. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 3.",
+          "quickSummaryNarration": "Giữa tâm điểm 1946 – 1950, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Từ giữa thập niên 1950 đến nửa sau thập niên 1970, kinh tế tăng trưởng cao (năm 1965 đạt 242,9 triệu tấn dầu mỏ, 578 triệu tấn than, 91 triệu tấn thép, 507.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1946 – 1950",
+            "subtext": "Mốc 1944 – 1945: Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1946 – 1950",
+              "detail": "Khôi phục và giữ vững vị thế cường quốc công nghiệp thứ hai thế giới (đến giữa thập niên 80), đồng thời dẫn đầu thế giới về công nghiệp quốc phòng và hàng không vũ trụ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn thành tái thiết qua kế hoạch 5 năm lần thứ 4 (1946–1950) với sản lượng than, điện, thép vượt kế hoạch.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 81
+        },
+        {
+          "year": "1946 – 1950",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1945 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn thành tái thiết qua kế hoạch 5 năm lần thứ 4 (1946–1950) với sản lượng than, điện, thép vượt kế hoạch. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kế hoạch 5 năm lần thứ 4 (1946–1950) và những đỉnh cao công nghiệp, khoa học vũ trụ của Liên Xô. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trình bày được tình hình chính trị, kinh tế, xã hội, văn hoá của Liên Xô và các nước Đông Âu từ năm 1945 đến năm 1991.",
+          "narration": "Khi khép lại chặng đường 1945 – 1975, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn thành tái thiết qua kế hoạch 5 năm lần thứ 4 (1946–1950) với sản lượng than, điện, thép vượt kế hoạch. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kế hoạch 5 năm lần thứ 4 (1946–1950) và những đỉnh cao công nghiệp, khoa học vũ trụ của Liên Xô. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trình bày được tình hình chính trị, kinh tế, xã hội, văn hoá của Liên Xô và các nước Đông Âu từ năm 1945 đến năm 1991.",
+          "quickSummaryNarration": "Khép lại chặng 1946 – 1950, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn thành tái thiết qua kế hoạch 5 năm lần thứ 4 (1946–1950) với sản lượng.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn thành tái thiết qua kế hoạch 5 năm lần thứ 4 (1946–1950) với sản lượng than, điện, thép vượt kế hoạch.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Những thành tựu tiêu biểu nào khẳng định Liên Xô dẫn đầu thế giới về công nghiệp quốc phòng và hàng không vũ trụ trong giai đoạn 1949 – 1961? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Liên Xô tái thiết kinh tế và vươn lên cường quốc công nghiệp – vũ trụ (1945 – thập niên 70))",
+            "discussionHint": "Sau thiệt hại 2 600 tỉ rúp trong Chiến tranh thế giới thứ hai, Liên Xô hoàn thành tái thiết qua kế hoạch 5 năm lần thứ 4 (1946–1950) với sản lượng than, điện, thép vượt kế hoạch.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 48 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 66
+        },
+        {
+          "year": "1949",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. chính trị, xã hội và văn hoá xô viết (1945 – nửa đầu thập niên 80), tôi — I-ri-na Pê-trô-va — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945 – nửa đầu thập niên 80. Về chính trị, Liên Xô củng cố bộ máy nhà nước Xô viết các cấp (lập pháp là các Xô viết đại biểu nhân dân, hành pháp là Hội đồng Bộ trưởng, tư pháp là toà án, trọng tài, viện kiểm sát) dưới sự lãnh đạo toàn diện của Đảng Cộng sản; thực hiện đối ngoại bảo vệ hoà bình, ủng hộ phong trào giải phóng dân tộc và là trụ cột phe xã hội chủ nghĩa (đăng cai Đại hội Thanh niên và Sinh viên thế giới vì hoà bình lần thứ VI tháng 8 – 1957 tại Mát-xcơ-va với 34 000 người từ 130 quốc gia). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1949: Liên Xô thử thành công bom nguyên tử; nước Đức chia thành Tây Đức và Đông Đức.",
+          "narration": "Bước sang chương 2. chính trị, xã hội và văn hoá xô viết (1945 – nửa đầu thập niên 80), tôi — I-ri-na Pê-trô-va — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945 – nửa đầu thập niên 80. Về chính trị, Liên Xô củng cố bộ máy nhà nước Xô viết các cấp (lập pháp là các Xô viết đại biểu nhân dân, hành pháp là Hội đồng Bộ trưởng, tư pháp là toà án, trọng tài, viện kiểm sát) dưới sự lãnh đạo toàn diện của Đảng Cộng sản; thực hiện đối ngoại bảo vệ hoà bình, ủng hộ phong trào giải phóng dân tộc và là trụ cột phe xã hội chủ nghĩa (đăng cai Đại hội Thanh niên và Sinh viên thế giới vì hoà bình lần thứ VI tháng 8 – 1957 tại Mát-xcơ-va với 34 000 người từ 130 quốc gia). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1949: Liên Xô thử thành công bom nguyên tử; nước Đức chia thành Tây Đức và Đông Đức.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước vào 1945 – nửa đầu thập niên 80, tôi chứng kiến bối cảnh dẫn tới 1b. chính trị, xã hội và văn hoá xô viết (1945 – nửa đầu thập niên 80). Về chính trị, Liên Xô củng cố bộ máy nhà nước Xô viết các cấp (lập pháp.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1949",
+            "subtext": "Về chính trị, Liên Xô củng cố bộ máy nhà nước Xô viết các cấp (lập pháp là c"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1949",
+              "detail": "Về chính trị, Liên Xô củng cố bộ máy nhà nước Xô viết các cấp (lập pháp là các Xô viết đại biểu nhân dân, hành pháp là Hội đồng Bộ trưởng, tư pháp là toà án, trọng tài, viện kiểm sát) dưới sự lãnh đạo toàn diện của Đảng Cộng sản; thực hiện đối ngoại bảo vệ hoà bình, ủng hộ phong trào giải phóng dân tộc và là trụ cột phe xã hội chủ nghĩa (đăng cai Đại hội Thanh niên và Sinh viên thế giới vì hoà bình lần thứ VI tháng 8 – 1957 tại Mát-xcơ-va với 34 000 người từ 130 quốc gia).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 75
+        },
+        {
+          "year": "1950 – 1975",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80)",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1945 – nửa đầu thập niên 80, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về xã hội và văn hoá, từ giữa thập niên 1950 mức sống nâng cao rõ rệt (ti-vi tăng từ 4 lên 82, máy giặt từ 1 lên 77 trên 1 000 người giai đoạn 1955–1966), hệ thống phúc lợi, y tế, giáo dục dân trí cao (Đại học Tổng hợp Quốc gia Mát-xcơ-va mang tên M. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1949: Liên Xô thử thành công bom nguyên tử; nước Đức chia thành Tây Đức và Đông Đức. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1950 – 1975: Đông Âu triển khai nhiều kế hoạch 5 năm, đạt tốc độ tăng trưởng kinh tế khá nhanh cùng khối SEV. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1957: Đại hội Thanh niên và Sinh viên thế giới vì hoà bình lần thứ VI tại Mát-xcơ-va (8 – 1957); Liên Xô phóng vệ tinh Spút-nhích 1.",
+          "narration": "Giữa tâm điểm của 1945 – nửa đầu thập niên 80, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về xã hội và văn hoá, từ giữa thập niên 1950 mức sống nâng cao rõ rệt (ti-vi tăng từ 4 lên 82, máy giặt từ 1 lên 77 trên 1 000 người giai đoạn 1955–1966), hệ thống phúc lợi, y tế, giáo dục dân trí cao (Đại học Tổng hợp Quốc gia Mát-xcơ-va mang tên M. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1949: Liên Xô thử thành công bom nguyên tử; nước Đức chia thành Tây Đức và Đông Đức. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1950 – 1975: Đông Âu triển khai nhiều kế hoạch 5 năm, đạt tốc độ tăng trưởng kinh tế khá nhanh cùng khối SEV. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1957: Đại hội Thanh niên và Sinh viên thế giới vì hoà bình lần thứ VI tại Mát-xcơ-va (8 – 1957); Liên Xô phóng vệ tinh Spút-nhích 1.",
+          "quickSummaryNarration": "Giữa tâm điểm 1950 – 1975, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Về xã hội và văn hoá, từ giữa thập niên 1950 mức sống nâng cao rõ rệt (ti-vi tăng từ 4 lên 82, máy giặt từ 1 lên 77 trên 1 000 người.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1950 – 1975",
+            "subtext": "Mốc 1949: Liên Xô thử thành công bom nguyên tử; nước Đức chia thành Tây Đức "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1950 – 1975",
+              "detail": "Xây dựng thành công hệ thống phúc lợi xã hội và y tế; bảo đảm việc làm và thu nhập ổn định cho người dân. Giáo dục quốc dân phát triển, dân trí cao.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng không vũ trụ: thử bom nguyên tử (1949), phóng vệ tinh Spút-nhích 1 (1957), đưa Ga-ga-rin bay vào Vũ Trụ trên tàu Vô-xtốc 1 (1961).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 79
+        },
+        {
+          "year": "1957",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1945 – nửa đầu thập niên 80, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lô-mô-nô-xốp) cùng thành tựu âm nhạc Sô-xta-cô-vích, điện ảnh “Khi đàn sếu bay qua” (1958), “Chiến tranh và hoà bình” (1968). Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng không vũ trụ: thử bom nguyên tử (1949), phóng vệ tinh Spút-nhích 1 (1957), đưa Ga-ga-rin bay vào Vũ Trụ trên tàu Vô-xtốc 1 (1961). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Ổn định chính trị, phúc lợi xã hội, hàng tiêu dùng cải thiện và đỉnh cao văn hoá – giáo dục Xô viết. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tư liệu 10.1. Sản lượng một số ngành công nghiệp chủ chốt của Liên Xô (1940 – 1950):.",
+          "narration": "Khi khép lại chặng đường 1945 – nửa đầu thập niên 80, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lô-mô-nô-xốp) cùng thành tựu âm nhạc Sô-xta-cô-vích, điện ảnh “Khi đàn sếu bay qua” (1958), “Chiến tranh và hoà bình” (1968). Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng không vũ trụ: thử bom nguyên tử (1949), phóng vệ tinh Spút-nhích 1 (1957), đưa Ga-ga-rin bay vào Vũ Trụ trên tàu Vô-xtốc 1 (1961). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Ổn định chính trị, phúc lợi xã hội, hàng tiêu dùng cải thiện và đỉnh cao văn hoá – giáo dục Xô viết. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tư liệu 10.1. Sản lượng một số ngành công nghiệp chủ chốt của Liên Xô (1940 – 1950):.",
+          "quickSummaryNarration": "Khép lại chặng 1957, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng không vũ trụ: thử bom nguyên tử (1949), phóng vệ tinh Spút-nhích 1 (1957), đưa Ga-ga-rin bay.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng k"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng không vũ trụ: thử bom nguyên tử (1949), phóng vệ tinh Spút-nhích 1 (1957), đưa Ga-ga-rin bay vào Vũ Trụ trên tàu Vô-xtốc 1 (1961).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Trong giai đoạn 1950 – 1975, hai quốc gia Đông Âu nào đã vươn lên trở thành các nước công nghiệp phát triển trên thế giới? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Chính trị, xã hội và văn hoá Xô viết (1945 – nửa đầu thập niên 80))",
+            "discussionHint": "Liên Xô giữ vị thế cường quốc công nghiệp thứ hai thế giới và dẫn đầu hàng không vũ trụ: thử bom nguyên tử (1949), phóng vệ tinh Spút-nhích 1 (1957), đưa Ga-ga-rin bay vào Vũ Trụ trên tàu Vô-xtốc 1 (1961).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 47–49 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 73
+        },
+        {
+          "year": "1961",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. 2a. các nước đông âu từ năm 1945 đến nửa đầu thập niên 80, tôi — I-ri-na Pê-trô-va — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1944 – nửa đầu thập niên 80. Trong các năm 1944 – 1945, Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (tháng 5 – 1945) và hỗ trợ lực lượng chống phát xít ở Đông Âu lập các nhà nước dân chủ nhân dân. Riêng nước Đức theo Hiệp ước Pốt-xđam chịu sự kiểm soát của Đồng minh và đến năm 1949 bị chia thành Cộng hoà Liên bang Đức (Tây Đức) và Cộng hoà Dân chủ Đức (Đông Đức). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1961: Tàu vũ trụ Vô-xtốc 1 đưa Ga-ga-rin trở thành người đầu tiên bay vào Vũ Trụ. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 10.5: Đài phun nước tượng trưng cho tình bằng hữu giữa các dân tộc trong Liên bang Xô viết (Mát-xcơ-va, 1954).",
+          "narration": "Bước sang chương 3. 2a. các nước đông âu từ năm 1945 đến nửa đầu thập niên 80, tôi — I-ri-na Pê-trô-va — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1944 – nửa đầu thập niên 80. Trong các năm 1944 – 1945, Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (tháng 5 – 1945) và hỗ trợ lực lượng chống phát xít ở Đông Âu lập các nhà nước dân chủ nhân dân. Riêng nước Đức theo Hiệp ước Pốt-xđam chịu sự kiểm soát của Đồng minh và đến năm 1949 bị chia thành Cộng hoà Liên bang Đức (Tây Đức) và Cộng hoà Dân chủ Đức (Đông Đức). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1961: Tàu vũ trụ Vô-xtốc 1 đưa Ga-ga-rin trở thành người đầu tiên bay vào Vũ Trụ. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 10.5: Đài phun nước tượng trưng cho tình bằng hữu giữa các dân tộc trong Liên bang Xô viết (Mát-xcơ-va, 1954).",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước vào 1944 – nửa đầu thập niên 80, tôi chứng kiến bối cảnh dẫn tới 2a. các nước đông âu từ năm 1945 đến nửa đầu thập niên 80. Trong các năm 1944 – 1945, Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1961",
+            "subtext": "Trong các năm 1944 – 1945, Hồng quân Liên Xô truy kích phát xít Đức tới Béc-"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1961",
+              "detail": "Trong các năm 1944 – 1945, Hồng quân Liên Xô truy kích phát xít Đức tới Béc-lin, giải phóng Pra-ha (tháng 5 – 1945) và hỗ trợ lực lượng chống phát xít ở Đông Âu lập các nhà nước dân chủ nhân dân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 75
+        },
+        {
+          "year": "1985",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1944 – nửa đầu thập niên 80, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giai đoạn 1945 – 1950, Đông Âu nông trang hoá ruộng đất, quốc hữu hoá xí nghiệp lớn; giai đoạn 1950 – 1975 thực hiện các kế hoạch 5 năm cùng sự giúp đỡ từ Liên Xô qua khối SEV (năm 1973 có 366 triệu dân, chiếm 12% thương mại toàn cầu và 33% sản xuất công nghiệp thế giới). Tiệp Khắc và Cộng hoà Dân chủ Đức vươn lên thành các nước công nghiệp phát triển; đời sống vật chất tinh thần nâng cao với y tế miễn phí và giáo dục phát triển. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1961: Tàu vũ trụ Vô-xtốc 1 đưa Ga-ga-rin trở thành người đầu tiên bay vào Vũ Trụ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1985: M. Goóc-ba-chốp nắm quyền lãnh đạo Đảng và tiến hành cải tổ toàn diện ở Liên Xô.",
+          "narration": "Giữa tâm điểm của 1944 – nửa đầu thập niên 80, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giai đoạn 1945 – 1950, Đông Âu nông trang hoá ruộng đất, quốc hữu hoá xí nghiệp lớn; giai đoạn 1950 – 1975 thực hiện các kế hoạch 5 năm cùng sự giúp đỡ từ Liên Xô qua khối SEV (năm 1973 có 366 triệu dân, chiếm 12% thương mại toàn cầu và 33% sản xuất công nghiệp thế giới). Tiệp Khắc và Cộng hoà Dân chủ Đức vươn lên thành các nước công nghiệp phát triển; đời sống vật chất tinh thần nâng cao với y tế miễn phí và giáo dục phát triển. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1961: Tàu vũ trụ Vô-xtốc 1 đưa Ga-ga-rin trở thành người đầu tiên bay vào Vũ Trụ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1985: M. Goóc-ba-chốp nắm quyền lãnh đạo Đảng và tiến hành cải tổ toàn diện ở Liên Xô.",
+          "quickSummaryNarration": "Giữa tâm điểm 1985, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Giai đoạn 1945 – 1950, Đông Âu nông trang hoá ruộng đất, quốc hữu hoá xí nghiệp lớn; giai đoạn 1950 – 1975 thực hiện các kế hoạch 5 năm cùng sự giúp đỡ từ.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1985",
+            "subtext": "Mốc 1961: Tàu vũ trụ Vô-xtốc 1 đưa Ga-ga-rin trở thành người đầu tiên bay và"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1985",
+              "detail": "Tiệp Khắc và Cộng hoà Dân chủ Đức vươn lên thành các nước công nghiệp phát triển trên thế giới... Từ năm 1951 đến năm 1973, tỉ trọng của SEV trong sản xuất công nghiệp thế giới tăng từ 18% lên 33%.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn hoá – nghệ thuật Xô viết phát triển mạnh từ giữa thập niên 1950 đến thập niên 1970.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 76
+        },
+        {
+          "year": "1985",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1944 – nửa đầu thập niên 80, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn hoá – nghệ thuật Xô viết phát triển mạnh từ giữa thập niên 1950 đến thập niên 1970. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sự hình thành, tăng trưởng kinh tế trong khối SEV và tiến bộ xã hội ở các nước dân chủ nhân dân Đông Âu. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Âm nhạc: các bản giao hưởng của nhà soạn nhạc Sô-xta-cô-vích (Shostakovich). Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông Đức thành nước công nghiệp phát triển.",
+          "narration": "Khi khép lại chặng đường 1944 – nửa đầu thập niên 80, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn hoá – nghệ thuật Xô viết phát triển mạnh từ giữa thập niên 1950 đến thập niên 1970. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sự hình thành, tăng trưởng kinh tế trong khối SEV và tiến bộ xã hội ở các nước dân chủ nhân dân Đông Âu. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Âm nhạc: các bản giao hưởng của nhà soạn nhạc Sô-xta-cô-vích (Shostakovich). Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông Đức thành nước công nghiệp phát triển.",
+          "quickSummaryNarration": "Khép lại chặng 1985, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn hoá – nghệ thuật Xô viết phát triển mạnh từ giữa thập niên 1950 đến thập niên 1970.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn hoá – nghệ thuật Xô viết phát triển mạnh từ giữa thập niên 1950 đến thập niên 1970.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao từ thập niên 80 thế kỉ XX, nền kinh tế Liên Xô nhanh chóng rơi vào khủng hoảng khi giá dầu thế giới lao dốc? (Gợi ý thảo luận lớp học sau Chương 3. 2a. Các nước Đông Âu từ năm 1945 đến nửa đầu thập niên 80)",
+            "discussionHint": "Mức sống, phúc lợi y tế, giáo dục dân trí cao (Đại học Lô-mô-nô-xốp) và văn hoá – nghệ thuật Xô viết phát triển mạnh từ giữa thập niên 1950 đến thập niên 1970.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 51–52 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 82
+        },
+        {
+          "year": "Cuối 1988",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở đông âu (1985 – 1990), tôi — I-ri-na Pê-trô-va — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1985 – 1990. Từ thập niên 80, kinh tế Liên Xô bộc lộ khủng hoảng sâu sắc do phát triển thiếu đồng bộ, thiên lệch công nghiệp nặng khiến thiếu hàng tiêu dùng và lương thực, phải lệ thuộc xuất khẩu dầu mỏ. Cuối thập niên 80, giá dầu thế giới lao dốc kéo theo nợ nước ngoài tăng, đời sống suy giảm, tham nhũng, hối lộ, thiếu dân chủ và vi phạm pháp chế bùng phát. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối 1988: Khủng hoảng kinh tế – xã hội Đông Âu lên đỉnh cao, biểu tình lan rộng ở Ba Lan, Hung-ga-ri, Tiệp Khắc,... Ghi chép thực tế quanh tôi cho thấy rõ: 1989 – 1990: Bắt đầu suy giảm từ năm 1989 và năm 1990 giảm tới 10%.",
+          "narration": "Bước sang chương 4. khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở đông âu (1985 – 1990), tôi — I-ri-na Pê-trô-va — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1985 – 1990. Từ thập niên 80, kinh tế Liên Xô bộc lộ khủng hoảng sâu sắc do phát triển thiếu đồng bộ, thiên lệch công nghiệp nặng khiến thiếu hàng tiêu dùng và lương thực, phải lệ thuộc xuất khẩu dầu mỏ. Cuối thập niên 80, giá dầu thế giới lao dốc kéo theo nợ nước ngoài tăng, đời sống suy giảm, tham nhũng, hối lộ, thiếu dân chủ và vi phạm pháp chế bùng phát. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối 1988: Khủng hoảng kinh tế – xã hội Đông Âu lên đỉnh cao, biểu tình lan rộng ở Ba Lan, Hung-ga-ri, Tiệp Khắc,... Ghi chép thực tế quanh tôi cho thấy rõ: 1989 – 1990: Bắt đầu suy giảm từ năm 1989 và năm 1990 giảm tới 10%.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước vào 1985 – 1990, tôi chứng kiến bối cảnh dẫn tới khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở đông âu (1985 – 1990). Từ thập niên 80, kinh tế Liên Xô bộc lộ khủng hoảng sâu sắc do phát triển thiếu đồng bộ.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "Cuối 1988",
+            "subtext": "Từ thập niên 80, kinh tế Liên Xô bộc lộ khủng hoảng sâu sắc do phát triển th"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Cuối 1988",
+              "detail": "Từ thập niên 80, kinh tế Liên Xô bộc lộ khủng hoảng sâu sắc do phát triển thiếu đồng bộ, thiên lệch công nghiệp nặng khiến thiếu hàng tiêu dùng và lương thực, phải lệ thuộc xuất khẩu dầu mỏ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 73
+        },
+        {
+          "year": "9 – 11 – 1989",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990)",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1985 – 1990, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Goóc-ba-chốp tiến hành cải tổ toàn diện và năm 1990 trở thành Tổng thống đầu tiên của Liên Xô, nhưng cải tổ thất bại khiến thu nhập quốc dân giảm chậm (1988 chỉ tăng 4,4%), suy giảm từ 1989 và giảm 10% năm 1990. Tại Đông Âu cuối năm 1988, khủng hoảng lên đỉnh cao với biểu tình ở Ba Lan, Hung-ga-ri, Tiệp Khắc,...; ngày 9 – 11 – 1989 biên giới hai miền Đức mở cửa, Bức tường Béc-lin sụp đổ, nước Đức thống nhất và chế độ xã hội chủ nghĩa sụp đổ tại hầu hết Đông Âu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối 1988: Khủng hoảng kinh tế – xã hội Đông Âu lên đỉnh cao, biểu tình lan rộng ở Ba Lan, Hung-ga-ri, Tiệp Khắc,...",
+          "narration": "Giữa tâm điểm của 1985 – 1990, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Goóc-ba-chốp tiến hành cải tổ toàn diện và năm 1990 trở thành Tổng thống đầu tiên của Liên Xô, nhưng cải tổ thất bại khiến thu nhập quốc dân giảm chậm (1988 chỉ tăng 4,4%), suy giảm từ 1989 và giảm 10% năm 1990. Tại Đông Âu cuối năm 1988, khủng hoảng lên đỉnh cao với biểu tình ở Ba Lan, Hung-ga-ri, Tiệp Khắc,...; ngày 9 – 11 – 1989 biên giới hai miền Đức mở cửa, Bức tường Béc-lin sụp đổ, nước Đức thống nhất và chế độ xã hội chủ nghĩa sụp đổ tại hầu hết Đông Âu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối 1988: Khủng hoảng kinh tế – xã hội Đông Âu lên đỉnh cao, biểu tình lan rộng ở Ba Lan, Hung-ga-ri, Tiệp Khắc,...",
+          "quickSummaryNarration": "Giữa tâm điểm 9 – 11 – 1989, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Goóc-ba-chốp tiến hành cải tổ toàn diện và năm 1990 trở thành Tổng thống đầu tiên của Liên Xô, nhưng cải tổ thất bại khiến thu nhập quốc dân giảm chậm.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "9 – 11 – 1989",
+            "subtext": "Mốc Cuối 1988: Khủng hoảng kinh tế – xã hội Đông Âu lên đỉnh cao, biểu tình "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 9 – 11 – 1989",
+              "detail": "Năm 1985, M. Goóc-ba-chốp lên nắm quyền lãnh đạo Đảng, tiến hành cải tổ toàn diện... Năm 1989: Bức tường Béc-lin sụp đổ, nước Đức tái thống nhất; chế độ xã hội chủ nghĩa sụp đổ tại hầu hết các nước Đông Âu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông Đức thành nước công nghiệp phát triển.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 67
+        },
+        {
+          "year": "1990",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1985 – 1990, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông Đức thành nước công nghiệp phát triển. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Khủng hoảng kinh tế – chính trị, cải tổ bế tắc ở Liên Xô và Bức tường Béc-lin sụp đổ (9 – 11 – 1989). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Chú giải thể hiện vùng Cộng đồng các quốc gia độc lập (SNG), các nước khác, tên quốc gia và biên giới quốc gia.",
+          "narration": "Khi khép lại chặng đường 1985 – 1990, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông Đức thành nước công nghiệp phát triển. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Khủng hoảng kinh tế – chính trị, cải tổ bế tắc ở Liên Xô và Bức tường Béc-lin sụp đổ (9 – 11 – 1989). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Chú giải thể hiện vùng Cộng đồng các quốc gia độc lập (SNG), các nước khác, tên quốc gia và biên giới quốc gia.",
+          "quickSummaryNarration": "Khép lại chặng 1990, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong gi"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông Đức thành nước công nghiệp phát triển.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Hãy sắp xếp các sự kiện chính trong quá trình khủng hoảng và sụp đổ của chế độ xã hội chủ nghĩa ở Đông Âu và Liên Xô (1985 – 1991) theo đúng trình tự thời gian: (Gợi ý thảo luận lớp học sau Chương 4. Khủng hoảng toàn diện, cải tổ thất bại và sự sụp đổ ở Đông Âu (1985 – 1990))",
+            "discussionHint": "Các nước dân chủ nhân dân Đông Âu (1944–1945) tăng trưởng khá nhanh trong giai đoạn 1950–1975 cùng khối SEV (năm 1973 chiếm 33% sản xuất công nghiệp thế giới); Tiệp Khắc và Đông Đức thành nước công nghiệp phát triển.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50 và 52–53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 66
+        },
+        {
+          "year": "28 – 6 và 1 – 7 – 1991",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. sự tan rã của khối sev, vác-sa-va và liên bang xô viết (1991), tôi — I-ri-na Pê-trô-va — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991. Năm 1991 chứng kiến sự tan rã hoàn toàn của hệ thống liên minh và Nhà nước Liên bang Xô viết. Ngày 28 – 6 – 1991, Hội đồng tương trợ kinh tế (SEV) tuyên bố giải tán; ngày 1 – 7 – 1991, Tổ chức hiệp ước Vác-sa-va giải thể. Tháng 8 – 1991, cuộc đảo chính lật đổ M. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 28 – 6 và 1 – 7 – 1991: Hội đồng tương trợ kinh tế SEV giải tán (28 – 6) và Tổ chức hiệp ước Vác-sa-va giải thể (1 – 7). Ghi chép thực tế quanh tôi cho thấy rõ: Giai đoạn 1945 – 1950: Nông trang hoá ruộng đất, quốc hữu hoá xí nghiệp và nhà máy lớn của tư bản trong và ngoài nước; ban hành quyền tự do dân chủ, bình đẳng xã hội và hỗ trợ đời sống hậu chiến.",
+          "narration": "Bước sang chương 5. sự tan rã của khối sev, vác-sa-va và liên bang xô viết (1991), tôi — I-ri-na Pê-trô-va — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991. Năm 1991 chứng kiến sự tan rã hoàn toàn của hệ thống liên minh và Nhà nước Liên bang Xô viết. Ngày 28 – 6 – 1991, Hội đồng tương trợ kinh tế (SEV) tuyên bố giải tán; ngày 1 – 7 – 1991, Tổ chức hiệp ước Vác-sa-va giải thể. Tháng 8 – 1991, cuộc đảo chính lật đổ M. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 28 – 6 và 1 – 7 – 1991: Hội đồng tương trợ kinh tế SEV giải tán (28 – 6) và Tổ chức hiệp ước Vác-sa-va giải thể (1 – 7). Ghi chép thực tế quanh tôi cho thấy rõ: Giai đoạn 1945 – 1950: Nông trang hoá ruộng đất, quốc hữu hoá xí nghiệp và nhà máy lớn của tư bản trong và ngoài nước; ban hành quyền tự do dân chủ, bình đẳng xã hội và hỗ trợ đời sống hậu chiến.",
+          "quickSummaryNarration": "Tôi là I-ri-na Pê-trô-va: bước vào 1991, tôi chứng kiến bối cảnh dẫn tới sự tan rã của khối sev, vác-sa-va và liên bang xô viết (1991). Năm 1991 chứng kiến sự tan rã hoàn toàn của hệ thống liên minh và Nhà nước Liên bang Xô viết.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "28 – 6 và 1 – 7 – 1991",
+            "subtext": "Năm 1991 chứng kiến sự tan rã hoàn toàn của hệ thống liên minh và Nhà nước L"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 28 – 6 và 1 – 7 – 1991",
+              "detail": "Năm 1991 chứng kiến sự tan rã hoàn toàn của hệ thống liên minh và Nhà nước Liên bang Xô viết.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 79
+        },
+        {
+          "year": "8 – 1991",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991)",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1991, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Goóc-ba-chốp thất bại khiến Đảng Cộng sản Liên Xô bị đình chỉ hoạt động. Ngày 21 – 12 – 1991, đại diện 11 nước cộng hoà kí Hiệp định về giải tán Liên bang Xô viết, thành lập Cộng đồng các quốc gia độc lập (SNG). Ngày 25 – 12 – 1991, M. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 28 – 6 và 1 – 7 – 1991: Hội đồng tương trợ kinh tế SEV giải tán (28 – 6) và Tổ chức hiệp ước Vác-sa-va giải thể (1 – 7). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 8 – 1991: Đảo chính lật đổ M. Goóc-ba-chốp thất bại; Đảng Cộng sản Liên Xô bị đình chỉ hoạt động. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 21 và 25 – 12 – 1991: 11 nước cộng hoà kí Hiệp định giải tán Liên bang Xô viết lập SNG (21 – 12); M. Goóc-ba-chốp từ chức Tổng thống (25 – 12).",
+          "narration": "Giữa tâm điểm của 1991, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Goóc-ba-chốp thất bại khiến Đảng Cộng sản Liên Xô bị đình chỉ hoạt động. Ngày 21 – 12 – 1991, đại diện 11 nước cộng hoà kí Hiệp định về giải tán Liên bang Xô viết, thành lập Cộng đồng các quốc gia độc lập (SNG). Ngày 25 – 12 – 1991, M. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 28 – 6 và 1 – 7 – 1991: Hội đồng tương trợ kinh tế SEV giải tán (28 – 6) và Tổ chức hiệp ước Vác-sa-va giải thể (1 – 7). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 8 – 1991: Đảo chính lật đổ M. Goóc-ba-chốp thất bại; Đảng Cộng sản Liên Xô bị đình chỉ hoạt động. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 21 và 25 – 12 – 1991: 11 nước cộng hoà kí Hiệp định giải tán Liên bang Xô viết lập SNG (21 – 12); M. Goóc-ba-chốp từ chức Tổng thống (25 – 12).",
+          "quickSummaryNarration": "Giữa tâm điểm 8 – 1991, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Goóc-ba-chốp thất bại khiến Đảng Cộng sản Liên Xô bị đình chỉ hoạt động. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "assets/pov/bai-1-lien-xo/scene-08.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "8 – 1991",
+            "subtext": "Mốc 28 – 6 và 1 – 7 – 1991: Hội đồng tương trợ kinh tế SEV giải tán (28 – 6)"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 8 – 1991",
+              "detail": "Ngày 21 – 12 – 1991: Đại diện 11 nước cộng hoà thuộc Liên bang Xô viết kí Hiệp định về giải tán Liên bang Xô viết, lập Cộng đồng các quốc gia độc lập (SNG). Ngày 25 – 12 – 1991: M. Goóc-ba-chốp từ chức Tổng thống Liên Xô.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 82
+        },
+        {
+          "year": "21 và 25 – 12 – 1991",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1991, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Goóc-ba-chốp từ chức Tổng thống Liên Xô; chế độ xã hội chủ nghĩa chấm dứt tại Liên bang Xô viết. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: SEV và Vác-sa-va giải thể (6 – 7/1991), thành lập SNG (21 – 12) và Liên bang Xô viết tan rã (25 – 12 – 1991). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Từ năm 1951 đến năm 1973, tỉ trọng của SEV trong sản xuất công nghiệp thế giới tăng từ 18% lên 33%.",
+          "narration": "Khi khép lại chặng đường 1991, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Goóc-ba-chốp từ chức Tổng thống Liên Xô; chế độ xã hội chủ nghĩa chấm dứt tại Liên bang Xô viết. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: SEV và Vác-sa-va giải thể (6 – 7/1991), thành lập SNG (21 – 12) và Liên bang Xô viết tan rã (25 – 12 – 1991). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Từ năm 1951 đến năm 1973, tỉ trọng của SEV trong sản xuất công nghiệp thế giới tăng từ 18% lên 33%.",
+          "quickSummaryNarration": "Khép lại chặng 21 và 25 – 12 – 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-10-lien-xo-dong-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Số liệu phân phối hàng tiêu dùng (Tư liệu 10.4) và tỉ trọng công nghiệp khối SEV (từ 18% năm 1951 lên 33% năm 1973) phản ánh đặc điểm nào của Liên Xô và Đông Âu giai đoạn 1950 – giữa thập niên 70? (Gợi ý thảo luận lớp học sau Chương 5. Sự tan rã của khối SEV, Vác-sa-va và Liên bang Xô viết (1991))",
+            "discussionHint": "Từ thập niên 80, kinh tế phát triển thiếu đồng bộ, lệ thuộc dầu mỏ, giá dầu lao dốc, tham nhũng, thiếu dân chủ và cải tổ thất bại (từ 1985) đẩy Liên Xô và Đông Âu vào khủng hoảng toàn diện (thu nhập quốc dân Liên Xô năm 1990 giảm 10%).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 10, trang 50–51 và 53 (NXB Giáo dục Việt Nam) — Mục 1b & 2b",
+          "durationSec": 77
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 19,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 6,
+    "totalMin": 40
   }
 }

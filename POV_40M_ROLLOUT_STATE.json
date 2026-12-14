@@ -95,27 +95,43 @@
     {
       "batch": 3,
       "range": "9-12",
-      "status": "pending",
+      "status": "done",
       "lessons": [
         {
           "id": "bai-9-chien-tranh-lanh",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Hăng-ri Đu-pông",
+          "scenes40m": 15,
+          "avgWords": 178,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-10-lien-xo-dong-au-1945-1991",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "I-ri-na Pê-trô-va",
+          "scenes40m": 15,
+          "avgWords": 183,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-11-my-tay-au-1945-1991",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Đa-vít Lô-ren",
+          "scenes40m": 15,
+          "avgWords": 181,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-12-my-la-tinh-1945-1991",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Cát-lốt Mên-đét",
+          "scenes40m": 15,
+          "avgWords": 183,
+          "estimatedTotalMin": 40
         }
       ]
     },

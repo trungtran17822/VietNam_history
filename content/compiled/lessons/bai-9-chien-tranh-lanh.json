@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–46 (NXB Giáo dục Việt Nam)",
   "era": "1947–1989",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "2 – 1945",
@@ -93,7 +93,14 @@
         "title": "Chương 1 · Nguyên nhân: Từ đồng minh ở I-an-ta đến bất đồng sâu sắc hậu chiến",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 3 – 1947, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc về Đông Âu và nước Đức trong giai đoạn 1945 – 1947.",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện nào vào tháng 3 – 1947 đánh dấu việc Mỹ chính thức chuyển sang chính sách đối đầu với Liên Xô và phát động Chiến tranh lạnh? (Gợi ý thảo luận lớp học sau Chương 1. 1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947))",
+          "discussionHint": "Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc về Đông Âu và nước Đức trong giai đoạn 1945 – 1947.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b9-pov-1-2",
@@ -102,7 +109,14 @@
         "title": "Chương 1 · Diễn biến: Học thuyết Tru-man và tuyên bố hai phe tại Sa-ra-ke Pô-re-ba",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1948, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe của Giờ-đa-nốp tại Sa-ra-ke Pô-re-ba chính thức mở đầu Chiến tranh lạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Trong giai đoạn 1948 – 1955, cặp tổ chức kinh tế và quân sự tương ứng của phe tư bản chủ nghĩa (do Mỹ đứng đầu) và phe xã hội chủ nghĩa (do Liên Xô làm trụ cột) là gì? (Gợi ý thảo luận lớp học sau Chương 2. 2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu)",
+          "discussionHint": "Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe của Giờ-đa-nốp tại Sa-ra-ke Pô-re-ba chính thức mở đầu Chiến tranh lạnh.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b9-pov-1-3",
@@ -111,7 +125,14 @@
         "title": "Chương 1 · Hậu quả: Quan hệ Mỹ – Liên Xô rơi vào tình trạng Chiến tranh lạnh",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1950, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu); Liên Xô và Đông Âu lập Hội đồng tương trợ kinh tế SEV (1949).",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao mục đích triển khai kế hoạch Mác-san (năm 1948, tài trợ 13,3 tỉ đô la trong 3 năm cho Tây Âu) của Mỹ gắn chặt với chiến lược Chiến tranh lạnh? (Gợi ý thảo luận lớp học sau Chương 3. 2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba)",
+          "discussionHint": "Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu); Liên Xô và Đông Âu lập Hội đồng tương trợ kinh tế SEV (1949).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b9-pov-2-1",
@@ -120,7 +141,14 @@
         "title": "Chương 2 · Nguyên nhân: Cuộc giằng co ảnh hưởng ở châu Âu hậu chiến",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1962, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Về quân sự: Mỹ lập khối NATO (1949); Liên Xô và Đông Âu lập Tổ chức Vác-sa-va (1955); Bức tường Béc-lin trở thành biểu tượng đối đầu hai phe.",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các sự kiện quan trọng trong Chiến tranh lạnh (Tư liệu 9.3) theo đúng trình tự thời gian: (Gợi ý thảo luận lớp học sau Chương 4. 2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989))",
+          "discussionHint": "Về quân sự: Mỹ lập khối NATO (1949); Liên Xô và Đông Âu lập Tổ chức Vác-sa-va (1955); Bức tường Béc-lin trở thành biểu tượng đối đầu hai phe.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b9-pov-2-2",
@@ -129,7 +157,14 @@
         "title": "Chương 2 · Diễn biến: Kế hoạch Mác-san, NATO đối đầu SEV và khối Vác-sa-va",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+        "chapterCheckpoint": {
+          "prompt": "Cách giải quyết cuộc Khủng hoảng tên lửa ở Cu-ba năm 1962 cho thấy nhận thức quan trọng nào của giới lãnh đạo Mỹ và Liên Xô? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989))",
+          "discussionHint": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b9-pov-2-3",
@@ -138,7 +173,14 @@
         "title": "Chương 2 · Hậu quả: Nước Đức bị chia cắt và Bức tường Béc-lin biểu tượng đối đầu",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+        "chapterCheckpoint": {
+          "prompt": "Cách giải quyết cuộc Khủng hoảng tên lửa ở Cu-ba năm 1962 cho thấy nhận thức quan trọng nào của giới lãnh đạo Mỹ và Liên Xô? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989))",
+          "discussionHint": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b9-pov-3-1",
@@ -147,7 +189,14 @@
         "title": "Chương 3 · Nguyên nhân: Không giao tranh trực tiếp nhưng bùng phát điểm nóng khu vực",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+        "chapterCheckpoint": {
+          "prompt": "Cách giải quyết cuộc Khủng hoảng tên lửa ở Cu-ba năm 1962 cho thấy nhận thức quan trọng nào của giới lãnh đạo Mỹ và Liên Xô? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989))",
+          "discussionHint": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b9-pov-3-2",
@@ -156,7 +205,14 @@
         "title": "Chương 3 · Diễn biến: Chiến tranh Triều Tiên, Khủng hoảng Cu-ba và chiến tranh Việt Nam",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+        "chapterCheckpoint": {
+          "prompt": "Cách giải quyết cuộc Khủng hoảng tên lửa ở Cu-ba năm 1962 cho thấy nhận thức quan trọng nào của giới lãnh đạo Mỹ và Liên Xô? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989))",
+          "discussionHint": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b9-pov-3-3",
@@ -165,7 +221,14 @@
         "title": "Chương 3 · Hậu quả: Hàng triệu sinh mạng ngã xuống và nguy cơ chiến tranh hạt nhân",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+        "chapterCheckpoint": {
+          "prompt": "Cách giải quyết cuộc Khủng hoảng tên lửa ở Cu-ba năm 1962 cho thấy nhận thức quan trọng nào của giới lãnh đạo Mỹ và Liên Xô? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989))",
+          "discussionHint": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b9-pov-4-1",
@@ -174,7 +237,14 @@
         "title": "Chương 4 · Nguyên nhân: Gánh nặng chạy đua vũ trang và chi phí quốc phòng khổng lồ",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+        "chapterCheckpoint": {
+          "prompt": "Cách giải quyết cuộc Khủng hoảng tên lửa ở Cu-ba năm 1962 cho thấy nhận thức quan trọng nào của giới lãnh đạo Mỹ và Liên Xô? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989))",
+          "discussionHint": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b9-pov-4-2",
@@ -183,7 +253,14 @@
         "title": "Chương 4 · Diễn biến: Bức tường Béc-lin sụp đổ và tuyên bố kết thúc tại Man-ta",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+        "chapterCheckpoint": {
+          "prompt": "Cách giải quyết cuộc Khủng hoảng tên lửa ở Cu-ba năm 1962 cho thấy nhận thức quan trọng nào của giới lãnh đạo Mỹ và Liên Xô? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989))",
+          "discussionHint": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b9-pov-4-3",
@@ -192,7 +269,14 @@
         "title": "Chương 4 · Hậu quả: Khép lại hơn 40 năm căng thẳng và bài học gìn giữ hoà bình",
         "visualCue": "lessons/bai-9-chien-tranh-lanh.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1989, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+        "chapterCheckpoint": {
+          "prompt": "Cách giải quyết cuộc Khủng hoảng tên lửa ở Cu-ba năm 1962 cho thấy nhận thức quan trọng nào của giới lãnh đạo Mỹ và Liên Xô? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989))",
+          "discussionHint": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -605,7 +689,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-9-chien-tranh-lanh",
     "era": "1947–1989",
     "title": "Bài 9. Chiến tranh lạnh (1947 – 1989)",
@@ -1192,6 +1276,864 @@
         ]
       }
     ],
-    "coverImage": "lessons/bai-9-chien-tranh-lanh.webp"
+    "coverImage": "lessons/bai-9-chien-tranh-lanh.webp",
+    "povConfig": {
+      "filmTitle": "Hồ sơ đối đầu của Hăng-ri: Chiến tranh lạnh (1947–1989)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 18,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 7,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Hăng-ri Đu-pông",
+        "role": "Nhà báo ngoại giao theo dõi diễn đàn Liên hợp quốc",
+        "era": "1947–1989",
+        "location": "Béc-lin, Niu Oóc & châu Âu"
+      },
+      "scenes": [
+        {
+          "year": "2 – 1945",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 2 – 1945, tôi chứng kiến Hội nghị I-an-ta giữa Anh (U. Sóc-sin), Mỹ (Ru-dơ-ven) và Liên Xô (G. Xta-lin) về thế giới hậu chiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 2 – 1945, tôi chứng kiến Hội nghị I-an-ta giữa Anh (U. Sóc-sin), Mỹ (Ru-dơ-ven) và Liên Xô (G. Xta-lin) về thế giới hậu chiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "2 – 1945",
+            "subtext": "Hội nghị I-an-ta giữa Anh (U. Sóc-sin), Mỹ (Ru-dơ-ven) và Liên Xô (G. Xta-"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2 – 1945",
+              "detail": "Sau Chiến tranh thế giới thứ hai, Mỹ và Liên Xô trở thành hai quốc gia mạnh nhất thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "3 – 1947",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 3 – 1947, tôi chứng kiến Tổng thống Mỹ He-ri S. Tru-man công bố Học thuyết Tru-man, phát động Chiến tranh lạnh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 3 – 1947, tôi chứng kiến Tổng thống Mỹ He-ri S. Tru-man công bố Học thuyết Tru-man, phát động Chiến tranh lạnh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "3 – 1947",
+            "subtext": "Tổng thống Mỹ He-ri S. Tru-man công bố Học thuyết Tru-man, phát động Chiến"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 3 – 1947",
+              "detail": "Tháng 3 – 1947, phát biểu trước Quốc hội Mỹ, Tổng thống He-ri S. Tru-man công bố quan điểm chống lại chủ nghĩa cộng sản. Học thuyết Tru-man đánh dấu sự chuyển hướng sang chính sách đối đầu với Liên Xô của Mỹ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "9 – 1947",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 9 – 1947, tôi chứng kiến Hội nghị tại Sa-ra-ke Pô-re-ba (Ba Lan): Giờ-đa-nốp tuyên bố thế giới chia thành hai phe. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 9 – 1947, tôi chứng kiến Hội nghị tại Sa-ra-ke Pô-re-ba (Ba Lan): Giờ-đa-nốp tuyên bố thế giới chia thành hai phe. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "9 – 1947",
+            "subtext": "Hội nghị tại Sa-ra-ke Pô-re-ba (Ba Lan): Giờ-đa-nốp tuyên bố thế giới chia"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc về Đông Âu và nước Đức trong giai đoạn 1945 – 1947.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 11
+        },
+        {
+          "year": "1948",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1948, tôi chứng kiến Mỹ thực hiện kế hoạch Mác-san tài trợ 13,3 tỉ đô la cho các nước Tây Âu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1948, tôi chứng kiến Mỹ thực hiện kế hoạch Mác-san tài trợ 13,3 tỉ đô la cho các nước Tây Âu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1948",
+            "subtext": "Mỹ thực hiện kế hoạch Mác-san tài trợ 13,3 tỉ đô la cho các nước Tây Âu"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 9 – 1947",
+              "detail": "Trong Chiến tranh lạnh, không có giao tranh trực tiếp giữa Mỹ và Liên Xô nhưng bầu không khí ngờ vực và thù địch tồn tại thường trực.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1949",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1949, tôi chứng kiến Khối NATO ra đời; Hội đồng tương trợ kinh tế (SEV) thành lập; nước Đức chia thành hai nước. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1949, tôi chứng kiến Khối NATO ra đời; Hội đồng tương trợ kinh tế (SEV) thành lập; nước Đức chia thành hai nước. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1949",
+            "subtext": "Khối NATO ra đời; Hội đồng tương trợ kinh tế (SEV) thành lập; nước Đức chi"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1948",
+              "detail": "Năm 1948, Mỹ lập kế hoạch Mác-san... Năm 1949, Mỹ lập liên minh quân sự – Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO)... Hội đồng tương trợ kinh tế (SEV) ra đời năm 1949 và Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời năm 1955.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1950",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1950, tôi chứng kiến Chiến tranh Triều Tiên bùng nổ (3 triệu người thiệt mạng trong 3 năm). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1950, tôi chứng kiến Chiến tranh Triều Tiên bùng nổ (3 triệu người thiệt mạng trong 3 năm). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "1950",
+            "subtext": "Chiến tranh Triều Tiên bùng nổ (3 triệu người thiệt mạng trong 3 năm)"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe của Giờ-đa-nốp tại Sa-ra-ke Pô-re-ba chính thức mở đầu Chiến tranh lạnh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1955",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1955, tôi chứng kiến Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1955, tôi chứng kiến Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1955",
+            "subtext": "Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1949",
+              "detail": "Cuộc chạy đua vũ trang giữa hai phe làm bùng nổ nhiều cuộc chiến tranh cục bộ tại Đông Bắc Á, Đông Nam Á, Trung Đông.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1962",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1962, tôi chứng kiến Khủng hoảng tên lửa ở Cu-ba đẩy thế giới tới sát bờ vực chiến tranh hạt nhân. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1962, tôi chứng kiến Khủng hoảng tên lửa ở Cu-ba đẩy thế giới tới sát bờ vực chiến tranh hạt nhân. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1962",
+            "subtext": "Khủng hoảng tên lửa ở Cu-ba đẩy thế giới tới sát bờ vực chiến tranh hạt nh"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1950",
+              "detail": "Cuộc khủng hoảng tên lửa ở Cu-ba năm 1962 là cuộc khủng hoảng nghiêm trọng nhất trong thời kì Chiến tranh lạnh... Mỹ rút tên lửa khỏi Thổ Nhĩ Kỳ và Liên Xô rút tên lửa khỏi Cu-ba.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "26 – 6 – 1963",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 26 – 6 – 1963, tôi chứng kiến Tổng thống Mỹ Giôn Ph. Ken-nơ-đi quan sát Đông Béc-lin từ Bức tường phía Tây Béc-lin. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 26 – 6 – 1963, tôi chứng kiến Tổng thống Mỹ Giôn Ph. Ken-nơ-đi quan sát Đông Béc-lin từ Bức tường phía Tây Béc-lin. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "26 – 6 – 1963",
+            "subtext": "Tổng thống Mỹ Giôn Ph. Ken-nơ-đi quan sát Đông Béc-lin từ Bức tường phía T"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu); Liên Xô và Đông Âu lập Hội đồng tương trợ kinh tế SEV (1949).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1965",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1965, tôi chứng kiến Mỹ trực tiếp đưa quân đội xâm lược Việt Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1965, tôi chứng kiến Mỹ trực tiếp đưa quân đội xâm lược Việt Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1965",
+            "subtext": "Mỹ trực tiếp đưa quân đội xâm lược Việt Nam"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1955",
+              "detail": "Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình trạng căng thẳng, có lúc đứng trước nguy cơ bùng nổ chiến tranh hạt nhân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        },
+        {
+          "year": "1989",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1989, tôi chứng kiến Bức tường Béc-lin sụp đổ; Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước sang mốc 1989, tôi chứng kiến Bức tường Béc-lin sụp đổ; Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1989",
+            "subtext": "Bức tường Béc-lin sụp đổ; Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1962",
+              "detail": "Chiến tranh lạnh kéo dài hơn 40 năm, chấm dứt vào năm 1989.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "2 – 1945",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Hăng-ri Đu-pông, Nhà báo ngoại giao theo dõi diễn đàn Liên hợp quốc. Đứng trước bức tường chia cắt thành phố Béc-lin và phòng họp căng thẳng của Hội đồng Bảo an, tôi bắt đầu ghi chép lại giai đoạn 1945 – 1947. Sau Chiến tranh thế giới thứ hai, Mỹ và Liên Xô trở thành hai quốc gia mạnh nhất thế giới. Dù cố duy trì hợp tác thời chiến trong những năm 1945 – 1947 sau Hội nghị I-an-ta (2 – 1945), hai nước ngày càng bất đồng sâu sắc trong việc giải quyết hậu quả chiến tranh: Mỹ và Anh không tán đồng chính sách của Liên Xô hỗ trợ các đảng cộng sản nắm quyền ở Đông Âu; Liên Xô phản đối Anh và Mỹ chia cắt Đức thành hai nước riêng biệt. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2 – 1945: Hội nghị I-an-ta giữa Anh (U. Sóc-sin), Mỹ (Ru-dơ-ven) và Liên Xô (G. Xta-lin) về thế giới hậu chiến. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 9. Chiến tranh lạnh (1947 – 1989)\".",
+          "narration": "Tôi là Hăng-ri Đu-pông, Nhà báo ngoại giao theo dõi diễn đàn Liên hợp quốc. Đứng trước bức tường chia cắt thành phố Béc-lin và phòng họp căng thẳng của Hội đồng Bảo an, tôi bắt đầu ghi chép lại giai đoạn 1945 – 1947. Sau Chiến tranh thế giới thứ hai, Mỹ và Liên Xô trở thành hai quốc gia mạnh nhất thế giới. Dù cố duy trì hợp tác thời chiến trong những năm 1945 – 1947 sau Hội nghị I-an-ta (2 – 1945), hai nước ngày càng bất đồng sâu sắc trong việc giải quyết hậu quả chiến tranh: Mỹ và Anh không tán đồng chính sách của Liên Xô hỗ trợ các đảng cộng sản nắm quyền ở Đông Âu; Liên Xô phản đối Anh và Mỹ chia cắt Đức thành hai nước riêng biệt. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2 – 1945: Hội nghị I-an-ta giữa Anh (U. Sóc-sin), Mỹ (Ru-dơ-ven) và Liên Xô (G. Xta-lin) về thế giới hậu chiến. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 9. Chiến tranh lạnh (1947 – 1989)\".",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước vào 1945 – 1947, tôi chứng kiến bối cảnh dẫn tới 1. nguyên nhân dẫn đến chiến tranh lạnh (1945 – 1947). Sau Chiến tranh thế giới thứ hai, Mỹ và Liên Xô trở thành hai quốc gia mạnh nhất thế giới.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "2 – 1945",
+            "subtext": "Sau Chiến tranh thế giới thứ hai, Mỹ và Liên Xô trở thành hai quốc gia mạnh "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2 – 1945",
+              "detail": "Sau Chiến tranh thế giới thứ hai, Mỹ và Liên Xô trở thành hai quốc gia mạnh nhất thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 79
+        },
+        {
+          "year": "3 – 1947",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1945 – 1947, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tháng 3 – 1947, Tổng thống He-ri S. Tru-man công bố Học thuyết Tru-man chống chủ nghĩa cộng sản trước Quốc hội Mỹ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2 – 1945: Hội nghị I-an-ta giữa Anh (U. Sóc-sin), Mỹ (Ru-dơ-ven) và Liên Xô (G. Xta-lin) về thế giới hậu chiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 3 – 1947: Tổng thống Mỹ He-ri S. Tru-man công bố Học thuyết Tru-man, phát động Chiến tranh lạnh. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 3. Thế giới từ năm 1945 đến năm 1991\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\".",
+          "narration": "Giữa tâm điểm của 1945 – 1947, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tháng 3 – 1947, Tổng thống He-ri S. Tru-man công bố Học thuyết Tru-man chống chủ nghĩa cộng sản trước Quốc hội Mỹ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2 – 1945: Hội nghị I-an-ta giữa Anh (U. Sóc-sin), Mỹ (Ru-dơ-ven) và Liên Xô (G. Xta-lin) về thế giới hậu chiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 3 – 1947: Tổng thống Mỹ He-ri S. Tru-man công bố Học thuyết Tru-man, phát động Chiến tranh lạnh. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 3. Thế giới từ năm 1945 đến năm 1991\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\".",
+          "quickSummaryNarration": "Giữa tâm điểm 3 – 1947, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Tháng 3 – 1947, Tổng thống He-ri S. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "3 – 1947",
+            "subtext": "Mốc 2 – 1945: Hội nghị I-an-ta giữa Anh (U. Sóc-sin), Mỹ (Ru-dơ-ven) và Liên"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 3 – 1947",
+              "detail": "Tháng 3 – 1947, phát biểu trước Quốc hội Mỹ, Tổng thống He-ri S. Tru-man công bố quan điểm chống lại chủ nghĩa cộng sản. Học thuyết Tru-man đánh dấu sự chuyển hướng sang chính sách đối đầu với Liên Xô của Mỹ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc về Đông Âu và nước Đức trong giai đoạn 1945 – 1947.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 66
+        },
+        {
+          "year": "3 – 1947",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1945 – 1947, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Đáp lại, tháng 9 – 1947 tại Sa-ra-ke Pô-re-ba (Ba Lan), đại diện Liên Xô là Giờ-đa-nốp chính thức tuyên bố thế giới chia thành hai phe, đẩy quan hệ Mỹ – Liên Xô vào tình trạng Chiến tranh lạnh. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc về Đông Âu và nước Đức trong giai đoạn 1945 – 1947. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Bất đồng hậu chiến, Học thuyết Tru-man (3 – 1947) và tuyên bố hai phe tại Sa-ra-ke Pô-re-ba (9 – 1947). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Chương 3: THẾ GIỚI TỪ NĂM 1945 ĐẾN NĂM 1991.",
+          "narration": "Khi khép lại chặng đường 1945 – 1947, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Đáp lại, tháng 9 – 1947 tại Sa-ra-ke Pô-re-ba (Ba Lan), đại diện Liên Xô là Giờ-đa-nốp chính thức tuyên bố thế giới chia thành hai phe, đẩy quan hệ Mỹ – Liên Xô vào tình trạng Chiến tranh lạnh. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc về Đông Âu và nước Đức trong giai đoạn 1945 – 1947. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Bất đồng hậu chiến, Học thuyết Tru-man (3 – 1947) và tuyên bố hai phe tại Sa-ra-ke Pô-re-ba (9 – 1947). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Chương 3: THẾ GIỚI TỪ NĂM 1945 ĐẾN NĂM 1991.",
+          "quickSummaryNarration": "Khép lại chặng 3 – 1947, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc về Đông Âu và nước Đức trong giai đoạn 1945 – 1947.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc về Đông Âu và nước Đức trong giai đoạn 1945 – 1947.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện nào vào tháng 3 – 1947 đánh dấu việc Mỹ chính thức chuyển sang chính sách đối đầu với Liên Xô và phát động Chiến tranh lạnh? (Gợi ý thảo luận lớp học sau Chương 1. 1. Nguyên nhân dẫn đến Chiến tranh lạnh (1945 – 1947))",
+            "discussionHint": "Từ đồng minh tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô bất đồng sâu sắc về Đông Âu và nước Đức trong giai đoạn 1945 – 1947.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 43–44 (NXB Giáo dục Việt Nam) — Mục 1",
+          "durationSec": 70
+        },
+        {
+          "year": "9 – 1947",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. 2a. biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu âu, tôi — Hăng-ri Đu-pông — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1948 – 1963. Trong Chiến tranh lạnh, không có giao tranh trực tiếp giữa Mỹ và Liên Xô nhưng bầu không khí ngờ vực và thù địch tồn tại thường trực. Năm 1948, Mỹ lập kế hoạch Mác-san tài trợ 13,3 tỉ đô la trong 3 năm cho các nước Tây Âu (Anh nhận nhiều nhất) nhằm giữ châu Âu trong quỹ đạo tư bản chủ nghĩa và ngăn chặn ảnh hưởng của Liên Xô. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 9 – 1947: Hội nghị tại Sa-ra-ke Pô-re-ba (Ba Lan): Giờ-đa-nốp tuyên bố thế giới chia thành hai phe. Ghi chép thực tế quanh tôi cho thấy rõ: *(Hình)* U. Sóc-sin (W. Churchill) (Anh), Ru-dơ-ven (Mỹ) và G. Xta-lin (Liên Xô) ở I-an-ta năm 1945.",
+          "narration": "Bước sang chương 2. 2a. biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu âu, tôi — Hăng-ri Đu-pông — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1948 – 1963. Trong Chiến tranh lạnh, không có giao tranh trực tiếp giữa Mỹ và Liên Xô nhưng bầu không khí ngờ vực và thù địch tồn tại thường trực. Năm 1948, Mỹ lập kế hoạch Mác-san tài trợ 13,3 tỉ đô la trong 3 năm cho các nước Tây Âu (Anh nhận nhiều nhất) nhằm giữ châu Âu trong quỹ đạo tư bản chủ nghĩa và ngăn chặn ảnh hưởng của Liên Xô. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 9 – 1947: Hội nghị tại Sa-ra-ke Pô-re-ba (Ba Lan): Giờ-đa-nốp tuyên bố thế giới chia thành hai phe. Ghi chép thực tế quanh tôi cho thấy rõ: *(Hình)* U. Sóc-sin (W. Churchill) (Anh), Ru-dơ-ven (Mỹ) và G. Xta-lin (Liên Xô) ở I-an-ta năm 1945.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước vào 1948 – 1963, tôi chứng kiến bối cảnh dẫn tới 2a. biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu âu. Trong Chiến tranh lạnh, không có giao tranh trực tiếp giữa Mỹ và Liên Xô nhưng bầu không khí ngờ vực và.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "9 – 1947",
+            "subtext": "Trong Chiến tranh lạnh, không có giao tranh trực tiếp giữa Mỹ và Liên Xô như"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 9 – 1947",
+              "detail": "Trong Chiến tranh lạnh, không có giao tranh trực tiếp giữa Mỹ và Liên Xô nhưng bầu không khí ngờ vực và thù địch tồn tại thường trực.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 69
+        },
+        {
+          "year": "1948",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1948 – 1963, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1949, Mỹ cùng Ca-na-đa và các nước tư bản châu Âu lập Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO); cùng năm đó nước Đức chia thành hai nước. Đáp lại, Liên Xô và các nước xã hội chủ nghĩa lập Hội đồng tương trợ kinh tế (SEV, 1949) và Tổ chức hợp tác chính trị – quân sự Vác-sa-va (1955). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 9 – 1947: Hội nghị tại Sa-ra-ke Pô-re-ba (Ba Lan): Giờ-đa-nốp tuyên bố thế giới chia thành hai phe. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1948: Mỹ thực hiện kế hoạch Mác-san tài trợ 13,3 tỉ đô la cho các nước Tây Âu. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: *– Tại sao Chiến tranh lạnh xảy ra? Em có nhận xét gì về mục đích phát động Chiến tranh lạnh của Mỹ?*.",
+          "narration": "Giữa tâm điểm của 1948 – 1963, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1949, Mỹ cùng Ca-na-đa và các nước tư bản châu Âu lập Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO); cùng năm đó nước Đức chia thành hai nước. Đáp lại, Liên Xô và các nước xã hội chủ nghĩa lập Hội đồng tương trợ kinh tế (SEV, 1949) và Tổ chức hợp tác chính trị – quân sự Vác-sa-va (1955). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 9 – 1947: Hội nghị tại Sa-ra-ke Pô-re-ba (Ba Lan): Giờ-đa-nốp tuyên bố thế giới chia thành hai phe. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1948: Mỹ thực hiện kế hoạch Mác-san tài trợ 13,3 tỉ đô la cho các nước Tây Âu. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: *– Tại sao Chiến tranh lạnh xảy ra? Em có nhận xét gì về mục đích phát động Chiến tranh lạnh của Mỹ?*.",
+          "quickSummaryNarration": "Giữa tâm điểm 1948, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Năm 1949, Mỹ cùng Ca-na-đa và các nước tư bản châu Âu lập Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO); cùng năm đó nước Đức chia thành hai nước.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1948",
+            "subtext": "Mốc 9 – 1947: Hội nghị tại Sa-ra-ke Pô-re-ba (Ba Lan): Giờ-đa-nốp tuyên bố t"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1948",
+              "detail": "Năm 1948, Mỹ lập kế hoạch Mác-san... Năm 1949, Mỹ lập liên minh quân sự – Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO)... Hội đồng tương trợ kinh tế (SEV) ra đời năm 1949 và Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời năm 1955.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe của Giờ-đa-nốp tại Sa-ra-ke Pô-re-ba chính thức mở đầu Chiến tranh lạnh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 75
+        },
+        {
+          "year": "1948",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1948 – 1963, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bức tường chia cắt Béc-lin trở thành biểu tượng của cuộc đối đầu này. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe của Giờ-đa-nốp tại Sa-ra-ke Pô-re-ba chính thức mở đầu Chiến tranh lạnh. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hai khối kinh tế – quân sự đối đầu: kế hoạch Mác-san và NATO đối trọng với SEV và Vác-sa-va. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tháng 3 – 1947, phát biểu trước Quốc hội Mỹ, Tổng thống He-ri S. Tru-man (Harry S. Truman) công bố quan điểm chống lại chủ nghĩa cộng sản. Học thuyết Tru-man đánh dấu sự chuyển hướng sang chính sách đối đầu với Liên Xô của Mỹ.",
+          "narration": "Khi khép lại chặng đường 1948 – 1963, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bức tường chia cắt Béc-lin trở thành biểu tượng của cuộc đối đầu này. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe của Giờ-đa-nốp tại Sa-ra-ke Pô-re-ba chính thức mở đầu Chiến tranh lạnh. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hai khối kinh tế – quân sự đối đầu: kế hoạch Mác-san và NATO đối trọng với SEV và Vác-sa-va. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Tháng 3 – 1947, phát biểu trước Quốc hội Mỹ, Tổng thống He-ri S. Tru-man (Harry S. Truman) công bố quan điểm chống lại chủ nghĩa cộng sản. Học thuyết Tru-man đánh dấu sự chuyển hướng sang chính sách đối đầu với Liên Xô của Mỹ.",
+          "quickSummaryNarration": "Khép lại chặng 1948, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe của Giờ-đa-nốp tại Sa-ra-ke Pô-re-ba chính thức mở đầu Chiến tranh lạnh.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe của Giờ-đa-nốp tại Sa-ra-ke Pô-re-ba chính thức mở đầu Chiến tranh lạnh.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Trong giai đoạn 1948 – 1955, cặp tổ chức kinh tế và quân sự tương ứng của phe tư bản chủ nghĩa (do Mỹ đứng đầu) và phe xã hội chủ nghĩa (do Liên Xô làm trụ cột) là gì? (Gợi ý thảo luận lớp học sau Chương 2. 2a. Biểu hiện đối đầu kinh tế – quân sự và sự chia cắt châu Âu)",
+            "discussionHint": "Tháng 3 – 1947, Học thuyết Tru-man của Mỹ và tháng 9 – 1947 tuyên bố hai phe của Giờ-đa-nốp tại Sa-ra-ke Pô-re-ba chính thức mở đầu Chiến tranh lạnh.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 44–45 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 73
+        },
+        {
+          "year": "1949",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. chiến tranh cục bộ và khủng hoảng tên lửa ở cu-ba, tôi — Hăng-ri Đu-pông — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1950 – 1965. Cuộc chạy đua vũ trang giữa hai phe làm bùng nổ nhiều cuộc chiến tranh cục bộ tại Đông Bắc Á, Đông Nam Á, Trung Đông. Năm 1950, Chiến tranh Triều Tiên nổ ra và cướp đi sinh mạng của 3 triệu người chỉ trong vòng 3 năm (như hình ảnh bé gái cõng em đi qua xe tăng M26 tại Heng-chu tháng 6 – 1951). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1949: Khối NATO ra đời; Hội đồng tương trợ kinh tế (SEV) thành lập; nước Đức chia thành hai nước. Ghi chép thực tế quanh tôi cho thấy rõ: Tru-man trở thành Tổng thống thứ 33 của Mỹ, nhiệm kì 1945 – 1953, sau khi Tổng thống Ru-dơ-ven qua đời. Không lâu sau khi đảm nhận vị trí Tổng thống, ông là người đầu tiên và duy nhất đến nay cho phép sử dụng bom hạt nhân trong chiến tranh.",
+          "narration": "Bước sang chương 3. chiến tranh cục bộ và khủng hoảng tên lửa ở cu-ba, tôi — Hăng-ri Đu-pông — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1950 – 1965. Cuộc chạy đua vũ trang giữa hai phe làm bùng nổ nhiều cuộc chiến tranh cục bộ tại Đông Bắc Á, Đông Nam Á, Trung Đông. Năm 1950, Chiến tranh Triều Tiên nổ ra và cướp đi sinh mạng của 3 triệu người chỉ trong vòng 3 năm (như hình ảnh bé gái cõng em đi qua xe tăng M26 tại Heng-chu tháng 6 – 1951). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1949: Khối NATO ra đời; Hội đồng tương trợ kinh tế (SEV) thành lập; nước Đức chia thành hai nước. Ghi chép thực tế quanh tôi cho thấy rõ: Tru-man trở thành Tổng thống thứ 33 của Mỹ, nhiệm kì 1945 – 1953, sau khi Tổng thống Ru-dơ-ven qua đời. Không lâu sau khi đảm nhận vị trí Tổng thống, ông là người đầu tiên và duy nhất đến nay cho phép sử dụng bom hạt nhân trong chiến tranh.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước vào 1950 – 1965, tôi chứng kiến bối cảnh dẫn tới 2b. chiến tranh cục bộ và khủng hoảng tên lửa ở cu-ba. Cuộc chạy đua vũ trang giữa hai phe làm bùng nổ nhiều cuộc chiến tranh cục bộ tại Đông Bắc Á, Đông Nam Á, Trung Đông.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1949",
+            "subtext": "Cuộc chạy đua vũ trang giữa hai phe làm bùng nổ nhiều cuộc chiến tranh cục b"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1949",
+              "detail": "Cuộc chạy đua vũ trang giữa hai phe làm bùng nổ nhiều cuộc chiến tranh cục bộ tại Đông Bắc Á, Đông Nam Á, Trung Đông.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 79
+        },
+        {
+          "year": "1950",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1950 – 1965, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1962, Khủng hoảng tên lửa ở Cu-ba trở thành cuộc khủng hoảng nghiêm trọng nhất trong Chiến tranh lạnh, đẩy nhân loại tới nguy cơ chiến tranh hạt nhân; cuối cùng hai bên thoả thuận Mỹ rút tên lửa khỏi Thổ Nhĩ Kỳ và Liên Xô rút tên lửa khỏi Cu-ba. Năm 1965, Mỹ trực tiếp đưa quân đội xâm lược Việt Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1949: Khối NATO ra đời; Hội đồng tương trợ kinh tế (SEV) thành lập; nước Đức chia thành hai nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1950: Chiến tranh Triều Tiên bùng nổ (3 triệu người thiệt mạng trong 3 năm). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 9.1: Ngày 26 – 6 – 1963, Tổng thống Mỹ Giôn Ph. Ken-nơ-đi (John F. Kennedy) quan sát Đông Béc-lin từ bức tường phía Tây Béc-lin *(Chú thích trên hình: Giôn Ph. Ken-nơ-đi; Đông Béc-lin; Tây Béc-lin; Bức tường)*.",
+          "narration": "Giữa tâm điểm của 1950 – 1965, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 1962, Khủng hoảng tên lửa ở Cu-ba trở thành cuộc khủng hoảng nghiêm trọng nhất trong Chiến tranh lạnh, đẩy nhân loại tới nguy cơ chiến tranh hạt nhân; cuối cùng hai bên thoả thuận Mỹ rút tên lửa khỏi Thổ Nhĩ Kỳ và Liên Xô rút tên lửa khỏi Cu-ba. Năm 1965, Mỹ trực tiếp đưa quân đội xâm lược Việt Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1949: Khối NATO ra đời; Hội đồng tương trợ kinh tế (SEV) thành lập; nước Đức chia thành hai nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1950: Chiến tranh Triều Tiên bùng nổ (3 triệu người thiệt mạng trong 3 năm). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 9.1: Ngày 26 – 6 – 1963, Tổng thống Mỹ Giôn Ph. Ken-nơ-đi (John F. Kennedy) quan sát Đông Béc-lin từ bức tường phía Tây Béc-lin *(Chú thích trên hình: Giôn Ph. Ken-nơ-đi; Đông Béc-lin; Tây Béc-lin; Bức tường)*.",
+          "quickSummaryNarration": "Giữa tâm điểm 1950, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Năm 1962, Khủng hoảng tên lửa ở Cu-ba trở thành cuộc khủng hoảng nghiêm trọng nhất trong Chiến tranh lạnh, đẩy nhân loại tới nguy cơ chiến tranh hạt nhân; cuối cùng hai bên thoả.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1950",
+            "subtext": "Mốc 1949: Khối NATO ra đời; Hội đồng tương trợ kinh tế (SEV) thành lập; nước"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1950",
+              "detail": "Cuộc khủng hoảng tên lửa ở Cu-ba năm 1962 là cuộc khủng hoảng nghiêm trọng nhất trong thời kì Chiến tranh lạnh... Mỹ rút tên lửa khỏi Thổ Nhĩ Kỳ và Liên Xô rút tên lửa khỏi Cu-ba.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu); Liên Xô và Đông Âu lập Hội đồng tương trợ kinh tế SEV (1949).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1950",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1950 – 1965, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu); Liên Xô và Đông Âu lập Hội đồng tương trợ kinh tế SEV (1949). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Các cuộc chiến tranh cục bộ ở Triều Tiên (1950), Việt Nam (1965) và Khủng hoảng tên lửa ở Cu-ba (1962). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Hãy nêu các biểu hiện và hậu quả của Chiến tranh lạnh. Tư liệu 9.5 cho em biết điều gì về hậu quả của Chiến tranh lạnh?*.",
+          "narration": "Khi khép lại chặng đường 1950 – 1965, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu); Liên Xô và Đông Âu lập Hội đồng tương trợ kinh tế SEV (1949). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Các cuộc chiến tranh cục bộ ở Triều Tiên (1950), Việt Nam (1965) và Khủng hoảng tên lửa ở Cu-ba (1962). Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Hãy nêu các biểu hiện và hậu quả của Chiến tranh lạnh. Tư liệu 9.5 cho em biết điều gì về hậu quả của Chiến tranh lạnh?*.",
+          "quickSummaryNarration": "Khép lại chặng 1950, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu); Liên Xô và Đông Âu lập Hội đồng tương trợ kinh tế SEV (1949).",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu);"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu); Liên Xô và Đông Âu lập Hội đồng tương trợ kinh tế SEV (1949).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao mục đích triển khai kế hoạch Mác-san (năm 1948, tài trợ 13,3 tỉ đô la trong 3 năm cho Tây Âu) của Mỹ gắn chặt với chiến lược Chiến tranh lạnh? (Gợi ý thảo luận lớp học sau Chương 3. 2b. Chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba)",
+            "discussionHint": "Về kinh tế: Mỹ triển khai kế hoạch Mác-san (1948, 13,3 tỉ đô la cho Tây Âu); Liên Xô và Đông Âu lập Hội đồng tương trợ kinh tế SEV (1949).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 66
+        },
+        {
+          "year": "1955",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. hậu quả và sự chấm dứt của chiến tranh lạnh (1989), tôi — Hăng-ri Đu-pông — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1947 – 1989. Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình trạng căng thẳng, có lúc đứng trước nguy cơ bùng nổ chiến tranh hạt nhân. Cả Mỹ và Liên Xô đều phải dồn nguồn lực đất nước cho chạy đua vũ trang khiến chi phí quốc phòng tăng cao. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1955: Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 9.2: Chuyến hàng đầu tiên chở đường vào nước Anh theo kế hoạch Mác-san, năm 1949. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ mối quan hệ đồng minh chống phát xít tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô nhanh chóng chuyển sang đối đầu toàn diện từ năm 1947 với Học thuyết Tru-man và tuyên bố hai phe tại Sa-ra-ke Pô-re-ba.",
+          "narration": "Bước sang chương 4. hậu quả và sự chấm dứt của chiến tranh lạnh (1989), tôi — Hăng-ri Đu-pông — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1947 – 1989. Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình trạng căng thẳng, có lúc đứng trước nguy cơ bùng nổ chiến tranh hạt nhân. Cả Mỹ và Liên Xô đều phải dồn nguồn lực đất nước cho chạy đua vũ trang khiến chi phí quốc phòng tăng cao. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1955: Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 9.2: Chuyến hàng đầu tiên chở đường vào nước Anh theo kế hoạch Mác-san, năm 1949. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ mối quan hệ đồng minh chống phát xít tại Hội nghị I-an-ta (2 – 1945), Mỹ và Liên Xô nhanh chóng chuyển sang đối đầu toàn diện từ năm 1947 với Học thuyết Tru-man và tuyên bố hai phe tại Sa-ra-ke Pô-re-ba.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước vào 1947 – 1989, tôi chứng kiến bối cảnh dẫn tới 2c. hậu quả và sự chấm dứt của chiến tranh lạnh (1989). Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình trạng căng thẳng, có lúc đứng trước nguy cơ.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1955",
+            "subtext": "Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1955",
+              "detail": "Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình trạng căng thẳng, có lúc đứng trước nguy cơ bùng nổ chiến tranh hạt nhân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 82
+        },
+        {
+          "year": "1962",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989)",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1947 – 1989, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Các cuộc chiến tranh cục bộ cướp đi sinh mạng của hàng triệu con người, gây chia cắt và đau thương cho nhiều quốc gia, dân tộc như Đức, bán đảo Triều Tiên và Việt Nam. Năm 1989, Bức tường Béc-lin sụp đổ, Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1955: Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1962: Khủng hoảng tên lửa ở Cu-ba đẩy thế giới tới sát bờ vực chiến tranh hạt nhân. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Kế hoạch Mác-san thực hiện trong 3 năm bắt đầu từ năm 1948. Mỹ tài trợ cho các nước Tây Âu 13,3 tỉ đô la, Anh là nước nhận nhiều nhất.*.",
+          "narration": "Giữa tâm điểm của 1947 – 1989, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Các cuộc chiến tranh cục bộ cướp đi sinh mạng của hàng triệu con người, gây chia cắt và đau thương cho nhiều quốc gia, dân tộc như Đức, bán đảo Triều Tiên và Việt Nam. Năm 1989, Bức tường Béc-lin sụp đổ, Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1955: Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1962: Khủng hoảng tên lửa ở Cu-ba đẩy thế giới tới sát bờ vực chiến tranh hạt nhân. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Kế hoạch Mác-san thực hiện trong 3 năm bắt đầu từ năm 1948. Mỹ tài trợ cho các nước Tây Âu 13,3 tỉ đô la, Anh là nước nhận nhiều nhất.*.",
+          "quickSummaryNarration": "Giữa tâm điểm 1962, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Các cuộc chiến tranh cục bộ cướp đi sinh mạng của hàng triệu con người, gây chia cắt và đau thương cho nhiều quốc gia, dân tộc như Đức, bán đảo Triều Tiên và Việt.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1962",
+            "subtext": "Mốc 1955: Tổ chức hợp tác chính trị – quân sự Vác-sa-va ra đời."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1962",
+              "detail": "Chiến tranh lạnh kéo dài hơn 40 năm, chấm dứt vào năm 1989.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Về quân sự: Mỹ lập khối NATO (1949); Liên Xô và Đông Âu lập Tổ chức Vác-sa-va (1955); Bức tường Béc-lin trở thành biểu tượng đối đầu hai phe.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 73
+        },
+        {
+          "year": "1962",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1947 – 1989, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Về quân sự: Mỹ lập khối NATO (1949); Liên Xô và Đông Âu lập Tổ chức Vác-sa-va (1955); Bức tường Béc-lin trở thành biểu tượng đối đầu hai phe. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hơn 40 năm căng thẳng chấm dứt năm 1989 khi Bức tường Béc-lin sụp đổ và Mỹ – Liên Xô tuyên bố tại Man-ta. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: 1947: Tổng thống H. Tru-man phát động Chiến tranh lạnh. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "narration": "Khi khép lại chặng đường 1947 – 1989, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Về quân sự: Mỹ lập khối NATO (1949); Liên Xô và Đông Âu lập Tổ chức Vác-sa-va (1955); Bức tường Béc-lin trở thành biểu tượng đối đầu hai phe. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hơn 40 năm căng thẳng chấm dứt năm 1989 khi Bức tường Béc-lin sụp đổ và Mỹ – Liên Xô tuyên bố tại Man-ta. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: 1947: Tổng thống H. Tru-man phát động Chiến tranh lạnh. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "quickSummaryNarration": "Khép lại chặng 1962, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Về quân sự: Mỹ lập khối NATO (1949); Liên Xô và Đông Âu lập Tổ chức Vác-sa-va (1955); Bức tường Béc-lin trở thành biểu tượng đối đầu hai phe.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Về quân sự: Mỹ lập khối NATO (1949); Liên Xô và Đông Âu lập Tổ chức Vác-sa-v"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Về quân sự: Mỹ lập khối NATO (1949); Liên Xô và Đông Âu lập Tổ chức Vác-sa-va (1955); Bức tường Béc-lin trở thành biểu tượng đối đầu hai phe.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Hãy sắp xếp các sự kiện quan trọng trong Chiến tranh lạnh (Tư liệu 9.3) theo đúng trình tự thời gian: (Gợi ý thảo luận lớp học sau Chương 4. 2c. Hậu quả và sự chấm dứt của Chiến tranh lạnh (1989))",
+            "discussionHint": "Về quân sự: Mỹ lập khối NATO (1949); Liên Xô và Đông Âu lập Tổ chức Vác-sa-va (1955); Bức tường Béc-lin trở thành biểu tượng đối đầu hai phe.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 73
+        },
+        {
+          "year": "26 – 6 – 1963",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — chiến tranh lạnh (1947 – 1989), tôi — Hăng-ri Đu-pông — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1947–1989. Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình trạng căng thẳng, có lúc đứng trước nguy cơ bùng nổ chiến tranh hạt nhân. Cả Mỹ và Liên Xô đều phải dồn nguồn lực đất nước cho chạy đua vũ trang khiến chi phí quốc phòng tăng cao. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 26 – 6 – 1963: Tổng thống Mỹ Giôn Ph. Ken-nơ-đi quan sát Đông Béc-lin từ Bức tường phía Tây Béc-lin. Ghi chép thực tế quanh tôi cho thấy rõ: Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — chiến tranh lạnh (1947 – 1989), tôi — Hăng-ri Đu-pông — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1947–1989. Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình trạng căng thẳng, có lúc đứng trước nguy cơ bùng nổ chiến tranh hạt nhân. Cả Mỹ và Liên Xô đều phải dồn nguồn lực đất nước cho chạy đua vũ trang khiến chi phí quốc phòng tăng cao. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 26 – 6 – 1963: Tổng thống Mỹ Giôn Ph. Ken-nơ-đi quan sát Đông Béc-lin từ Bức tường phía Tây Béc-lin. Ghi chép thực tế quanh tôi cho thấy rõ: Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta.",
+          "quickSummaryNarration": "Tôi là Hăng-ri Đu-pông: bước vào 1947–1989, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — chiến tranh lạnh (1947 – 1989). Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình trạng căng thẳng, có lúc đứng trước.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "26 – 6 – 1963",
+            "subtext": "Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 26 – 6 – 1963",
+              "detail": "Chiến tranh lạnh kéo dài hơn 40 năm đã tạo nên một thế giới luôn trong tình trạng căng thẳng, có lúc đứng trước nguy cơ bùng nổ chiến tranh hạt nhân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 66
+        },
+        {
+          "year": "1965",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989)",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1947–1989, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Các cuộc chiến tranh cục bộ cướp đi sinh mạng của hàng triệu con người, gây chia cắt và đau thương cho nhiều quốc gia, dân tộc như Đức, bán đảo Triều Tiên và Việt Nam. Năm 1989, Bức tường Béc-lin sụp đổ, Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 26 – 6 – 1963: Tổng thống Mỹ Giôn Ph. Ken-nơ-đi quan sát Đông Béc-lin từ Bức tường phía Tây Béc-lin. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1965: Mỹ trực tiếp đưa quân đội xâm lược Việt Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1989: Bức tường Béc-lin sụp đổ; Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta.",
+          "narration": "Giữa tâm điểm của 1947–1989, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Các cuộc chiến tranh cục bộ cướp đi sinh mạng của hàng triệu con người, gây chia cắt và đau thương cho nhiều quốc gia, dân tộc như Đức, bán đảo Triều Tiên và Việt Nam. Năm 1989, Bức tường Béc-lin sụp đổ, Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 26 – 6 – 1963: Tổng thống Mỹ Giôn Ph. Ken-nơ-đi quan sát Đông Béc-lin từ Bức tường phía Tây Béc-lin. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1965: Mỹ trực tiếp đưa quân đội xâm lược Việt Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1989: Bức tường Béc-lin sụp đổ; Mỹ và Liên Xô tuyên bố kết thúc Chiến tranh lạnh tại Man-ta.",
+          "quickSummaryNarration": "Giữa tâm điểm 1965, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Các cuộc chiến tranh cục bộ cướp đi sinh mạng của hàng triệu con người, gây chia cắt và đau thương cho nhiều quốc gia, dân tộc như Đức, bán đảo Triều Tiên và Việt.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1965",
+            "subtext": "Mốc 26 – 6 – 1963: Tổng thống Mỹ Giôn Ph. Ken-nơ-đi quan sát Đông Béc-lin từ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1965",
+              "detail": "Chiến tranh lạnh kéo dài hơn 40 năm, chấm dứt vào năm 1989.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 69
+        },
+        {
+          "year": "1989",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1947–1989, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hơn 40 năm căng thẳng chấm dứt năm 1989 khi Bức tường Béc-lin sụp đổ và Mỹ – Liên Xô tuyên bố tại Man-ta. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Cuộc chiến tranh Triều Tiên đã dẫn đến cái chết của 3 triệu người chỉ trong vòng 3 năm.*. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Khủng hoảng tên lửa ở Cu-ba (1962) đẩy nhân loại đến bờ vực hạt nhân, được tháo gỡ bằng thoả thuận Mỹ rút tên lửa ở Thổ Nhĩ Kỳ và Liên Xô rút tên lửa ở Cu-ba.",
+          "narration": "Khi khép lại chặng đường 1947–1989, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hơn 40 năm căng thẳng chấm dứt năm 1989 khi Bức tường Béc-lin sụp đổ và Mỹ – Liên Xô tuyên bố tại Man-ta. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Cuộc chiến tranh Triều Tiên đã dẫn đến cái chết của 3 triệu người chỉ trong vòng 3 năm.*. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Khủng hoảng tên lửa ở Cu-ba (1962) đẩy nhân loại đến bờ vực hạt nhân, được tháo gỡ bằng thoả thuận Mỹ rút tên lửa ở Thổ Nhĩ Kỳ và Liên Xô rút tên lửa ở Cu-ba.",
+          "quickSummaryNarration": "Khép lại chặng 1989, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-9-chien-tranh-lanh.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết tr"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Cách giải quyết cuộc Khủng hoảng tên lửa ở Cu-ba năm 1962 cho thấy nhận thức quan trọng nào của giới lãnh đạo Mỹ và Liên Xô? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Chiến tranh lạnh (1947 – 1989))",
+            "discussionHint": "Chiến tranh cục bộ nổ ra khốc liệt ở Triều Tiên (1950, 3 triệu người chết trong 3 năm), Việt Nam (1965 Mỹ đưa quân xâm lược) và Trung Đông.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 9, trang 45–46 (NXB Giáo dục Việt Nam) — Mục 2",
+          "durationSec": 79
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 18,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 7,
+    "totalMin": 40
   }
 }

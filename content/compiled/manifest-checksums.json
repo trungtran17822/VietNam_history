@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 37,
-  "totalBytes": 4536475,
+  "totalBytes": 4986928,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -17,16 +17,16 @@
       "bytes": 126541
     },
     "lessons/bai-10-lien-xo-dong-au-1945-1991.json": {
-      "sha256": "3d423f1c0ee894c55d2d900ff63af04d8ad5289250e6a8999ef952fa80bc6ce5",
-      "bytes": 95531
+      "sha256": "7d55fdedc21b9cf21792ba49d097d7350bb2c8ad366393575a72f54352c37759",
+      "bytes": 216652
     },
     "lessons/bai-11-my-tay-au-1945-1991.json": {
-      "sha256": "75d87dff4e2776bec052d25f9c56f583f76172d9af4abd0680b0a2d0355d96c0",
-      "bytes": 83671
+      "sha256": "083b4b42f5336927552bf56ce801c68ba530e2dbd7db539324ef79c8474a0226",
+      "bytes": 201659
     },
     "lessons/bai-12-my-la-tinh-1945-1991.json": {
-      "sha256": "fd2f80744883d89fc01f542526b994da6bcb9415f681042f551fbcb913bc3b25",
-      "bytes": 80805
+      "sha256": "9557d30b3960e545eb305f64e8c8080586a4a305686c26264994873787a02aed",
+      "bytes": 187012
     },
     "lessons/bai-13-chau-a-1945-1991.json": {
       "sha256": "1f100813252be18333d22cd7787ffe53f04771a15663863fb6ab7a7f88b7f65d",
@@ -105,8 +105,8 @@
       "bytes": 211439
     },
     "lessons/bai-9-chien-tranh-lanh.json": {
-      "sha256": "011917c18d8fac55b902a501f103a274453b8c96716b6da4537ba2f529af997a",
-      "bytes": 77981
+      "sha256": "d924330ad3721ca51078505e1403ae7fa8cd783d5185c85242f253a0aeaca662",
+      "bytes": 183118
     },
     "lessons/chi-lang-xuong-giang-1427.json": {
       "sha256": "5873e79f98877f140d00b8b0c072f1db5d5b41b6cee508c3c9c83fc8d8bae668",

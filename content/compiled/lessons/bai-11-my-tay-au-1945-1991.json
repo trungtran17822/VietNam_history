@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–58 (NXB Giáo dục Việt Nam)",
   "era": "1945–1991",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1944",
@@ -123,7 +123,14 @@
         "title": "Chương 1 · Nguyên nhân: Vị thế áp đảo của kinh tế Mỹ sau chiến tranh",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1948–1952, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-xơ vàng; giai đoạn 1945–1950 công nghiệp Mỹ chiếm 56,47% sản lượng thế giới.",
+        "chapterCheckpoint": {
+          "prompt": "Trong giai đoạn 1945–1950, số liệu nào trong SGK phản ánh đúng vị thế áp đảo của kinh tế Mỹ so với thế giới? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Tình hình kinh tế nước Mỹ (1945–1991))",
+          "discussionHint": "Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-xơ vàng; giai đoạn 1945–1950 công nghiệp Mỹ chiếm 56,47% sản lượng thế giới.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "ch1-b2",
@@ -132,7 +139,14 @@
         "title": "Chương 1 · Diễn biến: Kế hoạch Mác-san và đỉnh cao Niu Oóc",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1958, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960); kế hoạch Mác-san (1948–1952) chi 13,3 tỉ đô la.",
+        "chapterCheckpoint": {
+          "prompt": "Nguyên nhân trực tiếp khiến thời kì hoàng kim của nền kinh tế Mỹ kết thúc vào năm 1973 là gì? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991))",
+          "discussionHint": "Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960); kế hoạch Mác-san (1948–1952) chi 13,3 tỉ đô la.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "ch1-b3",
@@ -141,7 +155,14 @@
         "title": "Chương 1 · Hậu quả: Cú sốc năng lượng 1973 và cuộc tái cấu trúc kinh tế",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1964, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, buộc Mỹ tái cấu trúc sang dịch vụ, tài chính, công nghệ thông tin, sinh học và hoá.",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện nào đánh dấu thắng lợi quan trọng của phong trào dân quyền ở Mỹ gắn với tên tuổi mục sư Mác-tin Lu-thơ Kinh năm 1964? (Gợi ý thảo luận lớp học sau Chương 3. 2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993))",
+          "discussionHint": "Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, buộc Mỹ tái cấu trúc sang dịch vụ, tài chính, công nghệ thông tin, sinh học và hoá dược.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch2-b1",
@@ -150,7 +171,14 @@
         "title": "Chương 2 · Nguyên nhân: Mặt trái sau ánh hào quang ở nước Mỹ",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1972, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – giới tính (phong trào dân quyền Mác-tin Lu-thơ Kinh, đạo luật quyền công dân 1964) và.",
+        "chapterCheckpoint": {
+          "prompt": "Sáu quốc gia đầu tiên sáng lập Cộng đồng than thép châu Âu (ECSC) năm 1951 gồm những nước nào? (Gợi ý thảo luận lớp học sau Chương 4. 2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu)",
+          "discussionHint": "Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – giới tính (phong trào dân quyền Mác-tin Lu-thơ Kinh, đạo luật quyền công dân 1964) và chiến tranh xâm lược Việt Nam (biểu tình Đại học Mi-chi-gân 1969).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch2-b2",
@@ -159,7 +187,14 @@
         "title": "Chương 2 · Diễn biến: Phong trào dân quyền và làn sóng phản chiến Việt Nam",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các mốc liên kết kinh tế – chính trị của Tây Âu theo đúng trình tự thời gian lịch sử: (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991)",
+          "discussionHint": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch2-b3",
@@ -168,7 +203,14 @@
         "title": "Chương 2 · Hậu quả: Khôi phục niềm tin và đối thoại chấm dứt Chiến tranh lạnh",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các mốc liên kết kinh tế – chính trị của Tây Âu theo đúng trình tự thời gian lịch sử: (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991)",
+          "discussionHint": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch3-b1",
@@ -177,7 +219,14 @@
         "title": "Chương 3 · Nguyên nhân: Tây Âu đổ nát và cú hích kế hoạch Mác-san",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các mốc liên kết kinh tế – chính trị của Tây Âu theo đúng trình tự thời gian lịch sử: (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991)",
+          "discussionHint": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch3-b2",
@@ -186,7 +235,14 @@
         "title": "Chương 3 · Diễn biến: Từ Than Thép đến Cộng đồng châu Âu",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các mốc liên kết kinh tế – chính trị của Tây Âu theo đúng trình tự thời gian lịch sử: (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991)",
+          "discussionHint": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch3-b3",
@@ -195,7 +251,14 @@
         "title": "Chương 3 · Hậu quả: Trung tâm tài chính hàng đầu và quyết định Ma-xtrích",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các mốc liên kết kinh tế – chính trị của Tây Âu theo đúng trình tự thời gian lịch sử: (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991)",
+          "discussionHint": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch4-b1",
@@ -204,7 +267,14 @@
         "title": "Chương 4 · Nguyên nhân: Sụp đổ thuộc địa cũ và lựa chọn liên minh",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các mốc liên kết kinh tế – chính trị của Tây Âu theo đúng trình tự thời gian lịch sử: (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991)",
+          "discussionHint": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch4-b2",
@@ -213,7 +283,14 @@
         "title": "Chương 4 · Diễn biến: Hoà giải Pháp – Đức và thống nhất nước Đức",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các mốc liên kết kinh tế – chính trị của Tây Âu theo đúng trình tự thời gian lịch sử: (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991)",
+          "discussionHint": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "ch4-b3",
@@ -222,7 +299,14 @@
         "title": "Chương 4 · Hậu quả: Ngôi nhà chung châu Âu về kinh tế lẫn chính trị – an ninh",
         "visualCue": "lessons/bai-11-my-tay-au-1945-1991.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+        "chapterCheckpoint": {
+          "prompt": "Hãy sắp xếp các mốc liên kết kinh tế – chính trị của Tây Âu theo đúng trình tự thời gian lịch sử: (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991)",
+          "discussionHint": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -638,7 +722,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-11-my-tay-au-1945-1991",
     "era": "1945–1991",
     "title": "Bài 11. Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991",
@@ -1277,6 +1361,999 @@
         ]
       }
     ],
-    "coverImage": "lessons/bai-11-my-tay-au-1945-1991.webp"
+    "coverImage": "lessons/bai-11-my-tay-au-1945-1991.webp",
+    "povConfig": {
+      "filmTitle": "Góc nhìn của Đa-vít: Nước Mỹ & Tây Âu thời hậu chiến (1945–1991)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 19,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 6,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Đa-vít Lô-ren",
+        "role": "Chuyên viên kinh tế thương mại xuyên Đại Tây Dương",
+        "era": "1945–1991",
+        "location": "Oasinhtơn & Brúc-xen"
+      },
+      "scenes": [
+        {
+          "year": "1944",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Tình hình kinh tế nước Mỹ (1945–1991) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1944, tôi chứng kiến Đồng đô la Mỹ được nhiều nước công nhận hoán đổi sang vàng theo tỉ giá 35 đô la tương đương 1 ao-xơ vàng. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1944, tôi chứng kiến Đồng đô la Mỹ được nhiều nước công nhận hoán đổi sang vàng theo tỉ giá 35 đô la tương đương 1 ao-xơ vàng. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1944",
+            "subtext": "Đồng đô la Mỹ được nhiều nước công nhận hoán đổi sang vàng theo tỉ giá 35 "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1944",
+              "detail": "Bước ra khỏi Chiến tranh thế giới thứ hai với ít tổn thất và lợi nhuận lớn, Mỹ vươn lên thành siêu cường kinh tế.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1945–1950",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Tình hình kinh tế nước Mỹ (1945–1991) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1945–1950, tôi chứng kiến Sản lượng công nghiệp Mỹ chiếm 56,47% toàn thế giới; tổng sản phẩm quốc gia tăng từ 225 tỉ USD (1945) lên 300 tỉ USD (1950). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1945–1950, tôi chứng kiến Sản lượng công nghiệp Mỹ chiếm 56,47% toàn thế giới; tổng sản phẩm quốc gia tăng từ 225 tỉ USD (1945) lên 300 tỉ USD (1950). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1945–1950",
+            "subtext": "Sản lượng công nghiệp Mỹ chiếm 56,47% toàn thế giới; tổng sản phẩm quốc gi"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1945–1950",
+              "detail": "Thời kì hoàng kim của nền kinh tế Mỹ kết thúc vào năm 1973, khi cuộc khủng hoảng năng lượng bùng phát... nước Mỹ phải cấu trúc lại nền kinh tế theo hướng tập trung vào ngành dịch vụ và tài chính, phát triển công nghệ: thông tin, công nghệ sinh học và hoá dược.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1948–1952",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Tình hình kinh tế nước Mỹ (1945–1991) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1948–1952, tôi chứng kiến Mỹ triển khai kế hoạch Mác-san, chi 13,3 tỉ đô la tài trợ cho các nước châu Âu tái thiết. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1948–1952, tôi chứng kiến Mỹ triển khai kế hoạch Mác-san, chi 13,3 tỉ đô la tài trợ cho các nước châu Âu tái thiết. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1948–1952",
+            "subtext": "Mỹ triển khai kế hoạch Mác-san, chi 13,3 tỉ đô la tài trợ cho các nước châ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-xơ vàng; giai đoạn 1945–1950 công nghiệp Mỹ chiếm 56,47% sản lượng thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1951",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1951, tôi chứng kiến Thành lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1951, tôi chứng kiến Thành lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1951",
+            "subtext": "Thành lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1951",
+              "detail": "Hai đảng Cộng hoà và Dân chủ thay nhau cầm quyền nhằm bảo vệ chế độ tư bản và ưu tiên ngân sách cho chạy đua vũ trang, kéo theo bất ổn xã hội: chênh lệch thu nhập lớn, phân biệt chủng tộc và phân biệt giới tính còn phổ biến.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+          "durationSec": 11
+        },
+        {
+          "year": "1957",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1957, tôi chứng kiến Thành lập Cộng đồng nguyên tử châu Âu (EURATOM) và Cộng đồng kinh tế châu Âu (EEC). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1957, tôi chứng kiến Thành lập Cộng đồng nguyên tử châu Âu (EURATOM) và Cộng đồng kinh tế châu Âu (EEC). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1957",
+            "subtext": "Thành lập Cộng đồng nguyên tử châu Âu (EURATOM) và Cộng đồng kinh tế châu "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1957",
+              "detail": "Đặc biệt, cuộc chiến tranh xâm lược của Mỹ tại Việt Nam đã dẫn đến làn sóng phản chiến diễn ra trên khắp nước Mỹ, làm cho xã hội Mỹ càng thêm chia rẽ, mâu thuẫn.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+          "durationSec": 11
+        },
+        {
+          "year": "1958",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1958, tôi chứng kiến Tây Đức trở thành quốc gia công nghiệp hàng đầu ở Tây Âu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1958, tôi chứng kiến Tây Đức trở thành quốc gia công nghiệp hàng đầu ở Tây Âu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "1958",
+            "subtext": "Tây Đức trở thành quốc gia công nghiệp hàng đầu ở Tây Âu."
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960); kế hoạch Mác-san (1948–1952) chi 13,3 tỉ đô la.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+          "durationSec": 11
+        },
+        {
+          "year": "1960",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1960, tôi chứng kiến Tổng sản phẩm quốc gia của Mỹ đạt 540 tỉ USD; Niu Oóc là trung tâm kinh tế – tài chính lớn nhất thế giới. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1960, tôi chứng kiến Tổng sản phẩm quốc gia của Mỹ đạt 540 tỉ USD; Niu Oóc là trung tâm kinh tế – tài chính lớn nhất thế giới. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1960",
+            "subtext": "Tổng sản phẩm quốc gia của Mỹ đạt 540 tỉ USD; Niu Oóc là trung tâm kinh tế"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1960",
+              "detail": "Nhờ viện trợ theo kế hoạch Mác-san của Mỹ, các nước Tây Âu nhanh chóng khắc phục hậu quả chiến tranh và phục hồi kinh tế; đến năm 1958, Tây Đức vươn lên thành quốc gia công nghiệp hàng đầu Tây Âu nhờ ngành công nghiệp ô tô.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "1962",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1962, tôi chứng kiến Cuộc hoà giải Đức – Pháp diễn ra tại Bon. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1962, tôi chứng kiến Cuộc hoà giải Đức – Pháp diễn ra tại Bon. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1962",
+            "subtext": "Cuộc hoà giải Đức – Pháp diễn ra tại Bon."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1962",
+              "detail": "Sau quyết định quan trọng tại Hội nghị thượng đỉnh của Cộng đồng châu Âu năm 1991 họp tại Ma-xtrích (Maastricht, Hà Lan), ngày 1 – 11 – 1993, Liên minh châu Âu ra đời.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "1964",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1964, tôi chứng kiến Mục sư Mác-tin Lu-thơ Kinh nhận giải Nô-ben Hoà bình; Quốc hội Mỹ thông qua đạo luật về quyền công dân. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1964, tôi chứng kiến Mục sư Mác-tin Lu-thơ Kinh nhận giải Nô-ben Hoà bình; Quốc hội Mỹ thông qua đạo luật về quyền công dân. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "1964",
+            "subtext": "Mục sư Mác-tin Lu-thơ Kinh nhận giải Nô-ben Hoà bình; Quốc hội Mỹ thông qu"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, buộc Mỹ tái cấu trúc sang dịch vụ, tài chính, công nghệ thông tin, sinh học và hoá dược.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "1967",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1967, tôi chứng kiến ECSC, EURATOM và EEC sáp nhập thành Cộng đồng châu Âu (EC). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1967, tôi chứng kiến ECSC, EURATOM và EEC sáp nhập thành Cộng đồng châu Âu (EC). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1967",
+            "subtext": "ECSC, EURATOM và EEC sáp nhập thành Cộng đồng châu Âu (EC)."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1967",
+              "detail": "Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 11
+        },
+        {
+          "year": "1969",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1969, tôi chứng kiến Biểu tình chống chiến tranh Việt Nam tại Đại học Mi-chi-gân (20–9–1969). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1969, tôi chứng kiến Biểu tình chống chiến tranh Việt Nam tại Đại học Mi-chi-gân (20–9–1969). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1969",
+            "subtext": "Biểu tình chống chiến tranh Việt Nam tại Đại học Mi-chi-gân (20–9–1969)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1969",
+              "detail": "Điểm nổi bật trong tình hình chính trị của Tây Âu giai đoạn này là tiến trình hoà giải Pháp – Đức, sự thống nhất Tây Đức – Đông Đức và quá trình thành lập Liên minh châu Âu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 11
+        },
+        {
+          "year": "1972",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1972, tôi chứng kiến Tổng thống Ních-xơn thăm Liên Xô và Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1972, tôi chứng kiến Tổng thống Ních-xơn thăm Liên Xô và Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "1972",
+            "subtext": "Tổng thống Ních-xơn thăm Liên Xô và Trung Quốc."
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – giới tính (phong trào dân quyền Mác-tin Lu-thơ Kinh, đạo luật quyền công dân 1964) và chiến tranh xâm lược Việt Nam (biểu tình Đại học Mi-chi-gân 1969).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 11
+        },
+        {
+          "year": "1973",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1973, tôi chứng kiến Khủng hoảng năng lượng bùng phát, kết thúc thời kì hoàng kim của kinh tế Mỹ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1973, tôi chứng kiến Khủng hoảng năng lượng bùng phát, kết thúc thời kì hoàng kim của kinh tế Mỹ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1973",
+            "subtext": "Khủng hoảng năng lượng bùng phát, kết thúc thời kì hoàng kim của kinh tế M"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1973",
+              "detail": "Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 11
+        },
+        {
+          "year": "1985",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1985, tôi chứng kiến Ri-gân và Goóc-ba-chốp gặp thượng đỉnh lần đầu tại Giơ-ne-vơ (tháng 11–1985). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1985, tôi chứng kiến Ri-gân và Goóc-ba-chốp gặp thượng đỉnh lần đầu tại Giơ-ne-vơ (tháng 11–1985). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1985",
+            "subtext": "Ri-gân và Goóc-ba-chốp gặp thượng đỉnh lần đầu tại Giơ-ne-vơ (tháng 11–198"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1989",
+              "detail": "Điểm nổi bật trong tình hình chính trị của Tây Âu giai đoạn này là tiến trình hoà giải Pháp – Đức, sự thống nhất Tây Đức – Đông Đức và quá trình thành lập Liên minh châu Âu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 11
+        },
+        {
+          "year": "1989",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1989, tôi chứng kiến Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1989, tôi chứng kiến Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "1989",
+            "subtext": "Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh."
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 11
+        },
+        {
+          "year": "1991",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren: bước sang mốc 1991, tôi chứng kiến Hội nghị thượng đỉnh Cộng đồng châu Âu tại Ma-xtrích đặt cơ sở thành lập Liên minh châu Âu (1–11–1993). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước sang mốc 1991, tôi chứng kiến Hội nghị thượng đỉnh Cộng đồng châu Âu tại Ma-xtrích đặt cơ sở thành lập Liên minh châu Âu (1–11–1993). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "1991",
+            "subtext": "Hội nghị thượng đỉnh Cộng đồng châu Âu tại Ma-xtrích đặt cơ sở thành lập L"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1944",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Tình hình kinh tế nước Mỹ (1945–1991)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Tình hình kinh tế nước Mỹ (1945–1991) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Đa-vít Lô-ren, Chuyên viên kinh tế thương mại xuyên Đại Tây Dương. Tại các trung tâm tài chính Niu Oóc và hành lang đàm phán liên kết kinh tế Tây Âu, tôi bắt đầu ghi chép lại giai đoạn 1944–1973. Bước ra khỏi Chiến tranh thế giới thứ hai với ít tổn thất và lợi nhuận lớn, Mỹ vươn lên thành siêu cường kinh tế. Năm 1944, đồng đô la được công nhận hoán đổi sang vàng ở mức 35 đô la đổi 1 ao-xơ vàng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1944: Đồng đô la Mỹ được nhiều nước công nhận hoán đổi sang vàng theo tỉ giá 35 đô la tương đương 1 ao-xơ vàng. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 11. Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991\".",
+          "narration": "Tôi là Đa-vít Lô-ren, Chuyên viên kinh tế thương mại xuyên Đại Tây Dương. Tại các trung tâm tài chính Niu Oóc và hành lang đàm phán liên kết kinh tế Tây Âu, tôi bắt đầu ghi chép lại giai đoạn 1944–1973. Bước ra khỏi Chiến tranh thế giới thứ hai với ít tổn thất và lợi nhuận lớn, Mỹ vươn lên thành siêu cường kinh tế. Năm 1944, đồng đô la được công nhận hoán đổi sang vàng ở mức 35 đô la đổi 1 ao-xơ vàng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1944: Đồng đô la Mỹ được nhiều nước công nhận hoán đổi sang vàng theo tỉ giá 35 đô la tương đương 1 ao-xơ vàng. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 11. Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991\".",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước vào 1944–1973, tôi chứng kiến bối cảnh dẫn tới 1a. tình hình kinh tế nước mỹ (1945–1991). Bước ra khỏi Chiến tranh thế giới thứ hai với ít tổn thất và lợi nhuận lớn, Mỹ vươn lên thành siêu cường kinh tế.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1944",
+            "subtext": "Bước ra khỏi Chiến tranh thế giới thứ hai với ít tổn thất và lợi nhuận lớn, "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1944",
+              "detail": "Bước ra khỏi Chiến tranh thế giới thứ hai với ít tổn thất và lợi nhuận lớn, Mỹ vươn lên thành siêu cường kinh tế.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 66
+        },
+        {
+          "year": "1945–1950",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Tình hình kinh tế nước Mỹ (1945–1991)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Tình hình kinh tế nước Mỹ (1945–1991) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1944–1973, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giai đoạn 1945–1950, công nghiệp Mỹ chiếm 56,47% sản lượng thế giới, nông nghiệp gấp đôi 5 nước Anh, Pháp, Tây Đức, I-ta-li-a và Nhật Bản cộng lại; tổng sản phẩm quốc gia tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960). Từ 1948 đến 1952, Mỹ chi 13,3 tỉ đô la cho kế hoạch Mác-san tài trợ châu Âu tái thiết. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1944: Đồng đô la Mỹ được nhiều nước công nhận hoán đổi sang vàng theo tỉ giá 35 đô la tương đương 1 ao-xơ vàng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945–1950: Sản lượng công nghiệp Mỹ chiếm 56,47% toàn thế giới; tổng sản phẩm quốc gia tăng từ 225 tỉ USD (1945) lên 300 tỉ USD (1950).",
+          "narration": "Giữa tâm điểm của 1944–1973, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giai đoạn 1945–1950, công nghiệp Mỹ chiếm 56,47% sản lượng thế giới, nông nghiệp gấp đôi 5 nước Anh, Pháp, Tây Đức, I-ta-li-a và Nhật Bản cộng lại; tổng sản phẩm quốc gia tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960). Từ 1948 đến 1952, Mỹ chi 13,3 tỉ đô la cho kế hoạch Mác-san tài trợ châu Âu tái thiết. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1944: Đồng đô la Mỹ được nhiều nước công nhận hoán đổi sang vàng theo tỉ giá 35 đô la tương đương 1 ao-xơ vàng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1945–1950: Sản lượng công nghiệp Mỹ chiếm 56,47% toàn thế giới; tổng sản phẩm quốc gia tăng từ 225 tỉ USD (1945) lên 300 tỉ USD (1950).",
+          "quickSummaryNarration": "Giữa tâm điểm 1945–1950, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Giai đoạn 1945–1950, công nghiệp Mỹ chiếm 56,47% sản lượng thế giới, nông nghiệp gấp đôi 5 nước Anh, Pháp, Tây Đức, I-ta-li-a và Nhật Bản cộng lại; tổng sản phẩm quốc gia tăng từ.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1945–1950",
+            "subtext": "Mốc 1944: Đồng đô la Mỹ được nhiều nước công nhận hoán đổi sang vàng theo tỉ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1945–1950",
+              "detail": "Thời kì hoàng kim của nền kinh tế Mỹ kết thúc vào năm 1973, khi cuộc khủng hoảng năng lượng bùng phát... nước Mỹ phải cấu trúc lại nền kinh tế theo hướng tập trung vào ngành dịch vụ và tài chính, phát triển công nghệ: thông tin, công nghệ sinh học và hoá dược.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-xơ vàng; giai đoạn 1945–1950 công nghiệp Mỹ chiếm 56,47% sản lượng thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 70
+        },
+        {
+          "year": "1948–1952",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Tình hình kinh tế nước Mỹ (1945–1991)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Tình hình kinh tế nước Mỹ (1945–1991) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1944–1973, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Năm 1973, khủng hoảng năng lượng chấm dứt thời kì hoàng kim, kéo theo lạm phát đi liền suy thoái, buộc Mỹ tái cấu trúc nền kinh tế sang dịch vụ, tài chính, công nghệ thông tin, công nghệ sinh học và hoá dược để dần phục hồi từ giữa thập niên 90. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-xơ vàng; giai đoạn 1945–1950 công nghiệp Mỹ chiếm 56,47% sản lượng thế giới. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kinh tế Mỹ đạt đỉnh cao sau năm 1945, chao đảo bởi khủng hoảng năng lượng 1973 và tái cấu trúc sang dịch vụ – công nghệ cao.",
+          "narration": "Khi khép lại chặng đường 1944–1973, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Năm 1973, khủng hoảng năng lượng chấm dứt thời kì hoàng kim, kéo theo lạm phát đi liền suy thoái, buộc Mỹ tái cấu trúc nền kinh tế sang dịch vụ, tài chính, công nghệ thông tin, công nghệ sinh học và hoá dược để dần phục hồi từ giữa thập niên 90. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-xơ vàng; giai đoạn 1945–1950 công nghiệp Mỹ chiếm 56,47% sản lượng thế giới. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kinh tế Mỹ đạt đỉnh cao sau năm 1945, chao đảo bởi khủng hoảng năng lượng 1973 và tái cấu trúc sang dịch vụ – công nghệ cao.",
+          "quickSummaryNarration": "Khép lại chặng 1948–1952, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-xơ vàng; giai đoạn 1945–1950 công nghiệp Mỹ chiếm 56,47% sản lượng thế giới.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-x"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-xơ vàng; giai đoạn 1945–1950 công nghiệp Mỹ chiếm 56,47% sản lượng thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Trong giai đoạn 1945–1950, số liệu nào trong SGK phản ánh đúng vị thế áp đảo của kinh tế Mỹ so với thế giới? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Tình hình kinh tế nước Mỹ (1945–1991))",
+            "discussionHint": "Năm 1944, đồng đô la Mỹ được công nhận hoán đổi vàng ở mức 35 đô la = 1 ao-xơ vàng; giai đoạn 1945–1950 công nghiệp Mỹ chiếm 56,47% sản lượng thế giới.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 54–55 (NXB Giáo dục Việt Nam) — Mục 1a",
+          "durationSec": 69
+        },
+        {
+          "year": "1951",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. 1b. tình hình chính trị và xã hội nước mỹ (1945–1991), tôi — Đa-vít Lô-ren — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945–1989. Hai đảng Cộng hoà và Dân chủ thay nhau cầm quyền nhằm bảo vệ chế độ tư bản và ưu tiên ngân sách cho chạy đua vũ trang, kéo theo bất ổn xã hội: chênh lệch thu nhập lớn, phân biệt chủng tộc và phân biệt giới tính còn phổ biến. Phong trào dân quyền do mục sư Mác-tin Lu-thơ Kinh (1929–1968) lãnh đạo với diễn văn Tôi có một ước mơ đã góp phần thúc đẩy Quốc hội thông qua đạo luật về quyền công dân năm 1964, cùng năm ông nhận giải Nô-ben Hoà bình. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1951: Thành lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước. Ghi chép thực tế quanh tôi cho thấy rõ: – Theo em, sự kiện nào ảnh hưởng lớn nhất đến tình hình chính trị nước Mỹ những năm 70 của thế kỉ XX? Vì sao?",
+          "narration": "Bước sang chương 2. 1b. tình hình chính trị và xã hội nước mỹ (1945–1991), tôi — Đa-vít Lô-ren — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945–1989. Hai đảng Cộng hoà và Dân chủ thay nhau cầm quyền nhằm bảo vệ chế độ tư bản và ưu tiên ngân sách cho chạy đua vũ trang, kéo theo bất ổn xã hội: chênh lệch thu nhập lớn, phân biệt chủng tộc và phân biệt giới tính còn phổ biến. Phong trào dân quyền do mục sư Mác-tin Lu-thơ Kinh (1929–1968) lãnh đạo với diễn văn Tôi có một ước mơ đã góp phần thúc đẩy Quốc hội thông qua đạo luật về quyền công dân năm 1964, cùng năm ông nhận giải Nô-ben Hoà bình. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1951: Thành lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước. Ghi chép thực tế quanh tôi cho thấy rõ: – Theo em, sự kiện nào ảnh hưởng lớn nhất đến tình hình chính trị nước Mỹ những năm 70 của thế kỉ XX? Vì sao?",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước vào 1945–1989, tôi chứng kiến bối cảnh dẫn tới 1b. tình hình chính trị và xã hội nước mỹ (1945–1991). Hai đảng Cộng hoà và Dân chủ thay nhau cầm quyền nhằm bảo vệ chế độ tư bản và ưu tiên ngân sách cho chạy đua vũ trang, kéo.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1951",
+            "subtext": "Hai đảng Cộng hoà và Dân chủ thay nhau cầm quyền nhằm bảo vệ chế độ tư bản v"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1951",
+              "detail": "Hai đảng Cộng hoà và Dân chủ thay nhau cầm quyền nhằm bảo vệ chế độ tư bản và ưu tiên ngân sách cho chạy đua vũ trang, kéo theo bất ổn xã hội: chênh lệch thu nhập lớn, phân biệt chủng tộc và phân biệt giới tính còn phổ biến.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+          "durationSec": 78
+        },
+        {
+          "year": "1957",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991)",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1945–1989, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Cuộc chiến tranh xâm lược Việt Nam thổi bùng làn sóng phản chiến khắp nước Mỹ (như biểu tình Đại học Mi-chi-gân ngày 20–9–1969). Từ thập niên 70, chính phủ Mỹ nỗ lực lấy lại niềm tin sau thất bại ở Việt Nam và các vụ bê bối quốc gia; về đối ngoại, Tổng thống Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (tháng 11–1985) và năm 1989 Mỹ – Liên Xô tuyên bố chấm dứt Chiến tranh lạnh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1951: Thành lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1957: Thành lập Cộng đồng nguyên tử châu Âu (EURATOM) và Cộng đồng kinh tế châu Âu (EEC). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1958: Tây Đức trở thành quốc gia công nghiệp hàng đầu ở Tây Âu.",
+          "narration": "Giữa tâm điểm của 1945–1989, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Cuộc chiến tranh xâm lược Việt Nam thổi bùng làn sóng phản chiến khắp nước Mỹ (như biểu tình Đại học Mi-chi-gân ngày 20–9–1969). Từ thập niên 70, chính phủ Mỹ nỗ lực lấy lại niềm tin sau thất bại ở Việt Nam và các vụ bê bối quốc gia; về đối ngoại, Tổng thống Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (tháng 11–1985) và năm 1989 Mỹ – Liên Xô tuyên bố chấm dứt Chiến tranh lạnh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1951: Thành lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1957: Thành lập Cộng đồng nguyên tử châu Âu (EURATOM) và Cộng đồng kinh tế châu Âu (EEC). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1958: Tây Đức trở thành quốc gia công nghiệp hàng đầu ở Tây Âu.",
+          "quickSummaryNarration": "Giữa tâm điểm 1957, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Cuộc chiến tranh xâm lược Việt Nam thổi bùng làn sóng phản chiến khắp nước Mỹ (như biểu tình Đại học Mi-chi-gân ngày 20–9–1969).",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1957",
+            "subtext": "Mốc 1951: Thành lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1957",
+              "detail": "Đặc biệt, cuộc chiến tranh xâm lược của Mỹ tại Việt Nam đã dẫn đến làn sóng phản chiến diễn ra trên khắp nước Mỹ, làm cho xã hội Mỹ càng thêm chia rẽ, mâu thuẫn.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960); kế hoạch Mác-san (1948–1952) chi 13,3 tỉ đô la.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+          "durationSec": 77
+        },
+        {
+          "year": "1958",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1945–1989, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960); kế hoạch Mác-san (1948–1952) chi 13,3 tỉ đô la. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nước Mỹ đối mặt mâu thuẫn chủng tộc, phong trào phản chiến Việt Nam và bước chuyển đối ngoại hướng tới chấm dứt Chiến tranh lạnh. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Hình 11.1. Từ những năm 60 của thế kỉ XX, Niu Oóc đã là một trung tâm kinh tế – tài chính lớn nhất thế giới (ảnh chụp, tháng 4 – 1960).",
+          "narration": "Khi khép lại chặng đường 1945–1989, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960); kế hoạch Mác-san (1948–1952) chi 13,3 tỉ đô la. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nước Mỹ đối mặt mâu thuẫn chủng tộc, phong trào phản chiến Việt Nam và bước chuyển đối ngoại hướng tới chấm dứt Chiến tranh lạnh. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Hình 11.1. Từ những năm 60 của thế kỉ XX, Niu Oóc đã là một trung tâm kinh tế – tài chính lớn nhất thế giới (ảnh chụp, tháng 4 – 1960).",
+          "quickSummaryNarration": "Khép lại chặng 1958, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960); kế hoạch Mác-san (1948–1952) chi 13,3 tỉ đô la.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 4"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960); kế hoạch Mác-san (1948–1952) chi 13,3 tỉ đô la.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Nguyên nhân trực tiếp khiến thời kì hoàng kim của nền kinh tế Mỹ kết thúc vào năm 1973 là gì? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Tình hình chính trị và xã hội nước Mỹ (1945–1991))",
+            "discussionHint": "Tổng sản phẩm quốc gia của Mỹ tăng từ 225 tỉ USD (1945) lên 300 tỉ (1950), 425 tỉ (1955) và 540 tỉ USD (1960); kế hoạch Mác-san (1948–1952) chi 13,3 tỉ đô la.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 55–56 (NXB Giáo dục Việt Nam) — Mục 1b",
+          "durationSec": 66
+        },
+        {
+          "year": "1960",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. kinh tế tây âu và tiến trình liên kết khu vực (1945–1993), tôi — Đa-vít Lô-ren — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1948–1993. Nhờ viện trợ theo kế hoạch Mác-san của Mỹ, các nước Tây Âu nhanh chóng khắc phục hậu quả chiến tranh và phục hồi kinh tế; đến năm 1958, Tây Đức vươn lên thành quốc gia công nghiệp hàng đầu Tây Âu nhờ ngành công nghiệp ô tô. Xu hướng liên kết kinh tế phát triển mạnh mẽ: năm 1951 lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước Pháp, Cộng hoà Liên bang Đức, Lúc-xăm-bua, I-ta-li-a, Bỉ, Hà Lan; năm 1957 lập EURATOM và Cộng đồng kinh tế châu Âu (EEC); năm 1967 sáp nhập thành Cộng đồng châu Âu (EC) với cơ chế tự do lưu chuyển tài chính, công việc và nguồn nhân lực. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1960: Tổng sản phẩm quốc gia của Mỹ đạt 540 tỉ USD; Niu Oóc là trung tâm kinh tế – tài chính lớn nhất thế giới.",
+          "narration": "Bước sang chương 3. kinh tế tây âu và tiến trình liên kết khu vực (1945–1993), tôi — Đa-vít Lô-ren — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1948–1993. Nhờ viện trợ theo kế hoạch Mác-san của Mỹ, các nước Tây Âu nhanh chóng khắc phục hậu quả chiến tranh và phục hồi kinh tế; đến năm 1958, Tây Đức vươn lên thành quốc gia công nghiệp hàng đầu Tây Âu nhờ ngành công nghiệp ô tô. Xu hướng liên kết kinh tế phát triển mạnh mẽ: năm 1951 lập Cộng đồng than thép châu Âu (ECSC) gồm 6 nước Pháp, Cộng hoà Liên bang Đức, Lúc-xăm-bua, I-ta-li-a, Bỉ, Hà Lan; năm 1957 lập EURATOM và Cộng đồng kinh tế châu Âu (EEC); năm 1967 sáp nhập thành Cộng đồng châu Âu (EC) với cơ chế tự do lưu chuyển tài chính, công việc và nguồn nhân lực. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1960: Tổng sản phẩm quốc gia của Mỹ đạt 540 tỉ USD; Niu Oóc là trung tâm kinh tế – tài chính lớn nhất thế giới.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước vào 1948–1993, tôi chứng kiến bối cảnh dẫn tới 2a. kinh tế tây âu và tiến trình liên kết khu vực (1945–1993). Nhờ viện trợ theo kế hoạch Mác-san của Mỹ, các nước Tây Âu nhanh chóng khắc phục hậu quả chiến tranh và phục hồi kinh tế; đến.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1960",
+            "subtext": "Nhờ viện trợ theo kế hoạch Mác-san của Mỹ, các nước Tây Âu nhanh chóng khắc "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1960",
+              "detail": "Nhờ viện trợ theo kế hoạch Mác-san của Mỹ, các nước Tây Âu nhanh chóng khắc phục hậu quả chiến tranh và phục hồi kinh tế; đến năm 1958, Tây Đức vươn lên thành quốc gia công nghiệp hàng đầu Tây Âu nhờ ngành công nghiệp ô tô.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 78
+        },
+        {
+          "year": "1962",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993)",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1948–1993, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đầu thập niên 70, Tây Âu thành một trong ba trung tâm tài chính lớn nhất thế giới (sau Mỹ và Nhật Bản). Sau Hội nghị thượng đỉnh Ma-xtrích năm 1991 tại Hà Lan, ngày 1–11–1993 Liên minh châu Âu ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1960: Tổng sản phẩm quốc gia của Mỹ đạt 540 tỉ USD; Niu Oóc là trung tâm kinh tế – tài chính lớn nhất thế giới. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1962: Cuộc hoà giải Đức – Pháp diễn ra tại Bon. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1964: Mục sư Mác-tin Lu-thơ Kinh nhận giải Nô-ben Hoà bình; Quốc hội Mỹ thông qua đạo luật về quyền công dân. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Mục sư Mác-tin Lu-thơ Kinh là một nhà lãnh đạo của phong trào dân quyền ở Mỹ.",
+          "narration": "Giữa tâm điểm của 1948–1993, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đầu thập niên 70, Tây Âu thành một trong ba trung tâm tài chính lớn nhất thế giới (sau Mỹ và Nhật Bản). Sau Hội nghị thượng đỉnh Ma-xtrích năm 1991 tại Hà Lan, ngày 1–11–1993 Liên minh châu Âu ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1960: Tổng sản phẩm quốc gia của Mỹ đạt 540 tỉ USD; Niu Oóc là trung tâm kinh tế – tài chính lớn nhất thế giới. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1962: Cuộc hoà giải Đức – Pháp diễn ra tại Bon. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1964: Mục sư Mác-tin Lu-thơ Kinh nhận giải Nô-ben Hoà bình; Quốc hội Mỹ thông qua đạo luật về quyền công dân. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Mục sư Mác-tin Lu-thơ Kinh là một nhà lãnh đạo của phong trào dân quyền ở Mỹ.",
+          "quickSummaryNarration": "Giữa tâm điểm 1962, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Đầu thập niên 70, Tây Âu thành một trong ba trung tâm tài chính lớn nhất thế giới (sau Mỹ và Nhật Bản).",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1962",
+            "subtext": "Mốc 1960: Tổng sản phẩm quốc gia của Mỹ đạt 540 tỉ USD; Niu Oóc là trung tâm"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1962",
+              "detail": "Sau quyết định quan trọng tại Hội nghị thượng đỉnh của Cộng đồng châu Âu năm 1991 họp tại Ma-xtrích (Maastricht, Hà Lan), ngày 1 – 11 – 1993, Liên minh châu Âu ra đời.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, buộc Mỹ tái cấu trúc sang dịch vụ, tài chính, công nghệ thông tin, sinh học và hoá dược.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 77
+        },
+        {
+          "year": "1964",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1948–1993, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, buộc Mỹ tái cấu trúc sang dịch vụ, tài chính, công nghệ thông tin, sinh học và hoá dược. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kế hoạch Mác-san và liên kết khu vực đưa Tây Âu thành trung tâm tài chính lớn của thế giới, khai sinh Liên minh châu Âu. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Từ những năm 70 của thế kỉ XX, nền chính trị Mỹ đối mặt với những thách thức mới. Về đối nội, Chính phủ Mỹ cố gắng lấy lại niềm tin của người dân sau thất bại trong chiến tranh Việt Nam và những vụ bê bối quốc gia.",
+          "narration": "Khi khép lại chặng đường 1948–1993, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, buộc Mỹ tái cấu trúc sang dịch vụ, tài chính, công nghệ thông tin, sinh học và hoá dược. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kế hoạch Mác-san và liên kết khu vực đưa Tây Âu thành trung tâm tài chính lớn của thế giới, khai sinh Liên minh châu Âu. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Từ những năm 70 của thế kỉ XX, nền chính trị Mỹ đối mặt với những thách thức mới. Về đối nội, Chính phủ Mỹ cố gắng lấy lại niềm tin của người dân sau thất bại trong chiến tranh Việt Nam và những vụ bê bối quốc gia.",
+          "quickSummaryNarration": "Khép lại chặng 1964, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, buộc Mỹ tái cấu trúc sang dịch vụ, tài chính, công nghệ thông tin, sinh học và hoá.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, b"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, buộc Mỹ tái cấu trúc sang dịch vụ, tài chính, công nghệ thông tin, sinh học và hoá dược.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện nào đánh dấu thắng lợi quan trọng của phong trào dân quyền ở Mỹ gắn với tên tuổi mục sư Mác-tin Lu-thơ Kinh năm 1964? (Gợi ý thảo luận lớp học sau Chương 3. 2a. Kinh tế Tây Âu và tiến trình liên kết khu vực (1945–1993))",
+            "discussionHint": "Khủng hoảng năng lượng năm 1973 kết thúc thời kì hoàng kim của kinh tế Mỹ, buộc Mỹ tái cấu trúc sang dịch vụ, tài chính, công nghệ thông tin, sinh học và hoá dược.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 56–57 (NXB Giáo dục Việt Nam) — Mục 2a",
+          "durationSec": 73
+        },
+        {
+          "year": "1967",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. 2b. tình hình chính trị tây âu: hoà giải, nato và liên minh châu âu, tôi — Đa-vít Lô-ren — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945–1993. Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa. Một số nước như Anh, Pháp, Hà Lan từng tìm cách khôi phục chế độ cai trị thuộc địa nhưng từ giữa thập niên 50, chủ nghĩa thực dân cũ sụp đổ trên toàn thế giới. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1967: ECSC, EURATOM và EEC sáp nhập thành Cộng đồng châu Âu (EC). Ghi chép thực tế quanh tôi cho thấy rõ: Trong vòng chưa đầy một phần tư thế kỉ, châu Âu trải qua hai cuộc chiến, khắp nơi là những vùng đất bị tàn phá và chia cắt. Trong bối cảnh Chiến tranh lạnh, các nước tư bản Tây Âu có xu hướng liên kết lại với nhau về kinh tế, chính trị.",
+          "narration": "Bước sang chương 4. 2b. tình hình chính trị tây âu: hoà giải, nato và liên minh châu âu, tôi — Đa-vít Lô-ren — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945–1993. Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa. Một số nước như Anh, Pháp, Hà Lan từng tìm cách khôi phục chế độ cai trị thuộc địa nhưng từ giữa thập niên 50, chủ nghĩa thực dân cũ sụp đổ trên toàn thế giới. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1967: ECSC, EURATOM và EEC sáp nhập thành Cộng đồng châu Âu (EC). Ghi chép thực tế quanh tôi cho thấy rõ: Trong vòng chưa đầy một phần tư thế kỉ, châu Âu trải qua hai cuộc chiến, khắp nơi là những vùng đất bị tàn phá và chia cắt. Trong bối cảnh Chiến tranh lạnh, các nước tư bản Tây Âu có xu hướng liên kết lại với nhau về kinh tế, chính trị.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước vào 1945–1993, tôi chứng kiến bối cảnh dẫn tới 2b. tình hình chính trị tây âu: hoà giải, nato và liên minh châu âu. Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1967",
+            "subtext": "Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1967",
+              "detail": "Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 71
+        },
+        {
+          "year": "1969",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1945–1993, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trong khuôn khổ Chiến tranh lạnh và trật tự I-an-ta, Tây Âu liên minh chặt chẽ với Mỹ trong khối quân sự NATO. Điểm sáng nổi bật là tiến trình hoà giải Pháp – Đức (tiêu biểu là cuộc gặp tại Bon năm 1962), sự thống nhất Tây Đức – Đông Đức và việc Liên minh châu Âu mở rộng hợp tác chính trị – an ninh (Nghị viện chung châu Âu, biên giới mở, quyền công dân châu Âu), phát triển từ 12 nước (1993) lên 27 nước thành viên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1967: ECSC, EURATOM và EEC sáp nhập thành Cộng đồng châu Âu (EC). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1969: Biểu tình chống chiến tranh Việt Nam tại Đại học Mi-chi-gân (20–9–1969). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1972: Tổng thống Ních-xơn thăm Liên Xô và Trung Quốc. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Hình 11.5.",
+          "narration": "Giữa tâm điểm của 1945–1993, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trong khuôn khổ Chiến tranh lạnh và trật tự I-an-ta, Tây Âu liên minh chặt chẽ với Mỹ trong khối quân sự NATO. Điểm sáng nổi bật là tiến trình hoà giải Pháp – Đức (tiêu biểu là cuộc gặp tại Bon năm 1962), sự thống nhất Tây Đức – Đông Đức và việc Liên minh châu Âu mở rộng hợp tác chính trị – an ninh (Nghị viện chung châu Âu, biên giới mở, quyền công dân châu Âu), phát triển từ 12 nước (1993) lên 27 nước thành viên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1967: ECSC, EURATOM và EEC sáp nhập thành Cộng đồng châu Âu (EC). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1969: Biểu tình chống chiến tranh Việt Nam tại Đại học Mi-chi-gân (20–9–1969). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1972: Tổng thống Ních-xơn thăm Liên Xô và Trung Quốc. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Hình 11.5.",
+          "quickSummaryNarration": "Giữa tâm điểm 1969, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Trong khuôn khổ Chiến tranh lạnh và trật tự I-an-ta, Tây Âu liên minh chặt chẽ với Mỹ trong khối quân sự NATO.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1969",
+            "subtext": "Mốc 1967: ECSC, EURATOM và EEC sáp nhập thành Cộng đồng châu Âu (EC)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1969",
+              "detail": "Điểm nổi bật trong tình hình chính trị của Tây Âu giai đoạn này là tiến trình hoà giải Pháp – Đức, sự thống nhất Tây Đức – Đông Đức và quá trình thành lập Liên minh châu Âu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – giới tính (phong trào dân quyền Mác-tin Lu-thơ Kinh, đạo luật quyền công dân 1964) và chiến tranh xâm lược Việt Nam (biểu tình Đại học Mi-chi-gân 1969).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 82
+        },
+        {
+          "year": "1972",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1945–1993, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – giới tính (phong trào dân quyền Mác-tin Lu-thơ Kinh, đạo luật quyền công dân 1964) và chiến tranh xâm lược Việt Nam (biểu tình Đại học Mi-chi-gân 1969). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hoà giải Pháp – Đức, thống nhất nước Đức và hợp tác chính trị – an ninh định hình diện mạo Tây Âu hiện đại. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Năm 1967, ba tổ chức trên sáp nhập thành Cộng đồng châu Âu (EC) với cơ chế tự do lưu chuyển tài chính, công việc và nguồn nhân lực trong các nền kinh tế của các quốc gia thành viên.",
+          "narration": "Khi khép lại chặng đường 1945–1993, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – giới tính (phong trào dân quyền Mác-tin Lu-thơ Kinh, đạo luật quyền công dân 1964) và chiến tranh xâm lược Việt Nam (biểu tình Đại học Mi-chi-gân 1969). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hoà giải Pháp – Đức, thống nhất nước Đức và hợp tác chính trị – an ninh định hình diện mạo Tây Âu hiện đại. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Năm 1967, ba tổ chức trên sáp nhập thành Cộng đồng châu Âu (EC) với cơ chế tự do lưu chuyển tài chính, công việc và nguồn nhân lực trong các nền kinh tế của các quốc gia thành viên.",
+          "quickSummaryNarration": "Khép lại chặng 1972, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – giới tính (phong trào dân quyền Mác-tin Lu-thơ Kinh, đạo luật quyền công dân 1964) và.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – gi"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – giới tính (phong trào dân quyền Mác-tin Lu-thơ Kinh, đạo luật quyền công dân 1964) và chiến tranh xâm lược Việt Nam (biểu tình Đại học Mi-chi-gân 1969).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sáu quốc gia đầu tiên sáng lập Cộng đồng than thép châu Âu (ECSC) năm 1951 gồm những nước nào? (Gợi ý thảo luận lớp học sau Chương 4. 2b. Tình hình chính trị Tây Âu: Hoà giải, NATO và Liên minh châu Âu)",
+            "discussionHint": "Chính trị – xã hội Mỹ bất ổn bởi chạy đua vũ trang, phân biệt chủng tộc – giới tính (phong trào dân quyền Mác-tin Lu-thơ Kinh, đạo luật quyền công dân 1964) và chiến tranh xâm lược Việt Nam (biểu tình Đại học Mi-chi-gân 1969).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 73
+        },
+        {
+          "year": "1973",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — nước mỹ và các nước tây âu từ năm 1945 đến năm 1991, tôi — Đa-vít Lô-ren — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945–1991. Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa. Một số nước như Anh, Pháp, Hà Lan từng tìm cách khôi phục chế độ cai trị thuộc địa nhưng từ giữa thập niên 50, chủ nghĩa thực dân cũ sụp đổ trên toàn thế giới. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1973: Khủng hoảng năng lượng bùng phát, kết thúc thời kì hoàng kim của kinh tế Mỹ. Ghi chép thực tế quanh tôi cho thấy rõ: Hình 11.7. “Cuộc hoà giải Đức – Pháp”. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1945–1991 chứng kiến hai chuyển động lớn của thế giới tư bản: nước Mỹ vươn lên siêu cường kinh tế nhưng bộc lộ bất ổn xã hội và cú sốc khủng hoảng năng lượng năm 1973; trong khi các nước Tây Âu tái thiết.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — nước mỹ và các nước tây âu từ năm 1945 đến năm 1991, tôi — Đa-vít Lô-ren — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945–1991. Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa. Một số nước như Anh, Pháp, Hà Lan từng tìm cách khôi phục chế độ cai trị thuộc địa nhưng từ giữa thập niên 50, chủ nghĩa thực dân cũ sụp đổ trên toàn thế giới. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1973: Khủng hoảng năng lượng bùng phát, kết thúc thời kì hoàng kim của kinh tế Mỹ. Ghi chép thực tế quanh tôi cho thấy rõ: Hình 11.7. “Cuộc hoà giải Đức – Pháp”. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Giai đoạn 1945–1991 chứng kiến hai chuyển động lớn của thế giới tư bản: nước Mỹ vươn lên siêu cường kinh tế nhưng bộc lộ bất ổn xã hội và cú sốc khủng hoảng năng lượng năm 1973; trong khi các nước Tây Âu tái thiết.",
+          "quickSummaryNarration": "Tôi là Đa-vít Lô-ren: bước vào 1945–1991, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — nước mỹ và các nước tây âu từ năm 1945 đến năm 1991. Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1973",
+            "subtext": "Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1973",
+              "detail": "Giai đoạn 1945–1991, Tây Âu phát triển theo con đường tư bản chủ nghĩa.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 82
+        },
+        {
+          "year": "1989",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1945–1991, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trong khuôn khổ Chiến tranh lạnh và trật tự I-an-ta, Tây Âu liên minh chặt chẽ với Mỹ trong khối quân sự NATO. Điểm sáng nổi bật là tiến trình hoà giải Pháp – Đức (tiêu biểu là cuộc gặp tại Bon năm 1962), sự thống nhất Tây Đức – Đông Đức và việc Liên minh châu Âu mở rộng hợp tác chính trị – an ninh (Nghị viện chung châu Âu, biên giới mở, quyền công dân châu Âu), phát triển từ 12 nước (1993) lên 27 nước thành viên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1973: Khủng hoảng năng lượng bùng phát, kết thúc thời kì hoàng kim của kinh tế Mỹ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1985: Ri-gân và Goóc-ba-chốp gặp thượng đỉnh lần đầu tại Giơ-ne-vơ (tháng 11–1985). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1989: Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh.",
+          "narration": "Giữa tâm điểm của 1945–1991, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trong khuôn khổ Chiến tranh lạnh và trật tự I-an-ta, Tây Âu liên minh chặt chẽ với Mỹ trong khối quân sự NATO. Điểm sáng nổi bật là tiến trình hoà giải Pháp – Đức (tiêu biểu là cuộc gặp tại Bon năm 1962), sự thống nhất Tây Đức – Đông Đức và việc Liên minh châu Âu mở rộng hợp tác chính trị – an ninh (Nghị viện chung châu Âu, biên giới mở, quyền công dân châu Âu), phát triển từ 12 nước (1993) lên 27 nước thành viên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1973: Khủng hoảng năng lượng bùng phát, kết thúc thời kì hoàng kim của kinh tế Mỹ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1985: Ri-gân và Goóc-ba-chốp gặp thượng đỉnh lần đầu tại Giơ-ne-vơ (tháng 11–1985). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1989: Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh.",
+          "quickSummaryNarration": "Giữa tâm điểm 1989, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Trong khuôn khổ Chiến tranh lạnh và trật tự I-an-ta, Tây Âu liên minh chặt chẽ với Mỹ trong khối quân sự NATO.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1989",
+            "subtext": "Mốc 1973: Khủng hoảng năng lượng bùng phát, kết thúc thời kì hoàng kim của k"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1989",
+              "detail": "Điểm nổi bật trong tình hình chính trị của Tây Âu giai đoạn này là tiến trình hoà giải Pháp – Đức, sự thống nhất Tây Đức – Đông Đức và quá trình thành lập Liên minh châu Âu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 79
+        },
+        {
+          "year": "1991",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1945–1991, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hoà giải Pháp – Đức, thống nhất nước Đức và hợp tác chính trị – an ninh định hình diện mạo Tây Âu hiện đại. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Sau Chiến tranh thế giới thứ hai, Chính phủ một số nước như Anh, Pháp, Hà Lan,... tìm cách thiết lập lại nền cai trị tại các thuộc địa nhưng từ giữa thập niên 50 của thế kỉ XX, chủ nghĩa thực dân cũ đã sụp đổ trên phạm vi toàn thế giới.",
+          "narration": "Khi khép lại chặng đường 1945–1991, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hoà giải Pháp – Đức, thống nhất nước Đức và hợp tác chính trị – an ninh định hình diện mạo Tây Âu hiện đại. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Sau Chiến tranh thế giới thứ hai, Chính phủ một số nước như Anh, Pháp, Hà Lan,... tìm cách thiết lập lại nền cai trị tại các thuộc địa nhưng từ giữa thập niên 50 của thế kỉ XX, chủ nghĩa thực dân cũ đã sụp đổ trên phạm vi toàn thế giới.",
+          "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-11-my-tay-au-1945-1991.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972),"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Hãy sắp xếp các mốc liên kết kinh tế – chính trị của Tây Âu theo đúng trình tự thời gian lịch sử: (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Nước Mỹ và các nước Tây Âu từ năm 1945 đến năm 1991)",
+            "discussionHint": "Đối ngoại Mỹ chuyển hướng hoà dịu: Ních-xơn thăm Liên Xô, Trung Quốc (1972), Ri-gân gặp Goóc-ba-chốp tại Giơ-ne-vơ (11–1985), tuyên bố chấm dứt Chiến tranh lạnh (1989).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 11, trang 57–58 (NXB Giáo dục Việt Nam) — Mục 2b",
+          "durationSec": 71
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 19,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 6,
+    "totalMin": 40
   }
 }
