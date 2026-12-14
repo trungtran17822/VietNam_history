@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–119 (NXB Giáo dục Việt Nam)",
   "era": "1991–nay",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1991",
@@ -81,7 +81,14 @@
         "title": "Chương 1 · Nhịp 1: Những toà tháp chọc trời và thời cơ toàn cầu hoá ở Đông Bắc Á",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Landmark 81 là biểu tượng phát triển của châu Á từ cuối thế kỉ XX đến đầu thế kỉ XXI.",
+        "chapterCheckpoint": {
+          "prompt": "Hai dấu mốc kinh tế đặc biệt quan trọng của Trung Quốc được nêu trong SGK Bài 22 vào năm 2001 và năm 2010 là gì? (Gợi ý thảo luận lớp học sau Chương 1. Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010))",
+          "discussionHint": "Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Landmark 81 là biểu tượng phát triển của châu Á từ cuối thế kỉ XX đến đầu thế kỉ XXI.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "pov-ch1-b2",
@@ -90,7 +97,14 @@
         "title": "Chương 1 · Nhịp 2: Trung Quốc gia nhập WTO (2001), Nhật Bản hồi phục và Hàn Quốc vượt khủng hoảng 1997",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1997, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ).",
+        "chapterCheckpoint": {
+          "prompt": "Chiến lược phát triển kinh tế hiện nay của các nước Đông Bắc Á (Trung Quốc, Nhật Bản, Hàn Quốc) tập trung vào định hướng nào? (Gợi ý thảo luận lớp học sau Chương 2. Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch)",
+          "discussionHint": "Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "pov-ch1-b3",
@@ -99,7 +113,14 @@
         "title": "Chương 1 · Nhịp 3: Ba nền kinh tế hàng đầu thế giới và bước ngoặt năm 2010",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2000–2001, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau khủng hoảng tài chính châu Á 1997; cả ba nước phục hồi nhanh năm 2021 sau dịch Covid-19.",
+        "chapterCheckpoint": {
+          "prompt": "Nhóm thách thức xã hội nào sau đây khớp chính xác với từng quốc gia Đông Bắc Á theo SGK Bài 22? (Gợi ý thảo luận lớp học sau Chương 3. Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới)",
+          "discussionHint": "Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau khủng hoảng tài chính châu Á 1997; cả ba nước phục hồi nhanh năm 2021 sau dịch Covid-19 (2020) và hướng tới công nghệ cao, xanh – sạch.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch2-b1",
@@ -108,7 +129,14 @@
         "title": "Chương 2 · Nhịp 1: Phép thử Covid-19 năm 2020 đối với ba đầu tàu Đông Bắc Á",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2010–2011, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1991–2021, GDP/người tăng mạnh ở Trung Quốc (333,1 lên 12 556,3 USD), Hàn Quốc (7 637 lên 34 997,8 USD) và Nhật Bản (28 915 lên 39 312,7 USD).",
+        "chapterCheckpoint": {
+          "prompt": "Cộng đồng ASEAN được thành lập vào năm 2015 dựa trên ba trụ cột hợp tác nào? (Gợi ý thảo luận lớp học sau Chương 4. Mục 2 (phần 1). ASEAN mở rộng thành viên và định hình Tầm nhìn thống nhất (1995–2004))",
+          "discussionHint": "Giai đoạn 1991–2021, GDP/người tăng mạnh ở Trung Quốc (333,1 lên 12 556,3 USD), Hàn Quốc (7 637 lên 34 997,8 USD) và Nhật Bản (28 915 lên 39 312,7 USD).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.5, 22.7",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch2-b2",
@@ -117,7 +145,14 @@
         "title": "Chương 2 · Nhịp 2: Bật tăng năm 2021 và định hướng sản xuất thông minh, xanh – sạch",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch2-b3",
@@ -126,7 +161,14 @@
         "title": "Chương 2 · Nhịp 3: Bước nhảy vọt GDP bình quân đầu người sau ba thập kỉ",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch3-b1",
@@ -135,7 +177,14 @@
         "title": "Chương 3 · Nhịp 1: Thịnh vượng kinh tế, phúc lợi và bản sắc cộng đồng Đông Bắc Á",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch3-b2",
@@ -144,7 +193,14 @@
         "title": "Chương 3 · Nhịp 2: Hàng người lặng lẽ ở Xen-đai sau trận động đất tháng 3–2011",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch3-b3",
@@ -153,7 +209,14 @@
         "title": "Chương 3 · Nhịp 3: Những thách thức xã hội nan giải đằng sau tốc độ tăng trưởng",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch4-b1",
@@ -162,7 +225,14 @@
         "title": "Chương 4 · Nhịp 1: Nhận thức vận mệnh chung và cánh cửa mở ra năm 1995",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 11,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch4-b2",
@@ -171,7 +241,14 @@
         "title": "Chương 4 · Nhịp 2: Từ Tầm nhìn ASEAN 2020, SEA Games 22 đến kế hoạch ba trụ cột",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch4-b3",
@@ -180,7 +257,14 @@
         "title": "Chương 4 · Nhịp 3: Sông núi không còn chia cắt mà gắn kết trong hữu nghị",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 10,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch5-b1",
@@ -189,7 +273,14 @@
         "title": "Chương 5 · Nhịp 1: Bước ngoặt Cộng đồng ASEAN năm 2015 với ba trụ cột hợp tác",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch5-b2",
@@ -198,7 +289,14 @@
         "title": "Chương 5 · Nhịp 2: Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) và cam kết hoà bình",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "pov-ch5-b3",
@@ -207,7 +305,14 @@
         "title": "Chương 5 · Nhịp 3: Ngôi nhà chung hơn 650 triệu dân và vị thế kinh tế lớn thứ 5 thế giới",
         "visualCue": "lessons/bai-22-chau-a-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+          "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -665,7 +770,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-22-chau-a-1991-nay",
     "era": "1991–nay",
     "title": "Bài 22. Châu Á từ năm 1991 đến nay",
@@ -1315,6 +1420,810 @@
         ]
       }
     ],
-    "coverImage": "lessons/bai-22-chau-a-1991-nay.webp"
+    "coverImage": "lessons/bai-22-chau-a-1991-nay.webp",
+    "povConfig": {
+      "filmTitle": "Chuyến công tác của Gia Bảo: Châu Á năng động từ 1991 đến nay",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 19,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 6,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Phạm Gia Bảo",
+        "role": "Phóng viên kinh tế khu vực châu Á",
+        "era": "1991–nay",
+        "location": "Bắc Kinh, Tô-ky-ô, Niu Đê-li & Đông Nam Á"
+      },
+      "scenes": [
+        {
+          "year": "1991",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo: bước sang mốc 1991, tôi chứng kiến Đông Bắc Á tận dụng hoà bình và toàn cầu hoá phát triển kinh tế (GDP 1991: Trung Quốc 9,3%, Nhật Bản 3,5%, Hàn Quốc 10,8%). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước sang mốc 1991, tôi chứng kiến Đông Bắc Á tận dụng hoà bình và toàn cầu hoá phát triển kinh tế (GDP 1991: Trung Quốc 9,3%, Nhật Bản 3,5%, Hàn Quốc 10,8%). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1991",
+            "subtext": "Đông Bắc Á tận dụng hoà bình và toàn cầu hoá phát triển kinh tế (GDP 1991:"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1991",
+              "detail": "Sau Chiến tranh lạnh, các nước Đông Bắc Á (Trung Quốc, Nhật Bản, Hàn Quốc) tận dụng điều kiện hoà bình, xu thế toàn cầu hoá và khoa học công nghệ để vươn lên thành những nền kinh tế hàng đầu thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+          "durationSec": 11
+        },
+        {
+          "year": "1995",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo: bước sang mốc 1995, tôi chứng kiến Việt Nam gia nhập ASEAN, mở đường xây dựng một ASEAN thống nhất. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước sang mốc 1995, tôi chứng kiến Việt Nam gia nhập ASEAN, mở đường xây dựng một ASEAN thống nhất. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1995",
+            "subtext": "Việt Nam gia nhập ASEAN, mở đường xây dựng một ASEAN thống nhất"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1991",
+              "detail": "Trung Quốc có tốc độ tăng trưởng kinh tế nhanh nhất, đặc biệt là từ sau khi gia nhập Tổ chức Thương mại Thế giới (WTO) vào năm 2001. Năm 2010, Trung Quốc vượt qua Nhật Bản trở thành quốc gia có nền kinh tế lớn thứ hai trên thế giới (sau Mỹ).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+          "durationSec": 11
+        },
+        {
+          "year": "1997",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo: bước sang mốc 1997, tôi chứng kiến Khủng hoảng tài chính châu Á tác động tới Hàn Quốc; Lào và Mi-an-ma gia nhập ASEAN; thông qua “Tầm nhìn ASEAN 2020”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước sang mốc 1997, tôi chứng kiến Khủng hoảng tài chính châu Á tác động tới Hàn Quốc; Lào và Mi-an-ma gia nhập ASEAN; thông qua “Tầm nhìn ASEAN 2020”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1997",
+            "subtext": "Khủng hoảng tài chính châu Á tác động tới Hàn Quốc; Lào và Mi-an-ma gia nh"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Landmark 81 là biểu tượng phát triển của châu Á từ cuối thế kỉ XX đến đầu thế kỉ XXI.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+          "durationSec": 11
+        },
+        {
+          "year": "1999",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo: bước sang mốc 1999, tôi chứng kiến Cam-pu-chia gia nhập ASEAN. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước sang mốc 1999, tôi chứng kiến Cam-pu-chia gia nhập ASEAN. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1999",
+            "subtext": "Cam-pu-chia gia nhập ASEAN"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1995",
+              "detail": "Do tác động của dịch bệnh Covid-19 năm 2020, tăng trưởng GDP Trung Quốc giảm xuống mức thấp (2,2%), còn Nhật Bản (-4,5%) và Hàn Quốc (-0,7%) tăng trưởng âm; nhưng sang năm 2021 cả ba nước nhanh chóng phục hồi (Trung Quốc 8,1%, Nhật Bản 1,7%, Hàn Quốc 4,1%).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+          "durationSec": 11
+        },
+        {
+          "year": "2000–2001",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo: bước sang mốc 2000–2001, tôi chứng kiến Kinh tế Nhật Bản tăng trưởng trở lại từ năm 2000; năm 2001 Trung Quốc gia nhập WTO. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước sang mốc 2000–2001, tôi chứng kiến Kinh tế Nhật Bản tăng trưởng trở lại từ năm 2000; năm 2001 Trung Quốc gia nhập WTO. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "2000–2001",
+            "subtext": "Kinh tế Nhật Bản tăng trưởng trở lại từ năm 2000; năm 2001 Trung Quốc gia "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1997",
+              "detail": "Hiện nay, chiến lược phát triển kinh tế của các nước Đông Bắc Á là tập trung vào ngành kinh tế công nghệ cao, áp dụng công nghệ xanh – sạch.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+          "durationSec": 11
+        },
+        {
+          "year": "2003–2004",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo: bước sang mốc 2003–2004, tôi chứng kiến Việt Nam lần đầu tổ chức SEA Games 22 (2003); ASEAN thông qua kế hoạch xây dựng ba trụ cột (2004). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước sang mốc 2003–2004, tôi chứng kiến Việt Nam lần đầu tổ chức SEA Games 22 (2003); ASEAN thông qua kế hoạch xây dựng ba trụ cột (2004). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "2003–2004",
+            "subtext": "Việt Nam lần đầu tổ chức SEA Games 22 (2003); ASEAN thông qua kế hoạch xây"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+          "durationSec": 11
+        },
+        {
+          "year": "2010–2011",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo: bước sang mốc 2010–2011, tôi chứng kiến Trung Quốc vượt Nhật Bản thành nền kinh tế lớn thứ hai thế giới (2010); hình ảnh người Nhật xếp hàng trật tự ở Xen-đai ngày 22–3–2011. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước sang mốc 2010–2011, tôi chứng kiến Trung Quốc vượt Nhật Bản thành nền kinh tế lớn thứ hai thế giới (2010); hình ảnh người Nhật xếp hàng trật tự ở Xen-đai ngày 22–3–2011. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "2010–2011",
+            "subtext": "Trung Quốc vượt Nhật Bản thành nền kinh tế lớn thứ hai thế giới (2010); hì"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1999",
+              "detail": "Nền kinh tế thịnh vượng tạo ra ổn định xã hội, thu nhập tăng nhanh, phúc lợi mở rộng và khẳng định giá trị văn hoá truyền thống riêng của cộng đồng — nổi bật là hình ảnh người Nhật tại Xen-đai ngày 22–3–2011 trật tự, kiên nhẫn xếp hàng nhận hàng cứu trợ sau trận động đất tháng 3–2011.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+          "durationSec": 11
+        },
+        {
+          "year": "2015",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo: bước sang mốc 2015, tôi chứng kiến Cộng đồng ASEAN được thành lập với ba trụ cột an ninh – chính trị, kinh tế và văn hoá – xã hội. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước sang mốc 2015, tôi chứng kiến Cộng đồng ASEAN được thành lập với ba trụ cột an ninh – chính trị, kinh tế và văn hoá – xã hội. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "2015",
+            "subtext": "Cộng đồng ASEAN được thành lập với ba trụ cột an ninh – chính trị, kinh tế"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 2000–2001",
+              "detail": "Hình ảnh người Nhật trật tự và kiên nhẫn xếp hàng nhận hàng cứu trợ sau trận động đất tháng 3 – 2011 làm cả thế giới khâm phục.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+          "durationSec": 11
+        },
+        {
+          "year": "2020–2022",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo: bước sang mốc 2020–2022, tôi chứng kiến Đông Bắc Á vượt tác động Covid-19 (2020) để phục hồi năm 2021; Đại hội XX Đảng Cộng sản Trung Quốc (2022) định hướng sản xuất thông minh và xanh hơn.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước sang mốc 2020–2022, tôi chứng kiến Đông Bắc Á vượt tác động Covid-19 (2020) để phục hồi năm 2021; Đại hội XX Đảng Cộng sản Trung Quốc (2022) định hướng sản xuất thông minh và xanh hơn.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "2020–2022",
+            "subtext": "Đông Bắc Á vượt tác động Covid-19 (2020) để phục hồi năm 2021; Đại hội XX "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau khủng hoảng tài chính châu Á 1997; cả ba nước phục hồi nhanh năm 2021 sau dịch Covid-19 (2020) và hướng tới công nghệ cao, xanh – sạch.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1991",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Gia Bảo, Phóng viên kinh tế khu vực châu Á. Giữa nhịp sống sôi động của các khu kinh tế công nghệ cao Trung Quốc, Ấn Độ, Nhật Bản và cộng đồng ASEAN, tôi bắt đầu ghi chép lại giai đoạn 1991–2010. Sau Chiến tranh lạnh, các nước Đông Bắc Á (Trung Quốc, Nhật Bản, Hàn Quốc) tận dụng điều kiện hoà bình, xu thế toàn cầu hoá và khoa học công nghệ để vươn lên thành những nền kinh tế hàng đầu thế giới. Trung Quốc có tốc độ tăng trưởng kinh tế nhanh nhất, đặc biệt sau khi gia nhập Tổ chức Thương mại Thế giới (WTO) năm 2001, và đến năm 2010 đã vượt qua Nhật Bản trở thành nền kinh tế lớn thứ hai trên thế giới (sau Mỹ). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1991: Đông Bắc Á tận dụng hoà bình và toàn cầu hoá phát triển kinh tế (GDP 1991: Trung Quốc 9,3%, Nhật Bản 3,5%, Hàn Quốc 10,8%). Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 22. Châu Á từ năm 1991 đến nay\".",
+          "narration": "Tôi là Phạm Gia Bảo, Phóng viên kinh tế khu vực châu Á. Giữa nhịp sống sôi động của các khu kinh tế công nghệ cao Trung Quốc, Ấn Độ, Nhật Bản và cộng đồng ASEAN, tôi bắt đầu ghi chép lại giai đoạn 1991–2010. Sau Chiến tranh lạnh, các nước Đông Bắc Á (Trung Quốc, Nhật Bản, Hàn Quốc) tận dụng điều kiện hoà bình, xu thế toàn cầu hoá và khoa học công nghệ để vươn lên thành những nền kinh tế hàng đầu thế giới. Trung Quốc có tốc độ tăng trưởng kinh tế nhanh nhất, đặc biệt sau khi gia nhập Tổ chức Thương mại Thế giới (WTO) năm 2001, và đến năm 2010 đã vượt qua Nhật Bản trở thành nền kinh tế lớn thứ hai trên thế giới (sau Mỹ). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1991: Đông Bắc Á tận dụng hoà bình và toàn cầu hoá phát triển kinh tế (GDP 1991: Trung Quốc 9,3%, Nhật Bản 3,5%, Hàn Quốc 10,8%). Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 22. Châu Á từ năm 1991 đến nay\".",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước vào 1991–2010, tôi chứng kiến bối cảnh dẫn tới mục 1a (phần 1). kinh tế đông bắc á bứt phá sau chiến tranh lạnh (1991–2010). Sau Chiến tranh lạnh, các nước Đông Bắc Á (Trung Quốc, Nhật Bản, Hàn Quốc) tận dụng điều kiện hoà bình, xu thế.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1991",
+            "subtext": "Sau Chiến tranh lạnh, các nước Đông Bắc Á (Trung Quốc, Nhật Bản, Hàn Quốc) t"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1991",
+              "detail": "Sau Chiến tranh lạnh, các nước Đông Bắc Á (Trung Quốc, Nhật Bản, Hàn Quốc) tận dụng điều kiện hoà bình, xu thế toàn cầu hoá và khoa học công nghệ để vươn lên thành những nền kinh tế hàng đầu thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+          "durationSec": 80
+        },
+        {
+          "year": "1991",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1991–2010, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhật Bản là trung tâm kinh tế – tài chính lớn, dù suy thoái cuối thế kỉ XX nhưng bắt đầu tăng trưởng trở lại từ năm 2000. Hàn Quốc sau khủng hoảng kinh tế tài chính châu Á năm 1997 đã khôi phục, phát triển mạnh và vững chắc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1991: Đông Bắc Á tận dụng hoà bình và toàn cầu hoá phát triển kinh tế (GDP 1991: Trung Quốc 9,3%, Nhật Bản 3,5%, Hàn Quốc 10,8%). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 5. Thế giới từ năm 1991 đến nay\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\".",
+          "narration": "Giữa tâm điểm của 1991–2010, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhật Bản là trung tâm kinh tế – tài chính lớn, dù suy thoái cuối thế kỉ XX nhưng bắt đầu tăng trưởng trở lại từ năm 2000. Hàn Quốc sau khủng hoảng kinh tế tài chính châu Á năm 1997 đã khôi phục, phát triển mạnh và vững chắc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1991: Đông Bắc Á tận dụng hoà bình và toàn cầu hoá phát triển kinh tế (GDP 1991: Trung Quốc 9,3%, Nhật Bản 3,5%, Hàn Quốc 10,8%). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 5. Thế giới từ năm 1991 đến nay\". Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: sourceFile: \"docs/sources/SGK Lịch sử và Địa lí 9 Chân trời sáng tạo.pdf\".",
+          "quickSummaryNarration": "Giữa tâm điểm 1991, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Nhật Bản là trung tâm kinh tế – tài chính lớn, dù suy thoái cuối thế kỉ XX nhưng bắt đầu tăng trưởng trở lại từ năm 2000.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1991",
+            "subtext": "Mốc 1991: Đông Bắc Á tận dụng hoà bình và toàn cầu hoá phát triển kinh tế (G"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1991",
+              "detail": "Trung Quốc có tốc độ tăng trưởng kinh tế nhanh nhất, đặc biệt là từ sau khi gia nhập Tổ chức Thương mại Thế giới (WTO) vào năm 2001. Năm 2010, Trung Quốc vượt qua Nhật Bản trở thành quốc gia có nền kinh tế lớn thứ hai trên thế giới (sau Mỹ).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Landmark 81 là biểu tượng phát triển của châu Á từ cuối thế kỉ XX đến đầu thế kỉ XXI.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+          "durationSec": 66
+        },
+        {
+          "year": "1991",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1991–2010, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Landmark 81 là biểu tượng phát triển của châu Á từ cuối thế kỉ XX đến đầu thế kỉ XXI. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trung Quốc gia nhập WTO (2001) và vượt Nhật Bản năm 2010; Nhật Bản tăng trưởng trở lại từ 2000; Hàn Quốc phục hồi vững chắc sau 1997. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trung tâm tài chính thế giới Thượng Hải (Trung Quốc). Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ).",
+          "narration": "Khi khép lại chặng đường 1991–2010, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Landmark 81 là biểu tượng phát triển của châu Á từ cuối thế kỉ XX đến đầu thế kỉ XXI. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trung Quốc gia nhập WTO (2001) và vượt Nhật Bản năm 2010; Nhật Bản tăng trưởng trở lại từ 2000; Hàn Quốc phục hồi vững chắc sau 1997. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trung tâm tài chính thế giới Thượng Hải (Trung Quốc). Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ).",
+          "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Landmark 81 là biểu tượng phát triển của châu Á từ cuối thế kỉ XX đến đầu thế kỉ XXI.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Land"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Landmark 81 là biểu tượng phát triển của châu Á từ cuối thế kỉ XX đến đầu thế kỉ XXI.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Hai dấu mốc kinh tế đặc biệt quan trọng của Trung Quốc được nêu trong SGK Bài 22 vào năm 2001 và năm 2010 là gì? (Gợi ý thảo luận lớp học sau Chương 1. Mục 1a (phần 1). Kinh tế Đông Bắc Á bứt phá sau Chiến tranh lạnh (1991–2010))",
+            "discussionHint": "Các công trình chọc trời như Tháp Tô-ky-ô, Thượng Hải, vịnh Ma-ri-na và Landmark 81 là biểu tượng phát triển của châu Á từ cuối thế kỉ XX đến đầu thế kỉ XXI.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 116–117 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.2",
+          "durationSec": 77
+        },
+        {
+          "year": "1995",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. mục 1a (phần 2). vượt đại dịch covid-19 và chiến lược công nghệ cao, xanh – sạch, tôi — Phạm Gia Bảo — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 2018–2022. Do tác động của dịch bệnh Covid-19 năm 2020, tăng trưởng GDP Trung Quốc giảm xuống mức thấp (2,2%), còn Nhật Bản (-4,5%) và Hàn Quốc (-0,7%) tăng trưởng âm; nhưng sang năm 2021 cả ba nước nhanh chóng phục hồi (Trung Quốc 8,1%, Nhật Bản 1,7%, Hàn Quốc 4,1%). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1995: Việt Nam gia nhập ASEAN, mở đường xây dựng một ASEAN thống nhất. Ghi chép thực tế quanh tôi cho thấy rõ: Câu hỏi: Hãy trình bày tình hình phát triển kinh tế của Trung Quốc, Nhật Bản, Hàn Quốc từ năm 1991 đến nay? Em có nhận xét gì về chiến lược phát triển kinh tế của Trung Quốc được thể hiện qua tư liệu 22.1?",
+          "narration": "Bước sang chương 2. mục 1a (phần 2). vượt đại dịch covid-19 và chiến lược công nghệ cao, xanh – sạch, tôi — Phạm Gia Bảo — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 2018–2022. Do tác động của dịch bệnh Covid-19 năm 2020, tăng trưởng GDP Trung Quốc giảm xuống mức thấp (2,2%), còn Nhật Bản (-4,5%) và Hàn Quốc (-0,7%) tăng trưởng âm; nhưng sang năm 2021 cả ba nước nhanh chóng phục hồi (Trung Quốc 8,1%, Nhật Bản 1,7%, Hàn Quốc 4,1%). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1995: Việt Nam gia nhập ASEAN, mở đường xây dựng một ASEAN thống nhất. Ghi chép thực tế quanh tôi cho thấy rõ: Câu hỏi: Hãy trình bày tình hình phát triển kinh tế của Trung Quốc, Nhật Bản, Hàn Quốc từ năm 1991 đến nay? Em có nhận xét gì về chiến lược phát triển kinh tế của Trung Quốc được thể hiện qua tư liệu 22.1?",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước vào 2018–2022, tôi chứng kiến bối cảnh dẫn tới mục 1a (phần 2). vượt đại dịch covid-19 và chiến lược công nghệ cao, xanh – sạch. Do tác động của dịch bệnh Covid-19 năm 2020, tăng trưởng GDP Trung Quốc giảm xuống mức thấp (2,2%), còn Nhật Bản.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1995",
+            "subtext": "Do tác động của dịch bệnh Covid-19 năm 2020, tăng trưởng GDP Trung Quốc giảm"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1995",
+              "detail": "Do tác động của dịch bệnh Covid-19 năm 2020, tăng trưởng GDP Trung Quốc giảm xuống mức thấp (2,2%), còn Nhật Bản (-4,5%) và Hàn Quốc (-0,7%) tăng trưởng âm; nhưng sang năm 2021 cả ba nước nhanh chóng phục hồi (Trung Quốc 8,1%, Nhật Bản 1,7%, Hàn Quốc 4,1%).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+          "durationSec": 70
+        },
+        {
+          "year": "1997",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 2018–2022, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hiện nay, chiến lược phát triển kinh tế của các nước Đông Bắc Á tập trung vào ngành kinh tế công nghệ cao, áp dụng công nghệ xanh – sạch — tiêu biểu là báo cáo của Tổng Bí thư Tập Cận Bình tại Đại hội XX Đảng Cộng sản Trung Quốc (2022) về chuyển sang sản xuất cao cấp hơn, thông minh hơn và xanh hơn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1995: Việt Nam gia nhập ASEAN, mở đường xây dựng một ASEAN thống nhất. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1997: Khủng hoảng tài chính châu Á tác động tới Hàn Quốc; Lào và Mi-an-ma gia nhập ASEAN; thông qua “Tầm nhìn ASEAN 2020”. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Sau Chiến tranh lạnh, các nước Đông Bắc Á đã tận dụng các điều kiện thuận lợi về hoà bình, xu thế toàn cầu hoá, khoa học công nghệ,... để phát triển kinh tế.",
+          "narration": "Giữa tâm điểm của 2018–2022, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hiện nay, chiến lược phát triển kinh tế của các nước Đông Bắc Á tập trung vào ngành kinh tế công nghệ cao, áp dụng công nghệ xanh – sạch — tiêu biểu là báo cáo của Tổng Bí thư Tập Cận Bình tại Đại hội XX Đảng Cộng sản Trung Quốc (2022) về chuyển sang sản xuất cao cấp hơn, thông minh hơn và xanh hơn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1995: Việt Nam gia nhập ASEAN, mở đường xây dựng một ASEAN thống nhất. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1997: Khủng hoảng tài chính châu Á tác động tới Hàn Quốc; Lào và Mi-an-ma gia nhập ASEAN; thông qua “Tầm nhìn ASEAN 2020”. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Sau Chiến tranh lạnh, các nước Đông Bắc Á đã tận dụng các điều kiện thuận lợi về hoà bình, xu thế toàn cầu hoá, khoa học công nghệ,... để phát triển kinh tế.",
+          "quickSummaryNarration": "Giữa tâm điểm 1997, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Hiện nay, chiến lược phát triển kinh tế của các nước Đông Bắc Á tập trung vào ngành kinh tế công nghệ cao, áp dụng công nghệ xanh – sạch — tiêu biểu là báo.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1997",
+            "subtext": "Mốc 1995: Việt Nam gia nhập ASEAN, mở đường xây dựng một ASEAN thống nhất."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1997",
+              "detail": "Hiện nay, chiến lược phát triển kinh tế của các nước Đông Bắc Á là tập trung vào ngành kinh tế công nghệ cao, áp dụng công nghệ xanh – sạch.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+          "durationSec": 81
+        },
+        {
+          "year": "1997",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 2018–2022, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trong 30 năm (1991–2021), GDP/người tăng mạnh: Trung Quốc từ 333,1 lên 12 556,3 USD; Nhật Bản từ 28 915 lên 39 312,7 USD; Hàn Quốc từ 7 637 lên 34 997,8 USD. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đông Bắc Á nhanh chóng phục hồi sau Covid-19 (2021) và chuyển trọng tâm sang kinh tế công nghệ cao, công nghệ xanh – sạch. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Nhật Bản là một trong các trung tâm kinh tế – tài chính của thế giới.",
+          "narration": "Khi khép lại chặng đường 2018–2022, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trong 30 năm (1991–2021), GDP/người tăng mạnh: Trung Quốc từ 333,1 lên 12 556,3 USD; Nhật Bản từ 28 915 lên 39 312,7 USD; Hàn Quốc từ 7 637 lên 34 997,8 USD. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đông Bắc Á nhanh chóng phục hồi sau Covid-19 (2021) và chuyển trọng tâm sang kinh tế công nghệ cao, công nghệ xanh – sạch. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Nhật Bản là một trong các trung tâm kinh tế – tài chính của thế giới.",
+          "quickSummaryNarration": "Khép lại chặng 1997, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ).",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO ("
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Chiến lược phát triển kinh tế hiện nay của các nước Đông Bắc Á (Trung Quốc, Nhật Bản, Hàn Quốc) tập trung vào định hướng nào? (Gợi ý thảo luận lớp học sau Chương 2. Mục 1a (phần 2). Vượt đại dịch Covid-19 và chiến lược công nghệ cao, xanh – sạch)",
+            "discussionHint": "Trung Quốc tăng trưởng nhanh nhất Đông Bắc Á, nhất là sau khi gia nhập WTO (2001), và vượt Nhật Bản năm 2010 thành nền kinh tế lớn thứ hai thế giới (sau Mỹ).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1a & Tư liệu 22.1, 22.2, 22.4",
+          "durationSec": 72
+        },
+        {
+          "year": "1999",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. mục 1b. tình hình xã hội đông bắc á: bản sắc truyền thống và những thách thức mới, tôi — Phạm Gia Bảo — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–2021. Nền kinh tế thịnh vượng tạo ra ổn định xã hội, thu nhập tăng nhanh, phúc lợi mở rộng và khẳng định giá trị văn hoá truyền thống riêng của cộng đồng — nổi bật là hình ảnh người Nhật tại Xen-đai ngày 22–3–2011 trật tự, kiên nhẫn xếp hàng nhận hàng cứu trợ sau trận động đất tháng 3–2011. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1999: Cam-pu-chia gia nhập ASEAN. Ghi chép thực tế quanh tôi cho thấy rõ: *(Báo cáo của Tổng Bí thư Tập Cận Bình tại Đại hội XX của Đảng Cộng sản Trung Quốc (2022))*.",
+          "narration": "Bước sang chương 3. mục 1b. tình hình xã hội đông bắc á: bản sắc truyền thống và những thách thức mới, tôi — Phạm Gia Bảo — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–2021. Nền kinh tế thịnh vượng tạo ra ổn định xã hội, thu nhập tăng nhanh, phúc lợi mở rộng và khẳng định giá trị văn hoá truyền thống riêng của cộng đồng — nổi bật là hình ảnh người Nhật tại Xen-đai ngày 22–3–2011 trật tự, kiên nhẫn xếp hàng nhận hàng cứu trợ sau trận động đất tháng 3–2011. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1999: Cam-pu-chia gia nhập ASEAN. Ghi chép thực tế quanh tôi cho thấy rõ: *(Báo cáo của Tổng Bí thư Tập Cận Bình tại Đại hội XX của Đảng Cộng sản Trung Quốc (2022))*.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước vào 1991–2021, tôi chứng kiến bối cảnh dẫn tới mục 1b. tình hình xã hội đông bắc á: bản sắc truyền thống và những thách thức mới. Nền kinh tế thịnh vượng tạo ra ổn định xã hội, thu nhập tăng nhanh, phúc lợi mở rộng và khẳng.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1999",
+            "subtext": "Nền kinh tế thịnh vượng tạo ra ổn định xã hội, thu nhập tăng nhanh, phúc lợi"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1999",
+              "detail": "Nền kinh tế thịnh vượng tạo ra ổn định xã hội, thu nhập tăng nhanh, phúc lợi mở rộng và khẳng định giá trị văn hoá truyền thống riêng của cộng đồng — nổi bật là hình ảnh người Nhật tại Xen-đai ngày 22–3–2011 trật tự, kiên nhẫn xếp hàng nhận hàng cứu trợ sau trận động đất tháng 3–2011.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+          "durationSec": 66
+        },
+        {
+          "year": "2000–2001",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1991–2021, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tuy nhiên, xã hội Đông Bắc Á đối mặt nhiều thách thức lớn: Trung Quốc có sự phân hoá giàu nghèo sâu sắc; Nhật Bản đối diện dân số già, tỉ lệ kết hôn và sinh con thấp gây thiếu hụt lao động và gánh nặng an sinh xã hội; thanh niên Hàn Quốc khó tìm việc làm do môi trường cạnh tranh khốc liệt; còn tham nhũng là vấn đề nan giải ở Trung Quốc và Hàn Quốc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1999: Cam-pu-chia gia nhập ASEAN. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2000–2001: Kinh tế Nhật Bản tăng trưởng trở lại từ năm 2000; năm 2001 Trung Quốc gia nhập WTO. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 22.2: Biểu đồ tốc độ tăng trưởng GDP hằng năm của Trung Quốc, Nhật Bản, Hàn Quốc giai đoạn 1991 – 2021 *(Đơn vị: %)*.",
+          "narration": "Giữa tâm điểm của 1991–2021, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Tuy nhiên, xã hội Đông Bắc Á đối mặt nhiều thách thức lớn: Trung Quốc có sự phân hoá giàu nghèo sâu sắc; Nhật Bản đối diện dân số già, tỉ lệ kết hôn và sinh con thấp gây thiếu hụt lao động và gánh nặng an sinh xã hội; thanh niên Hàn Quốc khó tìm việc làm do môi trường cạnh tranh khốc liệt; còn tham nhũng là vấn đề nan giải ở Trung Quốc và Hàn Quốc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1999: Cam-pu-chia gia nhập ASEAN. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2000–2001: Kinh tế Nhật Bản tăng trưởng trở lại từ năm 2000; năm 2001 Trung Quốc gia nhập WTO. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Tư liệu 22.2: Biểu đồ tốc độ tăng trưởng GDP hằng năm của Trung Quốc, Nhật Bản, Hàn Quốc giai đoạn 1991 – 2021 *(Đơn vị: %)*.",
+          "quickSummaryNarration": "Giữa tâm điểm 2000–2001, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Tuy nhiên, xã hội Đông Bắc Á đối mặt nhiều thách thức lớn: Trung Quốc có sự phân hoá giàu nghèo sâu sắc; Nhật Bản đối diện dân số già, tỉ lệ kết hôn và.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "2000–2001",
+            "subtext": "Mốc 1999: Cam-pu-chia gia nhập ASEAN."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 2000–2001",
+              "detail": "Hình ảnh người Nhật trật tự và kiên nhẫn xếp hàng nhận hàng cứu trợ sau trận động đất tháng 3 – 2011 làm cả thế giới khâm phục.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau khủng hoảng tài chính châu Á 1997; cả ba nước phục hồi nhanh năm 2021 sau dịch Covid-19 (2020) và hướng tới công nghệ cao, xanh – sạch.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+          "durationSec": 77
+        },
+        {
+          "year": "2000–2001",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1991–2021, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau khủng hoảng tài chính châu Á 1997; cả ba nước phục hồi nhanh năm 2021 sau dịch Covid-19 (2020) và hướng tới công nghệ cao, xanh – sạch. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Song hành cùng mức sống cao và tinh thần kỉ luật cộng đồng như ở Xen-đai (2011) là các thách thức về phân hoá giàu nghèo, già hoá dân số, việc làm và tham nhũng. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Nền kinh tế thịnh vượng đã tạo ra sự ổn định xã hội, thu nhập của người dân tăng nhanh, các chương trình phúc lợi được mở rộng,...",
+          "narration": "Khi khép lại chặng đường 1991–2021, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau khủng hoảng tài chính châu Á 1997; cả ba nước phục hồi nhanh năm 2021 sau dịch Covid-19 (2020) và hướng tới công nghệ cao, xanh – sạch. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Song hành cùng mức sống cao và tinh thần kỉ luật cộng đồng như ở Xen-đai (2011) là các thách thức về phân hoá giàu nghèo, già hoá dân số, việc làm và tham nhũng. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Nền kinh tế thịnh vượng đã tạo ra sự ổn định xã hội, thu nhập của người dân tăng nhanh, các chương trình phúc lợi được mở rộng,...",
+          "quickSummaryNarration": "Khép lại chặng 2000–2001, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau khủng hoảng tài chính châu Á 1997; cả ba nước phục hồi nhanh năm 2021 sau dịch Covid-19.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau kh"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau khủng hoảng tài chính châu Á 1997; cả ba nước phục hồi nhanh năm 2021 sau dịch Covid-19 (2020) và hướng tới công nghệ cao, xanh – sạch.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Nhóm thách thức xã hội nào sau đây khớp chính xác với từng quốc gia Đông Bắc Á theo SGK Bài 22? (Gợi ý thảo luận lớp học sau Chương 3. Mục 1b. Tình hình xã hội Đông Bắc Á: Bản sắc truyền thống và những thách thức mới)",
+            "discussionHint": "Nhật Bản tăng trưởng trở lại từ năm 2000; Hàn Quốc phục hồi vững chắc sau khủng hoảng tài chính châu Á 1997; cả ba nước phục hồi nhanh năm 2021 sau dịch Covid-19 (2020) và hướng tới công nghệ cao, xanh – sạch.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 117–118 (NXB Giáo dục Việt Nam) — Mục 1b & Tư liệu 22.3",
+          "durationSec": 71
+        },
+        {
+          "year": "2003–2004",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 2 (phần 1). ASEAN mở rộng thành viên và định hình Tầm nhìn thống nhất (1995–2004)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2 (phần 1). ASEAN mở rộng thành viên và định hình Tầm nhìn thống nhất (1995–2004) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. mục 2 (phần 1). asean mở rộng thành viên và định hình tầm nhìn thống nhất (1995–2004), tôi — Phạm Gia Bảo — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1995–2004. Nhận thức vận mệnh chung của khu vực từng bị chia rẽ bởi chiến tranh, ASEAN từng bước mở rộng và thống nhất: năm 1995 Việt Nam gia nhập ASEAN mở đường cho một ASEAN thống nhất; năm 1997 Lào và Mi-an-ma gia nhập, đồng thời thông qua “Tầm nhìn ASEAN 2020” với thông điệp “Sông núi không còn chia cắt mà gắn kết chúng ta trong hữu nghị và hợp tác”; năm 1999 Cam-pu-chia gia nhập; năm 2003 Việt Nam lần đầu tổ chức thể vận hội khu vực SEA Games 22; năm 2004 ASEAN thông qua kế hoạch xây dựng ba trụ cột trong hợp tác. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2003–2004: Việt Nam lần đầu tổ chức SEA Games 22 (2003); ASEAN thông qua kế hoạch xây dựng ba trụ cột (2004).",
+          "narration": "Bước sang chương 4. mục 2 (phần 1). asean mở rộng thành viên và định hình tầm nhìn thống nhất (1995–2004), tôi — Phạm Gia Bảo — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1995–2004. Nhận thức vận mệnh chung của khu vực từng bị chia rẽ bởi chiến tranh, ASEAN từng bước mở rộng và thống nhất: năm 1995 Việt Nam gia nhập ASEAN mở đường cho một ASEAN thống nhất; năm 1997 Lào và Mi-an-ma gia nhập, đồng thời thông qua “Tầm nhìn ASEAN 2020” với thông điệp “Sông núi không còn chia cắt mà gắn kết chúng ta trong hữu nghị và hợp tác”; năm 1999 Cam-pu-chia gia nhập; năm 2003 Việt Nam lần đầu tổ chức thể vận hội khu vực SEA Games 22; năm 2004 ASEAN thông qua kế hoạch xây dựng ba trụ cột trong hợp tác. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2003–2004: Việt Nam lần đầu tổ chức SEA Games 22 (2003); ASEAN thông qua kế hoạch xây dựng ba trụ cột (2004).",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước vào 1995–2004, tôi chứng kiến bối cảnh dẫn tới mục 2 (phần 1). asean mở rộng thành viên và định hình tầm nhìn thống nhất (1995–2004). Nhận thức vận mệnh chung của khu vực từng bị chia rẽ bởi chiến tranh, ASEAN từng bước mở rộng và thống.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "2003–2004",
+            "subtext": "Nhận thức vận mệnh chung của khu vực từng bị chia rẽ bởi chiến tranh, ASEAN "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2003–2004",
+              "detail": "Nhận thức vận mệnh chung của khu vực từng bị chia rẽ bởi chiến tranh, ASEAN từng bước mở rộng và thống nhất: năm 1995 Việt Nam gia nhập ASEAN mở đường cho một ASEAN thống nhất; năm 1997 Lào và Mi-an-ma gia nhập, đồng thời thông qua “Tầm nhìn ASEAN 2020” với thông điệp “Sông núi không còn chia cắt mà gắn kết chúng ta trong hữu nghị và hợp tác”; năm 1999 Cam-pu-chia gia nhập; năm 2003 Việt Nam lần đầu tổ chức thể vận hội khu vực SEA Games 22; năm 2004 ASEAN thông qua kế hoạch xây dựng ba trụ cột trong hợp tác.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.5, 22.7",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.5, 22.7",
+          "durationSec": 75
+        },
+        {
+          "year": "2010–2011",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 2 (phần 1). ASEAN mở rộng thành viên và định hình Tầm nhìn thống nhất (1995–2004)",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Mục 2 (phần 1). ASEAN mở rộng thành viên và định hình Tầm nhìn thống nhất (1995–2004) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1995–2004, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhận thức vận mệnh chung của khu vực từng bị chia rẽ bởi chiến tranh, ASEAN từng bước mở rộng và thống nhất: năm 1995 Việt Nam gia nhập ASEAN mở đường cho một ASEAN thống nhất; năm 1997 Lào và Mi-an-ma gia nhập, đồng thời thông qua “Tầm nhìn ASEAN 2020” với thông điệp “Sông núi không còn chia cắt mà gắn kết chúng ta trong hữu nghị và hợp tác”; năm 1999 Cam-pu-chia gia nhập; năm 2003 Việt Nam lần đầu tổ chức thể vận hội khu vực SEA Games 22; năm 2004 ASEAN thông qua kế hoạch xây dựng ba trụ cột trong hợp tác. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2003–2004: Việt Nam lần đầu tổ chức SEA Games 22 (2003); ASEAN thông qua kế hoạch xây dựng ba trụ cột (2004).",
+          "narration": "Giữa tâm điểm của 1995–2004, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nhận thức vận mệnh chung của khu vực từng bị chia rẽ bởi chiến tranh, ASEAN từng bước mở rộng và thống nhất: năm 1995 Việt Nam gia nhập ASEAN mở đường cho một ASEAN thống nhất; năm 1997 Lào và Mi-an-ma gia nhập, đồng thời thông qua “Tầm nhìn ASEAN 2020” với thông điệp “Sông núi không còn chia cắt mà gắn kết chúng ta trong hữu nghị và hợp tác”; năm 1999 Cam-pu-chia gia nhập; năm 2003 Việt Nam lần đầu tổ chức thể vận hội khu vực SEA Games 22; năm 2004 ASEAN thông qua kế hoạch xây dựng ba trụ cột trong hợp tác. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2003–2004: Việt Nam lần đầu tổ chức SEA Games 22 (2003); ASEAN thông qua kế hoạch xây dựng ba trụ cột (2004).",
+          "quickSummaryNarration": "Giữa tâm điểm 2010–2011, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Mốc 2003–2004: Việt Nam lần đầu tổ chức SEA Games 22 (2003); ASEAN thông qua kế hoạch xây dựng ba trụ cột (2004).",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "2010–2011",
+            "subtext": "Mốc 2003–2004: Việt Nam lần đầu tổ chức SEA Games 22 (2003); ASEAN thông qua"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 2010–2011",
+              "detail": "Năm 1995, Việt Nam gia nhập ASEAN đã mở đường cho việc xây dựng một ASEAN thống nhất... “Sông núi không còn chia cắt mà gắn kết chúng ta trong hữu nghị và hợp tác” (Tầm nhìn ASEAN 2020).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.5, 22.7",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Giai đoạn 1991–2021, GDP/người tăng mạnh ở Trung Quốc (333,1 lên 12 556,3 USD), Hàn Quốc (7 637 lên 34 997,8 USD) và Nhật Bản (28 915 lên 39 312,7 USD).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.5, 22.7",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.5, 22.7",
+          "durationSec": 68
+        },
+        {
+          "year": "2010–2011",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Mục 2 (phần 1). ASEAN mở rộng thành viên và định hình Tầm nhìn thống nhất (1995–2004)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2 (phần 1). ASEAN mở rộng thành viên và định hình Tầm nhìn thống nhất (1995–2004) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1995–2004, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Giai đoạn 1991–2021, GDP/người tăng mạnh ở Trung Quốc (333,1 lên 12 556,3 USD), Hàn Quốc (7 637 lên 34 997,8 USD) và Nhật Bản (28 915 lên 39 312,7 USD). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chuỗi dấu mốc 1995–2004 đưa ASEAN từ mở rộng thành viên tới lộ trình xây dựng ba trụ cột hợp tác thống nhất. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: 1997: Lào, Mi-an-ma gia nhập ASEAN. Thông qua “Tầm nhìn ASEAN 2020”. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "narration": "Khi khép lại chặng đường 1995–2004, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Giai đoạn 1991–2021, GDP/người tăng mạnh ở Trung Quốc (333,1 lên 12 556,3 USD), Hàn Quốc (7 637 lên 34 997,8 USD) và Nhật Bản (28 915 lên 39 312,7 USD). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chuỗi dấu mốc 1995–2004 đưa ASEAN từ mở rộng thành viên tới lộ trình xây dựng ba trụ cột hợp tác thống nhất. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: 1997: Lào, Mi-an-ma gia nhập ASEAN. Thông qua “Tầm nhìn ASEAN 2020”. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+          "quickSummaryNarration": "Khép lại chặng 2010–2011, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giai đoạn 1991–2021, GDP/người tăng mạnh ở Trung Quốc (333,1 lên 12 556,3 USD), Hàn Quốc (7 637 lên 34 997,8 USD) và Nhật Bản (28 915 lên 39 312,7 USD).",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Giai đoạn 1991–2021, GDP/người tăng mạnh ở Trung Quốc (333,1 lên 12 556,3 US"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Giai đoạn 1991–2021, GDP/người tăng mạnh ở Trung Quốc (333,1 lên 12 556,3 USD), Hàn Quốc (7 637 lên 34 997,8 USD) và Nhật Bản (28 915 lên 39 312,7 USD).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.5, 22.7",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Cộng đồng ASEAN được thành lập vào năm 2015 dựa trên ba trụ cột hợp tác nào? (Gợi ý thảo luận lớp học sau Chương 4. Mục 2 (phần 1). ASEAN mở rộng thành viên và định hình Tầm nhìn thống nhất (1995–2004))",
+            "discussionHint": "Giai đoạn 1991–2021, GDP/người tăng mạnh ở Trung Quốc (333,1 lên 12 556,3 USD), Hàn Quốc (7 637 lên 34 997,8 USD) và Nhật Bản (28 915 lên 39 312,7 USD).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.5, 22.7",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.5, 22.7",
+          "durationSec": 81
+        },
+        {
+          "year": "2015",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. mục 2 (phần 2). cộng đồng asean ba trụ cột (2015) và tuyên bố ứng xử ở biển đông (doc), tôi — Phạm Gia Bảo — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 2015–nay. Năm 2015, Cộng đồng ASEAN được thành lập với ba trụ cột về an ninh – chính trị, kinh tế và văn hoá – xã hội, nâng tiến trình hợp tác khu vực lên tầm cao mới vì hoà bình và thịnh vượng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2015: Cộng đồng ASEAN được thành lập với ba trụ cột an ninh – chính trị, kinh tế và văn hoá – xã hội. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 22.6: MỘT SỐ ĐIỀU KHOẢN TRONG TUYÊN BỐ VỀ ỨNG XỬ CỦA CÁC BÊN Ở BIỂN ĐÔNG.",
+          "narration": "Bước sang chương 5. mục 2 (phần 2). cộng đồng asean ba trụ cột (2015) và tuyên bố ứng xử ở biển đông (doc), tôi — Phạm Gia Bảo — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 2015–nay. Năm 2015, Cộng đồng ASEAN được thành lập với ba trụ cột về an ninh – chính trị, kinh tế và văn hoá – xã hội, nâng tiến trình hợp tác khu vực lên tầm cao mới vì hoà bình và thịnh vượng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2015: Cộng đồng ASEAN được thành lập với ba trụ cột an ninh – chính trị, kinh tế và văn hoá – xã hội. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 22.6: MỘT SỐ ĐIỀU KHOẢN TRONG TUYÊN BỐ VỀ ỨNG XỬ CỦA CÁC BÊN Ở BIỂN ĐÔNG.",
+          "quickSummaryNarration": "Tôi là Phạm Gia Bảo: bước vào 2015–nay, tôi chứng kiến bối cảnh dẫn tới mục 2 (phần 2). cộng đồng asean ba trụ cột (2015) và tuyên bố ứng xử ở biển đông (doc). Năm 2015, Cộng đồng ASEAN được thành lập với ba trụ cột về an ninh – chính trị, kinh.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "2015",
+            "subtext": "Năm 2015, Cộng đồng ASEAN được thành lập với ba trụ cột về an ninh – chính t"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2015",
+              "detail": "Năm 2015, Cộng đồng ASEAN được thành lập với ba trụ cột về an ninh – chính trị, kinh tế và văn hoá – xã hội, nâng tiến trình hợp tác khu vực lên tầm cao mới vì hoà bình và thịnh vượng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "durationSec": 66
+        },
+        {
+          "year": "2020–2022",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC)",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 2015–nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đến nay, ASEAN là ngôi nhà chung gắn bó hơn 650 triệu người dân của 11 quốc gia Đông Nam Á đa dạng văn hoá, là cộng đồng kinh tế lớn thứ 5 thế giới, khu vực thương mại tự do chiếm 30% số dân thế giới và 32% GDP toàn cầu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2015: Cộng đồng ASEAN được thành lập với ba trụ cột an ninh – chính trị, kinh tế và văn hoá – xã hội. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2020–2022: Đông Bắc Á vượt tác động Covid-19 (2020) để phục hồi năm 2021; Đại hội XX Đảng Cộng sản Trung Quốc (2022) định hướng sản xuất thông minh và xanh hơn. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: 3. Các bên khẳng định lại sự tôn trọng và cam kết của mình đối với quyền tự do hàng hải và quyền tự do bay ngang qua vùng trời phía trên Biển Đông (...).",
+          "narration": "Giữa tâm điểm của 2015–nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đến nay, ASEAN là ngôi nhà chung gắn bó hơn 650 triệu người dân của 11 quốc gia Đông Nam Á đa dạng văn hoá, là cộng đồng kinh tế lớn thứ 5 thế giới, khu vực thương mại tự do chiếm 30% số dân thế giới và 32% GDP toàn cầu. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2015: Cộng đồng ASEAN được thành lập với ba trụ cột an ninh – chính trị, kinh tế và văn hoá – xã hội. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2020–2022: Đông Bắc Á vượt tác động Covid-19 (2020) để phục hồi năm 2021; Đại hội XX Đảng Cộng sản Trung Quốc (2022) định hướng sản xuất thông minh và xanh hơn. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: 3. Các bên khẳng định lại sự tôn trọng và cam kết của mình đối với quyền tự do hàng hải và quyền tự do bay ngang qua vùng trời phía trên Biển Đông (...).",
+          "quickSummaryNarration": "Giữa tâm điểm 2020–2022, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Đến nay, ASEAN là ngôi nhà chung gắn bó hơn 650 triệu người dân của 11 quốc gia Đông Nam Á đa dạng văn hoá, là cộng đồng kinh tế lớn thứ 5 thế giới.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "2020–2022",
+            "subtext": "Mốc 2015: Cộng đồng ASEAN được thành lập với ba trụ cột an ninh – chính trị,"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 2020–2022",
+              "detail": "Đặc biệt, việc hình thành Cộng đồng ASEAN vào năm 2015 với ba trụ cột về an ninh – chính trị, kinh tế và văn hoá – xã hội đã nâng tiến trình hợp tác và liên kết khu vực lên tầm cao mới vì hoà bình, hợp tác và cùng phát triển thịnh vượng.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "durationSec": 82
+        },
+        {
+          "year": "2020–2022",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 2015–nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Về an ninh khu vực, Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là thành tựu hợp tác quan trọng với các cam kết tôn trọng tự do hàng hải, hàng không (điều 3), giải quyết tranh chấp bằng biện pháp hoà bình, không đe doạ hay dùng vũ lực (điều 4) và tự kiềm chế không làm phức tạp thêm tranh chấp (điều 5). Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cộng đồng ASEAN (2015) và văn kiện DOC khẳng định vị thế khu vực hợp tác, hoà bình và năng động hàng đầu thế giới.",
+          "narration": "Khi khép lại chặng đường 2015–nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Về an ninh khu vực, Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là thành tựu hợp tác quan trọng với các cam kết tôn trọng tự do hàng hải, hàng không (điều 3), giải quyết tranh chấp bằng biện pháp hoà bình, không đe doạ hay dùng vũ lực (điều 4) và tự kiềm chế không làm phức tạp thêm tranh chấp (điều 5). Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cộng đồng ASEAN (2015) và văn kiện DOC khẳng định vị thế khu vực hợp tác, hoà bình và năng động hàng đầu thế giới.",
+          "quickSummaryNarration": "Khép lại chặng 2020–2022, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-22-chau-a-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngà"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Theo Tư liệu 22.6, nội dung cốt lõi của các điều khoản 3, 4, 5 trong Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là gì? (Gợi ý thảo luận lớp học sau Chương 5. Mục 2 (phần 2). Cộng đồng ASEAN ba trụ cột (2015) và Tuyên bố ứng xử ở Biển Đông (DOC))",
+            "discussionHint": "Xã hội Đông Bắc Á giàu bản sắc văn hoá (như trật tự xếp hàng tại Xen-đai ngày 22–3–2011) nhưng đối mặt phân hoá giàu nghèo (Trung Quốc), dân số già (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 22, trang 118–119 (NXB Giáo dục Việt Nam) — Mục 2 & Tư liệu 22.6",
+          "durationSec": 81
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 19,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 6,
+    "totalMin": 40
   }
 }

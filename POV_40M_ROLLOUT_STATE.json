@@ -224,27 +224,43 @@
     {
       "batch": 6,
       "range": "21-24",
-      "status": "pending",
+      "status": "done",
       "lessons": [
         {
           "id": "bai-21-nga-my-1991-nay",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "An-na Va-xi-li-ê-va",
+          "scenes40m": 15,
+          "avgWords": 183,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-22-chau-a-1991-nay",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Phạm Gia Bảo",
+          "scenes40m": 15,
+          "avgWords": 180,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-23-cong-cuoc-doi-moi-1991-nay",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Trần Ngọc Ánh",
+          "scenes40m": 15,
+          "avgWords": 179,
+          "estimatedTotalMin": 40
         },
         {
           "id": "bai-24-cach-mang-khkt-toan-cau-hoa",
           "mode": "full_pov_40m",
-          "status": "pending"
+          "status": "done",
+          "narrator": "Lê Minh Khôi",
+          "scenes40m": 15,
+          "avgWords": 186,
+          "estimatedTotalMin": 40
         }
       ]
     },

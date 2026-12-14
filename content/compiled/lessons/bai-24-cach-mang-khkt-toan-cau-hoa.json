@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–128 (NXB Giáo dục Việt Nam)",
   "era": "Từ những năm 40 thế kỉ XX đến nay",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1898",
@@ -69,25 +69,46 @@
         "title": "Chương 1 · Nguyên nhân: Từ giấc mơ viễn tưởng của Mác Tuên đến Cách mạng KHKT",
         "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1898, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế.",
+        "chapterCheckpoint": {
+          "prompt": "Cách mạng khoa học, kĩ thuật hiện đại bắt đầu từ thời điểm nào và bước vào Cách mạng công nghiệp 4.0 vào thời gian nào? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật)",
+          "discussionHint": "Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI (IoT, Big Data, AI).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b24-ch1-b2",
         "order": 1,
         "timeLabel": "1969 – Đầu thế kỉ XXI",
         "title": "Chương 1 · Diễn biến: Sáu trụ cột thành tựu từ tàu A-pô-lô 11 đến rô-bốt Xô-phi-a",
-        "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+        "visualCue": "atlas/photos/pho-co-hoi-an/0.webp",
         "durationSec": 15,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Những năm 40 thế kỉ XX, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), Công cụ sản xuất mới (máy tính, internet, in 3D, rô-bốt Xô-phi-a), Vật.",
+        "chapterCheckpoint": {
+          "prompt": "Thành tựu nào sau đây thuộc lĩnh vực Công nghệ sinh học trong Tư liệu 24.1? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam)",
+          "discussionHint": "Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), Công cụ sản xuất mới (máy tính, internet, in 3D, rô-bốt Xô-phi-a), Vật liệu mới (pô-li-me, siêu dẫn), Năng lượng mới (mặt trời, gió, nguyên tử), Công nghệ sinh học (bản đồ gen người, en-zim, cừu Đô-li) và Chinh phục Vũ Trụ (N. Am-xtroong & tàu A-pô-lô 11 ngày 20 – 7 – 1969).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b24-ch1-b3",
         "order": 2,
         "timeLabel": "Đầu thế kỉ XXI",
         "title": "Chương 1 · Hậu quả: Kỉ nguyên 4.0 (IoT, Big Data, AI) thay đổi nhận thức nhân loại",
-        "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+        "visualCue": "atlas/photos/thanh-dien-hai/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Những năm 1970, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tác động tích cực đến Việt Nam: hiện đại hoá sản xuất (Thaco Chu Lai), Chính phủ điện tử minh bạch, dạy học số linh hoạt, AI trong y khoa và ngành.",
+        "chapterCheckpoint": {
+          "prompt": "Tác động tích cực nào của cách mạng khoa học công nghệ trong lĩnh vực quản lí hành chính ở Việt Nam được SGK Bài 24 nêu rõ? (Gợi ý thảo luận lớp học sau Chương 3. 2a. Biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới)",
+          "discussionHint": "Tác động tích cực đến Việt Nam: hiện đại hoá sản xuất (Thaco Chu Lai), Chính phủ điện tử minh bạch, dạy học số linh hoạt, AI trong y khoa và ngành nghề mới.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b24-ch2-b1",
@@ -96,7 +117,14 @@
         "title": "Chương 2 · Nguyên nhân: Việt Nam đón làn sóng khoa học công nghệ vào mọi lĩnh vực",
         "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1979–2000, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Thách thức công nghệ ở Việt Nam: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu.",
+        "chapterCheckpoint": {
+          "prompt": "Trong Bảng 24.3, nội dung nào phản ánh biểu hiện của xu thế toàn cầu hoá về mặt kinh tế? (Gợi ý thảo luận lớp học sau Chương 4. 2b. Cơ hội và thách thức của Việt Nam trong xu thế toàn cầu hoá)",
+          "discussionHint": "Thách thức công nghệ ở Việt Nam: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b24-ch2-b2",
@@ -105,25 +133,46 @@
         "title": "Chương 2 · Diễn biến: Từ dây chuyền Thaco Chu Lai tới Chính phủ điện tử và AI y khoa",
         "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu thế kỉ XXI, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Bảng 24.4, nội dung nào sau đây là THÁCH THỨC đối với Việt Nam dưới tác động của xu thế toàn cầu hoá? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá)",
+          "discussionHint": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b24-ch2-b3",
         "order": 5,
         "timeLabel": "Hiện đại",
         "title": "Chương 2 · Hậu quả: Cơ hội bứt phá đi kèm thách thức tin giả và lệ thuộc công nghệ",
-        "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+        "visualCue": "atlas/photos/pho-co-hoi-an/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu thế kỉ XXI, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Bảng 24.4, nội dung nào sau đây là THÁCH THỨC đối với Việt Nam dưới tác động của xu thế toàn cầu hoá? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá)",
+          "discussionHint": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b24-ch3-b1",
         "order": 6,
         "timeLabel": "Những năm 1980",
         "title": "Chương 3 · Nguyên nhân: Khoa học công nghệ mở ra xu thế toàn cầu hoá",
-        "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+        "visualCue": "atlas/photos/thanh-dien-hai/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu thế kỉ XXI, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Bảng 24.4, nội dung nào sau đây là THÁCH THỨC đối với Việt Nam dưới tác động của xu thế toàn cầu hoá? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá)",
+          "discussionHint": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b24-ch3-b2",
@@ -132,7 +181,14 @@
         "title": "Chương 3 · Diễn biến: Bốn biểu hiện lớn của “thế giới phẳng”",
         "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu thế kỉ XXI, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Bảng 24.4, nội dung nào sau đây là THÁCH THỨC đối với Việt Nam dưới tác động của xu thế toàn cầu hoá? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá)",
+          "discussionHint": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b24-ch3-b3",
@@ -141,25 +197,46 @@
         "title": "Chương 3 · Hậu quả: Thị trường mở song hành suy giảm tầng ô-dôn và khoảng cách giàu nghèo",
         "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu thế kỉ XXI, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Bảng 24.4, nội dung nào sau đây là THÁCH THỨC đối với Việt Nam dưới tác động của xu thế toàn cầu hoá? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá)",
+          "discussionHint": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b24-ch4-b1",
         "order": 9,
         "timeLabel": "Hiện nay",
         "title": "Chương 4 · Nguyên nhân: Việt Nam đứng giữa dòng chảy hội nhập toàn cầu",
-        "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+        "visualCue": "atlas/photos/pho-co-hoi-an/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu thế kỉ XXI, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Bảng 24.4, nội dung nào sau đây là THÁCH THỨC đối với Việt Nam dưới tác động của xu thế toàn cầu hoá? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá)",
+          "discussionHint": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b24-ch4-b2",
         "order": 10,
         "timeLabel": "Hiện nay",
         "title": "Chương 4 · Diễn biến: Cơ hội thu hút vốn, công nghệ đối mặt cạnh tranh và mai một bản sắc",
-        "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+        "visualCue": "atlas/photos/thanh-dien-hai/0.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu thế kỉ XXI, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Bảng 24.4, nội dung nào sau đây là THÁCH THỨC đối với Việt Nam dưới tác động của xu thế toàn cầu hoá? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá)",
+          "discussionHint": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b24-ch4-b3",
@@ -168,7 +245,14 @@
         "title": "Chương 4 · Hậu quả: Chủ động làm chủ công nghệ và giữ gìn bản sắc dân tộc",
         "visualCue": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu thế kỉ XXI, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Bảng 24.4, nội dung nào sau đây là THÁCH THỨC đối với Việt Nam dưới tác động của xu thế toàn cầu hoá? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá)",
+          "discussionHint": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -583,7 +667,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-24-cach-mang-khkt-toan-cau-hoa",
     "era": "Từ những năm 40 thế kỉ XX đến nay",
     "title": "Bài 24. Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá",
@@ -1168,6 +1252,756 @@
         ]
       }
     ],
-    "coverImage": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp"
+    "coverImage": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+    "povConfig": {
+      "filmTitle": "Sổ tay của Minh Khôi: Cách mạng khoa học – kĩ thuật & Toàn cầu hoá",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 19,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 6,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Lê Minh Khôi",
+        "role": "Kỹ sư công nghệ thông tin & nghiên cứu khoa học",
+        "era": "Từ những năm 40 thế kỉ XX đến nay",
+        "location": "Trung tâm nghiên cứu & kết nối toàn cầu"
+      },
+      "scenes": [
+        {
+          "year": "1898",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Minh Khôi: bước sang mốc 1898, tôi chứng kiến Mác Tuên viết câu chuyện viễn tưởng về Luân Đôn năm 1904 với thiết bị kết nối thông tin toàn cầu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước sang mốc 1898, tôi chứng kiến Mác Tuên viết câu chuyện viễn tưởng về Luân Đôn năm 1904 với thiết bị kết nối thông tin toàn cầu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1898",
+            "subtext": "Mác Tuên viết câu chuyện viễn tưởng về Luân Đôn năm 1904 với thiết bị kết "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1898",
+              "detail": "Bắt đầu từ những năm 40 của thế kỉ XX, cách mạng khoa học, kĩ thuật (cách mạng khoa học công nghệ) đạt bước tiến dài trong các ngành khoa học cơ bản (Toán học, Vật lí học, Hoá học, Sinh học,...), tăng tốc về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI với IoT, Big Data và AI.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+          "durationSec": 11
+        },
+        {
+          "year": "Những năm 40 thế kỉ XX",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Lê Minh Khôi: bước sang mốc Những năm 40 thế kỉ XX, tôi chứng kiến Cách mạng khoa học, kĩ thuật bắt đầu với bước tiến dài trong khoa học cơ bản. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước sang mốc Những năm 40 thế kỉ XX, tôi chứng kiến Cách mạng khoa học, kĩ thuật bắt đầu với bước tiến dài trong khoa học cơ bản. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/pho-co-hoi-an/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Những năm 40 thế kỉ XX",
+            "subtext": "Cách mạng khoa học, kĩ thuật bắt đầu với bước tiến dài trong khoa học cơ b"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1898",
+              "detail": "Trong những năm đầu thế kỉ XXI, thế giới chuyển sang cách mạng công nghiệp 4.0 với thành tựu nổi bật là vạn vật kết nối (IoT), dữ liệu lớn (Big Data), trí tuệ nhân tạo (AI),...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+          "durationSec": 11
+        },
+        {
+          "year": "20 – 7 – 1969",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Lê Minh Khôi: bước sang mốc 20 – 7 – 1969, tôi chứng kiến N. Am-xtroong và tàu A-pô-lô 11 đặt chân lên Mặt Trăng. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước sang mốc 20 – 7 – 1969, tôi chứng kiến N. Am-xtroong và tàu A-pô-lô 11 đặt chân lên Mặt Trăng. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/thanh-dien-hai/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "20 – 7 – 1969",
+            "subtext": "N. Am-xtroong và tàu A-pô-lô 11 đặt chân lên Mặt Trăng"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI (IoT, Big Data, AI).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+          "durationSec": 11
+        },
+        {
+          "year": "Những năm 1970",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Minh Khôi: bước sang mốc Những năm 1970, tôi chứng kiến Lĩnh vực công nghệ đạt nhiều phát minh làm thay đổi nhận thức con người về thế giới. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước sang mốc Những năm 1970, tôi chứng kiến Lĩnh vực công nghệ đạt nhiều phát minh làm thay đổi nhận thức con người về thế giới. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "Những năm 1970",
+            "subtext": "Lĩnh vực công nghệ đạt nhiều phát minh làm thay đổi nhận thức con người về"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Những năm 40 thế kỉ XX",
+              "detail": "Thành tựu khoa học, kĩ thuật tác động mạnh mẽ tới Việt Nam trong sản xuất (tiêu biểu như dây chuyền lắp ráp ô tô của Công ty cổ phần ô tô Trường Hải – Thaco tại Khu kinh tế mở Chu Lai, Quảng Nam), quản lí hành chính (Chính phủ điện tử nâng cao hiệu quả quản trị, tính minh bạch và giúp người dân giám sát chính quyền), giáo dục – y tế (dạy học trên môi trường số linh hoạt, ứng dụng AI trong y khoa) và đời sống xã hội (mạng xã hội, kết nối liên lạc, tạo ngành nghề mới).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+          "durationSec": 11
+        },
+        {
+          "year": "1979–2000",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Lê Minh Khôi: bước sang mốc 1979–2000, tôi chứng kiến Ảnh tư liệu mức độ bao phủ tầng ô-dôn cho thấy thách thức môi trường toàn cầu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước sang mốc 1979–2000, tôi chứng kiến Ảnh tư liệu mức độ bao phủ tầng ô-dôn cho thấy thách thức môi trường toàn cầu. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1979–2000",
+            "subtext": "Ảnh tư liệu mức độ bao phủ tầng ô-dôn cho thấy thách thức môi trường toàn "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Những năm 40 thế kỉ XX",
+              "detail": "Tuy nhiên, xã hội Việt Nam hiện đại cũng đang phải đối mặt với những thách thức không nhỏ từ tác động của cách mạng công nghệ như: sự lệ thuộc vào công nghệ, tin giả, xâm phạm đời sống cá nhân,...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+          "durationSec": 11
+        },
+        {
+          "year": "Những năm 1980",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Lê Minh Khôi: bước sang mốc Những năm 1980, tôi chứng kiến Toàn cầu hoá dần trở thành xu thế lớn trên thế giới. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước sang mốc Những năm 1980, tôi chứng kiến Toàn cầu hoá dần trở thành xu thế lớn trên thế giới. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/pho-co-hoi-an/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Những năm 1980",
+            "subtext": "Toàn cầu hoá dần trở thành xu thế lớn trên thế giới"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), Công cụ sản xuất mới (máy tính, internet, in 3D, rô-bốt Xô-phi-a), Vật liệu mới (pô-li-me, siêu dẫn), Năng lượng mới (mặt trời, gió, nguyên tử), Công nghệ sinh học (bản đồ gen người, en-zim, cừu Đô-li) và Chinh phục Vũ Trụ (N. Am-xtroong & tàu A-pô-lô 11 ngày 20 – 7 – 1969).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+          "durationSec": 11
+        },
+        {
+          "year": "Đầu thế kỉ XXI",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Minh Khôi: bước sang mốc Đầu thế kỉ XXI, tôi chứng kiến Cách mạng công nghiệp 4.0 (IoT, Big Data, AI) và công nghệ số kết nối “thế giới phẳng”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước sang mốc Đầu thế kỉ XXI, tôi chứng kiến Cách mạng công nghiệp 4.0 (IoT, Big Data, AI) và công nghệ số kết nối “thế giới phẳng”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/thanh-dien-hai/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "Đầu thế kỉ XXI",
+            "subtext": "Cách mạng công nghiệp 4.0 (IoT, Big Data, AI) và công nghệ số kết nối “thế"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 20 – 7 – 1969",
+              "detail": "Từ những năm 1980, toàn cầu hoá dần trở thành xu thế lớn và được công nghệ số đầu thế kỉ XXI kết nối thành một “thế giới phẳng”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1898",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Minh Khôi, Kỹ sư công nghệ thông tin & nghiên cứu khoa học. Từ phòng thí nghiệm máy tính điện tử thế hệ đầu tới mạng lưới Internet và trí tuệ nhân tạo toàn cầu, tôi bắt đầu ghi chép lại giai đoạn Những năm 40 thế kỉ XX – Đầu thế kỉ XXI. Bắt đầu từ những năm 40 của thế kỉ XX, cách mạng khoa học, kĩ thuật (cách mạng khoa học công nghệ) đạt bước tiến dài trong các ngành khoa học cơ bản (Toán học, Vật lí học, Hoá học, Sinh học,...), tăng tốc về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI với IoT, Big Data và AI. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1898: Mác Tuên viết câu chuyện viễn tưởng về Luân Đôn năm 1904 với thiết bị kết nối thông tin toàn cầu. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 24. Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá\".",
+          "narration": "Tôi là Lê Minh Khôi, Kỹ sư công nghệ thông tin & nghiên cứu khoa học. Từ phòng thí nghiệm máy tính điện tử thế hệ đầu tới mạng lưới Internet và trí tuệ nhân tạo toàn cầu, tôi bắt đầu ghi chép lại giai đoạn Những năm 40 thế kỉ XX – Đầu thế kỉ XXI. Bắt đầu từ những năm 40 của thế kỉ XX, cách mạng khoa học, kĩ thuật (cách mạng khoa học công nghệ) đạt bước tiến dài trong các ngành khoa học cơ bản (Toán học, Vật lí học, Hoá học, Sinh học,...), tăng tốc về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI với IoT, Big Data và AI. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1898: Mác Tuên viết câu chuyện viễn tưởng về Luân Đôn năm 1904 với thiết bị kết nối thông tin toàn cầu. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 24. Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá\".",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước vào Những năm 40 thế kỉ XX – Đầu thế kỉ XXI, tôi chứng kiến bối cảnh dẫn tới 1a. thành tựu chủ yếu của cách mạng khoa học, kĩ thuật. Bắt đầu từ những năm 40 của thế kỉ XX, cách mạng khoa học, kĩ thuật (cách.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1898",
+            "subtext": "Bắt đầu từ những năm 40 của thế kỉ XX, cách mạng khoa học, kĩ thuật (cách mạ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1898",
+              "detail": "Bắt đầu từ những năm 40 của thế kỉ XX, cách mạng khoa học, kĩ thuật (cách mạng khoa học công nghệ) đạt bước tiến dài trong các ngành khoa học cơ bản (Toán học, Vật lí học, Hoá học, Sinh học,...), tăng tốc về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI với IoT, Big Data và AI.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+          "durationSec": 76
+        },
+        {
+          "year": "1898",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Những năm 40 thế kỉ XX – Đầu thế kỉ XXI, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Sáu nhóm thành tựu nổi bật gồm: Giao thông vận tải (máy bay siêu thanh, tàu siêu tốc, xe máy và ô tô điện); Công cụ sản xuất mới (máy vi tính, máy tự động, internet, mạng xã hội, điện toán đám mây, rô-bốt AI như Xô-phi-a, in 3D); Vật liệu mới (chất dẻo pô-li-me, vật liệu siêu sạch, siêu cứng, siêu bền, siêu dẫn); Nguồn năng lượng mới (mặt trời, gió, nguyên tử); Công nghệ sinh học (thuốc chữa bệnh hiểm nghèo, tế bào, di truyền, vi sinh, en-zim, bản đồ gen người, nhân bản vô tính cừu Đô-li); và Chinh phục Vũ Trụ (N. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1898: Mác Tuên viết câu chuyện viễn tưởng về Luân Đôn năm 1904 với thiết bị kết nối thông tin toàn cầu. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 7. Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá\".",
+          "narration": "Giữa tâm điểm của Những năm 40 thế kỉ XX – Đầu thế kỉ XXI, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Sáu nhóm thành tựu nổi bật gồm: Giao thông vận tải (máy bay siêu thanh, tàu siêu tốc, xe máy và ô tô điện); Công cụ sản xuất mới (máy vi tính, máy tự động, internet, mạng xã hội, điện toán đám mây, rô-bốt AI như Xô-phi-a, in 3D); Vật liệu mới (chất dẻo pô-li-me, vật liệu siêu sạch, siêu cứng, siêu bền, siêu dẫn); Nguồn năng lượng mới (mặt trời, gió, nguyên tử); Công nghệ sinh học (thuốc chữa bệnh hiểm nghèo, tế bào, di truyền, vi sinh, en-zim, bản đồ gen người, nhân bản vô tính cừu Đô-li); và Chinh phục Vũ Trụ (N. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1898: Mác Tuên viết câu chuyện viễn tưởng về Luân Đôn năm 1904 với thiết bị kết nối thông tin toàn cầu. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 7. Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá\".",
+          "quickSummaryNarration": "Giữa tâm điểm 1898, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Sáu nhóm thành tựu nổi bật gồm: Giao thông vận tải (máy bay siêu thanh, tàu siêu tốc, xe máy và ô tô điện); Công cụ sản xuất mới (máy vi tính, máy tự động.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/pho-co-hoi-an/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1898",
+            "subtext": "Mốc 1898: Mác Tuên viết câu chuyện viễn tưởng về Luân Đôn năm 1904 với thiết"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1898",
+              "detail": "Trong những năm đầu thế kỉ XXI, thế giới chuyển sang cách mạng công nghiệp 4.0 với thành tựu nổi bật là vạn vật kết nối (IoT), dữ liệu lớn (Big Data), trí tuệ nhân tạo (AI),...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI (IoT, Big Data, AI).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+          "durationSec": 82
+        },
+        {
+          "year": "1898",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Những năm 40 thế kỉ XX – Đầu thế kỉ XXI, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Am-xtroong và tàu A-pô-lô 11 lên Mặt Trăng ngày 20 – 7 – 1969). Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI (IoT, Big Data, AI). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sáu mũi đột phá khoa học công nghệ từ thập niên 40 thế kỉ XX đến Cách mạng công nghiệp 4.0. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Mô tả được những thành tựu chủ yếu của cách mạng khoa học, kĩ thuật trên thế giới và ảnh hưởng của cuộc cách mạng đó đến Việt Nam.",
+          "narration": "Khi khép lại chặng đường Những năm 40 thế kỉ XX – Đầu thế kỉ XXI, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Am-xtroong và tàu A-pô-lô 11 lên Mặt Trăng ngày 20 – 7 – 1969). Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI (IoT, Big Data, AI). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sáu mũi đột phá khoa học công nghệ từ thập niên 40 thế kỉ XX đến Cách mạng công nghiệp 4.0. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Mô tả được những thành tựu chủ yếu của cách mạng khoa học, kĩ thuật trên thế giới và ảnh hưởng của cuộc cách mạng đó đến Việt Nam.",
+          "quickSummaryNarration": "Khép lại chặng 1898, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/thanh-dien-hai/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về c"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI (IoT, Big Data, AI).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Cách mạng khoa học, kĩ thuật hiện đại bắt đầu từ thời điểm nào và bước vào Cách mạng công nghiệp 4.0 vào thời gian nào? (Gợi ý thảo luận lớp học sau Chương 1. 1a. Thành tựu chủ yếu của cách mạng khoa học, kĩ thuật)",
+            "discussionHint": "Cách mạng khoa học, kĩ thuật bắt đầu từ những năm 40 thế kỉ XX, bứt phá về công nghệ từ những năm 1970 và chuyển sang Cách mạng công nghiệp 4.0 đầu thế kỉ XXI (IoT, Big Data, AI).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 123–124 (NXB Giáo dục Việt Nam) — Mục 1a. Thành tựu",
+          "durationSec": 75
+        },
+        {
+          "year": "Những năm 40 thế kỉ XX",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. tác động của cách mạng khoa học công nghệ đến việt nam, tôi — Lê Minh Khôi — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Đầu thế kỉ XXI – nay. Thành tựu khoa học, kĩ thuật tác động mạnh mẽ tới Việt Nam trong sản xuất (tiêu biểu như dây chuyền lắp ráp ô tô của Công ty cổ phần ô tô Trường Hải – Thaco tại Khu kinh tế mở Chu Lai, Quảng Nam), quản lí hành chính (Chính phủ điện tử nâng cao hiệu quả quản trị, tính minh bạch và giúp người dân giám sát chính quyền), giáo dục – y tế (dạy học trên môi trường số linh hoạt, ứng dụng AI trong y khoa) và đời sống xã hội (mạng xã hội, kết nối liên lạc, tạo ngành nghề mới). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Những năm 40 thế kỉ XX: Cách mạng khoa học, kĩ thuật bắt đầu với bước tiến dài trong khoa học cơ bản. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 24.1.",
+          "narration": "Bước sang chương 2. tác động của cách mạng khoa học công nghệ đến việt nam, tôi — Lê Minh Khôi — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Đầu thế kỉ XXI – nay. Thành tựu khoa học, kĩ thuật tác động mạnh mẽ tới Việt Nam trong sản xuất (tiêu biểu như dây chuyền lắp ráp ô tô của Công ty cổ phần ô tô Trường Hải – Thaco tại Khu kinh tế mở Chu Lai, Quảng Nam), quản lí hành chính (Chính phủ điện tử nâng cao hiệu quả quản trị, tính minh bạch và giúp người dân giám sát chính quyền), giáo dục – y tế (dạy học trên môi trường số linh hoạt, ứng dụng AI trong y khoa) và đời sống xã hội (mạng xã hội, kết nối liên lạc, tạo ngành nghề mới). Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Những năm 40 thế kỉ XX: Cách mạng khoa học, kĩ thuật bắt đầu với bước tiến dài trong khoa học cơ bản. Ghi chép thực tế quanh tôi cho thấy rõ: Tư liệu 24.1.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước vào Đầu thế kỉ XXI – nay, tôi chứng kiến bối cảnh dẫn tới 1b. tác động của cách mạng khoa học công nghệ đến việt nam. Thành tựu khoa học, kĩ thuật tác động mạnh mẽ tới Việt Nam trong sản xuất (tiêu biểu như dây chuyền.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "Những năm 40 thế kỉ XX",
+            "subtext": "Thành tựu khoa học, kĩ thuật tác động mạnh mẽ tới Việt Nam trong sản xuất (t"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Những năm 40 thế kỉ XX",
+              "detail": "Thành tựu khoa học, kĩ thuật tác động mạnh mẽ tới Việt Nam trong sản xuất (tiêu biểu như dây chuyền lắp ráp ô tô của Công ty cổ phần ô tô Trường Hải – Thaco tại Khu kinh tế mở Chu Lai, Quảng Nam), quản lí hành chính (Chính phủ điện tử nâng cao hiệu quả quản trị, tính minh bạch và giúp người dân giám sát chính quyền), giáo dục – y tế (dạy học trên môi trường số linh hoạt, ứng dụng AI trong y khoa) và đời sống xã hội (mạng xã hội, kết nối liên lạc, tạo ngành nghề mới).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+          "durationSec": 79
+        },
+        {
+          "year": "Những năm 40 thế kỉ XX",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Đầu thế kỉ XXI – nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đồng thời, Việt Nam phải đối mặt với thách thức: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Những năm 40 thế kỉ XX: Cách mạng khoa học, kĩ thuật bắt đầu với bước tiến dài trong khoa học cơ bản. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Thành tựu: Máy bay siêu thanh, tàu siêu tốc, xe máy và ô tô điện. Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: Ảnh minh hoạ: *Máy vi tính có kết nối internet*; *Rô-bốt Xô-phi-a (Sophia)*. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tuy nhiên, xã hội Việt Nam hiện đại cũng đang phải đối mặt với những thách thức không nhỏ từ tác động của cách mạng công nghệ như: sự lệ thuộc vào công nghệ, tin giả, xâm phạm đời sống cá nhân,...”.",
+          "narration": "Giữa tâm điểm của Đầu thế kỉ XXI – nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đồng thời, Việt Nam phải đối mặt với thách thức: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Những năm 40 thế kỉ XX: Cách mạng khoa học, kĩ thuật bắt đầu với bước tiến dài trong khoa học cơ bản. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Thành tựu: Máy bay siêu thanh, tàu siêu tốc, xe máy và ô tô điện. Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: Ảnh minh hoạ: *Máy vi tính có kết nối internet*; *Rô-bốt Xô-phi-a (Sophia)*. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tuy nhiên, xã hội Việt Nam hiện đại cũng đang phải đối mặt với những thách thức không nhỏ từ tác động của cách mạng công nghệ như: sự lệ thuộc vào công nghệ, tin giả, xâm phạm đời sống cá nhân,...”.",
+          "quickSummaryNarration": "Giữa tâm điểm Những năm 40 thế kỉ XX, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Đồng thời, Việt Nam phải đối mặt với thách thức: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "Những năm 40 thế kỉ XX",
+            "subtext": "Mốc Những năm 40 thế kỉ XX: Cách mạng khoa học, kĩ thuật bắt đầu với bước ti"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Những năm 40 thế kỉ XX",
+              "detail": "Tuy nhiên, xã hội Việt Nam hiện đại cũng đang phải đối mặt với những thách thức không nhỏ từ tác động của cách mạng công nghệ như: sự lệ thuộc vào công nghệ, tin giả, xâm phạm đời sống cá nhân,...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), Công cụ sản xuất mới (máy tính, internet, in 3D, rô-bốt Xô-phi-a), Vật liệu mới (pô-li-me, siêu dẫn), Năng lượng mới (mặt trời, gió, nguyên tử), Công nghệ sinh học (bản đồ gen người, en-zim, cừu Đô-li) và Chinh phục Vũ Trụ (N. Am-xtroong & tàu A-pô-lô 11 ngày 20 – 7 – 1969).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+          "durationSec": 81
+        },
+        {
+          "year": "Những năm 40 thế kỉ XX",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Đầu thế kỉ XXI – nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), Công cụ sản xuất mới (máy tính, internet, in 3D, rô-bốt Xô-phi-a), Vật liệu mới (pô-li-me, siêu dẫn), Năng lượng mới (mặt trời, gió, nguyên tử), Công nghệ sinh học (bản đồ gen người, en-zim, cừu Đô-li) và Chinh phục Vũ Trụ (N. Am-xtroong & tàu A-pô-lô 11 ngày 20 – 7 – 1969). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chuyển đổi số toàn diện từ nhà máy Thaco Chu Lai đến Chính phủ điện tử, đi kèm thách thức tin giả và quyền riêng tư. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Máy tự động và hệ thống máy tự động.",
+          "narration": "Khi khép lại chặng đường Đầu thế kỉ XXI – nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), Công cụ sản xuất mới (máy tính, internet, in 3D, rô-bốt Xô-phi-a), Vật liệu mới (pô-li-me, siêu dẫn), Năng lượng mới (mặt trời, gió, nguyên tử), Công nghệ sinh học (bản đồ gen người, en-zim, cừu Đô-li) và Chinh phục Vũ Trụ (N. Am-xtroong & tàu A-pô-lô 11 ngày 20 – 7 – 1969). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chuyển đổi số toàn diện từ nhà máy Thaco Chu Lai đến Chính phủ điện tử, đi kèm thách thức tin giả và quyền riêng tư. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Máy tự động và hệ thống máy tự động.",
+          "quickSummaryNarration": "Khép lại chặng Những năm 40 thế kỉ XX, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), Công cụ sản xuất mới (máy tính, internet, in 3D, rô-bốt Xô-phi-a), Vật.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/pho-co-hoi-an/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), Công cụ sản xuất mới (máy tính, internet, in 3D, rô-bốt Xô-phi-a), Vật liệu mới (pô-li-me, siêu dẫn), Năng lượng mới (mặt trời, gió, nguyên tử), Công nghệ sinh học (bản đồ gen người, en-zim, cừu Đô-li) và Chinh phục Vũ Trụ (N. Am-xtroong & tàu A-pô-lô 11 ngày 20 – 7 – 1969).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Thành tựu nào sau đây thuộc lĩnh vực Công nghệ sinh học trong Tư liệu 24.1? (Gợi ý thảo luận lớp học sau Chương 2. 1b. Tác động của cách mạng khoa học công nghệ đến Việt Nam)",
+            "discussionHint": "Sáu nhóm thành tựu tiêu biểu: Giao thông vận tải (tàu siêu tốc, ô tô điện), Công cụ sản xuất mới (máy tính, internet, in 3D, rô-bốt Xô-phi-a), Vật liệu mới (pô-li-me, siêu dẫn), Năng lượng mới (mặt trời, gió, nguyên tử), Công nghệ sinh học (bản đồ gen người, en-zim, cừu Đô-li) và Chinh phục Vũ Trụ (N. Am-xtroong & tàu A-pô-lô 11 ngày 20 – 7 – 1969).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125 (NXB Giáo dục Việt Nam) — Mục 1b. Tác động đến Việt Nam",
+          "durationSec": 73
+        },
+        {
+          "year": "20 – 7 – 1969",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "2a. Biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới, tôi — Lê Minh Khôi — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Những năm 1980 – nay. Từ những năm 1980, toàn cầu hoá dần trở thành xu thế lớn và được công nghệ số đầu thế kỉ XXI kết nối thành một “thế giới phẳng”. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 20 – 7 – 1969: N. Am-xtroong và tàu A-pô-lô 11 đặt chân lên Mặt Trăng. Ghi chép thực tế quanh tôi cho thấy rõ: Ảnh minh hoạ: *Bản đồ gen người*; *Cừu Đô-li nhân bản vô tính*. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ câu chuyện viễn tưởng năm 1898 của Mác Tuên đến Cách mạng công nghiệp 4.0 đầu thế kỉ XXI, cách mạng khoa học công nghệ đã mở ra sáu lĩnh vực đột phá và thúc đẩy xu thế toàn cầu hoá từ những năm 1980, đặt Việt Nam trước cả cơ hội phát triển vượt bậc lẫn thách thức về cạnh tranh, an ninh số.",
+          "narration": "Bước sang chương 3. biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới, tôi — Lê Minh Khôi — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Những năm 1980 – nay. Từ những năm 1980, toàn cầu hoá dần trở thành xu thế lớn và được công nghệ số đầu thế kỉ XXI kết nối thành một “thế giới phẳng”. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 20 – 7 – 1969: N. Am-xtroong và tàu A-pô-lô 11 đặt chân lên Mặt Trăng. Ghi chép thực tế quanh tôi cho thấy rõ: Ảnh minh hoạ: *Bản đồ gen người*; *Cừu Đô-li nhân bản vô tính*. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Từ câu chuyện viễn tưởng năm 1898 của Mác Tuên đến Cách mạng công nghiệp 4.0 đầu thế kỉ XXI, cách mạng khoa học công nghệ đã mở ra sáu lĩnh vực đột phá và thúc đẩy xu thế toàn cầu hoá từ những năm 1980, đặt Việt Nam trước cả cơ hội phát triển vượt bậc lẫn thách thức về cạnh tranh, an ninh số.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước vào Những năm 1980 – nay, tôi chứng kiến bối cảnh dẫn tới 2a. biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới. Từ những năm 1980, toàn cầu hoá dần trở thành xu thế lớn và được công nghệ số đầu.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/thanh-dien-hai/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "20 – 7 – 1969",
+            "subtext": "Từ những năm 1980, toàn cầu hoá dần trở thành xu thế lớn và được công nghệ s"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 20 – 7 – 1969",
+              "detail": "Từ những năm 1980, toàn cầu hoá dần trở thành xu thế lớn và được công nghệ số đầu thế kỉ XXI kết nối thành một “thế giới phẳng”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+          "durationSec": 82
+        },
+        {
+          "year": "Những năm 1970",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "2a. Biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Những năm 1980 – nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Biểu hiện rõ trên bốn lĩnh vực: Kinh tế (thương mại quốc tế quyết định tăng trưởng, công ty xuyên quốc gia và đa quốc gia), Văn hoá (kết nối toàn cầu và tôn trọng đa dạng), Khoa học – Công nghệ (hợp tác chuyển giao công nghệ vũ trụ, sinh học, môi trường) và Các vấn đề toàn cầu (hợp tác ứng phó môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 20 – 7 – 1969: N. Am-xtroong và tàu A-pô-lô 11 đặt chân lên Mặt Trăng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Những năm 1970: Lĩnh vực công nghệ đạt nhiều phát minh làm thay đổi nhận thức con người về thế giới. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: – Tìm ra nhiều loại thuốc chữa bệnh hiểm nghèo.",
+          "narration": "Giữa tâm điểm của Những năm 1980 – nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Biểu hiện rõ trên bốn lĩnh vực: Kinh tế (thương mại quốc tế quyết định tăng trưởng, công ty xuyên quốc gia và đa quốc gia), Văn hoá (kết nối toàn cầu và tôn trọng đa dạng), Khoa học – Công nghệ (hợp tác chuyển giao công nghệ vũ trụ, sinh học, môi trường) và Các vấn đề toàn cầu (hợp tác ứng phó môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 20 – 7 – 1969: N. Am-xtroong và tàu A-pô-lô 11 đặt chân lên Mặt Trăng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Những năm 1970: Lĩnh vực công nghệ đạt nhiều phát minh làm thay đổi nhận thức con người về thế giới. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: – Tìm ra nhiều loại thuốc chữa bệnh hiểm nghèo.",
+          "quickSummaryNarration": "Giữa tâm điểm Những năm 1970, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Biểu hiện rõ trên bốn lĩnh vực: Kinh tế (thương mại quốc tế quyết định tăng trưởng, công ty xuyên quốc gia và đa quốc gia), Văn hoá (kết nối toàn cầu và.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "Những năm 1970",
+            "subtext": "Mốc 20 – 7 – 1969: N. Am-xtroong và tàu A-pô-lô 11 đặt chân lên Mặt Trăng."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Những năm 1970",
+              "detail": "Sự phát triển của công nghệ số đầu thế kỉ XXI đã kết nối toàn cầu trong một “thế giới phẳng”. Các quốc gia ngày càng có nhiều mối liên kết chặt chẽ và phụ thuộc lẫn nhau...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tác động tích cực đến Việt Nam: hiện đại hoá sản xuất (Thaco Chu Lai), Chính phủ điện tử minh bạch, dạy học số linh hoạt, AI trong y khoa và ngành nghề mới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+          "durationSec": 76
+        },
+        {
+          "year": "Những năm 1970",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 2a. Biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "2a. Biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Những năm 1980 – nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Toàn cầu hoá mở rộng thị trường, thu hút đầu tư và việc làm nhưng cũng gây thách thức về mất bản sắc văn hoá, ô nhiễm môi trường (như suy giảm tầng ô-dôn năm 1979–2000), cạn kiệt tài nguyên và khoảng cách giàu nghèo. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tác động tích cực đến Việt Nam: hiện đại hoá sản xuất (Thaco Chu Lai), Chính phủ điện tử minh bạch, dạy học số linh hoạt, AI trong y khoa và ngành nghề mới. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Bốn biểu hiện của “thế giới phẳng” cùng hai mặt cơ hội mở cửa và thách thức toàn cầu. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Lập được bản đồ gen (gene) người, nhân bản vô tính (cừu Đô-li (Dolly)).",
+          "narration": "Khi khép lại chặng đường Những năm 1980 – nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Toàn cầu hoá mở rộng thị trường, thu hút đầu tư và việc làm nhưng cũng gây thách thức về mất bản sắc văn hoá, ô nhiễm môi trường (như suy giảm tầng ô-dôn năm 1979–2000), cạn kiệt tài nguyên và khoảng cách giàu nghèo. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tác động tích cực đến Việt Nam: hiện đại hoá sản xuất (Thaco Chu Lai), Chính phủ điện tử minh bạch, dạy học số linh hoạt, AI trong y khoa và ngành nghề mới. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Bốn biểu hiện của “thế giới phẳng” cùng hai mặt cơ hội mở cửa và thách thức toàn cầu. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Lập được bản đồ gen (gene) người, nhân bản vô tính (cừu Đô-li (Dolly)).",
+          "quickSummaryNarration": "Khép lại chặng Những năm 1970, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tác động tích cực đến Việt Nam: hiện đại hoá sản xuất (Thaco Chu Lai), Chính phủ điện tử minh bạch, dạy học số linh hoạt, AI trong y khoa và ngành.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Tác động tích cực đến Việt Nam: hiện đại hoá sản xuất (Thaco Chu Lai), Chính"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Tác động tích cực đến Việt Nam: hiện đại hoá sản xuất (Thaco Chu Lai), Chính phủ điện tử minh bạch, dạy học số linh hoạt, AI trong y khoa và ngành nghề mới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Tác động tích cực nào của cách mạng khoa học công nghệ trong lĩnh vực quản lí hành chính ở Việt Nam được SGK Bài 24 nêu rõ? (Gợi ý thảo luận lớp học sau Chương 3. 2a. Biểu hiện và tác động của xu thế toàn cầu hoá đối với thế giới)",
+            "discussionHint": "Tác động tích cực đến Việt Nam: hiện đại hoá sản xuất (Thaco Chu Lai), Chính phủ điện tử minh bạch, dạy học số linh hoạt, AI trong y khoa và ngành nghề mới.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 125–126 (NXB Giáo dục Việt Nam) — Mục 2. Xu thế toàn cầu hoá",
+          "durationSec": 76
+        },
+        {
+          "year": "1979–2000",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2b. Cơ hội và thách thức của Việt Nam trong xu thế toàn cầu hoá",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "2b. Cơ hội và thách thức của Việt Nam trong xu thế toàn cầu hoá — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. 2b. cơ hội và thách thức của việt nam trong xu thế toàn cầu hoá, tôi — Lê Minh Khôi — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Hiện nay. Dưới tác động của toàn cầu hoá, Việt Nam đứng trước bốn cơ hội lớn: thu hút đầu tư nước ngoài và công nghệ hiện đại; chuyển dịch cơ cấu kinh tế; tạo việc làm, nâng cao mức sống người dân; và nâng cao uy tín quốc tế thông qua hợp tác giải quyết các vấn đề toàn cầu. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1979–2000: Ảnh tư liệu mức độ bao phủ tầng ô-dôn cho thấy thách thức môi trường toàn cầu. Ghi chép thực tế quanh tôi cho thấy rõ: *– Dựa vào bảng 24.3, theo em, lĩnh vực nào phản ánh rõ nhất đặc trưng của xu thế toàn cầu hoá? Tại sao?*.",
+          "narration": "Bước sang chương 4. 2b. cơ hội và thách thức của việt nam trong xu thế toàn cầu hoá, tôi — Lê Minh Khôi — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Hiện nay. Dưới tác động của toàn cầu hoá, Việt Nam đứng trước bốn cơ hội lớn: thu hút đầu tư nước ngoài và công nghệ hiện đại; chuyển dịch cơ cấu kinh tế; tạo việc làm, nâng cao mức sống người dân; và nâng cao uy tín quốc tế thông qua hợp tác giải quyết các vấn đề toàn cầu. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1979–2000: Ảnh tư liệu mức độ bao phủ tầng ô-dôn cho thấy thách thức môi trường toàn cầu. Ghi chép thực tế quanh tôi cho thấy rõ: *– Dựa vào bảng 24.3, theo em, lĩnh vực nào phản ánh rõ nhất đặc trưng của xu thế toàn cầu hoá? Tại sao?*.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước vào Hiện nay, tôi chứng kiến bối cảnh dẫn tới 2b. cơ hội và thách thức của việt nam trong xu thế toàn cầu hoá. Dưới tác động của toàn cầu hoá, Việt Nam đứng trước bốn cơ hội lớn: thu hút đầu tư nước ngoài và công.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/pho-co-hoi-an/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "1979–2000",
+            "subtext": "Dưới tác động của toàn cầu hoá, Việt Nam đứng trước bốn cơ hội lớn: thu hút "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1979–2000",
+              "detail": "Dưới tác động của toàn cầu hoá, Việt Nam đứng trước bốn cơ hội lớn: thu hút đầu tư nước ngoài và công nghệ hiện đại; chuyển dịch cơ cấu kinh tế; tạo việc làm, nâng cao mức sống người dân; và nâng cao uy tín quốc tế thông qua hợp tác giải quyết các vấn đề toàn cầu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "durationSec": 66
+        },
+        {
+          "year": "1979–2000",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2b. Cơ hội và thách thức của Việt Nam trong xu thế toàn cầu hoá",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "2b. Cơ hội và thách thức của Việt Nam trong xu thế toàn cầu hoá — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Hiện nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Song song đó là ba nhóm thách thức: nguy cơ mai một bản sắc, truyền thống văn hoá dân tộc; sức ép cạnh tranh thị trường hàng hoá, lao động; và tác động từ các vấn đề toàn cầu như khoảng cách giàu nghèo, dịch bệnh, ô nhiễm môi trường. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1979–2000: Ảnh tư liệu mức độ bao phủ tầng ô-dôn cho thấy thách thức môi trường toàn cầu. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Do tác động của cách mạng khoa học công nghệ, toàn cầu hoá dần trở thành xu thế trên thế giới từ những năm 1980. Sự phát triển của công nghệ số đầu thế kỉ XXI đã kết nối toàn cầu trong một “thế giới phẳng”.",
+          "narration": "Giữa tâm điểm của Hiện nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Song song đó là ba nhóm thách thức: nguy cơ mai một bản sắc, truyền thống văn hoá dân tộc; sức ép cạnh tranh thị trường hàng hoá, lao động; và tác động từ các vấn đề toàn cầu như khoảng cách giàu nghèo, dịch bệnh, ô nhiễm môi trường. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1979–2000: Ảnh tư liệu mức độ bao phủ tầng ô-dôn cho thấy thách thức môi trường toàn cầu. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Do tác động của cách mạng khoa học công nghệ, toàn cầu hoá dần trở thành xu thế trên thế giới từ những năm 1980. Sự phát triển của công nghệ số đầu thế kỉ XXI đã kết nối toàn cầu trong một “thế giới phẳng”.",
+          "quickSummaryNarration": "Giữa tâm điểm 1979–2000, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Song song đó là ba nhóm thách thức: nguy cơ mai một bản sắc, truyền thống văn hoá dân tộc; sức ép cạnh tranh thị trường hàng hoá, lao động; và tác động từ các.",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/thanh-dien-hai/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "1979–2000",
+            "subtext": "Mốc 1979–2000: Ảnh tư liệu mức độ bao phủ tầng ô-dôn cho thấy thách thức môi"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1979–2000",
+              "detail": "Cơ hội: Thu hút đầu tư nước ngoài, công nghệ hiện đại; Chuyển dịch cơ cấu kinh tế; Tạo việc làm, nâng cao mức sống; Nâng cao uy tín quốc tế. Thách thức: Nguy cơ mai một bản sắc văn hoá dân tộc; Cạnh tranh thị trường hàng hoá, lao động; Khoảng cách giàu nghèo, dịch bệnh, ô nhiễm môi trường.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Thách thức công nghệ ở Việt Nam: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "durationSec": 66
+        },
+        {
+          "year": "1979–2000",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 2b. Cơ hội và thách thức của Việt Nam trong xu thế toàn cầu hoá",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "2b. Cơ hội và thách thức của Việt Nam trong xu thế toàn cầu hoá — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Hiện nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Thách thức công nghệ ở Việt Nam: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Việt Nam chủ động tận dụng cơ hội đầu tư – công nghệ và bản lĩnh ứng phó cạnh tranh, giữ gìn bản sắc dân tộc. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: (Tiêu đề trong bảng: BIỂU HIỆN CỦA XU THẾ TOÀN CẦU HOÁ)*. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "narration": "Khi khép lại chặng đường Hiện nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Thách thức công nghệ ở Việt Nam: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Việt Nam chủ động tận dụng cơ hội đầu tư – công nghệ và bản lĩnh ứng phó cạnh tranh, giữ gìn bản sắc dân tộc. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: (Tiêu đề trong bảng: BIỂU HIỆN CỦA XU THẾ TOÀN CẦU HOÁ)*. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+          "quickSummaryNarration": "Khép lại chặng 1979–2000, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Thách thức công nghệ ở Việt Nam: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Thách thức công nghệ ở Việt Nam: lệ thuộc vào công nghệ, tin giả và xâm phạm"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Thách thức công nghệ ở Việt Nam: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Trong Bảng 24.3, nội dung nào phản ánh biểu hiện của xu thế toàn cầu hoá về mặt kinh tế? (Gợi ý thảo luận lớp học sau Chương 4. 2b. Cơ hội và thách thức của Việt Nam trong xu thế toàn cầu hoá)",
+            "discussionHint": "Thách thức công nghệ ở Việt Nam: lệ thuộc vào công nghệ, tin giả và xâm phạm đời sống cá nhân.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "durationSec": 78
+        },
+        {
+          "year": "Những năm 1980",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá, tôi — Lê Minh Khôi — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Từ những năm 40 thế kỉ XX đến nay. Dưới tác động của toàn cầu hoá, Việt Nam đứng trước bốn cơ hội lớn: thu hút đầu tư nước ngoài và công nghệ hiện đại; chuyển dịch cơ cấu kinh tế; tạo việc làm, nâng cao mức sống người dân; và nâng cao uy tín quốc tế thông qua hợp tác giải quyết các vấn đề toàn cầu. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Những năm 1980: Toàn cầu hoá dần trở thành xu thế lớn trên thế giới. Ghi chép thực tế quanh tôi cho thấy rõ: Hãy vẽ sơ đồ tư duy thể hiện thành tựu tiêu biểu của cách mạng khoa học công nghệ. Trong các vấn đề toàn cầu đòi hỏi các nước cùng hợp tác giải quyết được trình bày tại bảng 24.4, em chú ý đến vấn đề nào nhất? Tại sao?*.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá, tôi — Lê Minh Khôi — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Từ những năm 40 thế kỉ XX đến nay. Dưới tác động của toàn cầu hoá, Việt Nam đứng trước bốn cơ hội lớn: thu hút đầu tư nước ngoài và công nghệ hiện đại; chuyển dịch cơ cấu kinh tế; tạo việc làm, nâng cao mức sống người dân; và nâng cao uy tín quốc tế thông qua hợp tác giải quyết các vấn đề toàn cầu. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Những năm 1980: Toàn cầu hoá dần trở thành xu thế lớn trên thế giới. Ghi chép thực tế quanh tôi cho thấy rõ: Hãy vẽ sơ đồ tư duy thể hiện thành tựu tiêu biểu của cách mạng khoa học công nghệ. Trong các vấn đề toàn cầu đòi hỏi các nước cùng hợp tác giải quyết được trình bày tại bảng 24.4, em chú ý đến vấn đề nào nhất? Tại sao?*.",
+          "quickSummaryNarration": "Tôi là Lê Minh Khôi: bước vào Từ những năm 40 thế kỉ XX đến nay, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá. Dưới tác động của toàn cầu hoá, Việt Nam.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-24-cach-mang-khkt-toan-cau-hoa.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "Những năm 1980",
+            "subtext": "Dưới tác động của toàn cầu hoá, Việt Nam đứng trước bốn cơ hội lớn: thu hút "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Những năm 1980",
+              "detail": "Dưới tác động của toàn cầu hoá, Việt Nam đứng trước bốn cơ hội lớn: thu hút đầu tư nước ngoài và công nghệ hiện đại; chuyển dịch cơ cấu kinh tế; tạo việc làm, nâng cao mức sống người dân; và nâng cao uy tín quốc tế thông qua hợp tác giải quyết các vấn đề toàn cầu.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "durationSec": 81
+        },
+        {
+          "year": "Đầu thế kỉ XXI",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Từ những năm 40 thế kỉ XX đến nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Song song đó là ba nhóm thách thức: nguy cơ mai một bản sắc, truyền thống văn hoá dân tộc; sức ép cạnh tranh thị trường hàng hoá, lao động; và tác động từ các vấn đề toàn cầu như khoảng cách giàu nghèo, dịch bệnh, ô nhiễm môi trường. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Những năm 1980: Toàn cầu hoá dần trở thành xu thế lớn trên thế giới. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Đầu thế kỉ XXI: Cách mạng công nghiệp 4.0 (IoT, Big Data, AI) và công nghệ số kết nối “thế giới phẳng”. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Hãy nêu một số biện pháp để giữ gìn và phát huy bản sắc văn hoá dân tộc trong xu thế toàn cầu hoá hiện nay.*.",
+          "narration": "Giữa tâm điểm của Từ những năm 40 thế kỉ XX đến nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Song song đó là ba nhóm thách thức: nguy cơ mai một bản sắc, truyền thống văn hoá dân tộc; sức ép cạnh tranh thị trường hàng hoá, lao động; và tác động từ các vấn đề toàn cầu như khoảng cách giàu nghèo, dịch bệnh, ô nhiễm môi trường. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Những năm 1980: Toàn cầu hoá dần trở thành xu thế lớn trên thế giới. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Đầu thế kỉ XXI: Cách mạng công nghiệp 4.0 (IoT, Big Data, AI) và công nghệ số kết nối “thế giới phẳng”. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Hãy nêu một số biện pháp để giữ gìn và phát huy bản sắc văn hoá dân tộc trong xu thế toàn cầu hoá hiện nay.*.",
+          "quickSummaryNarration": "Giữa tâm điểm Đầu thế kỉ XXI, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Song song đó là ba nhóm thách thức: nguy cơ mai một bản sắc, truyền thống văn hoá dân tộc; sức ép cạnh tranh thị trường hàng hoá, lao động; và tác.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/pho-co-hoi-an/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "Đầu thế kỉ XXI",
+            "subtext": "Mốc Những năm 1980: Toàn cầu hoá dần trở thành xu thế lớn trên thế giới."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Đầu thế kỉ XXI",
+              "detail": "Cơ hội: Thu hút đầu tư nước ngoài, công nghệ hiện đại; Chuyển dịch cơ cấu kinh tế; Tạo việc làm, nâng cao mức sống; Nâng cao uy tín quốc tế. Thách thức: Nguy cơ mai một bản sắc văn hoá dân tộc; Cạnh tranh thị trường hàng hoá, lao động; Khoảng cách giàu nghèo, dịch bệnh, ô nhiễm môi trường.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "durationSec": 73
+        },
+        {
+          "year": "Đầu thế kỉ XXI",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Từ những năm 40 thế kỉ XX đến nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Việt Nam chủ động tận dụng cơ hội đầu tư – công nghệ và bản lĩnh ứng phó cạnh tranh, giữ gìn bản sắc dân tộc. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Các tỉnh đánh số trên bản đồ: 1. VĨNH PHÚC; 2. BẮC NINH; 3. HẢI DƯƠNG; 4. HƯNG YÊN; 5. HÀ NAM; 6. NINH BÌNH.",
+          "narration": "Khi khép lại chặng đường Từ những năm 40 thế kỉ XX đến nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Việt Nam chủ động tận dụng cơ hội đầu tư – công nghệ và bản lĩnh ứng phó cạnh tranh, giữ gìn bản sắc dân tộc. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Các tỉnh đánh số trên bản đồ: 1. VĨNH PHÚC; 2. BẮC NINH; 3. HẢI DƯƠNG; 4. HƯNG YÊN; 5. HÀ NAM; 6. NINH BÌNH.",
+          "quickSummaryNarration": "Khép lại chặng Đầu thế kỉ XXI, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/thanh-dien-hai/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” tr"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Theo Bảng 24.4, nội dung nào sau đây là THÁCH THỨC đối với Việt Nam dưới tác động của xu thế toàn cầu hoá? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Cách mạng khoa học, kĩ thuật và xu thế toàn cầu hoá)",
+            "discussionHint": "Toàn cầu hoá trở thành xu thế từ những năm 1980, kết nối “thế giới phẳng” trên 4 mặt: Kinh tế, Văn hoá, Khoa học – Công nghệ và Hợp tác giải quyết vấn đề toàn cầu (môi trường, đại dịch AIDS, Covid-19, nghèo đói, khủng bố, xung đột).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 24, trang 126 (NXB Giáo dục Việt Nam) — Bảng 24.4. Cơ hội và thách thức đối với Việt Nam",
+          "durationSec": 72
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 19,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 6,
+    "totalMin": 40
   }
 }

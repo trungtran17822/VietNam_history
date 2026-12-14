@@ -5,7 +5,7 @@
   "grade": "Khối 9",
   "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–122 (NXB Giáo dục Việt Nam)",
   "era": "1991–nay",
-  "revision": 1,
+  "revision": 2,
   "timeline": [
     {
       "year": "1986",
@@ -105,34 +105,62 @@
         "title": "Chương 1 · Nguyên nhân: Bước chuyển mình kinh tế sau Đại hội VI",
         "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD (gấp 15 lần năm 1990, gần 20 lần năm 1991).",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện kinh tế đối ngoại nào năm 2007 đã mở ra giai đoạn Việt Nam hội nhập sâu vào nền kinh tế thế giới? (Gợi ý thảo luận lớp học sau Chương 1. 1. Thành tựu về kinh tế và hội nhập quốc tế)",
+          "discussionHint": "Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD (gấp 15 lần năm 1990, gần 20 lần năm 1991).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b23-ch1-b2",
         "order": 1,
         "timeLabel": "1993–2020",
         "title": "Chương 1 · Diễn biến: Chuyển dịch cơ cấu và hành trình hội nhập WTO, EVFTA",
-        "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2001, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp.",
+        "chapterCheckpoint": {
+          "prompt": "Từ năm 2008, vị thế thu nhập của Việt Nam có bước chuyển biến quan trọng nào? (Gợi ý thảo luận lớp học sau Chương 2. 2. Thành tựu về chính trị và nâng cao uy tín quốc tế)",
+          "discussionHint": "Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+          "estimatedMinutes": 2
+        }
       },
       {
         "id": "b23-ch1-b3",
         "order": 2,
         "timeLabel": "2008–2020",
         "title": "Chương 1 · Hậu quả: Quy mô GDP bứt phá và vị thế thu nhập trung bình thấp",
-        "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+        "visualCue": "atlas/photos/dinh-doc-lap/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2007, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phát triển với mô hình liên kết bốn nhà (nhà nông – doanh nghiệp – nhà nước – nhà khoa.",
+        "chapterCheckpoint": {
+          "prompt": "Điểm mới lần đầu tiên trong lịch sử lập hiến Việt Nam được ghi nhận tại Khoản 3, Điều 2, Chương I của Hiến pháp năm 2013 là gì? (Gợi ý thảo luận lớp học sau Chương 3. 3. Thành tựu văn hoá – xã hội và giáo dục)",
+          "discussionHint": "Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phát triển với mô hình liên kết bốn nhà (nhà nông – doanh nghiệp – nhà nước – nhà khoa học).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b23-ch2-b1",
         "order": 3,
         "timeLabel": "1991–2013",
         "title": "Chương 2 · Nguyên nhân: Yêu cầu giữ vững ổn định chính trị và pháp quyền",
-        "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+        "visualCue": "atlas/photos/cat-ba/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2013, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001), Trung Quốc (2005), WTO (2007), CPTPP (2008 theo Hình 23.3), EVFTA (2020).",
+        "chapterCheckpoint": {
+          "prompt": "Chỉ số giáo dục phổ thông nào của Việt Nam được SGK ghi nhận đứng đầu khối ASEAN? (Gợi ý thảo luận lớp học sau Chương 4. 4. Thành tựu về quốc phòng – an ninh)",
+          "discussionHint": "Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001), Trung Quốc (2005), WTO (2007), CPTPP (2008 theo Hình 23.3), EVFTA (2020).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b23-ch2-b2",
@@ -141,7 +169,14 @@
         "title": "Chương 2 · Diễn biến: Hiến pháp năm 2013 và mạng lưới ngoại giao 189 nước",
         "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2023, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+        "chapterCheckpoint": {
+          "prompt": "Theo SGK Bài 23, thành tựu cơ bản nhất của Việt Nam trong lĩnh vực quốc phòng – an ninh từ năm 1991 đến nay là gì? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay)",
+          "discussionHint": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b23-ch2-b3",
@@ -150,34 +185,62 @@
         "title": "Chương 2 · Hậu quả: Uy tín quốc tế và các trọng trách ASEAN, Liên hợp quốc",
         "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2023, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+        "chapterCheckpoint": {
+          "prompt": "Theo SGK Bài 23, thành tựu cơ bản nhất của Việt Nam trong lĩnh vực quốc phòng – an ninh từ năm 1991 đến nay là gì? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay)",
+          "discussionHint": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b23-ch3-b1",
         "order": 6,
         "timeLabel": "1991–2008",
         "title": "Chương 3 · Nguyên nhân: Đặt con người và đời sống nhân dân làm trung tâm",
-        "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2023, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+        "chapterCheckpoint": {
+          "prompt": "Theo SGK Bài 23, thành tựu cơ bản nhất của Việt Nam trong lĩnh vực quốc phòng – an ninh từ năm 1991 đến nay là gì? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay)",
+          "discussionHint": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b23-ch3-b2",
         "order": 7,
         "timeLabel": "2008–2020",
         "title": "Chương 3 · Diễn biến: Phổ cập THCS 2010 và bứt phá chất lượng giáo dục ASEAN",
-        "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+        "visualCue": "atlas/photos/dinh-doc-lap/0.webp",
         "durationSec": 14,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2023, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+        "chapterCheckpoint": {
+          "prompt": "Theo SGK Bài 23, thành tựu cơ bản nhất của Việt Nam trong lĩnh vực quốc phòng – an ninh từ năm 1991 đến nay là gì? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay)",
+          "discussionHint": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b23-ch3-b3",
         "order": 8,
         "timeLabel": "2019–2020",
         "title": "Chương 3 · Hậu quả: Top 52 quốc gia có chỉ số phát triển con người cao",
-        "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+        "visualCue": "atlas/photos/cat-ba/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2023, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+        "chapterCheckpoint": {
+          "prompt": "Theo SGK Bài 23, thành tựu cơ bản nhất của Việt Nam trong lĩnh vực quốc phòng – an ninh từ năm 1991 đến nay là gì? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay)",
+          "discussionHint": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b23-ch4-b1",
@@ -186,7 +249,14 @@
         "title": "Chương 4 · Nguyên nhân: Giữ yên bờ cõi để đất nước phát triển bền vững",
         "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
         "durationSec": 12,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2023, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+        "chapterCheckpoint": {
+          "prompt": "Theo SGK Bài 23, thành tựu cơ bản nhất của Việt Nam trong lĩnh vực quốc phòng – an ninh từ năm 1991 đến nay là gì? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay)",
+          "discussionHint": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b23-ch4-b2",
@@ -195,16 +265,30 @@
         "title": "Chương 4 · Diễn biến: Hiện đại hoá quân đội và hợp tác quốc phòng đa phương",
         "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2023, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+        "chapterCheckpoint": {
+          "prompt": "Theo SGK Bài 23, thành tựu cơ bản nhất của Việt Nam trong lĩnh vực quốc phòng – an ninh từ năm 1991 đến nay là gì? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay)",
+          "discussionHint": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "estimatedMinutes": 1
+        }
       },
       {
         "id": "b23-ch4-b3",
         "order": 11,
         "timeLabel": "2023",
         "title": "Chương 4 · Hậu quả: Hạng 41/163 chỉ số hoà bình và thành quả toàn diện",
-        "visualCue": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
         "durationSec": 13,
-        "status": "draft_needs_hitl"
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 2023, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+        "chapterCheckpoint": {
+          "prompt": "Theo SGK Bài 23, thành tựu cơ bản nhất của Việt Nam trong lĩnh vực quốc phòng – an ninh từ năm 1991 đến nay là gì? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay)",
+          "discussionHint": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "estimatedMinutes": 1
+        }
       }
     ],
     "cameraKeyframes": [
@@ -619,7 +703,7 @@
   "status": "draft_needs_hitl",
   "runtimeV2": {
     "schemaVersion": 2,
-    "revision": 1,
+    "revision": 2,
     "id": "bai-23-cong-cuoc-doi-moi-1991-nay",
     "era": "1991–nay",
     "title": "Bài 23. Công cuộc Đổi mới từ năm 1991 đến nay",
@@ -1230,6 +1314,918 @@
         ]
       }
     ],
-    "coverImage": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp"
+    "coverImage": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+    "povConfig": {
+      "filmTitle": "Hành trình của Ngọc Ánh: Việt Nam Đổi mới và Hội nhập (1991–nay)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 18,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 7,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Trần Ngọc Ánh",
+        "role": "Doanh nhân trẻ ngành công nghệ & xuất khẩu",
+        "era": "1991–nay",
+        "location": "Hà Nội, TP. Hồ Chí Minh & Đà Nẵng"
+      },
+      "scenes": [
+        {
+          "year": "1986",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Thành tựu về kinh tế và hội nhập quốc tế — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 1986, tôi chứng kiến Đại hội Đảng lần thứ VI mở đầu công cuộc Đổi mới toàn diện đất nước. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 1986, tôi chứng kiến Đại hội Đảng lần thứ VI mở đầu công cuộc Đổi mới toàn diện đất nước. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1986",
+            "subtext": "Đại hội Đảng lần thứ VI mở đầu công cuộc Đổi mới toàn diện đất nước"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1986",
+              "detail": "Từ năm 1991 đến nay, kinh tế Việt Nam tăng trưởng bền vững với quy mô ngày càng mở rộng: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người năm 2019 đạt 2 714 USD (gấp 15 lần năm 1990).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+          "durationSec": 11
+        },
+        {
+          "year": "1991",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Thành tựu về kinh tế và hội nhập quốc tế — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 1991, tôi chứng kiến Công cuộc Đổi mới tiếp tục phát triển trên các lĩnh vực từ năm 1991 đến nay. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 1991, tôi chứng kiến Công cuộc Đổi mới tiếp tục phát triển trên các lĩnh vực từ năm 1991 đến nay. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1991",
+            "subtext": "Công cuộc Đổi mới tiếp tục phát triển trên các lĩnh vực từ năm 1991 đến na"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1991",
+              "detail": "Từ năm 2008, Việt Nam đã ra khỏi nhóm nước và vùng lãnh thổ thu nhập thấp để gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp... việc tham gia Tổ chức Thương mại thế giới WTO (2007) là sự kiện quan trọng, mở ra giai đoạn hội nhập sâu vào nền kinh tế thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+          "durationSec": 11
+        },
+        {
+          "year": "1993",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Thành tựu về kinh tế và hội nhập quốc tế — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 1993, tôi chứng kiến Gia nhập Khu vực mậu dịch tự do ASEAN (AFTA). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 1993, tôi chứng kiến Gia nhập Khu vực mậu dịch tự do ASEAN (AFTA). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1993",
+            "subtext": "Gia nhập Khu vực mậu dịch tự do ASEAN (AFTA)"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD (gấp 15 lần năm 1990, gần 20 lần năm 1991).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+          "durationSec": 11
+        },
+        {
+          "year": "1995",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Thành tựu về chính trị và nâng cao uy tín quốc tế — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 1995, tôi chứng kiến Gia nhập ASEAN; kí hiệp định khung với EU. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 1995, tôi chứng kiến Gia nhập ASEAN; kí hiệp định khung với EU. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/cat-ba/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1995",
+            "subtext": "Gia nhập ASEAN; kí hiệp định khung với EU"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1993",
+              "detail": "Sau gần 30 năm Đổi mới, Việt Nam giữ vững độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ; hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa trên nền tảng liên minh công nhân – nông dân – trí thức, phát huy vai trò giám sát, phản biện xã hội của Mặt trận Tổ quốc các cấp và nhân dân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+          "durationSec": 11
+        },
+        {
+          "year": "2001",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Thành tựu về chính trị và nâng cao uy tín quốc tế — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 2001, tôi chứng kiến Kí hiệp định thương mại với Mỹ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 2001, tôi chứng kiến Kí hiệp định thương mại với Mỹ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "2001",
+            "subtext": "Kí hiệp định thương mại với Mỹ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1995",
+              "detail": "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp (Khoản 3, Điều 2, Chương I của Hiến pháp năm 2013).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+          "durationSec": 11
+        },
+        {
+          "year": "2005",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Thành tựu về chính trị và nâng cao uy tín quốc tế — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 2005, tôi chứng kiến Kí hiệp định thương mại với Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 2005, tôi chứng kiến Kí hiệp định thương mại với Trung Quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "2005",
+            "subtext": "Kí hiệp định thương mại với Trung Quốc"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+          "durationSec": 11
+        },
+        {
+          "year": "2007",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Thành tựu văn hoá – xã hội và giáo dục — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 2007, tôi chứng kiến Gia nhập Tổ chức Thương mại thế giới (WTO). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 2007, tôi chứng kiến Gia nhập Tổ chức Thương mại thế giới (WTO). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "2007",
+            "subtext": "Gia nhập Tổ chức Thương mại thế giới (WTO)"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2005",
+              "detail": "Đời sống nhân dân ổn định và nâng cao rõ rệt: GDP bình quân đầu người năm 2019 đạt 2 714 USD, gấp gần 20 lần so với năm 1991.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+          "durationSec": 11
+        },
+        {
+          "year": "2008",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Thành tựu văn hoá – xã hội và giáo dục — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 2008, tôi chứng kiến Gia nhập nhóm nước thu nhập trung bình thấp; kí hiệp định CPTPP (theo Hình 23.3). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 2008, tôi chứng kiến Gia nhập nhóm nước thu nhập trung bình thấp; kí hiệp định CPTPP (theo Hình 23.3). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "2008",
+            "subtext": "Gia nhập nhóm nước thu nhập trung bình thấp; kí hiệp định CPTPP (theo Hình"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 2007",
+              "detail": "Năm 2020, Việt Nam trở thành một trong 52 quốc gia có chỉ số phát triển con người cao. Quy mô giáo dục phát triển, từng bước đáp ứng yêu cầu về nguồn nhân lực chất lượng cao.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+          "durationSec": 11
+        },
+        {
+          "year": "2010",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "3. Thành tựu văn hoá – xã hội và giáo dục — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 2010, tôi chứng kiến Đạt chuẩn phổ cập giáo dục Trung học cơ sở. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 2010, tôi chứng kiến Đạt chuẩn phổ cập giáo dục Trung học cơ sở. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/cat-ba/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "2010",
+            "subtext": "Đạt chuẩn phổ cập giáo dục Trung học cơ sở"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phát triển với mô hình liên kết bốn nhà (nhà nông – doanh nghiệp – nhà nước – nhà khoa học).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+          "durationSec": 11
+        },
+        {
+          "year": "2013",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "4. Thành tựu về quốc phòng – an ninh — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 2013, tôi chứng kiến Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 2013, tôi chứng kiến Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "2013",
+            "subtext": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực”"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2008",
+              "detail": "Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 11
+        },
+        {
+          "year": "2019",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "4. Thành tựu về quốc phòng – an ninh — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 2019, tôi chứng kiến GDP gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 2019, tôi chứng kiến GDP gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "2019",
+            "subtext": "GDP gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 2010",
+              "detail": "Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ của Tổ quốc là thành tựu cơ bản nhất của Việt Nam... Năm 2023, Việt Nam nằm trong nhóm các quốc gia cải thiện thứ hạng về chỉ số hoà bình, tăng 4 hạng lên vị trí 41/163 quốc gia và vùng lãnh thổ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 11
+        },
+        {
+          "year": "2020",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "4. Thành tựu về quốc phòng – an ninh — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 2020, tôi chứng kiến Kí EVFTA; công nghiệp và dịch vụ chiếm khoảng 70% GDP; quan hệ ngoại giao với 189/193 nước; thuộc top 52 nước có chỉ số phát triển con người cao.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 2020, tôi chứng kiến Kí EVFTA; công nghiệp và dịch vụ chiếm khoảng 70% GDP; quan hệ ngoại giao với 189/193 nước; thuộc top 52 nước có chỉ số phát triển con người cao.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "2020",
+            "subtext": "Kí EVFTA; công nghiệp và dịch vụ chiếm khoảng 70% GDP; quan hệ ngoại giao "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001), Trung Quốc (2005), WTO (2007), CPTPP (2008 theo Hình 23.3), EVFTA (2020).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 11
+        },
+        {
+          "year": "2023",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh: bước sang mốc 2023, tôi chứng kiến Tăng 4 hạng về chỉ số hoà bình, lên vị trí 41/163 quốc gia và vùng lãnh thổ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước sang mốc 2023, tôi chứng kiến Tăng 4 hạng về chỉ số hoà bình, lên vị trí 41/163 quốc gia và vùng lãnh thổ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "2023",
+            "subtext": "Tăng 4 hạng về chỉ số hoà bình, lên vị trí 41/163 quốc gia và vùng lãnh th"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2019",
+              "detail": "Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1986",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Thành tựu về kinh tế và hội nhập quốc tế",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Thành tựu về kinh tế và hội nhập quốc tế — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Ngọc Ánh, Doanh nhân trẻ ngành công nghệ & xuất khẩu. Từ những năm tháng mở cửa gia nhập ASEAN, WTO đến nền kinh tế số hội nhập sâu rộng hôm nay, tôi bắt đầu ghi chép lại giai đoạn 1991–2020. Từ năm 1991 đến nay, kinh tế Việt Nam tăng trưởng bền vững với quy mô ngày càng mở rộng: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người năm 2019 đạt 2 714 USD (gấp 15 lần năm 1990). Từ năm 2008, Việt Nam ra khỏi nhóm nước thu nhập thấp để gia nhập nhóm thu nhập trung bình thấp. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1986: Đại hội Đảng lần thứ VI mở đầu công cuộc Đổi mới toàn diện đất nước. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 23. Công cuộc Đổi mới từ năm 1991 đến nay\".",
+          "narration": "Tôi là Trần Ngọc Ánh, Doanh nhân trẻ ngành công nghệ & xuất khẩu. Từ những năm tháng mở cửa gia nhập ASEAN, WTO đến nền kinh tế số hội nhập sâu rộng hôm nay, tôi bắt đầu ghi chép lại giai đoạn 1991–2020. Từ năm 1991 đến nay, kinh tế Việt Nam tăng trưởng bền vững với quy mô ngày càng mở rộng: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người năm 2019 đạt 2 714 USD (gấp 15 lần năm 1990). Từ năm 2008, Việt Nam ra khỏi nhóm nước thu nhập thấp để gia nhập nhóm thu nhập trung bình thấp. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1986: Đại hội Đảng lần thứ VI mở đầu công cuộc Đổi mới toàn diện đất nước. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 23. Công cuộc Đổi mới từ năm 1991 đến nay\".",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước vào 1991–2020, tôi chứng kiến bối cảnh dẫn tới 1. thành tựu về kinh tế và hội nhập quốc tế. Từ năm 1991 đến nay, kinh tế Việt Nam tăng trưởng bền vững với quy mô ngày càng mở rộng: GDP năm 2019 gấp 12,5 lần năm 2001.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1986",
+            "subtext": "Từ năm 1991 đến nay, kinh tế Việt Nam tăng trưởng bền vững với quy mô ngày c"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1986",
+              "detail": "Từ năm 1991 đến nay, kinh tế Việt Nam tăng trưởng bền vững với quy mô ngày càng mở rộng: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người năm 2019 đạt 2 714 USD (gấp 15 lần năm 1990).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+          "durationSec": 66
+        },
+        {
+          "year": "1991",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Thành tựu về kinh tế và hội nhập quốc tế",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Thành tựu về kinh tế và hội nhập quốc tế — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1991–2020, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Công nghiệp và dịch vụ trở thành ngành chủ lực (khoảng 70% tỉ trọng GDP năm 2020), nông nghiệp phát triển liên tục với mô hình cánh đồng mẫu lớn liên kết bốn nhà ở An Giang. Việt Nam hội nhập sâu rộng qua AFTA (1993), ASEAN và hiệp định khung với EU (1995), hiệp định thương mại với Mỹ (2001), Trung Quốc (2005), gia nhập WTO (2007), kí CPTPP (2008 theo Hình 23.3) và EVFTA (2020). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1986: Đại hội Đảng lần thứ VI mở đầu công cuộc Đổi mới toàn diện đất nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1991: Công cuộc Đổi mới tiếp tục phát triển trên các lĩnh vực từ năm 1991 đến nay. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 6. Việt Nam từ năm 1991 đến nay\".",
+          "narration": "Giữa tâm điểm của 1991–2020, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Công nghiệp và dịch vụ trở thành ngành chủ lực (khoảng 70% tỉ trọng GDP năm 2020), nông nghiệp phát triển liên tục với mô hình cánh đồng mẫu lớn liên kết bốn nhà ở An Giang. Việt Nam hội nhập sâu rộng qua AFTA (1993), ASEAN và hiệp định khung với EU (1995), hiệp định thương mại với Mỹ (2001), Trung Quốc (2005), gia nhập WTO (2007), kí CPTPP (2008 theo Hình 23.3) và EVFTA (2020). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1986: Đại hội Đảng lần thứ VI mở đầu công cuộc Đổi mới toàn diện đất nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1991: Công cuộc Đổi mới tiếp tục phát triển trên các lĩnh vực từ năm 1991 đến nay. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 6. Việt Nam từ năm 1991 đến nay\".",
+          "quickSummaryNarration": "Giữa tâm điểm 1991, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Công nghiệp và dịch vụ trở thành ngành chủ lực (khoảng 70% tỉ trọng GDP năm 2020), nông nghiệp phát triển liên tục với mô hình cánh đồng mẫu lớn liên kết bốn nhà ở.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1991",
+            "subtext": "Mốc 1986: Đại hội Đảng lần thứ VI mở đầu công cuộc Đổi mới toàn diện đất nướ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1991",
+              "detail": "Từ năm 2008, Việt Nam đã ra khỏi nhóm nước và vùng lãnh thổ thu nhập thấp để gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp... việc tham gia Tổ chức Thương mại thế giới WTO (2007) là sự kiện quan trọng, mở ra giai đoạn hội nhập sâu vào nền kinh tế thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD (gấp 15 lần năm 1990, gần 20 lần năm 1991).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+          "durationSec": 74
+        },
+        {
+          "year": "1991",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Thành tựu về kinh tế và hội nhập quốc tế",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Thành tựu về kinh tế và hội nhập quốc tế — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1991–2020, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD (gấp 15 lần năm 1990, gần 20 lần năm 1991). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kinh tế tăng trưởng bền vững, chuyển dịch sang công nghiệp – dịch vụ và hội nhập sâu rộng qua WTO, EVFTA. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Chỉ ra được những thành tựu tiêu biểu (trên các lĩnh vực kinh tế, chính trị, xã hội, văn hoá, quốc phòng, an ninh,...) của công cuộc Đổi mới đất nước từ năm 1991 đến nay.",
+          "narration": "Khi khép lại chặng đường 1991–2020, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD (gấp 15 lần năm 1990, gần 20 lần năm 1991). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Kinh tế tăng trưởng bền vững, chuyển dịch sang công nghiệp – dịch vụ và hội nhập sâu rộng qua WTO, EVFTA. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Chỉ ra được những thành tựu tiêu biểu (trên các lĩnh vực kinh tế, chính trị, xã hội, văn hoá, quốc phòng, an ninh,...) của công cuộc Đổi mới đất nước từ năm 1991 đến nay.",
+          "quickSummaryNarration": "Khép lại chặng 1991, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD (gấp 15 lần năm 1990, gần 20 lần năm 1991).",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình q"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD (gấp 15 lần năm 1990, gần 20 lần năm 1991).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện kinh tế đối ngoại nào năm 2007 đã mở ra giai đoạn Việt Nam hội nhập sâu vào nền kinh tế thế giới? (Gợi ý thảo luận lớp học sau Chương 1. 1. Thành tựu về kinh tế và hội nhập quốc tế)",
+            "discussionHint": "Kinh tế tăng trưởng bền vững: GDP năm 2019 gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD (gấp 15 lần năm 1990, gần 20 lần năm 1991).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 120–121 (NXB Giáo dục Việt Nam) — Mục 1. Thành tựu về kinh tế",
+          "durationSec": 66
+        },
+        {
+          "year": "1993",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Thành tựu về chính trị và nâng cao uy tín quốc tế",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Thành tựu về chính trị và nâng cao uy tín quốc tế — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. 2. thành tựu về chính trị và nâng cao uy tín quốc tế, tôi — Trần Ngọc Ánh — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–2021. Sau gần 30 năm Đổi mới, Việt Nam giữ vững độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ; hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa trên nền tảng liên minh công nhân – nông dân – trí thức, phát huy vai trò giám sát, phản biện xã hội của Mặt trận Tổ quốc các cấp và nhân dân. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1993: Gia nhập Khu vực mậu dịch tự do ASEAN (AFTA). Ghi chép thực tế quanh tôi cho thấy rõ: *Từ năm 1991 đến nay, nền kinh tế của Việt Nam từng bước phát triển theo hướng hiện đại hoá như thế nào?*.",
+          "narration": "Bước sang chương 2. 2. thành tựu về chính trị và nâng cao uy tín quốc tế, tôi — Trần Ngọc Ánh — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–2021. Sau gần 30 năm Đổi mới, Việt Nam giữ vững độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ; hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa trên nền tảng liên minh công nhân – nông dân – trí thức, phát huy vai trò giám sát, phản biện xã hội của Mặt trận Tổ quốc các cấp và nhân dân. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1993: Gia nhập Khu vực mậu dịch tự do ASEAN (AFTA). Ghi chép thực tế quanh tôi cho thấy rõ: *Từ năm 1991 đến nay, nền kinh tế của Việt Nam từng bước phát triển theo hướng hiện đại hoá như thế nào?*.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước vào 1991–2021, tôi chứng kiến bối cảnh dẫn tới 2. thành tựu về chính trị và nâng cao uy tín quốc tế. Sau gần 30 năm Đổi mới, Việt Nam giữ vững độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ; hoàn thiện Nhà nước pháp.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/cat-ba/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1993",
+            "subtext": "Sau gần 30 năm Đổi mới, Việt Nam giữ vững độc lập, chủ quyền, thống nhất và "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1993",
+              "detail": "Sau gần 30 năm Đổi mới, Việt Nam giữ vững độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ; hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa trên nền tảng liên minh công nhân – nông dân – trí thức, phát huy vai trò giám sát, phản biện xã hội của Mặt trận Tổ quốc các cấp và nhân dân.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+          "durationSec": 66
+        },
+        {
+          "year": "1995",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Thành tựu về chính trị và nâng cao uy tín quốc tế",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Thành tựu về chính trị và nâng cao uy tín quốc tế — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1991–2021, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Lần đầu tiên trong lịch sử lập hiến, Hiến pháp năm 2013 ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1993: Gia nhập Khu vực mậu dịch tự do ASEAN (AFTA). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1995: Gia nhập ASEAN; kí hiệp định khung với EU. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2001: Kí hiệp định thương mại với Mỹ. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Từ năm 1991 đến nay, nền kinh tế Việt Nam tăng trưởng bền vững với quy mô ngày càng mở rộng. GDP năm 2019 gấp 12,5 lần so với năm 2001. GDP bình quân đầu người năm 2019 đạt 2 714 USD, gấp 15 lần so với năm 1990.",
+          "narration": "Giữa tâm điểm của 1991–2021, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Lần đầu tiên trong lịch sử lập hiến, Hiến pháp năm 2013 ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1993: Gia nhập Khu vực mậu dịch tự do ASEAN (AFTA). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1995: Gia nhập ASEAN; kí hiệp định khung với EU. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2001: Kí hiệp định thương mại với Mỹ. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Từ năm 1991 đến nay, nền kinh tế Việt Nam tăng trưởng bền vững với quy mô ngày càng mở rộng. GDP năm 2019 gấp 12,5 lần so với năm 2001. GDP bình quân đầu người năm 2019 đạt 2 714 USD, gấp 15 lần so với năm 1990.",
+          "quickSummaryNarration": "Giữa tâm điểm 1995, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Lần đầu tiên trong lịch sử lập hiến, Hiến pháp năm 2013 ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1995",
+            "subtext": "Mốc 1993: Gia nhập Khu vực mậu dịch tự do ASEAN (AFTA)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1995",
+              "detail": "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp (Khoản 3, Điều 2, Chương I của Hiến pháp năm 2013).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+          "durationSec": 73
+        },
+        {
+          "year": "2001",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Thành tựu về chính trị và nâng cao uy tín quốc tế",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Thành tựu về chính trị và nâng cao uy tín quốc tế — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1991–2021, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Đến năm 2020, Việt Nam thiết lập quan hệ ngoại giao với 189/193 quốc gia và vùng lãnh thổ, có quan hệ đối tác chiến lược, đối tác toàn diện với 30 nước (gồm 5 nước thường trực Hội đồng Bảo an Liên hợp quốc), đồng thời đảm nhận Chủ tịch ASEAN, Chủ tịch AIPA-41 và Uỷ viên không thường trực Hội đồng Bảo an Liên hợp quốc nhiệm kì 2020–2021. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hoàn thiện Nhà nước pháp quyền với Hiến pháp năm 2013 và mở rộng ngoại giao tới 189/193 quốc gia, vùng lãnh thổ. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Hình 23.2. Cánh đồng mẫu lớn ở tỉnh An Giang.",
+          "narration": "Khi khép lại chặng đường 1991–2021, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Đến năm 2020, Việt Nam thiết lập quan hệ ngoại giao với 189/193 quốc gia và vùng lãnh thổ, có quan hệ đối tác chiến lược, đối tác toàn diện với 30 nước (gồm 5 nước thường trực Hội đồng Bảo an Liên hợp quốc), đồng thời đảm nhận Chủ tịch ASEAN, Chủ tịch AIPA-41 và Uỷ viên không thường trực Hội đồng Bảo an Liên hợp quốc nhiệm kì 2020–2021. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hoàn thiện Nhà nước pháp quyền với Hiến pháp năm 2013 và mở rộng ngoại giao tới 189/193 quốc gia, vùng lãnh thổ. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Hình 23.2. Cánh đồng mẫu lớn ở tỉnh An Giang.",
+          "quickSummaryNarration": "Khép lại chặng 2001, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Từ năm 2008, vị thế thu nhập của Việt Nam có bước chuyển biến quan trọng nào? (Gợi ý thảo luận lớp học sau Chương 2. 2. Thành tựu về chính trị và nâng cao uy tín quốc tế)",
+            "discussionHint": "Từ năm 2008, Việt Nam ra khỏi nhóm thu nhập thấp, gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121 (NXB Giáo dục Việt Nam) — Mục 2. Thành tựu về chính trị",
+          "durationSec": 80
+        },
+        {
+          "year": "2005",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Thành tựu văn hoá – xã hội và giáo dục",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Thành tựu văn hoá – xã hội và giáo dục — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. 3. thành tựu văn hoá – xã hội và giáo dục, tôi — Trần Ngọc Ánh — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–2020. Đời sống nhân dân ổn định và nâng cao rõ rệt: GDP bình quân đầu người năm 2019 đạt 2 714 USD, gấp gần 20 lần so với năm 1991. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2005: Kí hiệp định thương mại với Trung Quốc. Ghi chép thực tế quanh tôi cho thấy rõ: 1993: Gia nhập khu vực mậu dịch tự do ASEAN (AFTA). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Tiếp nối công cuộc Đổi mới từ Đại hội VI (1986), giai đoạn từ năm 1991 đến nay chứng kiến bước phát triển vượt bậc của Việt Nam về tăng trưởng kinh tế, hội nhập quốc tế (AFTA, ASEAN, WTO, CPTPP, EVFTA), xây dựng Nhà nước pháp quyền với Hiến pháp 2013, nâng cao đời sống – giáo dục và bảo vệ vững chắc chủ quyền, hoà bình đất nước.",
+          "narration": "Bước sang chương 3. 3. thành tựu văn hoá – xã hội và giáo dục, tôi — Trần Ngọc Ánh — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–2020. Đời sống nhân dân ổn định và nâng cao rõ rệt: GDP bình quân đầu người năm 2019 đạt 2 714 USD, gấp gần 20 lần so với năm 1991. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2005: Kí hiệp định thương mại với Trung Quốc. Ghi chép thực tế quanh tôi cho thấy rõ: 1993: Gia nhập khu vực mậu dịch tự do ASEAN (AFTA). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Tiếp nối công cuộc Đổi mới từ Đại hội VI (1986), giai đoạn từ năm 1991 đến nay chứng kiến bước phát triển vượt bậc của Việt Nam về tăng trưởng kinh tế, hội nhập quốc tế (AFTA, ASEAN, WTO, CPTPP, EVFTA), xây dựng Nhà nước pháp quyền với Hiến pháp 2013, nâng cao đời sống – giáo dục và bảo vệ vững chắc chủ quyền, hoà bình đất nước.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước vào 1991–2020, tôi chứng kiến bối cảnh dẫn tới 3. thành tựu văn hoá – xã hội và giáo dục. Đời sống nhân dân ổn định và nâng cao rõ rệt: GDP bình quân đầu người năm 2019 đạt 2 714 USD, gấp gần 20 lần so với.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "2005",
+            "subtext": "Đời sống nhân dân ổn định và nâng cao rõ rệt: GDP bình quân đầu người năm 20"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2005",
+              "detail": "Đời sống nhân dân ổn định và nâng cao rõ rệt: GDP bình quân đầu người năm 2019 đạt 2 714 USD, gấp gần 20 lần so với năm 1991.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+          "durationSec": 78
+        },
+        {
+          "year": "2007",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Thành tựu văn hoá – xã hội và giáo dục",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Thành tựu văn hoá – xã hội và giáo dục — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1991–2020, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 2020, Việt Nam trở thành một trong 52 quốc gia có chỉ số phát triển con người cao. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2005: Kí hiệp định thương mại với Trung Quốc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2007: Gia nhập Tổ chức Thương mại thế giới (WTO). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: 1995: Gia nhập ASEAN; Kí hiệp định khung với EU. Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: 2001: Kí hiệp định thương mại với Mỹ. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Năm 2020, Việt Nam trở thành một trong 52 quốc gia có chỉ số phát triển con người cao. Quy mô giáo dục phát triển, từng bước đáp ứng yêu cầu về nguồn nhân lực chất lượng cao.”.",
+          "narration": "Giữa tâm điểm của 1991–2020, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Năm 2020, Việt Nam trở thành một trong 52 quốc gia có chỉ số phát triển con người cao. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2005: Kí hiệp định thương mại với Trung Quốc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2007: Gia nhập Tổ chức Thương mại thế giới (WTO). Thực tiễn diễn ra trước mắt chúng tôi khẳng định: 1995: Gia nhập ASEAN; Kí hiệp định khung với EU. Cùng thời điểm đó, tôi tiếp tục ghi nhận thêm diễn biến quan trọng: 2001: Kí hiệp định thương mại với Mỹ. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Năm 2020, Việt Nam trở thành một trong 52 quốc gia có chỉ số phát triển con người cao. Quy mô giáo dục phát triển, từng bước đáp ứng yêu cầu về nguồn nhân lực chất lượng cao.”.",
+          "quickSummaryNarration": "Giữa tâm điểm 2007, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Năm 2020, Việt Nam trở thành một trong 52 quốc gia có chỉ số phát triển con người cao. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "2007",
+            "subtext": "Mốc 2005: Kí hiệp định thương mại với Trung Quốc."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 2007",
+              "detail": "Năm 2020, Việt Nam trở thành một trong 52 quốc gia có chỉ số phát triển con người cao. Quy mô giáo dục phát triển, từng bước đáp ứng yêu cầu về nguồn nhân lực chất lượng cao.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phát triển với mô hình liên kết bốn nhà (nhà nông – doanh nghiệp – nhà nước – nhà khoa học).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+          "durationSec": 74
+        },
+        {
+          "year": "2007",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Thành tựu văn hoá – xã hội và giáo dục",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "3. Thành tựu văn hoá – xã hội và giáo dục — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1991–2020, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quy mô giáo dục mở rộng, đáp ứng yêu cầu nguồn nhân lực chất lượng cao: năm 2010 đạt chuẩn phổ cập giáo dục Trung học cơ sở; tỉ lệ huy động trẻ 6 tuổi vào lớp 1 đạt 99% (đứng thứ 2 ASEAN, sau Xin-ga-po); tỉ lệ học sinh đi học và đạt chuẩn Chương trình Tiểu học sau 5 năm đạt 92,08%, đứng đầu khối ASEAN. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phát triển với mô hình liên kết bốn nhà (nhà nông – doanh nghiệp – nhà nước – nhà khoa học). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nâng cao đời sống, phổ cập THCS (2010) và vươn lên nhóm 52 quốc gia có chỉ số phát triển con người cao (2020).",
+          "narration": "Khi khép lại chặng đường 1991–2020, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quy mô giáo dục mở rộng, đáp ứng yêu cầu nguồn nhân lực chất lượng cao: năm 2010 đạt chuẩn phổ cập giáo dục Trung học cơ sở; tỉ lệ huy động trẻ 6 tuổi vào lớp 1 đạt 99% (đứng thứ 2 ASEAN, sau Xin-ga-po); tỉ lệ học sinh đi học và đạt chuẩn Chương trình Tiểu học sau 5 năm đạt 92,08%, đứng đầu khối ASEAN. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phát triển với mô hình liên kết bốn nhà (nhà nông – doanh nghiệp – nhà nước – nhà khoa học). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nâng cao đời sống, phổ cập THCS (2010) và vươn lên nhóm 52 quốc gia có chỉ số phát triển con người cao (2020).",
+          "quickSummaryNarration": "Khép lại chặng 2007, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phát triển với mô hình liên kết bốn nhà (nhà nông – doanh nghiệp – nhà nước – nhà khoa.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/cat-ba/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phá"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phát triển với mô hình liên kết bốn nhà (nhà nông – doanh nghiệp – nhà nước – nhà khoa học).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Điểm mới lần đầu tiên trong lịch sử lập hiến Việt Nam được ghi nhận tại Khoản 3, Điều 2, Chương I của Hiến pháp năm 2013 là gì? (Gợi ý thảo luận lớp học sau Chương 3. 3. Thành tựu văn hoá – xã hội và giáo dục)",
+            "discussionHint": "Công nghiệp và dịch vụ chiếm khoảng 70% tỉ trọng GDP (2020); nông nghiệp phát triển với mô hình liên kết bốn nhà (nhà nông – doanh nghiệp – nhà nước – nhà khoa học).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 121–122 (NXB Giáo dục Việt Nam) — Mục 3. Thành tựu văn hoá – xã hội",
+          "durationSec": 74
+        },
+        {
+          "year": "2008",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Thành tựu về quốc phòng – an ninh",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "4. Thành tựu về quốc phòng – an ninh — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. 4. thành tựu về quốc phòng – an ninh, tôi — Trần Ngọc Ánh — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–2023. Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của Việt Nam. An ninh chính trị, trật tự an toàn xã hội và an toàn cho các sự kiện chính trị quan trọng tổ chức tại Việt Nam luôn được bảo đảm. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2008: Gia nhập nhóm nước thu nhập trung bình thấp; kí hiệp định CPTPP (theo Hình 23.3). Ghi chép thực tế quanh tôi cho thấy rõ: *Hãy nêu các biểu hiện cho thấy Việt Nam đạt được sự ổn định chính trị và nâng cao uy tín trên trường quốc tế. Em có nhận xét gì về nguyên tắc “kiểm soát quyền lực” được khẳng định trong Hiến pháp năm 2013?*.",
+          "narration": "Bước sang chương 4. 4. thành tựu về quốc phòng – an ninh, tôi — Trần Ngọc Ánh — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–2023. Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của Việt Nam. An ninh chính trị, trật tự an toàn xã hội và an toàn cho các sự kiện chính trị quan trọng tổ chức tại Việt Nam luôn được bảo đảm. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2008: Gia nhập nhóm nước thu nhập trung bình thấp; kí hiệp định CPTPP (theo Hình 23.3). Ghi chép thực tế quanh tôi cho thấy rõ: *Hãy nêu các biểu hiện cho thấy Việt Nam đạt được sự ổn định chính trị và nâng cao uy tín trên trường quốc tế. Em có nhận xét gì về nguyên tắc “kiểm soát quyền lực” được khẳng định trong Hiến pháp năm 2013?*.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước vào 1991–2023, tôi chứng kiến bối cảnh dẫn tới 4. thành tựu về quốc phòng – an ninh. Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của Việt Nam.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "2008",
+            "subtext": "Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2008",
+              "detail": "Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 69
+        },
+        {
+          "year": "2010",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Thành tựu về quốc phòng – an ninh",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "4. Thành tựu về quốc phòng – an ninh — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1991–2023, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nền quốc phòng được hiện đại hoá, năng lực chiến đấu của quân đội được nâng cao (tiêu biểu là lực lượng tàu ngầm của Hải quân Việt Nam tại vịnh Cam Ranh, Khánh Hoà) và xây dựng thành công cơ chế hợp tác quốc phòng, an ninh đa phương. Năm 2023, Việt Nam tăng 4 hạng về chỉ số hoà bình, lên vị trí 41/163 quốc gia và vùng lãnh thổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2008: Gia nhập nhóm nước thu nhập trung bình thấp; kí hiệp định CPTPP (theo Hình 23.3). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2010: Đạt chuẩn phổ cập giáo dục Trung học cơ sở. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2013: Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực”.",
+          "narration": "Giữa tâm điểm của 1991–2023, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nền quốc phòng được hiện đại hoá, năng lực chiến đấu của quân đội được nâng cao (tiêu biểu là lực lượng tàu ngầm của Hải quân Việt Nam tại vịnh Cam Ranh, Khánh Hoà) và xây dựng thành công cơ chế hợp tác quốc phòng, an ninh đa phương. Năm 2023, Việt Nam tăng 4 hạng về chỉ số hoà bình, lên vị trí 41/163 quốc gia và vùng lãnh thổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2008: Gia nhập nhóm nước thu nhập trung bình thấp; kí hiệp định CPTPP (theo Hình 23.3). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2010: Đạt chuẩn phổ cập giáo dục Trung học cơ sở. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2013: Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực”.",
+          "quickSummaryNarration": "Giữa tâm điểm 2010, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Nền quốc phòng được hiện đại hoá, năng lực chiến đấu của quân đội được nâng cao (tiêu biểu là lực lượng tàu ngầm của Hải quân Việt Nam tại vịnh Cam Ranh, Khánh Hoà).",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "2010",
+            "subtext": "Mốc 2008: Gia nhập nhóm nước thu nhập trung bình thấp; kí hiệp định CPTPP (t"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 2010",
+              "detail": "Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ của Tổ quốc là thành tựu cơ bản nhất của Việt Nam... Năm 2023, Việt Nam nằm trong nhóm các quốc gia cải thiện thứ hạng về chỉ số hoà bình, tăng 4 hạng lên vị trí 41/163 quốc gia và vùng lãnh thổ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001), Trung Quốc (2005), WTO (2007), CPTPP (2008 theo Hình 23.3), EVFTA (2020).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 72
+        },
+        {
+          "year": "2013",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Thành tựu về quốc phòng – an ninh",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "4. Thành tựu về quốc phòng – an ninh — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1991–2023, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001), Trung Quốc (2005), WTO (2007), CPTPP (2008 theo Hình 23.3), EVFTA (2020). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Bảo vệ vững chắc chủ quyền Tổ quốc, hiện đại hoá quân đội và đạt vị trí 41/163 về chỉ số hoà bình năm 2023. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Lần đầu tiên trong lịch sử lập hiến Việt Nam, nguyên tắc “kiểm soát quyền lực” được ghi nhận trong Hiến pháp bằng quy định: “Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp” (Theo Khoản 3, Điều 2, Chương I của *Hiến pháp* năm 2013).",
+          "narration": "Khi khép lại chặng đường 1991–2023, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001), Trung Quốc (2005), WTO (2007), CPTPP (2008 theo Hình 23.3), EVFTA (2020). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Bảo vệ vững chắc chủ quyền Tổ quốc, hiện đại hoá quân đội và đạt vị trí 41/163 về chỉ số hoà bình năm 2023. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Lần đầu tiên trong lịch sử lập hiến Việt Nam, nguyên tắc “kiểm soát quyền lực” được ghi nhận trong Hiến pháp bằng quy định: “Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp” (Theo Khoản 3, Điều 2, Chương I của *Hiến pháp* năm 2013).",
+          "quickSummaryNarration": "Khép lại chặng 2013, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001), Trung Quốc (2005), WTO (2007), CPTPP (2008 theo Hình 23.3), EVFTA (2020).",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001)"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001), Trung Quốc (2005), WTO (2007), CPTPP (2008 theo Hình 23.3), EVFTA (2020).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Chỉ số giáo dục phổ thông nào của Việt Nam được SGK ghi nhận đứng đầu khối ASEAN? (Gợi ý thảo luận lớp học sau Chương 4. 4. Thành tựu về quốc phòng – an ninh)",
+            "discussionHint": "Hội nhập kinh tế quốc tế sâu rộng: AFTA (1993), ASEAN & EU (1995), Mỹ (2001), Trung Quốc (2005), WTO (2007), CPTPP (2008 theo Hình 23.3), EVFTA (2020).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 78
+        },
+        {
+          "year": "2019",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — công cuộc đổi mới từ năm 1991 đến nay, tôi — Trần Ngọc Ánh — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–nay. Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của Việt Nam. An ninh chính trị, trật tự an toàn xã hội và an toàn cho các sự kiện chính trị quan trọng tổ chức tại Việt Nam luôn được bảo đảm. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2019: GDP gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD. Ghi chép thực tế quanh tôi cho thấy rõ: Đời sống của người dân ổn định và nâng cao. GDP bình quân đầu người năm 2019 đạt 2 714 USD, gấp gần 20 lần so với năm 1991. Từ năm 2008, Việt Nam đã ra khỏi nhóm nước và vùng lãnh thổ thu nhập thấp để gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — công cuộc đổi mới từ năm 1991 đến nay, tôi — Trần Ngọc Ánh — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1991–nay. Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của Việt Nam. An ninh chính trị, trật tự an toàn xã hội và an toàn cho các sự kiện chính trị quan trọng tổ chức tại Việt Nam luôn được bảo đảm. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2019: GDP gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD. Ghi chép thực tế quanh tôi cho thấy rõ: Đời sống của người dân ổn định và nâng cao. GDP bình quân đầu người năm 2019 đạt 2 714 USD, gấp gần 20 lần so với năm 1991. Từ năm 2008, Việt Nam đã ra khỏi nhóm nước và vùng lãnh thổ thu nhập thấp để gia nhập nhóm nước và vùng lãnh thổ thu nhập trung bình thấp.",
+          "quickSummaryNarration": "Tôi là Trần Ngọc Ánh: bước vào 1991–nay, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — công cuộc đổi mới từ năm 1991 đến nay. Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dinh-doc-lap/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "2019",
+            "subtext": "Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2019",
+              "detail": "Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ là thành tựu cơ bản nhất của Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 78
+        },
+        {
+          "year": "2020",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1991–nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nền quốc phòng được hiện đại hoá, năng lực chiến đấu của quân đội được nâng cao (tiêu biểu là lực lượng tàu ngầm của Hải quân Việt Nam tại vịnh Cam Ranh, Khánh Hoà) và xây dựng thành công cơ chế hợp tác quốc phòng, an ninh đa phương. Năm 2023, Việt Nam tăng 4 hạng về chỉ số hoà bình, lên vị trí 41/163 quốc gia và vùng lãnh thổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2019: GDP gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2020: Kí EVFTA; công nghiệp và dịch vụ chiếm khoảng 70% GDP; quan hệ ngoại giao với 189/193 nước; thuộc top 52 nước có chỉ số phát triển con người cao. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2023: Tăng 4 hạng về chỉ số hoà bình, lên vị trí 41/163 quốc gia và vùng lãnh thổ.",
+          "narration": "Giữa tâm điểm của 1991–nay, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Nền quốc phòng được hiện đại hoá, năng lực chiến đấu của quân đội được nâng cao (tiêu biểu là lực lượng tàu ngầm của Hải quân Việt Nam tại vịnh Cam Ranh, Khánh Hoà) và xây dựng thành công cơ chế hợp tác quốc phòng, an ninh đa phương. Năm 2023, Việt Nam tăng 4 hạng về chỉ số hoà bình, lên vị trí 41/163 quốc gia và vùng lãnh thổ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2019: GDP gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2020: Kí EVFTA; công nghiệp và dịch vụ chiếm khoảng 70% GDP; quan hệ ngoại giao với 189/193 nước; thuộc top 52 nước có chỉ số phát triển con người cao. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2023: Tăng 4 hạng về chỉ số hoà bình, lên vị trí 41/163 quốc gia và vùng lãnh thổ.",
+          "quickSummaryNarration": "Giữa tâm điểm 2020, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Nền quốc phòng được hiện đại hoá, năng lực chiến đấu của quân đội được nâng cao (tiêu biểu là lực lượng tàu ngầm của Hải quân Việt Nam tại vịnh Cam Ranh, Khánh Hoà).",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/cat-ba/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "2020",
+            "subtext": "Mốc 2019: GDP gấp 12,5 lần năm 2001; GDP bình quân đầu người đạt 2 714 USD."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 2020",
+              "detail": "Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ của Tổ quốc là thành tựu cơ bản nhất của Việt Nam... Năm 2023, Việt Nam nằm trong nhóm các quốc gia cải thiện thứ hạng về chỉ số hoà bình, tăng 4 hạng lên vị trí 41/163 quốc gia và vùng lãnh thổ.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 81
+        },
+        {
+          "year": "2023",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1991–nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Bảo vệ vững chắc chủ quyền Tổ quốc, hiện đại hoá quân đội và đạt vị trí 41/163 về chỉ số hoà bình năm 2023. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ của Tổ quốc là thành tựu cơ bản nhất của Việt Nam. Bên cạnh đó, vấn đề an ninh chính trị, trật tự an toàn xã hội, an toàn cho các sự kiện chính trị quan trọng tổ chức tại Việt Nam được đảm bảo.",
+          "narration": "Khi khép lại chặng đường 1991–nay, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Bảo vệ vững chắc chủ quyền Tổ quốc, hiện đại hoá quân đội và đạt vị trí 41/163 về chỉ số hoà bình năm 2023. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Bảo vệ vững chắc độc lập, chủ quyền và toàn vẹn lãnh thổ của Tổ quốc là thành tựu cơ bản nhất của Việt Nam. Bên cạnh đó, vấn đề an ninh chính trị, trật tự an toàn xã hội, an toàn cho các sự kiện chính trị quan trọng tổ chức tại Việt Nam được đảm bảo.",
+          "quickSummaryNarration": "Khép lại chặng 2023, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-23-cong-cuoc-doi-moi-1991-nay.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” gi"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Theo SGK Bài 23, thành tựu cơ bản nhất của Việt Nam trong lĩnh vực quốc phòng – an ninh từ năm 1991 đến nay là gì? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Công cuộc Đổi mới từ năm 1991 đến nay)",
+            "discussionHint": "Hiến pháp năm 2013 lần đầu tiên ghi nhận nguyên tắc “kiểm soát quyền lực” giữa các cơ quan lập pháp, hành pháp, tư pháp.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 23, trang 122 (NXB Giáo dục Việt Nam) — Mục 4. Thành tựu về quốc phòng – an ninh",
+          "durationSec": 72
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 18,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 7,
+    "totalMin": 40
   }
 }
