@@ -19,6 +19,7 @@
 
 ### 1.3. Hiệu Năng Mượt `>= 30 FPS` & Main-Thread Safety
 - Mọi trải nghiệm 3D Diorama (Three.js) phải duy trì **`>= 30 FPS`** trên thiết bị học sinh cấu hình thấp, hoặc tự động hạ cấp sang **2D Fallback** mượt mà thông qua Adaptive Rendering (`enableAdaptiveRender`) và Demand Rendering (chỉ render khi khung hình/tương tác thay đổi).
+- **Chuẩn Video Storytime POV 40 phút & Chế độ Kết hợp 3D + POV (Skill v3.0):** Mọi bài học đều sở hữu kịch bản kể chuyện góc nhìn thứ nhất 15–18 phân cảnh (5–6 Chương × 3 Nhịp + Điểm dừng thảo luận chuẩn tiết học 40 phút) hiển thị trên sân khấu **Full-Bleed Cinema 16:9** (dải tiến trình 3.5px sát mép trên, menu viên nang góc trên phải, không thanh nav đáy, 0 `backdrop-blur`, 100% ảnh minh họa thật). Đối với bài có Sa bàn 3D, tab mặc định luôn là **Sa bàn 3D** và hỗ trợ chuyển mượt sang **Video Kể chuyện POV (40p)** qua `React.lazy()` (xem chi tiết tại `.agent/skills/cham-su-storytime-pov-video/SKILL.md`).
 - **Cấm đặt tác vụ AI/chấm điểm/xử lý đồ thị nặng trên Main Thread**: Toàn bộ suy luận Edge AI, đánh giá Micro-Rubric, tổng hợp giọng nói On-Device TTS và tìm kiếm/truy vấn nặng phải offload sang **Web Worker** (`enableEdgeAiWorker`, `enableOnDeviceTts`).
 
 ### 1.4. Chi Phí Biên AI/TTS Gần Bằng 0 & Zero-PII
