@@ -7,6 +7,7 @@
  */
 
 export const FEATURE_FLAG_KEYS = [
+  'enableAtlasRelief',
   'enableAdaptiveRender',
   'enableMotionOptimization',
   'enableOfflinePwa',
@@ -25,6 +26,7 @@ export type FeatureFlags = Record<FeatureFlagKey, boolean>;
 export const FEATURE_FLAGS_STORAGE_KEY = 'cham_su_feature_flags_v1';
 
 export const DEFAULT_FEATURE_FLAGS: Readonly<FeatureFlags> = Object.freeze({
+  enableAtlasRelief: true,
   enableAdaptiveRender: true,
   enableMotionOptimization: true,
   enableOfflinePwa: true,

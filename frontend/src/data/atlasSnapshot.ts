@@ -1,9 +1,5 @@
-import compiledAtlasJson from '@content/compiled/atlas.json';
-import type { CompiledAtlas } from '@schemas/index';
+import { loadCompiledAtlas } from './contentLoader';
 
-/**
- * Synchronous snapshot of the compiled Atlas JSON for use strictly inside the lazy
- * Atlas route chunk (`features/atlas/`). Kept separate from `contentLoader.ts` so
- * initial classroom/landing bundles never pull Atlas data into initial JS.
- */
-export const COMPILED_ATLAS = compiledAtlasJson as unknown as CompiledAtlas;
+// Only imported inside the lazy Atlas route. Share the loader's cached dataset
+// with the metrics panel and its offline fallback instead of bundling it twice.
+export const COMPILED_ATLAS = await loadCompiledAtlas();

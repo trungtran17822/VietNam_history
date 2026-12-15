@@ -10,7 +10,8 @@ import { join } from 'node:path';
 import { PNG } from 'pngjs';
 import { PUBLIC, cached } from './lib.mjs';
 
-export const BBOX = { west: 101.5, east: 117.5, south: 7.0, north: 24.0 }; // keep in sync with scene.ts
+import BBOX from '../../frontend/src/content/atlas/viewport.json' with { type: 'json' };
+export { BBOX };
 export const MAX_H = 3200, MAX_D = 5000;
 const Z = 7, W = 1024;
 const LAT0 = (BBOX.north + BBOX.south) / 2;
