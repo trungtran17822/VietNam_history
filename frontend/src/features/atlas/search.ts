@@ -115,7 +115,7 @@ export function searchProvinces(list: Province[], query: string): Hit<Province>[
 
 // --- URL state: #/atlas?place=<id>&kind=a,b&q=<text>
 
-export interface AtlasState { place?: string; kinds: Kind[]; q: string }
+export interface AtlasState { region?: string; place?: string; kinds: Kind[]; q: string }
 
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const KIND_IDS = new Set<string>(KINDS.map((k) => k.id));
@@ -127,18 +127,20 @@ export function decodeAtlasState(raw: URLSearchParams | string | Record<string, 
     const v = params ? params.get(k) : (raw as Record<string, unknown>)[k];
     return Array.isArray(v) ? v.join(',') : v == null ? '' : String(v);
   };
+  const region = get('region').normalize('NFC').slice(0, 40);
   const place = get('place');
   const kinds = [...new Set(get('kind').split(',').filter((k) => KIND_IDS.has(k)))] as Kind[];
-  return { place: ID.test(place) ? place : undefined, kinds, q: get('q').normalize('NFC').slice(0, 80) };
+  return { ...(region ? { region } : {}), place: ID.test(place) ? place : undefined, kinds, q: get('q').normalize('NFC').slice(0, 80) };
 }
 
 /** The URL form: what TanStack Router's validateSearch returns and `navigate({ search })` takes. */
-export interface AtlasSearch { place?: string; kind?: string; q?: string }
+export interface AtlasSearch { region?: string; place?: string; kind?: string; q?: string }
 
 /** Empty values are dropped so URLs stay short. */
 export function encodeAtlasState(state: Partial<AtlasState>): AtlasSearch {
   const out: AtlasSearch = {};
   if (state.place) out.place = state.place;
+  if (state.region) out.region = state.region;
   if (state.kinds?.length) out.kind = state.kinds.join(',');
   if (state.q?.trim()) out.q = state.q.trim();
   return out;

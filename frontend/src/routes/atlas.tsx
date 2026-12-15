@@ -1,8 +1,10 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { lazy, Suspense, useCallback } from 'react';
+import { isFeatureEnabled } from '../config/featureFlags';
 import { requireUser } from '../lib/guards';
 import { decodeAtlasState, encodeAtlasState, type AtlasSearch } from '../features/atlas/search';
 
+const LazyAtlasWorkspace = lazy(() => import('../features/atlas/AtlasWorkspace'));
 const LazyIllustrationAtlas = lazy(() =>
   import('../features/atlas/IllustrationAtlas').then((m) => ({ default: m.IllustrationAtlas }))
 );
@@ -15,7 +17,7 @@ function AtlasSkeleton() {
     >
       <div className="h-12 w-12 animate-pulse rounded-full border-4 border-[#0A2920]/20 border-t-[#0A2920]" />
       <p className="font-serif text-lg font-semibold text-[#0A2920]">Đang tải Atlas Lịch sử & Địa lí Việt Nam…</p>
-      <p className="text-xs text-[#0A2920]/70">34 tỉnh thành · 127 di tích · Quần đảo Hoàng Sa & Trường Sa</p>
+      <p className="text-xs text-[#0A2920]/70">Đang chuẩn bị bản đồ và danh sách địa danh.</p>
     </main>
   );
 }
@@ -28,13 +30,14 @@ export const Route = createFileRoute('/atlas')({
 });
 
 function AtlasRoute() {
+  const View = isFeatureEnabled('enableAtlasRelief') ? LazyAtlasWorkspace : LazyIllustrationAtlas;
   const navigate = Route.useNavigate();
   const onSearch = useCallback((search: AtlasSearch, replace?: boolean) => {
     void navigate({ search, replace, resetScroll: false, viewTransition: false });
   }, [navigate]);
   return (
     <Suspense fallback={<AtlasSkeleton />}>
-      <LazyIllustrationAtlas search={Route.useSearch()} onSearch={onSearch} />
+      <View search={Route.useSearch()} onSearch={onSearch} />
     </Suspense>
   );
 }
