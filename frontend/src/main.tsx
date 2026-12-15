@@ -2,6 +2,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { RouterProvider, createHashHistory, createRouter } from '@tanstack/react-router';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
+import { isFeatureEnabled } from './config/featureFlags';
 import { initStorage } from './lib/storage';
 import { routeTree } from './routeTree.gen';
 import './styles.css';
@@ -94,12 +95,24 @@ async function start() {
 }
 start();
 
-// CS-04: cache the app shell so a second visit (or a whole class opening the same lesson) loads from the device.
-// Only in a production build: the dev server must never serve a stale page.
-if (import.meta.env.PROD && 'serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
+// CS-04 + Phase 4 + Phase 10: cache the app shell & verified compiled packs when enableOfflinePwa is enabled.
+// Only register Service Worker in Secure Contexts (HTTPS / localhost); on HTTP LAN (`http://192.168.x.x`),
+// the app gracefully degrades to IndexedDB Offline Cache without throwing or warning.
+if (
+  import.meta.env.PROD &&
+  isFeatureEnabled('enableOfflinePwa') &&
+  typeof window !== 'undefined' &&
+  window.isSecureContext &&
+  'serviceWorker' in navigator
+) {
+  const registerSw = () => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {
-      /* no service worker (private mode, old browser): the app works without it */
+      /* Graceful fallback: LAN Offline (IndexedDB) remains active */
     });
-  });
+  };
+  if (document.readyState === 'complete') {
+    registerSw();
+  } else {
+    window.addEventListener('load', registerSw, { once: true });
+  }
 }

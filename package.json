@@ -23,7 +23,16 @@
     "atlas:test": "node --test tests/atlas/*.test.mjs",
     "atlas:harness": "vite --config scripts/atlas/harness/vite.config.mjs",
     "atlas:shoot": "node scripts/atlas/harness/shoot.mjs",
-    "atlas:review": "node scripts/atlas/photo-review.mjs"
+    "atlas:review": "node scripts/atlas/photo-review.mjs",
+    "build:index": "node scripts/build-knowledge-graph.mjs && node scripts/build-semantic-index.mjs && node scripts/build-practice-bank.mjs && node tools/content-compiler/generate-tts-manifest.mjs",
+    "verify:content": "npm run build:index && node scripts/generate-checksums.mjs && node scripts/validate-content.mjs",
+    "verify:adversarial": "node scripts/run-adversarial-tests.mjs",
+    "verify:eval": "node scripts/eval-ai-quality.mjs",
+    "verify:edge-contract": "node scripts/verify-edge-runtime-contract.mjs",
+    "verify:all": "npm run verify:content && npm run verify:adversarial && npm run verify:eval && npx tsc -p frontend/tsconfig.json && npx tsc -p tsconfig.json && npm run build && npm run budget && node scripts/validate-content.mjs --post-build && npm run verify:edge-contract",
+    "bench:load": "node scripts/load-sim.mjs",
+    "bench:classroom": "node scripts/load-sim.mjs --url=http://localhost:4173 --ccu=100 --profile=classroom",
+    "relay:lan": "node tools/lan-relay/server.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.49.1",
@@ -35,6 +44,7 @@
     "@vitejs/plugin-react": "6.2.1",
     "pngjs": "7.0.0",
     "polygon-clipping": "0.15.7",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.5",
     "topojson-client": "3.1.0",
     "topojson-server": "3.0.1",

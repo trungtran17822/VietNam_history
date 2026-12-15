@@ -7,6 +7,7 @@ import { comparisonRows } from './comparison';
 import { MODE_LABELS, isTimelineMode, modeLabel, playabilityIssues, validateLesson, type Lesson } from './lesson-schema';
 import { chapterAt, computeLessonDuration, sectionProgress, stageBoundaries, stepAt, stepProgress, timelineSteps } from './timeline';
 import { nfc, today } from './text';
+import { getBundledLessonIds } from '../data/contentLoader';
 
 const memory = new Map<string, string>();
 Object.assign(globalThis, {
@@ -159,7 +160,7 @@ describe('storage', () => {
 
   test('a fresh browser is seeded with every bundled lesson', async () => {
     await storage.initStorage();
-    expect(storage.getAllLessons().map((l) => l.id).sort()).toEqual(Object.keys(lessonFiles).map((p) => p.split('/').pop()!.replace('.json', '')).sort());
+    expect(storage.getAllLessons().map((l) => l.id).sort()).toEqual([...getBundledLessonIds()].sort());
   });
 
   test('v1 data migrates once: bundled content wins, the teacher plan and own lessons stay', async () => {
@@ -175,8 +176,10 @@ describe('storage', () => {
     expect(ownAfter.factions!.a.color).toBe('#111111');
     expect(ownAfter.simulation!.scene.terrain).toBe('plain');
     // v1 knew the other seeds; they were absent here, so the teacher had deleted them: they stay deleted.
-    // Lessons added after v1 (Điện Biên Phủ, 1975, the four SGK lessons) are new to this browser and arrive.
-    expect(storage.getAllLessons().map((l) => l.id).sort()).toEqual([...SGK_IDS, 'chien-dich-ho-chi-minh-1975', 'dien-bien-phu-1954', 'lesson-abc', 'ngoc-hoi-ha-hoi-1789']);
+    // Lessons added after v1 (Điện Biên Phủ, 1975, and the compiled Grade-9 SGK lessons) arrive.
+    const deletedV1Seeds = new Set(['rach-gam-xoai-mut-1785', 'chi-lang-xuong-giang-1427', 'khang-chien-mong-nguyen-vuon-khong']);
+    const expectedMigratedIds = [...getBundledLessonIds().filter((id) => !deletedV1Seeds.has(id)), 'lesson-abc'].sort();
+    expect(storage.getAllLessons().map((l) => l.id).sort()).toEqual(expectedMigratedIds);
     const once = memory.get(storage.STORAGE_KEY);
     await storage.initStorage();
     expect(memory.get(storage.STORAGE_KEY)).toBe(once);

@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "3.0.0",
+  "standard": "cham-su-storytime-pov-video v3.0 (40-Minute Full-Bleed Cinema POV & 3D Hybrid Companion)",
+  "totalLessons": 31,
+  "hybrid3dPlusPovCount": 12,
+  "fullPov40mCount": 19,
+  "batchSize": 4,
+  "batches": [
+    {
+      "batch": 1,
+      "range": "1-4",
+      "status": "done",
+      "lessons": [
+        {
+          "id": "bai-1-lien-xo",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "A-lếch-xây",
+          "scenes40m": 15,
+          "avgWords": 177,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-2-chau-au-my",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Cla-ra Mơ-lơ",
+          "scenes40m": 15,
+          "avgWords": 183,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-3-chau-a",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Trần Minh Hải",
+          "scenes40m": 15,
+          "avgWords": 186,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Éc-nét Vô-lơ",
+          "scenes40m": 15,
+          "avgWords": 176,
+          "estimatedTotalMin": 40
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "range": "5-8",
+      "status": "done",
+      "lessons": [
+        {
+          "id": "bai-5-phong-trao-1918-1930",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Nguyễn Văn Tâm",
+          "scenes40m": 15,
+          "avgWords": 179,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Lê Thanh Sơn",
+          "scenes40m": 15,
+          "avgWords": 185,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-7-phong-trao-1930-1939",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Hoàng Thị Mai",
+          "scenes40m": 15,
+          "avgWords": 184,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-8-cach-mang-thang-tam-1945",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Phạm Quốc Hùng",
+          "scenes40m": 15,
+          "avgWords": 182,
+          "estimatedTotalMin": 40
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "range": "9-12",
+      "status": "done",
+      "lessons": [
+        {
+          "id": "bai-9-chien-tranh-lanh",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Hăng-ri Đu-pông",
+          "scenes40m": 15,
+          "avgWords": 178,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-10-lien-xo-dong-au-1945-1991",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "I-ri-na Pê-trô-va",
+          "scenes40m": 15,
+          "avgWords": 183,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-11-my-tay-au-1945-1991",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Đa-vít Lô-ren",
+          "scenes40m": 15,
+          "avgWords": 181,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-12-my-la-tinh-1945-1991",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Cát-lốt Mên-đét",
+          "scenes40m": 15,
+          "avgWords": 183,
+          "estimatedTotalMin": 40
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "range": "13-16",
+      "status": "done",
+      "lessons": [
+        {
+          "id": "bai-13-chau-a-1945-1991",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Kên-ji Ta-na-ka",
+          "scenes40m": 15,
+          "avgWords": 184,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Trần Thị Lan",
+          "scenes40m": 15,
+          "avgWords": 179,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-15-khang-chien-chong-phap-1946-1950",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Vũ Đình Khang",
+          "scenes40m": 15,
+          "avgWords": 177,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-16-khang-chien-chong-phap-1951-1954",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Nguyễn Minh Tuấn",
+          "scenes40m": 15,
+          "avgWords": 167,
+          "estimatedTotalMin": 40
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "range": "17-20",
+      "status": "done",
+      "lessons": [
+        {
+          "id": "bai-17-viet-nam-1954-1965",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Lê Thị Hoa",
+          "scenes40m": 15,
+          "avgWords": 178,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-18-viet-nam-1965-1975",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Trương Quang Dũng",
+          "scenes40m": 15,
+          "avgWords": 180,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-19-viet-nam-1976-1991",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Đặng Văn Bình",
+          "scenes40m": 15,
+          "avgWords": 179,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Nguyễn Thu Hà",
+          "scenes40m": 15,
+          "avgWords": 178,
+          "estimatedTotalMin": 40
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "range": "21-24",
+      "status": "done",
+      "lessons": [
+        {
+          "id": "bai-21-nga-my-1991-nay",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "An-na Va-xi-li-ê-va",
+          "scenes40m": 15,
+          "avgWords": 183,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-22-chau-a-1991-nay",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Phạm Gia Bảo",
+          "scenes40m": 15,
+          "avgWords": 180,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-23-cong-cuoc-doi-moi-1991-nay",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Trần Ngọc Ánh",
+          "scenes40m": 15,
+          "avgWords": 179,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "bai-24-cach-mang-khkt-toan-cau-hoa",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Lê Minh Khôi",
+          "scenes40m": 15,
+          "avgWords": 186,
+          "estimatedTotalMin": 40
+        }
+      ]
+    },
+    {
+      "batch": 7,
+      "range": "25-28",
+      "status": "done",
+      "lessons": [
+        {
+          "id": "chu-de-3-chu-quyen-bien-dong",
+          "mode": "full_pov_40m",
+          "status": "done",
+          "narrator": "Nguyễn Hải Nam",
+          "scenes40m": 15,
+          "avgWords": 186,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "dien-bien-phu-1954",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Hoàng Văn Chiến",
+          "scenes40m": 15,
+          "avgWords": 172,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "chien-dich-ho-chi-minh-1975",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Nguyễn Văn Hùng",
+          "scenes40m": 15,
+          "avgWords": 178,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "ngoc-hoi-ha-hoi-1789",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Bùi Văn Long",
+          "scenes40m": 15,
+          "avgWords": 173,
+          "estimatedTotalMin": 40
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "range": "29-31",
+      "status": "done",
+      "lessons": [
+        {
+          "id": "rach-gam-xoai-mut-1785",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Trần Văn Đạt",
+          "scenes40m": 15,
+          "avgWords": 166,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "chi-lang-xuong-giang-1427",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Lê Đình Kiên",
+          "scenes40m": 18,
+          "avgWords": 174,
+          "estimatedTotalMin": 40
+        },
+        {
+          "id": "khang-chien-mong-nguyen-vuon-khong",
+          "mode": "hybrid_3d_plus_pov",
+          "status": "done",
+          "narrator": "Phạm Hữu Nghĩa",
+          "scenes40m": 18,
+          "avgWords": 169,
+          "estimatedTotalMin": 40
+        }
+      ]
+    }
+  ]
+}

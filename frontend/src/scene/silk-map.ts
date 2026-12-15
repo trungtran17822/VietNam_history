@@ -10,6 +10,9 @@ import type { DirectionalLight, Texture } from 'three';
 import type { Lesson, Point } from '../lib/lesson-schema';
 import { degrade, profileFor, type DeviceProfile } from '../lib/device';
 import { sceneDuration } from '../lib/timeline';
+import { isFeatureEnabled } from '../config/featureFlags';
+import { DemandRenderController, reportMotionMetrics } from '@packages/motion-engine/index';
+import { resourceArbiter } from '@packages/motion-engine/resourceArbiter';
 import { paintMap, paintTerrainBump, palette, riverWidth, routeReveal, sampleLine } from './artwork';
 import { normalizeCounts } from './counts';
 import { Overlay } from './labels';
@@ -22,7 +25,7 @@ export type Quality = 'high' | 'low';
 export type PresetName = 'overview' | 'first_person' | 'follow_troops' | 'close_up' | 'top_down';
 export const CAVEAT_TEXT = 'Trang phục và màu sắc chỉ là minh họa, chờ chuyên gia thẩm định';
 type SceneLesson = Required<Pick<Lesson, 'simulation' | 'factions'>> & Partial<Pick<Lesson, 'sections' | 'id' | 'year' | 'era'>>;
-type Options = { profile?: DeviceProfile; lesson: SceneLesson; onProgressUpdate?: (progress: number) => void };
+type Options = { profile?: DeviceProfile; tier?: 1 | 2; lesson: SceneLesson; onProgressUpdate?: (progress: number) => void };
 type Side = 'a' | 'b';
 type Batch = { group: string; meshes: InstancedMesh[]; model: ModelKind; units?: UnitSlot[]; slots?: PropSlot[]; s0: number }; // s0: first contact-shadow index (-1: none)
 type Node = ReturnType<typeof sampleLine>[number];
@@ -128,9 +131,23 @@ export class SilkMapScene {
   private last = performance.now();
   private frame = 0;
   private destroyed = false;
-  private needsRender = true;
+  private _needsRender = true;
   private labelsDirty = true;
   private resizeObserver: ResizeObserver;
+  private demandLoop: DemandRenderController | null = null;
+  private adaptiveTier: 1 | 2 = 1;
+  private mediaOwnerId = '';
+
+  private get needsRender(): boolean {
+    return this._needsRender;
+  }
+
+  private set needsRender(value: boolean) {
+    this._needsRender = value;
+    if (value && this.demandLoop) {
+      this.demandLoop.requestRender();
+    }
+  }
 
   constructor(container: HTMLElement, options: Options) {
     [this.container, this.options] = [container, options];
@@ -153,7 +170,12 @@ export class SilkMapScene {
 
     const width = container.clientWidth || 640, height = container.clientHeight || 360;
     this.aspect = width / height;
-    this.renderer = new WebGLRenderer({ antialias: this.profile.quality === 'high', powerPreference: 'high-performance' });
+    this.adaptiveTier = options.tier ?? (this.profile.quality === 'low' ? 2 : 1);
+    const tier2Low = this.adaptiveTier === 2 || this.profile.quality === 'low';
+    this.renderer = new WebGLRenderer({
+      antialias: !tier2Low,
+      powerPreference: tier2Low ? 'low-power' : 'high-performance'
+    });
     try { // CI and VMs render in software: no shadows there
       const gl = this.renderer.getContext(), info = gl.getExtension('WEBGL_debug_renderer_info');
       this.software = /swiftshader|llvmpipe|software/i.test(info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL) || '') : '');
@@ -210,9 +232,22 @@ export class SilkMapScene {
     this.lastSig = '';
     try { this.renderer.compile(this.world, this.camera); } catch { /* best effort: the first Play compiles instead */ }
     this.render();
+    this.mediaOwnerId = `silk-map-${options.lesson.id ?? 'scene'}-${Math.random().toString(36).slice(2, 6)}`;
+    resourceArbiter.acquireMediaSlot(this.mediaOwnerId);
     this.resizeObserver = new ResizeObserver(() => this.onResize());
     this.resizeObserver.observe(container);
-    this.frame = requestAnimationFrame(this.tick);
+    if (isFeatureEnabled('enableMotionOptimization')) {
+      this.demandLoop = new DemandRenderController({
+        id: this.mediaOwnerId,
+        targetElement: container,
+        maxDeltaSeconds: 0.05,
+        tier: this.adaptiveTier,
+        onFrame: (dt, now) => this.stepFrame(dt, now)
+      });
+      this.demandLoop.requestRender();
+    } else {
+      this.frame = requestAnimationFrame(this.tick);
+    }
   }
 
   private ground = (x: number, z: number) => this.height(x, z) - 0.25; // the terrain mesh is built at height - 0.25
@@ -730,14 +765,15 @@ export class SilkMapScene {
   }
 
   private applyQuality() {
-    const low = this.profile.quality === 'low' || this.software;
+    const low = this.adaptiveTier === 2 || this.profile.quality === 'low' || this.software;
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, this.profile.pixelRatio, low ? 1 : 1.5));
     if (this.renderer.shadowMap.enabled === low) {
       this.renderer.shadowMap.enabled = !low;
       for (const m of this.d.materials) m.needsUpdate = true; // shadows change the shader programs
     }
     this.key.castShadow = !low && this.profile.shadows;
-    this.air.setVisible(this.profile.quality !== 'low');
+    this.air.setVisible(!low);
+    this.demandLoop?.setTier(low ? 2 : 1);
     this.renderer.setSize(this.container.clientWidth || 640, this.container.clientHeight || 360);
     this.needsRender = this.labelsDirty = true;
   }
@@ -749,17 +785,20 @@ export class SilkMapScene {
     }
     this.last = performance.now();
     this.isPlaying = true;
+    this.needsRender = true;
   }
 
   pause() {
     this.isPlaying = false;
     this.placeUnits(this.currentTime); // stop the march bob
+    this.needsRender = true;
   }
 
   seek(progress: number) {
     if (progress <= 0) this.manual = false;
     this.updateTimeline(progress);
     this.air.tick(this.currentTime, performance.now(), 0);
+    this.needsRender = true;
   }
 
   setSpeed(speed: number) {
@@ -768,18 +807,17 @@ export class SilkMapScene {
 
   private render() {
     this.renderer.render(this.world, this.camera);
-    this.renderer.domElement.dataset.drawCalls = String(this.renderer.info.render.calls);
-    this.needsRender = false;
+    const drawCalls = this.renderer.info.render.calls;
+    this.renderer.domElement.dataset.drawCalls = String(drawCalls);
+    reportMotionMetrics({ drawCalls, tier: this.adaptiveTier });
+    this._needsRender = false;
   }
 
-  private tick = () => {
-    if (this.destroyed) return;
-    this.frame = requestAnimationFrame(this.tick);
-    const now = performance.now(), raw = (now - this.last) / 1000, dt = Math.min(0.05, raw);
-    this.last = now;
-    this.guardFrameRate(raw);
+  /** Executes one paced frame; returns true only if continuous motion requires another rAF tick. */
+  private stepFrame(dt: number, now: number): boolean {
+    if (this.destroyed) return false;
     // Only a blocking modal stops the picture, and then time stops with it. Popovers do not.
-    if (document.hidden || document.querySelector('.modal.active')) return;
+    if (document.hidden || document.querySelector('.modal.active')) return false;
     if (this.isPlaying) {
       this.updateTimeline(this.currentTime + (dt / Math.max(1, this.durationSeconds)) * this.playbackSpeed);
       this.water.tick(dt);
@@ -788,8 +826,8 @@ export class SilkMapScene {
     }
     if (this.orbit.on) this.orbit.angle += dt * 0.15;
     const settling = (this.activePreset === 'follow_troops' || this.activePreset === 'close_up') && this.follow.distanceTo(this.followGoal) > 0.05;
-    const moving = this.isPlaying || this.tr || this.orbit.on || this.pointers.size > 0 || settling;
-    if (moving || this.needsRender) {
+    const moving = Boolean(this.isPlaying || this.tr || this.orbit.on || this.pointers.size > 0 || settling);
+    if (moving || this._needsRender) {
       this.updateCamera(now, dt);
       this.render();
     }
@@ -797,6 +835,16 @@ export class SilkMapScene {
       this.overlay.update(this.camera);
       this.labelsDirty = false;
     }
+    return moving || this._needsRender;
+  }
+
+  private tick = () => {
+    if (this.destroyed) return;
+    this.frame = requestAnimationFrame(this.tick);
+    const now = performance.now(), raw = (now - this.last) / 1000, dt = Math.min(0.05, raw);
+    this.last = now;
+    this.guardFrameRate(raw);
+    this.stepFrame(dt, now);
   };
 
   /**
@@ -832,6 +880,9 @@ export class SilkMapScene {
 
   destroy() {
     this.destroyed = true;
+    if (this.mediaOwnerId) resourceArbiter.releaseMediaSlot(this.mediaOwnerId);
+    this.demandLoop?.destroy();
+    this.demandLoop = null;
     cancelAnimationFrame(this.frame);
     this.resizeObserver.disconnect();
     const canvas = this.renderer.domElement;
@@ -839,11 +890,30 @@ export class SilkMapScene {
     this.pointers.clear();
     for (const [name, fn] of this.inputEvents()) canvas.removeEventListener(name, fn);
     this.overlay.destroy();
-    this.world.traverse((o) => { if (o instanceof InstancedMesh) o.dispose(); });
+    this.world.traverse((o) => {
+      if (o instanceof InstancedMesh) o.dispose();
+    });
     for (const g of this.d.geometries) g.dispose();
     for (const m of this.d.materials) m.dispose();
     for (const t of this.d.textures) t.dispose();
+    if (this.world.environment) {
+      this.world.environment.dispose();
+      this.world.environment = null;
+    }
+    if (this.world.background && 'dispose' in this.world.background && typeof this.world.background.dispose === 'function') {
+      this.world.background.dispose();
+      this.world.background = null;
+    }
+    this.d.geometries.length = 0;
+    this.d.materials.length = 0;
+    this.d.textures.length = 0;
+    this.renderer.renderLists?.dispose();
     this.renderer.dispose();
+    try {
+      this.renderer.getContext()?.getExtension('WEBGL_lose_context')?.loseContext();
+    } catch {
+      /* context already lost or unavailable */
+    }
     canvas.remove();
   }
 }

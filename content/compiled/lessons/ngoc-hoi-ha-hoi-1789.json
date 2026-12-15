@@ -1,0 +1,1751 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ngoc-hoi-ha-hoi-1789",
+  "title": "Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789)",
+  "grade": "Khối 11",
+  "textbook": "Đại Nam chính biên liệt truyện",
+  "era": "1789",
+  "revision": 4,
+  "timeline": [
+    {
+      "year": "Nửa đêm Mùng 3 Tết",
+      "event": "Bao vây bí mật đồn Hạ Hồi (Thường Tín)",
+      "sectionId": "sec-1",
+      "timeLabel": "Nửa đêm Mùng 3 Tết"
+    },
+    {
+      "year": "Đêm Mùng 4 rạng Mùng 5 Tết",
+      "event": "Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực",
+      "sectionId": "sec-2",
+      "timeLabel": "Đêm Mùng 4 rạng Mùng 5 Tết"
+    },
+    {
+      "year": "Mờ sáng Mùng 5 Tết",
+      "event": "Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công",
+      "sectionId": "sec-3",
+      "timeLabel": "Mờ sáng Mùng 5 Tết"
+    },
+    {
+      "year": "Chính trưa Mùng 5 Tết",
+      "event": "Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long",
+      "sectionId": "sec-4",
+      "timeLabel": "Chính trưa Mùng 5 Tết"
+    }
+  ],
+  "scenes3D": [
+    {
+      "id": "ngoc-hoi-ha-hoi-1789-scene-main",
+      "title": "Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789)",
+      "terrain": "plain",
+      "kit": "premodern",
+      "hasRoutes": true,
+      "labelCount": 3,
+      "featureCount": 8
+    }
+  ],
+  "fallback2D": {
+    "mode": "interactive_map",
+    "coverImage": "lessons/ngoc-hoi-ha-hoi-1789.webp",
+    "summary": "Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+    "stepImages": [
+      "lessons/ngoc-hoi-ha-hoi-1789-step-1.webp",
+      "lessons/ngoc-hoi-ha-hoi-1789-step-2.webp",
+      "lessons/ngoc-hoi-ha-hoi-1789-step-3.webp",
+      "lessons/ngoc-hoi-ha-hoi-1789-step-4.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "sec-1",
+        "order": 0,
+        "timeLabel": "Nửa đêm Mùng 3 Tết",
+        "title": "Bao vây bí mật đồn Hạ Hồi (Thường Tín)",
+        "visualCue": "lessons/ngoc-hoi-ha-hoi-1789.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Nửa đêm Mùng 3 Tết, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+        "chapterCheckpoint": {
+          "prompt": "Tại sao sáng kiến ghép ván bọc rơm ướt lại vô hiệu hóa được hỏa lực súng đại bác và hỏa hổ của quân Thanh tại đồn Ngọc Hồi? (Gợi ý thảo luận lớp học sau Chương 1. Bao vây bí mật đồn Hạ Hồi (Thường Tín))",
+          "discussionHint": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "sgkCitation": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 0
+        }
+      },
+      {
+        "id": "sec-2",
+        "order": 1,
+        "timeLabel": "Đêm Mùng 4 rạng Mùng 5 Tết",
+        "title": "Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực",
+        "visualCue": "atlas/photos/ngoc-hoi/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Nửa đêm Mùng 3 Tết, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi.",
+        "chapterCheckpoint": {
+          "prompt": "Việc vua Quang Trung cho Đô đốc Bảo ém quân bí mật tại Đầm Mực (Quỳnh Đô) nhằm mục đích chiến lược nào? (Gợi ý thảo luận lớp học sau Chương 2. Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực)",
+          "discussionHint": "Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+          "sgkCitation": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 1
+        }
+      },
+      {
+        "id": "sec-3",
+        "order": 2,
+        "timeLabel": "Mờ sáng Mùng 5 Tết",
+        "title": "Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công",
+        "visualCue": "atlas/photos/ha-hoi/0.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đêm Mùng 4 rạng Mùng 5 Tết, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí.",
+        "chapterCheckpoint": {
+          "prompt": "Nếu là một người cầm quân năm 1789, em sẽ phân tích bài học gì về việc chọn thời điểm xuất kích vào đúng dịp Tết Nguyên Đán? (Gợi ý thảo luận lớp học sau Chương 3. Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công)",
+          "discussionHint": "Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí đồn lũy quân Thanh thành vô hại.",
+          "sgkCitation": "Khâm định Việt sử thông giám cương mục — Chính biên, Quyển 47",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 2
+        }
+      },
+      {
+        "id": "sec-4",
+        "order": 3,
+        "timeLabel": "Chính trưa Mùng 5 Tết",
+        "title": "Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long",
+        "visualCue": "landing/media/tay-son.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Mờ sáng Mùng 5 Tết, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc.",
+        "chapterCheckpoint": {
+          "prompt": "Tại sao sáng kiến ghép ván bọc rơm ướt lại vô hiệu hóa được hỏa lực súng đại bác và hỏa hổ của quân Thanh tại đồn Ngọc Hồi? (Gợi ý thảo luận lớp học sau Chương 4. Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long)",
+          "discussionHint": "Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân.",
+          "sgkCitation": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "sec-1",
+        "timeSec": 0,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "sec-2",
+        "timeSec": 13,
+        "zoom": 1.08,
+        "panX": 0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "sec-3",
+        "timeSec": 25,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "sec-4",
+        "timeSec": 38,
+        "zoom": 1.08,
+        "panX": 0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "sec-1",
+        "startSec": 0,
+        "endSec": 13,
+        "text": "Nửa đêm mùng 3 Tết: Đồn Hạ Hồi bị vây chặt bằng tâm lý chiến, quân Thanh ra hàng không tốn một mũi tên."
+      },
+      {
+        "sceneId": "sec-2",
+        "startSec": 13,
+        "endSec": 25,
+        "text": "Đêm mùng 4 rạng mùng 5: Đô đốc Bảo ém quân mật phục ở Đầm Mực, siết chặt thòng lọng đón lõng giặc."
+      },
+      {
+        "sceneId": "sec-3",
+        "startSec": 25,
+        "endSec": 38,
+        "text": "Mờ sáng mùng 5: Sáng kiến khiên rơm ướt và 100 thớt voi chiến đè bẹp hỏa lực liên hoàn đồn Ngọc Hồi."
+      },
+      {
+        "sceneId": "sec-4",
+        "startSec": 38,
+        "endSec": 50,
+        "text": "Trưa mùng 5 Tết: Đại thắng khải hoàn giải phóng kinh thành Thăng Long sớm hơn 2 ngày dự kiến."
+      }
+    ],
+    "narrationText": "Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù. Quân ta bắc loa gào thét, khua chiêng gõ trống vang dội như có hàng vạn quân. Quân Thanh trong đồn kinh hồn bạt vía, không kịp trở tay, toàn bộ đầu hàng mà không tốn một mũi tên hòn đạn.\n\nĐồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn. Vua Quang Trung chia quân: Đô đốc Bảo chỉ huy cánh quân vu hồi mai phục sẵn ở Đầm Mực (Quỳnh Đô) chặn đường rút lui; đại quân chủ lực áp sát trực diện tiền tiêu trong bóng đêm dày đặc.\n\nTrời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng sĩ xông trận mở đường. Phía sau, các tráng sĩ kết 20 người một nhóm, vác những tấm ván bện rơm dày tẩm ướt nước che chở làn tên mũi đạn, đại bác quân Thanh bắn ra đều bị rơm ướt dập tắt lửa. Khi giáp chiến lũy, dũng sĩ quẳng khiên rút đoản đao tràn vào xáp lá cà.\n\nTướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc Long tập kích thần tốc khiến Sầm Nghi Đống thắt cổ tự vẫn. Trưa mùng 5 Tết, Hoàng đế Quang Trung mặc áo bào sạm màu thuốc súng dẫn đầu đại quân ca khúc khải hoàn tiến vào Thăng Long.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "q-1",
+      "prompt": "Tại sao sáng kiến ghép ván bọc rơm ướt lại vô hiệu hóa được hỏa lực súng đại bác và hỏa hổ của quân Thanh tại đồn Ngọc Hồi?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "opt-1-a",
+          "text": "Rơm ướt dập tắt ngòi nổ và hấp thụ nhiệt lượng, cản mảnh gang đạn đại bác tầm gần",
+          "isCorrect": true,
+          "explanation": "Rơm tẩm ướt nước dày đặc tạo nên lớp đệm đàn hồi triệt tiêu sức nổ của hỏa cầu hỏa mai và cản mảnh đạn xé của đại pháo."
+        },
+        {
+          "id": "opt-1-b",
+          "text": "Vì rơm ướt làm hơi nước bốc lên làm ướt súng giặc trên thành",
+          "isCorrect": false,
+          "explanation": "Quân Thanh ở trên tường lũy khô ráo, không bị ảnh hưởng hơi nước từ khiên dưới đất."
+        },
+        {
+          "id": "opt-1-c",
+          "text": "Vì tấm ván quá nhẹ giúp binh sĩ chạy nhanh hơn tốc độ viên đạn",
+          "isCorrect": false,
+          "explanation": "Tấm ván bọc rơm ướt do 20 tráng sĩ khiêng rất nặng, đánh đổi tốc độ cơ động để lấy sự che chắn tuyệt đối."
+        },
+        {
+          "id": "opt-1-d",
+          "text": "Vì rơm ướt có màu sẫm nên quân giặc trên thành khó nhìn thấy để ngắm bắn",
+          "isCorrect": false,
+          "explanation": "Màu sắc của rơm không phải yếu tố chính; tác dụng của rơm ướt là dập lửa và làm giảm sức xuyên của mảnh đạn khi bắn ở cự ly gần."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "q-2",
+      "prompt": "Việc vua Quang Trung cho Đô đốc Bảo ém quân bí mật tại Đầm Mực (Quỳnh Đô) nhằm mục đích chiến lược nào?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "opt-2-a",
+          "text": "Đón lõng, dồn ép và tiêu diệt hoàn toàn đường rút lui của tàn quân Ngọc Hồi, tránh để chúng hội quân",
+          "isCorrect": true,
+          "explanation": "Đầm Mực là bãi sình lầy tự nhiên; khi đồn Ngọc Hồi vỡ, tàn quân giặc tháo chạy sẽ bị sa lầy và rơi trọn vào ổ mai phục của Đô đốc Bảo."
+        },
+        {
+          "id": "opt-2-b",
+          "text": "Bảo vệ kho lương dự phòng của quân Tây Sơn tại phía Nam Thăng Long",
+          "isCorrect": false,
+          "explanation": "Đầm Mực là trận địa phục kích tiền tuyến, không phải hậu cứ kho lương."
+        },
+        {
+          "id": "opt-2-c",
+          "text": "Để nghi binh thu hút hỏa lực của quân Mãn Thanh khỏi đồn Ngọc Hồi",
+          "isCorrect": false,
+          "explanation": "Đạo quân Đô đốc Bảo ẩn náu hoàn toàn bí mật, không hề nổ súng nghi binh cho đến khi quân Thanh tháo chạy tới."
+        },
+        {
+          "id": "opt-2-d",
+          "text": "Để chặn đường tiến của viện binh quân Thanh từ phương Bắc xuống Ngọc Hồi",
+          "isCorrect": false,
+          "explanation": "Nhiệm vụ của đạo quân này là chặn đường rút lui của tàn quân từ đồn Ngọc Hồi, không phải đón viện binh từ phương Bắc."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "q-3",
+      "prompt": "Nếu là một người cầm quân năm 1789, em sẽ phân tích bài học gì về việc chọn thời điểm xuất kích vào đúng dịp Tết Nguyên Đán?",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "sec-1",
+      "guide": "Gợi mở thảo luận: Yếu tố bất ngờ tuyệt đối khi quân địch say sưa tiệc tùng; sự đánh đổi tinh thần nhớ quê hương của quân sĩ thành quyết tâm đánh nhanh thắng nhanh để về đoàn tụ sum vầy.",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Đại Nam chính biên liệt truyện",
+    "reviewFlags": []
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 4,
+    "id": "ngoc-hoi-ha-hoi-1789",
+    "era": "1789",
+    "atlasPlaceIds": [
+      "ngoc-hoi"
+    ],
+    "factions": {
+      "a": {
+        "name": "Quân Tây Sơn",
+        "color": "#a8412f"
+      },
+      "b": {
+        "name": "Quân Thanh",
+        "color": "#3e5c76"
+      }
+    },
+    "title": "Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789)",
+    "subtitle": "Đại thắng mùa xuân Kỷ Dậu 1789 - Hoàng đế Quang Trung đại phá 29 vạn quân Mãn Thanh",
+    "commander": "Hoàng đế Quang Trung (Nguyễn Huệ)",
+    "opponent": "29 vạn quân Mãn Thanh (Tôn Sĩ Nghị, Sầm Nghi Đống, Hứa Thế Hanh)",
+    "year": "Mùa xuân Kỷ Dậu (1789)",
+    "teacher": "Thầy Nguyễn Văn Hưng",
+    "class": "Lớp 11A1",
+    "date": "2026-10-27",
+    "subject": "Lịch sử",
+    "grade": "Khối 11",
+    "period": "Tiết 2 · 08:15 - 09:00 (45 phút)",
+    "objectives": "Phân tích nghệ thuật quân sự thần tốc của vua Quang Trung; so sánh hiệu quả các phương án tác chiến qua mô phỏng 3D tương tác và rèn luyện tư duy phản biện.",
+    "focusQuestion": "Hoàng đế Quang Trung đã hóa giải ưu thế hỏa lực và thành lũy của 29 vạn quân Mãn Thanh bằng những quyết định chiến thuật then chốt nào?",
+    "status": "Đã dạy",
+    "isPilot": true,
+    "disclaimer": "Nội dung minh họa, chưa được chuyên gia duyệt",
+    "simulationDisclaimer": "ĐÂY LÀ MÔ PHỎNG DỰA TRÊN Ý KIẾN CỦA HỌC SINH VÀ SỰ KIỆN THỰC TẾ, KHÔNG PHẢI SỰ THẬT LỊCH SỬ. Mọi số liệu là minh họa từ giả định toán học nhằm kích thích tư duy phản biện.",
+    "introSummary": "Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+    "sections": [
+      {
+        "id": "sec-1",
+        "title": "Bao vây bí mật đồn Hạ Hồi (Thường Tín)",
+        "narration": "Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù. Quân ta bắc loa gào thét, khua chiêng gõ trống vang dội như có hàng vạn quân. Quân Thanh trong đồn kinh hồn bạt vía, không kịp trở tay, toàn bộ đầu hàng mà không tốn một mũi tên hòn đạn.",
+        "caption": "Nửa đêm mùng 3 Tết: Đồn Hạ Hồi bị vây chặt bằng tâm lý chiến, quân Thanh ra hàng không tốn một mũi tên.",
+        "timelineRange": 0.05,
+        "timeLabel": "Nửa đêm Mùng 3 Tết",
+        "source": {
+          "book": "Đại Nam chính biên liệt truyện",
+          "chapter": "Quyển 30 - Ngụy Tây liệt truyện",
+          "quote": "Nửa đêm ngày mồng 3 tháng giêng năm Kỷ Dậu, quân đến làng Hạ Hồi... liền ngầm vây kín làng ấy, rồi bắc loa gọi dạ... Trong đồn ai nấy rụng rời sợ hãi, liền kéo nhau ra xin hàng.",
+          "note": "Nguồn chính sử triều Nguyễn ghi nhận tài tâm lý chiến tuyệt hảo của vua Quang Trung."
+        }
+      },
+      {
+        "id": "sec-2",
+        "title": "Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực",
+        "narration": "Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn. Vua Quang Trung chia quân: Đô đốc Bảo chỉ huy cánh quân vu hồi mai phục sẵn ở Đầm Mực (Quỳnh Đô) chặn đường rút lui; đại quân chủ lực áp sát trực diện tiền tiêu trong bóng đêm dày đặc.",
+        "caption": "Đêm mùng 4 rạng mùng 5: Đô đốc Bảo ém quân mật phục ở Đầm Mực, siết chặt thòng lọng đón lõng giặc.",
+        "timelineRange": 0.35,
+        "timeLabel": "Đêm Mùng 4 rạng Mùng 5 Tết",
+        "source": {
+          "book": "Hoàng Lê nhất thống chí",
+          "chapter": "Hồi thứ 14",
+          "quote": "Vua Quang Trung sai đại đô đốc Bảo đem quân theo đường tắt từ làng Đại Áng tới thẳng Đầm Mực để phục sẵn đón đường giặc chạy lui.",
+          "note": "Thế trận gọng kìm chia cắt tiêu diệt triệt để tàn quân đối phương."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công",
+        "narration": "Trời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng sĩ xông trận mở đường. Phía sau, các tráng sĩ kết 20 người một nhóm, vác những tấm ván bện rơm dày tẩm ướt nước che chở làn tên mũi đạn, đại bác quân Thanh bắn ra đều bị rơm ướt dập tắt lửa. Khi giáp chiến lũy, dũng sĩ quẳng khiên rút đoản đao tràn vào xáp lá cà.",
+        "caption": "Mờ sáng mùng 5: Sáng kiến khiên rơm ướt và 100 thớt voi chiến đè bẹp hỏa lực liên hoàn đồn Ngọc Hồi.",
+        "timelineRange": 0.7,
+        "timeLabel": "Mờ sáng Mùng 5 Tết",
+        "source": {
+          "book": "Khâm định Việt sử thông giám cương mục",
+          "chapter": "Chính biên, Quyển 47",
+          "quote": "Lấy sáu chục tấm ván, cứ ghép liền hai tấm làm một bức, bên ngoài lấy rơm dấp nước bọc kín... Hai mươi người giắt dao ngắn khiêng một bức ván... Quân Thanh bắn súng ra không trúng ai cả.",
+          "note": "Phát kiến sáng tạo từ đời sống nông dân hóa giải vũ khí hỏa lực tối tân thời bấy giờ."
+        }
+      },
+      {
+        "id": "sec-4",
+        "title": "Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long",
+        "narration": "Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc Long tập kích thần tốc khiến Sầm Nghi Đống thắt cổ tự vẫn. Trưa mùng 5 Tết, Hoàng đế Quang Trung mặc áo bào sạm màu thuốc súng dẫn đầu đại quân ca khúc khải hoàn tiến vào Thăng Long.",
+        "caption": "Trưa mùng 5 Tết: Đại thắng khải hoàn giải phóng kinh thành Thăng Long sớm hơn 2 ngày dự kiến.",
+        "timelineRange": 1,
+        "timeLabel": "Chính trưa Mùng 5 Tết",
+        "source": {
+          "book": "Lịch sử Việt Nam (Tập 4)",
+          "chapter": "Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+          "quote": "Trưa ngày mùng 5 Tết Kỷ Dậu, đại quân Tây Sơn tiến vào kinh thành Thăng Long trong niềm hoan ca của nhân dân. Áo bào của Hoàng đế Quang Trung nhuộm đen khói súng.",
+          "note": "Khải hoàn ca chói lọi của phong trào khởi nghĩa nông dân Tây Sơn."
+        }
+      }
+    ],
+    "keyNotes": [
+      "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+      "Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+      "Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí đồn lũy quân Thanh thành vô hại.",
+      "Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân."
+    ],
+    "privateNotes": "Sổ tay Sư phạm Nội bộ (Giáo viên):\n- Hướng dẫn học sinh tập trung so sánh được - mất (trade-offs) ở giai đoạn 3 và 4.\n- Nhắc học sinh quan sát sự tương tác giữa voi chiến và chông rào lũy.\n- Tại bước 5 (So sánh), nhấn mạnh rõ ràng với cả lớp: các con số tổn thất và thời gian là mô hình giả lập toán học, kích thích phản biện, không thay thế tài liệu lịch sử chính thống.\n- Câu hỏi mở ở cuối tiết: Yêu cầu học sinh liên hệ bài học sáng tạo từ thực tiễn sản xuất của cha ông vào công cuộc xây dựng đất nước ngày nay.",
+    "questions": [
+      {
+        "id": "q-1",
+        "text": "Tại sao sáng kiến ghép ván bọc rơm ướt lại vô hiệu hóa được hỏa lực súng đại bác và hỏa hổ của quân Thanh tại đồn Ngọc Hồi?",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "opt-1-a",
+            "text": "Rơm ướt dập tắt ngòi nổ và hấp thụ nhiệt lượng, cản mảnh gang đạn đại bác tầm gần",
+            "isCorrect": true,
+            "explanation": "Rơm tẩm ướt nước dày đặc tạo nên lớp đệm đàn hồi triệt tiêu sức nổ của hỏa cầu hỏa mai và cản mảnh đạn xé của đại pháo."
+          },
+          {
+            "id": "opt-1-b",
+            "text": "Vì rơm ướt làm hơi nước bốc lên làm ướt súng giặc trên thành",
+            "isCorrect": false,
+            "explanation": "Quân Thanh ở trên tường lũy khô ráo, không bị ảnh hưởng hơi nước từ khiên dưới đất."
+          },
+          {
+            "id": "opt-1-c",
+            "text": "Vì tấm ván quá nhẹ giúp binh sĩ chạy nhanh hơn tốc độ viên đạn",
+            "isCorrect": false,
+            "explanation": "Tấm ván bọc rơm ướt do 20 tráng sĩ khiêng rất nặng, đánh đổi tốc độ cơ động để lấy sự che chắn tuyệt đối."
+          },
+          {
+            "id": "opt-1-d",
+            "text": "Vì rơm ướt có màu sẫm nên quân giặc trên thành khó nhìn thấy để ngắm bắn",
+            "isCorrect": false,
+            "explanation": "Màu sắc của rơm không phải yếu tố chính; tác dụng của rơm ướt là dập lửa và làm giảm sức xuyên của mảnh đạn khi bắn ở cự ly gần."
+          }
+        ]
+      },
+      {
+        "id": "q-2",
+        "text": "Việc vua Quang Trung cho Đô đốc Bảo ém quân bí mật tại Đầm Mực (Quỳnh Đô) nhằm mục đích chiến lược nào?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": false,
+        "options": [
+          {
+            "id": "opt-2-a",
+            "text": "Đón lõng, dồn ép và tiêu diệt hoàn toàn đường rút lui của tàn quân Ngọc Hồi, tránh để chúng hội quân",
+            "isCorrect": true,
+            "explanation": "Đầm Mực là bãi sình lầy tự nhiên; khi đồn Ngọc Hồi vỡ, tàn quân giặc tháo chạy sẽ bị sa lầy và rơi trọn vào ổ mai phục của Đô đốc Bảo."
+          },
+          {
+            "id": "opt-2-b",
+            "text": "Bảo vệ kho lương dự phòng của quân Tây Sơn tại phía Nam Thăng Long",
+            "isCorrect": false,
+            "explanation": "Đầm Mực là trận địa phục kích tiền tuyến, không phải hậu cứ kho lương."
+          },
+          {
+            "id": "opt-2-c",
+            "text": "Để nghi binh thu hút hỏa lực của quân Mãn Thanh khỏi đồn Ngọc Hồi",
+            "isCorrect": false,
+            "explanation": "Đạo quân Đô đốc Bảo ẩn náu hoàn toàn bí mật, không hề nổ súng nghi binh cho đến khi quân Thanh tháo chạy tới."
+          },
+          {
+            "id": "opt-2-d",
+            "text": "Để chặn đường tiến của viện binh quân Thanh từ phương Bắc xuống Ngọc Hồi",
+            "isCorrect": false,
+            "explanation": "Nhiệm vụ của đạo quân này là chặn đường rút lui của tàn quân từ đồn Ngọc Hồi, không phải đón viện binh từ phương Bắc."
+          }
+        ]
+      },
+      {
+        "id": "q-3",
+        "text": "Nếu là một người cầm quân năm 1789, em sẽ phân tích bài học gì về việc chọn thời điểm xuất kích vào đúng dịp Tết Nguyên Đán?",
+        "type": "open_discussion",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở thảo luận: Yếu tố bất ngờ tuyệt đối khi quân địch say sưa tiệc tùng; sự đánh đổi tinh thần nhớ quê hương của quân sĩ thành quyết tâm đánh nhanh thắng nhanh để về đoàn tụ sum vầy."
+      }
+    ],
+    "baseline": {
+      "durationHours": 36,
+      "casualties": 1800,
+      "positionScore": 95,
+      "ratingText": "Chuẩn mực thần tốc lịch sử"
+    },
+    "simulation": {
+      "propsConfig": {
+        "palisade": true,
+        "tents": true,
+        "elephants": true,
+        "banners": true,
+        "fire": true,
+        "village": true,
+        "bamboo": true,
+        "river": true
+      },
+      "unitCounts": {
+        "taySonInfantry": 48,
+        "taySonElephants": 6,
+        "qingInfantry": 54,
+        "qingCannons": 6
+      },
+      "factionColors": {
+        "taySon": "#962d22",
+        "qing": "#1e3a8a"
+      },
+      "cameraPresets": {
+        "overview": {
+          "pos": [
+            0,
+            72,
+            115
+          ],
+          "target": [
+            0,
+            5,
+            -8
+          ]
+        },
+        "follow_troops": {
+          "pos": [
+            -25,
+            20,
+            45
+          ],
+          "target": [
+            0,
+            8,
+            5
+          ]
+        },
+        "close_up": {
+          "pos": [
+            12,
+            14,
+            18
+          ],
+          "target": [
+            15,
+            6,
+            2
+          ]
+        },
+        "top_down": {
+          "pos": [
+            0,
+            110,
+            5
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "keyframes": [
+        {
+          "time": 0,
+          "preset": "overview"
+        },
+        {
+          "time": 0.35,
+          "preset": "follow_troops"
+        },
+        {
+          "time": 0.7,
+          "preset": "close_up"
+        },
+        {
+          "time": 1,
+          "preset": "overview"
+        }
+      ],
+      "scene": {
+        "terrain": "plain",
+        "kit": "premodern",
+        "labels": [
+          {
+            "text": "Vùng bố trí",
+            "at": [
+              0,
+              -27
+            ],
+            "info": "Khu vực quân đội tập kết và dựng thế trận trước giờ xuất kích. Đây là nơi bố trí lực lượng chính, vật cản và các điểm quan sát. Mô tả chung, mang tính minh họa."
+          },
+          {
+            "text": "Địa hình trũng",
+            "at": [
+              72,
+              18
+            ],
+            "info": "Vùng đất thấp, ẩm và nhiều bùn lầy, gây khó khăn cho việc di chuyển của đội hình lớn. Địa hình kiểu này thường làm chậm bước tiến và hạn chế tầm nhìn. Mô tả chung, mang tính minh họa."
+          },
+          {
+            "text": "Dải nước",
+            "at": [
+              -82,
+              -55
+            ],
+            "info": "Sông hoặc đầm nước chạy dọc một phía bãi chiến trường, vừa là ranh giới tự nhiên vừa là đường cản bước. Đây là mô tả chung, mang tính minh họa, chưa được chuyên gia duyệt."
+          }
+        ],
+        "features": [
+          {
+            "type": "river",
+            "points": [
+              [
+                -117.3,
+                -23.9
+              ],
+              [
+                -78.2,
+                -24
+              ],
+              [
+                -47,
+                -28.6
+              ],
+              [
+                -18.3,
+                -32.1
+              ],
+              [
+                13.3,
+                -29.2
+              ],
+              [
+                39.4,
+                -26.1
+              ],
+              [
+                63.5,
+                -28.1
+              ],
+              [
+                88.9,
+                -29.8
+              ],
+              [
+                118.7,
+                -25.9
+              ]
+            ],
+            "size": 12.5
+          },
+          {
+            "type": "road",
+            "points": [
+              [
+                -0.7,
+                87.7
+              ],
+              [
+                -6.7,
+                55.8
+              ],
+              [
+                4,
+                30.6
+              ],
+              [
+                -4,
+                8
+              ],
+              [
+                2.7,
+                -15.9
+              ]
+            ],
+            "size": 2.7
+          },
+          {
+            "type": "road",
+            "points": [
+              [
+                81.3,
+                43.8
+              ],
+              [
+                57.3,
+                29.2
+              ],
+              [
+                29.3,
+                10.6
+              ],
+              [
+                6.7,
+                -1.3
+              ]
+            ],
+            "size": 1.6
+          },
+          {
+            "type": "road",
+            "points": [
+              [
+                -68,
+                46.5
+              ],
+              [
+                -45.3,
+                34.5
+              ],
+              [
+                -21.3,
+                30.6
+              ],
+              [
+                -4,
+                10.6
+              ]
+            ],
+            "size": 1.6
+          },
+          {
+            "type": "village",
+            "at": [
+              -70,
+              62
+            ],
+            "size": 30
+          },
+          {
+            "type": "forest",
+            "points": [
+              [
+                -106,
+                67
+              ],
+              [
+                86,
+                79
+              ]
+            ]
+          },
+          {
+            "type": "camp",
+            "at": [
+              -36,
+              73
+            ],
+            "size": 43,
+            "faction": "a"
+          },
+          {
+            "type": "fort",
+            "at": [
+              2,
+              -26
+            ],
+            "size": 40,
+            "faction": "b"
+          }
+        ],
+        "routes": [
+          {
+            "faction": "a",
+            "points": [
+              [
+                -0.7,
+                82.4
+              ],
+              [
+                -0.6,
+                61.3
+              ],
+              [
+                2,
+                41
+              ],
+              [
+                3.6,
+                20.5
+              ],
+              [
+                0.7,
+                -1.3
+              ]
+            ],
+            "from": 0.05,
+            "to": 0.7
+          },
+          {
+            "faction": "b",
+            "points": [
+              [
+                74.7,
+                26.6
+              ],
+              [
+                46.7,
+                15.9
+              ],
+              [
+                14.7,
+                -2.7
+              ]
+            ],
+            "from": 0.6,
+            "to": 1
+          }
+        ],
+        "formations": {
+          "a": {
+            "from": [
+              -2,
+              52
+            ],
+            "to": [
+              0,
+              -2
+            ]
+          },
+          "b": {
+            "from": [
+              0,
+              -19
+            ],
+            "to": [
+              0,
+              -48
+            ]
+          }
+        },
+        "aSpecialKind": "elephant",
+        "bSpecialKind": "cannon"
+      },
+      "outcomes": {
+        "perfect": "Tái hiện chuẩn xác 100% chiến lược thần tốc của vua Quang Trung mùa xuân 1789.",
+        "positive": "Kế sách quyết liệt, giành thắng lợi chiến dịch nhưng trả giá thêm về thời gian và quân số.",
+        "moderate": "Chiến trận giằng co; đồn lũy bị triệt hạ nhưng quân Thanh có cơ hội phản kích cầm cự.",
+        "challenging": "Thế trận mất đi yếu tố thần tốc bất ngờ; nguy cơ bị quân Thanh ở Thăng Long phản công gọng kìm."
+      }
+    },
+    "question": {
+      "character": {
+        "name": "Hoàng đế Quang Trung",
+        "dynasty": "Nhà Tây Sơn (1788 - 1792)",
+        "avatarSvg": "emperor_quang_trung",
+        "greeting": "Hỡi các sĩ tử tương lai của nước Việt!",
+        "speech": "Năm xưa, Trẫm cùng ba quân đã chọn lối đánh thần tốc bất ngờ, sáng tạo khiên rơm ướt phá hỏa công và dùng tượng binh dũng mãnh đập tan đồn lũy Ngọc Hồi trong dịp Tết. Nếu là các con đứng trước bờ cõi năm ấy, các con sẽ làm khác Trẫm ở điểm nào?"
+      },
+      "variables": [
+        {
+          "id": "direction",
+          "title": "1. Hướng tiến công & Phân bổ mũi nhọn",
+          "description": "Lựa chọn bố trí hướng đột kích và cánh quân phối hợp",
+          "options": [
+            {
+              "id": "flanking_multidirectional",
+              "isOriginal": true,
+              "name": "Đa mũi giáp công: Ngọc Hồi chính diện + Đầm Mực vu hồi (Cách gốc)",
+              "shortName": "Đa mũi giáp công kết hợp vu hồi",
+              "desc": "Tấn công thẳng đồn Ngọc Hồi đồng thời cho một cánh quân mật phục tại Đầm Mực chặn đường rút và một cánh vu hồi Đống Đa.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Đòi hỏi kỷ luật liên lạc cao độ nhưng chia cắt hoàn toàn tuyến phòng ngự và tiêu diệt tàn quân đối phương."
+            },
+            {
+              "id": "frontal_allout",
+              "isOriginal": false,
+              "name": "Dồn toàn lực công phá chính diện Ngọc Hồi",
+              "shortName": "Dồn toàn lực công phá chính diện",
+              "desc": "Tập trung 100% binh hỏa lực đánh vỗ mặt vào phòng tuyến Ngọc Hồi mà không phân tán sang Đầm Mực hay cánh vu hồi.",
+              "timeDelta": 8,
+              "casualtyDelta": 950,
+              "positionScoreDelta": -18,
+              "assumptions": "Hỏa lực đồn lũy quân Thanh rất mạnh (đại bác, chông sắt); đòn vỗ mặt trực diện khiến quân ta chịu thiệt hại nặng nề trước chiến lũy, địch thua chạy có đường tẩu thoát về Thăng Long hội quân với Tôn Sĩ Nghị."
+            },
+            {
+              "id": "siege_starvation",
+              "isOriginal": false,
+              "name": "Bao vây cô lập dài ngày, triệt hạ tiếp tế",
+              "shortName": "Vây hãm cô lập dài ngày",
+              "desc": "Không vội tấn công đẫm máu, đào hào bao vây chặt đồn lũy chờ quân Thanh cạn kiệt lương thảo tự tan rã.",
+              "timeDelta": 72,
+              "casualtyDelta": -400,
+              "positionScoreDelta": -35,
+              "assumptions": "Giảm được thương vong trực tiếp ban đầu nhưng làm mất hoàn toàn yếu tố thần tốc; cho phép Tôn Sĩ Nghị ở Thăng Long có đủ thời gian điều viện binh 20 vạn quân Nam tiến phản công kẹp ta vào giữa."
+            },
+            {
+              "id": "two_wing_encircle",
+              "isOriginal": false,
+              "name": "Chia hai cánh bọc hậu, bỏ qua Đầm Mực",
+              "shortName": "Hai cánh bọc hậu, không ém Đầm Mực",
+              "desc": "Chia quân thành hai cánh vòng ra phía sau đồn Ngọc Hồi, không bố trí đạo quân mai phục tại Đầm Mực.",
+              "timeDelta": 6,
+              "casualtyDelta": 300,
+              "positionScoreDelta": -10,
+              "assumptions": "Giả định minh họa: bọc hậu giúp cắt đường tiếp viện nhưng bỏ ngỏ hướng tháo chạy qua Đầm Mực, nên tàn quân đối phương còn cơ hội thoát và hội quân."
+            }
+          ]
+        },
+        {
+          "id": "timing",
+          "title": "2. Thời điểm mở màn đại công kích",
+          "description": "Thời khắc khai hỏa tấn công quyết định yếu tố thời cơ",
+          "options": [
+            {
+              "id": "dawn_tet5",
+              "isOriginal": true,
+              "name": "Thần tốc mờ sáng mùng 5 Tết khi địch chủ quan (Cách gốc)",
+              "shortName": "Mờ sáng mùng 5 Tết (Bất ngờ)",
+              "desc": "Tấn công trong dịp Tết khi quan quân Mãn Thanh đang say sưa tiệc tùng, lơ là cảnh giác.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Khai thác tối đa sự suy giảm cảnh giác của đối phương trong dịp Tết cổ truyền; gây hoảng loạn tâm lý tột độ."
+            },
+            {
+              "id": "midday_light",
+              "isOriginal": false,
+              "name": "Tấn công vào giữa trưa trời sáng rõ",
+              "shortName": "Tấn công giữa trưa trời sáng rõ",
+              "desc": "Chờ trời sáng tỏ, tầm nhìn quang đãng để ba quân dễ hiệp đồng tác chiến và quan sát chướng ngại vật.",
+              "timeDelta": 12,
+              "casualtyDelta": 600,
+              "positionScoreDelta": -14,
+              "assumptions": "Tầm nhìn tốt giúp ta quan sát địa hình nhưng quân Thanh cũng phát hiện đội hình tiếp cận từ rất xa, súng đại bác trên lũy phát huy hỏa lực tối đa từ cự ly xa."
+            },
+            {
+              "id": "after_fullmoon",
+              "isOriginal": false,
+              "name": "Chờ sau rằm tháng Giêng mới xuất quân",
+              "shortName": "Chờ qua rằm tháng Giêng (Dưỡng sức)",
+              "desc": "Cho quân sĩ nghỉ ngơi ăn Tết đầy đủ, tập luyện kỹ càng rồi mới tiến quân công đồn.",
+              "timeDelta": 120,
+              "casualtyDelta": 1100,
+              "positionScoreDelta": -40,
+              "assumptions": "Quân ta có thể lực tốt hơn nhưng quân Thanh đã hoàn thành việc củng cố công sự kiên cố quanh Thăng Long và viện binh từ Lưỡng Quảng có thời gian chi viện."
+            },
+            {
+              "id": "dusk_attack",
+              "isOriginal": false,
+              "name": "Phát động tấn công lúc hoàng hôn",
+              "shortName": "Tấn công lúc hoàng hôn",
+              "desc": "Chờ đến chiều muộn khi ánh sáng yếu dần mới đồng loạt tiến sát đồn lũy.",
+              "timeDelta": 4,
+              "casualtyDelta": 350,
+              "positionScoreDelta": -12,
+              "assumptions": "Giả định minh họa: bóng tối giúp che bớt đội hình nhưng làm khó việc liên lạc giữa các mũi tiến công và không còn yếu tố bất ngờ của buổi sáng sớm."
+            }
+          ]
+        },
+        {
+          "id": "shield",
+          "title": "3. Phương thức che chắn trước hỏa lực phòng thủ",
+          "description": "Giải pháp đối phó chông sắt, súng hỏa mai và đại bác",
+          "options": [
+            {
+              "id": "wet_straw_shields",
+              "isOriginal": true,
+              "name": "Khiên ván bện rơm ướt dày 20 người khiêng (Cách gốc)",
+              "shortName": "Khiên ván bện rơm ướt chống hỏa công",
+              "desc": "Ghép ván gỗ, bọc rơm dấp nước dày đặc; đạn súng và lửa của địch bắn vào đều bị tắt ngấm.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Rơm ướt hấp thụ lực va chạm của mảnh đạn và dập tắt hoàn toàn mồi lửa hỏa tiễn, bảo vệ an toàn cho mũi nhọn đột phá."
+            },
+            {
+              "id": "standard_wood_shields",
+              "isOriginal": false,
+              "name": "Khiên gỗ bọc da thông thường (Nhẹ hơn, cơ động)",
+              "shortName": "Khiên gỗ bọc da thông thường",
+              "desc": "Trang bị khiên chiến tiêu chuẩn cho từng cá nhân, di chuyển linh hoạt và nhanh nhẹn hơn tấm ván nặng.",
+              "timeDelta": -4,
+              "casualtyDelta": 850,
+              "positionScoreDelta": -15,
+              "assumptions": "Tốc độ cơ động cao hơn 15% nhưng khiên gỗ mỏng và da thuộc dễ bốc cháy khi trúng hỏa cầu, không cản được đạn gang đại bác tầm gần của đồn lũy."
+            },
+            {
+              "id": "dispersed_rush",
+              "isOriginal": false,
+              "name": "Không mang ván nặng, phân tán tản mát chạy nhanh áp sát",
+              "shortName": "Phân tán tản mát chạy nhanh áp sát",
+              "desc": "Tận dụng tốc độ cá nhân, phân tán tránh pháo kích rồi nhanh chóng vượt hào chông xông lên mặt lũy.",
+              "timeDelta": -6,
+              "casualtyDelta": 1400,
+              "positionScoreDelta": -28,
+              "assumptions": "Áp sát lũy rất nhanh nhưng trước mật độ chông sắt dày đặc và hỏa lực bắn rát dồn dập, đội hình tản mát khó tạo ra sức công phá xuyên thủng cổng thành."
+            },
+            {
+              "id": "earth_trench",
+              "isOriginal": false,
+              "name": "Đào hào, đắp lũy tiến dần đến sát đồn",
+              "shortName": "Đào hào tiến dần",
+              "desc": "Đào đường hào và đắp lũy đất để che chắn, nhích dần từng đoạn về phía đồn Ngọc Hồi.",
+              "timeDelta": 20,
+              "casualtyDelta": 150,
+              "positionScoreDelta": -15,
+              "assumptions": "Giả định minh họa: giảm bớt tổn thất khi áp sát nhưng tốn nhiều thời gian, cho đối phương thêm cơ hội củng cố phòng tuyến và chờ tiếp viện."
+            }
+          ]
+        },
+        {
+          "id": "elephants",
+          "title": "4. Cách phối hợp thớt voi chiến (Tượng binh)",
+          "description": "Cách thức khai thác 100 thớt voi chiến uy mãnh của Tây Sơn",
+          "options": [
+            {
+              "id": "elephants_vanguard",
+              "isOriginal": true,
+              "name": "100 voi chiến tiên phong mở đường dẫm nát chiến lũy (Cách gốc)",
+              "shortName": "100 voi chiến tiên phong mở đường",
+              "desc": "Đặt đại pháo trên lưng voi, xung phong húc đổ cổng lũy và làm khiếp đảm chiến mã của kỵ binh giặc.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Khối lượng và sức mạnh của voi chiến phá tan chông rào, tiếng gầm và mùi voi làm ngựa giặc hoảng loạn mất kiểm soát; tạo đà tâm lý áp đảo."
+            },
+            {
+              "id": "elephants_reserve",
+              "isOriginal": false,
+              "name": "Giữ voi chiến làm dự bị phía sau, chỉ tung vào truy kích",
+              "shortName": "Giữ voi chiến làm dự bị phản kích",
+              "desc": "Để bộ binh phá cổng lũy trước; voi chiến giữ sức phía sau để đề phòng giặc phản công hoặc dùng khi truy đuổi.",
+              "timeDelta": 6,
+              "casualtyDelta": 550,
+              "positionScoreDelta": -12,
+              "assumptions": "Bảo toàn được lực lượng tượng binh quý giá nhưng bộ binh công thành thiếu hỏa lực đột phá cơ giới hạng nặng, thời gian phá lũy bị kéo dài."
+            },
+            {
+              "id": "cavalry_instead",
+              "isOriginal": false,
+              "name": "Thay bằng toàn bộ kỵ binh ngựa cho tốc độ thần tốc",
+              "shortName": "Dùng kỵ binh ngựa thay cho voi chiến",
+              "desc": "Sử dụng kỵ binh linh hoạt đánh tạt sườn để tăng tốc độ vận động chiến.",
+              "timeDelta": -2,
+              "casualtyDelta": 1200,
+              "positionScoreDelta": -24,
+              "assumptions": "Ngựa chiến dễ bị sập bẫy chông sắt và hỏa hổ làm kinh hãi; không đủ thể trọng để ủi sập tường đất kiên cố của đồn Ngọc Hồi."
+            },
+            {
+              "id": "elephants_flank",
+              "isOriginal": false,
+              "name": "Dùng voi đánh tạt cánh, bộ binh đánh chính diện",
+              "shortName": "Voi đánh tạt cánh",
+              "desc": "Cho tượng binh vòng đánh vào một bên sườn đồn lũy trong khi bộ binh giữ hướng chính diện.",
+              "timeDelta": 3,
+              "casualtyDelta": 250,
+              "positionScoreDelta": -8,
+              "assumptions": "Giả định minh họa: voi vẫn tạo sức ép lên phòng tuyến nhưng bộ binh chính diện phải chịu hỏa lực nhiều hơn so với khi voi mở đường phía trước."
+            }
+          ]
+        }
+      ],
+      "originalLabel": "Cách của nghĩa quân Tây Sơn"
+    },
+    "explanations": {
+      "intro": "Hỡi các tráng sĩ trẻ tuổi! Lòng dũng cảm và tinh thần phản biện dám nghĩ khác của các con khiến Trẫm vô cùng khâm phục.",
+      "variableFeedbacks": {
+        "direction": {
+          "flanking_multidirectional": "Con đã nhìn ra tầm quan trọng của việc diệt cỏ phải nhổ tận gốc. Ém quân Đầm Mực chính là chiếc khóa then cài chặt số phận tướng giặc.",
+          "frontal_allout": "Đánh vỗ mặt chính diện thể hiện khí phách ngút trời, nhưng tường cao hào sâu của giặc đã cướp đi quá nhiều máu xương của tráng sĩ, lại để tướng giặc mở đường máu tháo chạy về Thăng Long.",
+          "siege_starvation": "Kế vây thành chờ giặc đói là kế sách sách vở cổ điển. Song đối đầu với 29 vạn quân giặc, dây dưa dài ngày chính là tự trói tay mình chờ giặc từ phương Bắc tràn xuống kẹp ta vào giữa.",
+          "two_wing_encircle": "Bọc hậu bằng hai cánh là ý tưởng táo bạo, song bỏ ngỏ Đầm Mực nghĩa là đường tháo chạy của giặc không bị khóa chặt, tàn quân còn cơ hội thoát về hội quân."
+        },
+        "timing": {
+          "dawn_tet5": "Chọn lúc mờ sáng mùng 5 Tết, khi kẻ thù chìm trong chén rượu xuân say mèm, chính là nắm chắc binh pháp: \"Bất ngờ xuất hiện nơi địch không phòng bị\".",
+          "midday_light": "Tấn công giữa trưa tuy sáng rõ đường đi lối lại nhưng đã trao cho đại pháo giặc cự ly ngắm bắn hoàn hảo, khiến quân ta trúng đạn pháo từ rất xa.",
+          "after_fullmoon": "Chờ qua rằm mới tiến quân tuy quân sĩ no nê dưỡng sức, song khí thế thần tốc ngút trời đã nguội lạnh, giặc đã kịp đắp xong tầng tầng lớp lớp chiến lũy kiên cố.",
+          "dusk_attack": "Đánh lúc hoàng hôn giúp bóng tối che bớt đội hình, nhưng liên lạc giữa các mũi tiến công khó hơn và ta mất đi yếu tố bất ngờ của buổi sáng sớm đầu năm."
+        },
+        "shield": {
+          "wet_straw_shields": "Sáng kiến khiên rơm ướt từ chính rơm rạ đồng quê Đại Việt đã biến súng đạn tối tân của giặc thành đồ phế thải. Trí tuệ dân gian muôn đời là vũ khí sắc bén nhất!",
+          "standard_wood_shields": "Khiên gỗ bọc da nhẹ nhàng cơ động, song trước đạn gang đỏ lửa và hỏa cầu tẩm dầu, khiên bắt lửa biến hàng quân thành biển lửa.",
+          "dispersed_rush": "Chạy tản mát né tránh pháo kích rất dũng cảm, nhưng khi không có hỏa lực che chắn tập trung, dũng sĩ dễ bị chông sắt và tên độc ghìm chặt dưới chân thành.",
+          "earth_trench": "Đào hào tiến dần giúp giảm thương vong khi áp sát, nhưng mỗi ngày kéo dài lại cho đối phương thêm thời gian củng cố đồn lũy và chờ tiếp viện."
+        },
+        "elephants": {
+          "elephants_vanguard": "Tượng binh voi chiến chính là \"xe bọc thép\" thời cổ. Trẫm dùng voi mở đường để san phẳng mọi bãi chông, dẫm nát phòng tuyến sắt đá của địch.",
+          "elephants_reserve": "Để voi lại phía sau làm lực lượng dự bị là quá cẩn trọng, khiến bộ binh phải lấy thân mình mở đường máu qua hào chông đẫm máu.",
+          "cavalry_instead": "Ngựa chiến nhanh nhẹn nhưng ngửi thấy mùi thuốc súng và hỏa hổ thì hoảng loạn giẫm đạp lên nhau, không thể ủi đổ bờ lũy đất kiên cố như voi chiến.",
+          "elephants_flank": "Voi đánh tạt cánh vẫn gây sức ép lên phòng tuyến, song bộ binh chính diện phải gánh nhiều hỏa lực hơn khi không có voi mở đường phía trước."
+        }
+      },
+      "encouragingConclusion": "Thắng bại trong mô phỏng chính là bài học để rèn giũa nhãn quan chiến lược. Đất nước mai sau trông chờ vào trí tuệ mưu lược và ý chí tự cường của thế hệ các con!"
+    },
+    "coverImage": "lessons/ngoc-hoi-ha-hoi-1789.webp",
+    "povConfig": {
+      "filmTitle": "Khí thế mùa xuân Kỷ Dậu của Văn Long: Ngọc Hồi – Đống Đa (1789)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 18,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 7,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Bùi Văn Long",
+        "role": "Chiến binh đạo quân trung tâm Tây Sơn",
+        "era": "1789",
+        "location": "Tam Điệp, Hạ Hồi, Ngọc Hồi & Thăng Long"
+      },
+      "scenes": [
+        {
+          "year": "Nửa đêm Mùng 3 Tết",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Bao vây bí mật đồn Hạ Hồi (Thường Tín)",
+          "firstPersonLine": "Tôi là Bùi Văn Long: bước sang mốc Nửa đêm Mùng 3 Tết, tôi chứng kiến Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù. Quân ta bắc loa gào thét, khua chiêng gõ trống vang dội như có hàng vạn quân. Quân Thanh trong.",
+          "quickSummaryNarration": "Tôi là Bùi Văn Long: bước sang mốc Nửa đêm Mùng 3 Tết, tôi chứng kiến Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù. Quân ta bắc loa gào thét, khua chiêng gõ trống vang dội như có hàng vạn quân. Quân Thanh trong.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/ngoc-hoi-ha-hoi-1789.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Nửa đêm Mùng 3 Tết",
+            "subtext": "Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Nửa đêm Mùng 3 Tết",
+              "detail": "Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù.",
+              "pageRef": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+          "durationSec": 11
+        },
+        {
+          "year": "Đêm Mùng 4 rạng Mùng 5 Tết",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực",
+          "firstPersonLine": "Tôi là Bùi Văn Long: bước sang mốc Đêm Mùng 4 rạng Mùng 5 Tết, tôi chứng kiến Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn. Vua Quang Trung chia quân: Đô đốc Bảo chỉ huy cánh quân vu hồi mai phục sẵn ở Đầm.",
+          "quickSummaryNarration": "Tôi là Bùi Văn Long: bước sang mốc Đêm Mùng 4 rạng Mùng 5 Tết, tôi chứng kiến Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn. Vua Quang Trung chia quân: Đô đốc Bảo chỉ huy cánh quân vu hồi mai phục sẵn ở Đầm.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/ngoc-hoi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Đêm Mùng 4 rạng Mùng 5 Tết",
+            "subtext": "Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Nửa đêm Mùng 3 Tết",
+              "detail": "Nửa đêm ngày mồng 3 tháng giêng năm Kỷ Dậu, quân đến làng Hạ Hồi... liền ngầm vây kín làng ấy, rồi bắc loa gọi dạ... Trong đồn ai nấy rụng rời sợ hãi, liền kéo nhau ra xin hàng.",
+              "pageRef": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+          "durationSec": 11
+        },
+        {
+          "year": "Mờ sáng Mùng 5 Tết",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công",
+          "firstPersonLine": "Tôi là Bùi Văn Long: bước sang mốc Mờ sáng Mùng 5 Tết, tôi chứng kiến Trời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng sĩ xông trận mở đường. Phía sau, các tráng sĩ kết 20 người một nhóm, vác những tấm ván bện.",
+          "quickSummaryNarration": "Tôi là Bùi Văn Long: bước sang mốc Mờ sáng Mùng 5 Tết, tôi chứng kiến Trời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng sĩ xông trận mở đường. Phía sau, các tráng sĩ kết 20 người một nhóm, vác những tấm ván bện.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/ha-hoi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Mờ sáng Mùng 5 Tết",
+            "subtext": "Trời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+              "pageRef": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+          "durationSec": 11
+        },
+        {
+          "year": "Chính trưa Mùng 5 Tết",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long",
+          "firstPersonLine": "Tôi là Bùi Văn Long: bước sang mốc Chính trưa Mùng 5 Tết, tôi chứng kiến Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc.",
+          "quickSummaryNarration": "Tôi là Bùi Văn Long: bước sang mốc Chính trưa Mùng 5 Tết, tôi chứng kiến Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "landing/media/tay-son.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "Chính trưa Mùng 5 Tết",
+            "subtext": "Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Nửa đêm Mùng 3 Tết",
+              "detail": "Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn.",
+              "pageRef": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "Nửa đêm Mùng 3 Tết",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Bao vây bí mật đồn Hạ Hồi (Thường Tín)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Bao vây bí mật đồn Hạ Hồi (Thường Tín) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Bùi Văn Long, Chiến binh đạo quân trung tâm Tây Sơn. Trong đêm giao thừa ăn Tết sớm tại Tam Điệp, rồi vác tấm mộc rơm tẩm nước tiến như vũ bão vào đồn Ngọc Hồi, tôi bắt đầu ghi chép lại giai đoạn Nửa đêm Mùng 3 Tết. Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "narration": "Tôi là Bùi Văn Long, Chiến binh đạo quân trung tâm Tây Sơn. Trong đêm giao thừa ăn Tết sớm tại Tam Điệp, rồi vác tấm mộc rơm tẩm nước tiến như vũ bão vào đồn Ngọc Hồi, tôi bắt đầu ghi chép lại giai đoạn Nửa đêm Mùng 3 Tết. Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "quickSummaryNarration": "Tôi là Bùi Văn Long: bước vào Nửa đêm Mùng 3 Tết, tôi chứng kiến bối cảnh dẫn tới bao vây bí mật đồn hạ hồi (thường tín). Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/ngoc-hoi-ha-hoi-1789.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Nửa đêm Mùng 3 Tết",
+            "subtext": "Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Nửa đêm Mùng 3 Tết",
+              "detail": "Đại quân Tây Sơn bí mật tiếp cận và vây kín đồn Hạ Hồi trong đêm sương mù.",
+              "pageRef": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+          "durationSec": 69
+        },
+        {
+          "year": "Nửa đêm Mùng 3 Tết",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Bao vây bí mật đồn Hạ Hồi (Thường Tín)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Bao vây bí mật đồn Hạ Hồi (Thường Tín) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Nửa đêm Mùng 3 Tết, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Quân ta bắc loa gào thét, khua chiêng gõ trống vang dội như có hàng vạn quân. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín). Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Nửa đêm ngày mồng 3 tháng giêng năm Kỷ Dậu, quân đến làng Hạ Hồi... liền ngầm vây kín làng ấy, rồi bắc loa gọi dạ... Trong đồn ai nấy rụng rời sợ hãi, liền kéo nhau ra xin hàng.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "narration": "Giữa tâm điểm của Nửa đêm Mùng 3 Tết, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Quân ta bắc loa gào thét, khua chiêng gõ trống vang dội như có hàng vạn quân. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín). Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Nửa đêm ngày mồng 3 tháng giêng năm Kỷ Dậu, quân đến làng Hạ Hồi... liền ngầm vây kín làng ấy, rồi bắc loa gọi dạ... Trong đồn ai nấy rụng rời sợ hãi, liền kéo nhau ra xin hàng.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "quickSummaryNarration": "Giữa tâm điểm Nửa đêm Mùng 3 Tết, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Quân ta bắc loa gào thét, khua chiêng gõ trống vang dội như có hàng vạn quân. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/ngoc-hoi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Nửa đêm Mùng 3 Tết",
+            "subtext": "Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Nửa đêm Mùng 3 Tết",
+              "detail": "Nửa đêm ngày mồng 3 tháng giêng năm Kỷ Dậu, quân đến làng Hạ Hồi... liền ngầm vây kín làng ấy, rồi bắc loa gọi dạ... Trong đồn ai nấy rụng rời sợ hãi, liền kéo nhau ra xin hàng.",
+              "pageRef": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+              "pageRef": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+          "durationSec": 70
+        },
+        {
+          "year": "Nửa đêm Mùng 3 Tết",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Bao vây bí mật đồn Hạ Hồi (Thường Tín)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Bao vây bí mật đồn Hạ Hồi (Thường Tín) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Nửa đêm Mùng 3 Tết, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quân Thanh trong đồn kinh hồn bạt vía, không kịp trở tay, toàn bộ đầu hàng mà không tốn một mũi tên hòn đạn. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nửa đêm mùng 3 Tết: Đồn Hạ Hồi bị vây chặt bằng tâm lý chiến, quân Thanh ra hàng không tốn một mũi tên. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+          "narration": "Khi khép lại chặng đường Nửa đêm Mùng 3 Tết, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quân Thanh trong đồn kinh hồn bạt vía, không kịp trở tay, toàn bộ đầu hàng mà không tốn một mũi tên hòn đạn. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nửa đêm mùng 3 Tết: Đồn Hạ Hồi bị vây chặt bằng tâm lý chiến, quân Thanh ra hàng không tốn một mũi tên. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+          "quickSummaryNarration": "Khép lại chặng Nửa đêm Mùng 3 Tết, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/ha-hoi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+              "pageRef": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Tại sao sáng kiến ghép ván bọc rơm ướt lại vô hiệu hóa được hỏa lực súng đại bác và hỏa hổ của quân Thanh tại đồn Ngọc Hồi? (Gợi ý thảo luận lớp học sau Chương 1. Bao vây bí mật đồn Hạ Hồi (Thường Tín))",
+            "discussionHint": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+            "sgkCitation": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 0
+          },
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Đại Nam chính biên liệt truyện — Quyển 30 - Ngụy Tây liệt truyện",
+          "durationSec": 75
+        },
+        {
+          "year": "Nửa đêm Mùng 3 Tết",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. áp sát cứ điểm then chốt ngọc hồi & đầm mực, tôi — Bùi Văn Long — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Đêm Mùng 4 rạng Mùng 5 Tết. Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "narration": "Bước sang chương 2. áp sát cứ điểm then chốt ngọc hồi & đầm mực, tôi — Bùi Văn Long — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Đêm Mùng 4 rạng Mùng 5 Tết. Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín). Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "quickSummaryNarration": "Tôi là Bùi Văn Long: bước vào Đêm Mùng 4 rạng Mùng 5 Tết, tôi chứng kiến bối cảnh dẫn tới áp sát cứ điểm then chốt ngọc hồi & đầm mực. Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "landing/media/tay-son.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "Nửa đêm Mùng 3 Tết",
+            "subtext": "Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Nửa đêm Mùng 3 Tết",
+              "detail": "Đồn Ngọc Hồi được quân Thanh gia cố chông sắt, hỏa hổ và đại bác liên hoàn.",
+              "pageRef": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+          "durationSec": 66
+        },
+        {
+          "year": "Nửa đêm Mùng 3 Tết",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Đêm Mùng 4 rạng Mùng 5 Tết, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Vua Quang Trung chia quân: Đô đốc Bảo chỉ huy cánh quân vu hồi mai phục sẵn ở Đầm Mực (Quỳnh Đô) chặn đường rút lui; đại quân chủ lực áp sát trực diện tiền tiêu trong bóng đêm dày đặc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín). Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Vua Quang Trung sai đại đô đốc Bảo đem quân theo đường tắt từ làng Đại Áng tới thẳng Đầm Mực để phục sẵn đón đường giặc chạy lui.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+          "narration": "Giữa tâm điểm của Đêm Mùng 4 rạng Mùng 5 Tết, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Vua Quang Trung chia quân: Đô đốc Bảo chỉ huy cánh quân vu hồi mai phục sẵn ở Đầm Mực (Quỳnh Đô) chặn đường rút lui; đại quân chủ lực áp sát trực diện tiền tiêu trong bóng đêm dày đặc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín). Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Vua Quang Trung sai đại đô đốc Bảo đem quân theo đường tắt từ làng Đại Áng tới thẳng Đầm Mực để phục sẵn đón đường giặc chạy lui.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+          "quickSummaryNarration": "Giữa tâm điểm Nửa đêm Mùng 3 Tết, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Vua Quang Trung chia quân: Đô đốc Bảo chỉ huy cánh quân vu hồi mai phục sẵn ở Đầm Mực (Quỳnh Đô) chặn đường rút lui; đại quân chủ lực áp.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "landing/media/thang-long.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "Nửa đêm Mùng 3 Tết",
+            "subtext": "Mốc Nửa đêm Mùng 3 Tết: Bao vây bí mật đồn Hạ Hồi (Thường Tín)."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Nửa đêm Mùng 3 Tết",
+              "detail": "Vua Quang Trung sai đại đô đốc Bảo đem quân theo đường tắt từ làng Đại Áng tới thẳng Đầm Mực để phục sẵn đón đường giặc chạy lui.",
+              "pageRef": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+              "pageRef": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+          "durationSec": 78
+        },
+        {
+          "year": "Nửa đêm Mùng 3 Tết",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Đêm Mùng 4 rạng Mùng 5 Tết, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đêm mùng 4 rạng mùng 5: Đô đốc Bảo ém quân mật phục ở Đầm Mực, siết chặt thòng lọng đón lõng giặc. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí đồn lũy quân Thanh thành vô hại.",
+          "narration": "Khi khép lại chặng đường Đêm Mùng 4 rạng Mùng 5 Tết, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đêm mùng 4 rạng mùng 5: Đô đốc Bảo ém quân mật phục ở Đầm Mực, siết chặt thòng lọng đón lõng giặc. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí đồn lũy quân Thanh thành vô hại.",
+          "quickSummaryNarration": "Khép lại chặng Nửa đêm Mùng 3 Tết, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/ngoc-hoi-ha-hoi-1789.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng bi"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+              "pageRef": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Việc vua Quang Trung cho Đô đốc Bảo ém quân bí mật tại Đầm Mực (Quỳnh Đô) nhằm mục đích chiến lược nào? (Gợi ý thảo luận lớp học sau Chương 2. Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực)",
+            "discussionHint": "Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+            "sgkCitation": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 1
+          },
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Hoàng Lê nhất thống chí — Hồi thứ 14",
+          "durationSec": 69
+        },
+        {
+          "year": "Đêm Mùng 4 rạng Mùng 5 Tết",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. voi chiến tiên phong - khiên rơm ướt phá tan hỏa công, tôi — Bùi Văn Long — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Mờ sáng Mùng 5 Tết. Trời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng sĩ xông trận mở đường. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Đêm Mùng 4 rạng Mùng 5 Tết: Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "narration": "Bước sang chương 3. voi chiến tiên phong - khiên rơm ướt phá tan hỏa công, tôi — Bùi Văn Long — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Mờ sáng Mùng 5 Tết. Trời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng sĩ xông trận mở đường. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Đêm Mùng 4 rạng Mùng 5 Tết: Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "quickSummaryNarration": "Tôi là Bùi Văn Long: bước vào Mờ sáng Mùng 5 Tết, tôi chứng kiến bối cảnh dẫn tới voi chiến tiên phong - khiên rơm ướt phá tan hỏa công. Trời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng sĩ xông trận mở đường.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/ngoc-hoi-ha-hoi-1789.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "Đêm Mùng 4 rạng Mùng 5 Tết",
+            "subtext": "Trời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng s"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Đêm Mùng 4 rạng Mùng 5 Tết",
+              "detail": "Trời tờ mờ sáng mùng 5, hơn 100 thớt voi chiến Tây Sơn chở đại bác và dũng sĩ xông trận mở đường.",
+              "pageRef": "Khâm định Việt sử thông giám cương mục — Chính biên, Quyển 47",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Khâm định Việt sử thông giám cương mục — Chính biên, Quyển 47",
+          "durationSec": 67
+        },
+        {
+          "year": "Đêm Mùng 4 rạng Mùng 5 Tết",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Mờ sáng Mùng 5 Tết, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Phía sau, các tráng sĩ kết 20 người một nhóm, vác những tấm ván bện rơm dày tẩm ướt nước che chở làn tên mũi đạn, đại bác quân Thanh bắn ra đều bị rơm ướt dập tắt lửa. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Đêm Mùng 4 rạng Mùng 5 Tết: Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Lấy sáu chục tấm ván, cứ ghép liền hai tấm làm một bức, bên ngoài lấy rơm dấp nước bọc kín... Hai mươi người giắt dao ngắn khiêng một bức ván... Quân Thanh bắn súng ra không trúng ai cả.”.",
+          "narration": "Giữa tâm điểm của Mờ sáng Mùng 5 Tết, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Phía sau, các tráng sĩ kết 20 người một nhóm, vác những tấm ván bện rơm dày tẩm ướt nước che chở làn tên mũi đạn, đại bác quân Thanh bắn ra đều bị rơm ướt dập tắt lửa. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Đêm Mùng 4 rạng Mùng 5 Tết: Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Lấy sáu chục tấm ván, cứ ghép liền hai tấm làm một bức, bên ngoài lấy rơm dấp nước bọc kín... Hai mươi người giắt dao ngắn khiêng một bức ván... Quân Thanh bắn súng ra không trúng ai cả.”.",
+          "quickSummaryNarration": "Giữa tâm điểm Đêm Mùng 4 rạng Mùng 5 Tết, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Phía sau, các tráng sĩ kết 20 người một nhóm, vác những tấm ván bện rơm dày tẩm ướt nước che chở làn tên mũi đạn, đại bác quân.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/ngoc-hoi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "Đêm Mùng 4 rạng Mùng 5 Tết",
+            "subtext": "Mốc Đêm Mùng 4 rạng Mùng 5 Tết: Áp sát cứ điểm then chốt Ngọc Hồi & Đầm Mực."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Đêm Mùng 4 rạng Mùng 5 Tết",
+              "detail": "Lấy sáu chục tấm ván, cứ ghép liền hai tấm làm một bức, bên ngoài lấy rơm dấp nước bọc kín... Hai mươi người giắt dao ngắn khiêng một bức ván... Quân Thanh bắn súng ra không trúng ai cả.",
+              "pageRef": "Khâm định Việt sử thông giám cương mục — Chính biên, Quyển 47",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí đồn lũy quân Thanh thành vô hại.",
+              "pageRef": "Khâm định Việt sử thông giám cương mục — Chính biên, Quyển 47",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Khâm định Việt sử thông giám cương mục — Chính biên, Quyển 47",
+          "durationSec": 66
+        },
+        {
+          "year": "Đêm Mùng 4 rạng Mùng 5 Tết",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Mờ sáng Mùng 5 Tết, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Khi giáp chiến lũy, dũng sĩ quẳng khiên rút đoản đao tràn vào xáp lá cà. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí đồn lũy quân Thanh thành vô hại. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Mờ sáng mùng 5: Sáng kiến khiên rơm ướt và 100 thớt voi chiến đè bẹp hỏa lực liên hoàn đồn Ngọc Hồi. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân.",
+          "narration": "Khi khép lại chặng đường Mờ sáng Mùng 5 Tết, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Khi giáp chiến lũy, dũng sĩ quẳng khiên rút đoản đao tràn vào xáp lá cà. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí đồn lũy quân Thanh thành vô hại. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Mờ sáng mùng 5: Sáng kiến khiên rơm ướt và 100 thớt voi chiến đè bẹp hỏa lực liên hoàn đồn Ngọc Hồi. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân.",
+          "quickSummaryNarration": "Khép lại chặng Đêm Mùng 4 rạng Mùng 5 Tết, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/ha-hoi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí đồn lũy quân Thanh thành vô hại.",
+              "pageRef": "Khâm định Việt sử thông giám cương mục — Chính biên, Quyển 47",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Nếu là một người cầm quân năm 1789, em sẽ phân tích bài học gì về việc chọn thời điểm xuất kích vào đúng dịp Tết Nguyên Đán? (Gợi ý thảo luận lớp học sau Chương 3. Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công)",
+            "discussionHint": "Sáng kiến trang bị từ nhân dân: Tấm ván bện rơm ướt hấp thụ mảnh đạn gang và dập tắt lửa hỏa cầu hỏa mai, biến vũ khí đồn lũy quân Thanh thành vô hại.",
+            "sgkCitation": "Khâm định Việt sử thông giám cương mục — Chính biên, Quyển 47",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 2
+          },
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Khâm định Việt sử thông giám cương mục — Chính biên, Quyển 47",
+          "durationSec": 75
+        },
+        {
+          "year": "Mờ sáng Mùng 5 Tết",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. đập tan đồn ngọc hồi - khải hoàn thăng long, tôi — Bùi Văn Long — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Chính trưa Mùng 5 Tết. Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Mờ sáng Mùng 5 Tết: Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "narration": "Bước sang chương 4. đập tan đồn ngọc hồi - khải hoàn thăng long, tôi — Bùi Văn Long — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Chính trưa Mùng 5 Tết. Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Mờ sáng Mùng 5 Tết: Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "quickSummaryNarration": "Tôi là Bùi Văn Long: bước vào Chính trưa Mùng 5 Tết, tôi chứng kiến bối cảnh dẫn tới đập tan đồn ngọc hồi - khải hoàn thăng long. Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "landing/media/tay-son.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "Mờ sáng Mùng 5 Tết",
+            "subtext": "Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Mờ sáng Mùng 5 Tết",
+              "detail": "Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn.",
+              "pageRef": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+          "durationSec": 68
+        },
+        {
+          "year": "Mờ sáng Mùng 5 Tết",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Chính trưa Mùng 5 Tết, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc Long tập kích thần tốc khiến Sầm Nghi Đống thắt cổ tự vẫn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Mờ sáng Mùng 5 Tết: Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Trưa ngày mùng 5 Tết Kỷ Dậu, đại quân Tây Sơn tiến vào kinh thành Thăng Long trong niềm hoan ca của nhân dân. Áo bào của Hoàng đế Quang Trung nhuộm đen khói súng.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân.",
+          "narration": "Giữa tâm điểm của Chính trưa Mùng 5 Tết, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc Long tập kích thần tốc khiến Sầm Nghi Đống thắt cổ tự vẫn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Mờ sáng Mùng 5 Tết: Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa công. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Trưa ngày mùng 5 Tết Kỷ Dậu, đại quân Tây Sơn tiến vào kinh thành Thăng Long trong niềm hoan ca của nhân dân. Áo bào của Hoàng đế Quang Trung nhuộm đen khói súng.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân.",
+          "quickSummaryNarration": "Giữa tâm điểm Mờ sáng Mùng 5 Tết, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc Long tập kích thần tốc khiến Sầm Nghi Đống thắt cổ tự vẫn.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "landing/media/thang-long.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "Mờ sáng Mùng 5 Tết",
+            "subtext": "Mốc Mờ sáng Mùng 5 Tết: Voi chiến tiên phong - Khiên rơm ướt phá tan hỏa côn"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Mờ sáng Mùng 5 Tết",
+              "detail": "Trưa ngày mùng 5 Tết Kỷ Dậu, đại quân Tây Sơn tiến vào kinh thành Thăng Long trong niềm hoan ca của nhân dân. Áo bào của Hoàng đế Quang Trung nhuộm đen khói súng.",
+              "pageRef": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân.",
+              "pageRef": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+          "durationSec": 75
+        },
+        {
+          "year": "Mờ sáng Mùng 5 Tết",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Chính trưa Mùng 5 Tết, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trưa mùng 5 Tết, Hoàng đế Quang Trung mặc áo bào sạm màu thuốc súng dẫn đầu đại quân ca khúc khải hoàn tiến vào Thăng Long. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trưa mùng 5 Tết: Đại thắng khải hoàn giải phóng kinh thành Thăng Long sớm hơn 2 ngày dự kiến. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "narration": "Khi khép lại chặng đường Chính trưa Mùng 5 Tết, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trưa mùng 5 Tết, Hoàng đế Quang Trung mặc áo bào sạm màu thuốc súng dẫn đầu đại quân ca khúc khải hoàn tiến vào Thăng Long. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trưa mùng 5 Tết: Đại thắng khải hoàn giải phóng kinh thành Thăng Long sớm hơn 2 ngày dự kiến. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "quickSummaryNarration": "Khép lại chặng Mờ sáng Mùng 5 Tết, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/ngoc-hoi-ha-hoi-1789.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến đị"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân.",
+              "pageRef": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Tại sao sáng kiến ghép ván bọc rơm ướt lại vô hiệu hóa được hỏa lực súng đại bác và hỏa hổ của quân Thanh tại đồn Ngọc Hồi? (Gợi ý thảo luận lớp học sau Chương 4. Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long)",
+            "discussionHint": "Thế trận đón lõng Đầm Mực: Bắt trúng tâm lý tháo chạy của quân giặc, biến địa hình đầm lầy tự nhiên thành mồ chôn tàn quân, không để giặc chạy về Thăng Long hội quân.",
+            "sgkCitation": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+          "durationSec": 76
+        },
+        {
+          "year": "Chính trưa Mùng 5 Tết",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — trận ngọc hồi - hạ hồi (mùa xuân 1789), tôi — Bùi Văn Long — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1789. Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Chính trưa Mùng 5 Tết: Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — trận ngọc hồi - hạ hồi (mùa xuân 1789), tôi — Bùi Văn Long — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1789. Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Chính trưa Mùng 5 Tết: Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Vào dịp Tết Kỷ Dậu 1789, vua Quang Trung thực hiện cuộc hành quân thần tốc từ Phú Xuân ra Bắc, chia quân thành 5 đạo bất ngờ vây đồn Hạ Hồi và tổng công kích đồn Ngọc Hồi, tiêu diệt hoàn toàn cứ điểm phòng ngự kiên cố nhất của địch chỉ trong sáng mùng 5 Tết.",
+          "quickSummaryNarration": "Tôi là Bùi Văn Long: bước vào 1789, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — trận ngọc hồi - hạ hồi (mùa xuân 1789). Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/ngoc-hoi-ha-hoi-1789.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "Chính trưa Mùng 5 Tết",
+            "subtext": "Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Chính trưa Mùng 5 Tết",
+              "detail": "Tướng giặc Hứa Thế Hanh đền tội, quân Thanh tháo chạy hỗn loạn sa lầy vào Đầm Mực và bị đạo quân Đô đốc Bảo tiêu diệt gọn.",
+              "pageRef": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+          "durationSec": 69
+        },
+        {
+          "year": "Chính trưa Mùng 5 Tết",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789)",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1789, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc Long tập kích thần tốc khiến Sầm Nghi Đống thắt cổ tự vẫn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Chính trưa Mùng 5 Tết: Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Trưa ngày mùng 5 Tết Kỷ Dậu, đại quân Tây Sơn tiến vào kinh thành Thăng Long trong niềm hoan ca của nhân dân. Áo bào của Hoàng đế Quang Trung nhuộm đen khói súng.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "narration": "Giữa tâm điểm của 1789, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc Long tập kích thần tốc khiến Sầm Nghi Đống thắt cổ tự vẫn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Chính trưa Mùng 5 Tết: Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Trưa ngày mùng 5 Tết Kỷ Dậu, đại quân Tây Sơn tiến vào kinh thành Thăng Long trong niềm hoan ca của nhân dân. Áo bào của Hoàng đế Quang Trung nhuộm đen khói súng.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "quickSummaryNarration": "Giữa tâm điểm Chính trưa Mùng 5 Tết, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Cùng lúc đó tại Đống Đa, cánh quân Đô đốc Long tập kích thần tốc khiến Sầm Nghi Đống thắt cổ tự vẫn.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/ngoc-hoi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "Chính trưa Mùng 5 Tết",
+            "subtext": "Mốc Chính trưa Mùng 5 Tết: Đập tan đồn Ngọc Hồi - Khải hoàn Thăng Long."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Chính trưa Mùng 5 Tết",
+              "detail": "Trưa ngày mùng 5 Tết Kỷ Dậu, đại quân Tây Sơn tiến vào kinh thành Thăng Long trong niềm hoan ca của nhân dân. Áo bào của Hoàng đế Quang Trung nhuộm đen khói súng.",
+              "pageRef": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+              "pageRef": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+          "durationSec": 69
+        },
+        {
+          "year": "Chính trưa Mùng 5 Tết",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1789, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trưa mùng 5 Tết, Hoàng đế Quang Trung mặc áo bào sạm màu thuốc súng dẫn đầu đại quân ca khúc khải hoàn tiến vào Thăng Long. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trưa mùng 5 Tết: Đại thắng khải hoàn giải phóng kinh thành Thăng Long sớm hơn 2 ngày dự kiến. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+          "narration": "Khi khép lại chặng đường 1789, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trưa mùng 5 Tết, Hoàng đế Quang Trung mặc áo bào sạm màu thuốc súng dẫn đầu đại quân ca khúc khải hoàn tiến vào Thăng Long. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trưa mùng 5 Tết: Đại thắng khải hoàn giải phóng kinh thành Thăng Long sớm hơn 2 ngày dự kiến. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Nghệ thuật hiệp đồng binh chủng mẫu mực: Kết hợp uy lực đột phá của tượng binh voi chiến, lá chắn cơ động của bộ binh và đòn vu hồi mai phục bí mật.",
+          "quickSummaryNarration": "Khép lại chặng Chính trưa Mùng 5 Tết, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/ha-hoi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+              "pageRef": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Việc vua Quang Trung cho Đô đốc Bảo ém quân bí mật tại Đầm Mực (Quỳnh Đô) nhằm mục đích chiến lược nào? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Trận Ngọc Hồi - Hạ Hồi (Mùa xuân 1789))",
+            "discussionHint": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+            "sgkCitation": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử Việt Nam (Tập 4) — Phong trào Tây Sơn và sự nghiệp thống nhất đất nước",
+          "durationSec": 73
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 18,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 7,
+    "totalMin": 40
+  }
+}

@@ -1,0 +1,2381 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bai-17-viet-nam-1954-1965",
+  "title": "Bài 17. Việt Nam từ năm 1954 đến năm 1965",
+  "grade": "Khối 9",
+  "textbook": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–92 (NXB Giáo dục Việt Nam)",
+  "era": "1954–1965",
+  "revision": 2,
+  "timeline": [
+    {
+      "year": "1954–1956",
+      "event": "Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du; sửa sai trong năm 1957",
+      "sectionId": "sec-1",
+      "timeLabel": "1954–1957"
+    },
+    {
+      "year": "1958–1960",
+      "event": "Miền Bắc cải tạo quan hệ sản xuất, xây dựng công trình thuỷ lợi Bắc – Hưng – Hải (1959), nhà máy điện Việt Trì, khu gang thép Thái Nguyên (1959) và nhà máy dệt 8 – 3 (1960)",
+      "sectionId": "sec-1",
+      "timeLabel": "1958–1960"
+    },
+    {
+      "year": "1 – 1959",
+      "event": "Hội nghị Trung ương lần thứ 15 xác định con đường khởi nghĩa giành chính quyền ở miền Nam; năm 1959 mở đường Trường Sơn",
+      "sectionId": "sec-3",
+      "timeLabel": "Năm 1959"
+    },
+    {
+      "year": "17 – 1 – 1960",
+      "event": "Phong trào Đồng khởi bùng nổ mạnh mẽ tại 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài”, lan rộng khắp miền Nam",
+      "sectionId": "sec-3",
+      "timeLabel": "17 – 1 – 1960"
+    },
+    {
+      "year": "9 – 1960",
+      "event": "Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965)",
+      "sectionId": "sec-2",
+      "timeLabel": "Tháng 9 – 1960"
+    },
+    {
+      "year": "20 – 12 – 1960",
+      "event": "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời",
+      "sectionId": "sec-3",
+      "timeLabel": "20 – 12 – 1960"
+    },
+    {
+      "year": "2 – 1 – 1963",
+      "event": "Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại chiến thuật “trực thăng vận”, “thiết xa vận” của Mỹ – Sài Gòn",
+      "sectionId": "sec-4",
+      "timeLabel": "2 – 1 – 1963"
+    },
+    {
+      "year": "1964–1965",
+      "event": "Chiến thắng Bình Giã (cuối năm 1964), An Lão và Ba Gia (1965) làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt”; ngày 7 – 2 – 1965 Mỹ mở rộng chiến tranh phá hoại ra miền Bắc",
+      "sectionId": "sec-4",
+      "timeLabel": "1964–1965"
+    }
+  ],
+  "scenes3D": [
+    {
+      "id": "bai-17-viet-nam-1954-1965-scene-main",
+      "title": "Sa bàn chiến trường miền Nam và tuyến chi viện Trường Sơn (1954–1965)",
+      "terrain": "coast-river",
+      "kit": "vietnam",
+      "schematicNotice": "Sa bàn lược đồ hoá không gian chiến lược Bắc – Nam (1954–1965): tuyến đường Trường Sơn (1959), vĩ tuyến 17, Đồng khởi Bến Tre (17 – 1 – 1960), phá “ấp chiến lược” và các chiến thắng Ấp Bắc (1963), Bình Giã (1964), Ba Gia (1965).",
+      "hasRoutes": true,
+      "labelCount": 6,
+      "featureCount": 6
+    }
+  ],
+  "fallback2D": {
+    "mode": "interactive_map",
+    "coverImage": "lessons/bai-17-viet-nam-1954-1965.webp",
+    "summary": "Từ năm 1954 đến năm 1965, đất nước tạm thời chia cắt ở vĩ tuyến 17. Miền Bắc hoàn thành cải cách ruộng đất, cải tạo quan hệ sản xuất, thực hiện kế hoạch 5 năm lần thứ nhất (1961–1965) và mở đường Trường Sơn (1959) chi viện cho miền Nam. Tại miền Nam, phong trào Đồng khởi (1959–1960) chuyển cách mạng sang thế tiến công, tiếp đó quân dân miền Nam phá “ấp chiến lược” và giành thắng lợi ở Ấp Bắc (1963), Bình Giã (1964), An Lão, Ba Gia (1965), làm phá sản chiến lược “Chiến tranh đặc biệt” của Mỹ.",
+    "stepImages": [
+      "lessons/bai-17-viet-nam-1954-1965-step-1.webp",
+      "lessons/bai-17-viet-nam-1954-1965-step-2.webp",
+      "lessons/bai-17-viet-nam-1954-1965-step-3.webp",
+      "lessons/bai-17-viet-nam-1954-1965-step-4.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "b17-c1-b1",
+        "order": 0,
+        "timeLabel": "1954–1956",
+        "title": "Chương 1 · Nguyên nhân: Miền Bắc hàn gắn vết thương sau Hiệp định Giơ-ne-vơ",
+        "visualCue": "lessons/bai-17-viet-nam-1954-1965.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1954–1956, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. 1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957.",
+        "chapterCheckpoint": {
+          "prompt": "Công trình thuỷ lợi tiêu biểu nào hoàn thành năm 1959 đã chấm dứt tình trạng “mười năm chín hạn” cho ba tỉnh Bắc Ninh, Hưng Yên và Hải Dương? (Gợi ý thảo luận lớp học sau Chương 1. 1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960))",
+          "discussionHint": "1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 0
+        }
+      },
+      {
+        "id": "b17-c1-b2",
+        "order": 1,
+        "timeLabel": "1956–1960",
+        "title": "Chương 1 · Diễn biến: Cải cách ruộng đất, sửa sai và công trình Bắc – Hưng – Hải",
+        "visualCue": "atlas/photos/hien-luong/0.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1 – 1959, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. 1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959).",
+        "chapterCheckpoint": {
+          "prompt": "Trong kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965), lĩnh vực kinh tế miền Bắc đạt được thành tựu nổi bật nào sau đây? (Gợi ý thảo luận lớp học sau Chương 2. 2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965))",
+          "discussionHint": "1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959).",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 1
+        }
+      },
+      {
+        "id": "b17-c1-b3",
+        "order": 2,
+        "timeLabel": "Năm 1960",
+        "title": "Chương 1 · Hậu quả: Nông thôn đổi thay và giáo dục miền Bắc tiến nhảy vọt",
+        "visualCue": "atlas/photos/dia-dao-vinh-moc/0.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 17 – 1 – 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. 1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấp 3 lần năm 1960, năng suất 5 tấn lúa/ha, trên 2,6 triệu.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao phong trào Đồng khởi (1959–1960) được coi là bước ngoặt quan trọng của cách mạng miền Nam? (Gợi ý thảo luận lớp học sau Chương 3. 3. Phong trào Đồng khởi (1959–1960))",
+          "discussionHint": "1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấp 3 lần năm 1960, năng suất 5 tấn lúa/ha, trên 2,6 triệu học sinh và hơn 6 000 bệnh viện, trạm xá miễn phí.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 2
+        }
+      },
+      {
+        "id": "b17-c2-b1",
+        "order": 3,
+        "timeLabel": "Tháng 9 – 1960",
+        "title": "Chương 2 · Nguyên nhân: Đại hội III xác định hai nhiệm vụ chiến lược Bắc – Nam",
+        "visualCue": "atlas/photos/nghia-trang-truong-son/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 20 – 12 – 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam.",
+        "chapterCheckpoint": {
+          "prompt": "Chiến thắng Ấp Bắc (2 – 1 – 1963) ở Mỹ Tho có ý nghĩa như thế nào đối với cuộc chiến đấu chống chiến lược “Chiến tranh đặc biệt” của Mỹ? (Gợi ý thảo luận lớp học sau Chương 4. 4. Đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965))",
+          "discussionHint": "Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "b17-c2-b2",
+        "order": 4,
+        "timeLabel": "1959–1965",
+        "title": "Chương 2 · Diễn biến: Kế hoạch 5 năm lần thứ nhất và con đường Trường Sơn huyền thoại",
+        "visualCue": "atlas/photos/dia-dao-cu-chi/0.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1964–1965, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12.",
+        "chapterCheckpoint": {
+          "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965)",
+          "discussionHint": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "b17-c2-b3",
+        "order": 5,
+        "timeLabel": "1964–1965",
+        "title": "Chương 2 · Hậu quả: Miền Bắc tiến những bước dài và sẵn sàng chống chiến tranh phá hoại",
+        "visualCue": "lessons/bai-17-viet-nam-1954-1965.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1964–1965, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12.",
+        "chapterCheckpoint": {
+          "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965)",
+          "discussionHint": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "b17-c3-b1",
+        "order": 6,
+        "timeLabel": "1955–1959",
+        "title": "Chương 3 · Nguyên nhân: Ách khủng bố Mỹ – Diệm và Nghị quyết Trung ương 15",
+        "visualCue": "lessons/bai-17-viet-nam-1954-1965.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1964–1965, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12.",
+        "chapterCheckpoint": {
+          "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965)",
+          "discussionHint": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "b17-c3-b2",
+        "order": 7,
+        "timeLabel": "17 – 1 – 1960",
+        "title": "Chương 3 · Diễn biến: Ngọn đuốc Đồng khởi Bến Tre và “đội quân tóc dài”",
+        "visualCue": "atlas/photos/hien-luong/0.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1964–1965, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12.",
+        "chapterCheckpoint": {
+          "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965)",
+          "discussionHint": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "b17-c3-b3",
+        "order": 8,
+        "timeLabel": "20 – 12 – 1960",
+        "title": "Chương 3 · Hậu quả: Cách mạng miền Nam chuyển sang thế tiến công",
+        "visualCue": "atlas/photos/dia-dao-vinh-moc/0.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1964–1965, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12.",
+        "chapterCheckpoint": {
+          "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965)",
+          "discussionHint": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "b17-c4-b1",
+        "order": 9,
+        "timeLabel": "1961–1962",
+        "title": "Chương 4 · Nguyên nhân: Mỹ dựng chiến lược “Chiến tranh đặc biệt” và dồn dân lập “ấp chiến lược”",
+        "visualCue": "atlas/photos/nghia-trang-truong-son/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1964–1965, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12.",
+        "chapterCheckpoint": {
+          "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965)",
+          "discussionHint": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "b17-c4-b2",
+        "order": 10,
+        "timeLabel": "1963–1965",
+        "title": "Chương 4 · Diễn biến: Từ Ấp Bắc, phong trào đô thị đến Bình Giã, An Lão, Ba Gia",
+        "visualCue": "atlas/photos/dia-dao-cu-chi/0.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1964–1965, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12.",
+        "chapterCheckpoint": {
+          "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965)",
+          "discussionHint": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "b17-c4-b3",
+        "order": 11,
+        "timeLabel": "Năm 1965",
+        "title": "Chương 4 · Hậu quả: Chiến lược “Chiến tranh đặc biệt” hoàn toàn bị phá sản",
+        "visualCue": "lessons/bai-17-viet-nam-1954-1965.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 1964–1965, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12.",
+        "chapterCheckpoint": {
+          "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965)",
+          "discussionHint": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+          "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "b17-c1-b1",
+        "timeSec": 0,
+        "zoom": 1,
+        "panX": -0.06,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c1-b2",
+        "timeSec": 12,
+        "zoom": 1.08,
+        "panX": 0.04,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c1-b3",
+        "timeSec": 25,
+        "zoom": 1.04,
+        "panX": -0.03,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c2-b1",
+        "timeSec": 36,
+        "zoom": 1,
+        "panX": 0.06,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c2-b2",
+        "timeSec": 48,
+        "zoom": 1.1,
+        "panX": -0.05,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c2-b3",
+        "timeSec": 61,
+        "zoom": 1.04,
+        "panX": 0.03,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c3-b1",
+        "timeSec": 73,
+        "zoom": 1.02,
+        "panX": -0.06,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c3-b2",
+        "timeSec": 85,
+        "zoom": 1.12,
+        "panX": 0.05,
+        "panY": -0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c3-b3",
+        "timeSec": 98,
+        "zoom": 1.05,
+        "panX": -0.02,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c4-b1",
+        "timeSec": 109,
+        "zoom": 1,
+        "panX": 0.05,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c4-b2",
+        "timeSec": 121,
+        "zoom": 1.12,
+        "panX": -0.05,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b17-c4-b3",
+        "timeSec": 134,
+        "zoom": 1.04,
+        "panX": 0.02,
+        "panY": -0.01,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "b17-c1-b1",
+        "startSec": 0,
+        "endSec": 12,
+        "text": "Tôi đứng ở bờ Bắc cầu Hiền Lương năm 1955; sau Hiệp định Giơ-ne-vơ (1954), miền Bắc hoàn toàn giải phóng và lập tức bắt tay hàn gắn vết thương chiến tranh."
+      },
+      {
+        "sceneId": "b17-c1-b2",
+        "startSec": 12,
+        "endSec": 25,
+        "text": "Từ 1954 đến 1956, quê tôi cùng 22 tỉnh đồng bằng, trung du hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô, kịp thời sửa sai năm 1957; đến 1959, chúng tôi hoàn thành đại công trình thuỷ lợi Bắc – Hưng – Hải."
+      },
+      {
+        "sceneId": "b17-c1-b3",
+        "startSec": 25,
+        "endSec": 36,
+        "text": "Cuối năm 1960, hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh chiếm 89,9%, miền Bắc có 1,8 triệu học sinh phổ thông và 2 500 cán bộ đại học."
+      },
+      {
+        "sceneId": "b17-c2-b1",
+        "startSec": 36,
+        "endSec": 48,
+        "text": "Tháng 9 – 1960, Đại hội III của Đảng giao miền Bắc xây dựng chủ nghĩa xã hội và chi viện miền Nam, mở ra kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965)."
+      },
+      {
+        "sceneId": "b17-c2-b2",
+        "startSec": 48,
+        "endSec": 61,
+        "text": "Tôi gia nhập đội công binh trên con đường Trường Sơn mở từ năm 1959, chứng kiến từng chuyến lương thực, vũ khí, thuốc men từ hậu phương đạt 5 tấn lúa/ha gửi vào tiền tuyến."
+      },
+      {
+        "sceneId": "b17-c2-b3",
+        "startSec": 61,
+        "endSec": 73,
+        "text": "Đến đầu năm 1965, công nghiệp nặng tăng gấp 3 lần năm 1960, y tế miễn phí với hơn 6 000 bệnh viện, trạm xá; ngày 7 – 2 – 1965, chúng tôi bước vào cuộc chiến chống chiến tranh phá hoại của Mỹ."
+      },
+      {
+        "sceneId": "b17-c3-b1",
+        "startSec": 73,
+        "endSec": 85,
+        "text": "Vào miền Nam công tác, tôi tận mắt thấy Mỹ dựng chính quyền Ngô Đình Diệm, phá Hiệp định Giơ-ne-vơ, dùng “tố cộng”, “diệt cộng” và “đạo luật 10-59”; tháng 1 – 1959, Hội nghị Trung ương 15 đã chỉ ra con đường khởi nghĩa."
+      },
+      {
+        "sceneId": "b17-c3-b2",
+        "startSec": 85,
+        "endSec": 98,
+        "text": "Sau Vĩnh Thạnh, Bác Ái, Trà Bồng năm 1959, ngày 17 – 1 – 1960, tôi chứng kiến nhân dân 3 xã huyện Mỏ Cày (Bến Tre) cùng “đội quân tóc dài” nổi dậy đánh đồn bốt, làm chủ nhiều xã, ấp."
+      },
+      {
+        "sceneId": "b17-c3-b3",
+        "startSec": 98,
+        "endSec": 109,
+        "text": "Ngọn lửa Đồng khởi chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công; ngày 20 – 12 – 1960, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời."
+      },
+      {
+        "sceneId": "b17-c4-b1",
+        "startSec": 109,
+        "endSec": 121,
+        "text": "Thua Đồng khởi, Mỹ tung ra “Chiến tranh đặc biệt”, tăng quân đội Sài Gòn từ 170 000 lên 560 000 quân với “trực thăng vận”, “thiết xa vận” M113 và dồn dân lập “ấp chiến lược”."
+      },
+      {
+        "sceneId": "b17-c4-b2",
+        "startSec": 121,
+        "endSec": 134,
+        "text": "Nhưng ngày 2 – 1 – 1963 tại Ấp Bắc (Mỹ Tho), chúng tôi đánh bại “trực thăng vận”, “thiết xa vận”; đô thị bùng nổ sau ngày 11 – 6 – 1963; rồi Bình Giã (1964), An Lão và Ba Gia (1965) liên tiếp toàn thắng."
+      },
+      {
+        "sceneId": "b17-c4-b3",
+        "startSec": 134,
+        "endSec": 145,
+        "text": "Đến năm 1965, 13 800 ấp chiến lược bị phá bỏ, chính quyền Ngô Đình Diệm sụp đổ từ ngày 1 – 11 – 1963, chiến lược “Chiến tranh đặc biệt” của Mỹ hoàn toàn phá sản."
+      }
+    ],
+    "narrationText": "Tôi là Nguyễn Minh Hải, người từng đứng bên bờ Bắc cầu Hiền Lương năm 1955 rồi theo đoàn công binh vượt Trường Sơn vào Nam. Sau Hiệp định Giơ-ne-vơ năm 1954, miền Bắc quê tôi hoàn toàn giải phóng nhưng còn đầy thương tích chiến tranh. Từ năm 1954 đến năm 1956, miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du; khi phát hiện sai lầm trong phân định thành phần giai cấp, Đảng và Chính phủ đã kịp thời sửa sai, khắc phục hậu quả trong năm 1957. Ba năm 1958–1960, chúng tôi bước vào cải tạo quan hệ sản xuất, hoàn thành công trình thuỷ lợi Bắc – Hưng – Hải năm 1959 chấm dứt cảnh “mười năm chín hạn”, đồng thời xây dựng nhà máy điện Việt Trì, khu gang thép Thái Nguyên năm 1959 và nhà máy dệt 8 – 3 năm 1960. Cuối năm 1960, trên 80% hộ nông dân với 70% ruộng đất vào hợp tác xã, công nghiệp quốc doanh chiếm 89,9%, giáo dục nhảy vọt lên 1,8 triệu học sinh phổ thông và 2 500 cán bộ đại học.\n\nTháng 9 – 1960, Đại hội lần thứ III của Đảng xác định miền Bắc xây dựng chủ nghĩa xã hội, chi viện miền Nam và thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965). Trên con đường Trường Sơn mở từ năm 1959, tôi tận mắt thấy từng đoàn xe, đoàn người đưa lương thực, vũ khí, thuốc men, y tế và phóng viên chiến trường vào Nam. Đến cuối năm 1964, đầu năm 1965, cơ khí, đóng tàu, điện, gang thép tăng gấp 3 lần năm 1960, công nghiệp nhẹ đáp ứng 80% hàng tiêu dùng, 90% hộ nông dân vào hợp tác xã đạt năng suất 5 tấn lúa/ha, trên 2,6 triệu học sinh đến trường và hơn 6 000 bệnh viện, trạm xá khám chữa bệnh miễn phí. Như Chủ tịch Hồ Chí Minh khẳng định tại Hội nghị chính trị đặc biệt tháng 3 – 1964, miền Bắc đã tiến những bước dài chưa từng thấy. Ngày 7 – 2 – 1965, Mỹ mở rộng chiến tranh phá hoại ra miền Bắc, nhưng nhịp chi viện cho miền Nam không hề đứt đoạn.\n\nKhi đặt chân vào chiến trường miền Nam, tôi chứng kiến Mỹ dựng chính quyền tay sai Ngô Đình Diệm, từ chối tổng tuyển cử, thi hành “tố cộng”, “diệt cộng” và “đạo luật 10-59” suốt những năm 1955–1959. Tháng 1 – 1959, Hội nghị Trung ương lần thứ 15 xác định con đường khởi nghĩa giành chính quyền bằng đấu tranh chính trị kết hợp đấu tranh vũ trang. Từ những ngọn lửa ở Vĩnh Thạnh, Bác Ái, Trà Bồng năm 1959, ngày 17 – 1 – 1960, nhân dân 3 xã huyện Mỏ Cày (Bến Tre) cùng “đội quân tóc dài” nổi dậy đánh đồn bốt, phá thế kìm kẹp, lập Uỷ ban nhân dân tự quản. Phong trào Đồng khởi lan khắp miền Nam, chuyển cách mạng từ thế giữ gìn lực lượng sang thế tiến công, dẫn tới sự ra đời của Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ngày 20 – 12 – 1960.\n\nThất bại sau Đồng khởi, Mỹ chuyển sang chiến lược “Chiến tranh đặc biệt” (1961–1965), tăng quân đội Sài Gòn từ 170 000 quân giữa năm 1961 lên 560 000 quân cuối năm 1964, dùng “trực thăng vận”, “thiết xa vận” M113 và dồn dân lập “ấp chiến lược”. Nhưng ngày 2 – 1 – 1963 tại Ấp Bắc (Mỹ Tho), quân dân ta chỉ bằng vũ khí bộ binh nhẹ đã giáng đòn đầu tiên vào “trực thăng vận”, “thiết xa vận”, mở màn cho làn sóng phá “ấp chiến lược” tăng từ 8 000 ấp năm 1962 lên 12 700 ấp năm 1964 và 13 800 ấp năm 1965. Tại các đô thị, sau sự kiện Hoà thượng Thích Quảng Đức tự thiêu ngày 11 – 6 – 1963, hàng chục vạn người dân xuống đường biểu tình, buộc Mỹ phải hậu thuẫn lật đổ Ngô Đình Diệm ngày 1 – 11 – 1963. Liên tiếp sau đó là các chiến thắng Bình Giã cuối năm 1964, An Lão và Ba Gia năm 1965, đánh dấu sự phá sản hoàn toàn của chiến lược “Chiến tranh đặc biệt”.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "b17-q1",
+      "prompt": "Công trình thuỷ lợi tiêu biểu nào hoàn thành năm 1959 đã chấm dứt tình trạng “mười năm chín hạn” cho ba tỉnh Bắc Ninh, Hưng Yên và Hải Dương?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b17-q1-a",
+          "text": "Công trình thuỷ lợi Bắc – Hưng – Hải",
+          "isCorrect": true,
+          "explanation": "Đúng theo SGK Bài 17 (trang 88): công trình thuỷ lợi Bắc – Hưng – Hải khởi công và hoàn thành năm 1959, đảm bảo nước cho ba tỉnh Bắc Ninh, Hưng Yên, Hải Dương."
+        },
+        {
+          "id": "b17-q1-b",
+          "text": "Khu gang thép Thái Nguyên",
+          "isCorrect": false,
+          "explanation": "Khu gang thép Thái Nguyên (1959) là công trình công nghiệp nặng, không phải công trình thuỷ lợi."
+        },
+        {
+          "id": "b17-q1-c",
+          "text": "Nhà máy điện Việt Trì",
+          "isCorrect": false,
+          "explanation": "Nhà máy điện Việt Trì (1959) là công trình năng lượng công nghiệp, không phải công trình thuỷ lợi cho ba tỉnh đồng bằng."
+        },
+        {
+          "id": "b17-q1-d",
+          "text": "Nhà máy dệt 8 – 3",
+          "isCorrect": false,
+          "explanation": "Nhà máy dệt 8 – 3 (1960) thuộc lĩnh vực công nghiệp nhẹ sản xuất hàng tiêu dùng, không phải công trình thuỷ lợi."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b17-q2",
+      "prompt": "Trong kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965), lĩnh vực kinh tế miền Bắc đạt được thành tựu nổi bật nào sau đây?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b17-q2-a",
+          "text": "Cơ khí, đóng tàu, điện, gang thép năm 1965 tăng gấp 3 lần năm 1960; công nghiệp nhẹ đáp ứng 80% hàng tiêu dùng; năng suất đạt 5 tấn lúa/ha",
+          "isCorrect": true,
+          "explanation": "Chính xác theo Bảng 17.6 (SGK trang 89) về thành tựu tiêu biểu của miền Bắc xã hội chủ nghĩa giai đoạn 1961–1965."
+        },
+        {
+          "id": "b17-q2-b",
+          "text": "Hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du",
+          "isCorrect": false,
+          "explanation": "Cải cách ruộng đất và giảm tô diễn ra trong giai đoạn 1954–1956, trước kế hoạch 5 năm lần thứ nhất."
+        },
+        {
+          "id": "b17-q2-c",
+          "text": "Bắt đầu mở đường sắt xuyên Việt Hà Nội – Sài Gòn hoạt động trở lại",
+          "isCorrect": false,
+          "explanation": "Giai đoạn 1961–1965 đất nước vẫn bị chia cắt ở vĩ tuyến 17; tuyến giao thông chiến lược chi viện miền Nam là đường Trường Sơn (mở từ 1959)."
+        },
+        {
+          "id": "b17-q2-d",
+          "text": "Mới chỉ có 700 cán bộ chuyên môn trình độ đại học và chưa có trường đại học nào",
+          "isCorrect": false,
+          "explanation": "700 cán bộ đại học là số liệu năm 1954; đến năm học 1964–1965 số trường đại học và trung học chuyên nghiệp đã tăng gấp hai lần so với năm học 1960–1961."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b17-q3",
+      "prompt": "Vì sao phong trào Đồng khởi (1959–1960) được coi là bước ngoặt quan trọng của cách mạng miền Nam?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "b17-q3-a",
+          "text": "Buộc Mỹ phải chấm dứt hoàn toàn việc can thiệp quân sự vào miền Nam Việt Nam",
+          "isCorrect": false,
+          "explanation": "Sau thất bại ở Đồng khởi, Mỹ không rút lui mà chuyển sang thực hiện chiến lược “Chiến tranh đặc biệt” (1961–1965)."
+        },
+        {
+          "id": "b17-q3-b",
+          "text": "Đánh dấu cách mạng miền Nam chuyển từ thế giữ gìn lực lượng sang thế tiến công và dẫn tới sự ra đời của Mặt trận Dân tộc Giải phóng miền Nam Việt Nam",
+          "isCorrect": true,
+          "explanation": "Đúng theo SGK trang 90–91: phong trào Đồng khởi giải phóng vùng rộng lớn liên hoàn, chuyển cách mạng sang thế tiến công và ngày 20 – 12 – 1960 Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời."
+        },
+        {
+          "id": "b17-q3-c",
+          "text": "Đã tiêu diệt hoàn toàn quân đội viễn chinh Mỹ trực tiếp tham chiến ở miền Nam",
+          "isCorrect": false,
+          "explanation": "Giai đoạn 1959–1960 Mỹ chưa đưa quân chiến đấu trực tiếp vào miền Nam; đối tượng trực tiếp của Đồng khởi là bộ máy kìm kẹp của chính quyền Mỹ – Diệm."
+        },
+        {
+          "id": "b17-q3-d",
+          "text": "Lật đổ ngay lập tức Chính quyền Ngô Đình Diệm vào tháng 1 – 1960",
+          "isCorrect": false,
+          "explanation": "Chính quyền Ngô Đình Diệm chỉ bị lật đổ vào ngày 1 – 11 – 1963 trong giai đoạn chống “Chiến tranh đặc biệt”."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b17-q4",
+      "prompt": "Chiến thắng Ấp Bắc (2 – 1 – 1963) ở Mỹ Tho có ý nghĩa như thế nào đối với cuộc chiến đấu chống chiến lược “Chiến tranh đặc biệt” của Mỹ?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b17-q4-a",
+          "text": "Bước đầu đánh bại chiến thuật “trực thăng vận”, “thiết xa vận”, chứng minh quân dân miền Nam có khả năng đánh bại “Chiến tranh đặc biệt”",
+          "isCorrect": true,
+          "explanation": "Đúng theo SGK trang 92: chiến thắng Ấp Bắc chứng minh dù chỉ có vũ khí bộ binh nhẹ, quân dân miền Nam hoàn toàn đánh bại được chiến thuật mới của Mỹ – Sài Gòn."
+        },
+        {
+          "id": "b17-q4-b",
+          "text": "Đánh dấu sự kết thúc hoàn toàn của cuộc kháng chiến chống Mỹ, cứu nước",
+          "isCorrect": false,
+          "explanation": "Ấp Bắc là thắng lợi mở đầu chứng minh khả năng đánh bại “Chiến tranh đặc biệt”, chưa kết thúc cuộc kháng chiến chống Mỹ."
+        },
+        {
+          "id": "b17-q4-c",
+          "text": "Buộc Mỹ phải chấm dứt chiến tranh phá hoại miền Bắc lần thứ nhất",
+          "isCorrect": false,
+          "explanation": "Ngày 7 – 2 – 1965 Mỹ mới bắt đầu mở rộng chiến tranh phá hoại ra miền Bắc, sau trận Ấp Bắc hai năm."
+        },
+        {
+          "id": "b17-q4-d",
+          "text": "Mở đầu cho phong trào Đồng khởi tại huyện Mỏ Cày, tỉnh Bến Tre",
+          "isCorrect": false,
+          "explanation": "Phong trào Đồng khởi ở Mỏ Cày (Bến Tre) nổ ra ngày 17 – 1 – 1960, trước trận Ấp Bắc gần ba năm."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b17-q5",
+      "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965?",
+      "type": "multiple_choice",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b17-q5-a",
+          "text": "Giảm dần từ 13 800 ấp năm 1962 xuống còn 8 000 ấp năm 1965",
+          "isCorrect": false,
+          "explanation": "Ngược chiều số liệu: phong trào phá “ấp chiến lược” ngày càng mạnh lên chứ không giảm."
+        },
+        {
+          "id": "b17-q5-b",
+          "text": "Tăng liên tục từ 8 000 ấp (1962) lên 12 700 ấp (1964) và 13 800 ấp (1965)",
+          "isCorrect": true,
+          "explanation": "Đúng theo biểu đồ Hình 17.11 (SGK trang 91): năm 1962 phá 8 000 ấp, năm 1964 đạt 12 700 ấp và năm 1965 lên tới 13 800 ấp, cho thấy xương sống “bình định” của địch bị phá vỡ."
+        },
+        {
+          "id": "b17-q5-c",
+          "text": "Ổn định ở mức 4 000 ấp mỗi năm trong suốt giai đoạn 1962–1965",
+          "isCorrect": false,
+          "explanation": "4 000 chỉ là một vạch chia trên trục tung của biểu đồ, không phải số ấp bị phá thực tế."
+        },
+        {
+          "id": "b17-q5-d",
+          "text": "Tăng từ 170 000 ấp năm 1961 lên 560 000 ấp năm 1964",
+          "isCorrect": false,
+          "explanation": "170 000 và 560 000 là số lượng binh lính quân đội Sài Gòn (1961–1964), không phải số lượng “ấp chiến lược”."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b17-q6",
+      "prompt": "Hãy sắp xếp các sự kiện lịch sử tiêu biểu giai đoạn 1954–1965 theo đúng trình tự thời gian:",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b17-q6-a",
+          "text": "Hội nghị Trung ương 15 (1 – 1959) → Đồng khởi ở Bến Tre (17 – 1 – 1960) → Thành lập Mặt trận Dân tộc Giải phóng miền Nam (20 – 12 – 1960) → Chiến thắng Ấp Bắc (2 – 1 – 1963) → Chiến thắng Bình Giã (cuối 1964)",
+          "isCorrect": true,
+          "explanation": "Chính xác theo tiến trình lịch sử trong SGK Bài 17: Hội nghị 15 (1 – 1959) → Đồng khởi Bến Tre (17 – 1 – 1960) → Mặt trận ra đời (20 – 12 – 1960) → Ấp Bắc (2 – 1 – 1963) → Bình Giã (cuối 1964)."
+        },
+        {
+          "id": "b17-q6-b",
+          "text": "Đồng khởi ở Bến Tre (17 – 1 – 1960) → Hội nghị Trung ương 15 (1 – 1959) → Chiến thắng Ấp Bắc (2 – 1 – 1963) → Thành lập Mặt trận Dân tộc Giải phóng miền Nam (20 – 12 – 1960) → Chiến thắng Bình Giã (cuối 1964)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Hội nghị Trung ương 15 (1 – 1959) mở đường trước cho Đồng khởi (17 – 1 – 1960), và Mặt trận ra đời (20 – 12 – 1960) trước Ấp Bắc (2 – 1 – 1963)."
+        },
+        {
+          "id": "b17-q6-c",
+          "text": "Hội nghị Trung ương 15 (1 – 1959) → Thành lập Mặt trận Dân tộc Giải phóng miền Nam (20 – 12 – 1960) → Đồng khởi ở Bến Tre (17 – 1 – 1960) → Chiến thắng Bình Giã (cuối 1964) → Chiến thắng Ấp Bắc (2 – 1 – 1963)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Đồng khởi Bến Tre (1 – 1960) diễn ra trước khi Mặt trận ra đời (12 – 1960), và Ấp Bắc (1963) diễn ra trước Bình Giã (1964)."
+        },
+        {
+          "id": "b17-q6-d",
+          "text": "Chiến thắng Ấp Bắc (2 – 1 – 1963) → Hội nghị Trung ương 15 (1 – 1959) → Đồng khởi ở Bến Tre (17 – 1 – 1960) → Chiến thắng Bình Giã (cuối 1964) → Thành lập Mặt trận Dân tộc Giải phóng miền Nam (20 – 12 – 1960)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự toàn bộ giai đoạn Đồng khởi (1959–1960) và giai đoạn chống “Chiến tranh đặc biệt” (1961–1965)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b17-q7",
+      "prompt": "Em hãy phân tích vai trò của những thành tựu xây dựng miền Bắc xã hội chủ nghĩa (1954–1965) đối với cuộc đấu tranh chống Mỹ, cứu nước ở miền Nam.",
+      "type": "open_discussion",
+      "bloomLevel": "understand",
+      "sectionId": "sec-2",
+      "guide": "Gợi mở: Nêu thành tựu kinh tế – xã hội miền Bắc (cải cách ruộng đất và sửa sai, công trình Bắc – Hưng – Hải, hợp tác xã đạt 5 tấn lúa/ha, công nghiệp tăng gấp 3 lần, giáo dục và y tế miễn phí); chỉ rõ vai trò hậu phương lớn qua việc mở đường Trường Sơn (1959) và chi viện lương thực, vũ khí, thuốc men, bộ đội, y tế, phóng viên cho chiến trường miền Nam.",
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b17-q8",
+      "prompt": "Theo em, vì sao quân dân miền Nam đánh bại được chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965) dù chênh lệch lớn về vũ khí và phương tiện chiến tranh?",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "guide": "Gợi mở: Kết hợp ba mũi đấu tranh chặt chẽ dưới ngọn cờ Mặt trận Dân tộc Giải phóng miền Nam Việt Nam: (1) tiến công quân sự thắng lớn ở Ấp Bắc (2 – 1 – 1963), Bình Giã (1964), An Lão, Ba Gia (1965), đánh bại “trực thăng vận”, “thiết xa vận”; (2) phong trào phá “ấp chiến lược” (tới 13 800 ấp năm 1965) làm sụp đổ kế hoạch “bình định”; (3) đấu tranh chính trị sôi nổi ở đô thị (tháng 6–7/1963 sau sự kiện Hoà thượng Thích Quảng Đức tự thiêu) làm khủng hoảng và sụp đổ chính quyền Ngô Đình Diệm.",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–92 (NXB Giáo dục Việt Nam)",
+    "sourceFile": "content/raw-sgk/ls9/bai-17-viet-nam-1954-1965.md",
+    "pages": "trang 87–92",
+    "reviewFlags": [
+      "Tất cả niên đại, số liệu (80% hộ HTX, 89,9% công nghiệp quốc doanh, 1,8 triệu và 2,6 triệu học sinh, 170 000–560 000 quân Sài Gòn, 8 000–13 800 ấp chiến lược) đối chiếu nguyên văn SGK trang 87–92.",
+      "Sa bàn 3D mang tính lược đồ hoá chiến lược liên vùng Bắc – Nam (Trường Sơn, Bến Tre, Ấp Bắc, Bình Giã, Ba Gia), cần chuyên gia sư phạm duyệt trước khi công bố chính thức."
+    ]
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 2,
+    "id": "bai-17-viet-nam-1954-1965",
+    "title": "Bài 17. Việt Nam từ năm 1954 đến năm 1965",
+    "subtitle": "Xây dựng miền Bắc xã hội chủ nghĩa và đánh bại chiến lược “Chiến tranh đặc biệt” ở miền Nam",
+    "commander": "Trung ương Đảng Lao động Việt Nam & Mặt trận Dân tộc Giải phóng miền Nam Việt Nam",
+    "opponent": "Đế quốc Mỹ và Chính quyền tay sai Việt Nam Cộng hoà",
+    "year": "1954–1965",
+    "era": "1954–1965",
+    "atlasPlaceIds": [
+      "hien-luong",
+      "dia-dao-vinh-moc",
+      "nghia-trang-truong-son",
+      "dia-dao-cu-chi"
+    ],
+    "teacher": "Tổ Lịch sử – Chạm Sử",
+    "class": "Lớp 9",
+    "date": "2026-12-11",
+    "subject": "Lịch sử",
+    "grade": "Khối 9",
+    "period": "Tiết 17 · 45 phút",
+    "objectives": "Giới thiệu được những thành tựu tiêu biểu trong công cuộc xây dựng miền Bắc xã hội chủ nghĩa (hoàn thành cải cách ruộng đất, khôi phục và phát triển kinh tế, chi viện cho cách mạng miền Nam); mô tả được các thắng lợi quân sự tiêu biểu của nhân dân miền Nam giai đoạn 1954–1965 (phong trào Đồng khởi; đánh bại chiến lược “Chiến tranh đặc biệt”).",
+    "focusQuestion": "Vì sao miền Bắc vừa phải xây dựng chủ nghĩa xã hội vừa làm hậu phương chi viện, và quân dân miền Nam đã từng bước đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ như thế nào?",
+    "status": "Nháp",
+    "isPilot": false,
+    "disclaimer": "Nội dung biên soạn bám sát SGK Lịch sử và Địa lí 9 (Chân trời sáng tạo), đang chờ chuyên gia duyệt (HITL).",
+    "simulationDisclaimer": "MÔ PHỎNG LƯỢC ĐỒ CHIẾN LƯỢC MINH HOẠ PHỤC VỤ TƯ DUY PHẢN BIỆN SỬ HỌC, KHÔNG THAY THẾ SỐ LIỆU THỰC TẾ.",
+    "introSummary": "Sau Hiệp định Giơ-ne-vơ (1954), chiếc cầu Hiền Lương trên vĩ tuyến 17 chứng kiến hai miền Nam – Bắc thực hiện hai nhiệm vụ chiến lược gắn bó mật thiết: miền Bắc xây dựng chủ nghĩa xã hội và chi viện qua đường Trường Sơn, còn miền Nam vùng lên Đồng khởi (1959–1960) và đập tan chiến lược “Chiến tranh đặc biệt” (1961–1965).",
+    "explorationMode": "diorama_3d",
+    "sourceCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–92 (NXB Giáo dục Việt Nam)",
+    "timeline": [
+      {
+        "year": "1954–1956",
+        "event": "Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du; sửa sai trong năm 1957"
+      },
+      {
+        "year": "1958–1960",
+        "event": "Cải tạo quan hệ sản xuất, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959), xây dựng nhà máy điện Việt Trì, gang thép Thái Nguyên (1959), dệt 8 – 3 (1960)"
+      },
+      {
+        "year": "1 – 1959",
+        "event": "Hội nghị Trung ương 15 xác định con đường cách mạng miền Nam; năm 1959 mở đường Trường Sơn"
+      },
+      {
+        "year": "17 – 1 – 1960",
+        "event": "Đồng khởi bùng nổ ở 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài”, lan rộng khắp miền Nam"
+      },
+      {
+        "year": "9 – 1960",
+        "event": "Đại hội III của Đảng thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965)"
+      },
+      {
+        "year": "20 – 12 – 1960",
+        "event": "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời"
+      },
+      {
+        "year": "2 – 1 – 1963",
+        "event": "Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại “trực thăng vận”, “thiết xa vận”"
+      },
+      {
+        "year": "1964–1965",
+        "event": "Chiến thắng Bình Giã (1964), An Lão và Ba Gia (1965) làm phá sản hoàn toàn “Chiến tranh đặc biệt”; 7 – 2 – 1965 Mỹ phá hoại miền Bắc"
+      }
+    ],
+    "reviewFlags": [
+      "Đã khoá toàn bộ mốc năm theo đúng văn bản gốc bai-17-viet-nam-1954-1965.md.",
+      "Sa bàn 3D dùng địa hình coast-river và kit vietnam để thể hiện đồng thời vùng sông nước Bến Tre – Ấp Bắc và trục chi viện Trường Sơn."
+    ],
+    "factions": {
+      "a": {
+        "name": "Quân và dân Việt Nam",
+        "color": "#a8412f"
+      },
+      "b": {
+        "name": "Quân đội Mỹ và chính quyền Sài Gòn",
+        "color": "#3e5c76"
+      }
+    },
+    "sections": [
+      {
+        "id": "sec-1",
+        "title": "1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960)",
+        "narration": "Sau Hiệp định Giơ-ne-vơ (1954), miền Bắc hoàn toàn giải phóng, tiến hành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du (1954–1956), kịp thời sửa sai trong năm 1957. Nông thôn đổi thay, nạn đói cơ bản được giải quyết, các bến cảng Hải Phòng, Hòn Gai, Cẩm Phả, Bến Thuỷ được khôi phục. Giai đoạn 1958–1960, miền Bắc cải tạo quan hệ sản xuất: cuối năm 1960 có trên 80% hộ nông dân với 70% ruộng đất vào hợp tác xã, công nghiệp quốc doanh chiếm 89,9% tổng sản lượng công nghiệp. Nhiều công trình lớn được xây dựng như thuỷ lợi Bắc – Hưng – Hải (1959), nhà máy điện Việt Trì (1959), khu gang thép Thái Nguyên (1959), nhà máy dệt 8 – 3 (1960). Giáo dục phát triển vượt bậc với 1,8 triệu học sinh phổ thông, 9 trường đại học và 2 500 cán bộ đại học năm 1960.",
+        "caption": "Miền Bắc vượt qua khó khăn sau chiến tranh, hoàn thành cải cách ruộng đất và cải tạo quan hệ sản xuất.",
+        "timelineRange": 0.2,
+        "timeLabel": "1954–1960",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89",
+          "chapter": "Mục 1a",
+          "quote": "Đặc biệt, công trình thuỷ lợi Bắc – Hưng – Hải được khởi công và hoàn thành (1959), chấm dứt tình trạng “mười năm chín hạn”.",
+          "note": "Kèm Tư liệu 17.3 (Báo Nhân Dân số 969 ngày 30 – 10 – 1956) về tinh thần nhìn thẳng và sửa sai trong cải cách ruộng đất."
+        }
+      },
+      {
+        "id": "sec-2",
+        "title": "2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965)",
+        "narration": "Tháng 9 – 1960, Đại hội lần thứ III của Đảng xác định nhiệm vụ miền Bắc xây dựng chủ nghĩa xã hội, chi viện miền Nam và thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965). Đến đầu năm 1965, cơ khí, đóng tàu, điện, gang thép tăng gấp 3 lần năm 1960; công nghiệp nhẹ đáp ứng 80% hàng tiêu dùng thiết yếu; 90% hộ nông dân vào hợp tác xã đạt năng suất 5 tấn lúa/ha. Toàn miền Bắc có trên 2,6 triệu học sinh (1964–1965), y tế miễn phí với hơn 6 000 bệnh viện và trạm xá. Đường Trường Sơn mở từ năm 1959 trở thành huyết mạch chuyển lương thực, vũ khí, thuốc men cùng lực lượng quân đội, y tế, phóng viên chiến trường vào Nam. Ngày 7 – 2 – 1965, Mỹ mở rộng chiến tranh phá hoại ra miền Bắc, nhân dân miền Bắc vừa trực tiếp chiến đấu vừa tiếp tục chi viện.",
+        "caption": "Miền Bắc đạt thành tựu to lớn trong kế hoạch 5 năm và chi viện mạnh mẽ qua đường Trường Sơn.",
+        "timelineRange": 0.45,
+        "timeLabel": "1961–1965",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90",
+          "chapter": "Mục 1b",
+          "quote": "Trong 10 năm qua, miền Bắc nước ta đã tiến những bước dài chưa từng thấy trong lịch sử dân tộc. Đất nước, xã hội và con người đều đổi mới...",
+          "note": "Tư liệu 17.7 (Hội nghị chính trị đặc biệt tháng 3 – 1964) và Bảng 17.6."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "3. Phong trào Đồng khởi (1959–1960)",
+        "narration": "Sau Hiệp định Giơ-ne-vơ, Mỹ dựng lên chính quyền tay sai Ngô Đình Diệm, phá bỏ tổng tuyển cử, thi hành “tố cộng”, “diệt cộng” và “đạo luật 10-59” trong những năm 1955–1959. Trước tình hình đó, Hội nghị Trung ương lần thứ 15 (1 – 1959) xác định con đường cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền bằng đấu tranh chính trị là chủ yếu kết hợp đấu tranh vũ trang. Từ các cuộc nổi dậy ở Vĩnh Thạnh (Bình Định), Bác Ái (Ninh Thuận), Trà Bồng (Quảng Ngãi) năm 1959, ngày 17 – 1 – 1960 nhân dân 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài” làm nòng cốt đã nổi dậy đánh đồn bốt, phá thế kìm kẹp, lập Uỷ ban nhân dân tự quản. Phong trào lan rộng khắp miền Nam, chuyển cách mạng từ thế giữ gìn lực lượng sang thế tiến công; ngày 20 – 12 – 1960, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời.",
+        "caption": "Đồng khởi từ Mỏ Cày (Bến Tre) chuyển cách mạng miền Nam sang thế tiến công.",
+        "timelineRange": 0.7,
+        "timeLabel": "1959–1960",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91",
+          "chapter": "Mục 2a",
+          "quote": "Đặc biệt, ngày 17 – 1 – 1960, nhân dân 3 xã thuộc huyện Mỏ Cày, tỉnh Bến Tre với “đội quân tóc dài” làm nòng cốt, đã nổi dậy đánh đồn bốt, phá thế kìm kẹp...",
+          "note": "Hình 17.9 minh hoạ cuộc biểu tình của “đội quân tóc dài” ở Bến Tre."
+        }
+      },
+      {
+        "id": "sec-4",
+        "title": "4. Đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965)",
+        "narration": "Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằng quân đội tay sai (tăng từ 170 000 quân giữa năm 1961 lên 560 000 quân cuối năm 1964) do “cố vấn” Mỹ chỉ huy, sử dụng chiến thuật “trực thăng vận”, “thiết xa vận” M113 và dồn dân lập “ấp chiến lược”. Dưới ngọn cờ Mặt trận Dân tộc Giải phóng miền Nam Việt Nam, quân dân ta đẩy mạnh đấu tranh chính trị, phá “ấp chiến lược” (từ 8 000 ấp năm 1962 lên 12 700 ấp năm 1964 và 13 800 ấp năm 1965) và phản công quân sự. Chiến thắng Ấp Bắc (2 – 1 – 1963) bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tại đô thị, sau khi Hoà thượng Thích Quảng Đức tự thiêu ngày 11 – 6 – 1963, phong trào biểu tình bùng lên khiến Mỹ phải hậu thuẫn lật đổ Ngô Đình Diệm ngày 1 – 11 – 1963. Các chiến thắng Bình Giã (cuối 1964), An Lão và Ba Gia (1965) đã làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt”.",
+        "caption": "Ấp Bắc, phong trào phá “ấp chiến lược”, đấu tranh đô thị cùng Bình Giã, An Lão, Ba Gia làm phá sản “Chiến tranh đặc biệt”.",
+        "timelineRange": 0.95,
+        "timeLabel": "1961–1965",
+        "source": {
+          "book": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92",
+          "chapter": "Mục 2b",
+          "quote": "Ngày 2 – 1 – 1963, quân dân miền Nam giành thắng lợi vang dội ở Ấp Bắc (Mỹ Tho), bước đầu đánh bại chiến thuật “trực thăng vận”, “thiết xa vận”.",
+          "note": "Kèm biểu đồ Hình 17.11 về số “ấp chiến lược” bị phá huỷ giai đoạn 1961–1965."
+        }
+      }
+    ],
+    "keyNotes": [
+      "1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957.",
+      "1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959).",
+      "1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấp 3 lần năm 1960, năng suất 5 tấn lúa/ha, trên 2,6 triệu học sinh và hơn 6 000 bệnh viện, trạm xá miễn phí.",
+      "Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam.",
+      "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+      "Chiến thắng Ấp Bắc (2 – 1 – 1963) bước đầu đánh bại chiến thuật “trực thăng vận”, “thiết xa vận” của Mỹ – Sài Gòn.",
+      "Phong trào phá “ấp chiến lược” (13 800 ấp bị phá đến năm 1965), đấu tranh đô thị 1963 và các chiến thắng Bình Giã (1964), An Lão, Ba Gia (1965) làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt”."
+    ],
+    "privateNotes": "Sổ tay Sư phạm Nội bộ (Giáo viên):\n- Nhấn mạnh mối liên hệ hữu cơ giữa hậu phương miền Bắc (đường Trường Sơn 1959, kế hoạch 5 năm) và tiền tuyến miền Nam (Đồng khởi, phá ấp chiến lược, Ấp Bắc, Bình Giã, Ba Gia).\n- Khai thác biểu đồ Hình 17.11 để học sinh rút ra quy luật phá sản của kế hoạch “bình định” và Tư liệu 17.3 để rèn năng lực nhìn nhận lịch sử khách quan.\n- Liên hệ địa danh cầu Hiền Lương (vĩ tuyến 17) trong bài tập Vận dụng viết đoạn văn “Khát vọng thống nhất non sông”.",
+    "questions": [
+      {
+        "id": "b17-q1",
+        "text": "Công trình thuỷ lợi tiêu biểu nào hoàn thành năm 1959 đã chấm dứt tình trạng “mười năm chín hạn” cho ba tỉnh Bắc Ninh, Hưng Yên và Hải Dương?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b17-q1-a",
+            "text": "Công trình thuỷ lợi Bắc – Hưng – Hải",
+            "isCorrect": true,
+            "explanation": "Đúng theo SGK Bài 17 (trang 88): công trình thuỷ lợi Bắc – Hưng – Hải khởi công và hoàn thành năm 1959, đảm bảo nước cho ba tỉnh Bắc Ninh, Hưng Yên, Hải Dương."
+          },
+          {
+            "id": "b17-q1-b",
+            "text": "Khu gang thép Thái Nguyên",
+            "isCorrect": false,
+            "explanation": "Khu gang thép Thái Nguyên (1959) là công trình công nghiệp nặng, không phải công trình thuỷ lợi."
+          },
+          {
+            "id": "b17-q1-c",
+            "text": "Nhà máy điện Việt Trì",
+            "isCorrect": false,
+            "explanation": "Nhà máy điện Việt Trì (1959) là công trình năng lượng công nghiệp, không phải công trình thuỷ lợi cho ba tỉnh đồng bằng."
+          },
+          {
+            "id": "b17-q1-d",
+            "text": "Nhà máy dệt 8 – 3",
+            "isCorrect": false,
+            "explanation": "Nhà máy dệt 8 – 3 (1960) thuộc lĩnh vực công nghiệp nhẹ sản xuất hàng tiêu dùng, không phải công trình thuỷ lợi."
+          }
+        ]
+      },
+      {
+        "id": "b17-q2",
+        "text": "Trong kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965), lĩnh vực kinh tế miền Bắc đạt được thành tựu nổi bật nào sau đây?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b17-q2-a",
+            "text": "Cơ khí, đóng tàu, điện, gang thép năm 1965 tăng gấp 3 lần năm 1960; công nghiệp nhẹ đáp ứng 80% hàng tiêu dùng; năng suất đạt 5 tấn lúa/ha",
+            "isCorrect": true,
+            "explanation": "Chính xác theo Bảng 17.6 (SGK trang 89) về thành tựu tiêu biểu của miền Bắc xã hội chủ nghĩa giai đoạn 1961–1965."
+          },
+          {
+            "id": "b17-q2-b",
+            "text": "Hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du",
+            "isCorrect": false,
+            "explanation": "Cải cách ruộng đất và giảm tô diễn ra trong giai đoạn 1954–1956, trước kế hoạch 5 năm lần thứ nhất."
+          },
+          {
+            "id": "b17-q2-c",
+            "text": "Bắt đầu mở đường sắt xuyên Việt Hà Nội – Sài Gòn hoạt động trở lại",
+            "isCorrect": false,
+            "explanation": "Giai đoạn 1961–1965 đất nước vẫn bị chia cắt ở vĩ tuyến 17; tuyến giao thông chiến lược chi viện miền Nam là đường Trường Sơn (mở từ 1959)."
+          },
+          {
+            "id": "b17-q2-d",
+            "text": "Mới chỉ có 700 cán bộ chuyên môn trình độ đại học và chưa có trường đại học nào",
+            "isCorrect": false,
+            "explanation": "700 cán bộ đại học là số liệu năm 1954; đến năm học 1964–1965 số trường đại học và trung học chuyên nghiệp đã tăng gấp hai lần so với năm học 1960–1961."
+          }
+        ]
+      },
+      {
+        "id": "b17-q3",
+        "text": "Vì sao phong trào Đồng khởi (1959–1960) được coi là bước ngoặt quan trọng của cách mạng miền Nam?",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b17-q3-a",
+            "text": "Buộc Mỹ phải chấm dứt hoàn toàn việc can thiệp quân sự vào miền Nam Việt Nam",
+            "isCorrect": false,
+            "explanation": "Sau thất bại ở Đồng khởi, Mỹ không rút lui mà chuyển sang thực hiện chiến lược “Chiến tranh đặc biệt” (1961–1965)."
+          },
+          {
+            "id": "b17-q3-b",
+            "text": "Đánh dấu cách mạng miền Nam chuyển từ thế giữ gìn lực lượng sang thế tiến công và dẫn tới sự ra đời của Mặt trận Dân tộc Giải phóng miền Nam Việt Nam",
+            "isCorrect": true,
+            "explanation": "Đúng theo SGK trang 90–91: phong trào Đồng khởi giải phóng vùng rộng lớn liên hoàn, chuyển cách mạng sang thế tiến công và ngày 20 – 12 – 1960 Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời."
+          },
+          {
+            "id": "b17-q3-c",
+            "text": "Đã tiêu diệt hoàn toàn quân đội viễn chinh Mỹ trực tiếp tham chiến ở miền Nam",
+            "isCorrect": false,
+            "explanation": "Giai đoạn 1959–1960 Mỹ chưa đưa quân chiến đấu trực tiếp vào miền Nam; đối tượng trực tiếp của Đồng khởi là bộ máy kìm kẹp của chính quyền Mỹ – Diệm."
+          },
+          {
+            "id": "b17-q3-d",
+            "text": "Lật đổ ngay lập tức Chính quyền Ngô Đình Diệm vào tháng 1 – 1960",
+            "isCorrect": false,
+            "explanation": "Chính quyền Ngô Đình Diệm chỉ bị lật đổ vào ngày 1 – 11 – 1963 trong giai đoạn chống “Chiến tranh đặc biệt”."
+          }
+        ]
+      },
+      {
+        "id": "b17-q4",
+        "text": "Chiến thắng Ấp Bắc (2 – 1 – 1963) ở Mỹ Tho có ý nghĩa như thế nào đối với cuộc chiến đấu chống chiến lược “Chiến tranh đặc biệt” của Mỹ?",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b17-q4-a",
+            "text": "Bước đầu đánh bại chiến thuật “trực thăng vận”, “thiết xa vận”, chứng minh quân dân miền Nam có khả năng đánh bại “Chiến tranh đặc biệt”",
+            "isCorrect": true,
+            "explanation": "Đúng theo SGK trang 92: chiến thắng Ấp Bắc chứng minh dù chỉ có vũ khí bộ binh nhẹ, quân dân miền Nam hoàn toàn đánh bại được chiến thuật mới của Mỹ – Sài Gòn."
+          },
+          {
+            "id": "b17-q4-b",
+            "text": "Đánh dấu sự kết thúc hoàn toàn của cuộc kháng chiến chống Mỹ, cứu nước",
+            "isCorrect": false,
+            "explanation": "Ấp Bắc là thắng lợi mở đầu chứng minh khả năng đánh bại “Chiến tranh đặc biệt”, chưa kết thúc cuộc kháng chiến chống Mỹ."
+          },
+          {
+            "id": "b17-q4-c",
+            "text": "Buộc Mỹ phải chấm dứt chiến tranh phá hoại miền Bắc lần thứ nhất",
+            "isCorrect": false,
+            "explanation": "Ngày 7 – 2 – 1965 Mỹ mới bắt đầu mở rộng chiến tranh phá hoại ra miền Bắc, sau trận Ấp Bắc hai năm."
+          },
+          {
+            "id": "b17-q4-d",
+            "text": "Mở đầu cho phong trào Đồng khởi tại huyện Mỏ Cày, tỉnh Bến Tre",
+            "isCorrect": false,
+            "explanation": "Phong trào Đồng khởi ở Mỏ Cày (Bến Tre) nổ ra ngày 17 – 1 – 1960, trước trận Ấp Bắc gần ba năm."
+          }
+        ]
+      },
+      {
+        "id": "b17-q5",
+        "text": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965?",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b17-q5-a",
+            "text": "Giảm dần từ 13 800 ấp năm 1962 xuống còn 8 000 ấp năm 1965",
+            "isCorrect": false,
+            "explanation": "Ngược chiều số liệu: phong trào phá “ấp chiến lược” ngày càng mạnh lên chứ không giảm."
+          },
+          {
+            "id": "b17-q5-b",
+            "text": "Tăng liên tục từ 8 000 ấp (1962) lên 12 700 ấp (1964) và 13 800 ấp (1965)",
+            "isCorrect": true,
+            "explanation": "Đúng theo biểu đồ Hình 17.11 (SGK trang 91): năm 1962 phá 8 000 ấp, năm 1964 đạt 12 700 ấp và năm 1965 lên tới 13 800 ấp, cho thấy xương sống “bình định” của địch bị phá vỡ."
+          },
+          {
+            "id": "b17-q5-c",
+            "text": "Ổn định ở mức 4 000 ấp mỗi năm trong suốt giai đoạn 1962–1965",
+            "isCorrect": false,
+            "explanation": "4 000 chỉ là một vạch chia trên trục tung của biểu đồ, không phải số ấp bị phá thực tế."
+          },
+          {
+            "id": "b17-q5-d",
+            "text": "Tăng từ 170 000 ấp năm 1961 lên 560 000 ấp năm 1964",
+            "isCorrect": false,
+            "explanation": "170 000 và 560 000 là số lượng binh lính quân đội Sài Gòn (1961–1964), không phải số lượng “ấp chiến lược”."
+          }
+        ]
+      },
+      {
+        "id": "b17-q6",
+        "text": "Hãy sắp xếp các sự kiện lịch sử tiêu biểu giai đoạn 1954–1965 theo đúng trình tự thời gian:",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b17-q6-a",
+            "text": "Hội nghị Trung ương 15 (1 – 1959) → Đồng khởi ở Bến Tre (17 – 1 – 1960) → Thành lập Mặt trận Dân tộc Giải phóng miền Nam (20 – 12 – 1960) → Chiến thắng Ấp Bắc (2 – 1 – 1963) → Chiến thắng Bình Giã (cuối 1964)",
+            "isCorrect": true,
+            "explanation": "Chính xác theo tiến trình lịch sử trong SGK Bài 17: Hội nghị 15 (1 – 1959) → Đồng khởi Bến Tre (17 – 1 – 1960) → Mặt trận ra đời (20 – 12 – 1960) → Ấp Bắc (2 – 1 – 1963) → Bình Giã (cuối 1964)."
+          },
+          {
+            "id": "b17-q6-b",
+            "text": "Đồng khởi ở Bến Tre (17 – 1 – 1960) → Hội nghị Trung ương 15 (1 – 1959) → Chiến thắng Ấp Bắc (2 – 1 – 1963) → Thành lập Mặt trận Dân tộc Giải phóng miền Nam (20 – 12 – 1960) → Chiến thắng Bình Giã (cuối 1964)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Hội nghị Trung ương 15 (1 – 1959) mở đường trước cho Đồng khởi (17 – 1 – 1960), và Mặt trận ra đời (20 – 12 – 1960) trước Ấp Bắc (2 – 1 – 1963)."
+          },
+          {
+            "id": "b17-q6-c",
+            "text": "Hội nghị Trung ương 15 (1 – 1959) → Thành lập Mặt trận Dân tộc Giải phóng miền Nam (20 – 12 – 1960) → Đồng khởi ở Bến Tre (17 – 1 – 1960) → Chiến thắng Bình Giã (cuối 1964) → Chiến thắng Ấp Bắc (2 – 1 – 1963)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Đồng khởi Bến Tre (1 – 1960) diễn ra trước khi Mặt trận ra đời (12 – 1960), và Ấp Bắc (1963) diễn ra trước Bình Giã (1964)."
+          },
+          {
+            "id": "b17-q6-d",
+            "text": "Chiến thắng Ấp Bắc (2 – 1 – 1963) → Hội nghị Trung ương 15 (1 – 1959) → Đồng khởi ở Bến Tre (17 – 1 – 1960) → Chiến thắng Bình Giã (cuối 1964) → Thành lập Mặt trận Dân tộc Giải phóng miền Nam (20 – 12 – 1960)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự toàn bộ giai đoạn Đồng khởi (1959–1960) và giai đoạn chống “Chiến tranh đặc biệt” (1961–1965)."
+          }
+        ]
+      },
+      {
+        "id": "b17-q7",
+        "text": "Em hãy phân tích vai trò của những thành tựu xây dựng miền Bắc xã hội chủ nghĩa (1954–1965) đối với cuộc đấu tranh chống Mỹ, cứu nước ở miền Nam.",
+        "type": "open_discussion",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở: Nêu thành tựu kinh tế – xã hội miền Bắc (cải cách ruộng đất và sửa sai, công trình Bắc – Hưng – Hải, hợp tác xã đạt 5 tấn lúa/ha, công nghiệp tăng gấp 3 lần, giáo dục và y tế miễn phí); chỉ rõ vai trò hậu phương lớn qua việc mở đường Trường Sơn (1959) và chi viện lương thực, vũ khí, thuốc men, bộ đội, y tế, phóng viên cho chiến trường miền Nam."
+      },
+      {
+        "id": "b17-q8",
+        "text": "Theo em, vì sao quân dân miền Nam đánh bại được chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965) dù chênh lệch lớn về vũ khí và phương tiện chiến tranh?",
+        "type": "open_discussion",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở: Kết hợp ba mũi đấu tranh chặt chẽ dưới ngọn cờ Mặt trận Dân tộc Giải phóng miền Nam Việt Nam: (1) tiến công quân sự thắng lớn ở Ấp Bắc (2 – 1 – 1963), Bình Giã (1964), An Lão, Ba Gia (1965), đánh bại “trực thăng vận”, “thiết xa vận”; (2) phong trào phá “ấp chiến lược” (tới 13 800 ấp năm 1965) làm sụp đổ kế hoạch “bình định”; (3) đấu tranh chính trị sôi nổi ở đô thị (tháng 6–7/1963 sau sự kiện Hoà thượng Thích Quảng Đức tự thiêu) làm khủng hoảng và sụp đổ chính quyền Ngô Đình Diệm."
+      }
+    ],
+    "comparisonMetrics": [
+      {
+        "id": "hamlets_broken",
+        "label": "Tỉ lệ phá vỡ “ấp chiến lược”",
+        "unit": " / 100",
+        "origFormatted": "92 / 100"
+      },
+      {
+        "id": "rear_support",
+        "label": "Sức chi viện hậu phương Trường Sơn",
+        "unit": " / 100",
+        "origFormatted": "88 / 100"
+      },
+      {
+        "id": "strategic_initiative",
+        "label": "Thế chủ động tiến công miền Nam",
+        "unit": " / 100",
+        "origFormatted": "90 / 100"
+      }
+    ],
+    "baseline": {
+      "durationHours": 1200,
+      "casualties": 320,
+      "positionScore": 90,
+      "ratingText": "Phá sản hoàn toàn “Chiến tranh đặc biệt” (1965)",
+      "minDurationHours": 0,
+      "minCasualties": 0
+    },
+    "simulation": {
+      "schematicNotice": "Sa bàn lược đồ hoá không gian chiến lược Bắc – Nam (1954–1965): tuyến đường Trường Sơn (1959), vĩ tuyến 17, Đồng khởi Bến Tre (17 – 1 – 1960), phá “ấp chiến lược” và các chiến thắng Ấp Bắc (1963), Bình Giã (1964), Ba Gia (1965).",
+      "unitCounts": {
+        "aInfantry": 48,
+        "aSpecial": 6,
+        "bInfantry": 44,
+        "bArtillery": 6
+      },
+      "keyframes": [
+        {
+          "time": 0,
+          "preset": "overview"
+        },
+        {
+          "time": 0.28,
+          "preset": "follow_troops"
+        },
+        {
+          "time": 0.56,
+          "preset": "top_down"
+        },
+        {
+          "time": 0.82,
+          "preset": "close_up"
+        },
+        {
+          "time": 1,
+          "preset": "overview"
+        }
+      ],
+      "outcomes": {
+        "perfect": "Kết hợp chặt chẽ đấu tranh chính trị, phá “ấp chiến lược” và tiến công quân sự từ Ấp Bắc đến Bình Giã, Ba Gia: chiến lược “Chiến tranh đặc biệt” hoàn toàn bị phá sản năm 1965.",
+        "positive": "Quân dân miền Nam vẫn giữ được thế tiến công nhưng quá trình phá vỡ hệ thống “ấp chiến lược” kéo dài và tổn thất tăng hơn.",
+        "moderate": "Thiếu sự phối hợp đồng bộ giữa nông thôn, đô thị và tuyến chi viện khiến đối phương tạm thời duy trì được nhiều cụm đồn bốt.",
+        "challenging": "Nếu chỉ đấu tranh đơn lẻ mà không kết hợp vũ trang với chính trị, lực lượng cách mạng sẽ bị càn quét mạnh và mất quyền chủ động."
+      },
+      "scene": {
+        "terrain": "coast-river",
+        "kit": "vietnam",
+        "labels": [
+          {
+            "text": "Đường Trường Sơn (1959)",
+            "at": [
+              -88,
+              -68
+            ],
+            "info": "Tuyến chi viện chiến lược mở từ năm 1959, chuyển lương thực, vũ khí, thuốc men và cán bộ từ miền Bắc vào miền Nam."
+          },
+          {
+            "text": "Cầu Hiền Lương – Vĩ tuyến 17",
+            "at": [
+              -18,
+              -72
+            ],
+            "info": "Nhân chứng lịch sử chia cắt tạm thời hai miền sau Hiệp định Giơ-ne-vơ (1954), biểu tượng khát vọng thống nhất non sông."
+          },
+          {
+            "text": "Ba Gia (1965)",
+            "at": [
+              68,
+              -42
+            ],
+            "info": "Chiến thắng quân sự năm 1965 tại Quảng Ngãi, góp phần làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt”."
+          },
+          {
+            "text": "Bình Giã (1964)",
+            "at": [
+              52,
+              18
+            ],
+            "info": "Chiến thắng vang dội cuối năm 1964 tại Bà Rịa, đánh dấu sự trưởng thành vượt bậc của Quân Giải phóng."
+          },
+          {
+            "text": "Ấp Bắc – Mỹ Tho (2-1-1963)",
+            "at": [
+              -46,
+              36
+            ],
+            "info": "Chiến thắng bước đầu đánh bại chiến thuật “trực thăng vận”, “thiết xa vận” bằng thiết giáp M113 của Mỹ – Sài Gòn."
+          },
+          {
+            "text": "Mỏ Cày – Bến Tre (17-1-1960)",
+            "at": [
+              16,
+              62
+            ],
+            "info": "Tâm điểm phong trào Đồng khởi với “đội quân tóc dài”, chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công."
+          }
+        ],
+        "features": [
+          {
+            "type": "river",
+            "points": [
+              [
+                -108,
+                48
+              ],
+              [
+                -52,
+                44
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                58,
+                66
+              ],
+              [
+                108,
+                74
+              ]
+            ],
+            "size": 9
+          },
+          {
+            "type": "road",
+            "points": [
+              [
+                -96,
+                -80
+              ],
+              [
+                -84,
+                -36
+              ],
+              [
+                -72,
+                2
+              ],
+              [
+                -54,
+                34
+              ],
+              [
+                10,
+                56
+              ]
+            ],
+            "size": 3
+          },
+          {
+            "type": "village",
+            "at": [
+              16,
+              62
+            ],
+            "size": 14,
+            "faction": "a"
+          },
+          {
+            "type": "marsh",
+            "at": [
+              -46,
+              36
+            ],
+            "size": 18
+          },
+          {
+            "type": "fort",
+            "at": [
+              46,
+              16
+            ],
+            "size": 12,
+            "faction": "b"
+          },
+          {
+            "type": "camp",
+            "at": [
+              -74,
+              -34
+            ],
+            "size": 16,
+            "faction": "a"
+          }
+        ],
+        "routes": [
+          {
+            "faction": "a",
+            "points": [
+              [
+                -94,
+                -76
+              ],
+              [
+                -82,
+                -36
+              ],
+              [
+                -68,
+                4
+              ],
+              [
+                -50,
+                32
+              ]
+            ],
+            "from": 0.05,
+            "to": 0.55
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                16,
+                60
+              ],
+              [
+                -42,
+                36
+              ],
+              [
+                48,
+                18
+              ],
+              [
+                66,
+                -38
+              ]
+            ],
+            "from": 0.25,
+            "to": 0.95
+          },
+          {
+            "faction": "b",
+            "points": [
+              [
+                76,
+                8
+              ],
+              [
+                46,
+                16
+              ],
+              [
+                -18,
+                28
+              ],
+              [
+                -44,
+                36
+              ]
+            ],
+            "from": 0.45,
+            "to": 0.78
+          }
+        ],
+        "formations": {
+          "a": {
+            "from": [
+              -72,
+              -48
+            ],
+            "to": [
+              12,
+              46
+            ]
+          },
+          "b": {
+            "from": [
+              62,
+              12
+            ],
+            "to": [
+              24,
+              24
+            ]
+          }
+        },
+        "aSpecialKind": "boat"
+      }
+    },
+    "question": {
+      "character": {
+        "name": "Nguyễn Minh Hải",
+        "dynasty": "Nhân chứng hư cấu · Chiến sĩ công binh Trường Sơn và phóng viên chiến trường (1954–1965)",
+        "greeting": "Tôi là Hải, người vừa rời công trường thuỷ lợi Bắc – Hưng – Hải để theo đoàn công binh vào Nam.",
+        "speech": "Trước hệ thống “ấp chiến lược” dày đặc cùng trực thăng và thiết giáp M113 của Mỹ – Sài Gòn trong giai đoạn 1961–1965, theo bạn, phương thức đấu tranh nào quyết định làm phá sản “Chiến tranh đặc biệt”?"
+      },
+      "originalLabel": "Phương thức đã diễn ra trong lịch sử (1961–1965)",
+      "variables": [
+        {
+          "id": "southern_strategy",
+          "title": "Phương thức đánh bại chiến lược “Chiến tranh đặc biệt” (1961–1965)",
+          "description": "Lựa chọn cách phối hợp lực lượng để đối phó với chiến thuật “trực thăng vận”, “thiết xa vận” và dồn dân lập “ấp chiến lược”:",
+          "options": [
+            {
+              "id": "combined_three_fronts",
+              "isOriginal": true,
+              "name": "Kết hợp tiến công quân sự, phá “ấp chiến lược” ở nông thôn và đấu tranh chính trị ở đô thị (lựa chọn lịch sử)",
+              "shortName": "Kết hợp quân sự – chính trị – phá ấp",
+              "desc": "Đánh bại chiến thuật địch tại Ấp Bắc, Bình Giã, An Lão, Ba Gia song song với phá 13 800 ấp chiến lược và phong trào đô thị.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Bám sát SGK Bài 17 trang 91–92: kết hợp ba mũi đấu tranh dưới ngọn cờ Mặt trận Dân tộc Giải phóng miền Nam làm phá sản hoàn toàn “Chiến tranh đặc biệt”."
+            },
+            {
+              "id": "military_only_without_political",
+              "isOriginal": false,
+              "name": "Chỉ tập trung đánh quân sự quy mô nhỏ, bỏ qua phong trào phá “ấp chiến lược” và đấu tranh đô thị",
+              "shortName": "Chỉ đánh quân sự đơn lẻ",
+              "desc": "Tách rời lực lượng vũ trang khỏi cuộc đấu tranh chính trị của quần chúng nông thôn và thành thị.",
+              "timeDelta": 480,
+              "casualtyDelta": 240,
+              "positionScoreDelta": -22,
+              "assumptions": "Giả định mô phỏng: nếu không phá “ấp chiến lược” và không mở mặt trận chính trị đô thị, địch sẽ cô lập được du kích khỏi nhân dân và duy trì được chính quyền tay sai lâu hơn."
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Mỗi lựa chọn giúp chúng ta nhìn rõ vì sao sức mạnh tổng hợp của toàn dân mới đủ sức vượt qua ưu thế vũ khí kĩ thuật của Mỹ – Sài Gòn.",
+      "variableFeedbacks": {
+        "southern_strategy": {
+          "combined_three_fronts": "Chính sự kết hợp nhịp nhàng giữa trận Ấp Bắc, Bình Giã, Ba Gia, phong trào phá 13 800 “ấp chiến lược” và làn sóng biểu tình đô thị 1963 đã đánh sập toàn bộ trụ cột của “Chiến tranh đặc biệt”.",
+          "military_only_without_political": "Nếu thiếu thế trận lòng dân ở nông thôn và đô thị, lực lượng vũ trang dù dũng cảm vẫn dễ bị chiến thuật “trực thăng vận”, “thiết xa vận” và hệ thống “ấp chiến lược” bao vây, cô lập."
+        }
+      },
+      "encouragingConclusion": "Giai đoạn 1954–1965 chứng minh sức mạnh gắn bó máu thịt giữa hậu phương miền Bắc và tiền tuyến miền Nam – nền tảng để dân tộc bước vào thử thách quyết liệt hơn từ năm 1965."
+    },
+    "povPersona": {
+      "name": "Nguyễn Minh Hải",
+      "role": "Kĩ thuật viên thuỷ lợi Bắc – Hưng – Hải, sau là chiến sĩ công binh Trường Sơn và phóng viên chiến trường",
+      "era": "1954–1965",
+      "location": "Từ bờ Bắc cầu Hiền Lương, đồng bằng Bắc Bộ qua Trường Sơn tới Bến Tre và Ấp Bắc",
+      "voiceStyle": "Chân thực, mộc mạc, giàu cảm xúc của nhân chứng sống qua cả hai miền Nam – Bắc",
+      "avatarCue": "pov-witness-minh-hai",
+      "openingLine": "Tôi còn nhớ rõ buổi sáng năm 1955 đứng ở bờ Bắc cầu Hiền Lương, nhìn sang bờ Nam mà lòng nặng trĩu câu hỏi bao giờ non sông liền một dải."
+    },
+    "povChapters": [
+      {
+        "id": "b17-ch1",
+        "order": 1,
+        "chapterTitle": "Chương 1. Miền Bắc hàn gắn vết thương và mùa gặt mới",
+        "timeLabel": "1954–1960",
+        "setting": "Đồng bằng Bắc Bộ và công trường thuỷ lợi Bắc – Hưng – Hải",
+        "mood": "hy_vong",
+        "beats": [
+          {
+            "sceneId": "b17-c1-b1",
+            "beatType": "Nguyên nhân",
+            "label": "Bối cảnh sau Hiệp định Giơ-ne-vơ (1954)",
+            "narration": "Năm 1954, miền Bắc quê tôi hoàn toàn giải phóng sau Hiệp định Giơ-ne-vơ, nhưng ruộng đồng còn bỏ hoang và chiến tranh để lại muôn vàn thiếu thốn. Chúng tôi buộc phải khôi phục kinh tế ngay để ổn định đời sống và làm chỗ dựa cho miền Nam.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-1.webp",
+            "infographicCue": "1954: Miền Bắc giải phóng · 700 cán bộ đại học",
+            "sgkFact": "Từ năm 1954 đến năm 1956, miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du."
+          },
+          {
+            "sceneId": "b17-c1-b2",
+            "beatType": "Diễn biến",
+            "label": "Cải cách ruộng đất, sửa sai và công trình lớn",
+            "narration": "Thực hiện chủ trương “người cày có ruộng”, nông dân quê tôi được chia ruộng; khi xảy ra sai lầm trong phân định giai cấp, Đảng và Chính phủ kịp thời sửa sai năm 1957. Đến 1958–1960, tôi cùng hàng vạn thanh niên đào đắp hoàn thành công trình thuỷ lợi Bắc – Hưng – Hải năm 1959, rồi mừng đón nhà máy điện Việt Trì, khu gang thép Thái Nguyên và nhà máy dệt 8 – 3.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-1.webp",
+            "infographicCue": "1957: Sửa sai · 1959: Bắc – Hưng – Hải, Việt Trì, Thái Nguyên",
+            "sgkFact": "Công trình thuỷ lợi Bắc – Hưng – Hải (1959) chấm dứt tình trạng “mười năm chín hạn” cho ba tỉnh Bắc Ninh, Hưng Yên, Hải Dương."
+          },
+          {
+            "sceneId": "b17-c1-b3",
+            "beatType": "Hậu quả",
+            "label": "Diện mạo mới năm 1960",
+            "narration": "Cuối năm 1960, trên 80% hộ nông dân với 70% ruộng đất vào hợp tác xã, công nghiệp quốc doanh chiếm 89,9%. Vui nhất là trường lớp mọc lên khắp nơi: miền Bắc có 1,8 triệu học sinh phổ thông, 9 trường đại học với hơn 11 ngàn sinh viên và 2 500 cán bộ đại học.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-1.webp",
+            "infographicCue": "1960: >80% hộ HTX · 89,9% CN quốc doanh · 1,8 triệu học sinh",
+            "sgkFact": "Nạn đói cơ bản được giải quyết, khối liên minh công – nông được củng cố, giáo dục tiến nhảy vọt."
+          }
+        ]
+      },
+      {
+        "id": "b17-ch2",
+        "order": 2,
+        "chapterTitle": "Chương 2. Kế hoạch 5 năm và tuyến lửa Trường Sơn",
+        "timeLabel": "1959–1965",
+        "setting": "Công trường kế hoạch 5 năm và đường Trường Sơn",
+        "mood": "hao_hung",
+        "beats": [
+          {
+            "sceneId": "b17-c2-b1",
+            "beatType": "Nguyên nhân",
+            "label": "Quyết sách của Đại hội III (9 – 1960)",
+            "narration": "Tháng 9 – 1960, Đại hội lần thứ III của Đảng chỉ rõ hai nhiệm vụ song hành: miền Bắc xây dựng chủ nghĩa xã hội, chi viện miền Nam; miền Nam thực hiện cách mạng dân tộc dân chủ nhân dân. Kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965) từ đó bắt đầu.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-2.webp",
+            "infographicCue": "9 – 1960: Đại hội III · Kế hoạch 5 năm (1961–1965)",
+            "sgkFact": "Đại hội đại biểu toàn quốc lần thứ III (9 – 1960) thông qua kế hoạch Nhà nước 5 năm lần thứ nhất ở miền Bắc."
+          },
+          {
+            "sceneId": "b17-c2-b2",
+            "beatType": "Diễn biến",
+            "label": "Xây dựng hậu phương và mở đường Trường Sơn",
+            "narration": "Tôi xung phong vào đội công binh trên đường Trường Sơn mở từ năm 1959. Ở hậu phương, 90% hộ nông dân vào hợp tác xã đạt năng suất 5 tấn lúa/ha, cơ khí – đóng tàu – điện – gang thép tăng gấp 3 lần năm 1960, công nghiệp nhẹ đáp ứng 80% hàng tiêu dùng để gửi vào Nam lương thực, vũ khí, thuốc men.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-2.webp",
+            "infographicCue": "1959: Mở đường Trường Sơn · Công nghiệp x3 · 5 tấn lúa/ha",
+            "sgkFact": "Năm học 1964–1965 miền Bắc có trên 2,6 triệu học sinh; y tế miễn phí với hơn 6 000 bệnh viện và trạm xá."
+          },
+          {
+            "sceneId": "b17-c2-b3",
+            "beatType": "Hậu quả",
+            "label": "Vững vàng trước chiến tranh phá hoại",
+            "narration": "Tại Hội nghị chính trị đặc biệt tháng 3 – 1964, Chủ tịch Hồ Chí Minh khẳng định miền Bắc đã tiến những bước dài chưa từng thấy. Vì thế khi Mỹ mở rộng chiến tranh phá hoại ra miền Bắc ngày 7 – 2 – 1965, chúng tôi vẫn vững vàng vừa chiến đấu vừa đảm bảo mạch chi viện cho miền Nam.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-2.webp",
+            "infographicCue": "3 – 1964: Hội nghị chính trị đặc biệt · 7 – 2 – 1965: Chống phá hoại",
+            "sgkFact": "Ngày 7 – 2 – 1965, đế quốc Mỹ mở rộng chiến tranh phá hoại ra miền Bắc (1965–1968)."
+          }
+        ]
+      },
+      {
+        "id": "b17-ch3",
+        "order": 3,
+        "chapterTitle": "Chương 3. Ánh đuốc Đồng khởi từ Mỏ Cày – Bến Tre",
+        "timeLabel": "1955–1960",
+        "setting": "Vùng dừa Mỏ Cày (Bến Tre) và chiến trường miền Nam",
+        "mood": "nghiem_tuc",
+        "beats": [
+          {
+            "sceneId": "b17-c3-b1",
+            "beatType": "Nguyên nhân",
+            "label": "Ách kìm kẹp Mỹ – Diệm và Nghị quyết 15",
+            "narration": "Đặt chân vào miền Nam, tôi nghe đồng bào kể lại những năm 1955–1959 ngột ngạt khi chính quyền Ngô Đình Diệm phá bỏ Hiệp định Giơ-ne-vơ, thi hành “tố cộng”, “diệt cộng” và “đạo luật 10-59”. Tháng 1 – 1959, Hội nghị Trung ương 15 như luồng gió mới xác định con đường khởi nghĩa giành chính quyền bằng đấu tranh chính trị kết hợp đấu tranh vũ trang.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-3.webp",
+            "infographicCue": "1955–1959: Đạo luật 10-59 · 1 – 1959: Hội nghị TW 15",
+            "sgkFact": "Hội nghị Trung ương 15 (1 – 1959) xác định đấu tranh chính trị là chủ yếu kết hợp với đấu tranh vũ trang."
+          },
+          {
+            "sceneId": "b17-c3-b2",
+            "beatType": "Diễn biến",
+            "label": "Ngày 17 – 1 – 1960 tại Mỏ Cày (Bến Tre)",
+            "narration": "Từ những đốm lửa ở Vĩnh Thạnh, Bác Ái, Trà Bồng năm 1959, bùng lên cao trào ngày 17 – 1 – 1960 tại 3 xã huyện Mỏ Cày (Bến Tre). Tôi không bao giờ quên hình ảnh “đội quân tóc dài” kiên cường sát cánh cùng nhân dân đánh đồn bốt, phá thế kìm kẹp và lập Uỷ ban nhân dân tự quản.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-3.webp",
+            "infographicCue": "17 – 1 – 1960: Mỏ Cày (Bến Tre) · “Đội quân tóc dài”",
+            "sgkFact": "Từ Bến Tre, phong trào Đồng khởi lan rộng khắp miền Nam, giải phóng một vùng rộng lớn, liên hoàn."
+          },
+          {
+            "sceneId": "b17-c3-b3",
+            "beatType": "Hậu quả",
+            "label": "Chuyển sang thế tiến công",
+            "narration": "Phong trào Đồng khởi đã xoay chuyển hoàn toàn cục diện: cách mạng miền Nam bước từ thế giữ gìn lực lượng sang thế tiến công. Ngày 20 – 12 – 1960, tôi vỡ oà vui sướng nghe tin Mặt trận Dân tộc Giải phóng miền Nam Việt Nam chính thức ra đời.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-3.webp",
+            "infographicCue": "20 – 12 – 1960: Mặt trận Dân tộc Giải phóng miền Nam Việt Nam",
+            "sgkFact": "Đồng khởi đánh dấu bước phát triển của cách mạng miền Nam chuyển từ thế giữ gìn lực lượng sang thế tiến công."
+          }
+        ]
+      },
+      {
+        "id": "b17-ch4",
+        "order": 4,
+        "chapterTitle": "Chương 4. Phá “ấp chiến lược” và đập tan “Chiến tranh đặc biệt”",
+        "timeLabel": "1961–1965",
+        "setting": "Đồng bằng Mỹ Tho (Ấp Bắc), Sài Gòn, Bà Rịa, Quảng Ngãi",
+        "mood": "hao_hung",
+        "beats": [
+          {
+            "sceneId": "b17-c4-b1",
+            "beatType": "Nguyên nhân",
+            "label": "Chiến lược “Chiến tranh đặc biệt” của Mỹ",
+            "narration": "Không chấp nhận thất bại, từ năm 1961 Mỹ triển khai “Chiến tranh đặc biệt”, tăng quân đội Sài Gòn từ 170 000 lên 560 000 quân (cuối 1964), trang bị trực thăng và xe thiết giáp M113 cùng chiến thuật “trực thăng vận”, “thiết xa vận”, ráo riết dồn dân lập “ấp chiến lược” để tách dân khỏi cách mạng.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-4.webp",
+            "infographicCue": "1961–1964: 170 000 → 560 000 quân · “Trực thăng vận”, “Thiết xa vận”",
+            "sgkFact": "“Chiến tranh đặc biệt” là hình thức chiến tranh xâm lược thực dân mới tiến hành bằng quân đội tay sai do cố vấn Mỹ chỉ huy."
+          },
+          {
+            "sceneId": "b17-c4-b2",
+            "beatType": "Diễn biến",
+            "label": "Ấp Bắc, phong trào đô thị và Bình Giã – Ba Gia",
+            "narration": "Ngày 2 – 1 – 1963 ở Ấp Bắc (Mỹ Tho), chỉ với súng bộ binh nhẹ, quân dân ta đã quật ngã chiến thuật “trực thăng vận”, “thiết xa vận”. Khắp nông thôn, người dân phá 8 000 ấp năm 1962, lên 12 700 ấp năm 1964 và 13 800 ấp năm 1965. Tại Sài Gòn, sau ngày 11 – 6 – 1963 Hoà thượng Thích Quảng Đức tự thiêu, hàng chục vạn người dân biểu tình rầm rộ; rồi liên tiếp các chiến thắng Bình Giã (cuối 1964), An Lão và Ba Gia (1965).",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-4.webp",
+            "infographicCue": "2 – 1 – 1963: Ấp Bắc · 13 800 ấp bị phá · Bình Giã (1964), Ba Gia (1965)",
+            "sgkFact": "Ngày 1 – 11 – 1963, Mỹ hậu thuẫn các tướng lĩnh Sài Gòn lật đổ Chính quyền Ngô Đình Diệm."
+          },
+          {
+            "sceneId": "b17-c4-b3",
+            "beatType": "Hậu quả",
+            "label": "“Chiến tranh đặc biệt” hoàn toàn phá sản",
+            "narration": "Giữa năm 1965, nhìn từng dãy rào kẽm gai “ấp chiến lược” bị nhổ sạch và chính quyền tay sai khủng hoảng triền miên, tôi hiểu rằng chiến lược “Chiến tranh đặc biệt” của đế quốc Mỹ đã hoàn toàn bị phá sản trước ý chí của quân dân ta.",
+            "visualCue": "lessons/bai-17-viet-nam-1954-1965-step-4.webp",
+            "infographicCue": "1965: Phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt”",
+            "sgkFact": "Chiến lược “Chiến tranh đặc biệt” của Mỹ hoàn toàn bị phá sản, buộc Mỹ phải chuyển sang “Chiến tranh cục bộ”."
+          }
+        ]
+      }
+    ],
+    "coverImage": "lessons/bai-17-viet-nam-1954-1965.webp",
+    "povConfig": {
+      "filmTitle": "Thư gửi hai miền của chị Hoa: Việt Nam (1954–1965)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 18,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 7,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Lê Thị Hoa",
+        "role": "Nữ thanh niên cầu Hiền Lương & hậu phương miền Bắc",
+        "era": "1954–1965",
+        "location": "Vĩ tuyến 17, miền Bắc & Bến Tre – Nam Bộ"
+      },
+      "scenes": [
+        {
+          "year": "1954–1956",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Thị Hoa: bước sang mốc 1954–1956, tôi chứng kiến Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du; sửa sai trong năm 1957.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước sang mốc 1954–1956, tôi chứng kiến Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du; sửa sai trong năm 1957.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-17-viet-nam-1954-1965.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1954–1956",
+            "subtext": "Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1954–1956",
+              "detail": "Sau Hiệp định Giơ-ne-vơ (1954), miền Bắc hoàn toàn giải phóng, tiến hành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du (1954–1956), kịp thời sửa sai trong năm 1957.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1958–1960",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Lê Thị Hoa: bước sang mốc 1958–1960, tôi chứng kiến Cải tạo quan hệ sản xuất, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959), xây dựng nhà máy điện Việt Trì, gang thép Thái Nguyên (1959), dệt 8 – 3 (1960).",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước sang mốc 1958–1960, tôi chứng kiến Cải tạo quan hệ sản xuất, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959), xây dựng nhà máy điện Việt Trì, gang thép Thái Nguyên (1959), dệt 8 – 3 (1960).",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/hien-luong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1958–1960",
+            "subtext": "Cải tạo quan hệ sản xuất, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959), xây"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1954–1956",
+              "detail": "Đặc biệt, công trình thuỷ lợi Bắc – Hưng – Hải được khởi công và hoàn thành (1959), chấm dứt tình trạng “mười năm chín hạn”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "1 – 1959",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Lê Thị Hoa: bước sang mốc 1 – 1959, tôi chứng kiến Hội nghị Trung ương 15 xác định con đường cách mạng miền Nam; năm 1959 mở đường Trường Sơn. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước sang mốc 1 – 1959, tôi chứng kiến Hội nghị Trung ương 15 xác định con đường cách mạng miền Nam; năm 1959 mở đường Trường Sơn. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/dia-dao-vinh-moc/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1 – 1959",
+            "subtext": "Hội nghị Trung ương 15 xác định con đường cách mạng miền Nam; năm 1959 mở "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+          "durationSec": 11
+        },
+        {
+          "year": "17 – 1 – 1960",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Thị Hoa: bước sang mốc 17 – 1 – 1960, tôi chứng kiến Đồng khởi bùng nổ ở 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài”, lan rộng khắp miền Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước sang mốc 17 – 1 – 1960, tôi chứng kiến Đồng khởi bùng nổ ở 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài”, lan rộng khắp miền Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/nghia-trang-truong-son/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "17 – 1 – 1960",
+            "subtext": "Đồng khởi bùng nổ ở 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài”, la"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1958–1960",
+              "detail": "Tháng 9 – 1960, Đại hội lần thứ III của Đảng xác định nhiệm vụ miền Bắc xây dựng chủ nghĩa xã hội, chi viện miền Nam và thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+          "durationSec": 11
+        },
+        {
+          "year": "9 – 1960",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Lê Thị Hoa: bước sang mốc 9 – 1960, tôi chứng kiến Đại hội III của Đảng thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước sang mốc 9 – 1960, tôi chứng kiến Đại hội III của Đảng thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/dia-dao-cu-chi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "9 – 1960",
+            "subtext": "Đại hội III của Đảng thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1 – 1959",
+              "detail": "Trong 10 năm qua, miền Bắc nước ta đã tiến những bước dài chưa từng thấy trong lịch sử dân tộc. Đất nước, xã hội và con người đều đổi mới...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+          "durationSec": 11
+        },
+        {
+          "year": "20 – 12 – 1960",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Lê Thị Hoa: bước sang mốc 20 – 12 – 1960, tôi chứng kiến Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước sang mốc 20 – 12 – 1960, tôi chứng kiến Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-17-viet-nam-1954-1965.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "20 – 12 – 1960",
+            "subtext": "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+          "durationSec": 11
+        },
+        {
+          "year": "2 – 1 – 1963",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Phong trào Đồng khởi (1959–1960) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Thị Hoa: bước sang mốc 2 – 1 – 1963, tôi chứng kiến Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước sang mốc 2 – 1 – 1963, tôi chứng kiến Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-17-viet-nam-1954-1965.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "2 – 1 – 1963",
+            "subtext": "Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại “trực thăng vận”, “thiết xa"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 17 – 1 – 1960",
+              "detail": "Sau Hiệp định Giơ-ne-vơ, Mỹ dựng lên chính quyền tay sai Ngô Đình Diệm, phá bỏ tổng tuyển cử, thi hành “tố cộng”, “diệt cộng” và “đạo luật 10-59” trong những năm 1955–1959.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+          "durationSec": 11
+        },
+        {
+          "year": "1964–1965",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Phong trào Đồng khởi (1959–1960) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Lê Thị Hoa: bước sang mốc 1964–1965, tôi chứng kiến Chiến thắng Bình Giã (1964), An Lão và Ba Gia (1965) làm phá sản hoàn toàn “Chiến tranh đặc biệt”; 7 – 2 – 1965 Mỹ phá hoại miền Bắc.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước sang mốc 1964–1965, tôi chứng kiến Chiến thắng Bình Giã (1964), An Lão và Ba Gia (1965) làm phá sản hoàn toàn “Chiến tranh đặc biệt”; 7 – 2 – 1965 Mỹ phá hoại miền Bắc.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hien-luong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "1964–1965",
+            "subtext": "Chiến thắng Bình Giã (1964), An Lão và Ba Gia (1965) làm phá sản hoàn toàn"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 17 – 1 – 1960",
+              "detail": "Đặc biệt, ngày 17 – 1 – 1960, nhân dân 3 xã thuộc huyện Mỏ Cày, tỉnh Bến Tre với “đội quân tóc dài” làm nòng cốt, đã nổi dậy đánh đồn bốt, phá thế kìm kẹp...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "1954–1956",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Lê Thị Hoa, Nữ thanh niên cầu Hiền Lương & hậu phương miền Bắc. Đứng bên bờ Bắc sông Bến Hải nhìn qua cầu Hiền Lương, lòng hướng về đồng bào Đồng khởi miền Nam, tôi bắt đầu ghi chép lại giai đoạn 1954–1960. Sau Hiệp định Giơ-ne-vơ (1954), miền Bắc hoàn toàn giải phóng, tiến hành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du (1954–1956), kịp thời sửa sai trong năm 1957. Nông thôn đổi thay, nạn đói cơ bản được giải quyết, các bến cảng Hải Phòng, Hòn Gai, Cẩm Phả, Bến Thuỷ được khôi phục. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du; sửa sai trong năm 1957. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 17. Việt Nam từ năm 1954 đến năm 1965\".",
+          "narration": "Tôi là Lê Thị Hoa, Nữ thanh niên cầu Hiền Lương & hậu phương miền Bắc. Đứng bên bờ Bắc sông Bến Hải nhìn qua cầu Hiền Lương, lòng hướng về đồng bào Đồng khởi miền Nam, tôi bắt đầu ghi chép lại giai đoạn 1954–1960. Sau Hiệp định Giơ-ne-vơ (1954), miền Bắc hoàn toàn giải phóng, tiến hành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du (1954–1956), kịp thời sửa sai trong năm 1957. Nông thôn đổi thay, nạn đói cơ bản được giải quyết, các bến cảng Hải Phòng, Hòn Gai, Cẩm Phả, Bến Thuỷ được khôi phục. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du; sửa sai trong năm 1957. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 17. Việt Nam từ năm 1954 đến năm 1965\".",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước vào 1954–1960, tôi chứng kiến bối cảnh dẫn tới 1. miền bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960). Sau Hiệp định Giơ-ne-vơ (1954), miền Bắc hoàn toàn giải phóng, tiến hành 4 đợt cải cách ruộng đất và 6 đợt giảm tô.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-17-viet-nam-1954-1965.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "1954–1956",
+            "subtext": "Sau Hiệp định Giơ-ne-vơ (1954), miền Bắc hoàn toàn giải phóng, tiến hành 4 đ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1954–1956",
+              "detail": "Sau Hiệp định Giơ-ne-vơ (1954), miền Bắc hoàn toàn giải phóng, tiến hành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du (1954–1956), kịp thời sửa sai trong năm 1957.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+          "durationSec": 71
+        },
+        {
+          "year": "1954–1956",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1954–1960, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giai đoạn 1958–1960, miền Bắc cải tạo quan hệ sản xuất: cuối năm 1960 có trên 80% hộ nông dân với 70% ruộng đất vào hợp tác xã, công nghiệp quốc doanh chiếm 89,9% tổng sản lượng công nghiệp. Nhiều công trình lớn được xây dựng như thuỷ lợi Bắc – Hưng – Hải (1959), nhà máy điện Việt Trì (1959), khu gang thép Thái Nguyên (1959), nhà máy dệt 8 – 3 (1960). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du; sửa sai trong năm 1957. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 4. Việt Nam từ năm 1945 đến năm 1991\".",
+          "narration": "Giữa tâm điểm của 1954–1960, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Giai đoạn 1958–1960, miền Bắc cải tạo quan hệ sản xuất: cuối năm 1960 có trên 80% hộ nông dân với 70% ruộng đất vào hợp tác xã, công nghiệp quốc doanh chiếm 89,9% tổng sản lượng công nghiệp. Nhiều công trình lớn được xây dựng như thuỷ lợi Bắc – Hưng – Hải (1959), nhà máy điện Việt Trì (1959), khu gang thép Thái Nguyên (1959), nhà máy dệt 8 – 3 (1960). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô ở 22 tỉnh đồng bằng và trung du; sửa sai trong năm 1957. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 4. Việt Nam từ năm 1945 đến năm 1991\".",
+          "quickSummaryNarration": "Giữa tâm điểm 1954–1956, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Giai đoạn 1958–1960, miền Bắc cải tạo quan hệ sản xuất: cuối năm 1960 có trên 80% hộ nông dân với 70% ruộng đất vào hợp tác xã, công nghiệp quốc doanh chiếm 89,9% tổng.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/hien-luong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "1954–1956",
+            "subtext": "Mốc 1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất và 6 đợt giảm tô"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1954–1956",
+              "detail": "Đặc biệt, công trình thuỷ lợi Bắc – Hưng – Hải được khởi công và hoàn thành (1959), chấm dứt tình trạng “mười năm chín hạn”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+          "durationSec": 66
+        },
+        {
+          "year": "1954–1956",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1954–1960, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Giáo dục phát triển vượt bậc với 1,8 triệu học sinh phổ thông, 9 trường đại học và 2 500 cán bộ đại học năm 1960. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: 1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Miền Bắc vượt qua khó khăn sau chiến tranh, hoàn thành cải cách ruộng đất và cải tạo quan hệ sản xuất. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Giới thiệu được những thành tựu tiêu biểu trong công cuộc xây dựng miền Bắc xã hội chủ nghĩa (hoàn thành cải cách ruộng đất, khôi phục và phát triển kinh tế, chi viện cho cách mạng miền Nam).",
+          "narration": "Khi khép lại chặng đường 1954–1960, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Giáo dục phát triển vượt bậc với 1,8 triệu học sinh phổ thông, 9 trường đại học và 2 500 cán bộ đại học năm 1960. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: 1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Miền Bắc vượt qua khó khăn sau chiến tranh, hoàn thành cải cách ruộng đất và cải tạo quan hệ sản xuất. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: – Giới thiệu được những thành tựu tiêu biểu trong công cuộc xây dựng miền Bắc xã hội chủ nghĩa (hoàn thành cải cách ruộng đất, khôi phục và phát triển kinh tế, chi viện cho cách mạng miền Nam).",
+          "quickSummaryNarration": "Khép lại chặng 1954–1956, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. 1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/dia-dao-vinh-moc/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Công trình thuỷ lợi tiêu biểu nào hoàn thành năm 1959 đã chấm dứt tình trạng “mười năm chín hạn” cho ba tỉnh Bắc Ninh, Hưng Yên và Hải Dương? (Gợi ý thảo luận lớp học sau Chương 1. 1. Miền Bắc phục hồi kinh tế và cải tạo quan hệ sản xuất (1954–1960))",
+            "discussionHint": "1954–1956: Miền Bắc hoàn thành 4 đợt cải cách ruộng đất, 6 đợt giảm tô ở 22 tỉnh và kịp thời sửa sai năm 1957.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 0
+          },
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 87–89 — Mục 1a",
+          "durationSec": 74
+        },
+        {
+          "year": "1958–1960",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. 2. kế hoạch 5 năm lần thứ nhất và chi viện cho miền nam (1961–1965), tôi — Lê Thị Hoa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1961–1965. Tháng 9 – 1960, Đại hội lần thứ III của Đảng xác định nhiệm vụ miền Bắc xây dựng chủ nghĩa xã hội, chi viện miền Nam và thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965). Đến đầu năm 1965, cơ khí, đóng tàu, điện, gang thép tăng gấp 3 lần năm 1960; công nghiệp nhẹ đáp ứng 80% hàng tiêu dùng thiết yếu; 90% hộ nông dân vào hợp tác xã đạt năng suất 5 tấn lúa/ha. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1958–1960: Cải tạo quan hệ sản xuất, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959), xây dựng nhà máy điện Việt Trì, gang thép Thái Nguyên (1959), dệt 8 – 3 (1960). Ghi chép thực tế quanh tôi cho thấy rõ: Hình 17.2: Nông dân được chia ruộng trong cải cách ruộng đất.",
+          "narration": "Bước sang chương 2. 2. kế hoạch 5 năm lần thứ nhất và chi viện cho miền nam (1961–1965), tôi — Lê Thị Hoa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1961–1965. Tháng 9 – 1960, Đại hội lần thứ III của Đảng xác định nhiệm vụ miền Bắc xây dựng chủ nghĩa xã hội, chi viện miền Nam và thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965). Đến đầu năm 1965, cơ khí, đóng tàu, điện, gang thép tăng gấp 3 lần năm 1960; công nghiệp nhẹ đáp ứng 80% hàng tiêu dùng thiết yếu; 90% hộ nông dân vào hợp tác xã đạt năng suất 5 tấn lúa/ha. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1958–1960: Cải tạo quan hệ sản xuất, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959), xây dựng nhà máy điện Việt Trì, gang thép Thái Nguyên (1959), dệt 8 – 3 (1960). Ghi chép thực tế quanh tôi cho thấy rõ: Hình 17.2: Nông dân được chia ruộng trong cải cách ruộng đất.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước vào 1961–1965, tôi chứng kiến bối cảnh dẫn tới 2. kế hoạch 5 năm lần thứ nhất và chi viện cho miền nam (1961–1965). Tháng 9 – 1960, Đại hội lần thứ III của Đảng xác định nhiệm vụ miền Bắc xây dựng chủ nghĩa xã hội, chi.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/nghia-trang-truong-son/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1958–1960",
+            "subtext": "Tháng 9 – 1960, Đại hội lần thứ III của Đảng xác định nhiệm vụ miền Bắc xây "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1958–1960",
+              "detail": "Tháng 9 – 1960, Đại hội lần thứ III của Đảng xác định nhiệm vụ miền Bắc xây dựng chủ nghĩa xã hội, chi viện miền Nam và thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+          "durationSec": 77
+        },
+        {
+          "year": "1 – 1959",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965)",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1961–1965, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Toàn miền Bắc có trên 2,6 triệu học sinh (1964–1965), y tế miễn phí với hơn 6 000 bệnh viện và trạm xá. Đường Trường Sơn mở từ năm 1959 trở thành huyết mạch chuyển lương thực, vũ khí, thuốc men cùng lực lượng quân đội, y tế, phóng viên chiến trường vào Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1958–1960: Cải tạo quan hệ sản xuất, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959), xây dựng nhà máy điện Việt Trì, gang thép Thái Nguyên (1959), dệt 8 – 3 (1960). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1 – 1959: Hội nghị Trung ương 15 xác định con đường cách mạng miền Nam; năm 1959 mở đường Trường Sơn.",
+          "narration": "Giữa tâm điểm của 1961–1965, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Toàn miền Bắc có trên 2,6 triệu học sinh (1964–1965), y tế miễn phí với hơn 6 000 bệnh viện và trạm xá. Đường Trường Sơn mở từ năm 1959 trở thành huyết mạch chuyển lương thực, vũ khí, thuốc men cùng lực lượng quân đội, y tế, phóng viên chiến trường vào Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1958–1960: Cải tạo quan hệ sản xuất, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959), xây dựng nhà máy điện Việt Trì, gang thép Thái Nguyên (1959), dệt 8 – 3 (1960). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1 – 1959: Hội nghị Trung ương 15 xác định con đường cách mạng miền Nam; năm 1959 mở đường Trường Sơn.",
+          "quickSummaryNarration": "Giữa tâm điểm 1 – 1959, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Toàn miền Bắc có trên 2,6 triệu học sinh (1964–1965), y tế miễn phí với hơn 6 000 bệnh viện và trạm xá.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "industrial_boom",
+          "imageUrl": "atlas/photos/dia-dao-cu-chi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1 – 1959",
+            "subtext": "Mốc 1958–1960: Cải tạo quan hệ sản xuất, hoàn thành thuỷ lợi Bắc – Hưng – Hả"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1 – 1959",
+              "detail": "Trong 10 năm qua, miền Bắc nước ta đã tiến những bước dài chưa từng thấy trong lịch sử dân tộc. Đất nước, xã hội và con người đều đổi mới...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+          "durationSec": 66
+        },
+        {
+          "year": "1 – 1959",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1961–1965, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Ngày 7 – 2 – 1965, Mỹ mở rộng chiến tranh phá hoại ra miền Bắc, nhân dân miền Bắc vừa trực tiếp chiến đấu vừa tiếp tục chi viện. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: 1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Miền Bắc đạt thành tựu to lớn trong kế hoạch 5 năm và chi viện mạnh mẽ qua đường Trường Sơn. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Báo Nhân Dân số 969, ra ngày 30 – 10 – 1956 đăng Thông cáo của Hội nghị lần thứ 10 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (Bảo tàng Cách mạng Việt Nam, Hà Nội)*.",
+          "narration": "Khi khép lại chặng đường 1961–1965, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Ngày 7 – 2 – 1965, Mỹ mở rộng chiến tranh phá hoại ra miền Bắc, nhân dân miền Bắc vừa trực tiếp chiến đấu vừa tiếp tục chi viện. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: 1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Miền Bắc đạt thành tựu to lớn trong kế hoạch 5 năm và chi viện mạnh mẽ qua đường Trường Sơn. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Báo Nhân Dân số 969, ra ngày 30 – 10 – 1956 đăng Thông cáo của Hội nghị lần thứ 10 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (Bảo tàng Cách mạng Việt Nam, Hà Nội)*.",
+          "quickSummaryNarration": "Khép lại chặng 1 – 1959, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. 1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959).",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-17-viet-nam-1954-1965.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959).",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Trong kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965), lĩnh vực kinh tế miền Bắc đạt được thành tựu nổi bật nào sau đây? (Gợi ý thảo luận lớp học sau Chương 2. 2. Kế hoạch 5 năm lần thứ nhất và chi viện cho miền Nam (1961–1965))",
+            "discussionHint": "1958–1960: Hơn 80% hộ nông dân vào hợp tác xã, công nghiệp quốc doanh đạt 89,9%, hoàn thành thuỷ lợi Bắc – Hưng – Hải (1959).",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 1
+          },
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 89–90 — Mục 1b",
+          "durationSec": 75
+        },
+        {
+          "year": "17 – 1 – 1960",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Phong trào Đồng khởi (1959–1960)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Phong trào Đồng khởi (1959–1960) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. 3. phong trào đồng khởi (1959–1960), tôi — Lê Thị Hoa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1959–1960. Sau Hiệp định Giơ-ne-vơ, Mỹ dựng lên chính quyền tay sai Ngô Đình Diệm, phá bỏ tổng tuyển cử, thi hành “tố cộng”, “diệt cộng” và “đạo luật 10-59” trong những năm 1955–1959. Trước tình hình đó, Hội nghị Trung ương lần thứ 15 (1 – 1959) xác định con đường cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền bằng đấu tranh chính trị là chủ yếu kết hợp đấu tranh vũ trang. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 17 – 1 – 1960: Đồng khởi bùng nổ ở 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài”, lan rộng khắp miền Nam. Ghi chép thực tế quanh tôi cho thấy rõ: Hình 17.5: Học sinh phổ thông Hà Nội tổ chức trại hè năm 1956 tại vườn Bách Thảo.",
+          "narration": "Bước sang chương 3. 3. phong trào đồng khởi (1959–1960), tôi — Lê Thị Hoa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1959–1960. Sau Hiệp định Giơ-ne-vơ, Mỹ dựng lên chính quyền tay sai Ngô Đình Diệm, phá bỏ tổng tuyển cử, thi hành “tố cộng”, “diệt cộng” và “đạo luật 10-59” trong những năm 1955–1959. Trước tình hình đó, Hội nghị Trung ương lần thứ 15 (1 – 1959) xác định con đường cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền bằng đấu tranh chính trị là chủ yếu kết hợp đấu tranh vũ trang. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 17 – 1 – 1960: Đồng khởi bùng nổ ở 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài”, lan rộng khắp miền Nam. Ghi chép thực tế quanh tôi cho thấy rõ: Hình 17.5: Học sinh phổ thông Hà Nội tổ chức trại hè năm 1956 tại vườn Bách Thảo.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước vào 1959–1960, tôi chứng kiến bối cảnh dẫn tới 3. phong trào đồng khởi (1959–1960). Sau Hiệp định Giơ-ne-vơ, Mỹ dựng lên chính quyền tay sai Ngô Đình Diệm, phá bỏ tổng tuyển cử, thi hành “tố cộng”, “diệt cộng” và “đạo luật 10-59” trong những năm 1955–1959.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "lessons/bai-17-viet-nam-1954-1965.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "17 – 1 – 1960",
+            "subtext": "Sau Hiệp định Giơ-ne-vơ, Mỹ dựng lên chính quyền tay sai Ngô Đình Diệm, phá "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 17 – 1 – 1960",
+              "detail": "Sau Hiệp định Giơ-ne-vơ, Mỹ dựng lên chính quyền tay sai Ngô Đình Diệm, phá bỏ tổng tuyển cử, thi hành “tố cộng”, “diệt cộng” và “đạo luật 10-59” trong những năm 1955–1959.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+          "durationSec": 71
+        },
+        {
+          "year": "17 – 1 – 1960",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Phong trào Đồng khởi (1959–1960)",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Phong trào Đồng khởi (1959–1960) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1959–1960, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Từ các cuộc nổi dậy ở Vĩnh Thạnh (Bình Định), Bác Ái (Ninh Thuận), Trà Bồng (Quảng Ngãi) năm 1959, ngày 17 – 1 – 1960 nhân dân 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài” làm nòng cốt đã nổi dậy đánh đồn bốt, phá thế kìm kẹp, lập Uỷ ban nhân dân tự quản. Phong trào lan rộng khắp miền Nam, chuyển cách mạng từ thế giữ gìn lực lượng sang thế tiến công; ngày 20 – 12 – 1960, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 17 – 1 – 1960: Đồng khởi bùng nổ ở 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài”, lan rộng khắp miền Nam.",
+          "narration": "Giữa tâm điểm của 1959–1960, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Từ các cuộc nổi dậy ở Vĩnh Thạnh (Bình Định), Bác Ái (Ninh Thuận), Trà Bồng (Quảng Ngãi) năm 1959, ngày 17 – 1 – 1960 nhân dân 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài” làm nòng cốt đã nổi dậy đánh đồn bốt, phá thế kìm kẹp, lập Uỷ ban nhân dân tự quản. Phong trào lan rộng khắp miền Nam, chuyển cách mạng từ thế giữ gìn lực lượng sang thế tiến công; ngày 20 – 12 – 1960, Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 17 – 1 – 1960: Đồng khởi bùng nổ ở 3 xã huyện Mỏ Cày (Bến Tre) với “đội quân tóc dài”, lan rộng khắp miền Nam.",
+          "quickSummaryNarration": "Giữa tâm điểm 17 – 1 – 1960, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Từ các cuộc nổi dậy ở Vĩnh Thạnh (Bình Định), Bác Ái (Ninh Thuận), Trà Bồng (Quảng Ngãi) năm 1959, ngày 17 – 1 – 1960 nhân dân 3 xã huyện.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hien-luong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "17 – 1 – 1960",
+            "subtext": "Mốc 17 – 1 – 1960: Đồng khởi bùng nổ ở 3 xã huyện Mỏ Cày (Bến Tre) với “đội "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 17 – 1 – 1960",
+              "detail": "Đặc biệt, ngày 17 – 1 – 1960, nhân dân 3 xã thuộc huyện Mỏ Cày, tỉnh Bến Tre với “đội quân tóc dài” làm nòng cốt, đã nổi dậy đánh đồn bốt, phá thế kìm kẹp...",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấp 3 lần năm 1960, năng suất 5 tấn lúa/ha, trên 2,6 triệu học sinh và hơn 6 000 bệnh viện, trạm xá miễn phí.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+          "durationSec": 66
+        },
+        {
+          "year": "17 – 1 – 1960",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Phong trào Đồng khởi (1959–1960)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "3. Phong trào Đồng khởi (1959–1960) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1959–1960, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: 1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấp 3 lần năm 1960, năng suất 5 tấn lúa/ha, trên 2,6 triệu học sinh và hơn 6 000 bệnh viện, trạm xá miễn phí. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đồng khởi từ Mỏ Cày (Bến Tre) chuyển cách mạng miền Nam sang thế tiến công. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Bảng 17.6. Thành tựu tiêu biểu trong công cuộc xây dựng miền Bắc xã hội chủ nghĩa (1961 – 1965). Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam.",
+          "narration": "Khi khép lại chặng đường 1959–1960, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: 1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấp 3 lần năm 1960, năng suất 5 tấn lúa/ha, trên 2,6 triệu học sinh và hơn 6 000 bệnh viện, trạm xá miễn phí. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đồng khởi từ Mỏ Cày (Bến Tre) chuyển cách mạng miền Nam sang thế tiến công. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Bảng 17.6. Thành tựu tiêu biểu trong công cuộc xây dựng miền Bắc xã hội chủ nghĩa (1961 – 1965). Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam.",
+          "quickSummaryNarration": "Khép lại chặng 17 – 1 – 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. 1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấp 3 lần năm 1960, năng suất 5 tấn lúa/ha, trên 2,6 triệu.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/dia-dao-vinh-moc/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấp 3 lần năm 1960, năng suất 5 tấn lúa/ha, trên 2,6 triệu học sinh và hơn 6 000 bệnh viện, trạm xá miễn phí.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao phong trào Đồng khởi (1959–1960) được coi là bước ngoặt quan trọng của cách mạng miền Nam? (Gợi ý thảo luận lớp học sau Chương 3. 3. Phong trào Đồng khởi (1959–1960))",
+            "discussionHint": "1961–1965: Kế hoạch 5 năm lần thứ nhất đạt cơ khí – điện – gang thép tăng gấp 3 lần năm 1960, năng suất 5 tấn lúa/ha, trên 2,6 triệu học sinh và hơn 6 000 bệnh viện, trạm xá miễn phí.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 2
+          },
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 90–91 — Mục 2a",
+          "durationSec": 74
+        },
+        {
+          "year": "9 – 1960",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "4. Đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. đánh bại chiến lược “chiến tranh đặc biệt” của mỹ (1961–1965), tôi — Lê Thị Hoa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1961–1965. Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằng quân đội tay sai (tăng từ 170 000 quân giữa năm 1961 lên 560 000 quân cuối năm 1964) do “cố vấn” Mỹ chỉ huy, sử dụng chiến thuật “trực thăng vận”, “thiết xa vận” M113 và dồn dân lập “ấp chiến lược”. Dưới ngọn cờ Mặt trận Dân tộc Giải phóng miền Nam Việt Nam, quân dân ta đẩy mạnh đấu tranh chính trị, phá “ấp chiến lược” (từ 8 000 ấp năm 1962 lên 12 700 ấp năm 1964 và 13 800 ấp năm 1965) và phản công quân sự. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 9 – 1960: Đại hội III của Đảng thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965).",
+          "narration": "Bước sang chương 4. đánh bại chiến lược “chiến tranh đặc biệt” của mỹ (1961–1965), tôi — Lê Thị Hoa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1961–1965. Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằng quân đội tay sai (tăng từ 170 000 quân giữa năm 1961 lên 560 000 quân cuối năm 1964) do “cố vấn” Mỹ chỉ huy, sử dụng chiến thuật “trực thăng vận”, “thiết xa vận” M113 và dồn dân lập “ấp chiến lược”. Dưới ngọn cờ Mặt trận Dân tộc Giải phóng miền Nam Việt Nam, quân dân ta đẩy mạnh đấu tranh chính trị, phá “ấp chiến lược” (từ 8 000 ấp năm 1962 lên 12 700 ấp năm 1964 và 13 800 ấp năm 1965) và phản công quân sự. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 9 – 1960: Đại hội III của Đảng thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965).",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước vào 1961–1965, tôi chứng kiến bối cảnh dẫn tới 4. đánh bại chiến lược “chiến tranh đặc biệt” của mỹ (1961–1965). Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằng quân đội tay sai (tăng từ 170 000 quân giữa năm.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/nghia-trang-truong-son/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "9 – 1960",
+            "subtext": "Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằn"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 9 – 1960",
+              "detail": "Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằng quân đội tay sai (tăng từ 170 000 quân giữa năm 1961 lên 560 000 quân cuối năm 1964) do “cố vấn” Mỹ chỉ huy, sử dụng chiến thuật “trực thăng vận”, “thiết xa vận” M113 và dồn dân lập “ấp chiến lược”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "durationSec": 71
+        },
+        {
+          "year": "20 – 12 – 1960",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965)",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "4. Đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1961–1965, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Chiến thắng Ấp Bắc (2 – 1 – 1963) bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tại đô thị, sau khi Hoà thượng Thích Quảng Đức tự thiêu ngày 11 – 6 – 1963, phong trào biểu tình bùng lên khiến Mỹ phải hậu thuẫn lật đổ Ngô Đình Diệm ngày 1 – 11 – 1963. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 9 – 1960: Đại hội III của Đảng thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 20 – 12 – 1960: Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Hình 17.9: Một cuộc biểu tình của “đội quân tóc dài” ở Bến Tre.",
+          "narration": "Giữa tâm điểm của 1961–1965, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Chiến thắng Ấp Bắc (2 – 1 – 1963) bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tại đô thị, sau khi Hoà thượng Thích Quảng Đức tự thiêu ngày 11 – 6 – 1963, phong trào biểu tình bùng lên khiến Mỹ phải hậu thuẫn lật đổ Ngô Đình Diệm ngày 1 – 11 – 1963. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 9 – 1960: Đại hội III của Đảng thông qua kế hoạch Nhà nước 5 năm lần thứ nhất (1961–1965). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 20 – 12 – 1960: Mặt trận Dân tộc Giải phóng miền Nam Việt Nam ra đời. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Hình 17.9: Một cuộc biểu tình của “đội quân tóc dài” ở Bến Tre.",
+          "quickSummaryNarration": "Giữa tâm điểm 20 – 12 – 1960, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Chiến thắng Ấp Bắc (2 – 1 – 1963) bước đầu đánh bại “trực thăng vận”, “thiết xa vận”.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dia-dao-cu-chi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "20 – 12 – 1960",
+            "subtext": "Mốc 9 – 1960: Đại hội III của Đảng thông qua kế hoạch Nhà nước 5 năm lần thứ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 20 – 12 – 1960",
+              "detail": "Ngày 2 – 1 – 1963, quân dân miền Nam giành thắng lợi vang dội ở Ấp Bắc (Mỹ Tho), bước đầu đánh bại chiến thuật “trực thăng vận”, “thiết xa vận”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "durationSec": 69
+        },
+        {
+          "year": "20 – 12 – 1960",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "4. Đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1961–1965, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Các chiến thắng Bình Giã (cuối 1964), An Lão và Ba Gia (1965) đã làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt”. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Ấp Bắc, phong trào phá “ấp chiến lược”, đấu tranh đô thị cùng Bình Giã, An Lão, Ba Gia làm phá sản “Chiến tranh đặc biệt”. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Sau thất bại trong phong trào Đồng khởi (1959 – 1960), Mỹ đề ra chiến lược “Chiến tranh đặc biệt” – một hình thức chiến tranh xâm lược thực dân mới được tiến hành bằng quân đội tay sai, do “cố vấn” Mỹ chỉ huy, dựa vào vũ khí, trang bị kĩ thuật, phương tiện chiến tranh của Mỹ.",
+          "narration": "Khi khép lại chặng đường 1961–1965, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Các chiến thắng Bình Giã (cuối 1964), An Lão và Ba Gia (1965) đã làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt”. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Ấp Bắc, phong trào phá “ấp chiến lược”, đấu tranh đô thị cùng Bình Giã, An Lão, Ba Gia làm phá sản “Chiến tranh đặc biệt”. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Sau thất bại trong phong trào Đồng khởi (1959 – 1960), Mỹ đề ra chiến lược “Chiến tranh đặc biệt” – một hình thức chiến tranh xâm lược thực dân mới được tiến hành bằng quân đội tay sai, do “cố vấn” Mỹ chỉ huy, dựa vào vũ khí, trang bị kĩ thuật, phương tiện chiến tranh của Mỹ.",
+          "quickSummaryNarration": "Khép lại chặng 20 – 12 – 1960, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-17-viet-nam-1954-1965.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc me"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Chiến thắng Ấp Bắc (2 – 1 – 1963) ở Mỹ Tho có ý nghĩa như thế nào đối với cuộc chiến đấu chống chiến lược “Chiến tranh đặc biệt” của Mỹ? (Gợi ý thảo luận lớp học sau Chương 4. 4. Đánh bại chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965))",
+            "discussionHint": "Năm 1959, miền Bắc mở đường Trường Sơn chi viện lương thực, vũ khí, thuốc men, cán bộ cho miền Nam.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "durationSec": 81
+        },
+        {
+          "year": "2 – 1 – 1963",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965 — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — việt nam từ năm 1954 đến năm 1965, tôi — Lê Thị Hoa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1954–1965. Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằng quân đội tay sai (tăng từ 170 000 quân giữa năm 1961 lên 560 000 quân cuối năm 1964) do “cố vấn” Mỹ chỉ huy, sử dụng chiến thuật “trực thăng vận”, “thiết xa vận” M113 và dồn dân lập “ấp chiến lược”. Dưới ngọn cờ Mặt trận Dân tộc Giải phóng miền Nam Việt Nam, quân dân ta đẩy mạnh đấu tranh chính trị, phá “ấp chiến lược” (từ 8 000 ấp năm 1962 lên 12 700 ấp năm 1964 và 13 800 ấp năm 1965) và phản công quân sự. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2 – 1 – 1963: Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại “trực thăng vận”, “thiết xa vận”.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — việt nam từ năm 1954 đến năm 1965, tôi — Lê Thị Hoa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1954–1965. Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằng quân đội tay sai (tăng từ 170 000 quân giữa năm 1961 lên 560 000 quân cuối năm 1964) do “cố vấn” Mỹ chỉ huy, sử dụng chiến thuật “trực thăng vận”, “thiết xa vận” M113 và dồn dân lập “ấp chiến lược”. Dưới ngọn cờ Mặt trận Dân tộc Giải phóng miền Nam Việt Nam, quân dân ta đẩy mạnh đấu tranh chính trị, phá “ấp chiến lược” (từ 8 000 ấp năm 1962 lên 12 700 ấp năm 1964 và 13 800 ấp năm 1965) và phản công quân sự. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2 – 1 – 1963: Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại “trực thăng vận”, “thiết xa vận”.",
+          "quickSummaryNarration": "Tôi là Lê Thị Hoa: bước vào 1954–1965, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — việt nam từ năm 1954 đến năm 1965. Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằng quân đội tay sai (tăng.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-17-viet-nam-1954-1965.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "2 – 1 – 1963",
+            "subtext": "Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằn"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2 – 1 – 1963",
+              "detail": "Sau thất bại ở Đồng khởi, Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” bằng quân đội tay sai (tăng từ 170 000 quân giữa năm 1961 lên 560 000 quân cuối năm 1964) do “cố vấn” Mỹ chỉ huy, sử dụng chiến thuật “trực thăng vận”, “thiết xa vận” M113 và dồn dân lập “ấp chiến lược”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "durationSec": 75
+        },
+        {
+          "year": "1964–1965",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965 — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1954–1965, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Chiến thắng Ấp Bắc (2 – 1 – 1963) bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tại đô thị, sau khi Hoà thượng Thích Quảng Đức tự thiêu ngày 11 – 6 – 1963, phong trào biểu tình bùng lên khiến Mỹ phải hậu thuẫn lật đổ Ngô Đình Diệm ngày 1 – 11 – 1963. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2 – 1 – 1963: Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1964–1965: Chiến thắng Bình Giã (1964), An Lão và Ba Gia (1965) làm phá sản hoàn toàn “Chiến tranh đặc biệt”; 7 – 2 – 1965 Mỹ phá hoại miền Bắc. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Hình 17.12: Nhân dân Tuy Hoà, Phú Yên phá “ấp chiến lược” trở về làng, năm 1962.",
+          "narration": "Giữa tâm điểm của 1954–1965, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Chiến thắng Ấp Bắc (2 – 1 – 1963) bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tại đô thị, sau khi Hoà thượng Thích Quảng Đức tự thiêu ngày 11 – 6 – 1963, phong trào biểu tình bùng lên khiến Mỹ phải hậu thuẫn lật đổ Ngô Đình Diệm ngày 1 – 11 – 1963. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2 – 1 – 1963: Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1964–1965: Chiến thắng Bình Giã (1964), An Lão và Ba Gia (1965) làm phá sản hoàn toàn “Chiến tranh đặc biệt”; 7 – 2 – 1965 Mỹ phá hoại miền Bắc. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Hình 17.12: Nhân dân Tuy Hoà, Phú Yên phá “ấp chiến lược” trở về làng, năm 1962.",
+          "quickSummaryNarration": "Giữa tâm điểm 1964–1965, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Chiến thắng Ấp Bắc (2 – 1 – 1963) bước đầu đánh bại “trực thăng vận”, “thiết xa vận”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/hien-luong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "1964–1965",
+            "subtext": "Mốc 2 – 1 – 1963: Chiến thắng Ấp Bắc (Mỹ Tho), bước đầu đánh bại “trực thăng"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 1964–1965",
+              "detail": "Ngày 2 – 1 – 1963, quân dân miền Nam giành thắng lợi vang dội ở Ấp Bắc (Mỹ Tho), bước đầu đánh bại chiến thuật “trực thăng vận”, “thiết xa vận”.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "durationSec": 76
+        },
+        {
+          "year": "1964–1965",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965 — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1954–1965, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Các chiến thắng Bình Giã (cuối 1964), An Lão và Ba Gia (1965) đã làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt”. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Ấp Bắc, phong trào phá “ấp chiến lược”, đấu tranh đô thị cùng Bình Giã, An Lão, Ba Gia làm phá sản “Chiến tranh đặc biệt”. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Cùng với thắng lợi quân sự và phong trào phá “ấp chiến lược”, cuộc đấu tranh của nhân dân các đô thị bùng lên mạnh mẽ.",
+          "narration": "Khi khép lại chặng đường 1954–1965, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Các chiến thắng Bình Giã (cuối 1964), An Lão và Ba Gia (1965) đã làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt”. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Ấp Bắc, phong trào phá “ấp chiến lược”, đấu tranh đô thị cùng Bình Giã, An Lão, Ba Gia làm phá sản “Chiến tranh đặc biệt”. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Cùng với thắng lợi quân sự và phong trào phá “ấp chiến lược”, cuộc đấu tranh của nhân dân các đô thị bùng lên mạnh mẽ.",
+          "quickSummaryNarration": "Khép lại chặng 1964–1965, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dia-dao-vinh-moc/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Dựa vào biểu đồ Hình 17.11 trong SGK, số lượng “ấp chiến lược” bị quân dân miền Nam phá huỷ đã tăng như thế nào trong giai đoạn 1962–1965? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Việt Nam từ năm 1954 đến năm 1965)",
+            "discussionHint": "Ngày 17 – 1 – 1960, phong trào Đồng khởi bùng nổ ở Mỏ Cày (Bến Tre) với “đội quân tóc dài”, chuyển cách mạng miền Nam sang thế tiến công; 20 – 12 – 1960 thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+            "sgkCitation": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9, Chân trời sáng tạo, Bài 17, trang 91–92 — Mục 2b",
+          "durationSec": 79
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 18,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 7,
+    "totalMin": 40
+  }
+}

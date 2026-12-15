@@ -1,8 +1,15 @@
-// Lessons live in localStorage (key kept from v1). Bundled lessons come from
-// src/content/lessons/<id>.json and are only fetched when a browser needs to seed or update one.
+// Lessons live in localStorage (key kept from v1). Bundled lessons are loaded lazily from
+// content/compiled/lessons/<id>.json via src/data/contentLoader.ts when seeding or updating.
+import {
+  compareLessonIds,
+  getBundledLessonIds,
+  getBundledLessonRevision,
+  loadRuntimeLesson
+} from '../data/contentLoader';
 import { nfc, today } from './text';
 import type { Lesson, Scene, Status } from './lesson-schema';
 import type { SimulationResult } from './engine';
+import type { LessonPovConfig } from './pov-script';
 
 export const STORAGE_KEY = 'history_sim_lessons_db_v2';
 const SEEN_KEY = 'history_sim_seed_ids';
@@ -19,20 +26,21 @@ export type SourceReview = {
   reviewedAt?: string;
   reviewedBy?: string;
 };
-export type AppLesson = Lesson & { sourceReview?: SourceReview; aiEditPrompt?: string };
+export type AppLesson = Lesson & {
+  sourceReview?: SourceReview;
+  aiEditPrompt?: string;
+  videoUrl?: string;
+  povConfig?: LessonPovConfig;
+};
 
 // Plan fields a teacher owns: a newer bundled revision never overwrites them.
 const PLAN_FIELDS = ['status', 'date', 'class', 'teacher', 'privateNotes', 'period'] as const;
 
-// File name = lesson id. Revisions are read eagerly (a few bytes), content lazily.
-const loaders = import.meta.glob<AppLesson>('../content/lessons/*.json', { import: 'default' });
-const revisions = import.meta.glob<number | undefined>('../content/lessons/*.json', { import: 'revision', eager: true });
-const idOf = (path: string) => path.split('/').pop()!.replace(/\.json$/, '');
-const bundledIds = () => Object.keys(loaders).map(idOf);
-const pathOf = (id: string) => Object.keys(loaders).find((p) => idOf(p) === id);
+// File name = lesson id. Revisions are read eagerly (a few bytes), content lazily via contentLoader.
+const bundledIds = () => getBundledLessonIds();
 
 async function loadBundled(id: string): Promise<AppLesson> {
-  return nfc(structuredClone(await loaders[pathOf(id)!]()));
+  return nfc(await loadRuntimeLesson<AppLesson>(id));
 }
 
 function read<T>(key: string, fallback: T): T {
@@ -106,7 +114,7 @@ export async function initStorage(): Promise<void> {
   }
   // A v1 store was seeded with these four without recording it; a missing one was deleted by the teacher.
   if (!localStorage.getItem(SEEN_KEY)) V1_SEEDS.forEach((id) => seen.add(id));
-  const revisionOf = (id: string) => revisions[pathOf(id)!] ?? 1;
+  const revisionOf = (id: string) => getBundledLessonRevision(id);
   const next = await Promise.all(
     stored.map(async (lesson) => {
       const isBundled = bundled.includes(lesson.id);
@@ -125,7 +133,7 @@ export async function initStorage(): Promise<void> {
 
 export function getAllLessons(): AppLesson[] {
   const all = read<AppLesson[]>(STORAGE_KEY, []);
-  return Array.isArray(all) ? all : [];
+  return Array.isArray(all) ? [...all].sort((a, b) => compareLessonIds(a.id, b.id)) : [];
 }
 
 export function getLesson(id: string): AppLesson | null {

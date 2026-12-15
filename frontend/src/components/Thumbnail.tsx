@@ -1,47 +1,102 @@
-// Realistic oil-painting lesson cover art loaded from public/lessons/<id>.webp,
-// with a default heritage painting fallback for teacher-authored lessons.
-import { useState } from 'react';
-import type { Lesson } from '../lib/lesson-schema';
+// Museum-grade 16:9 lesson cover artwork with shimmer loading skeleton, GPU hover zoom,
+// era/lesson badge, thin SVG mode label (Sa bàn 3D / Storytime POV), and unique per-lesson SVG fallback.
+import { useEffect, useMemo, useState } from 'react';
+import {
+  buildUniqueFallbackSvgDataUri,
+  getLessonBadgeCode,
+  getLessonCoverUrl,
+  getLessonModeKind,
+  type LessonCoverInput
+} from '../lib/illustration';
+import { Icon } from './ui';
 
-type ThumbnailLesson = Pick<Lesson, 'simulation' | 'factions' | 'explorationMode' | 'timeline' | 'sections' | 'title' | 'introSummary' | 'era'> & { id?: string };
+type ThumbnailProps = {
+  lesson: LessonCoverInput;
+  className?: string;
+  showOverlays?: boolean;
+  showModeBadge?: boolean;
+  priority?: boolean;
+};
 
-const DEFAULT_COVER = './lessons/default-heritage.webp';
+export function Thumbnail({
+  lesson,
+  className = '',
+  showOverlays = true,
+  showModeBadge = true,
+  priority = false
+}: ThumbnailProps) {
+  const primarySrc = useMemo(() => getLessonCoverUrl(lesson), [lesson]);
+  const uniqueFallback = useMemo(() => buildUniqueFallbackSvgDataUri(lesson), [lesson]);
+  const [src, setSrc] = useState<string>(primarySrc ?? uniqueFallback);
+  const [loaded, setLoaded] = useState(false);
 
-export function Thumbnail({ lesson, className = '' }: { lesson: ThumbnailLesson; className?: string }) {
-  const primarySrc = lesson.id ? `./lessons/${lesson.id}.webp` : DEFAULT_COVER;
-  const [src, setSrc] = useState(primarySrc);
+  useEffect(() => {
+    setSrc(primarySrc ?? uniqueFallback);
+    setLoaded(false);
+  }, [primarySrc, uniqueFallback]);
+
+  const badgeCode = getLessonBadgeCode(lesson);
+  const modeKind = getLessonModeKind(lesson);
+  const eraText = lesson.era?.trim();
+  const topLeftLabel = eraText ? `${badgeCode} • ${eraText}` : badgeCode;
 
   return (
     <div
-      className={`relative h-full w-full overflow-hidden border-b border-[#C59B47] bg-[#2C221A] ${className}`}
+      className={`relative h-full w-full overflow-hidden bg-[#0A2920] ${className}`}
       aria-hidden="true"
     >
+      {/* Shimmer skeleton while cover WebP decodes (zero layout shift) */}
+      {!loaded && (
+        <div className="cover-skeleton pointer-events-none absolute inset-0 z-0" />
+      )}
+
       <img
         src={src}
         alt=""
-        loading="lazy"
+        width={960}
+        height={540}
+        loading={priority ? 'eager' : 'lazy'}
         decoding="async"
-        className="block h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+        onLoad={() => setLoaded(true)}
         onError={() => {
-          if (src !== DEFAULT_COVER) setSrc(DEFAULT_COVER);
+          if (src !== uniqueFallback) {
+            setSrc(uniqueFallback);
+          } else {
+            setLoaded(true);
+          }
         }}
+        className={`block h-full w-full object-cover will-change-transform transition-[transform,opacity] duration-500 ease-out group-hover:scale-[1.04] ${
+          loaded ? 'opacity-100' : 'opacity-0'
+        }`}
       />
-      {/* Subtle dark oil-painting vignette & fine canvas weave */}
-      <div
-        className="pointer-events-none absolute inset-0 shadow-[inset_0_0_32px_rgba(18,14,10,0.58)] ring-1 ring-inset ring-[#C59B47]/55"
-      />
-      <div
-        className="pointer-events-none absolute inset-0 opacity-[0.06] mix-blend-overlay"
-        style={{
-          backgroundImage:
-            'repeating-linear-gradient(0deg, rgba(255,255,255,0.25) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(0,0,0,0.25) 0 1px, transparent 1px 3px)'
-        }}
-      />
-      {/* Top-left Giấy Dó era seal stamp with Đông Sơn bronze border */}
-      {lesson.era && (
-        <span className="pointer-events-none absolute left-2.5 top-2.5 z-10 rounded-[3px] border border-[#C59B47] bg-[#F7F2E7]/95 px-2.5 py-0.5 font-serif text-xs font-bold tracking-wider text-[#163A2C] shadow-sm">
-          {lesson.era}
-        </span>
+
+      {showOverlays && (
+        <>
+          {/* WCAG AA bottom gradient & museum bronze hairline frame */}
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0A2920]/90 via-[#0A2920]/25 to-transparent" />
+          <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-[#C8A96A]/40" />
+
+          {/* Top-left monospace lesson & era badge */}
+          <span
+            className="pointer-events-none absolute left-2.5 top-2.5 z-10 inline-flex max-w-[62%] items-center truncate rounded border border-[#C8A96A]/75 bg-[#0A2920]/90 px-2.5 py-0.5 font-mono text-[11px] font-semibold tracking-wide text-[#F7F3EA] shadow-sm tabular-nums"
+          >
+            {topLeftLabel}
+          </span>
+
+          {/* Top-right experience mode badge (thin SVG icon, zero emoji) */}
+          {showModeBadge && (
+            <span
+              className={`pointer-events-none absolute right-2.5 top-2.5 z-10 inline-flex items-center gap-1 rounded border px-2 py-0.5 text-[11px] font-semibold tracking-wide shadow-sm ${
+                modeKind === 'diorama_3d'
+                  ? 'border-[#C8A96A]/85 bg-[#C8A96A]/92 text-[#0A2920]'
+                  : 'border-[#F7F3EA]/30 bg-[#0C0E12]/82 text-[#F7F3EA]'
+              }`}
+            >
+              <Icon name={modeKind === 'diorama_3d' ? 'cube' : 'film'} className="h-3.5 w-3.5 flex-none" />
+              <span>{modeKind === 'diorama_3d' ? 'Sa bàn 3D' : 'Storytime POV'}</span>
+            </span>
+          )}
+        </>
       )}
     </div>
   );

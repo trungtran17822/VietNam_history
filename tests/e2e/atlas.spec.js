@@ -8,6 +8,26 @@ const modal = (page) => page.getByRole('dialog');
 const hot = (page, id) => page.locator(`.atlas-hot[data-id="${id}"]`);
 const CAPTION = 'Ảnh minh hoạ do AI tạo, chưa kiểm duyệt: hình dạng lãnh thổ và vị trí công trình không theo tỉ lệ địa lý.';
 
+async function ensureDrawerCollapsed(page) {
+  const collapseBtn = page.getByRole('button', { name: 'Thu gọn bảng tra cứu' });
+  const expandBtn = page.getByRole('button', { name: 'Mở rộng bảng tra cứu địa danh' });
+  await collapseBtn.or(expandBtn).first().waitFor({ state: 'visible', timeout: 15_000 });
+  if (await collapseBtn.isVisible()) {
+    await collapseBtn.click();
+    await expect(expandBtn).toBeVisible();
+  }
+}
+
+async function ensureDrawerExpanded(page) {
+  const input = page.locator('#atlas-q');
+  const expandBtn = page.getByRole('button', { name: 'Mở rộng bảng tra cứu địa danh' });
+  await input.or(expandBtn).first().waitFor({ state: 'visible', timeout: 15_000 });
+  if (await expandBtn.isVisible()) {
+    await expandBtn.click();
+    await expect(input).toBeVisible();
+  }
+}
+
 test('atlas: the illustration, hotspots, labels and no 3D', async ({ page }) => {
   const errors = [], requests = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -38,16 +58,16 @@ test('atlas: the illustration, hotspots, labels and no 3D', async ({ page }) => 
   await expect(page.locator('.atlas-hot[data-id]')).toHaveCount(17);
   await expect(hot(page, 'hoang-sa')).toHaveAccessibleName('Quần đảo Hoàng Sa');
   await expect(hot(page, 'truong-sa')).toHaveAccessibleName('Quần đảo Trường Sa');
-  // A group marker opens the list of the places it stands for (on a phone the search drawer covers the map:
-  // collapse it first, as a student would).
+  // A group marker opens the list of the places it stands for (on a phone the search drawer starts collapsed;
+  // on desktop collapse it first so the map is unobstructed).
   const group = page.locator('.atlas-cluster').first();
   if (await group.count()) {
-    await page.getByRole('button', { name: 'Thu gọn bảng tra cứu' }).click();
+    await ensureDrawerCollapsed(page);
     await group.click();
     await expect(page.locator('.atlas-cluster-list [role="option"]').first()).toBeVisible();
     await group.click();
-    await page.getByRole('button', { name: 'Mở rộng bảng tra cứu địa danh' }).click(); // the list below needs the drawer
   }
+  await ensureDrawerExpanded(page); // the list below needs the drawer open on both desktop and mobile
   // The list scrolls (on a phone the drawer is short): the archipelagos are in it, not necessarily on screen.
   await expect(results(page).filter({ hasText: 'Quần đảo Hoàng Sa' })).toHaveCount(1);
   await expect(results(page).filter({ hasText: 'Quần đảo Trường Sa' })).toHaveCount(1);
@@ -61,8 +81,8 @@ test('atlas: a hotspot opens its detail modal, and Toàn đồ opens the full-ma
   await login(page, 'teacher');
   await page.goto('/#/atlas');
 
-  // Collapse the floating search drawer so hotspots are uncovered on both desktop and 360px phone.
-  await page.getByRole('button', { name: 'Thu gọn bảng tra cứu' }).click();
+  // Collapse the floating search drawer if open so hotspots are uncovered on both desktop and 360px phone.
+  await ensureDrawerCollapsed(page);
   // CS-06C: on a small screen Hồ Hoàn Kiếm may sit under a group marker; its own hotspot is still in the DOM.
   await hot(page, 'ho-hoan-kiem').evaluate((el) => el.click()); // a grouped hotspot is not drawn: click it in the DOM
   await expect(page).toHaveURL(/place=ho-hoan-kiem/);
@@ -113,6 +133,7 @@ test('atlas: a shared link opens its place after signing in', async ({ page }) =
 test('atlas: search and chips filter the list and light the hotspots; URL state round-trips', async ({ page }) => {
   await login(page, 'teacher');
   await page.goto('/#/atlas');
+  await ensureDrawerExpanded(page);
 
   const input = page.locator('#atlas-q');
   await input.fill('ha hoi');
@@ -131,10 +152,11 @@ test('atlas: search and chips filter the list and light the hotspots; URL state 
   await results(page).first().click();
   await expect(page).toHaveURL(/place=dien-bien-phu/);
   await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Chiến trường Điện Biên Phủ');
-  await expect(modal(page).locator('.atlas-lessons a')).toHaveText(/Điện Biên Phủ/);
+  await expect(modal(page).locator('.atlas-lessons a', { hasText: /Điện Biên Phủ/ }).first()).toBeVisible();
 
   // Close modal, then test kind chips.
   await modal(page).getByRole('button', { name: 'Đóng' }).click();
+  await ensureDrawerExpanded(page);
   await input.fill('');
   await page.locator('[aria-label="Lọc theo loại địa danh"] button', { hasText: 'Di sản UNESCO' }).click();
   await expect(page).toHaveURL(/kind=unesco/);
@@ -149,6 +171,8 @@ test('atlas: search and chips filter the list and light the hotspots; URL state 
   await page.reload();
   await expect(page).toHaveURL(url);
   await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Đồn Ngọc Hồi');
+  await modal(page).getByRole('button', { name: 'Đóng' }).click();
+  await ensureDrawerExpanded(page);
   await expect(page.locator('[aria-label="Lọc theo loại địa danh"] button', { hasText: 'Chiến trường' })).toHaveAttribute('aria-pressed', 'true');
 });
 
@@ -168,7 +192,7 @@ test('atlas: lesson chips link to the atlas and back', async ({ page }) => {
 
   await page.goto('/#/atlas?place=dien-bien');
   await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Điện Biên');
-  await expect(modal(page).locator('.atlas-lessons a')).toHaveText(/Điện Biên Phủ/);
+  await expect(modal(page).locator('.atlas-lessons a', { hasText: /Điện Biên Phủ/ }).first()).toBeVisible();
   expect(errors).toEqual([]);
 });
 

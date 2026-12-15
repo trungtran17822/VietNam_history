@@ -1,0 +1,2597 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bai-16-khang-chien-chong-phap-1951-1954",
+  "title": "Bài 16. Cuộc kháng chiến chống thực dân Pháp kết thúc thắng lợi (1951 – 1954)",
+  "grade": "Khối 9",
+  "textbook": "Lịch sử và Địa lí 9 – Chân trời sáng tạo, Chương 4, Bài 16, trang 80–86 (NXB Giáo dục Việt Nam)",
+  "era": "1951–1954",
+  "revision": 2,
+  "timeline": [
+    {
+      "year": "Tháng 7 – 1950",
+      "event": "Chính phủ cải cách giáo dục phổ thông, thay hệ thống 12 năm bằng hệ thống giáo dục 9 năm phục vụ kháng chiến kiến quốc",
+      "sectionId": "sec-1",
+      "timeLabel": "Tháng 7 – 1950"
+    },
+    {
+      "year": "Tháng 2 – 1951",
+      "event": "Đại hội đại biểu lần thứ II của Đảng họp tại Chiêm Hoá (Tuyên Quang), đưa Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam",
+      "sectionId": "sec-1",
+      "timeLabel": "Tháng 2 – 1951"
+    },
+    {
+      "year": "1951 – 1953",
+      "event": "Thắng lợi liên tiếp trong các chiến dịch Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953); Đại hội Chiến sĩ thi đua toàn quốc lần thứ nhất (1952)",
+      "sectionId": "sec-1",
+      "timeLabel": "1951 – 1953"
+    },
+    {
+      "year": "Tháng 5 – 1953",
+      "event": "Tướng Na-va (Navarre) được cử làm Tổng chỉ huy quân Pháp ở Đông Dương, đề ra kế hoạch Na-va nhằm \"kết thúc chiến tranh trong danh dự\"",
+      "sectionId": "sec-2",
+      "timeLabel": "Tháng 5 – 1953"
+    },
+    {
+      "year": "Tháng 9 – 1953",
+      "event": "Trung ương Đảng và Chính phủ đề ra chiến lược Đông – Xuân 1953 – 1954: đánh vào hướng quan trọng Pháp tương đối yếu, buộc Pháp phân tán lực lượng",
+      "sectionId": "sec-2",
+      "timeLabel": "Tháng 9 – 1953"
+    },
+    {
+      "year": "Tháng 12 – 1953",
+      "event": "Quốc hội thông qua Luật cải cách ruộng đất; Trung ương Đảng và Chính phủ quyết định mở chiến dịch Điện Biên Phủ",
+      "sectionId": "sec-2",
+      "timeLabel": "Tháng 12 – 1953"
+    },
+    {
+      "year": "13 – 3 đến 17 – 3 – 1954",
+      "event": "Đợt 1 chiến dịch Điện Biên Phủ: pháo binh nổ súng đánh chiếm cứ điểm Him Lam và phân khu Bắc",
+      "sectionId": "sec-3",
+      "timeLabel": "Đợt 1 (13 – 17/3/1954)"
+    },
+    {
+      "year": "30 – 3 đến 26 – 4 – 1954",
+      "event": "Đợt 2 chiến dịch Điện Biên Phủ: tiến công phía đông phân khu Trung tâm, đánh đồi A1, C1, tiến sát sân bay Mường Thanh, cắt đứt tiếp tế hàng không Pháp – Mỹ",
+      "sectionId": "sec-3",
+      "timeLabel": "Đợt 2 (30/3 – 26/4/1954)"
+    },
+    {
+      "year": "1 – 5 đến 7 – 5 – 1954",
+      "event": "Đợt 3 chiến dịch Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp, kết thúc 56 ngày đêm toàn thắng",
+      "sectionId": "sec-3",
+      "timeLabel": "7 – 5 – 1954"
+    },
+    {
+      "year": "8 – 5 – 1954",
+      "event": "Hội nghị Giơ-ne-vơ (Thuỵ Sỹ) bắt đầu thảo luận vấn đề chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương",
+      "sectionId": "sec-4",
+      "timeLabel": "8 – 5 – 1954"
+    },
+    {
+      "year": "21 – 7 – 1954",
+      "event": "Kí Hiệp định Giơ-ne-vơ về Đông Dương: công nhận độc lập, chủ quyền, toàn vẹn lãnh thổ Việt Nam; lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời; hẹn tháng 7 – 1956 hiệp thương tổng tuyển cử",
+      "sectionId": "sec-4",
+      "timeLabel": "21 – 7 – 1954"
+    }
+  ],
+  "scenes3D": [
+    {
+      "id": "bai-16-dien-bien-phu-3d",
+      "title": "Sa bàn Lòng chảo Điện Biên Phủ – 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954)",
+      "terrain": "basin",
+      "kit": "indochina",
+      "schematicNotice": "Sa bàn lòng chảo Điện Biên Phủ mô phỏng thế trận 3 phân khu (Bắc, Trung tâm, Nam), sân bay Mường Thanh, sông Nậm Rốm và 3 đợt tiến công 56 ngày đêm (13 – 3 đến 7 – 5 – 1954) theo Lược đồ 16.3 SGK.",
+      "hasRoutes": true,
+      "labelCount": 6,
+      "featureCount": 6
+    }
+  ],
+  "fallback2D": {
+    "mode": "interactive_map",
+    "coverImage": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+    "summary": "Giai đoạn 1951 – 1954 chứng kiến những thắng lợi toàn diện trên các mặt trận chính trị, kinh tế, văn hoá – giáo dục và quân sự, đạt đỉnh cao bằng cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954, chiến thắng lịch sử Điện Biên Phủ sau 56 ngày đêm (7 – 5 – 1954) và Hiệp định Giơ-ne-vơ (21 – 7 – 1954), chấm dứt gần một thế kỉ thực dân Pháp đô hộ Việt Nam.",
+    "stepImages": [
+      "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+      "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+      "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+      "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+      "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "b16-c1-b1",
+        "order": 0,
+        "timeLabel": "1951",
+        "title": "Chương 1 · Nguyên nhân: Yêu cầu xây dựng hậu phương vững mạnh cho kháng chiến toàn diện",
+        "visualCue": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 2 – 1951, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo.",
+        "chapterCheckpoint": {
+          "prompt": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2 – 1951 tại Chiêm Hoá, Tuyên Quang) đã đưa ra quyết định quan trọng nào? (Gợi ý thảo luận lớp học sau Chương 1. 1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953))",
+          "discussionHint": "Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo súng ba-dô-ca, súng SKZ.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 0
+        }
+      },
+      {
+        "id": "b16-c1-b2",
+        "order": 1,
+        "timeLabel": "2 – 1951 đến 12 – 1953",
+        "title": "Chương 1 · Diễn biến: Đại hội II, cải cách ruộng đất, cải cách giáo dục và công nghiệp quốc phòng",
+        "visualCue": "atlas/photos/atk-dinh-hoa/0.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 5 – 1953, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục.",
+        "chapterCheckpoint": {
+          "prompt": "Nhân vật lịch sử Trần Đại Nghĩa được SGK tr. 81 vinh danh với đóng góp nổi bật nào cho cuộc kháng chiến chống Pháp? (Gợi ý thảo luận lớp học sau Chương 2. 2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ)",
+          "discussionHint": "Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục hệ 9 năm giúp đến 1954 tiểu học tăng 130%, trung học tăng 300%.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 1
+        }
+      },
+      {
+        "id": "b16-c1-b3",
+        "order": 2,
+        "timeLabel": "1953 – 1954",
+        "title": "Chương 1 · Hậu quả: Sức mạnh hậu phương và mùa hoa nghệ thuật kháng chiến nở rộ",
+        "visualCue": "atlas/photos/deo-pha-din/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 12 – 1953, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va.",
+        "chapterCheckpoint": {
+          "prompt": "Trong chiến lược Đông – Xuân 1953 – 1954 (tháng 9 – 1953), Đảng và Chính phủ ta đã chọn cách đánh nào để làm phá sản kế hoạch Na-va? (Gợi ý thảo luận lớp học sau Chương 3. 3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954))",
+          "discussionHint": "Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 2
+        }
+      },
+      {
+        "id": "b16-c2-b1",
+        "order": 3,
+        "timeLabel": "Tháng 5 – 1953",
+        "title": "Chương 2 · Nguyên nhân: Kế hoạch Na-va và tham vọng \"kết thúc chiến tranh trong danh dự\"",
+        "visualCue": "atlas/photos/dien-bien-phu/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 30 – 3 đến 26 – 4 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\"; đoàn dân công xe đạp thồ biểu trưng cho.",
+        "chapterCheckpoint": {
+          "prompt": "Trong chiến dịch Điện Biên Phủ (1954), Đợt 2 (30 – 3 đến 26 – 4 – 1954) đạt bước ngoặt chiến thuật then chốt nào? (Gợi ý thảo luận lớp học sau Chương 4. 4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954))",
+          "discussionHint": "Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\"; đoàn dân công xe đạp thồ biểu trưng cho sức mạnh toàn dân ra trận.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "b16-c2-b2",
+        "order": 4,
+        "timeLabel": "9 – 1953 đến đầu 3 – 1954",
+        "title": "Chương 2 · Diễn biến: Đông – Xuân 1953 – 1954 buộc Pháp phân tán và đoàn xe đạp thồ lên Tây Bắc",
+        "visualCue": "atlas/photos/hien-luong/0.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c2-b3",
+        "order": 5,
+        "timeLabel": "Đầu tháng 3 – 1954",
+        "title": "Chương 2 · Hậu quả: Pháp dồn 16 200 quân vào lòng chảo; ta hoàn tất mọi mặt chuẩn bị",
+        "visualCue": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c3-b1",
+        "order": 6,
+        "timeLabel": "13 – 3 đến 17 – 3 – 1954",
+        "title": "Chương 3 · Nguyên nhân: Chiều 13 – 3 pháo binh khai hoả Him Lam, đập vỡ cửa ngõ Bắc",
+        "visualCue": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c3-b2",
+        "order": 7,
+        "timeLabel": "30 – 3 đến 26 – 4 – 1954",
+        "title": "Chương 3 · Diễn biến: Đợt 2 quyết liệt đồi A1, C1 và cắt đứt đường hàng không Mường Thanh",
+        "visualCue": "atlas/photos/atk-dinh-hoa/0.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c3-b3",
+        "order": 8,
+        "timeLabel": "1 – 5 đến 7 – 5 – 1954",
+        "title": "Chương 3 · Hậu quả: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống Đờ Ca-xtơ-ri sau 56 ngày đêm",
+        "visualCue": "atlas/photos/deo-pha-din/0.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c4-b1",
+        "order": 9,
+        "timeLabel": "8 – 5 – 1954",
+        "title": "Chương 4 · Nguyên nhân: Chiến thắng Điện Biên Phủ mở bàn đàm phán Đông Dương tại Giơ-ne-vơ",
+        "visualCue": "atlas/photos/dien-bien-phu/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c4-b2",
+        "order": 10,
+        "timeLabel": "20 – 7 đến 21 – 7 – 1954",
+        "title": "Chương 4 · Diễn biến: Sáng ngày 21 – 7 – 1954 kí Hiệp định Giơ-ne-vơ về Đông Dương",
+        "visualCue": "atlas/photos/hien-luong/0.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c4-b3",
+        "order": 11,
+        "timeLabel": "Tháng 7 – 1954",
+        "title": "Chương 4 · Hậu quả: Cơ sở pháp lí quốc tế ghi nhận các quyền dân tộc cơ bản",
+        "visualCue": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c5-b1",
+        "order": 12,
+        "timeLabel": "1945 – 1954",
+        "title": "Chương 5 · Nguyên nhân: Ba cội nguồn làm nên thắng lợi của 9 năm kháng chiến",
+        "visualCue": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c5-b2",
+        "order": 13,
+        "timeLabel": "1954",
+        "title": "Chương 5 · Diễn biến: Chấm dứt gần một thế kỉ đô hộ, giải phóng miền Bắc làm hậu phương lớn",
+        "visualCue": "atlas/photos/atk-dinh-hoa/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "b16-c5-b3",
+        "order": 14,
+        "timeLabel": "Từ 1954 về sau",
+        "title": "Chương 5 · Hậu quả: \"Điện Biên Phủ – Việt Nam\" cổ vũ phong trào giải phóng dân tộc toàn cầu",
+        "visualCue": "atlas/photos/deo-pha-din/0.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+        "chapterCheckpoint": {
+          "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+          "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "b16-c1-b1",
+        "timeSec": 0,
+        "zoom": 1.02,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c1-b2",
+        "timeSec": 12,
+        "zoom": 1.08,
+        "panX": 0.04,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c1-b3",
+        "timeSec": 26,
+        "zoom": 1.04,
+        "panX": -0.03,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c2-b1",
+        "timeSec": 38,
+        "zoom": 1.06,
+        "panX": 0.05,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c2-b2",
+        "timeSec": 50,
+        "zoom": 1.1,
+        "panX": -0.06,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c2-b3",
+        "timeSec": 64,
+        "zoom": 1.04,
+        "panX": 0.03,
+        "panY": -0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c3-b1",
+        "timeSec": 76,
+        "zoom": 1.09,
+        "panX": -0.05,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c3-b2",
+        "timeSec": 88,
+        "zoom": 1.12,
+        "panX": 0.06,
+        "panY": -0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c3-b3",
+        "timeSec": 102,
+        "zoom": 1.06,
+        "panX": -0.02,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c4-b1",
+        "timeSec": 115,
+        "zoom": 1.03,
+        "panX": 0.04,
+        "panY": -0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c4-b2",
+        "timeSec": 127,
+        "zoom": 1.08,
+        "panX": -0.04,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c4-b3",
+        "timeSec": 141,
+        "zoom": 1.03,
+        "panX": 0.03,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c5-b1",
+        "timeSec": 153,
+        "zoom": 1.05,
+        "panX": -0.03,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c5-b2",
+        "timeSec": 165,
+        "zoom": 1.09,
+        "panX": 0.05,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b16-c5-b3",
+        "timeSec": 177,
+        "zoom": 1.02,
+        "panX": 0,
+        "panY": 0,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "b16-c1-b1",
+        "startSec": 0,
+        "endSec": 12,
+        "text": "Tôi là Lê Hoàng Minh, chiến sĩ dân công xe đạp thồ từ hậu phương Việt Bắc lên Điện Biên. Sau chiến thắng Biên giới 1950 và các chiến dịch Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953), chúng tôi hiểu rằng muốn thắng lớn ngoài tiền tuyến thì hậu phương phải vững mạnh trên mọi mặt trận."
+      },
+      {
+        "sceneId": "b16-c1-b2",
+        "startSec": 12,
+        "endSec": 26,
+        "text": "Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; năm 1952 tổ chức Đại hội Chiến sĩ thi đua toàn quốc lần thứ nhất. Trong xưởng quân giới, kĩ sư Trần Đại Nghĩa (về nước năm 1946) chế tạo súng ba-dô-ca, súng SKZ. Tháng 12 – 1953, Quốc hội thông qua Luật cải cách ruộng đất; đến tháng 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất. Từ tháng 7 – 1950, giáo dục phổ thông đổi sang hệ 9 năm."
+      },
+      {
+        "sceneId": "b16-c1-b3",
+        "startSec": 26,
+        "endSec": 38,
+        "text": "Đến năm 1954, học sinh tiểu học tăng 130%, trung học tăng 300%. Khắp chiến khu ngân vang \"Trường ca Sông Lô\" (1947) của Văn Cao, \"Tây Tiến\" (1948) của Quang Dũng, \"Sáng tháng Năm\" (1951) của Tố Hữu cùng nét cọ \"Bừa trên đồi\" (1953) của Tô Ngọc Vân và các danh hoạ Trần Văn Cẩn, Nguyễn Đỗ Cung, Phan Kế An, Dương Bích Liên, Nguyễn Sáng."
+      },
+      {
+        "sceneId": "b16-c2-b1",
+        "startSec": 38,
+        "endSec": 50,
+        "text": "Sang năm 1953, chiến tranh Đông Dương đã kéo dài 8 năm, quân Pháp lâm vào thế bị động. Tháng 5 – 1953, tướng Na-va sang làm Tổng chỉ huy, đề ra kế hoạch tập trung quân chủ lực đánh vào Trung Bộ, Nam Bộ rồi ra miền Bắc hòng \"kết thúc chiến tranh trong danh dự\"."
+      },
+      {
+        "sceneId": "b16-c2-b2",
+        "startSec": 50,
+        "endSec": 64,
+        "text": "Tháng 9 – 1953, Trung ương Đảng đề ra chiến lược Đông – Xuân 1953 – 1954: đánh vào những hướng quan trọng mà Pháp tương đối yếu, buộc chúng bị động phân tán lực lượng. Tháng 12 – 1953, ta quyết định mở chiến dịch Điện Biên Phủ. Tôi cùng đoàn dân công thồ từng bao gạo trên những chiếc xe đạp thồ thô sơ vượt đèo Pha Đin hướng về lòng chảo."
+      },
+      {
+        "sceneId": "b16-c2-b3",
+        "startSec": 64,
+        "endSec": 76,
+        "text": "Kế hoạch Na-va bước đầu phá sản; Pháp vội dồn quân về Điện Biên Phủ, lúc cao nhất tới 16 200 quân, tự mãn gọi đó là \"một pháo đài không thể xâm phạm\" gồm ba phân khu Bắc, Trung tâm và Nam. Đầu tháng 3 – 1954, công tác chuẩn bị mọi mặt của quân dân ta đã hoàn tất."
+      },
+      {
+        "sceneId": "b16-c3-b1",
+        "startSec": 76,
+        "endSec": 88,
+        "text": "Chiều ngày 13 – 3 – 1954, pháo binh Quân đội nhân dân Việt Nam đồng loạt gầm vang trút bão lửa xuống cứ điểm Him Lam, mở màn chiến dịch Điện Biên Phủ. Trong Đợt 1 từ 13 – 3 đến 17 – 3 – 1954, bộ đội ta đập tan Him Lam và toàn bộ phân khu Bắc gồm Độc Lập, Bản Kéo."
+      },
+      {
+        "sceneId": "b16-c3-b2",
+        "startSec": 88,
+        "endSec": 102,
+        "text": "Đợt 2 kéo dài từ 30 – 3 đến 26 – 4 – 1954 đầy cam go: chúng tôi chuyển đạn băng qua mưa pháo khi bộ đội đánh giằng co từng tấc đất ở phía đông phân khu Trung tâm như đồi A1, C1, D1, E1, đào hào áp sát sân bay Mường Thanh và cắt đứt hoàn toàn đường tiếp tế hàng không của Pháp – Mỹ."
+      },
+      {
+        "sceneId": "b16-c3-b3",
+        "startSec": 102,
+        "endSec": 115,
+        "text": "Đợt 3 từ 1 – 5 đến 7 – 5 – 1954, quân ta tổng công kích khu trung tâm Mường Thanh và phân khu Nam Hồng Cúm. Đúng 17 giờ 30 phút ngày 7 – 5 – 1954, sau 56 ngày đêm khoét núi ngủ hầm, tướng Đờ Ca-xtơ-ri cùng toàn bộ Bộ Tham mưu Pháp bị bắt sống; lá cờ Quyết chiến quyết thắng tung bay trên nóc hầm địch!"
+      },
+      {
+        "sceneId": "b16-c4-b1",
+        "startSec": 115,
+        "endSec": 127,
+        "text": "Ngay ngày 8 – 5 – 1954 — chỉ một ngày sau tiếng reo hò ở Điện Biên Phủ — Hội nghị quốc tế tại Giơ-ne-vơ (Thuỵ Sỹ) chính thức bước vào thảo luận vấn đề chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương."
+      },
+      {
+        "sceneId": "b16-c4-b2",
+        "startSec": 127,
+        "endSec": 141,
+        "text": "Sau những ngày đàm phán căng thẳng đến tận ngày 20 – 7 – 1954, sáng ngày 21 – 7 – 1954, Hiệp định Giơ-ne-vơ về Đông Dương được kí kết gồm Tuyên bố 13 điều và ba Hiệp định đình chỉ chiến sự. Pháp và các nước tham gia cam kết công nhận độc lập, chủ quyền, toàn vẹn lãnh thổ Việt Nam; lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời và hẹn tháng 7 – 1956 hiệp thương tổng tuyển cử."
+      },
+      {
+        "sceneId": "b16-c4-b3",
+        "startSec": 141,
+        "endSec": 153,
+        "text": "Tin kí Hiệp định Giơ-ne-vơ về tới trạm dân công khiến chúng tôi rưng rưng nước mắt: cuộc chiến tranh xâm lược của thực dân Pháp tại ba nước Đông Dương chấm dứt, và văn kiện này trở thành cơ sở pháp lí quốc tế ghi nhận các quyền dân tộc cơ bản của nhân dân ta."
+      },
+      {
+        "sceneId": "b16-c5-b1",
+        "startSec": 153,
+        "endSec": 165,
+        "text": "Nhìn lại chặng đường 9 năm kháng chiến (1945 – 1954), tôi hiểu thắng lợi bắt nguồn từ ba cội rễ: sự lãnh đạo sáng suốt của Đảng Lao động Việt Nam và Chủ tịch Hồ Chí Minh cùng tài chỉ huy của Đại tướng Võ Nguyên Giáp; sức đóng góp to lớn của toàn dân, toàn quân; và liên minh chiến đấu ba nước Đông Dương cùng sự ủng hộ của Trung Quốc, Liên Xô, nhân dân Pháp và nhân dân tiến bộ thế giới."
+      },
+      {
+        "sceneId": "b16-c5-b2",
+        "startSec": 165,
+        "endSec": 177,
+        "text": "Thắng lợi ấy chấm dứt gần một thế kỉ thực dân Pháp đô hộ Việt Nam. Miền Bắc hoàn toàn giải phóng, chuyển sang xây dựng chủ nghĩa xã hội và trở thành hậu phương vững chắc cho đồng bào miền Nam tiếp tục đấu tranh thống nhất đất nước."
+      },
+      {
+        "sceneId": "b16-c5-b3",
+        "startSec": 177,
+        "endSec": 190,
+        "text": "Vang vọng vượt ra ngoài biên giới, chiến thắng Điện Biên Phủ giáng đòn nặng nề vào chủ nghĩa đế quốc, mở đầu sự tan rã của hệ thống thuộc địa thực dân và cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh — đến nỗi vùng Bắc Phi nói tiếng Pháp đã sáng tạo động từ \"dienbienphuer\" để nhắc về kì tích của dân tộc tôi."
+      }
+    ],
+    "narrationText": "Tôi là Lê Hoàng Minh, chiến sĩ dân công xe đạp thồ từ hậu phương Việt Bắc lên Điện Biên. Sau chiến thắng Biên giới 1950 và các chiến dịch Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953), hậu phương kháng chiến lớn mạnh toàn diện: tháng 2 – 1951 Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; năm 1952 tổ chức Đại hội Chiến sĩ thi đua toàn quốc lần thứ nhất; kĩ sư Trần Đại Nghĩa chế tạo súng ba-dô-ca, súng SKZ; tháng 12 – 1953 Quốc hội thông qua Luật cải cách ruộng đất (đến tháng 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất). Từ tháng 7 – 1950 cải cách giáo dục hệ 9 năm giúp đến năm 1954 học sinh tiểu học tăng 130%, trung học tăng 300%, cùng mùa hoa văn nghệ kháng chiến với \"Trường ca Sông Lô\" (1947), \"Tây Tiến\" (1948), \"Sáng tháng Năm\" (1951) và tranh \"Bừa trên đồi\" (1953).\n\nTháng 5 – 1953, tướng Na-va sang Đông Dương lập kế hoạch Na-va nhằm \"kết thúc chiến tranh trong danh dự\". Tháng 9 – 1953, ta đề ra chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng mà Pháp tương đối yếu, buộc chúng phân tán lực lượng và dồn tới 16 200 quân về Điện Biên Phủ — nơi Pháp gọi là \"một pháo đài không thể xâm phạm\". Tháng 12 – 1953 ta quyết định mở chiến dịch Điện Biên Phủ; tôi cùng đoàn dân công xe đạp thồ chuyển lương thực lên Tây Bắc, đến đầu tháng 3 – 1954 hoàn tất chuẩn bị mọi mặt.\n\nChiều ngày 13 – 3 – 1954, pháo binh ta nổ súng đánh Him Lam mở màn chiến dịch. Đợt 1 (13 – 17/3) chiếm Him Lam và phân khu Bắc. Đợt 2 (30/3 – 26/4) đánh phía đông phân khu Trung tâm gồm đồi A1, C1, áp sát sân bay Mường Thanh, cắt đứt tiếp tế hàng không Pháp – Mỹ. Đợt 3 (1 – 7/5) tổng công kích Mường Thanh và phân khu Nam Hồng Cúm. Đúng 17 giờ 30 phút ngày 7 – 5 – 1954, sau 56 ngày đêm chiến đấu, tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp bị bắt sống, chiến dịch toàn thắng.\n\nNgày 8 – 5 – 1954, Hội nghị Giơ-ne-vơ (Thuỵ Sỹ) bắt đầu thảo luận về Đông Dương; sáng ngày 21 – 7 – 1954 kí Hiệp định Giơ-ne-vơ (Tuyên bố 13 điều và ba Hiệp định đình chỉ chiến sự), công nhận độc lập, chủ quyền, toàn vẹn lãnh thổ Việt Nam, lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời và hẹn tháng 7 – 1956 hiệp thương tổng tuyển cử. Thắng lợi lịch sử 1945 – 1954 nhờ sự lãnh đạo của Đảng, Chủ tịch Hồ Chí Minh, tài chỉ huy của Đại tướng Võ Nguyên Giáp, sức mạnh toàn dân và đoàn kết quốc tế đã chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc, mở đầu sự tan rã hệ thống thuộc địa thực dân và làm nên biểu tượng \"Điện Biên Phủ – Việt Nam\" vang danh toàn cầu.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "b16-q1",
+      "prompt": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2 – 1951 tại Chiêm Hoá, Tuyên Quang) đã đưa ra quyết định quan trọng nào?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b16-q1-a",
+          "text": "Đưa Đảng ra hoạt động công khai với tên mới là Đảng Lao động Việt Nam",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 80: Đại hội II (tháng 2 – 1951) quyết định đưa Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam và xác định nhiệm vụ tiêu diệt thực dân Pháp, đánh bại can thiệp Mỹ."
+        },
+        {
+          "id": "b16-q1-b",
+          "text": "Thông qua Luật cải cách ruộng đất trên cả nước",
+          "isCorrect": false,
+          "explanation": "Luật cải cách ruộng đất được Quốc hội Việt Nam thông qua vào tháng 12 – 1953 (SGK tr. 81)."
+        },
+        {
+          "id": "b16-q1-c",
+          "text": "Quyết định mở chiến dịch lịch sử Điện Biên Phủ",
+          "isCorrect": false,
+          "explanation": "Quyết định mở chiến dịch Điện Biên Phủ được Trung ương Đảng và Chính phủ thông qua vào tháng 12 – 1953 (SGK tr. 83)."
+        },
+        {
+          "id": "b16-q1-d",
+          "text": "Thành lập Đại đoàn quân tiên phong",
+          "isCorrect": false,
+          "explanation": "Đại đoàn quân tiên phong được thành lập vào tháng 8 – 1949 (Bài 15)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b16-q2",
+      "prompt": "Nhân vật lịch sử Trần Đại Nghĩa được SGK tr. 81 vinh danh với đóng góp nổi bật nào cho cuộc kháng chiến chống Pháp?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b16-q2-a",
+          "text": "Sáng tác tác phẩm \"Trường ca Sông Lô\" năm 1947",
+          "isCorrect": false,
+          "explanation": "\"Trường ca Sông Lô\" (1947) là tác phẩm của nhạc sĩ Văn Cao (SGK tr. 81)."
+        },
+        {
+          "id": "b16-q2-b",
+          "text": "Cha đẻ của ngành công nghiệp quốc phòng Việt Nam, tác giả súng ba-dô-ca (bazooka), súng SKZ và đạn bay",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 81: kĩ sư Trần Đại Nghĩa (1913 – 1997) theo Chủ tịch Hồ Chí Minh về nước năm 1946 và chế tạo súng ba-dô-ca đánh tăng, súng SKZ, đạn bay."
+        },
+        {
+          "id": "b16-q2-c",
+          "text": "Hoạ sĩ vẽ bức tranh \"Bừa trên đồi\" năm 1953",
+          "isCorrect": false,
+          "explanation": "Bức tranh \"Bừa trên đồi\" (1953) là tác phẩm của hoạ sĩ Tô Ngọc Vân (SGK tr. 81)."
+        },
+        {
+          "id": "b16-q2-d",
+          "text": "Tổng chỉ huy trực tiếp chiến dịch Điện Biên Phủ",
+          "isCorrect": false,
+          "explanation": "Người trực tiếp chỉ huy Quân đội nhân dân Việt Nam trong chiến dịch Điện Biên Phủ là Đại tướng Võ Nguyên Giáp (SGK tr. 85)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b16-q3",
+      "prompt": "Trong chiến lược Đông – Xuân 1953 – 1954 (tháng 9 – 1953), Đảng và Chính phủ ta đã chọn cách đánh nào để làm phá sản kế hoạch Na-va?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b16-q3-a",
+          "text": "Tập trung toàn bộ chủ lực đánh trực diện vào nơi quân Pháp tập trung đông nhất ngay từ đầu",
+          "isCorrect": false,
+          "explanation": "Tập trung quân chủ lực tìm trận quyết định sớm là ý đồ của tướng Na-va; ta chọn cách đánh ngược lại."
+        },
+        {
+          "id": "b16-q3-b",
+          "text": "Đánh vào những hướng quan trọng mà quân Pháp tương đối yếu, buộc Pháp bị động phân tán lực lượng",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 83: mở hàng loạt chiến dịch vào những hướng quan trọng địch tương đối yếu đã buộc Pháp phải phân tán lực lượng, làm phá sản bước đầu kế hoạch Na-va."
+        },
+        {
+          "id": "b16-q3-c",
+          "text": "Chủ động phòng ngự tuyệt đối ở Việt Bắc, chờ Hội nghị Giơ-ne-vơ khai mạc",
+          "isCorrect": false,
+          "explanation": "Ta chủ động tiến công trên khắp các chiến trường Đông Dương, không phòng ngự thụ động."
+        },
+        {
+          "id": "b16-q3-d",
+          "text": "Chỉ mở chiến dịch tại Nam Bộ mà không đánh ở Tây Bắc và Thượng Lào",
+          "isCorrect": false,
+          "explanation": "Quân ta mở nhiều hướng tiến công chiến lược trên khắp Đông Dương, trong đó có Tây Bắc và phối hợp giải phóng Bắc Lào."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b16-q4",
+      "prompt": "Trong chiến dịch Điện Biên Phủ (1954), Đợt 2 (30 – 3 đến 26 – 4 – 1954) đạt bước ngoặt chiến thuật then chốt nào?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-3",
+      "options": [
+        {
+          "id": "b16-q4-a",
+          "text": "Bắt sống tướng Đờ Ca-xtơ-ri và toàn bộ Bộ Tham mưu Pháp tại Mường Thanh",
+          "isCorrect": false,
+          "explanation": "Tướng Đờ Ca-xtơ-ri bị bắt sống lúc 17 giờ 30 phút ngày 7 – 5 – 1954 ở cuối Đợt 3."
+        },
+        {
+          "id": "b16-q4-b",
+          "text": "Đánh chiếm cứ điểm Him Lam và toàn bộ phân khu Bắc",
+          "isCorrect": false,
+          "explanation": "Chiếm Him Lam và phân khu Bắc là kết quả của Đợt 1 (13 – 3 đến 17 – 3 – 1954)."
+        },
+        {
+          "id": "b16-q4-c",
+          "text": "Tiến công phía đông phân khu Trung tâm (đồi A1, C1), tiến sát sân bay Mường Thanh và cắt đứt đường tiếp tế hàng không của Pháp – Mỹ",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 84: cắt đứt đường tiếp tế hàng không đã bóp nghẹt nguồn sống duy nhất của 16 200 quân Pháp trong lòng chảo."
+        },
+        {
+          "id": "b16-q4-d",
+          "text": "Buộc Pháp kí Hiệp định Giơ-ne-vơ ngay trong tháng 4 – 1954",
+          "isCorrect": false,
+          "explanation": "Hội nghị Giơ-ne-vơ mới thảo luận về Đông Dương từ ngày 8 – 5 – 1954 và kí kết ngày 21 – 7 – 1954."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b16-q5",
+      "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b16-q5-a",
+          "text": "Pháp và các nước tham gia kí kết cam kết công nhận độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 84: Hiệp định Giơ-ne-vơ trở thành cơ sở pháp lí quốc tế ghi nhận các quyền dân tộc cơ bản của nhân dân các nước Đông Dương."
+        },
+        {
+          "id": "b16-q5-b",
+          "text": "Pháp được giữ quyền kiểm soát lâu dài vùng Tây Bắc và sông Nậm Rốm",
+          "isCorrect": false,
+          "explanation": "Hiệp định chấm dứt chiến tranh xâm lược của Pháp tại ba nước Đông Dương và lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời."
+        },
+        {
+          "id": "b16-q5-c",
+          "text": "Chia cắt vĩnh viễn lãnh thổ Việt Nam thành hai quốc gia riêng biệt",
+          "isCorrect": false,
+          "explanation": "Vĩ tuyến 17 chỉ là giới tuyến quân sự tạm thời, quy định tháng 7 – 1956 tiến hành hiệp thương tổng tuyển cử thống nhất đất nước."
+        },
+        {
+          "id": "b16-q5-d",
+          "text": "Bãi bỏ hoàn toàn vai trò giám sát của Uỷ ban quốc tế",
+          "isCorrect": false,
+          "explanation": "SGK tr. 84 nêu rõ việc tổng tuyển cử tháng 7 – 1956 được tiến hành dưới sự giám sát của một Uỷ ban quốc tế."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b16-q6",
+      "prompt": "Hãy sắp xếp các sự kiện lịch sử giai đoạn 1951 – 1954 theo đúng trình tự thời gian:",
+      "type": "multiple_choice",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b16-q6-a",
+          "text": "Đại hội II Đảng Lao động Việt Nam (2 – 1951) → Tướng Na-va đề ra kế hoạch Na-va (5 – 1953) → Mở màn chiến dịch Điện Biên Phủ ở Him Lam (13 – 3 – 1954) → Bắt sống Đờ Ca-xtơ-ri (7 – 5 – 1954) → Kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+          "isCorrect": true,
+          "explanation": "Đúng trình tự lịch sử theo SGK Bài 16: tháng 2 – 1951 → tháng 5 – 1953 → 13 – 3 – 1954 → 7 – 5 – 1954 → 21 – 7 – 1954."
+        },
+        {
+          "id": "b16-q6-b",
+          "text": "Tướng Na-va đề ra kế hoạch Na-va (5 – 1953) → Đại hội II Đảng Lao động Việt Nam (2 – 1951) → Mở màn chiến dịch Điện Biên Phủ (13 – 3 – 1954) → Bắt sống Đờ Ca-xtơ-ri (7 – 5 – 1954) → Kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Đại hội II họp tháng 2 – 1951, trước kế hoạch Na-va (tháng 5 – 1953)."
+        },
+        {
+          "id": "b16-q6-c",
+          "text": "Đại hội II Đảng Lao động Việt Nam (2 – 1951) → Tướng Na-va đề ra kế hoạch Na-va (5 – 1953) → Kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954) → Mở màn chiến dịch Điện Biên Phủ (13 – 3 – 1954) → Bắt sống Đờ Ca-xtơ-ri (7 – 5 – 1954)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: chiến thắng Điện Biên Phủ (13 – 3 đến 7 – 5 – 1954) diễn ra trước và quyết định việc kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954)."
+        },
+        {
+          "id": "b16-q6-d",
+          "text": "Đại hội II Đảng Lao động Việt Nam (2 – 1951) → Mở màn chiến dịch Điện Biên Phủ (13 – 3 – 1954) → Tướng Na-va đề ra kế hoạch Na-va (5 – 1953) → Bắt sống Đờ Ca-xtơ-ri (7 – 5 – 1954) → Kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: kế hoạch Na-va (tháng 5 – 1953) xuất hiện trước khi chiến dịch Điện Biên Phủ mở màn (13 – 3 – 1954)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b16-q7",
+      "prompt": "Phân tích mối quan hệ giữa chiến thắng quân sự Điện Biên Phủ (7 – 5 – 1954) và thắng lợi ngoại giao tại Hội nghị Giơ-ne-vơ (21 – 7 – 1954). Vì sao hậu phương toàn diện 1951 – 1953 (kinh tế, văn hoá, giáo dục, dân công xe đạp thồ) là nền tảng của thắng lợi đó?",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "guide": "Gợi ý theo SGK tr. 80–84: Thắng lợi Điện Biên Phủ (7 – 5 – 1954) đã đập tan ý chí xâm lược và kế hoạch Na-va của Pháp – Mỹ, trực tiếp buộc Hội nghị Giơ-ne-vơ mở phiên thảo luận Đông Dương ngay ngày 8 – 5 – 1954 và đi tới kí Hiệp định 21 – 7 – 1954 công nhận độc lập, chủ quyền, toàn vẹn lãnh thổ Việt Nam. Nền tảng là hậu phương vững mạnh (Đại hội II, cải cách ruộng đất bồi dưỡng sức dân, giáo dục hệ 9 năm, công nghiệp quốc phòng và đoàn dân công xe đạp thồ biểu tượng sức mạnh toàn dân).",
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b16-q8",
+      "prompt": "Nêu các nguyên nhân thắng lợi và ý nghĩa lịch sử (trong nước và quốc tế) của cuộc kháng chiến chống thực dân Pháp (1945 – 1954). Vì sao \"Điện Biên Phủ – Việt Nam\" trở thành niềm tự hào của các dân tộc đấu tranh chống áp bức trên thế giới?",
+      "type": "open_discussion",
+      "bloomLevel": "understand",
+      "sectionId": "sec-5",
+      "guide": "Gợi ý theo SGK tr. 85–86: Nguyên nhân gồm sự lãnh đạo sáng suốt của Đảng Lao động Việt Nam và Chủ tịch Hồ Chí Minh (đường lối toàn dân, toàn diện, trường kì, tự lực cánh sinh), sức mạnh toàn dân – Quân đội nhân dân Việt Nam (Đại tướng Võ Nguyên Giáp chỉ huy), và liên minh ba nước Đông Dương cùng sự ủng hộ quốc tế. Ý nghĩa: chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc làm hậu phương cho miền Nam; giáng đòn mạnh vào chủ nghĩa đế quốc, mở đầu sự tan rã hệ thống thuộc địa thực dân và cổ vũ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh (động từ \"dienbienphuer\").",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo, Chương 4, Bài 16, trang 80–86 (NXB Giáo dục Việt Nam)",
+    "sourceFile": "content/raw-sgk/ls9/bai-16-khang-chien-chong-phap-1951-1954.md",
+    "pages": "trang 80–86",
+    "reviewFlags": [
+      "Giữ nguyên phiên âm tên riêng theo SGK: Na-va (Navarre), Đờ Ca-xtơ-ri, Giơ-ne-vơ (Thuỵ Sỹ), ba-dô-ca (bazooka), Pa-nô-ra-ma (Panorama), \"dienbienphuer\".",
+      "Giữ nguyên số liệu SGK: 16 200 quân Pháp, 56 ngày đêm (13 – 3 đến 7 – 5 – 1954), 17 giờ 30 phút ngày 7 – 5 – 1954, 21 – 7 – 1954, 130% tiểu học, 300% trung học, 5 đợt giảm tô, 1 đợt cải cách ruộng đất."
+    ]
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 2,
+    "id": "bai-16-khang-chien-chong-phap-1951-1954",
+    "title": "Bài 16. Cuộc kháng chiến chống thực dân Pháp kết thúc thắng lợi (1951 – 1954)",
+    "subtitle": "Kháng chiến toàn diện, Chiến thắng lịch sử Điện Biên Phủ và Hiệp định Giơ-ne-vơ",
+    "commander": "Đảng Lao động Việt Nam, Chủ tịch Hồ Chí Minh và Đại tướng Võ Nguyên Giáp",
+    "opponent": "Quân đội viễn chinh Pháp (kế hoạch Na-va và Tập đoàn cứ điểm Điện Biên Phủ – tướng Đờ Ca-xtơ-ri)",
+    "year": "1951 – 1954",
+    "era": "1951–1954",
+    "atlasPlaceIds": [
+      "dien-bien-phu",
+      "deo-pha-din",
+      "atk-dinh-hoa",
+      "hien-luong"
+    ],
+    "teacher": "Thầy Nguyễn Văn Hưng",
+    "class": "Lớp 9A1",
+    "date": "2026-12-12",
+    "subject": "Lịch sử và Địa lí",
+    "grade": "Khối 9",
+    "period": "Tiết 2 · 45 phút",
+    "objectives": "Mô tả được những thắng lợi tiêu biểu của Việt Nam trên các mặt trận quân sự, kinh tế, văn hoá, ngoại giao giai đoạn 1951 – 1954; nêu được ý nghĩa lịch sử và nguyên nhân thắng lợi của cuộc kháng chiến chống thực dân Pháp (1945 – 1954).",
+    "focusQuestion": "Vì sao sau 9 năm kháng chiến, sức mạnh toàn dân kết tinh tại Điện Biên Phủ đã đập tan \"pháo đài không thể xâm phạm\" của Pháp – Mỹ và đưa tới Hiệp định Giơ-ne-vơ năm 1954?",
+    "status": "Nháp",
+    "isPilot": false,
+    "disclaimer": "Nội dung minh hoạ, chưa được chuyên gia duyệt",
+    "simulationDisclaimer": "ĐÂY LÀ MÔ PHỎNG DỰA TRÊN GIẢ ĐỊNH SƯ PHẠM VÀ TƯ LIỆU SGK, KHÔNG PHẢI SỰ THẬT LỊCH SỬ. Thời gian, tổn thất và điểm thế trận chỉ nhằm so sánh các quyết định tác chiến.",
+    "introSummary": "Giai đoạn 1951 – 1954 đánh dấu bước trưởng thành toàn diện của hậu phương và tiền tuyến Việt Nam: từ Đại hội II (1951), cải cách ruộng đất và giáo dục, đến cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954, 56 ngày đêm toàn thắng tại Điện Biên Phủ (7 – 5 – 1954) và Hiệp định Giơ-ne-vơ (21 – 7 – 1954).",
+    "explorationMode": "diorama_3d",
+    "sourceCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo, Chương 4, Bài 16, trang 80–86 (NXB Giáo dục Việt Nam)",
+    "timeline": [
+      {
+        "year": "Tháng 7 – 1950",
+        "event": "Cải cách giáo dục phổ thông sang hệ thống 9 năm phục vụ kháng chiến kiến quốc"
+      },
+      {
+        "year": "Tháng 2 – 1951",
+        "event": "Đại hội II tại Chiêm Hoá (Tuyên Quang) đổi tên Đảng thành Đảng Lao động Việt Nam"
+      },
+      {
+        "year": "1951 – 1953",
+        "event": "Chiến thắng Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953); Đại hội Chiến sĩ thi đua (1952)"
+      },
+      {
+        "year": "Tháng 5 – 1953",
+        "event": "Tướng Na-va đề ra kế hoạch Na-va nhằm \"kết thúc chiến tranh trong danh dự\""
+      },
+      {
+        "year": "Tháng 9 – 1953",
+        "event": "Đề ra chiến lược Đông – Xuân 1953 – 1954 buộc Pháp phân tán lực lượng"
+      },
+      {
+        "year": "Tháng 12 – 1953",
+        "event": "Thông qua Luật cải cách ruộng đất; quyết định mở chiến dịch Điện Biên Phủ"
+      },
+      {
+        "year": "13 – 3 đến 17 – 3 – 1954",
+        "event": "Đợt 1 Điện Biên Phủ: chiếm cứ điểm Him Lam và phân khu Bắc"
+      },
+      {
+        "year": "30 – 3 đến 26 – 4 – 1954",
+        "event": "Đợt 2 Điện Biên Phủ: đánh đồi A1, C1, cắt đứt tiếp tế hàng không sân bay Mường Thanh"
+      },
+      {
+        "year": "1 – 5 đến 7 – 5 – 1954",
+        "event": "Đợt 3 Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri, kết thúc 56 ngày đêm toàn thắng"
+      },
+      {
+        "year": "8 – 5 – 1954",
+        "event": "Hội nghị Giơ-ne-vơ bắt đầu thảo luận lập lại hoà bình ở Đông Dương"
+      },
+      {
+        "year": "21 – 7 – 1954",
+        "event": "Kí Hiệp định Giơ-ne-vơ về Đông Dương; lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời; tháng 7 – 1956 hiệp thương tổng tuyển cử"
+      }
+    ],
+    "reviewFlags": [
+      "Giữ nguyên phiên âm tên riêng theo SGK: Na-va (Navarre), Đờ Ca-xtơ-ri, Giơ-ne-vơ (Thuỵ Sỹ), \"dienbienphuer\".",
+      "Giữ nguyên số liệu SGK: 16 200 quân Pháp, 56 ngày đêm, 17 giờ 30 phút 7 – 5 – 1954, 21 – 7 – 1954."
+    ],
+    "factions": {
+      "a": {
+        "name": "Quân đội nhân dân Việt Nam",
+        "color": "#a8412f"
+      },
+      "b": {
+        "name": "Quân đội viễn chinh Pháp",
+        "color": "#3e5c76"
+      }
+    },
+    "sections": [
+      {
+        "id": "sec-1",
+        "title": "1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953)",
+        "narration": "Tiếp nối chiến thắng Biên giới 1950, quân ta liên tiếp thắng lợi ở Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953). Về chính trị, tháng 2 – 1951 Đại hội II họp tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; năm 1952 tổ chức Đại hội Chiến sĩ thi đua toàn quốc lần thứ nhất; kĩ sư Trần Đại Nghĩa (về nước 1946) chế tạo súng ba-dô-ca, súng SKZ. Về kinh tế, tháng 12 – 1953 Quốc hội thông qua Luật cải cách ruộng đất; đến tháng 7 – 1954 thực hiện 5 đợt giảm tô và 1 đợt cải cách ruộng đất. Về văn hoá – giáo dục, cải cách giáo dục hệ 9 năm (từ tháng 7 – 1950) giúp đến năm 1954 học sinh tiểu học tăng 130%, trung học tăng 300%, cùng sự nở rộ của âm nhạc, thơ ca, hội hoạ kháng chiến.",
+        "caption": "Hậu phương lớn mạnh toàn diện về chính trị, kinh tế, văn hoá – giáo dục, tạo thế và lực cho đòn quyết chiến.",
+        "timelineRange": 0.2,
+        "timeLabel": "1951 – 1953",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 16, mục 1, trang 80–81",
+          "quote": "Tháng 2 – 1951, Đại hội đại biểu lần thứ II của Đảng họp tại Chiêm Hoá, Tuyên Quang, quyết định đưa Đảng ra hoạt động công khai với tên mới là Đảng Lao động Việt Nam.",
+          "note": "Kèm Hình 16.1, nhân vật lịch sử Trần Đại Nghĩa (1913 – 1997) và mục Em có biết? về văn nghệ kháng chiến."
+        }
+      },
+      {
+        "id": "sec-2",
+        "title": "2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ",
+        "narration": "Tháng 5 – 1953, tướng Na-va sang làm Tổng chỉ huy quân Pháp ở Đông Dương, đề ra kế hoạch tập trung chủ lực nhằm \"kết thúc chiến tranh trong danh dự\". Tháng 9 – 1953, Trung ương Đảng và Chính phủ đề ra chiến lược Đông – Xuân 1953 – 1954: đánh vào những hướng quan trọng mà quân Pháp tương đối yếu, buộc địch bị động phân tán lực lượng. Kế hoạch Na-va bước đầu phá sản; Pháp dồn quân về Điện Biên Phủ, lúc cao nhất tới 16 200 quân, coi là \"một pháo đài không thể xâm phạm\". Tháng 12 – 1953, ta quyết định mở chiến dịch Điện Biên Phủ; cả hậu phương với đoàn dân công xe đạp thồ dồn sức ra trận, hoàn tất chuẩn bị vào đầu tháng 3 – 1954.",
+        "caption": "Đông – Xuân 1953 – 1954 buộc Pháp phân tán, dồn 16 200 quân vào Điện Biên Phủ; toàn dân hướng về Tây Bắc.",
+        "timelineRange": 0.45,
+        "timeLabel": "5 – 1953 đến đầu 3 – 1954",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 16, mục 2, trang 82–83",
+          "quote": "Pháp tập trung quân về Điện Biên Phủ, lúc cao nhất lên tới 16 200 quân, coi đây là \"một pháo đài không thể xâm phạm\". Tháng 12 – 1953, Trung ương Đảng và Chính phủ quyết định mở chiến dịch Điện Biên Phủ.",
+          "note": "Kèm Lược đồ 16.2 (Đông – Xuân 1953 – 1954) và hình ảnh dân công xe đạp thồ tr. 80."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954)",
+        "narration": "Chiều ngày 13 – 3 – 1954, pháo binh Quân đội nhân dân Việt Nam nổ súng tiến công cứ điểm Him Lam, mở màn chiến dịch. Đợt 1 (13 – 3 đến 17 – 3 – 1954): chiếm Him Lam và phân khu Bắc. Đợt 2 (30 – 3 đến 26 – 4 – 1954): tiến công phía đông phân khu Trung tâm, đánh đồi A1, C1, tiến sát sân bay Mường Thanh, cắt đứt đường tiếp tế hàng không của Pháp – Mỹ. Đợt 3 (1 – 5 đến 7 – 5 – 1954): tiến công khu trung tâm Mường Thanh và phân khu Nam. Lúc 17 giờ 30 phút ngày 7 – 5 – 1954, sau 56 ngày đêm chiến đấu, tướng Đờ Ca-xtơ-ri và toàn bộ Bộ Tham mưu Pháp bị bắt sống, chiến dịch toàn thắng.",
+        "caption": "56 ngày đêm qua 3 đợt tiến công; 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống Đờ Ca-xtơ-ri.",
+        "timelineRange": 0.72,
+        "timeLabel": "13 – 3 đến 7 – 5 – 1954",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 16, mục 2, trang 83–84",
+          "quote": "17 giờ 30 phút, ngày 7 – 5 – 1954: Tướng Đờ Ca-xtơ-ri và toàn bộ Bộ Tham mưu quân Pháp bị bắt sống; chiến dịch Điện Biên Phủ kết thúc thắng lợi.",
+          "note": "Kèm Lược đồ 16.3 diễn biến chiến dịch Điện Biên Phủ và Hình 16.4, 16.7."
+        }
+      },
+      {
+        "id": "sec-4",
+        "title": "4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+        "narration": "Ngày 8 – 5 – 1954 (một ngày sau chiến thắng Điện Biên Phủ), Hội nghị quốc tế tại Giơ-ne-vơ (Thuỵ Sỹ) bắt đầu thảo luận chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương. Sáng ngày 21 – 7 – 1954, Hiệp định Giơ-ne-vơ về Đông Dương được kí kết gồm Tuyên bố 13 điều và ba Hiệp định đình chỉ chiến sự: công nhận độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam; lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời; tháng 7 – 1956 tiến hành hiệp thương tổng tuyển cử thống nhất dưới sự giám sát của Uỷ ban quốc tế. Hiệp định chấm dứt chiến tranh xâm lược của Pháp và tạo cơ sở pháp lí quốc tế ghi nhận các quyền dân tộc cơ bản.",
+        "caption": "Sáng ngày 21 – 7 – 1954 kí Hiệp định Giơ-ne-vơ, ghi nhận độc lập, chủ quyền, toàn vẹn lãnh thổ Việt Nam.",
+        "timelineRange": 0.88,
+        "timeLabel": "8 – 5 đến 21 – 7 – 1954",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 16, mục 3, trang 84",
+          "quote": "Sáng ngày 21 – 7 – 1954, kí Hiệp định Giơ-ne-vơ về Đông Dương; Pháp và các nước tham gia cam kết công nhận độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam.",
+          "note": "Kèm Hình 16.5: Toàn cảnh Hội nghị Giơ-ne-vơ ngày đàm phán cuối cùng, 20 – 7 – 1954."
+        }
+      },
+      {
+        "id": "sec-5",
+        "title": "5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954)",
+        "narration": "Thắng lợi bắt nguồn từ sự lãnh đạo sáng suốt của Đảng Lao động Việt Nam và Chủ tịch Hồ Chí Minh với đường lối kháng chiến đúng đắn; sự đóng góp to lớn của toàn dân và tinh thần chiến đấu quả cảm của Quân đội nhân dân Việt Nam dưới sự chỉ huy của Đại tướng Võ Nguyên Giáp; cùng liên minh chiến đấu ba nước Đông Dương và sự ủng hộ quốc tế. Thắng lợi chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc làm hậu phương cho miền Nam, đồng thời giáng đòn mạnh vào chủ nghĩa đế quốc, mở đầu sự tan rã của hệ thống thuộc địa thực dân và cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh.",
+        "caption": "Chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc và mở đầu sự tan rã hệ thống thuộc địa thực dân.",
+        "timelineRange": 1,
+        "timeLabel": "Ý nghĩa lịch sử (1945 – 1954)",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 16, mục 4, trang 85–86",
+          "quote": "Chấm dứt gần một thế kỉ thực dân Pháp đô hộ Việt Nam... mở đầu sự tan rã của hệ thống thuộc địa chủ nghĩa thực dân trên thế giới.",
+          "note": "Kèm Hình 16.6 (tranh Pa-nô-ra-ma Toàn dân ra trận), nhân vật Võ Nguyên Giáp và động từ \"dienbienphuer\"."
+        }
+      }
+    ],
+    "keyNotes": [
+      "Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo súng ba-dô-ca, súng SKZ.",
+      "Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục hệ 9 năm giúp đến 1954 tiểu học tăng 130%, trung học tăng 300%.",
+      "Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va.",
+      "Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\"; đoàn dân công xe đạp thồ biểu trưng cho sức mạnh toàn dân ra trận.",
+      "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+      "Sáng ngày 21 – 7 – 1954 kí Hiệp định Giơ-ne-vơ: công nhận độc lập, chủ quyền, toàn vẹn lãnh thổ Việt Nam; lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời; tháng 7 – 1956 hiệp thương tổng tuyển cử.",
+      "Thắng lợi 1945 – 1954 chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc, mở đầu sự tan rã hệ thống thuộc địa thực dân và làm nên biểu tượng \"Điện Biên Phủ – Việt Nam\"."
+    ],
+    "privateNotes": "Sổ tay Sư phạm Nội bộ (Giáo viên):\n- Kết hợp sa bàn 3D lòng chảo Điện Biên Phủ với Lược đồ 16.2 và 16.3 trong SGK tr. 82–83.\n- Khai thác tranh Pa-nô-ra-ma Toàn dân ra trận (Hình 16.6) cho hoạt động Vận dụng tr. 86 (viết thư đóng vai nhân vật gửi thế hệ sau).\n- Nhắc học sinh: 1 344 giờ tương ứng 56 ngày đêm (13 – 3 đến 7 – 5 – 1954); con số tổn thất trong bước phản biện là mốc ước lệ sư phạm, không phải số liệu thương vong lịch sử.",
+    "questions": [
+      {
+        "id": "b16-q1",
+        "text": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2 – 1951 tại Chiêm Hoá, Tuyên Quang) đã đưa ra quyết định quan trọng nào?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b16-q1-a",
+            "text": "Đưa Đảng ra hoạt động công khai với tên mới là Đảng Lao động Việt Nam",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 80: Đại hội II (tháng 2 – 1951) quyết định đưa Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam và xác định nhiệm vụ tiêu diệt thực dân Pháp, đánh bại can thiệp Mỹ."
+          },
+          {
+            "id": "b16-q1-b",
+            "text": "Thông qua Luật cải cách ruộng đất trên cả nước",
+            "isCorrect": false,
+            "explanation": "Luật cải cách ruộng đất được Quốc hội Việt Nam thông qua vào tháng 12 – 1953 (SGK tr. 81)."
+          },
+          {
+            "id": "b16-q1-c",
+            "text": "Quyết định mở chiến dịch lịch sử Điện Biên Phủ",
+            "isCorrect": false,
+            "explanation": "Quyết định mở chiến dịch Điện Biên Phủ được Trung ương Đảng và Chính phủ thông qua vào tháng 12 – 1953 (SGK tr. 83)."
+          },
+          {
+            "id": "b16-q1-d",
+            "text": "Thành lập Đại đoàn quân tiên phong",
+            "isCorrect": false,
+            "explanation": "Đại đoàn quân tiên phong được thành lập vào tháng 8 – 1949 (Bài 15)."
+          }
+        ]
+      },
+      {
+        "id": "b16-q2",
+        "text": "Nhân vật lịch sử Trần Đại Nghĩa được SGK tr. 81 vinh danh với đóng góp nổi bật nào cho cuộc kháng chiến chống Pháp?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b16-q2-a",
+            "text": "Sáng tác tác phẩm \"Trường ca Sông Lô\" năm 1947",
+            "isCorrect": false,
+            "explanation": "\"Trường ca Sông Lô\" (1947) là tác phẩm của nhạc sĩ Văn Cao (SGK tr. 81)."
+          },
+          {
+            "id": "b16-q2-b",
+            "text": "Cha đẻ của ngành công nghiệp quốc phòng Việt Nam, tác giả súng ba-dô-ca (bazooka), súng SKZ và đạn bay",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 81: kĩ sư Trần Đại Nghĩa (1913 – 1997) theo Chủ tịch Hồ Chí Minh về nước năm 1946 và chế tạo súng ba-dô-ca đánh tăng, súng SKZ, đạn bay."
+          },
+          {
+            "id": "b16-q2-c",
+            "text": "Hoạ sĩ vẽ bức tranh \"Bừa trên đồi\" năm 1953",
+            "isCorrect": false,
+            "explanation": "Bức tranh \"Bừa trên đồi\" (1953) là tác phẩm của hoạ sĩ Tô Ngọc Vân (SGK tr. 81)."
+          },
+          {
+            "id": "b16-q2-d",
+            "text": "Tổng chỉ huy trực tiếp chiến dịch Điện Biên Phủ",
+            "isCorrect": false,
+            "explanation": "Người trực tiếp chỉ huy Quân đội nhân dân Việt Nam trong chiến dịch Điện Biên Phủ là Đại tướng Võ Nguyên Giáp (SGK tr. 85)."
+          }
+        ]
+      },
+      {
+        "id": "b16-q3",
+        "text": "Trong chiến lược Đông – Xuân 1953 – 1954 (tháng 9 – 1953), Đảng và Chính phủ ta đã chọn cách đánh nào để làm phá sản kế hoạch Na-va?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b16-q3-a",
+            "text": "Tập trung toàn bộ chủ lực đánh trực diện vào nơi quân Pháp tập trung đông nhất ngay từ đầu",
+            "isCorrect": false,
+            "explanation": "Tập trung quân chủ lực tìm trận quyết định sớm là ý đồ của tướng Na-va; ta chọn cách đánh ngược lại."
+          },
+          {
+            "id": "b16-q3-b",
+            "text": "Đánh vào những hướng quan trọng mà quân Pháp tương đối yếu, buộc Pháp bị động phân tán lực lượng",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 83: mở hàng loạt chiến dịch vào những hướng quan trọng địch tương đối yếu đã buộc Pháp phải phân tán lực lượng, làm phá sản bước đầu kế hoạch Na-va."
+          },
+          {
+            "id": "b16-q3-c",
+            "text": "Chủ động phòng ngự tuyệt đối ở Việt Bắc, chờ Hội nghị Giơ-ne-vơ khai mạc",
+            "isCorrect": false,
+            "explanation": "Ta chủ động tiến công trên khắp các chiến trường Đông Dương, không phòng ngự thụ động."
+          },
+          {
+            "id": "b16-q3-d",
+            "text": "Chỉ mở chiến dịch tại Nam Bộ mà không đánh ở Tây Bắc và Thượng Lào",
+            "isCorrect": false,
+            "explanation": "Quân ta mở nhiều hướng tiến công chiến lược trên khắp Đông Dương, trong đó có Tây Bắc và phối hợp giải phóng Bắc Lào."
+          }
+        ]
+      },
+      {
+        "id": "b16-q4",
+        "text": "Trong chiến dịch Điện Biên Phủ (1954), Đợt 2 (30 – 3 đến 26 – 4 – 1954) đạt bước ngoặt chiến thuật then chốt nào?",
+        "type": "multiple_choice",
+        "sectionId": "sec-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b16-q4-a",
+            "text": "Bắt sống tướng Đờ Ca-xtơ-ri và toàn bộ Bộ Tham mưu Pháp tại Mường Thanh",
+            "isCorrect": false,
+            "explanation": "Tướng Đờ Ca-xtơ-ri bị bắt sống lúc 17 giờ 30 phút ngày 7 – 5 – 1954 ở cuối Đợt 3."
+          },
+          {
+            "id": "b16-q4-b",
+            "text": "Đánh chiếm cứ điểm Him Lam và toàn bộ phân khu Bắc",
+            "isCorrect": false,
+            "explanation": "Chiếm Him Lam và phân khu Bắc là kết quả của Đợt 1 (13 – 3 đến 17 – 3 – 1954)."
+          },
+          {
+            "id": "b16-q4-c",
+            "text": "Tiến công phía đông phân khu Trung tâm (đồi A1, C1), tiến sát sân bay Mường Thanh và cắt đứt đường tiếp tế hàng không của Pháp – Mỹ",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 84: cắt đứt đường tiếp tế hàng không đã bóp nghẹt nguồn sống duy nhất của 16 200 quân Pháp trong lòng chảo."
+          },
+          {
+            "id": "b16-q4-d",
+            "text": "Buộc Pháp kí Hiệp định Giơ-ne-vơ ngay trong tháng 4 – 1954",
+            "isCorrect": false,
+            "explanation": "Hội nghị Giơ-ne-vơ mới thảo luận về Đông Dương từ ngày 8 – 5 – 1954 và kí kết ngày 21 – 7 – 1954."
+          }
+        ]
+      },
+      {
+        "id": "b16-q5",
+        "text": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì?",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b16-q5-a",
+            "text": "Pháp và các nước tham gia kí kết cam kết công nhận độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 84: Hiệp định Giơ-ne-vơ trở thành cơ sở pháp lí quốc tế ghi nhận các quyền dân tộc cơ bản của nhân dân các nước Đông Dương."
+          },
+          {
+            "id": "b16-q5-b",
+            "text": "Pháp được giữ quyền kiểm soát lâu dài vùng Tây Bắc và sông Nậm Rốm",
+            "isCorrect": false,
+            "explanation": "Hiệp định chấm dứt chiến tranh xâm lược của Pháp tại ba nước Đông Dương và lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời."
+          },
+          {
+            "id": "b16-q5-c",
+            "text": "Chia cắt vĩnh viễn lãnh thổ Việt Nam thành hai quốc gia riêng biệt",
+            "isCorrect": false,
+            "explanation": "Vĩ tuyến 17 chỉ là giới tuyến quân sự tạm thời, quy định tháng 7 – 1956 tiến hành hiệp thương tổng tuyển cử thống nhất đất nước."
+          },
+          {
+            "id": "b16-q5-d",
+            "text": "Bãi bỏ hoàn toàn vai trò giám sát của Uỷ ban quốc tế",
+            "isCorrect": false,
+            "explanation": "SGK tr. 84 nêu rõ việc tổng tuyển cử tháng 7 – 1956 được tiến hành dưới sự giám sát của một Uỷ ban quốc tế."
+          }
+        ]
+      },
+      {
+        "id": "b16-q6",
+        "text": "Hãy sắp xếp các sự kiện lịch sử giai đoạn 1951 – 1954 theo đúng trình tự thời gian:",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b16-q6-a",
+            "text": "Đại hội II Đảng Lao động Việt Nam (2 – 1951) → Tướng Na-va đề ra kế hoạch Na-va (5 – 1953) → Mở màn chiến dịch Điện Biên Phủ ở Him Lam (13 – 3 – 1954) → Bắt sống Đờ Ca-xtơ-ri (7 – 5 – 1954) → Kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+            "isCorrect": true,
+            "explanation": "Đúng trình tự lịch sử theo SGK Bài 16: tháng 2 – 1951 → tháng 5 – 1953 → 13 – 3 – 1954 → 7 – 5 – 1954 → 21 – 7 – 1954."
+          },
+          {
+            "id": "b16-q6-b",
+            "text": "Tướng Na-va đề ra kế hoạch Na-va (5 – 1953) → Đại hội II Đảng Lao động Việt Nam (2 – 1951) → Mở màn chiến dịch Điện Biên Phủ (13 – 3 – 1954) → Bắt sống Đờ Ca-xtơ-ri (7 – 5 – 1954) → Kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Đại hội II họp tháng 2 – 1951, trước kế hoạch Na-va (tháng 5 – 1953)."
+          },
+          {
+            "id": "b16-q6-c",
+            "text": "Đại hội II Đảng Lao động Việt Nam (2 – 1951) → Tướng Na-va đề ra kế hoạch Na-va (5 – 1953) → Kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954) → Mở màn chiến dịch Điện Biên Phủ (13 – 3 – 1954) → Bắt sống Đờ Ca-xtơ-ri (7 – 5 – 1954)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: chiến thắng Điện Biên Phủ (13 – 3 đến 7 – 5 – 1954) diễn ra trước và quyết định việc kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954)."
+          },
+          {
+            "id": "b16-q6-d",
+            "text": "Đại hội II Đảng Lao động Việt Nam (2 – 1951) → Mở màn chiến dịch Điện Biên Phủ (13 – 3 – 1954) → Tướng Na-va đề ra kế hoạch Na-va (5 – 1953) → Bắt sống Đờ Ca-xtơ-ri (7 – 5 – 1954) → Kí Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: kế hoạch Na-va (tháng 5 – 1953) xuất hiện trước khi chiến dịch Điện Biên Phủ mở màn (13 – 3 – 1954)."
+          }
+        ]
+      },
+      {
+        "id": "b16-q7",
+        "text": "Phân tích mối quan hệ giữa chiến thắng quân sự Điện Biên Phủ (7 – 5 – 1954) và thắng lợi ngoại giao tại Hội nghị Giơ-ne-vơ (21 – 7 – 1954). Vì sao hậu phương toàn diện 1951 – 1953 (kinh tế, văn hoá, giáo dục, dân công xe đạp thồ) là nền tảng của thắng lợi đó?",
+        "type": "open_discussion",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "guide": "Gợi ý theo SGK tr. 80–84: Thắng lợi Điện Biên Phủ (7 – 5 – 1954) đã đập tan ý chí xâm lược và kế hoạch Na-va của Pháp – Mỹ, trực tiếp buộc Hội nghị Giơ-ne-vơ mở phiên thảo luận Đông Dương ngay ngày 8 – 5 – 1954 và đi tới kí Hiệp định 21 – 7 – 1954 công nhận độc lập, chủ quyền, toàn vẹn lãnh thổ Việt Nam. Nền tảng là hậu phương vững mạnh (Đại hội II, cải cách ruộng đất bồi dưỡng sức dân, giáo dục hệ 9 năm, công nghiệp quốc phòng và đoàn dân công xe đạp thồ biểu tượng sức mạnh toàn dân)."
+      },
+      {
+        "id": "b16-q8",
+        "text": "Nêu các nguyên nhân thắng lợi và ý nghĩa lịch sử (trong nước và quốc tế) của cuộc kháng chiến chống thực dân Pháp (1945 – 1954). Vì sao \"Điện Biên Phủ – Việt Nam\" trở thành niềm tự hào của các dân tộc đấu tranh chống áp bức trên thế giới?",
+        "type": "open_discussion",
+        "sectionId": "sec-5",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi ý theo SGK tr. 85–86: Nguyên nhân gồm sự lãnh đạo sáng suốt của Đảng Lao động Việt Nam và Chủ tịch Hồ Chí Minh (đường lối toàn dân, toàn diện, trường kì, tự lực cánh sinh), sức mạnh toàn dân – Quân đội nhân dân Việt Nam (Đại tướng Võ Nguyên Giáp chỉ huy), và liên minh ba nước Đông Dương cùng sự ủng hộ quốc tế. Ý nghĩa: chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc làm hậu phương cho miền Nam; giáng đòn mạnh vào chủ nghĩa đế quốc, mở đầu sự tan rã hệ thống thuộc địa thực dân và cổ vũ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh (động từ \"dienbienphuer\")."
+      }
+    ],
+    "comparisonMetrics": [
+      {
+        "id": "campaign_duration",
+        "label": "Thời gian chiến dịch (56 ngày đêm)",
+        "unit": " giờ",
+        "origFormatted": "1 344 giờ"
+      },
+      {
+        "id": "est_cost",
+        "label": "Mức tổn thất ước tính (minh hoạ)",
+        "unit": " điểm",
+        "origFormatted": "1 800 điểm"
+      },
+      {
+        "id": "victory_score",
+        "label": "Thế áp đảo lòng chảo Điện Biên Phủ",
+        "unit": " / 100",
+        "origFormatted": "96 / 100"
+      }
+    ],
+    "baseline": {
+      "durationHours": 1344,
+      "casualties": 1800,
+      "positionScore": 96,
+      "ratingText": "Toàn thắng 17 giờ 30 phút ngày 7 – 5 – 1954, mở đường kí Hiệp định Giơ-ne-vơ 21 – 7 – 1954",
+      "minDurationHours": 0,
+      "minCasualties": 0
+    },
+    "simulation": {
+      "schematicNotice": "Sa bàn lòng chảo Điện Biên Phủ mô phỏng 3 phân khu (Bắc, Trung tâm, Nam), sân bay Mường Thanh, sông Nậm Rốm và 3 đợt tiến công 56 ngày đêm (13 – 3 đến 7 – 5 – 1954) theo Lược đồ 16.3 SGK.",
+      "unitCounts": {
+        "aInfantry": 46,
+        "aSpecial": 5,
+        "bInfantry": 40,
+        "bArtillery": 5
+      },
+      "keyframes": [
+        {
+          "time": 0,
+          "preset": "overview"
+        },
+        {
+          "time": 0.25,
+          "preset": "top_down"
+        },
+        {
+          "time": 0.55,
+          "preset": "follow_troops"
+        },
+        {
+          "time": 0.82,
+          "preset": "close_up"
+        },
+        {
+          "time": 1,
+          "preset": "overview"
+        }
+      ],
+      "outcomes": {
+        "perfect": "Lựa chọn trùng khớp diễn biến lịch sử: bóc vỏ từ ngoài vào trong qua 3 đợt, cắt đứt sân bay Mường Thanh và bắt sống tướng Đờ Ca-xtơ-ri lúc 17 giờ 30 phút ngày 7 – 5 – 1954.",
+        "positive": "Giành được ưu thế tại lòng chảo nhưng thời gian siết vòng vây kéo dài hơn.",
+        "moderate": "Tập đoàn cứ điểm 16 200 quân Pháp vẫn nhận tiếp tế từ cầu hàng không, thế trận giằng co quyết liệt.",
+        "challenging": "Đánh thẳng trung tâm khi vòng ngoài và sân bay còn nguyên gây tổn thất lớn, khó giữ sức bền hậu cần."
+      },
+      "scene": {
+        "terrain": "basin",
+        "kit": "indochina",
+        "labels": [
+          {
+            "text": "Phân khu Bắc (Him Lam – Độc Lập)",
+            "at": [
+              32,
+              -62
+            ],
+            "info": "Mục tiêu Đợt 1 (13 – 17/3/1954): pháo binh ta nổ súng đánh Him Lam mở màn chiến dịch."
+          },
+          {
+            "text": "Sân bay Mường Thanh",
+            "at": [
+              -26,
+              -18
+            ],
+            "info": "Đường tiếp tế hàng không huyết mạch của Pháp – Mỹ, bị ta áp sát cắt đứt trong Đợt 2."
+          },
+          {
+            "text": "Sở chỉ huy Đờ Ca-xtơ-ri",
+            "at": [
+              -6,
+              8
+            ],
+            "info": "Phân khu Trung tâm Mường Thanh: lúc 17 giờ 30 phút ngày 7 – 5 – 1954, tướng Đờ Ca-xtơ-ri bị bắt sống."
+          },
+          {
+            "text": "Đồi A1 – C1 (Phía đông)",
+            "at": [
+              44,
+              4
+            ],
+            "info": "Dãy đồi phòng ngự trọng yếu che chắn khu trung tâm, diễn ra những trận đánh quyết liệt trong Đợt 2 và Đợt 3."
+          },
+          {
+            "text": "Sông Nậm Rốm",
+            "at": [
+              -46,
+              36
+            ],
+            "info": "Con sông chảy xuyên lòng chảo Điện Biên Phủ, chia tách sân bay Mường Thanh với dãy đồi phía đông."
+          },
+          {
+            "text": "Phân khu Nam (Hồng Cúm)",
+            "at": [
+              -12,
+              70
+            ],
+            "info": "Cụm cứ điểm phía nam lòng chảo, bị tiến công tiêu diệt hoàn toàn trong Đợt 3 (1 – 7/5/1954)."
+          }
+        ],
+        "features": [
+          {
+            "type": "river",
+            "points": [
+              [
+                -24,
+                -78
+              ],
+              [
+                -14,
+                -36
+              ],
+              [
+                -12,
+                6
+              ],
+              [
+                -18,
+                42
+              ],
+              [
+                -8,
+                78
+              ]
+            ],
+            "size": 5.5
+          },
+          {
+            "type": "airfield",
+            "at": [
+              -20,
+              -14
+            ],
+            "size": 20
+          },
+          {
+            "type": "hill",
+            "at": [
+              38,
+              0
+            ],
+            "size": 12
+          },
+          {
+            "type": "fort",
+            "at": [
+              34,
+              -56
+            ],
+            "size": 14,
+            "faction": "b"
+          },
+          {
+            "type": "fort",
+            "at": [
+              -4,
+              6
+            ],
+            "size": 24,
+            "faction": "b"
+          },
+          {
+            "type": "camp",
+            "at": [
+              84,
+              24
+            ],
+            "size": 24,
+            "faction": "a"
+          }
+        ],
+        "routes": [
+          {
+            "faction": "a",
+            "points": [
+              [
+                86,
+                -64
+              ],
+              [
+                60,
+                -60
+              ],
+              [
+                36,
+                -56
+              ]
+            ],
+            "from": 0.1,
+            "to": 0.35
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                86,
+                16
+              ],
+              [
+                56,
+                8
+              ],
+              [
+                36,
+                0
+              ],
+              [
+                -10,
+                -10
+              ]
+            ],
+            "from": 0.38,
+            "to": 0.7
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                36,
+                2
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                -4,
+                6
+              ],
+              [
+                -10,
+                68
+              ]
+            ],
+            "from": 0.72,
+            "to": 0.98
+          }
+        ],
+        "formations": {
+          "a": {
+            "from": [
+              78,
+              22
+            ],
+            "to": [
+              4,
+              6
+            ]
+          },
+          "b": {
+            "from": [
+              -6,
+              -8
+            ],
+            "to": [
+              -4,
+              8
+            ]
+          }
+        },
+        "aSpecialKind": "cannon",
+        "bSpecialKind": "cannon"
+      }
+    },
+    "question": {
+      "character": {
+        "name": "Dân công Lê Hoàng Minh",
+        "dynasty": "Nhân chứng kể chuyện · Đoàn xe đạp thồ mặt trận Điện Biên Phủ (1951–1954)",
+        "greeting": "Chào bạn giữa núi rừng Tây Bắc!",
+        "speech": "Trước tập đoàn cứ điểm 16 200 quân Pháp giữa lòng chảo Mường Thanh, quân ta chọn cách bóc từng lớp từ ngoài vào trong qua 3 đợt và siết chặt sân bay Mường Thanh để cắt tiếp tế hàng không. Nếu được quyền quyết định chiến thuật tại Điện Biên Phủ, bạn sẽ chọn phương án nào?"
+      },
+      "originalLabel": "Phương án lịch sử 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954)",
+      "variables": [
+        {
+          "id": "var-dbp-tactics",
+          "title": "Cách đánh tập đoàn cứ điểm Điện Biên Phủ (16 200 quân Pháp)",
+          "description": "Chọn phương án công phá hệ thống 3 phân khu và sân bay Mường Thanh của quân Pháp:",
+          "options": [
+            {
+              "id": "opt-three-waves-cut-air",
+              "isOriginal": true,
+              "name": "Tiến công chắc chắn qua 3 đợt từ ngoài vào trong (Him Lam – Đồi A1/C1 – Mường Thanh) và cắt đứt sân bay tiếp tế",
+              "shortName": "3 đợt chắc thắng, cắt sân bay",
+              "desc": "Đợt 1 diệt phân khu Bắc, Đợt 2 chiếm dãy đồi phía đông và khoá chặt sân bay Mường Thanh, Đợt 3 tổng công kích bắt sống Bộ Tham mưu Pháp.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Bám sát SGK tr. 84: sau 56 ngày đêm (13 – 3 đến 7 – 5 – 1954), bắt sống tướng Đờ Ca-xtơ-ri và kết thúc chiến dịch toàn thắng."
+            },
+            {
+              "id": "opt-rush-center-no-air-block",
+              "isOriginal": false,
+              "name": "Bỏ qua các cứ điểm vòng ngoài và sân bay, dồn toàn quân đánh thẳng vào sở chỉ huy Mường Thanh ngay đêm đầu",
+              "shortName": "Đánh thẳng trung tâm",
+              "desc": "Đánh nhanh trực diện vào giữa lòng chảo khi phân khu Bắc, đồi A1 và cầu hàng không Pháp – Mỹ vẫn hoạt động nguyên vẹn.",
+              "timeDelta": -240,
+              "casualtyDelta": 1400,
+              "positionScoreDelta": -30,
+              "assumptions": "Giả định mô phỏng sư phạm: quân ta chịu hoả lực chéo từ các cứ điểm vòng ngoài trong khi Pháp tiếp tục thả dù tăng viện qua sân bay Mường Thanh."
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Đặt mình vào sa bàn lòng chảo Điện Biên Phủ giúp bạn thấy rõ tầm vóc chiến lược của Đại tướng Võ Nguyên Giáp và sức mạnh hậu cần của toàn dân.",
+      "variableFeedbacks": {
+        "var-dbp-tactics": {
+          "opt-three-waves-cut-air": "Đánh chắc tiến chắc qua 3 đợt bóc dần lớp vỏ bảo vệ và bóp nghẹt sân bay Mường Thanh đã biến \"pháo đài không thể xâm phạm\" của 16 200 quân Pháp thành cái bẫy không lối thoát.",
+          "opt-rush-center-no-air-block": "Đánh thẳng vào trung tâm khi Him Lam, đồi A1 và cầu hàng không còn nguyên vẹn sẽ khiến bộ đội bị phản kích từ nhiều phía và tổn thất rất nặng nề."
+        }
+      },
+      "encouragingConclusion": "Chiến thắng Điện Biên Phủ là bản anh hùng ca hội tụ trí tuệ lãnh đạo, nghệ thuật quân sự kiệt xuất và sức mạnh của cả một dân tộc đồng lòng ra trận."
+    },
+    "povPersona": {
+      "id": "le-hoang-minh",
+      "name": "Lê Hoàng Minh",
+      "role": "Chiến sĩ dân công xe đạp thồ mặt trận Điện Biên Phủ",
+      "era": "1951–1954",
+      "location": "Hậu phương Việt Bắc → Đèo Pha Đin → Lòng chảo Điện Biên Phủ",
+      "perspective": "first_person_witness",
+      "voiceStyle": "Mộc mạc, kiên cường, tràn đầy niềm tự hào của hậu phương và tiền tuyến",
+      "openingLine": "Tôi là Lê Hoàng Minh, chiến sĩ dân công xe đạp thồ trên tuyến đường tiếp tế từ Việt Bắc lên lòng chảo Điện Biên Phủ."
+    },
+    "povChapters": [
+      {
+        "id": "b16-ch1",
+        "chapterNumber": 1,
+        "title": "Kháng chiến toàn diện trên hậu phương (1951 – 1953)",
+        "timeLabel": "1950 – 1954",
+        "sectionId": "sec-1",
+        "beats": [
+          {
+            "sceneId": "b16-c1-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Yêu cầu xây dựng hậu phương vững chắc sau 1950",
+            "mood": "nghiêm túc",
+            "narration": "Các chiến dịch Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953) đòi hỏi hậu phương phát triển mạnh về chính trị, kinh tế, văn hoá.",
+            "sgkFact": "SGK tr. 80: Thắng lợi quân sự liên tiếp sau Biên giới 1950 tạo đà phát triển toàn diện."
+          },
+          {
+            "sceneId": "b16-c1-b2",
+            "beatType": "Diễn biến",
+            "title": "Đại hội II, cải cách ruộng đất, giáo dục 9 năm và vũ khí Trần Đại Nghĩa",
+            "mood": "hào hứng",
+            "narration": "Tháng 2 – 1951 lập Đảng Lao động Việt Nam; tháng 12 – 1953 thông qua Luật cải cách ruộng đất; Trần Đại Nghĩa chế tạo ba-dô-ca, SKZ.",
+            "sgkFact": "SGK tr. 80–81: Thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất đến tháng 7 – 1954."
+          },
+          {
+            "sceneId": "b16-c1-b3",
+            "beatType": "Hậu quả",
+            "title": "Giáo dục tăng vọt và văn nghệ kháng chiến nở rộ",
+            "mood": "hy vọng",
+            "narration": "Đến năm 1954 học sinh tiểu học tăng 130%, trung học tăng 300%; ra đời Trường ca Sông Lô, Tây Tiến, Sáng tháng Năm, Bừa trên đồi.",
+            "sgkFact": "SGK tr. 81: Hệ thống giáo dục 9 năm từ tháng 7 – 1950 và các danh hoạ kháng chiến."
+          }
+        ]
+      },
+      {
+        "id": "b16-ch2",
+        "chapterNumber": 2,
+        "title": "Đông – Xuân 1953 – 1954 và tuyến xe đạp thồ lên Tây Bắc",
+        "timeLabel": "5 – 1953 đến đầu 3 – 1954",
+        "sectionId": "sec-2",
+        "beats": [
+          {
+            "sceneId": "b16-c2-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Kế hoạch Na-va tháng 5 – 1953",
+            "mood": "lo âu",
+            "narration": "Sau 8 năm chiến tranh bị động, Pháp cử tướng Na-va sang lập kế hoạch tập trung quân nhằm \"kết thúc chiến tranh trong danh dự\".",
+            "sgkFact": "SGK tr. 83: Tướng Na-va (Navarre) dự định đánh Trung – Nam Bộ rồi quyết chiến ở miền Bắc."
+          },
+          {
+            "sceneId": "b16-c2-b2",
+            "beatType": "Diễn biến",
+            "title": "Chiến lược Đông – Xuân 1953 – 1954 và đoàn dân công xe đạp thồ",
+            "mood": "hào hứng",
+            "narration": "Tháng 9 – 1953 ta đánh vào hướng địch yếu buộc Pháp phân tán; tháng 12 – 1953 quyết định mở chiến dịch Điện Biên Phủ.",
+            "sgkFact": "SGK tr. 80, 83: Đoàn dân công xe đạp thồ là biểu tượng sức mạnh toàn dân."
+          },
+          {
+            "sceneId": "b16-c2-b3",
+            "beatType": "Hậu quả",
+            "title": "Pháp dồn 16 200 quân vào lòng chảo; ta hoàn tất chuẩn bị",
+            "mood": "nghiêm túc",
+            "narration": "Pháp coi Điện Biên Phủ là \"pháo đài không thể xâm phạm\"; đầu tháng 3 – 1954 ta hoàn tất mọi mặt chuẩn bị.",
+            "sgkFact": "SGK tr. 83: Tập đoàn cứ điểm Điện Biên Phủ lên tới 16 200 quân."
+          }
+        ]
+      },
+      {
+        "id": "b16-ch3",
+        "chapterNumber": 3,
+        "title": "56 ngày đêm chiến dịch lịch sử Điện Biên Phủ",
+        "timeLabel": "13 – 3 đến 7 – 5 – 1954",
+        "sectionId": "sec-3",
+        "beats": [
+          {
+            "sceneId": "b16-c3-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Đợt 1 (13 – 17/3/1954): Khai hoả Him Lam, chiếm phân khu Bắc",
+            "mood": "hào hứng",
+            "narration": "Chiều 13 – 3 – 1954 pháo binh ta nổ súng đánh Him Lam, nhanh chóng đánh chiếm toàn bộ phân khu Bắc.",
+            "sgkFact": "SGK tr. 83–84: Lược đồ 16.3 thể hiện Him Lam, Đồi Độc Lập, Bản Kéo."
+          },
+          {
+            "sceneId": "b16-c3-b2",
+            "beatType": "Diễn biến",
+            "title": "Đợt 2 (30/3 – 26/4/1954): Đồi A1, C1 và cắt sân bay Mường Thanh",
+            "mood": "nghiêm túc",
+            "narration": "Tiến công dãy đồi phía đông phân khu Trung tâm, tiến sát sân bay Mường Thanh và cắt đứt tiếp tế hàng không Pháp – Mỹ.",
+            "sgkFact": "SGK tr. 84: Siết chặt vòng vây sau đợt 1 và đợt 2, triệt đường tiếp tế duy nhất của địch."
+          },
+          {
+            "sceneId": "b16-c3-b3",
+            "beatType": "Hậu quả",
+            "title": "Đợt 3 (1 – 7/5/1954): 17 giờ 30 phút bắt sống tướng Đờ Ca-xtơ-ri",
+            "mood": "hy vọng",
+            "narration": "Đúng 17 giờ 30 phút ngày 7 – 5 – 1954, tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp bị bắt sống; cờ Quyết chiến quyết thắng tung bay.",
+            "sgkFact": "SGK tr. 84, 86: Kết thúc thắng lợi 56 ngày đêm chiến dịch Điện Biên Phủ."
+          }
+        ]
+      },
+      {
+        "id": "b16-ch4",
+        "chapterNumber": 4,
+        "title": "Chiến thắng ngoại giao tại Hội nghị Giơ-ne-vơ",
+        "timeLabel": "8 – 5 đến 21 – 7 – 1954",
+        "sectionId": "sec-4",
+        "beats": [
+          {
+            "sceneId": "b16-c4-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Ngày 8 – 5 – 1954 mở bàn đàm phán Đông Dương tại Giơ-ne-vơ",
+            "mood": "nghiêm túc",
+            "narration": "Chỉ một ngày sau chiến thắng Điện Biên Phủ, Hội nghị Giơ-ne-vơ (Thuỵ Sỹ) bắt đầu thảo luận lập lại hoà bình ở Đông Dương.",
+            "sgkFact": "SGK tr. 84: Chiến thắng quân sự tạo thế mạnh quyết định trên bàn ngoại giao."
+          },
+          {
+            "sceneId": "b16-c4-b2",
+            "beatType": "Diễn biến",
+            "title": "Sáng ngày 21 – 7 – 1954 kí Hiệp định Giơ-ne-vơ về Đông Dương",
+            "mood": "hào hứng",
+            "narration": "Gồm Tuyên bố 13 điều và 3 Hiệp định đình chỉ chiến sự: công nhận độc lập, chủ quyền, toàn vẹn lãnh thổ; giới tuyến tạm thời vĩ tuyến 17; tháng 7 – 1956 tổng tuyển cử.",
+            "sgkFact": "SGK tr. 84: Hình 16.5 ngày đàm phán cuối cùng 20 – 7 – 1954."
+          },
+          {
+            "sceneId": "b16-c4-b3",
+            "beatType": "Hậu quả",
+            "title": "Cơ sở pháp lí quốc tế chấm dứt chiến tranh xâm lược của Pháp",
+            "mood": "hy vọng",
+            "narration": "Chấm dứt chiến tranh xâm lược của thực dân Pháp tại ba nước Đông Dương và ghi nhận các quyền dân tộc cơ bản.",
+            "sgkFact": "SGK tr. 84: Văn kiện pháp lí quốc tế mang ý nghĩa lịch sử sâu sắc."
+          }
+        ]
+      },
+      {
+        "id": "b16-ch5",
+        "chapterNumber": 5,
+        "title": "Nguyên nhân thắng lợi và tầm vóc lịch sử toàn cầu",
+        "timeLabel": "1945 – 1954",
+        "sectionId": "sec-5",
+        "beats": [
+          {
+            "sceneId": "b16-c5-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Ba cội nguồn làm nên chiến thắng 9 năm kháng chiến",
+            "mood": "nghiêm túc",
+            "narration": "Lãnh đạo của Đảng và Chủ tịch Hồ Chí Minh, tài chỉ huy của Đại tướng Võ Nguyên Giáp, sức mạnh toàn dân và đoàn kết quốc tế.",
+            "sgkFact": "SGK tr. 85: Hình 16.6 tranh Pa-nô-ra-ma Toàn dân ra trận và tiểu sử Đại tướng Võ Nguyên Giáp."
+          },
+          {
+            "sceneId": "b16-c5-b2",
+            "beatType": "Diễn biến",
+            "title": "Chấm dứt gần một thế kỉ đô hộ, giải phóng miền Bắc",
+            "mood": "hào hứng",
+            "narration": "Miền Bắc bước vào xây dựng chủ nghĩa xã hội và trở thành hậu phương lớn cho sự nghiệp thống nhất đất nước.",
+            "sgkFact": "SGK tr. 85: Bước ngoặt vĩ đại của lịch sử dân tộc Việt Nam."
+          },
+          {
+            "sceneId": "b16-c5-b3",
+            "beatType": "Hậu quả",
+            "title": "Mở đầu sự tan rã hệ thống thuộc địa thực dân toàn cầu",
+            "mood": "hy vọng",
+            "narration": "Cổ vũ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh; xuất hiện động từ \"dienbienphuer\" tại Bắc Phi.",
+            "sgkFact": "SGK tr. 85–86: Biểu tượng \"Điện Biên Phủ – Việt Nam\" vang vọng khắp năm châu."
+          }
+        ]
+      }
+    ],
+    "coverImage": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+    "povConfig": {
+      "filmTitle": "Nhật ký của Minh Tuấn: Tiến tới Điện Biên Phủ & Hiệp định Giơ-ne-vơ (1951–1954)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 17,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 8,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Nguyễn Minh Tuấn",
+        "role": "Chiến sĩ dân công hỏa tuyến vượt đèo Pha Đin",
+        "era": "1951–1954",
+        "location": "Việt Bắc, Tây Bắc & Điện Biên Phủ"
+      },
+      "scenes": [
+        {
+          "year": "Tháng 7 – 1950",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 7 – 1950, tôi chứng kiến Cải cách giáo dục phổ thông sang hệ thống 9 năm phục vụ kháng chiến kiến quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 7 – 1950, tôi chứng kiến Cải cách giáo dục phổ thông sang hệ thống 9 năm phục vụ kháng chiến kiến quốc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Tháng 7 – 1950",
+            "subtext": "Cải cách giáo dục phổ thông sang hệ thống 9 năm phục vụ kháng chiến kiến q"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Tháng 7 – 1950",
+              "detail": "Tiếp nối chiến thắng Biên giới 1950, quân ta liên tiếp thắng lợi ở Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng 2 – 1951",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 2 – 1951, tôi chứng kiến Đại hội II tại Chiêm Hoá (Tuyên Quang) đổi tên Đảng thành Đảng Lao động Việt Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 2 – 1951, tôi chứng kiến Đại hội II tại Chiêm Hoá (Tuyên Quang) đổi tên Đảng thành Đảng Lao động Việt Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/atk-dinh-hoa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Tháng 2 – 1951",
+            "subtext": "Đại hội II tại Chiêm Hoá (Tuyên Quang) đổi tên Đảng thành Đảng Lao động Vi"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng 2 – 1951",
+              "detail": "Tháng 2 – 1951, Đại hội đại biểu lần thứ II của Đảng họp tại Chiêm Hoá, Tuyên Quang, quyết định đưa Đảng ra hoạt động công khai với tên mới là Đảng Lao động Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+          "durationSec": 11
+        },
+        {
+          "year": "1951 – 1953",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 1951 – 1953, tôi chứng kiến Chiến thắng Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953); Đại hội Chiến sĩ thi đua (1952). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 1951 – 1953, tôi chứng kiến Chiến thắng Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953); Đại hội Chiến sĩ thi đua (1952). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/deo-pha-din/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "1951 – 1953",
+            "subtext": "Chiến thắng Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953); Đại hội Ch"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo súng ba-dô-ca, súng SKZ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng 5 – 1953",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 5 – 1953, tôi chứng kiến Tướng Na-va đề ra kế hoạch Na-va nhằm \"kết thúc chiến tranh trong danh dự\". Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 5 – 1953, tôi chứng kiến Tướng Na-va đề ra kế hoạch Na-va nhằm \"kết thúc chiến tranh trong danh dự\". Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dien-bien-phu/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "Tháng 5 – 1953",
+            "subtext": "Tướng Na-va đề ra kế hoạch Na-va nhằm \"kết thúc chiến tranh trong danh dự\""
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1951 – 1953",
+              "detail": "Tháng 5 – 1953, tướng Na-va sang làm Tổng chỉ huy quân Pháp ở Đông Dương, đề ra kế hoạch tập trung chủ lực nhằm \"kết thúc chiến tranh trong danh dự\".",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng 9 – 1953",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 9 – 1953, tôi chứng kiến Đề ra chiến lược Đông – Xuân 1953 – 1954 buộc Pháp phân tán lực lượng. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 9 – 1953, tôi chứng kiến Đề ra chiến lược Đông – Xuân 1953 – 1954 buộc Pháp phân tán lực lượng. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hien-luong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "Tháng 9 – 1953",
+            "subtext": "Đề ra chiến lược Đông – Xuân 1953 – 1954 buộc Pháp phân tán lực lượng"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng 5 – 1953",
+              "detail": "Pháp tập trung quân về Điện Biên Phủ, lúc cao nhất lên tới 16 200 quân, coi đây là \"một pháo đài không thể xâm phạm\". Tháng 12 – 1953, Trung ương Đảng và Chính phủ quyết định mở chiến dịch Điện Biên Phủ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng 12 – 1953",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 12 – 1953, tôi chứng kiến Thông qua Luật cải cách ruộng đất; quyết định mở chiến dịch Điện Biên Phủ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc Tháng 12 – 1953, tôi chứng kiến Thông qua Luật cải cách ruộng đất; quyết định mở chiến dịch Điện Biên Phủ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Tháng 12 – 1953",
+            "subtext": "Thông qua Luật cải cách ruộng đất; quyết định mở chiến dịch Điện Biên Phủ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục hệ 9 năm giúp đến 1954 tiểu học tăng 130%, trung học tăng 300%.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+          "durationSec": 11
+        },
+        {
+          "year": "13 – 3 đến 17 – 3 – 1954",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 13 – 3 đến 17 – 3 – 1954, tôi chứng kiến Đợt 1 Điện Biên Phủ: chiếm cứ điểm Him Lam và phân khu Bắc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 13 – 3 đến 17 – 3 – 1954, tôi chứng kiến Đợt 1 Điện Biên Phủ: chiếm cứ điểm Him Lam và phân khu Bắc. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "13 – 3 đến 17 – 3 – 1954",
+            "subtext": "Đợt 1 Điện Biên Phủ: chiếm cứ điểm Him Lam và phân khu Bắc"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Tháng 9 – 1953",
+              "detail": "Chiều ngày 13 – 3 – 1954, pháo binh Quân đội nhân dân Việt Nam nổ súng tiến công cứ điểm Him Lam, mở màn chiến dịch.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+          "durationSec": 11
+        },
+        {
+          "year": "30 – 3 đến 26 – 4 – 1954",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 30 – 3 đến 26 – 4 – 1954, tôi chứng kiến Đợt 2 Điện Biên Phủ: đánh đồi A1, C1, cắt đứt tiếp tế hàng không sân bay Mường Thanh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 30 – 3 đến 26 – 4 – 1954, tôi chứng kiến Đợt 2 Điện Biên Phủ: đánh đồi A1, C1, cắt đứt tiếp tế hàng không sân bay Mường Thanh. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/atk-dinh-hoa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "30 – 3 đến 26 – 4 – 1954",
+            "subtext": "Đợt 2 Điện Biên Phủ: đánh đồi A1, C1, cắt đứt tiếp tế hàng không sân bay M"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng 12 – 1953",
+              "detail": "17 giờ 30 phút, ngày 7 – 5 – 1954: Tướng Đờ Ca-xtơ-ri và toàn bộ Bộ Tham mưu quân Pháp bị bắt sống; chiến dịch Điện Biên Phủ kết thúc thắng lợi.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+          "durationSec": 11
+        },
+        {
+          "year": "1 – 5 đến 7 – 5 – 1954",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 1 – 5 đến 7 – 5 – 1954, tôi chứng kiến Đợt 3 Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri, kết thúc 56 ngày đêm toàn thắng.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 1 – 5 đến 7 – 5 – 1954, tôi chứng kiến Đợt 3 Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri, kết thúc 56 ngày đêm toàn thắng.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/deo-pha-din/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "1 – 5 đến 7 – 5 – 1954",
+            "subtext": "Đợt 3 Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+          "durationSec": 11
+        },
+        {
+          "year": "8 – 5 – 1954",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 8 – 5 – 1954, tôi chứng kiến Hội nghị Giơ-ne-vơ bắt đầu thảo luận lập lại hoà bình ở Đông Dương. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 8 – 5 – 1954, tôi chứng kiến Hội nghị Giơ-ne-vơ bắt đầu thảo luận lập lại hoà bình ở Đông Dương. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dien-bien-phu/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "8 – 5 – 1954",
+            "subtext": "Hội nghị Giơ-ne-vơ bắt đầu thảo luận lập lại hoà bình ở Đông Dương"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 13 – 3 đến 17 – 3 – 1954",
+              "detail": "Ngày 8 – 5 – 1954 (một ngày sau chiến thắng Điện Biên Phủ), Hội nghị quốc tế tại Giơ-ne-vơ (Thuỵ Sỹ) bắt đầu thảo luận chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+          "durationSec": 11
+        },
+        {
+          "year": "21 – 7 – 1954",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 21 – 7 – 1954, tôi chứng kiến Kí Hiệp định Giơ-ne-vơ về Đông Dương; lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời; tháng 7 – 1956 hiệp thương tổng tuyển cử.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước sang mốc 21 – 7 – 1954, tôi chứng kiến Kí Hiệp định Giơ-ne-vơ về Đông Dương; lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời; tháng 7 – 1956 hiệp thương tổng tuyển cử.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hien-luong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "21 – 7 – 1954",
+            "subtext": "Kí Hiệp định Giơ-ne-vơ về Đông Dương; lấy vĩ tuyến 17 làm giới tuyến quân "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 30 – 3 đến 26 – 4 – 1954",
+              "detail": "Sáng ngày 21 – 7 – 1954, kí Hiệp định Giơ-ne-vơ về Đông Dương; Pháp và các nước tham gia cam kết công nhận độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "Tháng 7 – 1950",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Nguyễn Minh Tuấn, Chiến sĩ dân công hỏa tuyến vượt đèo Pha Đin. Đẩy chiếc xe đạp thồ vượt dốc đèo Pha Đin dưới mưa rừng hướng về lòng chảo Điện Biên Phủ, tôi bắt đầu ghi chép lại giai đoạn 1951 – 1953. Tiếp nối chiến thắng Biên giới 1950, quân ta liên tiếp thắng lợi ở Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953). Về chính trị, tháng 2 – 1951 Đại hội II họp tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; năm 1952 tổ chức Đại hội Chiến sĩ thi đua toàn quốc lần thứ nhất; kĩ sư Trần Đại Nghĩa (về nước 1946) chế tạo súng ba-dô-ca, súng SKZ. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng 7 – 1950: Cải cách giáo dục phổ thông sang hệ thống 9 năm phục vụ kháng chiến kiến quốc. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 16. Cuộc kháng chiến chống thực dân Pháp kết thúc thắng lợi (1951 – 1954)\".",
+          "narration": "Tôi là Nguyễn Minh Tuấn, Chiến sĩ dân công hỏa tuyến vượt đèo Pha Đin. Đẩy chiếc xe đạp thồ vượt dốc đèo Pha Đin dưới mưa rừng hướng về lòng chảo Điện Biên Phủ, tôi bắt đầu ghi chép lại giai đoạn 1951 – 1953. Tiếp nối chiến thắng Biên giới 1950, quân ta liên tiếp thắng lợi ở Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953). Về chính trị, tháng 2 – 1951 Đại hội II họp tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; năm 1952 tổ chức Đại hội Chiến sĩ thi đua toàn quốc lần thứ nhất; kĩ sư Trần Đại Nghĩa (về nước 1946) chế tạo súng ba-dô-ca, súng SKZ. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng 7 – 1950: Cải cách giáo dục phổ thông sang hệ thống 9 năm phục vụ kháng chiến kiến quốc. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 16. Cuộc kháng chiến chống thực dân Pháp kết thúc thắng lợi (1951 – 1954)\".",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước vào 1951 – 1953, tôi chứng kiến bối cảnh dẫn tới 1. kháng chiến \"toàn diện\": thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953). Tiếp nối chiến thắng Biên giới 1950, quân ta liên tiếp thắng lợi ở Hoà Bình, Tây Bắc.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Tháng 7 – 1950",
+            "subtext": "Tiếp nối chiến thắng Biên giới 1950, quân ta liên tiếp thắng lợi ở Hoà Bình,"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Tháng 7 – 1950",
+              "detail": "Tiếp nối chiến thắng Biên giới 1950, quân ta liên tiếp thắng lợi ở Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+          "durationSec": 77
+        },
+        {
+          "year": "Tháng 2 – 1951",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953)",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1951 – 1953, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về kinh tế, tháng 12 – 1953 Quốc hội thông qua Luật cải cách ruộng đất; đến tháng 7 – 1954 thực hiện 5 đợt giảm tô và 1 đợt cải cách ruộng đất. Về văn hoá – giáo dục, cải cách giáo dục hệ 9 năm (từ tháng 7 – 1950) giúp đến năm 1954 học sinh tiểu học tăng 130%, trung học tăng 300%, cùng sự nở rộ của âm nhạc, thơ ca, hội hoạ kháng chiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 7 – 1950: Cải cách giáo dục phổ thông sang hệ thống 9 năm phục vụ kháng chiến kiến quốc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 2 – 1951: Đại hội II tại Chiêm Hoá (Tuyên Quang) đổi tên Đảng thành Đảng Lao động Việt Nam. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 4. Việt Nam từ năm 1945 đến năm 1991\".",
+          "narration": "Giữa tâm điểm của 1951 – 1953, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về kinh tế, tháng 12 – 1953 Quốc hội thông qua Luật cải cách ruộng đất; đến tháng 7 – 1954 thực hiện 5 đợt giảm tô và 1 đợt cải cách ruộng đất. Về văn hoá – giáo dục, cải cách giáo dục hệ 9 năm (từ tháng 7 – 1950) giúp đến năm 1954 học sinh tiểu học tăng 130%, trung học tăng 300%, cùng sự nở rộ của âm nhạc, thơ ca, hội hoạ kháng chiến. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 7 – 1950: Cải cách giáo dục phổ thông sang hệ thống 9 năm phục vụ kháng chiến kiến quốc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 2 – 1951: Đại hội II tại Chiêm Hoá (Tuyên Quang) đổi tên Đảng thành Đảng Lao động Việt Nam. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 4. Việt Nam từ năm 1945 đến năm 1991\".",
+          "quickSummaryNarration": "Giữa tâm điểm Tháng 2 – 1951, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Về kinh tế, tháng 12 – 1953 Quốc hội thông qua Luật cải cách ruộng đất; đến tháng 7 – 1954 thực hiện 5 đợt giảm tô và 1 đợt cải cách.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/atk-dinh-hoa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Tháng 2 – 1951",
+            "subtext": "Mốc Tháng 7 – 1950: Cải cách giáo dục phổ thông sang hệ thống 9 năm phục vụ "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng 2 – 1951",
+              "detail": "Tháng 2 – 1951, Đại hội đại biểu lần thứ II của Đảng họp tại Chiêm Hoá, Tuyên Quang, quyết định đưa Đảng ra hoạt động công khai với tên mới là Đảng Lao động Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo súng ba-dô-ca, súng SKZ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+          "durationSec": 79
+        },
+        {
+          "year": "Tháng 2 – 1951",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1951 – 1953, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo súng ba-dô-ca, súng SKZ. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hậu phương lớn mạnh toàn diện về chính trị, kinh tế, văn hoá – giáo dục, tạo thế và lực cho đòn quyết chiến. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Mô tả được những thắng lợi tiêu biểu của Việt Nam trên các mặt trận quân sự, kinh tế, văn hoá, ngoại giao trong giai đoạn 1951 – 1954.",
+          "narration": "Khi khép lại chặng đường 1951 – 1953, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo súng ba-dô-ca, súng SKZ. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Hậu phương lớn mạnh toàn diện về chính trị, kinh tế, văn hoá – giáo dục, tạo thế và lực cho đòn quyết chiến. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Mô tả được những thắng lợi tiêu biểu của Việt Nam trên các mặt trận quân sự, kinh tế, văn hoá, ngoại giao trong giai đoạn 1951 – 1954.",
+          "quickSummaryNarration": "Khép lại chặng Tháng 2 – 1951, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/deo-pha-din/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo súng ba-dô-ca, súng SKZ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2 – 1951 tại Chiêm Hoá, Tuyên Quang) đã đưa ra quyết định quan trọng nào? (Gợi ý thảo luận lớp học sau Chương 1. 1. Kháng chiến \"toàn diện\": Thắng lợi chính trị, kinh tế, văn hoá – giáo dục (1951 – 1953))",
+            "discussionHint": "Tháng 2 – 1951, Đại hội II tại Chiêm Hoá (Tuyên Quang) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam; kĩ sư Trần Đại Nghĩa chế tạo súng ba-dô-ca, súng SKZ.",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 0
+          },
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 1, trang 80–81",
+          "durationSec": 66
+        },
+        {
+          "year": "1951 – 1953",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. cuộc tiến công chiến lược đông – xuân 1953 – 1954 và chuẩn bị điện biên phủ, tôi — Nguyễn Minh Tuấn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 5 – 1953 đến đầu 3 – 1954. Tháng 5 – 1953, tướng Na-va sang làm Tổng chỉ huy quân Pháp ở Đông Dương, đề ra kế hoạch tập trung chủ lực nhằm \"kết thúc chiến tranh trong danh dự\". Tháng 9 – 1953, Trung ương Đảng và Chính phủ đề ra chiến lược Đông – Xuân 1953 – 1954: đánh vào những hướng quan trọng mà quân Pháp tương đối yếu, buộc địch bị động phân tán lực lượng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1951 – 1953: Chiến thắng Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953); Đại hội Chiến sĩ thi đua (1952).",
+          "narration": "Bước sang chương 2. cuộc tiến công chiến lược đông – xuân 1953 – 1954 và chuẩn bị điện biên phủ, tôi — Nguyễn Minh Tuấn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 5 – 1953 đến đầu 3 – 1954. Tháng 5 – 1953, tướng Na-va sang làm Tổng chỉ huy quân Pháp ở Đông Dương, đề ra kế hoạch tập trung chủ lực nhằm \"kết thúc chiến tranh trong danh dự\". Tháng 9 – 1953, Trung ương Đảng và Chính phủ đề ra chiến lược Đông – Xuân 1953 – 1954: đánh vào những hướng quan trọng mà quân Pháp tương đối yếu, buộc địch bị động phân tán lực lượng. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1951 – 1953: Chiến thắng Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953); Đại hội Chiến sĩ thi đua (1952).",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước vào 5 – 1953 đến đầu 3 – 1954, tôi chứng kiến bối cảnh dẫn tới 2. cuộc tiến công chiến lược đông – xuân 1953 – 1954 và chuẩn bị điện biên phủ. Tháng 5 – 1953, tướng Na-va sang làm Tổng chỉ huy quân Pháp ở.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dien-bien-phu/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "1951 – 1953",
+            "subtext": "Tháng 5 – 1953, tướng Na-va sang làm Tổng chỉ huy quân Pháp ở Đông Dương, đề"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1951 – 1953",
+              "detail": "Tháng 5 – 1953, tướng Na-va sang làm Tổng chỉ huy quân Pháp ở Đông Dương, đề ra kế hoạch tập trung chủ lực nhằm \"kết thúc chiến tranh trong danh dự\".",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+          "durationSec": 66
+        },
+        {
+          "year": "Tháng 5 – 1953",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 5 – 1953 đến đầu 3 – 1954, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Kế hoạch Na-va bước đầu phá sản; Pháp dồn quân về Điện Biên Phủ, lúc cao nhất tới 16 200 quân, coi là \"một pháo đài không thể xâm phạm\". Tháng 12 – 1953, ta quyết định mở chiến dịch Điện Biên Phủ; cả hậu phương với đoàn dân công xe đạp thồ dồn sức ra trận, hoàn tất chuẩn bị vào đầu tháng 3 – 1954. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1951 – 1953: Chiến thắng Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953); Đại hội Chiến sĩ thi đua (1952). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 5 – 1953: Tướng Na-va đề ra kế hoạch Na-va nhằm \"kết thúc chiến tranh trong danh dự\".",
+          "narration": "Giữa tâm điểm của 5 – 1953 đến đầu 3 – 1954, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Kế hoạch Na-va bước đầu phá sản; Pháp dồn quân về Điện Biên Phủ, lúc cao nhất tới 16 200 quân, coi là \"một pháo đài không thể xâm phạm\". Tháng 12 – 1953, ta quyết định mở chiến dịch Điện Biên Phủ; cả hậu phương với đoàn dân công xe đạp thồ dồn sức ra trận, hoàn tất chuẩn bị vào đầu tháng 3 – 1954. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1951 – 1953: Chiến thắng Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (1953); Đại hội Chiến sĩ thi đua (1952). Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 5 – 1953: Tướng Na-va đề ra kế hoạch Na-va nhằm \"kết thúc chiến tranh trong danh dự\".",
+          "quickSummaryNarration": "Giữa tâm điểm Tháng 5 – 1953, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Kế hoạch Na-va bước đầu phá sản; Pháp dồn quân về Điện Biên Phủ, lúc cao nhất tới 16 200 quân, coi là \"một pháo đài không thể xâm phạm\".",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hien-luong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "Tháng 5 – 1953",
+            "subtext": "Mốc 1951 – 1953: Chiến thắng Hoà Bình, Tây Bắc (1951 – 1952), Thượng Lào (19"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng 5 – 1953",
+              "detail": "Pháp tập trung quân về Điện Biên Phủ, lúc cao nhất lên tới 16 200 quân, coi đây là \"một pháo đài không thể xâm phạm\". Tháng 12 – 1953, Trung ương Đảng và Chính phủ quyết định mở chiến dịch Điện Biên Phủ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục hệ 9 năm giúp đến 1954 tiểu học tăng 130%, trung học tăng 300%.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+          "durationSec": 67
+        },
+        {
+          "year": "Tháng 5 – 1953",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 5 – 1953 đến đầu 3 – 1954, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục hệ 9 năm giúp đến 1954 tiểu học tăng 130%, trung học tăng 300%. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đông – Xuân 1953 – 1954 buộc Pháp phân tán, dồn 16 200 quân vào Điện Biên Phủ; toàn dân hướng về Tây Bắc. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Đến tháng 7 – 1954: Chính quyền cách mạng đã thực hiện 5 đợt giảm tô và 1 đợt cải cách ruộng đất tại một số xã thuộc vùng tự do.",
+          "narration": "Khi khép lại chặng đường 5 – 1953 đến đầu 3 – 1954, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục hệ 9 năm giúp đến 1954 tiểu học tăng 130%, trung học tăng 300%. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Đông – Xuân 1953 – 1954 buộc Pháp phân tán, dồn 16 200 quân vào Điện Biên Phủ; toàn dân hướng về Tây Bắc. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Đến tháng 7 – 1954: Chính quyền cách mạng đã thực hiện 5 đợt giảm tô và 1 đợt cải cách ruộng đất tại một số xã thuộc vùng tự do.",
+          "quickSummaryNarration": "Khép lại chặng Tháng 5 – 1953, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục hệ 9 năm giúp đến 1954 tiểu học tăng 130%, trung học tăng 300%.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Nhân vật lịch sử Trần Đại Nghĩa được SGK tr. 81 vinh danh với đóng góp nổi bật nào cho cuộc kháng chiến chống Pháp? (Gợi ý thảo luận lớp học sau Chương 2. 2. Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 và chuẩn bị Điện Biên Phủ)",
+            "discussionHint": "Tháng 12 – 1953 thông qua Luật cải cách ruộng đất (đến 7 – 1954 thực hiện 5 đợt giảm tô, 1 đợt cải cách ruộng đất); cải cách giáo dục hệ 9 năm giúp đến 1954 tiểu học tăng 130%, trung học tăng 300%.",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 1
+          },
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 82–83",
+          "durationSec": 71
+        },
+        {
+          "year": "Tháng 9 – 1953",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. 3. chiến dịch lịch sử điện biên phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954), tôi — Nguyễn Minh Tuấn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 13 – 3 đến 7 – 5 – 1954. Chiều ngày 13 – 3 – 1954, pháo binh Quân đội nhân dân Việt Nam nổ súng tiến công cứ điểm Him Lam, mở màn chiến dịch. Đợt 1 (13 – 3 đến 17 – 3 – 1954): chiếm Him Lam và phân khu Bắc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng 9 – 1953: Đề ra chiến lược Đông – Xuân 1953 – 1954 buộc Pháp phân tán lực lượng. Ghi chép thực tế quanh tôi cho thấy rõ: Sang năm 1953, chiến tranh Đông Dương kéo dài 8 năm, quân Pháp ngày càng lâm vào thế bị động.",
+          "narration": "Bước sang chương 3. 3. chiến dịch lịch sử điện biên phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954), tôi — Nguyễn Minh Tuấn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 13 – 3 đến 7 – 5 – 1954. Chiều ngày 13 – 3 – 1954, pháo binh Quân đội nhân dân Việt Nam nổ súng tiến công cứ điểm Him Lam, mở màn chiến dịch. Đợt 1 (13 – 3 đến 17 – 3 – 1954): chiếm Him Lam và phân khu Bắc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng 9 – 1953: Đề ra chiến lược Đông – Xuân 1953 – 1954 buộc Pháp phân tán lực lượng. Ghi chép thực tế quanh tôi cho thấy rõ: Sang năm 1953, chiến tranh Đông Dương kéo dài 8 năm, quân Pháp ngày càng lâm vào thế bị động.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước vào 13 – 3 đến 7 – 5 – 1954, tôi chứng kiến bối cảnh dẫn tới 3. chiến dịch lịch sử điện biên phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954). Chiều ngày 13 – 3 – 1954, pháo binh.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "Tháng 9 – 1953",
+            "subtext": "Chiều ngày 13 – 3 – 1954, pháo binh Quân đội nhân dân Việt Nam nổ súng tiến "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Tháng 9 – 1953",
+              "detail": "Chiều ngày 13 – 3 – 1954, pháo binh Quân đội nhân dân Việt Nam nổ súng tiến công cứ điểm Him Lam, mở màn chiến dịch.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+          "durationSec": 66
+        },
+        {
+          "year": "Tháng 12 – 1953",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954)",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 13 – 3 đến 7 – 5 – 1954, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đợt 2 (30 – 3 đến 26 – 4 – 1954): tiến công phía đông phân khu Trung tâm, đánh đồi A1, C1, tiến sát sân bay Mường Thanh, cắt đứt đường tiếp tế hàng không của Pháp – Mỹ. Đợt 3 (1 – 5 đến 7 – 5 – 1954): tiến công khu trung tâm Mường Thanh và phân khu Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 9 – 1953: Đề ra chiến lược Đông – Xuân 1953 – 1954 buộc Pháp phân tán lực lượng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 12 – 1953: Thông qua Luật cải cách ruộng đất; quyết định mở chiến dịch Điện Biên Phủ.",
+          "narration": "Giữa tâm điểm của 13 – 3 đến 7 – 5 – 1954, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Đợt 2 (30 – 3 đến 26 – 4 – 1954): tiến công phía đông phân khu Trung tâm, đánh đồi A1, C1, tiến sát sân bay Mường Thanh, cắt đứt đường tiếp tế hàng không của Pháp – Mỹ. Đợt 3 (1 – 5 đến 7 – 5 – 1954): tiến công khu trung tâm Mường Thanh và phân khu Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 9 – 1953: Đề ra chiến lược Đông – Xuân 1953 – 1954 buộc Pháp phân tán lực lượng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 12 – 1953: Thông qua Luật cải cách ruộng đất; quyết định mở chiến dịch Điện Biên Phủ.",
+          "quickSummaryNarration": "Giữa tâm điểm Tháng 12 – 1953, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Đợt 2 (30 – 3 đến 26 – 4 – 1954): tiến công phía đông phân khu Trung tâm, đánh đồi A1, C1, tiến sát sân bay Mường Thanh, cắt đứt đường.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/atk-dinh-hoa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "Tháng 12 – 1953",
+            "subtext": "Mốc Tháng 9 – 1953: Đề ra chiến lược Đông – Xuân 1953 – 1954 buộc Pháp phân "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng 12 – 1953",
+              "detail": "17 giờ 30 phút, ngày 7 – 5 – 1954: Tướng Đờ Ca-xtơ-ri và toàn bộ Bộ Tham mưu quân Pháp bị bắt sống; chiến dịch Điện Biên Phủ kết thúc thắng lợi.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+          "durationSec": 66
+        },
+        {
+          "year": "Tháng 12 – 1953",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 13 – 3 đến 7 – 5 – 1954, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lúc 17 giờ 30 phút ngày 7 – 5 – 1954, sau 56 ngày đêm chiến đấu, tướng Đờ Ca-xtơ-ri và toàn bộ Bộ Tham mưu Pháp bị bắt sống, chiến dịch toàn thắng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: 56 ngày đêm qua 3 đợt tiến công; 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống Đờ Ca-xtơ-ri.",
+          "narration": "Khi khép lại chặng đường 13 – 3 đến 7 – 5 – 1954, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Lúc 17 giờ 30 phút ngày 7 – 5 – 1954, sau 56 ngày đêm chiến đấu, tướng Đờ Ca-xtơ-ri và toàn bộ Bộ Tham mưu Pháp bị bắt sống, chiến dịch toàn thắng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: 56 ngày đêm qua 3 đợt tiến công; 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống Đờ Ca-xtơ-ri.",
+          "quickSummaryNarration": "Khép lại chặng Tháng 12 – 1953, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/deo-pha-din/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tươn"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Trong chiến lược Đông – Xuân 1953 – 1954 (tháng 9 – 1953), Đảng và Chính phủ ta đã chọn cách đánh nào để làm phá sản kế hoạch Na-va? (Gợi ý thảo luận lớp học sau Chương 3. 3. Chiến dịch lịch sử Điện Biên Phủ qua 3 đợt tiến công (13 – 3 đến 7 – 5 – 1954))",
+            "discussionHint": "Chiến lược Đông – Xuân 1953 – 1954 đánh vào những hướng quan trọng Pháp tương đối yếu, buộc địch phân tán và phá sản bước đầu kế hoạch Na-va.",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 2
+          },
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 2, trang 83–84",
+          "durationSec": 66
+        },
+        {
+          "year": "13 – 3 đến 17 – 3 – 1954",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. 4. chiến thắng trên mặt trận ngoại giao: hiệp định giơ-ne-vơ (21 – 7 – 1954), tôi — Nguyễn Minh Tuấn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 8 – 5 đến 21 – 7 – 1954. Ngày 8 – 5 – 1954 (một ngày sau chiến thắng Điện Biên Phủ), Hội nghị quốc tế tại Giơ-ne-vơ (Thuỵ Sỹ) bắt đầu thảo luận chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 13 – 3 đến 17 – 3 – 1954: Đợt 1 Điện Biên Phủ: chiếm cứ điểm Him Lam và phân khu Bắc. Ghi chép thực tế quanh tôi cho thấy rõ: Đợt 2 (30 – 3 đến 26 – 4 – 1954): Tiến công phía đông phân khu Trung tâm, đánh đồi A1, C1, tiến sát sân bay Mường Thanh, cắt đứt đường tiếp tế hàng không của Pháp – Mỹ.",
+          "narration": "Bước sang chương 4. 4. chiến thắng trên mặt trận ngoại giao: hiệp định giơ-ne-vơ (21 – 7 – 1954), tôi — Nguyễn Minh Tuấn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 8 – 5 đến 21 – 7 – 1954. Ngày 8 – 5 – 1954 (một ngày sau chiến thắng Điện Biên Phủ), Hội nghị quốc tế tại Giơ-ne-vơ (Thuỵ Sỹ) bắt đầu thảo luận chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 13 – 3 đến 17 – 3 – 1954: Đợt 1 Điện Biên Phủ: chiếm cứ điểm Him Lam và phân khu Bắc. Ghi chép thực tế quanh tôi cho thấy rõ: Đợt 2 (30 – 3 đến 26 – 4 – 1954): Tiến công phía đông phân khu Trung tâm, đánh đồi A1, C1, tiến sát sân bay Mường Thanh, cắt đứt đường tiếp tế hàng không của Pháp – Mỹ.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước vào 8 – 5 đến 21 – 7 – 1954, tôi chứng kiến bối cảnh dẫn tới 4. chiến thắng trên mặt trận ngoại giao: hiệp định giơ-ne-vơ (21 – 7 – 1954). Ngày 8 – 5 – 1954 (một ngày sau chiến thắng Điện Biên Phủ), Hội.",
+          "mood": "worried",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/dien-bien-phu/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "13 – 3 đến 17 – 3 – 1954",
+            "subtext": "Ngày 8 – 5 – 1954 (một ngày sau chiến thắng Điện Biên Phủ), Hội nghị quốc tế"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 13 – 3 đến 17 – 3 – 1954",
+              "detail": "Ngày 8 – 5 – 1954 (một ngày sau chiến thắng Điện Biên Phủ), Hội nghị quốc tế tại Giơ-ne-vơ (Thuỵ Sỹ) bắt đầu thảo luận chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+          "durationSec": 69
+        },
+        {
+          "year": "30 – 3 đến 26 – 4 – 1954",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 8 – 5 đến 21 – 7 – 1954, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Sáng ngày 21 – 7 – 1954, Hiệp định Giơ-ne-vơ về Đông Dương được kí kết gồm Tuyên bố 13 điều và ba Hiệp định đình chỉ chiến sự: công nhận độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam; lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời; tháng 7 – 1956 tiến hành hiệp thương tổng tuyển cử thống nhất dưới sự giám sát của Uỷ ban quốc tế. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 13 – 3 đến 17 – 3 – 1954: Đợt 1 Điện Biên Phủ: chiếm cứ điểm Him Lam và phân khu Bắc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 30 – 3 đến 26 – 4 – 1954: Đợt 2 Điện Biên Phủ: đánh đồi A1, C1, cắt đứt tiếp tế hàng không sân bay Mường Thanh.",
+          "narration": "Giữa tâm điểm của 8 – 5 đến 21 – 7 – 1954, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Sáng ngày 21 – 7 – 1954, Hiệp định Giơ-ne-vơ về Đông Dương được kí kết gồm Tuyên bố 13 điều và ba Hiệp định đình chỉ chiến sự: công nhận độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam; lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời; tháng 7 – 1956 tiến hành hiệp thương tổng tuyển cử thống nhất dưới sự giám sát của Uỷ ban quốc tế. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 13 – 3 đến 17 – 3 – 1954: Đợt 1 Điện Biên Phủ: chiếm cứ điểm Him Lam và phân khu Bắc. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 30 – 3 đến 26 – 4 – 1954: Đợt 2 Điện Biên Phủ: đánh đồi A1, C1, cắt đứt tiếp tế hàng không sân bay Mường Thanh.",
+          "quickSummaryNarration": "Giữa tâm điểm 30 – 3 đến 26 – 4 – 1954, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Sáng ngày 21 – 7 – 1954, Hiệp định Giơ-ne-vơ về Đông Dương được kí kết gồm Tuyên bố 13 điều và ba Hiệp định đình chỉ.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hien-luong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "30 – 3 đến 26 – 4 – 1954",
+            "subtext": "Mốc 13 – 3 đến 17 – 3 – 1954: Đợt 1 Điện Biên Phủ: chiếm cứ điểm Him Lam và "
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 30 – 3 đến 26 – 4 – 1954",
+              "detail": "Sáng ngày 21 – 7 – 1954, kí Hiệp định Giơ-ne-vơ về Đông Dương; Pháp và các nước tham gia cam kết công nhận độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\"; đoàn dân công xe đạp thồ biểu trưng cho sức mạnh toàn dân ra trận.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+          "durationSec": 75
+        },
+        {
+          "year": "30 – 3 đến 26 – 4 – 1954",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 8 – 5 đến 21 – 7 – 1954, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Hiệp định chấm dứt chiến tranh xâm lược của Pháp và tạo cơ sở pháp lí quốc tế ghi nhận các quyền dân tộc cơ bản. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\"; đoàn dân công xe đạp thồ biểu trưng cho sức mạnh toàn dân ra trận. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sáng ngày 21 – 7 – 1954 kí Hiệp định Giơ-ne-vơ, ghi nhận độc lập, chủ quyền, toàn vẹn lãnh thổ Việt Nam. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Hình 16.4*: Quân đội Pháp thất trận.",
+          "narration": "Khi khép lại chặng đường 8 – 5 đến 21 – 7 – 1954, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Hiệp định chấm dứt chiến tranh xâm lược của Pháp và tạo cơ sở pháp lí quốc tế ghi nhận các quyền dân tộc cơ bản. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\"; đoàn dân công xe đạp thồ biểu trưng cho sức mạnh toàn dân ra trận. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sáng ngày 21 – 7 – 1954 kí Hiệp định Giơ-ne-vơ, ghi nhận độc lập, chủ quyền, toàn vẹn lãnh thổ Việt Nam. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Hình 16.4*: Quân đội Pháp thất trận.",
+          "quickSummaryNarration": "Khép lại chặng 30 – 3 đến 26 – 4 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\"; đoàn dân công xe đạp thồ biểu trưng cho.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\";"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\"; đoàn dân công xe đạp thồ biểu trưng cho sức mạnh toàn dân ra trận.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Trong chiến dịch Điện Biên Phủ (1954), Đợt 2 (30 – 3 đến 26 – 4 – 1954) đạt bước ngoặt chiến thuật then chốt nào? (Gợi ý thảo luận lớp học sau Chương 4. 4. Chiến thắng trên mặt trận ngoại giao: Hiệp định Giơ-ne-vơ (21 – 7 – 1954))",
+            "discussionHint": "Pháp dồn 16 200 quân về Điện Biên Phủ, coi là \"pháo đài không thể xâm phạm\"; đoàn dân công xe đạp thồ biểu trưng cho sức mạnh toàn dân ra trận.",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 3, trang 84",
+          "durationSec": 67
+        },
+        {
+          "year": "1 – 5 đến 7 – 5 – 1954",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống pháp (1945 – 1954), tôi — Nguyễn Minh Tuấn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Ý nghĩa lịch sử (1945 – 1954). Thắng lợi bắt nguồn từ sự lãnh đạo sáng suốt của Đảng Lao động Việt Nam và Chủ tịch Hồ Chí Minh với đường lối kháng chiến đúng đắn; sự đóng góp to lớn của toàn dân và tinh thần chiến đấu quả cảm của Quân đội nhân dân Việt Nam dưới sự chỉ huy của Đại tướng Võ Nguyên Giáp; cùng liên minh chiến đấu ba nước Đông Dương và sự ủng hộ quốc tế. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1 – 5 đến 7 – 5 – 1954: Đợt 3 Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri, kết thúc 56 ngày đêm toàn thắng.",
+          "narration": "Bước sang chương 5. nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống pháp (1945 – 1954), tôi — Nguyễn Minh Tuấn — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Ý nghĩa lịch sử (1945 – 1954). Thắng lợi bắt nguồn từ sự lãnh đạo sáng suốt của Đảng Lao động Việt Nam và Chủ tịch Hồ Chí Minh với đường lối kháng chiến đúng đắn; sự đóng góp to lớn của toàn dân và tinh thần chiến đấu quả cảm của Quân đội nhân dân Việt Nam dưới sự chỉ huy của Đại tướng Võ Nguyên Giáp; cùng liên minh chiến đấu ba nước Đông Dương và sự ủng hộ quốc tế. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1 – 5 đến 7 – 5 – 1954: Đợt 3 Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri, kết thúc 56 ngày đêm toàn thắng.",
+          "quickSummaryNarration": "Tôi là Nguyễn Minh Tuấn: bước vào Ý nghĩa lịch sử (1945 – 1954), tôi chứng kiến bối cảnh dẫn tới 5. nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống pháp (1945 – 1954). Thắng lợi bắt nguồn từ sự lãnh đạo sáng suốt của Đảng Lao động.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-16-khang-chien-chong-phap-1951-1954.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "1 – 5 đến 7 – 5 – 1954",
+            "subtext": "Thắng lợi bắt nguồn từ sự lãnh đạo sáng suốt của Đảng Lao động Việt Nam và C"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1 – 5 đến 7 – 5 – 1954",
+              "detail": "Thắng lợi bắt nguồn từ sự lãnh đạo sáng suốt của Đảng Lao động Việt Nam và Chủ tịch Hồ Chí Minh với đường lối kháng chiến đúng đắn; sự đóng góp to lớn của toàn dân và tinh thần chiến đấu quả cảm của Quân đội nhân dân Việt Nam dưới sự chỉ huy của Đại tướng Võ Nguyên Giáp; cùng liên minh chiến đấu ba nước Đông Dương và sự ủng hộ quốc tế.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "durationSec": 70
+        },
+        {
+          "year": "8 – 5 – 1954",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954)",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Ý nghĩa lịch sử (1945 – 1954), tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Thắng lợi chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc làm hậu phương cho miền Nam, đồng thời giáng đòn mạnh vào chủ nghĩa đế quốc, mở đầu sự tan rã của hệ thống thuộc địa thực dân và cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1 – 5 đến 7 – 5 – 1954: Đợt 3 Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri, kết thúc 56 ngày đêm toàn thắng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 8 – 5 – 1954: Hội nghị Giơ-ne-vơ bắt đầu thảo luận lập lại hoà bình ở Đông Dương.",
+          "narration": "Giữa tâm điểm của Ý nghĩa lịch sử (1945 – 1954), tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Thắng lợi chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc làm hậu phương cho miền Nam, đồng thời giáng đòn mạnh vào chủ nghĩa đế quốc, mở đầu sự tan rã của hệ thống thuộc địa thực dân và cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1 – 5 đến 7 – 5 – 1954: Đợt 3 Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri, kết thúc 56 ngày đêm toàn thắng. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 8 – 5 – 1954: Hội nghị Giơ-ne-vơ bắt đầu thảo luận lập lại hoà bình ở Đông Dương.",
+          "quickSummaryNarration": "Giữa tâm điểm 8 – 5 – 1954, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Thắng lợi chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc làm hậu phương cho miền Nam, đồng thời giáng đòn mạnh vào chủ nghĩa đế quốc.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/atk-dinh-hoa/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "8 – 5 – 1954",
+            "subtext": "Mốc 1 – 5 đến 7 – 5 – 1954: Đợt 3 Điện Biên Phủ: 17 giờ 30 phút ngày 7 – 5 –"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 8 – 5 – 1954",
+              "detail": "Chấm dứt gần một thế kỉ thực dân Pháp đô hộ Việt Nam... mở đầu sự tan rã của hệ thống thuộc địa chủ nghĩa thực dân trên thế giới.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "durationSec": 70
+        },
+        {
+          "year": "21 – 7 – 1954",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Ý nghĩa lịch sử (1945 – 1954), tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc và mở đầu sự tan rã hệ thống thuộc địa thực dân. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Hình 16.6*: *Toàn dân ra trận* (tranh Pa-nô-ra-ma (Panorama), Bảo tàng Chiến thắng lịch sử Điện Biên Phủ).",
+          "narration": "Khi khép lại chặng đường Ý nghĩa lịch sử (1945 – 1954), tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Chấm dứt gần một thế kỉ Pháp đô hộ, giải phóng miền Bắc và mở đầu sự tan rã hệ thống thuộc địa thực dân. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Hình 16.6*: *Toàn dân ra trận* (tranh Pa-nô-ra-ma (Panorama), Bảo tàng Chiến thắng lịch sử Điện Biên Phủ).",
+          "quickSummaryNarration": "Khép lại chặng 21 – 7 – 1954, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/deo-pha-din/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Nội dung quan trọng nhất thể hiện thắng lợi ngoại giao của Việt Nam trong Hiệp định Giơ-ne-vơ về Đông Dương (sáng 21 – 7 – 1954) là gì? (Gợi ý thảo luận lớp học sau Chương 5. 5. Nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Pháp (1945 – 1954))",
+            "discussionHint": "Chiến dịch Điện Biên Phủ diễn ra 56 ngày đêm qua 3 đợt (13/3–17/3; 30/3–26/4; 1/5–7/5/1954); 17 giờ 30 phút ngày 7 – 5 – 1954 bắt sống tướng Đờ Ca-xtơ-ri và Bộ Tham mưu Pháp.",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 4
+          },
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 16, mục 4, trang 85–86",
+          "durationSec": 66
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 17,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 8,
+    "totalMin": 40
+  }
+}

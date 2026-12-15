@@ -1,0 +1,1926 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "khang-chien-mong-nguyen-vuon-khong",
+  "title": "Kháng chiến chống Mông – Nguyên (1285 – 1288)",
+  "grade": "Khối 11",
+  "textbook": "Việt Nam sử lược (Trần Trọng Kim)",
+  "era": "1285-1288",
+  "revision": 4,
+  "timeline": [
+    {
+      "year": "Năm 1284",
+      "event": "Hội nghị Diên Hồng",
+      "sectionId": "mn-1",
+      "timeLabel": "Năm 1284"
+    },
+    {
+      "year": "Đầu năm 1285",
+      "event": "Rời Thăng Long, giữ lực lượng",
+      "sectionId": "mn-2",
+      "timeLabel": "Đầu năm 1285"
+    },
+    {
+      "year": "Năm 1287",
+      "event": "Quân Nguyên trở lại cùng đoàn thuyền lương",
+      "sectionId": "mn-3",
+      "timeLabel": "Năm 1287"
+    },
+    {
+      "year": "Cuối năm 1287",
+      "event": "Trận Vân Đồn: cướp thuyền lương",
+      "sectionId": "mn-4",
+      "timeLabel": "Cuối năm 1287"
+    },
+    {
+      "year": "Tháng ba năm Mậu Tý (1288)",
+      "event": "Cọc gỗ và thủy triều trên sông Bạch Đằng",
+      "sectionId": "mn-5",
+      "timeLabel": "Tháng ba năm Mậu Tý (1288)"
+    },
+    {
+      "year": "Tháng ba năm Mậu Tý (1288)",
+      "event": "Thủy quân Nguyên tan vỡ",
+      "sectionId": "mn-6",
+      "timeLabel": "Tháng ba năm Mậu Tý (1288)"
+    }
+  ],
+  "scenes3D": [
+    {
+      "id": "khang-chien-mong-nguyen-vuon-khong-scene-main",
+      "title": "Kháng chiến chống Mông – Nguyên (1285 – 1288)",
+      "terrain": "coast-river",
+      "kit": "premodern",
+      "hasRoutes": true,
+      "labelCount": 5,
+      "featureCount": 10
+    }
+  ],
+  "fallback2D": {
+    "mode": "interactive_map",
+    "coverImage": "lessons/khang-chien-mong-nguyen-vuon-khong.webp",
+    "summary": "Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+    "stepImages": [
+      "lessons/khang-chien-mong-nguyen-vuon-khong-step-1.webp",
+      "lessons/khang-chien-mong-nguyen-vuon-khong-step-2.webp",
+      "lessons/khang-chien-mong-nguyen-vuon-khong-step-3.webp",
+      "lessons/khang-chien-mong-nguyen-vuon-khong-step-4.webp",
+      "lessons/khang-chien-mong-nguyen-vuon-khong-step-5.webp",
+      "lessons/khang-chien-mong-nguyen-vuon-khong-step-6.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "mn-1",
+        "order": 0,
+        "timeLabel": "Năm 1284",
+        "title": "Hội nghị Diên Hồng",
+        "visualCue": "lessons/khang-chien-mong-nguyen-vuon-khong.webp",
+        "durationSec": 10,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Năm 1284, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+        "chapterCheckpoint": {
+          "prompt": "Ở điện Diên Hồng, vua Trần Nhân Tông hỏi các bô lão điều gì? (Gợi ý thảo luận lớp học sau Chương 1. Hội nghị Diên Hồng)",
+          "discussionHint": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 0
+        }
+      },
+      {
+        "id": "mn-2",
+        "order": 1,
+        "timeLabel": "Đầu năm 1285",
+        "title": "Rời Thăng Long, giữ lực lượng",
+        "visualCue": "atlas/photos/bach-dang/0.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu năm 1285, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Thượng hoàng cho rằng sau trận Vân Đồn “thế nó không tràng-cửu được nữa”? (Gợi ý thảo luận lớp học sau Chương 2. Rời Thăng Long, giữ lực lượng)",
+          "discussionHint": "Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 1
+        }
+      },
+      {
+        "id": "mn-3",
+        "order": 2,
+        "timeLabel": "Năm 1287",
+        "title": "Quân Nguyên trở lại cùng đoàn thuyền lương",
+        "visualCue": "atlas/photos/den-kiep-bac/0.webp",
+        "durationSec": 10,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Năm 1287, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+        "chapterCheckpoint": {
+          "prompt": "Ở sông Bạch Đằng, quân Trần dùng thủy triều như thế nào? (Gợi ý thảo luận lớp học sau Chương 3. Quân Nguyên trở lại cùng đoàn thuyền lương)",
+          "discussionHint": "Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287).",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 2
+        }
+      },
+      {
+        "id": "mn-4",
+        "order": 3,
+        "timeLabel": "Cuối năm 1287",
+        "title": "Trận Vân Đồn: cướp thuyền lương",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Cuối năm 1287, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền.",
+        "chapterCheckpoint": {
+          "prompt": "Nhà Trần hai lần rời bỏ Thăng Long. Theo em, đó là quyết định khó khăn ở điểm nào, và vì sao nó lại giúp thắng cuộc chiến? (Gợi ý thảo luận lớp học sau Chương 4. Trận Vân Đồn: cướp thuyền lương)",
+          "discussionHint": "Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "mn-5",
+        "order": 4,
+        "timeLabel": "Tháng ba năm Mậu Tý (1288)",
+        "title": "Cọc gỗ và thủy triều trên sông Bạch Đằng",
+        "visualCue": "landing/media/bach-dang-1288.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng ba năm Mậu Tý (1288), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác.",
+        "chapterCheckpoint": {
+          "prompt": "Ở điện Diên Hồng, vua Trần Nhân Tông hỏi các bô lão điều gì? (Gợi ý thảo luận lớp học sau Chương 5. Cọc gỗ và thủy triều trên sông Bạch Đằng)",
+          "discussionHint": "Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      },
+      {
+        "id": "mn-6",
+        "order": 5,
+        "timeLabel": "Tháng ba năm Mậu Tý (1288)",
+        "title": "Thủy quân Nguyên tan vỡ",
+        "visualCue": "landing/media/stakes.webp",
+        "durationSec": 10,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng ba năm Mậu Tý (1288), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu.",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Thượng hoàng cho rằng sau trận Vân Đồn “thế nó không tràng-cửu được nữa”? (Gợi ý thảo luận lớp học sau Chương 6. Thủy quân Nguyên tan vỡ)",
+          "discussionHint": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 5
+        }
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "mn-1",
+        "timeSec": 0,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "mn-2",
+        "timeSec": 10,
+        "zoom": 1.08,
+        "panX": 0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "mn-3",
+        "timeSec": 21,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "mn-4",
+        "timeSec": 31,
+        "zoom": 1.08,
+        "panX": 0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "mn-5",
+        "timeSec": 42,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "mn-6",
+        "timeSec": 53,
+        "zoom": 1.08,
+        "panX": 0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "mn-1",
+        "startSec": 0,
+        "endSec": 10,
+        "text": "Cả nước một lòng trước khi vào trận."
+      },
+      {
+        "sceneId": "mn-2",
+        "startSec": 10,
+        "endSec": 21,
+        "text": "Mất kinh thành nhưng giữ được triều đình và quân chủ lực."
+      },
+      {
+        "sceneId": "mn-3",
+        "startSec": 21,
+        "endSec": 31,
+        "text": "Một đạo quân lớn sống nhờ những con thuyền lương."
+      },
+      {
+        "sceneId": "mn-4",
+        "startSec": 31,
+        "endSec": 42,
+        "text": "Không đánh đoàn thuyền chiến đi trước, mà đánh đoàn thuyền lương đi sau."
+      },
+      {
+        "sceneId": "mn-5",
+        "startSec": 42,
+        "endSec": 53,
+        "text": "Thủy triều lên che bãi cọc; thủy triều xuống làm lộ bãi cọc."
+      },
+      {
+        "sceneId": "mn-6",
+        "startSec": 53,
+        "endSec": 63,
+        "text": "Trận Bạch Đằng kết thúc cuộc kháng chiến lần thứ hai."
+      }
+    ],
+    "narrationText": "Năm 1284, quân Nguyên sắp kéo sang. Vua Trần Nhân Tông sai sứ sang xin hoãn binh nhưng vua Nguyên không nghe. Vua bèn triệu các bô lão hội ở điện Diên Hồng để bàn nên hòa hay nên đánh; các bô lão đồng thanh xin đánh.\n\nNăm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long. Hưng Đạo Vương rước Thượng hoàng và vua ra khỏi kinh thành, để các tướng ở lại giữ thành. Quân Nguyên lấy được thành nhưng không bắt được vua, phải chia quân đuổi theo.\n\nNăm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang. Lần này nhà Nguyên sai Trương Văn Hổ theo đường biển chở lương sang cấp cho quân sĩ. Quân Trần lại rút khỏi Thăng Long; quân Nguyên đóng ở Vạn Kiếp, chờ lương.\n\nÔ Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh Dư ở Vân Đồn rồi đi trước. Khánh Dư thu nhặt thuyền bè, phục sẵn, đợi đoàn thuyền lương của Trương Văn Hổ đi sau. Thuyền lương bị phá và cướp hết.\n\nThiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạch Đằng rút về trước. Hưng Đạo Vương sai Nguyễn Khoái đẽo gỗ nhọn bịt sắt đóng giữa dòng sông, phục binh, đợi nước lên thì khiêu chiến nhử thuyền giặc qua bãi cọc, nước xuống thì quay lại đánh.\n\nThủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa. Ô Mã Nhi, Phàn Tiếp bị bắt. Trên bộ, Thoát Hoan rút qua ải Nội Bàng thì gặp phục binh của Phạm Ngũ Lão, quân sĩ tổn hại nặng.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "mn-q1",
+      "prompt": "Ở điện Diên Hồng, vua Trần Nhân Tông hỏi các bô lão điều gì?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "mn-1",
+      "options": [
+        {
+          "id": "mn-q1-a",
+          "text": "Nên hòa hay nên đánh quân Nguyên",
+          "isCorrect": true,
+          "explanation": "Các bô lão đều đồng thanh xin đánh; vua thấy dân một lòng nên quyết ý kháng cự."
+        },
+        {
+          "id": "mn-q1-b",
+          "text": "Nên dời đô về đâu",
+          "isCorrect": false,
+          "explanation": "Hội nghị bàn việc hòa hay đánh, không bàn việc dời đô."
+        },
+        {
+          "id": "mn-q1-c",
+          "text": "Nên chọn ai làm Tiết chế",
+          "isCorrect": false,
+          "explanation": "Hưng Đạo Vương đã được phong Tiết chế từ trước (tháng mười năm 1283)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "mn-q2",
+      "prompt": "Vì sao Thượng hoàng cho rằng sau trận Vân Đồn “thế nó không tràng-cửu được nữa”?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "mn-4",
+      "options": [
+        {
+          "id": "mn-q2-a",
+          "text": "Vì quân Nguyên trông cậy vào lương thảo, khí giới, mà thuyền lương đã bị cướp hết",
+          "isCorrect": true,
+          "explanation": "Mất lương, quân Nguyên ở Vạn Kiếp không thể đóng lâu, phải tính đường rút."
+        },
+        {
+          "id": "mn-q2-b",
+          "text": "Vì Thoát Hoan đã bị bắt ở Vân Đồn",
+          "isCorrect": false,
+          "explanation": "Thoát Hoan không có mặt ở Vân Đồn; ông chạy thoát về nước sau trận Bạch Đằng."
+        },
+        {
+          "id": "mn-q2-c",
+          "text": "Vì quân Nguyên đã mất hết chiến thuyền ở Vân Đồn",
+          "isCorrect": false,
+          "explanation": "Ô Mã Nhi vẫn còn thủy quân; chiến thuyền Nguyên bị phá ở Bạch Đằng năm 1288."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "mn-q3",
+      "prompt": "Ở sông Bạch Đằng, quân Trần dùng thủy triều như thế nào?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "mn-5",
+      "options": [
+        {
+          "id": "mn-q3-a",
+          "text": "Nước lên thì nhử thuyền giặc qua bãi cọc; nước xuống thì quay lại đánh",
+          "isCorrect": true,
+          "explanation": "Khi nước rút, thuyền Nguyên vướng cọc, đổ nghiêng đổ ngửa."
+        },
+        {
+          "id": "mn-q3-b",
+          "text": "Chờ nước lên thật cao rồi mới đóng cọc",
+          "isCorrect": false,
+          "explanation": "Cọc được đóng trước; nước lên để che bãi cọc."
+        },
+        {
+          "id": "mn-q3-c",
+          "text": "Không dựa vào thủy triều, chỉ dùng hỏa công",
+          "isCorrect": false,
+          "explanation": "Việt Nam sử lược mô tả rõ việc chờ thủy triều lên xuống."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "mn-q4",
+      "prompt": "Nhà Trần hai lần rời bỏ Thăng Long. Theo em, đó là quyết định khó khăn ở điểm nào, và vì sao nó lại giúp thắng cuộc chiến?",
+      "type": "open_discussion",
+      "bloomLevel": "understand",
+      "sectionId": "mn-2",
+      "guide": "Gợi mở: mất kinh thành là mất danh dự và nhà cửa của dân; đổi lại giữ được triều đình, quân chủ lực, kéo dài chiến tranh khi quân Nguyên “đường xa muôn dặm”, sống nhờ lương chở từ xa. Liên hệ với trận Vân Đồn.",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Việt Nam sử lược (Trần Trọng Kim)",
+    "reviewFlags": []
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 4,
+    "id": "khang-chien-mong-nguyen-vuon-khong",
+    "era": "1285-1288",
+    "atlasPlaceIds": [
+      "bach-dang",
+      "den-kiep-bac",
+      "hoang-thanh-thang-long"
+    ],
+    "factions": {
+      "a": {
+        "name": "Quân dân Đại Việt (nhà Trần)",
+        "color": "#a8412f"
+      },
+      "b": {
+        "name": "Quân Nguyên",
+        "color": "#3e5c76"
+      }
+    },
+    "title": "Kháng chiến chống Mông – Nguyên (1285 – 1288)",
+    "subtitle": "Rời kinh thành, cướp thuyền lương, phá giặc trên sông Bạch Đằng",
+    "commander": "Hưng Đạo Vương Trần Quốc Tuấn; vua Trần Nhân Tông, Thượng hoàng Trần Thánh Tông",
+    "opponent": "Quân Nguyên do Thoát Hoan chỉ huy; thủy quân Ô Mã Nhi, Phàn Tiếp; thuyền lương Trương Văn Hổ",
+    "year": "Năm Giáp Thân – Mậu Tý (1284 – 1288)",
+    "teacher": "Thầy Nguyễn Văn Hưng",
+    "class": "Lớp 11A1",
+    "date": "2026-11-05",
+    "subject": "Lịch sử",
+    "grade": "Khối 11",
+    "period": "Tiết 4 · 10:15 - 11:00 (45 phút)",
+    "objectives": "Trình bày các quyết định lớn của nhà Trần trong hai lần kháng chiến chống quân Nguyên (1285 và 1287 – 1288): hội nghị Diên Hồng, rời Thăng Long, cướp thuyền lương ở Vân Đồn, trận Bạch Đằng; giải thích vì sao đánh vào lương thực và lợi dụng thủy triều làm quân Nguyên suy yếu.",
+    "focusQuestion": "Vì sao nhà Trần không giữ Thăng Long đến cùng, và vì sao trận cướp thuyền lương ở Vân Đồn lại quan trọng trước trận Bạch Đằng?",
+    "status": "Nháp",
+    "isPilot": false,
+    "disclaimer": "Nội dung minh họa, chưa được chuyên gia duyệt",
+    "simulationDisclaimer": "ĐÂY LÀ MÔ PHỎNG DỰA TRÊN Ý KIẾN CỦA HỌC SINH VÀ SỰ KIỆN THỰC TẾ, KHÔNG PHẢI SỰ THẬT LỊCH SỬ. Thời gian, tổn thất và điểm thế trận đều là số minh họa từ giả định của bài học, không phải số liệu lịch sử.",
+    "introSummary": "Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+    "sections": [
+      {
+        "id": "mn-1",
+        "title": "Hội nghị Diên Hồng",
+        "narration": "Năm 1284, quân Nguyên sắp kéo sang. Vua Trần Nhân Tông sai sứ sang xin hoãn binh nhưng vua Nguyên không nghe. Vua bèn triệu các bô lão hội ở điện Diên Hồng để bàn nên hòa hay nên đánh; các bô lão đồng thanh xin đánh.",
+        "caption": "Cả nước một lòng trước khi vào trận.",
+        "timelineRange": 0.1,
+        "timeLabel": "Năm 1284",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "quote": "Nhân-tông thấy vậy, lập tức cho triệu cả các bô-lão dân-gian, hội tại điện Diên-hồng 延 洪 殿 để bàn xem nên hòa hay nên đánh. Các bô-lão đều đồng thanh xin đánh.",
+          "note": "Trước đó, theo cùng chương: vua “sai sứ mang đồ lễ sang Tàu, xin vua nhà Nguyên hoãn binh”, nhưng “Vua nhà Nguyên không nghe”.",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_VII"
+        }
+      },
+      {
+        "id": "mn-2",
+        "title": "Rời Thăng Long, giữ lực lượng",
+        "narration": "Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long. Hưng Đạo Vương rước Thượng hoàng và vua ra khỏi kinh thành, để các tướng ở lại giữ thành. Quân Nguyên lấy được thành nhưng không bắt được vua, phải chia quân đuổi theo.",
+        "caption": "Mất kinh thành nhưng giữ được triều đình và quân chủ lực.",
+        "timelineRange": 0.25,
+        "timeLabel": "Đầu năm 1285",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "quote": "Hưng-đạo-vương rước xa-giá Thượng-hoàng và vua ra ngoài Thăng-long, để các tướng ở lại giữ thành.",
+          "note": "Cùng chương nhận xét quân Nguyên “đường xa muôn dặm, núi sông cách-trở”, “chỉ hùng-mạnh được lúc đầu mà thôi”.",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_VII"
+        }
+      },
+      {
+        "id": "mn-3",
+        "title": "Quân Nguyên trở lại cùng đoàn thuyền lương",
+        "narration": "Năm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang. Lần này nhà Nguyên sai Trương Văn Hổ theo đường biển chở lương sang cấp cho quân sĩ. Quân Trần lại rút khỏi Thăng Long; quân Nguyên đóng ở Vạn Kiếp, chờ lương.",
+        "caption": "Một đạo quân lớn sống nhờ những con thuyền lương.",
+        "timelineRange": 0.4,
+        "timeLabel": "Năm 1287",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "quote": "Lại sai Vạn-hộ Trương văn Hổ 張 文 虎 theo đường bể tải hơn 17[2] vạn thạch lương sang cấp cho quân-sĩ.",
+          "note": "“[2]” là dấu chú thích của bản Wikisource, giữ nguyên. Cùng đoạn ghi Thoát Hoan đem “tất cả hơn 30 vạn quân”.",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_VIII"
+        }
+      },
+      {
+        "id": "mn-4",
+        "title": "Trận Vân Đồn: cướp thuyền lương",
+        "narration": "Ô Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh Dư ở Vân Đồn rồi đi trước. Khánh Dư thu nhặt thuyền bè, phục sẵn, đợi đoàn thuyền lương của Trương Văn Hổ đi sau. Thuyền lương bị phá và cướp hết.",
+        "caption": "Không đánh đoàn thuyền chiến đi trước, mà đánh đoàn thuyền lương đi sau.",
+        "timelineRange": 0.55,
+        "timeLabel": "Cuối năm 1287",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "quote": "Khánh Dư đổ quân ra đánh. Văn Hổ địch không nổi, bao nhiêu thuyền lương bị quân của Khánh Dư phá cướp mất cả, và bắt được khí-giới rất nhiều.",
+          "note": "Thượng hoàng nói sau trận này: « Quân Nguyên cốt trông cậy có lương-thảo khí-giới, nay đã bị ta cướp được cả rồi, thì thế nó không tràng-cửu được nữa. [...] »",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_VIII"
+        }
+      },
+      {
+        "id": "mn-5",
+        "title": "Cọc gỗ và thủy triều trên sông Bạch Đằng",
+        "narration": "Thiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạch Đằng rút về trước. Hưng Đạo Vương sai Nguyễn Khoái đẽo gỗ nhọn bịt sắt đóng giữa dòng sông, phục binh, đợi nước lên thì khiêu chiến nhử thuyền giặc qua bãi cọc, nước xuống thì quay lại đánh.",
+        "caption": "Thủy triều lên che bãi cọc; thủy triều xuống làm lộ bãi cọc.",
+        "timelineRange": 0.75,
+        "timeLabel": "Tháng ba năm Mậu Tý (1288)",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "quote": "kiếm gỗ đẽo nhọn bịt sắt đóng khắp giữaa giòng sông, rồi phục binh chờ đến lúc nào nước thủy-triều lên thì đem binh ra khiêu-chiến, nhử cho thuyền giặc qua chỗ đóng cọc. Hễ lúc nào nước thủy-triều xuống thì quay binh lại hết sức mà đánh.",
+          "note": "“giữaa” là lỗi chép của bản Wikisource, giữ nguyên.",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_VIII"
+        }
+      },
+      {
+        "id": "mn-6",
+        "title": "Thủy quân Nguyên tan vỡ",
+        "narration": "Thủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa. Ô Mã Nhi, Phàn Tiếp bị bắt. Trên bộ, Thoát Hoan rút qua ải Nội Bàng thì gặp phục binh của Phạm Ngũ Lão, quân sĩ tổn hại nặng.",
+        "caption": "Trận Bạch Đằng kết thúc cuộc kháng chiến lần thứ hai.",
+        "timelineRange": 1,
+        "timeLabel": "Tháng ba năm Mậu Tý (1288)",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "quote": "Trận Bạch-đằng-giang đánh vào tháng ba năm mậu-tí (1288) lấy được chiến-thuyền của quân Nguyên hơn 400 chiếc và bắt được quân-sĩ rất nhiều.",
+          "note": "Cùng mục: “Khi chạy đến khúc sông có cọc đóng thì nước thủy-triều đã rút xuống, thuyền của quân Nguyên vướng mắc phải cọc, đổ nghiêng đổ ngửa, đắm vỡ mất nhiều.”",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_I/Phần_III/Chương_VIII"
+        }
+      }
+    ],
+    "keyNotes": [
+      "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+      "Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh.",
+      "Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287).",
+      "Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền.",
+      "Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác."
+    ],
+    "privateNotes": "Sổ tay giáo viên:\n- Bài này gộp hai lần kháng chiến (1285 và 1287 – 1288); lần thứ nhất (năm 1258) không nằm trong mô phỏng. Nguồn chính: Việt Nam sử lược (Trần Trọng Kim; Wikisource), Quyển I Phần III Chương VII – VIII. Chưa đối chiếu Đại Việt sử ký toàn thư.\n- Id bài vẫn là “khang-chien-mong-nguyen-vuon-khong” để giữ liên kết cũ; nội dung không còn dựa vào cụm “vườn không nhà trống” vì chưa có trích dẫn nguyên văn.\n- Số liệu bước 5 (2 880 giờ, 1 500 tổn thất ước tính, 90 điểm) là minh họa.\n- Gợi ý thảo luận: so sánh “đánh vào lương” ở Vân Đồn với việc chặn đường tải lương ở Xương Giang (1427).",
+    "questions": [
+      {
+        "id": "mn-q1",
+        "text": "Ở điện Diên Hồng, vua Trần Nhân Tông hỏi các bô lão điều gì?",
+        "type": "multiple_choice",
+        "sectionId": "mn-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "mn-q1-a",
+            "text": "Nên hòa hay nên đánh quân Nguyên",
+            "isCorrect": true,
+            "explanation": "Các bô lão đều đồng thanh xin đánh; vua thấy dân một lòng nên quyết ý kháng cự."
+          },
+          {
+            "id": "mn-q1-b",
+            "text": "Nên dời đô về đâu",
+            "isCorrect": false,
+            "explanation": "Hội nghị bàn việc hòa hay đánh, không bàn việc dời đô."
+          },
+          {
+            "id": "mn-q1-c",
+            "text": "Nên chọn ai làm Tiết chế",
+            "isCorrect": false,
+            "explanation": "Hưng Đạo Vương đã được phong Tiết chế từ trước (tháng mười năm 1283)."
+          }
+        ]
+      },
+      {
+        "id": "mn-q2",
+        "text": "Vì sao Thượng hoàng cho rằng sau trận Vân Đồn “thế nó không tràng-cửu được nữa”?",
+        "type": "multiple_choice",
+        "sectionId": "mn-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "mn-q2-a",
+            "text": "Vì quân Nguyên trông cậy vào lương thảo, khí giới, mà thuyền lương đã bị cướp hết",
+            "isCorrect": true,
+            "explanation": "Mất lương, quân Nguyên ở Vạn Kiếp không thể đóng lâu, phải tính đường rút."
+          },
+          {
+            "id": "mn-q2-b",
+            "text": "Vì Thoát Hoan đã bị bắt ở Vân Đồn",
+            "isCorrect": false,
+            "explanation": "Thoát Hoan không có mặt ở Vân Đồn; ông chạy thoát về nước sau trận Bạch Đằng."
+          },
+          {
+            "id": "mn-q2-c",
+            "text": "Vì quân Nguyên đã mất hết chiến thuyền ở Vân Đồn",
+            "isCorrect": false,
+            "explanation": "Ô Mã Nhi vẫn còn thủy quân; chiến thuyền Nguyên bị phá ở Bạch Đằng năm 1288."
+          }
+        ]
+      },
+      {
+        "id": "mn-q3",
+        "text": "Ở sông Bạch Đằng, quân Trần dùng thủy triều như thế nào?",
+        "type": "multiple_choice",
+        "sectionId": "mn-5",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "mn-q3-a",
+            "text": "Nước lên thì nhử thuyền giặc qua bãi cọc; nước xuống thì quay lại đánh",
+            "isCorrect": true,
+            "explanation": "Khi nước rút, thuyền Nguyên vướng cọc, đổ nghiêng đổ ngửa."
+          },
+          {
+            "id": "mn-q3-b",
+            "text": "Chờ nước lên thật cao rồi mới đóng cọc",
+            "isCorrect": false,
+            "explanation": "Cọc được đóng trước; nước lên để che bãi cọc."
+          },
+          {
+            "id": "mn-q3-c",
+            "text": "Không dựa vào thủy triều, chỉ dùng hỏa công",
+            "isCorrect": false,
+            "explanation": "Việt Nam sử lược mô tả rõ việc chờ thủy triều lên xuống."
+          }
+        ]
+      },
+      {
+        "id": "mn-q4",
+        "text": "Nhà Trần hai lần rời bỏ Thăng Long. Theo em, đó là quyết định khó khăn ở điểm nào, và vì sao nó lại giúp thắng cuộc chiến?",
+        "type": "open_discussion",
+        "sectionId": "mn-2",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở: mất kinh thành là mất danh dự và nhà cửa của dân; đổi lại giữ được triều đình, quân chủ lực, kéo dài chiến tranh khi quân Nguyên “đường xa muôn dặm”, sống nhờ lương chở từ xa. Liên hệ với trận Vân Đồn."
+      }
+    ],
+    "baseline": {
+      "durationHours": 2880,
+      "casualties": 1500,
+      "positionScore": 90,
+      "ratingText": "Thủy quân Nguyên tan vỡ ở Bạch Đằng"
+    },
+    "simulation": {
+      "propsConfig": {
+        "palisade": true,
+        "tents": true,
+        "elephants": true,
+        "banners": true,
+        "fire": true,
+        "village": true,
+        "bamboo": true,
+        "river": true
+      },
+      "unitCounts": {
+        "aInfantry": 34,
+        "aSpecial": 8,
+        "bInfantry": 40,
+        "bArtillery": 10
+      },
+      "keyframes": [
+        {
+          "time": 0,
+          "preset": "overview"
+        },
+        {
+          "time": 0.4,
+          "preset": "follow_troops"
+        },
+        {
+          "time": 0.55,
+          "preset": "top_down"
+        },
+        {
+          "time": 0.8,
+          "preset": "close_up"
+        },
+        {
+          "time": 1,
+          "preset": "overview"
+        }
+      ],
+      "scene": {
+        "terrain": "coast-river",
+        "kit": "premodern",
+        "labels": [
+          {
+            "text": "Sông Bạch Đằng",
+            "at": [
+              -70,
+              -24
+            ]
+          },
+          {
+            "text": "Bãi cọc",
+            "at": [
+              6,
+              -30
+            ]
+          },
+          {
+            "text": "Ra biển",
+            "at": [
+              96,
+              18
+            ]
+          },
+          {
+            "text": "Hướng Vạn Kiếp",
+            "at": [
+              -96,
+              -62
+            ]
+          },
+          {
+            "text": "Phục binh",
+            "at": [
+              -14,
+              32
+            ]
+          }
+        ],
+        "features": [
+          {
+            "type": "river",
+            "points": [
+              [
+                -120,
+                -40
+              ],
+              [
+                -60,
+                -24
+              ],
+              [
+                0,
+                -12
+              ],
+              [
+                60,
+                0
+              ],
+              [
+                120,
+                14
+              ]
+            ],
+            "size": 26
+          },
+          {
+            "type": "stakes",
+            "points": [
+              [
+                -6,
+                -24
+              ],
+              [
+                18,
+                -4
+              ]
+            ],
+            "size": 6
+          },
+          {
+            "type": "hill",
+            "at": [
+              -30,
+              -66
+            ],
+            "size": 14
+          },
+          {
+            "type": "hill",
+            "at": [
+              40,
+              46
+            ],
+            "size": 12
+          },
+          {
+            "type": "forest",
+            "points": [
+              [
+                -50,
+                20
+              ],
+              [
+                10,
+                46
+              ]
+            ]
+          },
+          {
+            "type": "forest",
+            "points": [
+              [
+                10,
+                -70
+              ],
+              [
+                60,
+                -46
+              ]
+            ]
+          },
+          {
+            "type": "marsh",
+            "at": [
+              70,
+              -24
+            ],
+            "size": 12
+          },
+          {
+            "type": "camp",
+            "at": [
+              -16,
+              38
+            ],
+            "size": 18,
+            "faction": "a"
+          },
+          {
+            "type": "camp",
+            "at": [
+              34,
+              -52
+            ],
+            "size": 16,
+            "faction": "a"
+          },
+          {
+            "type": "village",
+            "at": [
+              -84,
+              52
+            ],
+            "size": 12
+          }
+        ],
+        "routes": [
+          {
+            "faction": "b",
+            "points": [
+              [
+                -116,
+                -38
+              ],
+              [
+                -60,
+                -24
+              ],
+              [
+                -4,
+                -12
+              ],
+              [
+                40,
+                -4
+              ]
+            ],
+            "from": 0.2,
+            "to": 0.7
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                60,
+                4
+              ],
+              [
+                30,
+                -2
+              ],
+              [
+                10,
+                -8
+              ]
+            ],
+            "from": 0.45,
+            "to": 0.6
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                -16,
+                32
+              ],
+              [
+                -6,
+                4
+              ],
+              [
+                4,
+                -10
+              ]
+            ],
+            "from": 0.72,
+            "to": 0.86
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                34,
+                -48
+              ],
+              [
+                24,
+                -24
+              ],
+              [
+                12,
+                -14
+              ]
+            ],
+            "from": 0.72,
+            "to": 0.86
+          }
+        ],
+        "formations": {
+          "a": {
+            "from": [
+              -14,
+              36
+            ],
+            "to": [
+              2,
+              -6
+            ]
+          },
+          "b": {
+            "from": [
+              -80,
+              -30
+            ],
+            "to": [
+              8,
+              -12
+            ]
+          }
+        },
+        "aSpecialKind": "boat",
+        "bSpecialKind": "boat"
+      },
+      "outcomes": {
+        "perfect": "Các lựa chọn của em trùng với cách nhà Trần đã làm: quân Nguyên mất lương, thủy quân tan vỡ ở Bạch Đằng.",
+        "positive": "Theo giả định của bài, quân dân Đại Việt vẫn thắng nhưng cuộc chiến kéo dài hơn và tổn thất nhiều hơn.",
+        "moderate": "Thế trận giằng co: quân Nguyên còn đủ lương và thuyền để đóng giữ lâu hơn.",
+        "challenging": "Thế trận khó khăn: quân chủ lực nhà Trần phải đối đầu trực diện với quân Nguyên đang lúc mạnh nhất."
+      }
+    },
+    "question": {
+      "character": {
+        "name": "Hưng Đạo Vương Trần Quốc Tuấn",
+        "dynasty": "Nhà Trần (1226 – 1400)",
+        "greeting": "Hỡi các em, những người đọc sử đời sau!",
+        "speech": "Ta đã rước vua ra khỏi kinh thành, để Khánh Dư đánh thuyền lương, rồi đợi thủy triều ở Bạch Đằng. Nếu các em đứng ở chỗ của ta, các em sẽ quyết định khác ở điểm nào?"
+      },
+      "originalLabel": "Cách của nhà Trần năm 1285 – 1288",
+      "variables": [
+        {
+          "id": "capital",
+          "title": "1. Khi quân Nguyên kéo đến Thăng Long",
+          "description": "Quân Nguyên đang lúc mạnh nhất, kéo đến chân thành.",
+          "options": [
+            {
+              "id": "leave",
+              "isOriginal": true,
+              "name": "Rước vua ra khỏi kinh thành, giữ quân chủ lực (cách gốc)",
+              "shortName": "Rời Thăng Long",
+              "desc": "Để lại một ít quân giữ thành, đưa triều đình và chủ lực đi nơi khác.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Việt Nam sử lược: Hưng Đạo Vương rước xa giá ra ngoài Thăng Long, để các tướng ở lại giữ thành."
+            },
+            {
+              "id": "hold",
+              "isOriginal": false,
+              "name": "Dồn quân chủ lực giữ Thăng Long đến cùng",
+              "shortName": "Giữ Thăng Long đến cùng",
+              "desc": "Không để kinh thành rơi vào tay đối phương.",
+              "timeDelta": -240,
+              "casualtyDelta": 1600,
+              "positionScoreDelta": -24,
+              "assumptions": "Giả định của bài: trận quyết chiến diễn ra sớm hơn, ở nơi và lúc quân Nguyên mạnh nhất; tổn thất rất lớn."
+            },
+            {
+              "id": "delay",
+              "isOriginal": false,
+              "name": "Tiếp tục xin hoãn binh, chưa đánh",
+              "shortName": "Xin hoãn binh",
+              "desc": "Cử thêm sứ, mong quân Nguyên dừng lại.",
+              "timeDelta": 480,
+              "casualtyDelta": 900,
+              "positionScoreDelta": -20,
+              "assumptions": "Thực tế vua Trần đã sai sứ xin hoãn binh và bị từ chối. Giả định của bài: thời gian chuẩn bị bị mất, quân Nguyên vẫn tiến."
+            }
+          ]
+        },
+        {
+          "id": "grain",
+          "title": "2. Khi đoàn thuyền lương Nguyên vượt biển sang",
+          "description": "Ô Mã Nhi đi trước dẹp đường, thuyền lương Trương Văn Hổ theo sau.",
+          "options": [
+            {
+              "id": "raid_grain",
+              "isOriginal": true,
+              "name": "Phục sẵn, đánh đoàn thuyền lương đi sau (cách gốc)",
+              "shortName": "Đánh thuyền lương",
+              "desc": "Để thủy quân chiến đi qua, dồn sức phá thuyền lương.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Việt Nam sử lược: Trần Khánh Dư phục quân đợi thuyền lương, “phá cướp mất cả”."
+            },
+            {
+              "id": "fight_fleet",
+              "isOriginal": false,
+              "name": "Dốc sức chặn thủy quân Ô Mã Nhi đi trước",
+              "shortName": "Chặn thủy quân Ô Mã Nhi",
+              "desc": "Đánh vào đoàn thuyền chiến mạnh nhất.",
+              "timeDelta": 720,
+              "casualtyDelta": 900,
+              "positionScoreDelta": -16,
+              "assumptions": "Giả định của bài: đối đầu thuyền chiến tốn nhiều lực lượng; đoàn thuyền lương có thể lọt qua, quân Nguyên đóng giữ lâu hơn."
+            },
+            {
+              "id": "let_pass",
+              "isOriginal": false,
+              "name": "Để cả đoàn đi qua, giữ lực lượng cho trận sau",
+              "shortName": "Để đoàn thuyền đi qua",
+              "desc": "Tránh giao chiến trên biển.",
+              "timeDelta": 1440,
+              "casualtyDelta": 600,
+              "positionScoreDelta": -22,
+              "assumptions": "Giả định của bài: quân Nguyên đủ lương, không phải rút sớm; chiến tranh kéo dài."
+            }
+          ]
+        },
+        {
+          "id": "bach_dang",
+          "title": "3. Khi thủy quân Nguyên rút theo sông Bạch Đằng",
+          "description": "Ô Mã Nhi, Phàn Tiếp đem thủy quân về trước.",
+          "options": [
+            {
+              "id": "stakes_tide",
+              "isOriginal": true,
+              "name": "Đóng cọc giữa dòng, chờ thủy triều, nhử rồi đánh (cách gốc)",
+              "shortName": "Cọc gỗ và thủy triều",
+              "desc": "Dùng bãi cọc và nước rút để thuyền đối phương mắc cạn.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Việt Nam sử lược: thuyền quân Nguyên “vướng mắc phải cọc, đổ nghiêng đổ ngửa”."
+            },
+            {
+              "id": "block_mid",
+              "isOriginal": false,
+              "name": "Dàn thuyền chặn giữa dòng, đánh trực diện",
+              "shortName": "Chặn giữa dòng",
+              "desc": "Đối đầu thuyền với thuyền, không chờ thủy triều.",
+              "timeDelta": 24,
+              "casualtyDelta": 1100,
+              "positionScoreDelta": -18,
+              "assumptions": "Giả định của bài: thủy quân Nguyên còn mạnh, trận đánh ngang sức; nhiều thuyền Nguyên thoát ra biển."
+            },
+            {
+              "id": "land_only",
+              "isOriginal": false,
+              "name": "Không đánh trên sông, chỉ phục kích đường bộ ở ải Nội Bàng",
+              "shortName": "Chỉ đánh trên bộ",
+              "desc": "Để thủy quân đi, dồn sức đánh đạo quân bộ.",
+              "timeDelta": 96,
+              "casualtyDelta": 500,
+              "positionScoreDelta": -14,
+              "assumptions": "Giả định của bài: đạo bộ binh bị đánh nặng, nhưng thủy quân Nguyên về được, chiến tranh có thể quay lại sớm."
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Cảm ơn các em đã thử đứng ở chỗ của nhà Trần. Mỗi lựa chọn đều có lí lẽ; ta cùng xem cái được và cái mất.",
+      "variableFeedbacks": {
+        "capital": {
+          "leave": "Em đã thấy điều khó thấy: mất kinh thành chưa phải là mất nước, nếu giữ được triều đình và quân chủ lực.",
+          "hold": "Giữ kinh thành là tấm lòng đáng quý; nhưng đánh ở nơi và lúc đối phương mạnh nhất thì cái giá rất đắt.",
+          "delay": "Tìm đường tránh chiến tranh là mong muốn chính đáng; nhà Trần cũng đã thử, và đối phương không chịu dừng."
+        },
+        "grain": {
+          "raid_grain": "Em đã đánh vào chỗ đối phương dựa vào nhiều nhất: một đạo quân lớn không thể đứng lâu khi thiếu lương.",
+          "fight_fleet": "Đánh vào đoàn thuyền chiến mạnh nhất cho thấy dũng khí; câu hỏi là ai sẽ ngăn đoàn thuyền lương.",
+          "let_pass": "Giữ sức cho trận sau là thận trọng; nhưng đủ lương thì đối phương cũng đủ thời gian."
+        },
+        "bach_dang": {
+          "stakes_tide": "Em đã biết mượn sức thiên nhiên: thủy triều và bãi cọc làm thay việc của hàng vạn quân.",
+          "block_mid": "Chặn giữa dòng là cách đánh can đảm; nhưng không có thủy triều giúp sức thì hai bên ngang nhau.",
+          "land_only": "Đánh trên bộ là chọn chỗ mình mạnh; cái giá là thủy quân đối phương còn nguyên."
+        }
+      },
+      "encouragingConclusion": "Nhà Trần thắng nhờ biết lúc nào nên lùi, đánh vào chỗ đối phương dựa vào, và mượn địa hình, thủy triều. Hãy tiếp tục đọc sử bằng câu hỏi “vì sao”."
+    },
+    "coverImage": "lessons/khang-chien-mong-nguyen-vuon-khong.webp",
+    "povConfig": {
+      "filmTitle": "Hào khí Đông A của Hữu Nghĩa: Vườn không nhà trống & Bạch Đằng (1285–1288)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 21,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 6,
+        "wrapupPracticeMin": 5,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Phạm Hữu Nghĩa",
+        "role": "Hương binh nhà Trần giữ thành Thăng Long & sông Bạch Đằng",
+        "era": "1285–1288",
+        "location": "Thăng Long, Tây Kết, Chương Dương & sông Bạch Đằng"
+      },
+      "scenes": [
+        {
+          "year": "Năm 1284",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Hội nghị Diên Hồng",
+          "firstPersonLine": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Năm 1284, tôi chứng kiến Năm 1284, quân Nguyên sắp kéo sang. Vua Trần Nhân Tông sai sứ sang xin hoãn binh nhưng vua Nguyên không nghe. Vua bèn triệu các bô lão hội ở điện Diên Hồng để bàn nên hòa hay nên đánh; các.",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Năm 1284, tôi chứng kiến Năm 1284, quân Nguyên sắp kéo sang. Vua Trần Nhân Tông sai sứ sang xin hoãn binh nhưng vua Nguyên không nghe. Vua bèn triệu các bô lão hội ở điện Diên Hồng để bàn nên hòa hay nên đánh; các.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/khang-chien-mong-nguyen-vuon-khong.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Năm 1284",
+            "subtext": "Năm 1284, quân Nguyên sắp kéo sang. Vua Trần Nhân Tông sai sứ sang xin hoã"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Năm 1284",
+              "detail": "Năm 1284, quân Nguyên sắp kéo sang.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 11
+        },
+        {
+          "year": "Đầu năm 1285",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Rời Thăng Long, giữ lực lượng",
+          "firstPersonLine": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Đầu năm 1285, tôi chứng kiến Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long. Hưng Đạo Vương rước Thượng hoàng và vua ra khỏi kinh thành, để các tướng ở lại giữ thành. Quân Nguyên lấy được thành nhưng không bắt được.",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Đầu năm 1285, tôi chứng kiến Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long. Hưng Đạo Vương rước Thượng hoàng và vua ra khỏi kinh thành, để các tướng ở lại giữ thành. Quân Nguyên lấy được thành nhưng không bắt được.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/bach-dang/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Đầu năm 1285",
+            "subtext": "Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long. Hưng Đạo Vư"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Năm 1284",
+              "detail": "Nhân-tông thấy vậy, lập tức cho triệu cả các bô-lão dân-gian, hội tại điện Diên-hồng 延 洪 殿 để bàn xem nên hòa hay nên đánh. Các bô-lão đều đồng thanh xin đánh.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 11
+        },
+        {
+          "year": "Năm 1287",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Quân Nguyên trở lại cùng đoàn thuyền lương",
+          "firstPersonLine": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Năm 1287, tôi chứng kiến Năm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang. Lần này nhà Nguyên sai Trương Văn Hổ theo đường biển chở lương sang cấp cho quân sĩ. Quân Trần lại rút khỏi Thăng Long; quân Nguyên đóng ở Vạn.",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Năm 1287, tôi chứng kiến Năm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang. Lần này nhà Nguyên sai Trương Văn Hổ theo đường biển chở lương sang cấp cho quân sĩ. Quân Trần lại rút khỏi Thăng Long; quân Nguyên đóng ở Vạn.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/den-kiep-bac/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Năm 1287",
+            "subtext": "Năm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang. Lần này nhà Nguyên sai "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 11
+        },
+        {
+          "year": "Cuối năm 1287",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Trận Vân Đồn: cướp thuyền lương",
+          "firstPersonLine": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Cuối năm 1287, tôi chứng kiến Ô Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh Dư ở Vân Đồn rồi đi trước. Khánh Dư thu nhặt thuyền bè, phục sẵn, đợi đoàn thuyền lương của Trương Văn Hổ đi.",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Cuối năm 1287, tôi chứng kiến Ô Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh Dư ở Vân Đồn rồi đi trước. Khánh Dư thu nhặt thuyền bè, phục sẵn, đợi đoàn thuyền lương của Trương Văn Hổ đi.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "Cuối năm 1287",
+            "subtext": "Ô Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Đầu năm 1285",
+              "detail": "Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng ba năm Mậu Tý (1288)",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Cọc gỗ và thủy triều trên sông Bạch Đằng",
+          "firstPersonLine": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Tháng ba năm Mậu Tý (1288), tôi chứng kiến Thiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạch Đằng rút về trước. Hưng Đạo Vương sai Nguyễn Khoái đẽo gỗ nhọn bịt sắt đóng giữa dòng sông, phục binh.",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Tháng ba năm Mậu Tý (1288), tôi chứng kiến Thiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạch Đằng rút về trước. Hưng Đạo Vương sai Nguyễn Khoái đẽo gỗ nhọn bịt sắt đóng giữa dòng sông, phục binh.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "landing/media/bach-dang-1288.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "Tháng ba năm Mậu Tý (1288)",
+            "subtext": "Thiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Đầu năm 1285",
+              "detail": "Hưng-đạo-vương rước xa-giá Thượng-hoàng và vua ra ngoài Thăng-long, để các tướng ở lại giữ thành.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng ba năm Mậu Tý (1288)",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Thủy quân Nguyên tan vỡ",
+          "firstPersonLine": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Tháng ba năm Mậu Tý (1288), tôi chứng kiến Thủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa. Ô Mã Nhi, Phàn Tiếp bị bắt. Trên bộ, Thoát Hoan rút qua ải Nội Bàng thì gặp phục binh của Phạm Ngũ Lão, quân.",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước sang mốc Tháng ba năm Mậu Tý (1288), tôi chứng kiến Thủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa. Ô Mã Nhi, Phàn Tiếp bị bắt. Trên bộ, Thoát Hoan rút qua ải Nội Bàng thì gặp phục binh của Phạm Ngũ Lão, quân.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "landing/media/stakes.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Tháng ba năm Mậu Tý (1288)",
+            "subtext": "Thủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa. Ô Mã Nhi"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "Năm 1284",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Hội nghị Diên Hồng",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Hội nghị Diên Hồng — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Phạm Hữu Nghĩa, Hương binh nhà Trần giữ thành Thăng Long & sông Bạch Đằng. Từ hội nghị Diên Hồng vang lời đồng thanh đánh giặc tới hàng cọc gỗ lim đóng kín lòng sông Bạch Đằng, tôi bắt đầu ghi chép lại giai đoạn Năm 1284. Năm 1284, quân Nguyên sắp kéo sang. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Năm 1284: Hội nghị Diên Hồng. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "narration": "Tôi là Phạm Hữu Nghĩa, Hương binh nhà Trần giữ thành Thăng Long & sông Bạch Đằng. Từ hội nghị Diên Hồng vang lời đồng thanh đánh giặc tới hàng cọc gỗ lim đóng kín lòng sông Bạch Đằng, tôi bắt đầu ghi chép lại giai đoạn Năm 1284. Năm 1284, quân Nguyên sắp kéo sang. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Năm 1284: Hội nghị Diên Hồng. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước vào Năm 1284, tôi chứng kiến bối cảnh dẫn tới hội nghị diên hồng. Năm 1284, quân Nguyên sắp kéo sang. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/khang-chien-mong-nguyen-vuon-khong.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Năm 1284",
+            "subtext": "Năm 1284, quân Nguyên sắp kéo sang."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Năm 1284",
+              "detail": "Năm 1284, quân Nguyên sắp kéo sang.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 69
+        },
+        {
+          "year": "Năm 1284",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Hội nghị Diên Hồng",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Hội nghị Diên Hồng — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Năm 1284, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Vua Trần Nhân Tông sai sứ sang xin hoãn binh nhưng vua Nguyên không nghe. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Năm 1284: Hội nghị Diên Hồng. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Nhân-tông thấy vậy, lập tức cho triệu cả các bô-lão dân-gian, hội tại điện Diên-hồng 延 洪 殿 để bàn xem nên hòa hay nên đánh. Các bô-lão đều đồng thanh xin đánh.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Cả nước một lòng trước khi vào trận.",
+          "narration": "Giữa tâm điểm của Năm 1284, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Vua Trần Nhân Tông sai sứ sang xin hoãn binh nhưng vua Nguyên không nghe. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Năm 1284: Hội nghị Diên Hồng. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Nhân-tông thấy vậy, lập tức cho triệu cả các bô-lão dân-gian, hội tại điện Diên-hồng 延 洪 殿 để bàn xem nên hòa hay nên đánh. Các bô-lão đều đồng thanh xin đánh.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Cả nước một lòng trước khi vào trận.",
+          "quickSummaryNarration": "Giữa tâm điểm Năm 1284, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Vua Trần Nhân Tông sai sứ sang xin hoãn binh nhưng vua Nguyên không nghe. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/bach-dang/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Năm 1284",
+            "subtext": "Mốc Năm 1284: Hội nghị Diên Hồng."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Năm 1284",
+              "detail": "Nhân-tông thấy vậy, lập tức cho triệu cả các bô-lão dân-gian, hội tại điện Diên-hồng 延 洪 殿 để bàn xem nên hòa hay nên đánh. Các bô-lão đều đồng thanh xin đánh.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 66
+        },
+        {
+          "year": "Năm 1284",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Hội nghị Diên Hồng",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Hội nghị Diên Hồng — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Năm 1284, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Vua bèn triệu các bô lão hội ở điện Diên Hồng để bàn nên hòa hay nên đánh; các bô lão đồng thanh xin đánh. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cả nước một lòng trước khi vào trận. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Nhân-tông thấy vậy, lập tức cho triệu cả các bô-lão dân-gian, hội tại điện Diên-hồng 延 洪 殿 để bàn xem nên hòa hay nên đánh. Các bô-lão đều đồng thanh xin đánh.”.",
+          "narration": "Khi khép lại chặng đường Năm 1284, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Vua bèn triệu các bô lão hội ở điện Diên Hồng để bàn nên hòa hay nên đánh; các bô lão đồng thanh xin đánh. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Cả nước một lòng trước khi vào trận. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Nhân-tông thấy vậy, lập tức cho triệu cả các bô-lão dân-gian, hội tại điện Diên-hồng 延 洪 殿 để bàn xem nên hòa hay nên đánh. Các bô-lão đều đồng thanh xin đánh.”.",
+          "quickSummaryNarration": "Khép lại chặng Năm 1284, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/den-kiep-bac/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự."
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Ở điện Diên Hồng, vua Trần Nhân Tông hỏi các bô lão điều gì? (Gợi ý thảo luận lớp học sau Chương 1. Hội nghị Diên Hồng)",
+            "discussionHint": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 0
+          },
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 77
+        },
+        {
+          "year": "Đầu năm 1285",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Rời Thăng Long, giữ lực lượng",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Rời Thăng Long, giữ lực lượng — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. rời thăng long, giữ lực lượng, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Đầu năm 1285. Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Đầu năm 1285: Rời Thăng Long, giữ lực lượng. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "narration": "Bước sang chương 2. rời thăng long, giữ lực lượng, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Đầu năm 1285. Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Đầu năm 1285: Rời Thăng Long, giữ lực lượng. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước vào Đầu năm 1285, tôi chứng kiến bối cảnh dẫn tới rời thăng long, giữ lực lượng. Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "Đầu năm 1285",
+            "subtext": "Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Đầu năm 1285",
+              "detail": "Năm 1285, quân Nguyên thế mạnh, kéo đến chân thành Thăng Long.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 66
+        },
+        {
+          "year": "Đầu năm 1285",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Rời Thăng Long, giữ lực lượng",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Rời Thăng Long, giữ lực lượng — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Đầu năm 1285, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hưng Đạo Vương rước Thượng hoàng và vua ra khỏi kinh thành, để các tướng ở lại giữ thành. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Đầu năm 1285: Rời Thăng Long, giữ lực lượng. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Hưng-đạo-vương rước xa-giá Thượng-hoàng và vua ra ngoài Thăng-long, để các tướng ở lại giữ thành.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Mất kinh thành nhưng giữ được triều đình và quân chủ lực.",
+          "narration": "Giữa tâm điểm của Đầu năm 1285, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hưng Đạo Vương rước Thượng hoàng và vua ra khỏi kinh thành, để các tướng ở lại giữ thành. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Đầu năm 1285: Rời Thăng Long, giữ lực lượng. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Hưng-đạo-vương rước xa-giá Thượng-hoàng và vua ra ngoài Thăng-long, để các tướng ở lại giữ thành.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Mất kinh thành nhưng giữ được triều đình và quân chủ lực.",
+          "quickSummaryNarration": "Giữa tâm điểm Đầu năm 1285, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Hưng Đạo Vương rước Thượng hoàng và vua ra khỏi kinh thành, để các tướng ở lại giữ thành. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "landing/media/bach-dang-1288.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "Đầu năm 1285",
+            "subtext": "Mốc Đầu năm 1285: Rời Thăng Long, giữ lực lượng."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Đầu năm 1285",
+              "detail": "Hưng-đạo-vương rước xa-giá Thượng-hoàng và vua ra ngoài Thăng-long, để các tướng ở lại giữ thành.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 66
+        },
+        {
+          "year": "Đầu năm 1285",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Rời Thăng Long, giữ lực lượng",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Rời Thăng Long, giữ lực lượng — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Đầu năm 1285, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quân Nguyên lấy được thành nhưng không bắt được vua, phải chia quân đuổi theo. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Mất kinh thành nhưng giữ được triều đình và quân chủ lực. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287). Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Hưng-đạo-vương rước xa-giá Thượng-hoàng và vua ra ngoài Thăng-long, để các tướng ở lại giữ thành.”.",
+          "narration": "Khi khép lại chặng đường Đầu năm 1285, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quân Nguyên lấy được thành nhưng không bắt được vua, phải chia quân đuổi theo. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Mất kinh thành nhưng giữ được triều đình và quân chủ lực. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287). Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Hưng-đạo-vương rước xa-giá Thượng-hoàng và vua ra ngoài Thăng-long, để các tướng ở lại giữ thành.”.",
+          "quickSummaryNarration": "Khép lại chặng Đầu năm 1285, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "landing/media/stakes.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưn"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao Thượng hoàng cho rằng sau trận Vân Đồn “thế nó không tràng-cửu được nữa”? (Gợi ý thảo luận lớp học sau Chương 2. Rời Thăng Long, giữ lực lượng)",
+            "discussionHint": "Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 1
+          },
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VII “Giặc nhà Nguyên – I”",
+          "durationSec": 69
+        },
+        {
+          "year": "Năm 1287",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Quân Nguyên trở lại cùng đoàn thuyền lương",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Quân Nguyên trở lại cùng đoàn thuyền lương — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. quân nguyên trở lại cùng đoàn thuyền lương, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Năm 1287. Năm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Năm 1287: Quân Nguyên trở lại cùng đoàn thuyền lương. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "narration": "Bước sang chương 3. quân nguyên trở lại cùng đoàn thuyền lương, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Năm 1287. Năm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Năm 1287: Quân Nguyên trở lại cùng đoàn thuyền lương. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước vào Năm 1287, tôi chứng kiến bối cảnh dẫn tới quân nguyên trở lại cùng đoàn thuyền lương. Năm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/khang-chien-mong-nguyen-vuon-khong.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "Năm 1287",
+            "subtext": "Năm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Năm 1287",
+              "detail": "Năm 1287, Thoát Hoan lại đem hơn 30 vạn quân sang.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 66
+        },
+        {
+          "year": "Năm 1287",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Quân Nguyên trở lại cùng đoàn thuyền lương",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Quân Nguyên trở lại cùng đoàn thuyền lương — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Năm 1287, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Lần này nhà Nguyên sai Trương Văn Hổ theo đường biển chở lương sang cấp cho quân sĩ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Năm 1287: Quân Nguyên trở lại cùng đoàn thuyền lương. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Lại sai Vạn-hộ Trương văn Hổ 張 文 虎 theo đường bể tải hơn 17[2] vạn thạch lương sang cấp cho quân-sĩ.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287). Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Một đạo quân lớn sống nhờ những con thuyền lương.",
+          "narration": "Giữa tâm điểm của Năm 1287, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Lần này nhà Nguyên sai Trương Văn Hổ theo đường biển chở lương sang cấp cho quân sĩ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Năm 1287: Quân Nguyên trở lại cùng đoàn thuyền lương. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Lại sai Vạn-hộ Trương văn Hổ 張 文 虎 theo đường bể tải hơn 17[2] vạn thạch lương sang cấp cho quân-sĩ.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287). Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Một đạo quân lớn sống nhờ những con thuyền lương.",
+          "quickSummaryNarration": "Giữa tâm điểm Năm 1287, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Lần này nhà Nguyên sai Trương Văn Hổ theo đường biển chở lương sang cấp cho quân sĩ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/khang-chien-mong-nguyen-vuon-khong.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "Năm 1287",
+            "subtext": "Mốc Năm 1287: Quân Nguyên trở lại cùng đoàn thuyền lương."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Năm 1287",
+              "detail": "Lại sai Vạn-hộ Trương văn Hổ 張 文 虎 theo đường bể tải hơn 17[2] vạn thạch lương sang cấp cho quân-sĩ.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287).",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 66
+        },
+        {
+          "year": "Năm 1287",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Quân Nguyên trở lại cùng đoàn thuyền lương",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Quân Nguyên trở lại cùng đoàn thuyền lương — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Năm 1287, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quân Trần lại rút khỏi Thăng Long; quân Nguyên đóng ở Vạn Kiếp, chờ lương. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Một đạo quân lớn sống nhờ những con thuyền lương. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Lại sai Vạn-hộ Trương văn Hổ 張 文 虎 theo đường bể tải hơn 17[2] vạn thạch lương sang cấp cho quân-sĩ.”.",
+          "narration": "Khi khép lại chặng đường Năm 1287, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quân Trần lại rút khỏi Thăng Long; quân Nguyên đóng ở Vạn Kiếp, chờ lương. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Một đạo quân lớn sống nhờ những con thuyền lương. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Lại sai Vạn-hộ Trương văn Hổ 張 文 虎 theo đường bể tải hơn 17[2] vạn thạch lương sang cấp cho quân-sĩ.”.",
+          "quickSummaryNarration": "Khép lại chặng Năm 1287, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287). Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/bach-dang/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287).",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Ở sông Bạch Đằng, quân Trần dùng thủy triều như thế nào? (Gợi ý thảo luận lớp học sau Chương 3. Quân Nguyên trở lại cùng đoàn thuyền lương)",
+            "discussionHint": "Quân Nguyên sống nhờ thuyền lương; Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ (1287).",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 2
+          },
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 72
+        },
+        {
+          "year": "Cuối năm 1287",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Trận Vân Đồn: cướp thuyền lương",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Trận Vân Đồn: cướp thuyền lương — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. trận vân đồn: cướp thuyền lương, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Cuối năm 1287. Ô Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh Dư ở Vân Đồn rồi đi trước. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối năm 1287: Trận Vân Đồn: cướp thuyền lương. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "narration": "Bước sang chương 4. trận vân đồn: cướp thuyền lương, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Cuối năm 1287. Ô Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh Dư ở Vân Đồn rồi đi trước. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối năm 1287: Trận Vân Đồn: cướp thuyền lương. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước vào Cuối năm 1287, tôi chứng kiến bối cảnh dẫn tới trận vân đồn: cướp thuyền lương. Ô Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh Dư ở Vân Đồn rồi đi trước.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/den-kiep-bac/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "Cuối năm 1287",
+            "subtext": "Ô Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh Dư"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Cuối năm 1287",
+              "detail": "Ô Mã Nhi đem thủy quân ra đón thuyền lương, đánh thua quân của Trần Khánh Dư ở Vân Đồn rồi đi trước.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 69
+        },
+        {
+          "year": "Cuối năm 1287",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Trận Vân Đồn: cướp thuyền lương",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Trận Vân Đồn: cướp thuyền lương — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Cuối năm 1287, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Khánh Dư thu nhặt thuyền bè, phục sẵn, đợi đoàn thuyền lương của Trương Văn Hổ đi sau. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối năm 1287: Trận Vân Đồn: cướp thuyền lương. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Khánh Dư đổ quân ra đánh. Văn Hổ địch không nổi, bao nhiêu thuyền lương bị quân của Khánh Dư phá cướp mất cả, và bắt được khí-giới rất nhiều.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền.",
+          "narration": "Giữa tâm điểm của Cuối năm 1287, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Khánh Dư thu nhặt thuyền bè, phục sẵn, đợi đoàn thuyền lương của Trương Văn Hổ đi sau. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối năm 1287: Trận Vân Đồn: cướp thuyền lương. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Khánh Dư đổ quân ra đánh. Văn Hổ địch không nổi, bao nhiêu thuyền lương bị quân của Khánh Dư phá cướp mất cả, và bắt được khí-giới rất nhiều.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền.",
+          "quickSummaryNarration": "Giữa tâm điểm Cuối năm 1287, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Khánh Dư thu nhặt thuyền bè, phục sẵn, đợi đoàn thuyền lương của Trương Văn Hổ đi sau. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "Cuối năm 1287",
+            "subtext": "Mốc Cuối năm 1287: Trận Vân Đồn: cướp thuyền lương."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Cuối năm 1287",
+              "detail": "Khánh Dư đổ quân ra đánh. Văn Hổ địch không nổi, bao nhiêu thuyền lương bị quân của Khánh Dư phá cướp mất cả, và bắt được khí-giới rất nhiều.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 66
+        },
+        {
+          "year": "Cuối năm 1287",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Trận Vân Đồn: cướp thuyền lương",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Trận Vân Đồn: cướp thuyền lương — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Cuối năm 1287, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Thuyền lương bị phá và cướp hết. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Không đánh đoàn thuyền chiến đi trước, mà đánh đoàn thuyền lương đi sau. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Khánh Dư đổ quân ra đánh. Văn Hổ địch không nổi, bao nhiêu thuyền lương bị quân của Khánh Dư phá cướp mất cả, và bắt được khí-giới rất nhiều.”.",
+          "narration": "Khi khép lại chặng đường Cuối năm 1287, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Thuyền lương bị phá và cướp hết. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Không đánh đoàn thuyền chiến đi trước, mà đánh đoàn thuyền lương đi sau. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Khánh Dư đổ quân ra đánh. Văn Hổ địch không nổi, bao nhiêu thuyền lương bị quân của Khánh Dư phá cướp mất cả, và bắt được khí-giới rất nhiều.”.",
+          "quickSummaryNarration": "Khép lại chặng Cuối năm 1287, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "landing/media/bach-dang-1288.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Nhà Trần hai lần rời bỏ Thăng Long. Theo em, đó là quyết định khó khăn ở điểm nào, và vì sao nó lại giúp thắng cuộc chiến? (Gợi ý thảo luận lớp học sau Chương 4. Trận Vân Đồn: cướp thuyền lương)",
+            "discussionHint": "Trận Bạch Đằng (1288): cọc nhọn bịt sắt đóng giữa dòng, lợi dụng thủy triều lên xuống; bắt Ô Mã Nhi, Phàn Tiếp, lấy hơn 400 chiến thuyền.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 77
+        },
+        {
+          "year": "Tháng ba năm Mậu Tý (1288)",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Cọc gỗ và thủy triều trên sông Bạch Đằng",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Cọc gỗ và thủy triều trên sông Bạch Đằng — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. cọc gỗ và thủy triều trên sông bạch đằng, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Tháng ba năm Mậu Tý (1288). Thiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạch Đằng rút về trước. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng ba năm Mậu Tý (1288): Cọc gỗ và thủy triều trên sông Bạch Đằng. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "narration": "Bước sang chương 5. cọc gỗ và thủy triều trên sông bạch đằng, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Tháng ba năm Mậu Tý (1288). Thiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạch Đằng rút về trước. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng ba năm Mậu Tý (1288): Cọc gỗ và thủy triều trên sông Bạch Đằng. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước vào Tháng ba năm Mậu Tý (1288), tôi chứng kiến bối cảnh dẫn tới cọc gỗ và thủy triều trên sông bạch đằng. Thiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạch Đằng rút về trước.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "landing/media/stakes.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "Tháng ba năm Mậu Tý (1288)",
+            "subtext": "Thiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạch"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Tháng ba năm Mậu Tý (1288)",
+              "detail": "Thiếu lương, Thoát Hoan cho Ô Mã Nhi, Phàn Tiếp đem thủy quân theo sông Bạch Đằng rút về trước.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 73
+        },
+        {
+          "year": "Tháng ba năm Mậu Tý (1288)",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Cọc gỗ và thủy triều trên sông Bạch Đằng",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Cọc gỗ và thủy triều trên sông Bạch Đằng — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Tháng ba năm Mậu Tý (1288), tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hưng Đạo Vương sai Nguyễn Khoái đẽo gỗ nhọn bịt sắt đóng giữa dòng sông, phục binh, đợi nước lên thì khiêu chiến nhử thuyền giặc qua bãi cọc, nước xuống thì quay lại đánh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng ba năm Mậu Tý (1288): Cọc gỗ và thủy triều trên sông Bạch Đằng. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “kiếm gỗ đẽo nhọn bịt sắt đóng khắp giữaa giòng sông, rồi phục binh chờ đến lúc nào nước thủy-triều lên thì đem binh ra khiêu-chiến, nhử cho thuyền giặc qua chỗ đóng cọc. Hễ lúc nào nước thủy-triều xuống thì quay binh lại hết sức mà đánh.”.",
+          "narration": "Giữa tâm điểm của Tháng ba năm Mậu Tý (1288), tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Hưng Đạo Vương sai Nguyễn Khoái đẽo gỗ nhọn bịt sắt đóng giữa dòng sông, phục binh, đợi nước lên thì khiêu chiến nhử thuyền giặc qua bãi cọc, nước xuống thì quay lại đánh. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng ba năm Mậu Tý (1288): Cọc gỗ và thủy triều trên sông Bạch Đằng. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “kiếm gỗ đẽo nhọn bịt sắt đóng khắp giữaa giòng sông, rồi phục binh chờ đến lúc nào nước thủy-triều lên thì đem binh ra khiêu-chiến, nhử cho thuyền giặc qua chỗ đóng cọc. Hễ lúc nào nước thủy-triều xuống thì quay binh lại hết sức mà đánh.”.",
+          "quickSummaryNarration": "Giữa tâm điểm Tháng ba năm Mậu Tý (1288), chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Hưng Đạo Vương sai Nguyễn Khoái đẽo gỗ nhọn bịt sắt đóng giữa dòng sông, phục binh, đợi nước lên thì khiêu chiến nhử thuyền giặc qua bãi cọc, nước.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/khang-chien-mong-nguyen-vuon-khong.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "Tháng ba năm Mậu Tý (1288)",
+            "subtext": "Mốc Tháng ba năm Mậu Tý (1288): Cọc gỗ và thủy triều trên sông Bạch Đằng."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng ba năm Mậu Tý (1288)",
+              "detail": "kiếm gỗ đẽo nhọn bịt sắt đóng khắp giữaa giòng sông, rồi phục binh chờ đến lúc nào nước thủy-triều lên thì đem binh ra khiêu-chiến, nhử cho thuyền giặc qua chỗ đóng cọc. Hễ lúc nào nước thủy-triều xuống thì quay binh lại hết sức mà đánh.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 66
+        },
+        {
+          "year": "Tháng ba năm Mậu Tý (1288)",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Cọc gỗ và thủy triều trên sông Bạch Đằng",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Cọc gỗ và thủy triều trên sông Bạch Đằng — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Tháng ba năm Mậu Tý (1288), tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Thủy triều lên che bãi cọc; thủy triều xuống làm lộ bãi cọc. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “kiếm gỗ đẽo nhọn bịt sắt đóng khắp giữaa giòng sông, rồi phục binh chờ đến lúc nào nước thủy-triều lên thì đem binh ra khiêu-chiến, nhử cho thuyền giặc qua chỗ đóng cọc. Hễ lúc nào nước thủy-triều xuống thì quay binh lại hết sức mà đánh.”.",
+          "narration": "Khi khép lại chặng đường Tháng ba năm Mậu Tý (1288), tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Thủy triều lên che bãi cọc; thủy triều xuống làm lộ bãi cọc. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “kiếm gỗ đẽo nhọn bịt sắt đóng khắp giữaa giòng sông, rồi phục binh chờ đến lúc nào nước thủy-triều lên thì đem binh ra khiêu-chiến, nhử cho thuyền giặc qua chỗ đóng cọc. Hễ lúc nào nước thủy-triều xuống thì quay binh lại hết sức mà đánh.”.",
+          "quickSummaryNarration": "Khép lại chặng Tháng ba năm Mậu Tý (1288), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/khang-chien-mong-nguyen-vuon-khong.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lư"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Ở điện Diên Hồng, vua Trần Nhân Tông hỏi các bô lão điều gì? (Gợi ý thảo luận lớp học sau Chương 5. Cọc gỗ và thủy triều trên sông Bạch Đằng)",
+            "discussionHint": "Lưu ý: cụm từ “vườn không nhà trống” chưa thấy trong các đoạn Việt Nam sử lược đã đọc; nếu dùng cần trích nguồn khác.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 4
+          },
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 78
+        },
+        {
+          "year": "Tháng ba năm Mậu Tý (1288)",
+          "chapterIndex": 5,
+          "chapterTitle": "Chương 6. Thủy quân Nguyên tan vỡ",
+          "beatType": "cause",
+          "phaseLabel": "Chương 6 · Nguyên nhân & Bối cảnh",
+          "title": "Thủy quân Nguyên tan vỡ — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 6. thủy quân nguyên tan vỡ, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Tháng ba năm Mậu Tý (1288). Thủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng ba năm Mậu Tý (1288): Thủy quân Nguyên tan vỡ. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "narration": "Bước sang chương 6. thủy quân nguyên tan vỡ, tôi — Phạm Hữu Nghĩa — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Tháng ba năm Mậu Tý (1288). Thủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng ba năm Mậu Tý (1288): Thủy quân Nguyên tan vỡ. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Quân Nguyên hai lần kéo sang (1285 và 1287 – 1288). Nhà Trần hỏi ý các bô lão ở điện Diên Hồng, rồi chọn rời Thăng Long thay vì giữ thành bằng mọi giá. Lần thứ hai, Trần Khánh Dư cướp đoàn thuyền lương của Trương Văn Hổ; quân Nguyên thiếu lương phải rút. Hưng Đạo Vương cho đóng cọc ở sông Bạch Đằng, lợi dụng thủy triều, phá thủy quân Ô Mã Nhi (tháng ba năm Mậu Tý, 1288).",
+          "quickSummaryNarration": "Tôi là Phạm Hữu Nghĩa: bước vào Tháng ba năm Mậu Tý (1288), tôi chứng kiến bối cảnh dẫn tới thủy quân nguyên tan vỡ. Thủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/bach-dang/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 6 · Nguyên nhân",
+            "metric": "Tháng ba năm Mậu Tý (1288)",
+            "subtext": "Thủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Tháng ba năm Mậu Tý (1288)",
+              "detail": "Thủy triều rút, thuyền quân Nguyên vướng cọc, đổ nghiêng đổ ngửa.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 5,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 67
+        },
+        {
+          "year": "Tháng ba năm Mậu Tý (1288)",
+          "chapterIndex": 5,
+          "chapterTitle": "Chương 6. Thủy quân Nguyên tan vỡ",
+          "beatType": "events",
+          "phaseLabel": "Chương 6 · Diễn biến trọng tâm",
+          "title": "Thủy quân Nguyên tan vỡ — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Tháng ba năm Mậu Tý (1288), tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ô Mã Nhi, Phàn Tiếp bị bắt. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng ba năm Mậu Tý (1288): Thủy quân Nguyên tan vỡ. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Trận Bạch-đằng-giang đánh vào tháng ba năm mậu-tí (1288) lấy được chiến-thuyền của quân Nguyên hơn 400 chiếc và bắt được quân-sĩ rất nhiều.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Trận Bạch Đằng kết thúc cuộc kháng chiến lần thứ hai.",
+          "narration": "Giữa tâm điểm của Tháng ba năm Mậu Tý (1288), tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ô Mã Nhi, Phàn Tiếp bị bắt. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng ba năm Mậu Tý (1288): Thủy quân Nguyên tan vỡ. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Trận Bạch-đằng-giang đánh vào tháng ba năm mậu-tí (1288) lấy được chiến-thuyền của quân Nguyên hơn 400 chiếc và bắt được quân-sĩ rất nhiều.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Trận Bạch Đằng kết thúc cuộc kháng chiến lần thứ hai.",
+          "quickSummaryNarration": "Giữa tâm điểm Tháng ba năm Mậu Tý (1288), chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ô Mã Nhi, Phàn Tiếp bị bắt. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/den-kiep-bac/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 6 · Diễn biến",
+            "metric": "Tháng ba năm Mậu Tý (1288)",
+            "subtext": "Mốc Tháng ba năm Mậu Tý (1288): Thủy quân Nguyên tan vỡ."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng ba năm Mậu Tý (1288)",
+              "detail": "Trận Bạch-đằng-giang đánh vào tháng ba năm mậu-tí (1288) lấy được chiến-thuyền của quân Nguyên hơn 400 chiếc và bắt được quân-sĩ rất nhiều.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 5,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 66
+        },
+        {
+          "year": "Tháng ba năm Mậu Tý (1288)",
+          "chapterIndex": 5,
+          "chapterTitle": "Chương 6. Thủy quân Nguyên tan vỡ",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 6 · Hệ quả & Ý nghĩa",
+          "title": "Thủy quân Nguyên tan vỡ — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Tháng ba năm Mậu Tý (1288), tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trên bộ, Thoát Hoan rút qua ải Nội Bàng thì gặp phục binh của Phạm Ngũ Lão, quân sĩ tổn hại nặng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trận Bạch Đằng kết thúc cuộc kháng chiến lần thứ hai. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Trận Bạch-đằng-giang đánh vào tháng ba năm mậu-tí (1288) lấy được chiến-thuyền của quân Nguyên hơn 400 chiếc và bắt được quân-sĩ rất nhiều.”.",
+          "narration": "Khi khép lại chặng đường Tháng ba năm Mậu Tý (1288), tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Trên bộ, Thoát Hoan rút qua ải Nội Bàng thì gặp phục binh của Phạm Ngũ Lão, quân sĩ tổn hại nặng. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Trận Bạch Đằng kết thúc cuộc kháng chiến lần thứ hai. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Rời Thăng Long để giữ triều đình và quân chủ lực; quân Nguyên lấy thành nhưng không kết thúc được chiến tranh. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Trận Bạch-đằng-giang đánh vào tháng ba năm mậu-tí (1288) lấy được chiến-thuyền của quân Nguyên hơn 400 chiếc và bắt được quân-sĩ rất nhiều.”.",
+          "quickSummaryNarration": "Khép lại chặng Tháng ba năm Mậu Tý (1288), tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 6 · Ý nghĩa",
+            "metric": "Chốt Chương 6",
+            "subtext": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự."
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 6",
+              "detail": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao Thượng hoàng cho rằng sau trận Vân Đồn “thế nó không tràng-cửu được nữa”? (Gợi ý thảo luận lớp học sau Chương 6. Thủy quân Nguyên tan vỡ)",
+            "discussionHint": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 5
+          },
+          "linked3DPhaseIndex": 5,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển I, Phần III, Chương VIII “Giặc nhà Nguyên – II”",
+          "durationSec": 75
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 21,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 6,
+    "wrapupPracticeMin": 5,
+    "totalMin": 40
+  }
+}

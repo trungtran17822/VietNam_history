@@ -2,6 +2,17 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Multi-Agent Source of Truth & Mandatory Guardrails
+
+> **Nguồn chân lý bắt buộc**: Đọc [docs/SPEC_CORE.md](./docs/SPEC_CORE.md) trước khi thực hiện mọi thay đổi.
+
+- **Cấm hardcode tri thức**: Dữ liệu bài học, Atlas và Rubric phải tuân thủ Contract-First tại `schemas/`, lưu tại `content/compiled/` và đọc qua `frontend/src/data/contentLoader.ts`. Bảo vệ khóa chủ quyền **Quần đảo Hoàng Sa** & **Quần đảo Trường Sa**.
+- **Cấm push `main` / `Process`**: Không checkout, sửa hoặc push trực tiếp lên `main` hay `Process`.
+- **Giữ nguyên `item_datas/`**: Tuyệt đối không xóa, sửa hoặc `git add item_datas/`.
+- **Chạy `npm run verify:all` trước khi commit**: Bắt buộc pass `verify:content`, `tsc`, và `vite build` cho `frontend/`.
+- **Cấm đặt tác vụ AI nặng trên Main Thread**: Offload Edge AI, Micro-Rubric và On-Device TTS sang Web Worker; duy trì `>= 30 FPS` hoặc 2D Fallback, gói bài học `<= 5 MB`, Knowledge Graph `<= 500 KB`.
+- **Phân vùng sở hữu**: Product/Antigravity (`frontend/`, `content/raw-sgk/`, `content/compiled/`) · Dev/Claude & Codex (`packages/`, `tools/`, `scripts/`, `.github/`) · Chốt chung (`schemas/`).
+
 ## Project
 
 Vietnamese-language classroom app that simulates a history lesson (Trận Ngọc Hồi - Hạ Hồi, 1789) on an interactive 2.5D "silk painting" tabletop map. All UI text and lesson content are in Vietnamese. It is a prototype: content is marked "Nội dung minh họa, chưa được chuyên gia duyệt" (illustrative content, not expert-reviewed) in a header strip and a footer, and the comparison screen carries a mandatory simulation notice. All of that labeling must be preserved. A small optional backend adds class sessions (teacher sees the class's choices; anonymous trial data); the lesson itself never depends on it.

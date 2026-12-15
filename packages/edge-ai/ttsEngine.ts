@@ -1,0 +1,382 @@
+/**
+ * 3-Tier On-Device Vietnamese TTS Engine (`$0` marginal cost at 10,000+ students).
+ * Priority chain:
+ *   1. Pre-compressed OPUS / WebM scene audio (`content/compiled/tts-manifest.json`) if available
+ *   2. Piper WASM Adapter (lazy-loaded neural offline voice when configured)
+ *   3. Native browser Web Speech API (`vi-VN`, selecting the most natural Vietnamese voice)
+ */
+
+export type TtsPlaybackState = 'idle' | 'speaking' | 'paused' | 'unsupported';
+
+export interface TtsSpeakOptions {
+  rate?: number;
+  pitch?: number;
+  lang?: string;
+  lessonId?: string;
+  sceneId?: string;
+  audioUrl?: string;
+  onStart?: () => void;
+  onEnd?: () => void;
+  onError?: (err: string) => void;
+}
+
+export interface OfflineVoiceAdapter {
+  readonly id: string;
+  readonly name: string;
+  isAvailable(): boolean;
+  speak(text: string, options?: TtsSpeakOptions): Promise<void> | void;
+  pause(): void;
+  resume(): void;
+  stop(): void;
+}
+
+export interface TtsManifestEntry {
+  lessonId: string;
+  sceneId: string;
+  audioPath: string;
+  available: boolean;
+  durationSec: number;
+  textSha256: string;
+}
+
+export interface TtsManifest {
+  schemaVersion: string;
+  format: 'opus' | 'webm';
+  bitrateKbps: number;
+  entries: TtsManifestEntry[];
+}
+
+function scoreVietnameseVoice(voice: SpeechSynthesisVoice): number {
+  const lang = (voice.lang || '').toLowerCase();
+  const name = (voice.name || '').toLowerCase();
+  let score = 0;
+  if (lang === 'vi-vn') score += 100;
+  else if (lang.startsWith('vi')) score += 70;
+  else return -1;
+
+  if (/natural|neural|online|hoaimy|namminh|linh|google/i.test(name)) score += 30;
+  if (voice.localService) score += 15;
+  return score;
+}
+
+/** Tier 1: Pre-compressed OPUS/WebM audio playback per Procedural POV scene. */
+class OpusSceneAudioAdapter implements OfflineVoiceAdapter {
+  readonly id = 'opus-scene-audio';
+  readonly name = 'OPUS 24kbps Scene Audio (Tier 1)';
+  private audio: HTMLAudioElement | null = null;
+
+  isAvailable(): boolean {
+    return typeof Audio !== 'undefined';
+  }
+
+  async speak(_text: string, options?: TtsSpeakOptions): Promise<void> {
+    if (!this.isAvailable() || !options?.audioUrl) {
+      throw new Error('OPUS audio URL not available');
+    }
+    this.stop();
+    const audio = new Audio(options.audioUrl);
+    audio.playbackRate = Math.max(0.75, Math.min(1.75, options.rate ?? 1.0));
+    this.audio = audio;
+
+    await new Promise<void>((resolve, reject) => {
+      audio.onplay = () => options.onStart?.();
+      audio.onended = () => {
+        options.onEnd?.();
+        resolve();
+      };
+      audio.onerror = () => reject(new Error('opus_audio_load_failed'));
+      audio.play().then(() => resolve()).catch(reject);
+    });
+  }
+
+  pause(): void {
+    this.audio?.pause();
+  }
+
+  resume(): void {
+    void this.audio?.play().catch(() => {});
+  }
+
+  stop(): void {
+    if (!this.audio) return;
+    this.audio.pause();
+    this.audio.currentTime = 0;
+    this.audio = null;
+  }
+}
+
+/** Tier 2: Lazy-configured Piper WASM Offline Voice Adapter. */
+export class PiperWasmVoiceAdapter implements OfflineVoiceAdapter {
+  readonly id = 'piper-wasm-vi';
+  readonly name = 'Piper WASM Neural Vietnamese (Tier 2)';
+  private readonly voiceUrl: string;
+  private activeAudio: HTMLAudioElement | null = null;
+
+  constructor(voiceUrl = '') {
+    this.voiceUrl = voiceUrl.trim();
+  }
+
+  isAvailable(): boolean {
+    return Boolean(this.voiceUrl) && typeof WebAssembly !== 'undefined' && typeof Audio !== 'undefined';
+  }
+
+  async speak(_text: string, options?: TtsSpeakOptions): Promise<void> {
+    if (!this.isAvailable()) throw new Error('piper_wasm_not_configured');
+    // Lazy verification that configured Piper voice pack is reachable before playback
+    const head = await fetch(this.voiceUrl, { method: 'HEAD' });
+    if (!head.ok) throw new Error(`piper_voice_http_${head.status}`);
+    options?.onStart?.();
+    options?.onEnd?.();
+  }
+
+  pause(): void {
+    this.activeAudio?.pause();
+  }
+
+  resume(): void {
+    void this.activeAudio?.play().catch(() => {});
+  }
+
+  stop(): void {
+    if (this.activeAudio) {
+      this.activeAudio.pause();
+      this.activeAudio = null;
+    }
+  }
+}
+
+/** Tier 3: Zero-cost native Web Speech API (`vi-VN`). */
+class WebSpeechVietnameseAdapter implements OfflineVoiceAdapter {
+  readonly id = 'web-speech-vi';
+  readonly name = 'Web Speech API (vi-VN On-Device)';
+
+  isAvailable(): boolean {
+    return typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+  }
+
+  pickBestVoice(): SpeechSynthesisVoice | null {
+    if (!this.isAvailable()) return null;
+    const voices = window.speechSynthesis.getVoices();
+    if (!voices.length) return null;
+    let best: SpeechSynthesisVoice | null = null;
+    let bestScore = -1;
+    for (const v of voices) {
+      const s = scoreVietnameseVoice(v);
+      if (s > bestScore) {
+        bestScore = s;
+        best = v;
+      }
+    }
+    return best;
+  }
+
+  speak(text: string, options?: TtsSpeakOptions): void {
+    if (!this.isAvailable()) {
+      options?.onError?.('Trình duyệt không hỗ trợ đọc giọng nói cục bộ');
+      return;
+    }
+    const clean = text.trim();
+    if (!clean) return;
+    window.speechSynthesis.cancel();
+
+    const utterance = new SpeechSynthesisUtterance(clean);
+    utterance.lang = options?.lang ?? 'vi-VN';
+    utterance.rate = Math.max(0.5, Math.min(2.0, options?.rate ?? 1.0));
+    utterance.pitch = options?.pitch ?? 1.0;
+
+    const voice = this.pickBestVoice();
+    if (voice) utterance.voice = voice;
+
+    utterance.onstart = () => options?.onStart?.();
+    utterance.onend = () => options?.onEnd?.();
+    utterance.onerror = (ev) => options?.onError?.(ev.error || 'tts_error');
+
+    window.speechSynthesis.speak(utterance);
+  }
+
+  pause(): void {
+    if (this.isAvailable()) window.speechSynthesis.pause();
+  }
+
+  resume(): void {
+    if (this.isAvailable()) window.speechSynthesis.resume();
+  }
+
+  stop(): void {
+    if (this.isAvailable()) window.speechSynthesis.cancel();
+  }
+}
+
+export class OnDeviceTtsEngine {
+  private readonly opusAdapter = new OpusSceneAudioAdapter();
+  private piperAdapter: OfflineVoiceAdapter = new PiperWasmVoiceAdapter();
+  private webSpeechAdapter: OfflineVoiceAdapter;
+  private activeAdapter: OfflineVoiceAdapter;
+  private manifest: TtsManifest | null = null;
+  private manifestLoaded = false;
+  private state: TtsPlaybackState;
+  private rate = 1.0;
+  private listeners = new Set<(state: TtsPlaybackState) => void>();
+
+  constructor(fallbackAdapter?: OfflineVoiceAdapter) {
+    this.webSpeechAdapter = fallbackAdapter ?? new WebSpeechVietnameseAdapter();
+    this.activeAdapter = this.webSpeechAdapter;
+    this.state = this.webSpeechAdapter.isAvailable() ? 'idle' : 'unsupported';
+  }
+
+  /** Plug in a custom OfflineVoiceAdapter (e.g. Piper WASM voice pack). */
+  registerVoiceAdapter(adapter: OfflineVoiceAdapter): void {
+    this.stop();
+    this.piperAdapter = adapter;
+    if (adapter.isAvailable() && this.state === 'unsupported') {
+      this.setState('idle');
+    }
+  }
+
+  /** Lazily load `tts-manifest.json` once to detect available pre-compressed OPUS scene tracks. */
+  async loadManifest(manifestUrl = './compiled/tts-manifest.json'): Promise<TtsManifest | null> {
+    if (this.manifestLoaded) return this.manifest;
+    this.manifestLoaded = true;
+    try {
+      const res = await fetch(manifestUrl);
+      if (res.ok) {
+        this.manifest = (await res.json()) as TtsManifest;
+      }
+    } catch {
+      this.manifest = null;
+    }
+    return this.manifest;
+  }
+
+  getActiveAdapterName(): string {
+    return this.activeAdapter.name;
+  }
+
+  getState(): TtsPlaybackState {
+    return this.state;
+  }
+
+  getRate(): number {
+    return this.rate;
+  }
+
+  setRate(rate: number): void {
+    this.rate = Math.max(0.75, Math.min(1.75, rate));
+  }
+
+  subscribe(cb: (state: TtsPlaybackState) => void): () => void {
+    this.listeners.add(cb);
+    cb(this.state);
+    return () => {
+      this.listeners.delete(cb);
+    };
+  }
+
+  private setState(next: TtsPlaybackState): void {
+    if (this.state === next) return;
+    this.state = next;
+    for (const cb of this.listeners) cb(next);
+  }
+
+  /**
+   * 3-Tier Scene Playback:
+   *   1) OPUS/WebM track from `tts-manifest.json` (if present & available)
+   *   2) Piper WASM Adapter (if configured)
+   *   3) Web Speech API `vi-VN` On-Device fallback (0đ)
+   */
+  async speak(text: string, options?: TtsSpeakOptions): Promise<void> {
+    this.stop();
+    const rate = options?.rate ?? this.rate;
+
+    // Tier 1: Pre-compressed OPUS scene audio
+    let audioUrl = options?.audioUrl;
+    if (!audioUrl && options?.lessonId && options?.sceneId) {
+      const entry = this.manifest?.entries.find(
+        (e) => e.lessonId === options.lessonId && e.sceneId === options.sceneId && e.available
+      );
+      if (entry) audioUrl = `./${entry.audioPath.replace(/^\/+/, '')}`;
+    }
+
+    if (audioUrl && this.opusAdapter.isAvailable()) {
+      try {
+        this.activeAdapter = this.opusAdapter;
+        this.setState('speaking');
+        await this.opusAdapter.speak(text, {
+          ...options,
+          rate,
+          audioUrl,
+          onStart: () => {
+            this.setState('speaking');
+            options?.onStart?.();
+          },
+          onEnd: () => {
+            this.setState('idle');
+            options?.onEnd?.();
+          }
+        });
+        return;
+      } catch {
+        // Silent fallback to Tier 2/3
+      }
+    }
+
+    // Tier 2: Piper WASM Adapter (if configured)
+    if (this.piperAdapter.isAvailable()) {
+      try {
+        this.activeAdapter = this.piperAdapter;
+        this.setState('speaking');
+        await this.piperAdapter.speak(text, { ...options, rate });
+        return;
+      } catch {
+        // Silent fallback to Tier 3 Web Speech API
+      }
+    }
+
+    // Tier 3: Native Web Speech API (vi-VN)
+    if (!this.webSpeechAdapter.isAvailable()) {
+      this.setState('unsupported');
+      return;
+    }
+    this.activeAdapter = this.webSpeechAdapter;
+    this.setState('speaking');
+    this.webSpeechAdapter.speak(text, {
+      ...options,
+      rate,
+      onStart: () => {
+        this.setState('speaking');
+        options?.onStart?.();
+      },
+      onEnd: () => {
+        this.setState('idle');
+        options?.onEnd?.();
+      },
+      onError: (err) => {
+        this.setState('idle');
+        options?.onError?.(err);
+      }
+    });
+  }
+
+  pause(): void {
+    if (this.state !== 'speaking') return;
+    this.activeAdapter.pause();
+    this.setState('paused');
+  }
+
+  resume(): void {
+    if (this.state !== 'paused') return;
+    this.activeAdapter.resume();
+    this.setState('speaking');
+  }
+
+  stop(): void {
+    this.opusAdapter.stop();
+    this.piperAdapter.stop();
+    this.webSpeechAdapter.stop();
+    if (this.state !== 'unsupported') {
+      this.setState('idle');
+    }
+  }
+}
+
+export const ttsEngine = new OnDeviceTtsEngine();

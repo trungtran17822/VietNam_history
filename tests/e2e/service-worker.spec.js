@@ -10,7 +10,9 @@ test('service worker caches the shell but not navigation HTML, and recovers from
   await expect.poll(async () => page.evaluate(async () => (await navigator.serviceWorker.getRegistration())?.active?.state), { timeout: 15_000 }).toBe('activated');
 
   const cached = await page.evaluate(async () => {
-    const cache = await caches.open('cham-su-v2');
+    const names = await caches.keys();
+    const shellName = names.find((name) => /^cham-su-(?:shell-)?v\d+$/.test(name)) ?? 'cham-su-shell-v3';
+    const cache = await caches.open(shellName);
     return (await cache.keys()).map((r) => new URL(r.url).pathname);
   });
   // The shell is cached (so a second visit is fast)...

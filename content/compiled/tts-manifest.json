@@ -1,0 +1,2936 @@
+{
+  "schemaVersion": "1.0.0",
+  "format": "opus",
+  "bitrateKbps": 24,
+  "totalScenes": 325,
+  "availableOpusTracks": 0,
+  "fallbackEngine": "web-speech-vi",
+  "compressionNote": "Nén audio giọng đọc sang OPUS 24kbps (mono, voip) để giảm dung lượng ~180 KB/phút; trình duyệt tự fallback sang Web Speech vi-VN nếu tệp chưa có.",
+  "entries": [
+    {
+      "lessonId": "bai-1-lien-xo",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/bai-1-lien-xo/sec-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "c4c6b6f26acffe96294ebf90b909d98776f6e9eac30cb4b0f9b2a3c9df0b54d8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-1-lien-xo_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-1-lien-xo\\sec-1.opus\""
+    },
+    {
+      "lessonId": "bai-1-lien-xo",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/bai-1-lien-xo/sec-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "1d4b64bafc1feb882c9872ec33f86b13ac7cfd78b806bd73aeb57b8d392299ba",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-1-lien-xo_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-1-lien-xo\\sec-2.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-1-1",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-1-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "3ba07303973eedcc4ddf5be3e087c0beb5dd2c2669bfc60340e25f418921c089",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-1-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-1-1.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-1-2",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-1-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "0bde02992173c6458ba1147feaff0b6753eabd4471d64650f2ee423c7de6868f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-1-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-1-2.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-1-3",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-1-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "598118f03eb954564ed7b8d5097023109961e524a84dc2e8b9e659d5687bb708",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-1-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-1-3.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-2-1",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-2-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "2a6192b49d1f1d7b124f32ba0c4115cc18d1606b5d57d47ca3f5605830739ba6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-2-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-2-1.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-2-2",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-2-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "0b0ffff12907ab23f81a1777e13c07cc396183e442db499759441db051a3d0af",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-2-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-2-2.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-2-3",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-2-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "619d5f0a84a1199865b8b18c6ca4bdb3a87eeb4a88621183f337be848640d1c6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-2-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-2-3.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-3-1",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-3-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "4a9ab8b5b0aca50693c3df59658b6fc449130c55ba892086924d28256b60d86d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-3-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-3-1.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-3-2",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-3-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "624947ba3c0a78ac398b3cfd06c295337996f91c5490cb928ccd8456c5568435",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-3-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-3-2.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-3-3",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-3-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "a78be08b22f1d49631b952ca8bc8dcfa40b0a56fe05b8a4345a2534fe2f945db",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-3-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-3-3.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-4-1",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-4-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "51f51e2fd7d697828813d898bb8047f116098256469e7e78687ef6015bbd82dd",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-4-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-4-1.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-4-2",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-4-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "5160041cc96cde21dcb6c2b93b0f417d92014697499db6501c571e524543a321",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-4-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-4-2.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-4-3",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-4-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "025381f0850d37c53f52fbe92047c82255374b916c482bf27acc3b9d3e907657",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-4-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-4-3.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-5-1",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-5-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "6a2d5f80fbefe75451847f0c9a2f70a4460c0961a498838908832415e1b59409",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-5-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-5-1.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-5-2",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-5-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "82df0210476091d146603e52d10a00c70dd8db4a70ca97cc6fa0982618bc9e57",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-5-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-5-2.opus\""
+    },
+    {
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sceneId": "b10-pov-5-3",
+      "audioPath": "audio/tts/bai-10-lien-xo-dong-au-1945-1991/b10-pov-5-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "f3e26b21f34f5bd7c69127c37e5e7b9970748485221ee3a1ccc1a640f55cc1fd",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-10-lien-xo-dong-au-1945-1991_b10-pov-5-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-10-lien-xo-dong-au-1945-1991\\b10-pov-5-3.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch1-b1",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch1-b1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "444087af06762f3838562564422bee0ac7fe8a0e234dd8416e45079bc400bea5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch1-b2",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch1-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "60117d1b6d0502c8289c98ffba0d2a3b381736d875e0649df1fb4db8be4108c9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch1-b3",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch1-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "c22f681d8e804947d69424c0ae72717618ec9796914b3b3f8109d26a1660c51b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch2-b1",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "58bedc07d3148a555c16aee3c5fbfbd724819cf1772d16dd5fc2687cf6581759",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch2-b2",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch2-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "bb9b541eb90c3a58eabd5e8dba5495837b60f8c0e1d6e7a2649826dff721a468",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch2-b3",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch2-b3.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "8cc30aa83799c1c1079537447467e65bc6bd5136e9d95daef1c16d7e08397ce7",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch3-b1",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "546cc0a25ba45e82bee8a1e0a9cdb1fecc2d943d83c79ae08d83a238f683c41e",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch3-b2",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch3-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "ec956681ef4550072b829cd6f3c16c426868db5ccddc29e752af81c48ab6ba14",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch3-b3",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch3-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "df297d3e01ce61ef42cdc0d7729c3910675ead6a4390d521eef078006e88a55d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch4-b1",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch4-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "7c8f1b5f4186db99c097d43171659aea1778384bcc7903a27f0cb5a298b2676d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch4-b2",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch4-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "1d8844bd22f9c8c4b7142d6de7243c0779767801b7cfa26eb6047c8c707a5004",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sceneId": "ch4-b3",
+      "audioPath": "audio/tts/bai-11-my-tay-au-1945-1991/ch4-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "0e0795c29c5837f19aba488b8916f4ebd7652676aba5d1fb15a492f26075c624",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-11-my-tay-au-1945-1991_ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-11-my-tay-au-1945-1991\\ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch1-b1",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "72ba9f7b0480a1327f53228cc633c2075c9c4ccc7519c3afdb7c67eb436d5464",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch1-b2",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch1-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "ce1af55756d460adcb6bfa36e2384d72f503779e936521525518d6cbb7aa13e6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch1-b3",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch1-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "e5bd704b9154d50f399205f083524c9d812b794dfbc89c9cd4b59f2dc7200fe2",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch2-b1",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "c81a5cf026b5ee3d388b95e34aea59b591d2ef99a14063d434ced6bf67dd2e7b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch2-b2",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch2-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "c3a797202f6c567ac0bf90524cb55c550e8ee6fef6a6ffbb80c7c89d33a1d4e5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch2-b3",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch2-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "b1374cdbb8083fa0ee8cb42cefdcff9275df2092b66d198de50062980e5dd189",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch3-b1",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "8db3a3c5182d3ab7ec77dada56f1a2b2b21be5a00a03ef488409a80a2e7d5614",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch3-b2",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch3-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "6415a2565d75824cc133706df70b25931323b620e3e9b4929e71edd4234b742d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch3-b3",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch3-b3.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "6abbf7dc0b0a7ac3628a5fff12f70694ac4e95e393365ebff2f559e6af50a09a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch4-b1",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch4-b1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "289698c7085c92c2f13599f880e71604a8278887cba02c542521e59398f171c2",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch4-b2",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch4-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "4ff47076d710b1c287acbb5bbc4e2168134884bfcf422b1cee9c395cf3b123e3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sceneId": "ch4-b3",
+      "audioPath": "audio/tts/bai-12-my-la-tinh-1945-1991/ch4-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "d33600812cf1a7ba42e47f3c6f6ae7d8d7dc6306797242e016d4941d8d2d9dc4",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-12-my-la-tinh-1945-1991_ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-12-my-la-tinh-1945-1991\\ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch1-b1",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "074b791dc073dc34d3a7dc7db931471754340930449a5c51dc63562bbe4186aa",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch1-b2",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch1-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "20a86d249fc2c3a8cbe52147ba1dc41c570bee8228488c704a6959fba13cc8ee",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch1-b3",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch1-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "ba4c298636ae64ef912909c24f7969fd50148acb1cce0afb612dc909cf72e7ca",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch2-b1",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "c4a69ebd38e195f941294a591cb4d32b4102ed9c4a74a556a98d74b3cccc5865",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch2-b2",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch2-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "15ea3670be082306d920cb005e034a156060a3a41bdab9ea2ea620b6e3444c47",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch2-b3",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch2-b3.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "c1044bfe75993b0e5484113e091c5c81094f3c078d899ee5aac0a2b5f20b64d3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch3-b1",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "5ab268da455751a119809a4bd3bd96317de6aa371b679b74a1830b51634e8624",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch3-b2",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch3-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "74e11c25828a846d5e2925f602db2fd409e16015dc9a24dd7f1b54581992ee51",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch3-b3",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch3-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "84fcc5dfc1af4ddf960d5ecded46bca7e1751b322c2ca1431b533293d2abfd6d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch4-b1",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch4-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "c5d0e79c869ac770bd853640ccfc5307bf4f815d4773372f4965840ae5859b00",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch4-b2",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch4-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "b863ff976bd03ffbef662d3dcd2d32c8bb7aed1113c367882106351b8be12291",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch4-b3",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch4-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "5c5d5127118fb6ebfb308ed76af7a5fee49aee27f2e4aede09985ed19e8912b1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch5-b1",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch5-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "5dffd34c768e84140470d8de831993e830ac8a520a058c38a6fc73a465bf1aa8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch5-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch5-b1.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch5-b2",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch5-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "230026a3184435d4609f63ea2c4977b2e1364751d5818755728f7b4be5fc9de3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch5-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch5-b2.opus\""
+    },
+    {
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sceneId": "ch5-b3",
+      "audioPath": "audio/tts/bai-13-chau-a-1945-1991/ch5-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "151fbc49522606dcdd82358015fe080acefd16465df644284408e449a94df9de",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-13-chau-a-1945-1991_ch5-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-13-chau-a-1945-1991\\ch5-b3.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c1-b1",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "5a676ac927a810e7b40dedb61db0f053922fd41a83bcb798a7633f17c4632063",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c1-b2",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c1-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "8693f0917f2cf41625cb0ba51124ad3e19ccf4a4d03fcf333a4bc6e6f14c05b4",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c1-b3",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c1-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "f5bb7c36b8f2984bd17fe5da980a650c2a2f84891d423acb2fda402648400424",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c2-b1",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "7ec38475ea11a69d169b893173399206a394fce8a7d2aae1ffb7f1ebfb07d997",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c2-b2",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c2-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "9f1614d87f737d4b45416e0ac2874d897920c1feaec06c2e94e3dede628d6f7a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c2-b3",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c2-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "1823f3425c766589bed8d3d605a036586b290d2ca60dc2b84043077e1b2107f9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c3-b1",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "371a8867c6ec354d4aa0882829d4680484a26dd152bfc2059bf3da67374fc2fc",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c3-b2",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c3-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "097862577a6fd32e1708bb693eb77f806261a05fb9a20d96a8e7318b8309eb0b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c3-b3",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c3-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "8ad967175e56220cd019b9d1306abaf12b555e15f751f8635ba433403cffe1e9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c4-b1",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c4-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "d7ded7c00f4de795ca3684ba6de9854eb096f8e66fa1192ef069e0da9b44669c",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c4-b2",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c4-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "57599cec7ca8f4980850a72e60cf07e4aafcff8b62e5066bbc0d8a69b72ff4f6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sceneId": "b14-c4-b3",
+      "audioPath": "audio/tts/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946/b14-c4-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "b22d977287e347bb7e7f60ae3e4ea2ce1c870f8eca3f7757ffd1a4387a5f75c3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946_b14-c4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946\\b14-c4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c1-b1",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "1d7a36b255b8a4307755e1777af93964e5e3b037f4acee6cc7d6a196aa186aee",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c1-b2",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c1-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "3e0f3475e4be77a7970d03fa415c4695f01a82a2c37824169172965eea8b4612",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c1-b3",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c1-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "ff4e33b7218971c3ded6a77fcebf234e63191f0e0066ac574aba259010150ab9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c2-b1",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "6a9e53420bda620855d39b09a0e5fbbcc4cc4213a490bfb4cbf1219e3cc4fe8d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c2-b2",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c2-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "40bcfc3c636d27b0bf0aed636a376cc84999e4df980e3cec858997abeda12bd0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c2-b3",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c2-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "fb36931f3ec632592433b45c5b107735454f66e3ed15bb0adaaea25b7802e091",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c3-b1",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "eeb31550cc9219dd103452dc3f4c502f9578f2d9cbe13f9b8c94b178b3746a78",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c3-b2",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c3-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "2ebe1096e995ab2ca1d6e09f848e30c24a30bf756e0585cd8612b0257b11b5b8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c3-b3",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c3-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "8bc49587cc4e1531c004bf7e620bead63e99e09dbfbd4fbca4e0413f800343fc",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c4-b1",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c4-b1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "09807558cbd4937adc36902af77f9d8f1fd6eaf911ef755c3ebe35970c4b8f74",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c4-b2",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c4-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "abbd40e8f1c29a5be8a1425a2ff4f3bc0333bc3b1fc3e4386ee56abe58eb4758",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sceneId": "b15-c4-b3",
+      "audioPath": "audio/tts/bai-15-khang-chien-chong-phap-1946-1950/b15-c4-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "3a2bafa79ae2f8d8afebdccdcf56b52737e04270a02b36a58d3ed317397dca9d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-15-khang-chien-chong-phap-1946-1950_b15-c4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-15-khang-chien-chong-phap-1946-1950\\b15-c4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c1-b1",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "ff4c5c5111d2465d37138484db8b30ebeefed41b574ee8c0707c2c7db4200eef",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c1-b2",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c1-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "f2198f83a8d7643c27c97c9ca3074c03f70e1a3d4e63d2ea1c246034c78478ab",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c1-b3",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c1-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "c7adec910466f93717257c32d9f1f80dedb3988606b0230a2da89e2651c6c87f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c2-b1",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "ac982207c8633a700baf6cbb62f8944d6caac70d404bb0c5ed02a767f7a0c290",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c2-b2",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c2-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "e1b1e1f0b779fa0f7e319092264c701140c5b09035f2069483ff5545e9c9cee8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c2-b3",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c2-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "c5a6fbe0e466980bf1865031a46a7ad3ed8752404abc0678d3d632866a537077",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c3-b1",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "b31dec3d3ce56e09fb6385dc411c7579ba52222b270ac9978a5da1f24e1cfe56",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c3-b2",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c3-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "2a8970859da83c22efda5b94852ae1b85657727686f2120a8913e363c0915a9d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c3-b3",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c3-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "c8f931e8f04a89dae477ab0a788eaf643c6aa866d344948cfcdd5de5e288e720",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c4-b1",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c4-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "d8da6f095cfd76d5822dcb42e449fce515c89e546eb2b27cf887efee2b07ff77",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c4-b2",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c4-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "ccb8021db7ff78cef12e53aa13a4f01bf97b2ce78560fa221f3ca032ca2ff907",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c4-b3",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c4-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "3243ddba07b3bb655b6eca21c95b66ce7740a7901191791822380660943b9a6c",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c5-b1",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c5-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "ddacbdb29920ca8f6a8d1109d274159dd159d0c502b88389cf46aced0f705d28",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c5-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c5-b1.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c5-b2",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c5-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "2e418a6794f53eec69f159ebc497758f129c2a604cdc0a5e9298a0cff9d13296",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c5-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c5-b2.opus\""
+    },
+    {
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sceneId": "b16-c5-b3",
+      "audioPath": "audio/tts/bai-16-khang-chien-chong-phap-1951-1954/b16-c5-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "548b2ba7bed3879459165b3db5ae099c04d874ffd6224920ddfea6efc12637b3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-16-khang-chien-chong-phap-1951-1954_b16-c5-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-16-khang-chien-chong-phap-1951-1954\\b16-c5-b3.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c1-b1",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "6dc1545511f7a3734245f94503e1357ee7c63ebee951f5054092351a9f0263a8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c1-b2",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c1-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "5e9f16533fddd1449fd9506000eee7ffd5ef6826f7387927213e833332f131d8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c1-b3",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c1-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "b6758f0297da3d2e230321d50be2682f51e4824eb947ae98b99f1f47345c252d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c2-b1",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "4ed2567ac0d10e54870645a65ded3a4a1b167d35578470a47ca81e61e4a7e196",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c2-b2",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c2-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "2faf50f0c4dd50e082397a1810954f08fb3e14a8369bc5410e10192bd300c9da",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c2-b3",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c2-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "ba00e0154362ee3e249be806f9c0a4987730ee29cc01756268c85fca6e3c6a07",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c3-b1",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "08bf7f487979a5ec50896de350adc7a18f24c1e4b8d9229a455edadf14adf7dd",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c3-b2",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c3-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "962acf2de792f9ca714c489b3dfa454a2ebaec332cbf2b6e6410034b589496b9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c3-b3",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c3-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "bea09f0da2f6581ce35b001ed0a89c7375f79939270c327f54eb22e2a92aa091",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c4-b1",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c4-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "a9fc39c46594af9fdea5d7fb597e64d79fc38dc99c60b318b41b300282526c20",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c4-b2",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c4-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "c0d472af3c1b84eb9f6d2b5457b648224cb82c47358b40cdbbf7e7b29f33a3f0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sceneId": "b17-c4-b3",
+      "audioPath": "audio/tts/bai-17-viet-nam-1954-1965/b17-c4-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "262cdfb8ad4f98d248182cfcf4ff4fb47dcf742ac13dcfc9e60aab1cca79b4a1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-17-viet-nam-1954-1965_b17-c4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-17-viet-nam-1954-1965\\b17-c4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c1-b1",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c1-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "1f8b6f1d8caafe82ee180434e1ebbfe8655159871a97f4057d2e9c6f76ff26f2",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c1-b2",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c1-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "a064c47b67ba81b2ebd65534e75aa94d16b9b0a570203afcc33b287947a24fd5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c1-b3",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c1-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "84b3c9d17da4bb2ad090071b7e0801254b67eadd2d8d5ae7c0c0671088f67284",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c2-b1",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c2-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "a69d5589f2f2644eee71a90fc438d89a2fa88ea27a0a99e205162698bfdb96d0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c2-b2",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c2-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "a9a9504138db538eaf3ce06fe118d5c811b4e7b08cecaaf35a41fdc1cacef767",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c2-b3",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c2-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "b4a28077c693141752b305fdce91c91004bc46208848774c046108347acedbed",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c3-b1",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c3-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "da7ac6fdd997fffb7b7ab4f6446604268e038d80a5495594d8ad7bab4dbfe302",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c3-b2",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c3-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "f9dfeb406bd2ecb70af58b0501e809b17cbd12e68cc83da0aa96639b04249c43",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c3-b3",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c3-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "dcf63d8de03d846d03688fd8226c81dda931c73988aa93f5aee1178d61ce9157",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c4-b1",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c4-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "e886321d985e93d4f589f8b5f0adec459365c5b4baba7a81d1abede485d57cd5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c4-b2",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c4-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "1844f3294a2b4a2f5af32bd390b60b382bd273a45f66d4536f101ed2967d961b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c4-b3",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c4-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "010398fd38719d87738c41766e3eec787fc9ef4e9501d5b553bae623aa247ad6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c5-b1",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c5-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "989f9121d1ecedc93c6387e1a46edf68916ff64b106b21a20b8802bc65ddf9f9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c5-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c5-b1.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c5-b2",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c5-b2.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "5c2670e4c8738b7e816285752bfddd917bc959c59f3da0afef2a2b651c9b43ab",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c5-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c5-b2.opus\""
+    },
+    {
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sceneId": "b18-c5-b3",
+      "audioPath": "audio/tts/bai-18-viet-nam-1965-1975/b18-c5-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "dbcf2075834ee255f266d220cc139f66a248640db708e1a3024af26fe364d56d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-18-viet-nam-1965-1975_b18-c5-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-18-viet-nam-1965-1975\\b18-c5-b3.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c1-b1",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c1-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "38dd972ee4c715971bd1c7bc92da0d002e84ecb23ec9184f465c07d02c323e94",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c1-b2",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c1-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "d69558e6719c50980e31f3c88f5b709939dd5ba67d9ed0cf127dbe79a69c62ab",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c1-b3",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c1-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "f9bc0c0f8c46928357734d5dcb1b2ae080e13be1c490b3a134f633db185d6c48",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c2-b1",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "9e24afaa35dbb584ff31d9950dd9b5d155fda3c6290cdccd5bfed5662d68a5f7",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c2-b2",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c2-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "d75bdcc383c31641e82d3082a4b9ffd61f7af21fb37158ea8786e203fee373ac",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c2-b3",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c2-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "021b1166ba5102feafae887b651e548f67fcc2af8af80c6cbbd846128b10f38a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c3-b1",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "bc8e089d853410cc1a09d139671a498d4944505f3992ee366f3875283b6cd4fb",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c3-b2",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c3-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "f681f475db6065dfeeb2e216231b647648e662fab46ebbef31ef8d7e8d15a518",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c3-b3",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c3-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "c6538ee53929a4217cd7b4c7aeaa04bc4c5e96431646bb6d21b927aead5fe4bb",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c4-b1",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c4-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "24d78be0171199b26e105a553a4c382fdf8f788526cb26e97e213c40ee6c638e",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c4-b2",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c4-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "2712b00e529f1ea04eed03203e32dd874929364587307de971fe0e94c105d879",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c4-b3",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c4-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "1d411cff3ab0e361ba72a986eaed2552a9f1a23a9d8fe5ee10c002865d7669eb",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c5-b1",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c5-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "fda1ff2b2317151cc465236ccd9cc2a0b4b947f864433961f57a60ec87237a27",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c5-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c5-b1.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c5-b2",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c5-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "f4a3898b1042df5b20b217b370ce6f043c40c9ee215bfe2bbca63b8ece43d7be",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c5-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c5-b2.opus\""
+    },
+    {
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sceneId": "b19-c5-b3",
+      "audioPath": "audio/tts/bai-19-viet-nam-1976-1991/b19-c5-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "0f3daabfe413146fcea21760ad25a5acf2abc0e195f669044994dc53e8648ba4",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-19-viet-nam-1976-1991_b19-c5-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-19-viet-nam-1976-1991\\b19-c5-b3.opus\""
+    },
+    {
+      "lessonId": "bai-2-chau-au-my",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/bai-2-chau-au-my/sec-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "5fe92ad206f086f00fe527665768e3f5b455fac426ada31694bd33c37e4ee2f9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-2-chau-au-my_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-2-chau-au-my\\sec-1.opus\""
+    },
+    {
+      "lessonId": "bai-2-chau-au-my",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/bai-2-chau-au-my/sec-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "f777e7310963ddd74dff62732b485b0afaf9101f2ddb5889129a5919a3209dd5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-2-chau-au-my_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-2-chau-au-my\\sec-2.opus\""
+    },
+    {
+      "lessonId": "bai-2-chau-au-my",
+      "sceneId": "sec-3",
+      "audioPath": "audio/tts/bai-2-chau-au-my/sec-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "22b3fd9dc8d0347a67041f1d046941a289478c5fda4febc3f2316aa8ea435fe1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-2-chau-au-my_sec-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-2-chau-au-my\\sec-3.opus\""
+    },
+    {
+      "lessonId": "bai-2-chau-au-my",
+      "sceneId": "sec-4",
+      "audioPath": "audio/tts/bai-2-chau-au-my/sec-4.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "4ab023ceb4fe4419d0cbf717f88e8b0fe94a7b5701f37edd13c69fa03b7373b6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-2-chau-au-my_sec-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-2-chau-au-my\\sec-4.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch1-b1",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch1-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "1813ed963d4cc422bd2c2162fa5bb67c0373408b9e7e363261d625c1c8e01d6c",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch1-b2",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch1-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "41da47e3e1637f67870cce5949f4b180819e98b7c191e550b20223a5663d6f09",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch1-b3",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch1-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "de78dabd258cbb85ea397f30f1f124535f5209008e3b698d27cf47ee2164f347",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch2-b1",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch2-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "c56c7b68788c0f425a6d981de63c5b97699474d08dc3e8db2ea973b957b1b10f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch2-b2",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch2-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "a0e673110a240941f5ef7a1116301baac7869ae40cfd9898fbb665bcd039b771",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch2-b3",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch2-b3.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "7ceb2cebaddfc08713633a6e14a3220089c2fface3b0efbf6102cd2669ca5346",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch3-b1",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "5749bb7b165ef36aa1763adc6682822f4863a1238d43bf974b8c24149e5cb918",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch3-b2",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch3-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "62c2b8561d746b9dfae80b87d9e9975abeabac725ed34802a3b653380b70a95c",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch3-b3",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch3-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "843cfa18e04d6651863d6e9ad808472b4b211712192531a54cd34f73388a2ce0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch4-b1",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch4-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "04817b14fbe7f7e3116c08a6f56543a67bce42ff0209fb25eb762be72c09d946",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch4-b2",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch4-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "6771cc3da28c4c6b18ae72b8e780ea6de5e3c501b7019fd2a8b1ec5b24e93608",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sceneId": "pov-ch4-b3",
+      "audioPath": "audio/tts/bai-20-trat-tu-the-gioi-moi-1991-nay/pov-ch4-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "7b7a1d69e8b5650e22ec208d518eff82510db8e0220218af360d9fce8b8a66ac",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-20-trat-tu-the-gioi-moi-1991-nay_pov-ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-20-trat-tu-the-gioi-moi-1991-nay\\pov-ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch1-b1",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch1-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "e1e433e0d5fcf888a7b79c82124baedb54be27047eee02f32712b97a51f98308",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch1-b2",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch1-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "6948eb1c8fcf9f699c92e8bfc565be714706ffec0be8fd9277885a1a4c9e9055",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch1-b3",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch1-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "89a6259c56069f9a8a60ac116f472b740ddf8412fc77d9934769aa616dfc691a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch2-b1",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "6a65c8a38220fcbd34ea9dae537c9b59f46385920dd262b3fb1212b5387d4eab",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch2-b2",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch2-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "72a8b86913fc73ed96ad9b6183c4e8d99fb73bded3016cec9a266eafe5a26916",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch2-b3",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch2-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "728202e040538845960758ebac7e3416008a2945be21d960de599adccb0d49ff",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch3-b1",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "9e00daf3a1d37a69a1e9c792c5348788212d83c857078adec160c147df48f9eb",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch3-b2",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch3-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "85e307c63428b1fb75c6be46f545f6d92008f51b8f03534f60f54f91e01df85c",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch3-b3",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch3-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "2ac37ad1c70fb05f8e014bab7feb387d46de50f15c6277c10b1bed93bf371fcc",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch4-b1",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch4-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "8f2270ca30f052e1ed09b3c1207363445957cafc6565a52ce30c81fe8ebd48cc",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch4-b2",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch4-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "3048560b287159a815a02c1cb276916683c7515e06698c5016abc4da3b697de9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sceneId": "pov-ch4-b3",
+      "audioPath": "audio/tts/bai-21-nga-my-1991-nay/pov-ch4-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "789f350b3d3186e30aeae5a987844a942164292a55fca644a63206f7c155ecb7",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-21-nga-my-1991-nay_pov-ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-21-nga-my-1991-nay\\pov-ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch1-b1",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch1-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "3fe72ff8843c408cc194b24b9a21f5d9d39cb052eb431c25d221e2c8f2919b2a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch1-b2",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch1-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "7cdb017e6c442986c607b85c5086b093840bf7f662af0c1927b7bce88827cfa3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch1-b3",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch1-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "505f7ba18a4922c0278dbba213a8a34f3fd87c798bcee8641dcdd96421e728e5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch2-b1",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch2-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "8a6620c7b3275b502b4802bbc22c8ec7f8eb9ac57d1db4813d0a1a1af53f8edf",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch2-b2",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch2-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "1ccc82d9d689a2f50d84a1a4bfab976bd58ff19c246b0ca2b66e3ceb8ab61933",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch2-b3",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch2-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "d820a43e4f62bf7ac5ada4131193510a42d10307d057d6870676b47c8f053bb8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch3-b1",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch3-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "b764062a7ddcaa7a1deb4c2311627f60e042099fb9493441e62b31ba563d03a5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch3-b2",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch3-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "f2641a8242dbc1004639abd984c45d61722dacfc219602046ac8c96a6390bb8a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch3-b3",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch3-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "9c7423f9077e0bdff8a9c7cecfe5a812d02af5ae342d619be29cddc6fe515795",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch4-b1",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch4-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "cdd84b9b68c0612fe4224ae7fbd12246477ef92207390a95d5aa3f3189fa7f52",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch4-b2",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch4-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "22a1a2d5c49dd3a20fe35f82b8d22867950e0644d7ea6aca739c4a1f83e1ad5f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch4-b3",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch4-b3.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "c0cb32edd4cc710c3938e70cbb686a569161ee7c52de2d9d201a17b76e91db83",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch5-b1",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch5-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "66b3034e47c0232a3ff5047364f2582c638ff0a9fde1e2829dbf78b11a5dc68f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch5-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch5-b1.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch5-b2",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch5-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "724eb1c63066a42880f484716d9f4238d3cfcf97615b34b67bdb721aa096ff8f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch5-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch5-b2.opus\""
+    },
+    {
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sceneId": "pov-ch5-b3",
+      "audioPath": "audio/tts/bai-22-chau-a-1991-nay/pov-ch5-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "314479122099c1bef505ba9a0c8f6d92736c3c0fcfc91c7b0aeada722cdae29b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-22-chau-a-1991-nay_pov-ch5-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-22-chau-a-1991-nay\\pov-ch5-b3.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch1-b1",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "37a9d4fea2831c813c5f41d7f144b9d499e87b3d39df8b44e5823a39b01b525e",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch1-b2",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch1-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "49bd410b30bc59b845232541749ccd5081e8a7a32e4fdc4f150124a5b3fc69a6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch1-b3",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch1-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "da19e7aeecd6f517859e5cbb939ed1597cebb442cd0e2d7f7ec79a85d383c556",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch2-b1",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "75828aa2c95e811ad14ebaf05781356d7561de69e5fcff5197cec973de39e97b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch2-b2",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch2-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "032e28e7d414d8c283566fae164d3cc6b6c2bd55749e9890689d70f098429e5d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch2-b3",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch2-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "98b1e52824fad200b3bbb12f6f8319d78176c48fea3284859cac493d373ed62d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch3-b1",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "02588abd9d457bc8cffa8a639f708c7afb6e81001bc5256879297358e1c85509",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch3-b2",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch3-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "63030a46c7af5eb0cd45e166f3bd98f50e09f295d605dc64fd5a4ed1a21a1791",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch3-b3",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch3-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "fbe8594d640af6bf2a78d53a02b1f3256a45f03bee40787c944bbb0c2232c268",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch4-b1",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch4-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "6a26c2c8584a485a1299605760fa3421d86b5fcce9b5fa493ada1b6e8ecbd7a4",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch4-b2",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch4-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "074773d15d802bc917b00ff4004ffcf4db07c1f2a386aa316ea35ccda8c60e00",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sceneId": "b23-ch4-b3",
+      "audioPath": "audio/tts/bai-23-cong-cuoc-doi-moi-1991-nay/b23-ch4-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "e960307c04e40613b3886bd1df3263ea4666b0c07ff94511fde2b12b98d26fc6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-23-cong-cuoc-doi-moi-1991-nay_b23-ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-23-cong-cuoc-doi-moi-1991-nay\\b23-ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch1-b1",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "1a41d2fdbca109cb78f5cef1a86fbc5829179ad6600da4528e302fbee551af72",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch1-b2",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch1-b2.opus",
+      "available": false,
+      "durationSec": 15,
+      "textSha256": "2856a8fc59f38a9f6ca5efdeed03a86b32f50372cb7138c0b417d6b930542cf1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch1-b3",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch1-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "a8cb31ee3d405a95a22878d657242e209901962ac22ff8559c2d5801ba83745a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch2-b1",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "a642360b08c35d813befbbbfe1806c784ee987c27ada5fa67a819644abcc77cd",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch2-b2",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch2-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "a2b3dfe5be164bf7905269d5206cc38b05bed633afec84a75acdf50c5fe6ce87",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch2-b3",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch2-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "10ee994a31f3256896e8eb48d84dd56c438cd5b21cb0bebd671feb007c2d064e",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch3-b1",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "9b651cfd01c1e5805c5b8c4dfca9266b654f6ee7272a0c8f31eb6cb45468e44f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch3-b2",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch3-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "7f7f3b40e52e4829cb6b18f237b78545d1a9e6090da50a5dc296264cb8d22b27",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch3-b3",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch3-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "8a5216a08b537d4c2ec0a5e0114b74a9e428e88b8d8d1cad248105962f7ba8ad",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch4-b1",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch4-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "e183734f45ea9a58a8e9cf10a97c53d8b58eeee10c2ba5d8c3de25acb0821126",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch4-b2",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch4-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "25671bbe1deff24b27987d0aa76831baac93ee43a269472d242deef76c32ebe0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sceneId": "b24-ch4-b3",
+      "audioPath": "audio/tts/bai-24-cach-mang-khkt-toan-cau-hoa/b24-ch4-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "fcebb38f000b854ce2769c79ddb58a0d2b510bdb621753c31dcc38566a4c7a34",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-24-cach-mang-khkt-toan-cau-hoa_b24-ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-24-cach-mang-khkt-toan-cau-hoa\\b24-ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-3-chau-a",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/bai-3-chau-a/sec-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "4783d5fb87bc0d8ba9f76dec0a56f2b75b2818d754d668fa15cd38199007f4ae",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-3-chau-a_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-3-chau-a\\sec-1.opus\""
+    },
+    {
+      "lessonId": "bai-3-chau-a",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/bai-3-chau-a/sec-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "d6e2739cdb665a723117fdb2f7527b6c17e1ac1e245ef03e01d14a82193ecc5d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-3-chau-a_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-3-chau-a\\sec-2.opus\""
+    },
+    {
+      "lessonId": "bai-3-chau-a",
+      "sceneId": "sec-3",
+      "audioPath": "audio/tts/bai-3-chau-a/sec-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "90ac69e4ab528968827998b0cd8751bd446d7975a05b4f55b00273772e2542e1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-3-chau-a_sec-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-3-chau-a\\sec-3.opus\""
+    },
+    {
+      "lessonId": "bai-3-chau-a",
+      "sceneId": "sec-4",
+      "audioPath": "audio/tts/bai-3-chau-a/sec-4.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "59ca175047799d8e3081f8d67d3deb0befb4171d070d5dbea021c7cda16cd1ea",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-3-chau-a_sec-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-3-chau-a\\sec-4.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "dcdcb9c1d3d1197fbe1f917195fb6edbdbb7ebc7275b07708034363d547f27c7",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-1.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "17b3f4f1fe3056b2f9c37ddbf7edd3db6de34eaceb0da51a8521ecbb7e5a702b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-2.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-3",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "a83fa5a5baa566c5cbced7e402d4a6489f933dd434ee0c2096cc40b57b9837fd",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-3.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-4",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-4.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "33db42ae309a99ed95e2d779dfe04d41f26df9440db57472f5b02722944e2fcc",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-4.opus\""
+    },
+    {
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sceneId": "sec-5",
+      "audioPath": "audio/tts/bai-4-chien-tranh-the-gioi-2/sec-5.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "91405360415de674877917669134606c05690c58011961d61d0cd2b46fed2243",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-4-chien-tranh-the-gioi-2_sec-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-4-chien-tranh-the-gioi-2\\sec-5.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch1-b1",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "97a22c4dd9cd0aa0aac2315adde3138c7ab9e3fcfaa06c6be95a8270d2810558",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch1-b2",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch1-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "90579c3174ac8b5da8c4283ba8cecd81a6834d57cccdfe9878e3cc291a69c561",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch1-b3",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch1-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "20f9835ee984e4546c6d7597db8dd512b1ce7ec3236a4641fe41023fbdb1a5c5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch2-b1",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "32ac98c023087b69e417de4efdc307b0e647a7a2818cda30c5079a772c2729e5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch2-b2",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch2-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "c23b12fa7b13279697033502c92c1df67ee132f375f15ddf08fc160a78ada3e6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch2-b3",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch2-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "5a567a4b0ff216aab9776afcf32c9a00fd5574041b4ce7898c51e70f684a1e4c",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch3-b1",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "8710c7ac7b039a5b6a097bea8bb287e7a481db33b6db3afd99b951c369ed822b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch3-b2",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch3-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "381b6ab4ae86255212afd8096fcd1c04ded40f718a5397791b78279fabbfac5a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch3-b3",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch3-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "bc0d9503f83597f2f3913209131fe73e26dbb47c6b27b85b00ed2f20f566d5c8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch4-b1",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch4-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "b0c65822f2d9f84470a2bd1c7af17769aeab5ead378e49a7794a3b63f04fb801",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch4-b2",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch4-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "02bf369833ce6cf1f06140ce44a7ae21c05ad232cc0a57a745ba70016eef12f8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sceneId": "ch4-b3",
+      "audioPath": "audio/tts/bai-5-phong-trao-1918-1930/ch4-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "d327f362b3d8733e3baf78b7626ccb433343db76fe7ca30685d99d75441efe96",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-5-phong-trao-1918-1930_ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-5-phong-trao-1918-1930\\ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch1-b1",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "2eb27f79a283cf11ac15738fa496e51a226f6cdef20a2097b44047c9696ca5f8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch1-b2",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch1-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "daa0a134fd7ad4efb864f0587a9199ca9e2336afcc4de7373e009c112c542858",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch1-b3",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch1-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "00a51685d764790de066a63a948056ade24730c01d420a347b06606e6ce404ba",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch2-b1",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch2-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "5dfb3d237f1d4d7940885c620ed08cd65b9d598d92919d24d5668d20a5e2ebaf",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch2-b2",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch2-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "2b14ddfeaaed4155d600f5a3f9773604db0e68615b732021e2aa8f31f10cd1f9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch2-b3",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch2-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "6b559ab21c22d5f8d5bdcb126ec1443c22ff99642717603e6b5fd2aae61db20e",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch3-b1",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "16a81ca44120bc2ac53027e1c2c2876330655abd70530263795bd125f52906ba",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch3-b2",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch3-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "269603a5e77722c994ae25a12655e263802f883bcb1b60647e5d1cfa27f4414b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch3-b3",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch3-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "2d2f8f2cfc870c49a5f69f5817e5485f185f870139dbdc49b7dfa293782a14d6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch4-b1",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch4-b1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "c5b1349c31cec2333fd45783faa1cc315fac40a020e2aa03d36529e75c561d72",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch4-b2",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch4-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "8fd65cb29ab1e56de573149210adb9cef110143478e566c26b97da8caf8babff",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch4-b3",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch4-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "67829af86e8c29f603acc746ad0675bd66bf7a5eeb01de72a01e8c99bab28395",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch5-b1",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch5-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "78da5a454a760eda644903fca8db8de8846f94c3ccb8122c869e99e822f03f0a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch5-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch5-b1.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch5-b2",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch5-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "0fe3e013d248dedf1090843c7689f16264d418ebbca61094121c62bbb1db099d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch5-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch5-b2.opus\""
+    },
+    {
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sceneId": "ch5-b3",
+      "audioPath": "audio/tts/bai-6-nguyen-ai-quoc-thanh-lap-dang/ch5-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "9ec22d120517ae735aedd6942a9e8179bb0969a109b0687187fea7848d23a8a0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-6-nguyen-ai-quoc-thanh-lap-dang_ch5-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-6-nguyen-ai-quoc-thanh-lap-dang\\ch5-b3.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch1-b1",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch1-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "97c8d1eb524397b310b30466dd08521bd1fb14223c64f9dbcdaa986442b5825a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch1-b1.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch1-b2",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch1-b2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "611258975e66ab3a4bf165006a14b2ed31f16b7d274b0f77799eb07eff8bef18",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch1-b2.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch1-b3",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch1-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "f74c3fe3337acb084d8799fd1e25991afd47abe8a3d3fe1b928e4b063d91adf1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch1-b3.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch2-b1",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch2-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "3b683ee99027271240d9a75229360438b0eb052027d241a34b1e32cd99d9c6ca",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch2-b1.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch2-b2",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch2-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "dc50fd9290fbb1d96e728fc15cbef7a7d6e1c7a77d5cc11ba6be11ef4e0ce1da",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch2-b2.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch2-b3",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch2-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "2919d244f59439a99c474707a4554c87628ddc5af627a89657cf8a63ce9db03c",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch2-b3.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch3-b1",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch3-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "2641365d90f96c82ab128ac79a247538fd9a6abfd3348d7ed56f7e5a4fef0ffe",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch3-b1.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch3-b2",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch3-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "3b314cfbeae1b85c16e8f7d0e8cc92cd5a7a7931465f787f4dae80f2ce0019eb",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch3-b2.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch3-b3",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch3-b3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "58e4679aa4a89b45d0642fb3c8c318664238b92870a30e3907ff814225887c81",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch3-b3.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch4-b1",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch4-b1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "db8671efc08f51e1c51835c1161de7c7aac51d22c306f6ea1345193291aac1b0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch4-b1.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch4-b2",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch4-b2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "dc2eb8e1bc81382c5f841233dd55e3ce663f2dd3c5482c9632ed09696c4d3e5a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch4-b2.opus\""
+    },
+    {
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sceneId": "ch4-b3",
+      "audioPath": "audio/tts/bai-7-phong-trao-1930-1939/ch4-b3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "f1a04bb4ba5f6da6ab3cb0a9a2262d64c71bf4e1f09d2412d21171a0a054314b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-7-phong-trao-1930-1939_ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-7-phong-trao-1930-1939\\ch4-b3.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-1-1",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-1-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "661bb82b2c8dca4dbe9acda60492b64bef6c8b4bbce6cd4c36dad675786927a3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-1-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-1-1.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-1-2",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-1-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "365418b74f279c7595c587eb31034af9d426dc960be0604c9d18b74f25ecd1e9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-1-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-1-2.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-1-3",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-1-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "cbe4a3c6054181b7cdda18250bda0d2f150fadac7cfb5111c62324b922010bba",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-1-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-1-3.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-2-1",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-2-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "70f701c6657076938b4280cefe28e819aea1e25cb95869611ba68b60f242b164",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-2-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-2-1.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-2-2",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-2-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "aed53030cd4d56507ae0a74631e5a95b8452cad5a9e010e3e31ed44b681c5f13",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-2-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-2-2.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-2-3",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-2-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "3afee5b68ca6c36e8266cf698d2a9668e5872e51b337c6e1cc33a335fe29ea23",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-2-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-2-3.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-3-1",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-3-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "e8dbd1977f0125bf0edd747ec9b6aa1bb6e2d9ef59ff69068035b08c4a2e0776",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-3-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-3-1.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-3-2",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-3-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "f23a4c338d73f80ed3a50a57cc6bf767953ecf9f49e11b477197edebf7f5dbe9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-3-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-3-2.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-3-3",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-3-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "77c3fa285d7268cf4f86f31cfba4741d8c2bf15e5babb82d398e4195dbed94b3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-3-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-3-3.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-4-1",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-4-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "0d323a2a4dc0af4279eff7c1187e398bd192fb2c96c53a6703e6787dc0aad839",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-4-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-4-1.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-4-2",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-4-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "16507da547f35fb06091c12bef12c0d4d8d1f37827242f47f0605bcd05da9fb8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-4-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-4-2.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-4-3",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-4-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "58f740888f14d580d92fed8948fe9781a7998e62f42e4761610cb479cb7c0e16",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-4-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-4-3.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-5-1",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-5-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "bfc25e29ddfd48173e0970a026a8a7024d89d3b1661afc3b4e99bc2ba220e72b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-5-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-5-1.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-5-2",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-5-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "57602c9f4b218e4e7b6d560c6ff9bbf1143e73cde861220e39399746313b191d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-5-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-5-2.opus\""
+    },
+    {
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sceneId": "b8-pov-5-3",
+      "audioPath": "audio/tts/bai-8-cach-mang-thang-tam-1945/b8-pov-5-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "3e7d79692260d9465cbfaf6989c2ff7b1063ca73d9091edbccd51c7ce13d0549",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-8-cach-mang-thang-tam-1945_b8-pov-5-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-8-cach-mang-thang-tam-1945\\b8-pov-5-3.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-1-1",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-1-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "7ac7a685e63692f9d835db256b24cd2662751739df4f96ad3106ce31886bd887",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-1-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-1-1.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-1-2",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-1-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "f2e4a9c06f11b824093e61867dc5e633d1dd895f1c7ff780fe682e4fd7d520c8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-1-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-1-2.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-1-3",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-1-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "6678ca9a3c854d0e3761ba88488ccdfd41eaba0a274ecb2b3bd3070698645e4f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-1-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-1-3.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-2-1",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-2-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "30062a5ec3e69892329a6e142e6f0637d73a750f19c421c2549e9c3916299533",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-2-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-2-1.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-2-2",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-2-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "e03f9a7a03fd7ed221a58d1e19e41e7c84a89b9aaa95cccf8309a753e6a7bcb5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-2-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-2-2.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-2-3",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-2-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "5ba9e68a445da1375711413c21c137a703dc129c3ad347eafafe4c4a290149ee",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-2-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-2-3.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-3-1",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-3-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "42258f3e2e54ad38120bad82437d7545c442d03cff4cdeef91f3bf49680805d3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-3-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-3-1.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-3-2",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-3-2.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "d0caf3e8309f4b15b465eefd380e8a55937b350f14b5027086617ee077f2a50e",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-3-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-3-2.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-3-3",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-3-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "86fec58967434da08c0d2462297b91b8b3d30c4d6db985764f69da764ffd569f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-3-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-3-3.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-4-1",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-4-1.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "a4e28b6c11836fbb0f8404c49787bcc0346e4542662260a80562d6d5c149dc26",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-4-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-4-1.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-4-2",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-4-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "69fa8279e6783b5bce59090cdd613ef2425a06894b191df70e601f8bd78de7a7",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-4-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-4-2.opus\""
+    },
+    {
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sceneId": "b9-pov-4-3",
+      "audioPath": "audio/tts/bai-9-chien-tranh-lanh/b9-pov-4-3.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "83dce8f32c033540264b718f45dd213e96745b3375edd6c38280e003434e7c7f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_bai-9-chien-tranh-lanh_b9-pov-4-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\bai-9-chien-tranh-lanh\\b9-pov-4-3.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-1",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-1.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "d632d50ef4c61d05772a9a0774a9224f67065fdcb97196bd160bcc375b662676",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-1.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-2",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-2.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "10d698ce75884d913742186f7cf851359f1abd9a0676cfe50ac14246d306e08f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-2.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-3",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "2c829be69790d8a125509bd09fb97a998f03438a31c4c0508a4ff628ee03529e",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-3.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-4",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-4.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "2a5c5e59a72a9dbe1b6455040a7206e29125221c67f32197f0daef6aebe722d0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-4.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-5",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-5.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "8bc31387dd45f98d5beca279e9d8688816220402750f9b12207d39bf95118cd8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-5.opus\""
+    },
+    {
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sceneId": "cl-6",
+      "audioPath": "audio/tts/chi-lang-xuong-giang-1427/cl-6.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "17514a1203faf69a1ad7aa25c45f2de5e9ff2963db56fe8a8ca9c46370b20b26",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chi-lang-xuong-giang-1427_cl-6.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chi-lang-xuong-giang-1427\\cl-6.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-1",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-1.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "1b7f0502b09580f6700ea06707314877231aeb5ee6529c966d74540a4bea8a6c",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-1.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-2",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-2.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "7af2ed0ab0cb20f9d8e7e8dbc27ec91ab978dab0e975580dab963ed1a95022fb",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-2.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-3",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "15eff6276b6e9560a032d77f8937c2026bb55c41e07f6d0f3d626766663e0e67",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-3.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-4",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-4.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "9fb886f8baa83f50413e05c384e2f96d1d1905f111dd59ecc20f1ee1a78172f5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-4.opus\""
+    },
+    {
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sceneId": "hcm-5",
+      "audioPath": "audio/tts/chien-dich-ho-chi-minh-1975/hcm-5.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "f8b9111f4b24cb7b369bc2e21b44e8eea6224640c6b819dd0201b7f543ed05a1",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chien-dich-ho-chi-minh-1975_hcm-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chien-dich-ho-chi-minh-1975\\hcm-5.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch1-b1",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch1-b1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "12ffbe3c8d82910c2a9dcc433166cf6cffeb9be95a51d8bd90e1956a43abf99b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch1-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch1-b1.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch1-b2",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch1-b2.opus",
+      "available": false,
+      "durationSec": 15,
+      "textSha256": "675589c7ce0e0e7d54678bfa660b20cd42e92f07647361c6000a832d69b61c92",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch1-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch1-b2.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch1-b3",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch1-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "f3dc49ade264ceb2e21def0fa2fc0eccb4ba4bb3fb93aa7cf6e770b8b932a107",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch1-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch1-b3.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch2-b1",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch2-b1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "5a2109754fefb1de5d105f48498963da70e3f32e5978cacbe7c27ba2ba6abc71",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch2-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch2-b1.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch2-b2",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch2-b2.opus",
+      "available": false,
+      "durationSec": 15,
+      "textSha256": "d1e8cb68703c44a93b17b73bd5fa33ccd96413887f1893c54315cbe53da203b7",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch2-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch2-b2.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch2-b3",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch2-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "de9050e283c0ab75f4fe445df9ce100cf2d9a1a5f1dcad18ee96ecc4465f1d70",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch2-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch2-b3.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch3-b1",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch3-b1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "2435d777262b2ea3caa01f6d8667f909be0683e0e05ef08cc58c9610089eebd5",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch3-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch3-b1.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch3-b2",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch3-b2.opus",
+      "available": false,
+      "durationSec": 15,
+      "textSha256": "620dace1daea1263242e986c6f46bd2fa507d3871a2e557caa09af3c7c137f0f",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch3-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch3-b2.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch3-b3",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch3-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "3420eeec4dc3fd00c34b8787f7841b639a693fee03bb33f978440ce8ff40fe7a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch3-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch3-b3.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch4-b1",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch4-b1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "ba0a3a67dbc0bbb6ca44f295754682a3115efe49a049e40ec24f46b9ad52d39e",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch4-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch4-b1.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch4-b2",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch4-b2.opus",
+      "available": false,
+      "durationSec": 15,
+      "textSha256": "00a8584af1d2f01bd3092050379e5788cb56de4ff9638bcc9f81931cd89af76a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch4-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch4-b2.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch4-b3",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch4-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "3f6b5caf0fff86b32d2386d638fc8706423c5c0194c946abaeb21a6b89ba3421",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch4-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch4-b3.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch5-b1",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch5-b1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "7b8864fec749e4d036a06a4920570c5fdb8e05a80365acd8d20413cf17362f74",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch5-b1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch5-b1.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch5-b2",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch5-b2.opus",
+      "available": false,
+      "durationSec": 14,
+      "textSha256": "62fd048a1cb97b65afca1815ecf253a4ef0e2e02c100f16f00b9e24841d36da3",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch5-b2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch5-b2.opus\""
+    },
+    {
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sceneId": "cd3-ch5-b3",
+      "audioPath": "audio/tts/chu-de-3-chu-quyen-bien-dong/cd3-ch5-b3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "4b889d5c59865907614d62b939ad3f745bb90fe4d94cc587203b1ab373a84e00",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_chu-de-3-chu-quyen-bien-dong_cd3-ch5-b3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\chu-de-3-chu-quyen-bien-dong\\cd3-ch5-b3.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-1",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "98da1eeb94cf915396fd91c356617faf46d2f3c156c8e5eb2804d0557d4c5d94",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-1.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-2",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-2.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "5cb43837463c57802b9062322476506ff28cbe37dd1374500a20d6b41a1f6bad",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-2.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-3",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-3.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "7c718e60d3adbfac0bbd6749a2affe10d50cc2d9ad03951fdd51f7ecbfa947e0",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-3.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-4",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-4.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "1e9eba5b5d74f470d7427e2c5f84032c383f29bec97cb98f24eb7651f4065a55",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-4.opus\""
+    },
+    {
+      "lessonId": "dien-bien-phu-1954",
+      "sceneId": "dbp-5",
+      "audioPath": "audio/tts/dien-bien-phu-1954/dbp-5.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "16660e0f464eda0c88713ddf46c93892338e5f4bd8acf38898da7989b4145995",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_dien-bien-phu-1954_dbp-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\dien-bien-phu-1954\\dbp-5.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-1",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-1.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "7fd6d4153e68792ba3a10d71e836dac251576057f84479f496c7925e5ce50c51",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-1.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-2",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-2.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "8ac2f4692e52ec3e9d34d15ad34b74924d36c97bbd77e8d271077959f3daa453",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-2.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-3",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-3.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "178a2b8e097f5fd9101a747bda2b28eda11dce9cec91b7b866fd5cbde8ac010d",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-3.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-4",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-4.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "37f3f2d289861117c9ca7db10a26dbc6610407b72b003e8ff838f437ab0b6a7b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-4.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-5",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-5.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "1421ca2b89efc213a9576ec51e8f08b4b08f9d2eda9adce6fc1bc4a027d13c1a",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-5.opus\""
+    },
+    {
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sceneId": "mn-6",
+      "audioPath": "audio/tts/khang-chien-mong-nguyen-vuon-khong/mn-6.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "6c02f3ca2b7821fe8d1ac88878d9396ae11e9560be92b9fb6132e346c450e361",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_khang-chien-mong-nguyen-vuon-khong_mn-6.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\khang-chien-mong-nguyen-vuon-khong\\mn-6.opus\""
+    },
+    {
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sceneId": "sec-1",
+      "audioPath": "audio/tts/ngoc-hoi-ha-hoi-1789/sec-1.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "44f19464c3b26aa461a8d7b576ef691cb9e41644cbec4d1a5cb11fcb0bd6ec52",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_ngoc-hoi-ha-hoi-1789_sec-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\ngoc-hoi-ha-hoi-1789\\sec-1.opus\""
+    },
+    {
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sceneId": "sec-2",
+      "audioPath": "audio/tts/ngoc-hoi-ha-hoi-1789/sec-2.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "eb9f7144c0aad2dd416631e664ba21c1cce434aa39d53c5d73229dc8e661ab87",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_ngoc-hoi-ha-hoi-1789_sec-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\ngoc-hoi-ha-hoi-1789\\sec-2.opus\""
+    },
+    {
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sceneId": "sec-3",
+      "audioPath": "audio/tts/ngoc-hoi-ha-hoi-1789/sec-3.opus",
+      "available": false,
+      "durationSec": 13,
+      "textSha256": "cd1447ebea95614b127a48ec3d4eae25ec0805845644b16f45d2d7d9dbcf87b8",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_ngoc-hoi-ha-hoi-1789_sec-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\ngoc-hoi-ha-hoi-1789\\sec-3.opus\""
+    },
+    {
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sceneId": "sec-4",
+      "audioPath": "audio/tts/ngoc-hoi-ha-hoi-1789/sec-4.opus",
+      "available": false,
+      "durationSec": 12,
+      "textSha256": "1e704601d6d1fd37bf4a630a7266715e6910915bfc4adc1b2953c5ecaa9fb684",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_ngoc-hoi-ha-hoi-1789_sec-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\ngoc-hoi-ha-hoi-1789\\sec-4.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-1",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-1.opus",
+      "available": false,
+      "durationSec": 11,
+      "textSha256": "2ef7fa854ae1d1393d09cfaf82ebc92205041bae9e47effa6dd774f6782f3f93",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-1.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-1.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-2",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-2.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "e8df80355aba0e89eeee582a6fd929570f37c9a9806d929dc95a99ae6d14973b",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-2.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-2.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-3",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-3.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "c83bec5a1aea8fa83fca0106583195b3564683509ae3e0de60c19e9b1daa4ce9",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-3.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-3.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-4",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-4.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "2ffdfc4a05bde529520fee4a69d232ea8d7e150d3c66d072813d7b57d2e8ca79",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-4.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-4.opus\""
+    },
+    {
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sceneId": "rg-5",
+      "audioPath": "audio/tts/rach-gam-xoai-mut-1785/rg-5.opus",
+      "available": false,
+      "durationSec": 10,
+      "textSha256": "108998c405600a3f8158057e582e7576efcd64b08dd950e0e062507f7e342ba6",
+      "ffmpegCommand": "ffmpeg -y -i \"raw_rach-gam-xoai-mut-1785_rg-5.wav\" -c:a libopus -b:a 24k -vbr on -application voip \"frontend\\public\\audio\\tts\\rach-gam-xoai-mut-1785\\rg-5.opus\""
+    }
+  ]
+}
