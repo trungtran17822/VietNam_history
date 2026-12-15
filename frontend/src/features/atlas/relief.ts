@@ -84,8 +84,8 @@ export function project([lat, lng]: [number, number], rect: ReturnType<typeof fr
   };
 }
 
-export function zoomAt(previous: Camera, factor: number, x = 0, y = 0): Camera {
-  const zoom = Math.max(1, Math.min(6, previous.zoom * factor));
+export function zoomAt(previous: Camera, factor: number, x = 0, y = 0, maxZoom = 6): Camera {
+  const zoom = Math.max(1, Math.min(maxZoom, previous.zoom * factor));
   if (zoom === 1) return home;
   return { zoom, x: x - ((x - previous.x) * zoom) / previous.zoom, y: y - ((y - previous.y) * zoom) / previous.zoom };
 }

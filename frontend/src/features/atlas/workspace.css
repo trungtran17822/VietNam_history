@@ -185,6 +185,9 @@
 .aw-land img { width: 100%; height: 100%; position: absolute; inset: 0; }
 .aw-land img:first-child { filter: drop-shadow(0 4px 1px #032b21) drop-shadow(0 6px 8px #021d19a1); }
 .aw-land img + img { opacity: 0.65; }
+.aw-tiles { position: absolute; pointer-events: none; overflow: hidden; }
+.aw-tile { position: absolute; display: block; pointer-events: none; transition: opacity 160ms ease-out; }
+.aw-vectors { position: absolute; pointer-events: none; overflow: visible; }
 .aw-compass { position: absolute; right: 25px; top: 85px; width: 62px; color: var(--gold); font-size: 12px; text-align: center; pointer-events: none; }
 .aw-compass svg { margin-top: -3px; }
 .aw-stage .aw-pin { position: absolute; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; font-size: 14px; line-height: 1.25; }

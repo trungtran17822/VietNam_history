@@ -1,12 +1,25 @@
 import {
   memo,
+  useCallback,
   useEffect,
   useLayoutEffect,
+  useMemo,
   useRef,
   useState,
   type PointerEvent,
 } from "react";
 import { Check, Layers, LocateFixed, Minus, Plus } from "lucide-react";
+import tilesManifestJson from "../../content/atlas/tiles-manifest.json";
+import vectorPathsJson from "../../content/atlas/vector-paths.json";
+import {
+  ATLAS_TILE_MIN_SCALE,
+  applyDampedZoom,
+  computeVisibleTiles,
+  resolveMaxScale,
+  useDynamicRasterHint,
+  type AtlasTilesManifest,
+  type VisibleAtlasTile,
+} from "./atlasTiles";
 import {
   archipelagos,
   frame,
@@ -17,6 +30,27 @@ import {
   zoomAt,
   type Size,
 } from "./relief";
+
+interface AtlasVectorPaths {
+  version: number;
+  width: number;
+  height: number;
+  coastline: string;
+  borders: string;
+  archipelagoVectors: Array<{
+    id: string;
+    name: string;
+    provinceId: string;
+    center: [number, number];
+    coords: [number, number];
+    islands: Array<{ name: string; coords: [number, number]; xy: [number, number] }>;
+  }>;
+}
+
+const TILES_MANIFEST = tilesManifestJson as unknown as AtlasTilesManifest;
+const VECTOR_PATHS = vectorPathsJson as unknown as AtlasVectorPaths;
+const HAS_HIGH_RES_TILES = Boolean(TILES_MANIFEST?.levels?.["4"]?.tiles?.length);
+const MAX_RELIEF_SCALE = resolveMaxScale(HAS_HIGH_RES_TILES);
 
 const Drum = memo(function Drum() {
   return (
@@ -70,6 +104,125 @@ function Compass() {
   );
 }
 
+const TileSprite = memo(function TileSprite({ tile }: { tile: VisibleAtlasTile }) {
+  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
+  if (status === "error") return null;
+  return (
+    <img
+      src={import.meta.env.BASE_URL + tile.relativePath}
+      alt=""
+      aria-hidden="true"
+      draggable={false}
+      decoding="async"
+      loading="eager"
+      className="aw-tile"
+      onLoad={() => setStatus("ready")}
+      onError={() => setStatus("error")}
+      style={{
+        left: `${tile.leftPct}%`,
+        top: `${tile.topPct}%`,
+        width: `${tile.widthPct}%`,
+        height: `${tile.heightPct}%`,
+        opacity: status === "ready" ? 1 : 0,
+      }}
+    />
+  );
+});
+
+const VectorOverlay = memo(function VectorOverlay({
+  rect,
+  borders,
+  zoom,
+}: {
+  rect: ReturnType<typeof frame>;
+  borders: boolean;
+  zoom: number;
+}) {
+  const showMicroGrain = zoom >= 1.6;
+  return (
+    <svg
+      className="aw-vectors"
+      style={rect}
+      viewBox={`0 0 ${VECTOR_PATHS.width} ${VECTOR_PATHS.height}`}
+      preserveAspectRatio="none"
+      aria-hidden="true"
+    >
+      <defs>
+        <clipPath id="aw-land-clip">
+          <path d={VECTOR_PATHS.coastline} clipRule="evenodd" />
+        </clipPath>
+        {/* Ultra-lightweight procedural micro-relief grain (< 4 KB) eliminates flat color banding at high zoom */}
+        <pattern
+          id="aw-micro-relief"
+          width="12"
+          height="12"
+          patternUnits="userSpaceOnUse"
+        >
+          <path
+            d="M0 6 Q3 4 6 6 T12 6 M0 11 Q3 9 6 11 T12 11"
+            fill="none"
+            stroke="#fff7d6"
+            strokeWidth="0.45"
+            strokeOpacity="0.42"
+          />
+          <circle cx="3" cy="2.5" r="0.45" fill="#06251f" fillOpacity="0.32" />
+          <circle cx="9" cy="8.5" r="0.4" fill="#fff7d6" fillOpacity="0.3" />
+        </pattern>
+      </defs>
+
+      {showMicroGrain && (
+        <rect
+          width={VECTOR_PATHS.width}
+          height={VECTOR_PATHS.height}
+          fill="url(#aw-micro-relief)"
+          opacity={Math.min(0.14, 0.06 + (zoom - 1.6) * 0.03)}
+          clipPath="url(#aw-land-clip)"
+        />
+      )}
+
+      {/* Infinite-sharpness Vietnam coastline & coastal islands */}
+      <path
+        d={VECTOR_PATHS.coastline}
+        fill="none"
+        stroke="#ffd88c"
+        strokeWidth={zoom >= 1.8 ? 1.45 : 1.1}
+        strokeOpacity={zoom >= 1.25 ? 0.82 : 0.42}
+        strokeLinejoin="round"
+        vectorEffect="non-scaling-stroke"
+      />
+
+      {/* Crisp non-scaling vector contours for Sovereignty-Locked Hoàng Sa & Trường Sa islands */}
+      <g fill="#ffda89" fillOpacity={0.28} stroke="#ffd88c" strokeOpacity={0.8}>
+        {VECTOR_PATHS.archipelagoVectors.flatMap((arch) =>
+          arch.islands.map((island) => (
+            <circle
+              key={`${arch.id}-${island.name}`}
+              cx={island.xy[0]}
+              cy={island.xy[1]}
+              r={zoom >= 2.2 ? 0.75 : 0.55}
+              strokeWidth={0.85}
+              vectorEffect="non-scaling-stroke"
+            />
+          )),
+        )}
+      </g>
+
+      {/* Infinite-sharpness 34-province interior borders toggled by "Ranh giới tỉnh" */}
+      {borders && (
+        <path
+          d={VECTOR_PATHS.borders}
+          fill="none"
+          stroke="#ffe6a2"
+          strokeWidth={1.15}
+          strokeOpacity={0.7}
+          strokeLinejoin="round"
+          vectorEffect="non-scaling-stroke"
+        />
+      )}
+    </svg>
+  );
+});
+
 export function ReliefMap({
   ids,
   active,
@@ -86,6 +239,21 @@ export function ReliefMap({
   const [borders, setBorders] = useState(true);
   const [failed, setFailed] = useState(false);
   const drag = useRef<{ id: number; x: number; y: number } | null>(null);
+  const { willChange, beginInteraction, pulseInteraction, endInteraction } =
+    useDynamicRasterHint(120);
+
+  const applyZoomStep = useCallback(
+    (factor: number, x = 0, y = 0) => {
+      pulseInteraction();
+      setCamera((prev) => {
+        const targetZoom = applyDampedZoom(prev.zoom, factor, MAX_RELIEF_SCALE);
+        const dampedFactor = targetZoom / Math.max(1, prev.zoom);
+        return zoomAt(prev, dampedFactor, x, y, MAX_RELIEF_SCALE);
+      });
+    },
+    [pulseInteraction],
+  );
+
   useLayoutEffect(() => {
     const node = host.current!;
     const resize = new ResizeObserver(([entry]) =>
@@ -99,13 +267,10 @@ export function ReliefMap({
       if (e.ctrlKey || drag.current) return;
       e.preventDefault();
       const box = node.getBoundingClientRect();
-      setCamera((prev) =>
-        zoomAt(
-          prev,
-          Math.exp(-e.deltaY * 0.0015),
-          e.clientX - box.left - box.width / 2,
-          e.clientY - box.top - box.height / 2,
-        ),
+      applyZoomStep(
+        Math.exp(-e.deltaY * 0.0015),
+        e.clientX - box.left - box.width / 2,
+        e.clientY - box.top - box.height / 2,
       );
     };
     node.addEventListener("wheel", wheel, { passive: false });
@@ -113,7 +278,8 @@ export function ReliefMap({
       resize.disconnect();
       node.removeEventListener("wheel", wheel);
     };
-  }, []);
+  }, [applyZoomStep]);
+
   // Preserve the camera when the result is still visible. A distant search
   // result should always be reachable without manually finding it at high zoom.
   useEffect(() => {
@@ -126,8 +292,17 @@ export function ReliefMap({
         : prev;
     });
   }, [active, size]);
+
   const rect = frame(size, camera);
   const pins = markers(size, camera, ids, active);
+  const visibleTiles = useMemo(
+    () =>
+      camera.zoom >= ATLAS_TILE_MIN_SCALE
+        ? computeVisibleTiles(size, rect, camera.zoom, TILES_MANIFEST)
+        : [],
+    [size, rect, camera.zoom],
+  );
+
   function pan(e: PointerEvent<HTMLDivElement>, end = false) {
     if (!drag.current || e.pointerId !== drag.current.id || !layer.current)
       return;
@@ -139,6 +314,7 @@ export function ReliefMap({
     }
     drag.current = null;
     layer.current.style.transform = "";
+    endInteraction();
     if (e.type === "pointercancel") return;
     const clamp = (v: number, limit: number) =>
       Math.max(-limit, Math.min(limit, v));
@@ -148,6 +324,7 @@ export function ReliefMap({
       y: clamp(camera.y + dy, rect.height * 0.48),
     });
   }
+
   return (
     <section className="aw-map" aria-label="Bản đồ địa hình Việt Nam">
       <div
@@ -160,6 +337,7 @@ export function ReliefMap({
             (e.target as Element).closest("button")
           )
             return;
+          beginInteraction();
           drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY };
           e.currentTarget.setPointerCapture(e.pointerId);
         }}
@@ -167,12 +345,12 @@ export function ReliefMap({
         onPointerUp={(e) => pan(e, true)}
         onPointerCancel={(e) => pan(e, true)}
       >
-        <div ref={layer} className="aw-surface">
+        <div ref={layer} className="aw-surface" style={{ willChange }}>
           <div className="aw-region" aria-hidden="true">
             <div className="aw-context" style={rect} />
           </div>
           <Drum />
-          <div className="aw-land" style={rect}>
+          <div className="aw-land" style={{ ...rect, willChange }}>
             <img
               src={import.meta.env.BASE_URL + "atlas/relief.webp"}
               draggable={false}
@@ -184,9 +362,18 @@ export function ReliefMap({
                 alt=""
                 draggable={false}
                 src={import.meta.env.BASE_URL + "atlas/borders.webp"}
+                style={{ opacity: camera.zoom > 1.1 ? 0 : 0.2 }}
               />
             )}
           </div>
+          {visibleTiles.length > 0 && (
+            <div className="aw-tiles" style={rect} aria-hidden="true">
+              {visibleTiles.map((tile) => (
+                <TileSprite key={tile.key} tile={tile} />
+              ))}
+            </div>
+          )}
+          <VectorOverlay rect={rect} borders={borders} zoom={camera.zoom} />
           {archipelagos.flatMap((a) =>
             a.islands.map((island) => {
               const { x, y } = project(island.coords, rect);
@@ -252,21 +439,24 @@ export function ReliefMap({
           <button
             type="button"
             aria-label="Phóng to bản đồ"
-            onClick={() => setCamera(zoomAt(camera, 1.4))}
+            onClick={() => applyZoomStep(1.4)}
           >
             <Plus />
           </button>
           <button
             type="button"
             aria-label="Thu nhỏ bản đồ"
-            onClick={() => setCamera(zoomAt(camera, 1 / 1.4))}
+            onClick={() => applyZoomStep(1 / 1.4)}
           >
             <Minus />
           </button>
           <button
             type="button"
             aria-label="Về toàn cảnh"
-            onClick={() => setCamera(home)}
+            onClick={() => {
+              pulseInteraction();
+              setCamera(home);
+            }}
           >
             <LocateFixed />
           </button>
