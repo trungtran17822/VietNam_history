@@ -1,0 +1,1743 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "rach-gam-xoai-mut-1785",
+  "title": "Trận Rạch Gầm - Xoài Mút (1785)",
+  "grade": "Khối 11",
+  "textbook": "Việt Nam sử lược (Trần Trọng Kim)",
+  "era": "1785",
+  "revision": 4,
+  "timeline": [
+    {
+      "year": "Năm 1784",
+      "event": "Quân Xiêm sang Gia Định",
+      "sectionId": "rg-1",
+      "timeLabel": "Năm 1784"
+    },
+    {
+      "year": "Cuối năm 1784",
+      "event": "Lòng dân oán giận",
+      "sectionId": "rg-2",
+      "timeLabel": "Cuối năm 1784"
+    },
+    {
+      "year": "Cuối năm 1784",
+      "event": "Nguyễn Huệ vào Gia Định",
+      "sectionId": "rg-3",
+      "timeLabel": "Cuối năm 1784"
+    },
+    {
+      "year": "Đầu năm 1785",
+      "event": "Chọn khúc sông, giấu quân",
+      "sectionId": "rg-4",
+      "timeLabel": "Đầu năm 1785"
+    },
+    {
+      "year": "Tháng 1 – 1785",
+      "event": "Trận đánh trên sông Tiền",
+      "sectionId": "rg-5",
+      "timeLabel": "Tháng 1 – 1785"
+    }
+  ],
+  "scenes3D": [
+    {
+      "id": "rach-gam-xoai-mut-1785-scene-main",
+      "title": "Trận Rạch Gầm - Xoài Mút (1785)",
+      "terrain": "river",
+      "kit": "premodern",
+      "hasRoutes": true,
+      "labelCount": 5,
+      "featureCount": 10
+    }
+  ],
+  "fallback2D": {
+    "mode": "interactive_map",
+    "coverImage": "lessons/rach-gam-xoai-mut-1785.webp",
+    "summary": "Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+    "stepImages": [
+      "lessons/rach-gam-xoai-mut-1785-step-1.webp",
+      "lessons/rach-gam-xoai-mut-1785-step-2.webp",
+      "lessons/rach-gam-xoai-mut-1785-step-3.webp",
+      "lessons/rach-gam-xoai-mut-1785-step-4.webp",
+      "lessons/rach-gam-xoai-mut-1785-step-5.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "rg-1",
+        "order": 0,
+        "timeLabel": "Năm 1784",
+        "title": "Quân Xiêm sang Gia Định",
+        "visualCue": "lessons/rach-gam-xoai-mut-1785.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Năm 1784, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Việt Nam sử lược, vì sao lòng người ở Gia Định oán giận quân Xiêm? (Gợi ý thảo luận lớp học sau Chương 1. Quân Xiêm sang Gia Định)",
+          "discussionHint": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 0
+        }
+      },
+      {
+        "id": "rg-2",
+        "order": 1,
+        "timeLabel": "Cuối năm 1784",
+        "title": "Lòng dân oán giận",
+        "visualCue": "atlas/photos/rach-gam/0.webp",
+        "durationSec": 10,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Cuối năm 1784, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+        "chapterCheckpoint": {
+          "prompt": "Ai báo tin quân Xiêm về Quy Nhơn để Nguyễn Huệ được sai vào Nam? (Gợi ý thảo luận lớp học sau Chương 2. Lòng dân oán giận)",
+          "discussionHint": "Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "estimatedMinutes": 2,
+          "linked3DPhaseIndex": 1
+        }
+      },
+      {
+        "id": "rg-3",
+        "order": 2,
+        "timeLabel": "Cuối năm 1784",
+        "title": "Nguyễn Huệ vào Gia Định",
+        "visualCue": "atlas/photos/xoai-mut/0.webp",
+        "durationSec": 10,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Cuối năm 1784, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh.",
+        "chapterCheckpoint": {
+          "prompt": "Nguyễn Huệ đánh quân Xiêm ở đâu? (Gợi ý thảo luận lớp học sau Chương 3. Nguyễn Huệ vào Gia Định)",
+          "discussionHint": "Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 2
+        }
+      },
+      {
+        "id": "rg-4",
+        "order": 3,
+        "timeLabel": "Đầu năm 1785",
+        "title": "Chọn khúc sông, giấu quân",
+        "visualCue": "atlas/photos/tay-son/0.webp",
+        "durationSec": 10,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Đầu năm 1785, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước.",
+        "chapterCheckpoint": {
+          "prompt": "Nếu em là Nguyễn Huệ, em sẽ chọn nơi đánh quân Xiêm dựa vào những điều gì (địa hình, lòng dân, thời điểm)? Vì sao? (Gợi ý thảo luận lớp học sau Chương 4. Chọn khúc sông, giấu quân)",
+          "discussionHint": "Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 3
+        }
+      },
+      {
+        "id": "rg-5",
+        "order": 4,
+        "timeLabel": "Tháng 1 – 1785",
+        "title": "Trận đánh trên sông Tiền",
+        "visualCue": "lessons/rach-gam-xoai-mut-1785.webp",
+        "durationSec": 10,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 1 – 1785, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+        "chapterCheckpoint": {
+          "prompt": "Theo Việt Nam sử lược, vì sao lòng người ở Gia Định oán giận quân Xiêm? (Gợi ý thảo luận lớp học sau Chương 5. Trận đánh trên sông Tiền)",
+          "discussionHint": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "estimatedMinutes": 1,
+          "linked3DPhaseIndex": 4
+        }
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "rg-1",
+        "timeSec": 0,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "rg-2",
+        "timeSec": 11,
+        "zoom": 1.08,
+        "panX": 0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "rg-3",
+        "timeSec": 21,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "rg-4",
+        "timeSec": 31,
+        "zoom": 1.08,
+        "panX": 0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "rg-5",
+        "timeSec": 41,
+        "zoom": 1,
+        "panX": -0.05,
+        "panY": 0,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "rg-1",
+        "startSec": 0,
+        "endSec": 11,
+        "text": "Một đạo quân ngoại bang theo đường sông tiến vào đồng bằng."
+      },
+      {
+        "sceneId": "rg-2",
+        "startSec": 11,
+        "endSec": 21,
+        "text": "Quân đông mà mất lòng dân."
+      },
+      {
+        "sceneId": "rg-3",
+        "startSec": 21,
+        "endSec": 31,
+        "text": "Quân tiếp viện từ Quy Nhơn vào Nam."
+      },
+      {
+        "sceneId": "rg-4",
+        "startSec": 31,
+        "endSec": 41,
+        "text": "Mai phục hai bên bờ và trong các rạch nhánh."
+      },
+      {
+        "sceneId": "rg-5",
+        "startSec": 41,
+        "endSec": 51,
+        "text": "Một trận quyết định trên sông."
+      }
+    ],
+    "narrationText": "Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện. Vua Xiêm sai hai tướng Chiêu Tăng, Chiêu Sương đem quân và thuyền sang giúp. Quân Xiêm lấy được Rạch Giá, Ba Thắc, Trà Ôn, Mân Thít, Sa Đéc.\n\nQuân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó. Lòng người ở Gia Định oán giận, điều này về sau giúp quân Tây Sơn có thêm sự ủng hộ của dân vùng sông nước.\n\nTướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, sai người về Quy Nhơn báo gấp. Vua Tây Sơn (Nguyễn Nhạc) sai Nguyễn Huệ đem binh vào chống giữ.\n\nNguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa. Theo các tài liệu phổ thông, thuyền chiến được giấu trong các rạch nhánh và sau cù lao, bộ binh và pháo đặt trên bờ, chờ đoàn thuyền Xiêm đi vào giữa khúc sông.\n\nQuân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho. Quân Tây Sơn đổ ra đánh; quân Xiêm tan vỡ, chỉ còn vài nghìn người chạy theo đường bộ về nước.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "rg-q1",
+      "prompt": "Theo Việt Nam sử lược, vì sao lòng người ở Gia Định oán giận quân Xiêm?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "rg-2",
+      "options": [
+        {
+          "id": "rg-q1-a",
+          "text": "Vì quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó",
+          "isCorrect": true,
+          "explanation": "“Từ đó quân Tiêm ỷ thế đi đến đâu quấy-nhiễu dân sự...”."
+        },
+        {
+          "id": "rg-q1-b",
+          "text": "Vì quân Xiêm đánh thuế muối rất nặng",
+          "isCorrect": false,
+          "explanation": "Sách không nhắc đến thuế muối; lí do được nêu là quân Xiêm quấy nhiễu dân."
+        },
+        {
+          "id": "rg-q1-c",
+          "text": "Vì quân Xiêm phá các chùa ở Mỹ Tho",
+          "isCorrect": false,
+          "explanation": "Việt Nam sử lược không nêu chi tiết này."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rg-q2",
+      "prompt": "Ai báo tin quân Xiêm về Quy Nhơn để Nguyễn Huệ được sai vào Nam?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "rg-3",
+      "options": [
+        {
+          "id": "rg-q2-a",
+          "text": "Trương Văn Đa, tướng Tây Sơn giữ Gia Định",
+          "isCorrect": true,
+          "explanation": "Trương Văn Đa thấy thế quân Xiêm mạnh nên sai người về Quy Nhơn báo gấp."
+        },
+        {
+          "id": "rg-q2-b",
+          "text": "Chiêu Tăng, tướng Xiêm",
+          "isCorrect": false,
+          "explanation": "Chiêu Tăng là một trong hai tướng chỉ huy quân Xiêm."
+        },
+        {
+          "id": "rg-q2-c",
+          "text": "Nguyễn Ánh",
+          "isCorrect": false,
+          "explanation": "Nguyễn Ánh là người sang Xiêm cầu viện."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rg-q3",
+      "prompt": "Nguyễn Huệ đánh quân Xiêm ở đâu?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "rg-5",
+      "options": [
+        {
+          "id": "rg-q3-a",
+          "text": "Ở khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho",
+          "isCorrect": true,
+          "explanation": "Nguyễn Huệ nhử quân Xiêm đến đây rồi mới đánh."
+        },
+        {
+          "id": "rg-q3-b",
+          "text": "Ở cửa biển Cần Giờ, khi quân Xiêm vừa tới",
+          "isCorrect": false,
+          "explanation": "Nguyễn Huệ không đánh ngay ở cửa biển mà nhử vào khúc sông đã chọn."
+        },
+        {
+          "id": "rg-q3-c",
+          "text": "Ở thành Quy Nhơn",
+          "isCorrect": false,
+          "explanation": "Quy Nhơn là căn cứ của Tây Sơn; trận đánh diễn ra ở Gia Định."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rg-q4",
+      "prompt": "Nếu em là Nguyễn Huệ, em sẽ chọn nơi đánh quân Xiêm dựa vào những điều gì (địa hình, lòng dân, thời điểm)? Vì sao?",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "rg-4",
+      "guide": "Gợi mở: khúc sông có rạch nhánh và cù lao để giấu thuyền; dân vùng sông nước đang oán quân Xiêm; quân Xiêm đông nhưng đi trên sông lạ. Lưu ý: chi tiết bố trí trận địa cần đối chiếu nguồn.",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Việt Nam sử lược (Trần Trọng Kim)",
+    "reviewFlags": []
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 4,
+    "id": "rach-gam-xoai-mut-1785",
+    "era": "1785",
+    "atlasPlaceIds": [
+      "rach-gam",
+      "xoai-mut",
+      "tay-son"
+    ],
+    "factions": {
+      "a": {
+        "name": "Quân Tây Sơn",
+        "color": "#a8412f"
+      },
+      "b": {
+        "name": "Quân Xiêm",
+        "color": "#3e5c76"
+      }
+    },
+    "title": "Trận Rạch Gầm - Xoài Mút (1785)",
+    "subtitle": "Nguyễn Huệ phá quân Xiêm trên sông Tiền",
+    "commander": "Nguyễn Huệ (Long Nhương tướng quân)",
+    "opponent": "Quân Xiêm do Chiêu Tăng, Chiêu Sương chỉ huy (theo Việt Nam sử lược: hai vạn quân, 300 chiếc thuyền)",
+    "year": "Năm Giáp Thìn – Ất Tị (1784 – 1785)",
+    "teacher": "Thầy Nguyễn Văn Hưng",
+    "class": "Lớp 11A1",
+    "date": "2026-10-20",
+    "subject": "Lịch sử",
+    "grade": "Khối 11",
+    "period": "Tiết 2 · 08:15 - 09:00 (45 phút)",
+    "objectives": "Trình bày bối cảnh quân Xiêm sang Gia Định; phân tích cách Nguyễn Huệ nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút rồi đánh một trận quyết định; nêu ý nghĩa của trận đánh.",
+    "focusQuestion": "Vì sao Nguyễn Huệ chọn nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút thay vì đánh ngay khi gặp địch?",
+    "status": "Đã dạy",
+    "isPilot": false,
+    "disclaimer": "Nội dung minh họa, chưa được chuyên gia duyệt",
+    "simulationDisclaimer": "ĐÂY LÀ MÔ PHỎNG DỰA TRÊN Ý KIẾN CỦA HỌC SINH VÀ SỰ KIỆN THỰC TẾ, KHÔNG PHẢI SỰ THẬT LỊCH SỬ. Thời gian, tổn thất và điểm thế trận đều là số minh họa từ giả định của bài học, không phải số liệu lịch sử.",
+    "introSummary": "Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+    "sections": [
+      {
+        "id": "rg-1",
+        "title": "Quân Xiêm sang Gia Định",
+        "narration": "Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện. Vua Xiêm sai hai tướng Chiêu Tăng, Chiêu Sương đem quân và thuyền sang giúp. Quân Xiêm lấy được Rạch Giá, Ba Thắc, Trà Ôn, Mân Thít, Sa Đéc.",
+        "caption": "Một đạo quân ngoại bang theo đường sông tiến vào đồng bằng.",
+        "timelineRange": 0.15,
+        "timeLabel": "Năm 1784",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "quote": "Tiêm-vương tiếp đãi Nguyễn-vương rất hậu, và sai hai tướng là Chiêu Tăng 昭 曽, Chiêu Sương 昭 霜 đem hai vạn quân cùng 300 chiếc thuyền sang giúp Nguyễn-vương.",
+          "note": "Việt Nam sử lược viết “Tiêm-la” cho nước Xiêm. Số quân, số thuyền là theo sách này; các nguồn khác ghi khác, cần đối chiếu.",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_II/1971/Phần_IV/Chương_VIII"
+        }
+      },
+      {
+        "id": "rg-2",
+        "title": "Lòng dân oán giận",
+        "narration": "Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó. Lòng người ở Gia Định oán giận, điều này về sau giúp quân Tây Sơn có thêm sự ủng hộ của dân vùng sông nước.",
+        "caption": "Quân đông mà mất lòng dân.",
+        "timelineRange": 0.3,
+        "timeLabel": "Cuối năm 1784",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "quote": "Từ đó quân Tiêm ỷ thế đi đến đâu quấy-nhiễu dân sự, làm nhiều điều tàn-ác, cho nên lòng người oán-hận lắm.",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_II/1971/Phần_IV/Chương_VIII"
+        }
+      },
+      {
+        "id": "rg-3",
+        "title": "Nguyễn Huệ vào Gia Định",
+        "narration": "Tướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, sai người về Quy Nhơn báo gấp. Vua Tây Sơn (Nguyễn Nhạc) sai Nguyễn Huệ đem binh vào chống giữ.",
+        "caption": "Quân tiếp viện từ Quy Nhơn vào Nam.",
+        "timelineRange": 0.45,
+        "timeLabel": "Cuối năm 1784",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+          "quote": "Tướng Tây-sơn giữ đất Gia-định là Trương văn Đa 張 文 多, thấy quân Tiêm-la sang đánh phá, thế-lực mạnh lắm, bèn sai người về Qui-nhơn phi-báo. Vua Tây-sơn sai Nguyễn Huệ 阮 惠 đem binh vào chống giữ.",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_II/1971/Phần_IV/Chương_VIII"
+        }
+      },
+      {
+        "id": "rg-4",
+        "title": "Chọn khúc sông, giấu quân",
+        "narration": "Nguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa. Theo các tài liệu phổ thông, thuyền chiến được giấu trong các rạch nhánh và sau cù lao, bộ binh và pháo đặt trên bờ, chờ đoàn thuyền Xiêm đi vào giữa khúc sông.",
+        "caption": "Mai phục hai bên bờ và trong các rạch nhánh.",
+        "timelineRange": 0.6,
+        "timeLabel": "Đầu năm 1785",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "quote": "",
+          "note": "Cần bổ sung trích dẫn nguyên văn. Việt Nam sử lược không mô tả cách bố trí trận địa. Chi tiết giấu thuyền trong rạch và đặt quân trên bờ, cù lao hiện chỉ có ở Wikipedia tiếng Việt (nguồn tham khảo, tier C); cần trích từ Đại Nam thực lục hoặc sách giáo khoa.",
+          "url": "https://vi.wikipedia.org/wiki/Trận_Rạch_Gầm_–_Xoài_Mút"
+        }
+      },
+      {
+        "id": "rg-5",
+        "title": "Trận đánh trên sông Tiền",
+        "narration": "Quân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho. Quân Tây Sơn đổ ra đánh; quân Xiêm tan vỡ, chỉ còn vài nghìn người chạy theo đường bộ về nước.",
+        "caption": "Một trận quyết định trên sông.",
+        "timelineRange": 1,
+        "timeLabel": "Tháng 1 – 1785",
+        "source": {
+          "book": "Việt Nam sử lược (Trần Trọng Kim)",
+          "chapter": "Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "quote": "Nguyễn Huệ vào đến Gia-định nhử quân Tiêm-la đến gần Rạch-gằm và Xoài-mút ở phía trên Mỹ-tho, rồi đánh phá một trận, giết quân Tiêm chỉ còn được vài nghìn người, chạy theo đường thượng-đạo trốn về nước.",
+          "note": "Ngày cụ thể của trận đánh các nguồn ghi không thống nhất (khoảng 18 – 20 tháng 1 năm 1785, dương lịch); khi dạy chỉ dùng “tháng 1 năm 1785”.",
+          "url": "https://vi.wikisource.org/wiki/Việt_Nam_sử_lược/Quyển_II/1971/Phần_IV/Chương_VIII"
+        }
+      }
+    ],
+    "keyNotes": [
+      "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+      "Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”.",
+      "Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh.",
+      "Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước."
+    ],
+    "privateNotes": "Sổ tay giáo viên:\n- Nguồn chính: Việt Nam sử lược (Trần Trọng Kim; bản 1971 trên Wikisource), Quyển II Phần IV Chương VIII. Các trích dẫn cũ gán cho Đại Nam thực lục và Hoàng Lê nhất thống chí đã bỏ vì chưa đọc được nguyên văn.\n- Mục “Chọn khúc sông, giấu quân” chưa có trích dẫn nguyên văn; chi tiết bố trí trận địa hiện chỉ từ Wikipedia. Cần bổ sung.\n- Số liệu bước 5 (24 giờ, 900 tổn thất ước tính, 92 điểm) là minh họa để so sánh các phương án.\n- Gợi ý: so sánh cách “nhử địch vào nơi mình chọn” ở Rạch Gầm với Chi Lăng (1427) và Bạch Đằng (1288).",
+    "questions": [
+      {
+        "id": "rg-q1",
+        "text": "Theo Việt Nam sử lược, vì sao lòng người ở Gia Định oán giận quân Xiêm?",
+        "type": "multiple_choice",
+        "sectionId": "rg-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "rg-q1-a",
+            "text": "Vì quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó",
+            "isCorrect": true,
+            "explanation": "“Từ đó quân Tiêm ỷ thế đi đến đâu quấy-nhiễu dân sự...”."
+          },
+          {
+            "id": "rg-q1-b",
+            "text": "Vì quân Xiêm đánh thuế muối rất nặng",
+            "isCorrect": false,
+            "explanation": "Sách không nhắc đến thuế muối; lí do được nêu là quân Xiêm quấy nhiễu dân."
+          },
+          {
+            "id": "rg-q1-c",
+            "text": "Vì quân Xiêm phá các chùa ở Mỹ Tho",
+            "isCorrect": false,
+            "explanation": "Việt Nam sử lược không nêu chi tiết này."
+          }
+        ]
+      },
+      {
+        "id": "rg-q2",
+        "text": "Ai báo tin quân Xiêm về Quy Nhơn để Nguyễn Huệ được sai vào Nam?",
+        "type": "multiple_choice",
+        "sectionId": "rg-3",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "rg-q2-a",
+            "text": "Trương Văn Đa, tướng Tây Sơn giữ Gia Định",
+            "isCorrect": true,
+            "explanation": "Trương Văn Đa thấy thế quân Xiêm mạnh nên sai người về Quy Nhơn báo gấp."
+          },
+          {
+            "id": "rg-q2-b",
+            "text": "Chiêu Tăng, tướng Xiêm",
+            "isCorrect": false,
+            "explanation": "Chiêu Tăng là một trong hai tướng chỉ huy quân Xiêm."
+          },
+          {
+            "id": "rg-q2-c",
+            "text": "Nguyễn Ánh",
+            "isCorrect": false,
+            "explanation": "Nguyễn Ánh là người sang Xiêm cầu viện."
+          }
+        ]
+      },
+      {
+        "id": "rg-q3",
+        "text": "Nguyễn Huệ đánh quân Xiêm ở đâu?",
+        "type": "multiple_choice",
+        "sectionId": "rg-5",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "rg-q3-a",
+            "text": "Ở khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho",
+            "isCorrect": true,
+            "explanation": "Nguyễn Huệ nhử quân Xiêm đến đây rồi mới đánh."
+          },
+          {
+            "id": "rg-q3-b",
+            "text": "Ở cửa biển Cần Giờ, khi quân Xiêm vừa tới",
+            "isCorrect": false,
+            "explanation": "Nguyễn Huệ không đánh ngay ở cửa biển mà nhử vào khúc sông đã chọn."
+          },
+          {
+            "id": "rg-q3-c",
+            "text": "Ở thành Quy Nhơn",
+            "isCorrect": false,
+            "explanation": "Quy Nhơn là căn cứ của Tây Sơn; trận đánh diễn ra ở Gia Định."
+          }
+        ]
+      },
+      {
+        "id": "rg-q4",
+        "text": "Nếu em là Nguyễn Huệ, em sẽ chọn nơi đánh quân Xiêm dựa vào những điều gì (địa hình, lòng dân, thời điểm)? Vì sao?",
+        "type": "open_discussion",
+        "sectionId": "rg-4",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi mở: khúc sông có rạch nhánh và cù lao để giấu thuyền; dân vùng sông nước đang oán quân Xiêm; quân Xiêm đông nhưng đi trên sông lạ. Lưu ý: chi tiết bố trí trận địa cần đối chiếu nguồn."
+      }
+    ],
+    "baseline": {
+      "durationHours": 24,
+      "casualties": 900,
+      "positionScore": 92,
+      "ratingText": "Quân Xiêm tan vỡ trên sông Tiền"
+    },
+    "simulation": {
+      "propsConfig": {
+        "palisade": true,
+        "tents": true,
+        "elephants": true,
+        "banners": true,
+        "fire": true,
+        "village": true,
+        "bamboo": true,
+        "river": true
+      },
+      "unitCounts": {
+        "aInfantry": 30,
+        "aSpecial": 6,
+        "bInfantry": 40,
+        "bArtillery": 8
+      },
+      "keyframes": [
+        {
+          "time": 0,
+          "preset": "overview"
+        },
+        {
+          "time": 0.3,
+          "preset": "follow_troops"
+        },
+        {
+          "time": 0.6,
+          "preset": "top_down"
+        },
+        {
+          "time": 0.85,
+          "preset": "close_up"
+        },
+        {
+          "time": 1,
+          "preset": "overview"
+        }
+      ],
+      "scene": {
+        "terrain": "river",
+        "kit": "premodern",
+        "labels": [
+          {
+            "text": "Sông Tiền",
+            "at": [
+              -84,
+              -2
+            ]
+          },
+          {
+            "text": "Rạch Gầm",
+            "at": [
+              -22,
+              -40
+            ]
+          },
+          {
+            "text": "Xoài Mút",
+            "at": [
+              40,
+              34
+            ]
+          },
+          {
+            "text": "Cù lao (Thới Sơn)",
+            "at": [
+              24,
+              -22
+            ]
+          },
+          {
+            "text": "Hướng Mỹ Tho",
+            "at": [
+              96,
+              30
+            ]
+          }
+        ],
+        "features": [
+          {
+            "type": "river",
+            "points": [
+              [
+                -120,
+                -18
+              ],
+              [
+                -60,
+                -8
+              ],
+              [
+                0,
+                -10
+              ],
+              [
+                60,
+                0
+              ],
+              [
+                120,
+                8
+              ]
+            ],
+            "size": 30
+          },
+          {
+            "type": "river",
+            "points": [
+              [
+                -24,
+                -10
+              ],
+              [
+                -26,
+                -40
+              ],
+              [
+                -34,
+                -80
+              ]
+            ],
+            "size": 7
+          },
+          {
+            "type": "river",
+            "points": [
+              [
+                30,
+                -2
+              ],
+              [
+                38,
+                34
+              ],
+              [
+                44,
+                76
+              ]
+            ],
+            "size": 7
+          },
+          {
+            "type": "marsh",
+            "at": [
+              20,
+              -10
+            ],
+            "size": 10
+          },
+          {
+            "type": "forest",
+            "points": [
+              [
+                -60,
+                -40
+              ],
+              [
+                -10,
+                -60
+              ]
+            ]
+          },
+          {
+            "type": "forest",
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                60,
+                50
+              ]
+            ]
+          },
+          {
+            "type": "camp",
+            "at": [
+              -36,
+              -52
+            ],
+            "size": 16,
+            "faction": "a"
+          },
+          {
+            "type": "camp",
+            "at": [
+              52,
+              44
+            ],
+            "size": 16,
+            "faction": "a"
+          },
+          {
+            "type": "village",
+            "at": [
+              92,
+              50
+            ],
+            "size": 14
+          },
+          {
+            "type": "village",
+            "at": [
+              -90,
+              40
+            ],
+            "size": 12
+          }
+        ],
+        "routes": [
+          {
+            "faction": "b",
+            "points": [
+              [
+                -118,
+                -16
+              ],
+              [
+                -60,
+                -8
+              ],
+              [
+                8,
+                -8
+              ]
+            ],
+            "from": 0.05,
+            "to": 0.6
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                -30,
+                -50
+              ],
+              [
+                -24,
+                -16
+              ],
+              [
+                -6,
+                -8
+              ]
+            ],
+            "from": 0.62,
+            "to": 0.8
+          },
+          {
+            "faction": "a",
+            "points": [
+              [
+                48,
+                40
+              ],
+              [
+                36,
+                6
+              ],
+              [
+                16,
+                -6
+              ]
+            ],
+            "from": 0.64,
+            "to": 0.82
+          },
+          {
+            "faction": "b",
+            "points": [
+              [
+                0,
+                -6
+              ],
+              [
+                -40,
+                12
+              ],
+              [
+                -110,
+                40
+              ]
+            ],
+            "from": 0.84,
+            "to": 0.98
+          }
+        ],
+        "formations": {
+          "a": {
+            "from": [
+              10,
+              44
+            ],
+            "to": [
+              6,
+              -2
+            ]
+          },
+          "b": {
+            "from": [
+              -80,
+              -12
+            ],
+            "to": [
+              0,
+              -8
+            ]
+          }
+        },
+        "aSpecialKind": "boat",
+        "bSpecialKind": "boat"
+      },
+      "outcomes": {
+        "perfect": "Các lựa chọn của em trùng với cách Nguyễn Huệ đã làm năm 1785: quân Xiêm bị nhử vào khúc sông đã chọn và tan vỡ.",
+        "positive": "Theo giả định của bài, quân Tây Sơn vẫn thắng nhưng trận đánh kéo dài hơn và tổn thất nhiều hơn.",
+        "moderate": "Thế trận giằng co: quân Xiêm còn giữ được đội hình thuyền và rút về được một phần.",
+        "challenging": "Thế trận khó khăn: quân Tây Sơn phải đánh ở nơi đối phương có lợi, chiến dịch kéo dài."
+      }
+    },
+    "question": {
+      "character": {
+        "name": "Long Nhương tướng quân Nguyễn Huệ",
+        "dynasty": "Tây Sơn (1778 – 1802)",
+        "greeting": "Chào các em, những người đọc sử đời sau!",
+        "speech": "Năm ấy ta không đánh ngay khi gặp thuyền Xiêm, mà nhử chúng vào khúc sông ta đã chọn. Nếu các em cầm quân, các em sẽ đánh ở đâu, lúc nào?"
+      },
+      "originalLabel": "Cách của Nguyễn Huệ năm 1785",
+      "variables": [
+        {
+          "id": "battlefield",
+          "title": "1. Chọn nơi đánh",
+          "description": "Quân Xiêm đi theo sông Tiền, đóng ở nhiều nơi.",
+          "options": [
+            {
+              "id": "rach_gam",
+              "isOriginal": true,
+              "name": "Nhử vào khúc sông Rạch Gầm – Xoài Mút (cách gốc)",
+              "shortName": "Khúc sông Rạch Gầm – Xoài Mút",
+              "desc": "Chọn khúc sông có rạch nhánh và cù lao, phía trên Mỹ Tho.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Việt Nam sử lược: nhử quân Xiêm đến gần Rạch Gầm và Xoài Mút rồi đánh."
+            },
+            {
+              "id": "upstream",
+              "isOriginal": false,
+              "name": "Đánh thẳng vào nơi quân Xiêm đóng ở thượng nguồn",
+              "shortName": "Đánh vào nơi quân Xiêm đóng",
+              "desc": "Chủ động tìm đến nơi đối phương đóng quân.",
+              "timeDelta": 24,
+              "casualtyDelta": 700,
+              "positionScoreDelta": -18,
+              "assumptions": "Giả định của bài: đối phương đánh trên địa bàn đã quen, có chuẩn bị; quân Tây Sơn mất lợi thế bất ngờ."
+            },
+            {
+              "id": "land",
+              "isOriginal": false,
+              "name": "Đợi quân Xiêm lên bộ rồi mới đánh",
+              "shortName": "Đánh trên bộ",
+              "desc": "Tránh đánh trên sông, chờ đối phương đổ bộ.",
+              "timeDelta": 36,
+              "casualtyDelta": 500,
+              "positionScoreDelta": -14,
+              "assumptions": "Giả định của bài: chờ lâu hơn; trong lúc đó quân Xiêm tiếp tục quấy nhiễu dân."
+            }
+          ]
+        },
+        {
+          "id": "lure",
+          "title": "2. Cách đưa quân Xiêm vào trận địa",
+          "description": "Làm sao để đoàn thuyền Xiêm đi vào nơi đã chọn?",
+          "options": [
+            {
+              "id": "lure",
+              "isOriginal": true,
+              "name": "Nhử bằng một cánh quân nhỏ rồi lui (cách gốc)",
+              "shortName": "Nhử rồi lui",
+              "desc": "Một cánh quân ra khiêu chiến rồi lui về phía khúc sông đã chọn.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Việt Nam sử lược chỉ ghi “nhử quân Tiêm-la đến gần Rạch-gằm và Xoài-mút”; cách nhử cụ thể cần đối chiếu nguồn."
+            },
+            {
+              "id": "night_raid",
+              "isOriginal": false,
+              "name": "Đánh úp ban đêm vào nơi thuyền Xiêm neo đậu",
+              "shortName": "Đánh úp ban đêm",
+              "desc": "Bất ngờ tấn công khi đối phương chưa chuẩn bị.",
+              "timeDelta": 6,
+              "casualtyDelta": 400,
+              "positionScoreDelta": -10,
+              "assumptions": "Giả định của bài: gây thiệt hại nhưng không đưa được cả đoàn thuyền vào nơi đã chọn; một phần quân Xiêm còn nguyên."
+            },
+            {
+              "id": "wait",
+              "isOriginal": false,
+              "name": "Chờ quân Xiêm tự đi qua, không nhử",
+              "shortName": "Chờ địch tự đến",
+              "desc": "Không chủ động, chờ thời cơ.",
+              "timeDelta": 72,
+              "casualtyDelta": 200,
+              "positionScoreDelta": -16,
+              "assumptions": "Giả định của bài: thời gian kéo dài, quân Xiêm có thể không đi vào khúc sông đã chọn."
+            }
+          ]
+        },
+        {
+          "id": "ambush",
+          "title": "3. Cách bố trí quân khi đánh",
+          "description": "Đặt thuyền, quân, pháo ở đâu?",
+          "options": [
+            {
+              "id": "hidden_both",
+              "isOriginal": true,
+              "name": "Giấu thuyền trong rạch, đặt quân và pháo trên bờ, cù lao (cách gốc theo tài liệu phổ thông)",
+              "shortName": "Giấu thuyền, đánh từ hai bờ",
+              "desc": "Đánh từ nhiều phía cùng lúc khi đoàn thuyền vào giữa khúc sông.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Chi tiết bố trí lấy từ tài liệu phổ thông (Wikipedia), chưa có trích dẫn nguyên văn từ sử liệu; cần đối chiếu."
+            },
+            {
+              "id": "midstream",
+              "isOriginal": false,
+              "name": "Dàn thuyền chặn giữa dòng, đánh trực diện",
+              "shortName": "Chặn giữa dòng",
+              "desc": "Đối đầu trực diện với đoàn thuyền Xiêm.",
+              "timeDelta": 8,
+              "casualtyDelta": 800,
+              "positionScoreDelta": -20,
+              "assumptions": "Giả định của bài: đánh trực diện với đoàn thuyền đông hơn; tổn thất lớn hơn."
+            },
+            {
+              "id": "cannon_only",
+              "isOriginal": false,
+              "name": "Chỉ bắn từ bờ, không đưa thuyền ra",
+              "shortName": "Chỉ bắn từ bờ",
+              "desc": "Giữ thuyền an toàn, chỉ dùng hỏa lực trên bờ.",
+              "timeDelta": 4,
+              "casualtyDelta": 300,
+              "positionScoreDelta": -12,
+              "assumptions": "Giả định của bài: đối phương có đường rút trên sông; trận đánh không dứt điểm."
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Cảm ơn các em đã thử cầm quân trên sông Tiền năm 1785. Mỗi lựa chọn đều có lí lẽ riêng; ta cùng xem cái được và cái mất.",
+      "variableFeedbacks": {
+        "battlefield": {
+          "rach_gam": "Em đã chọn nơi có rạch nhánh và cù lao: chính dòng sông trở thành đồng minh của mình.",
+          "upstream": "Chủ động tìm đánh cho thấy quyết tâm; nhưng đánh ở nơi đối phương đã quen thì khó bất ngờ.",
+          "land": "Đánh trên bộ là cách tránh thế mạnh thủy quân của đối phương; cái giá là thời gian và nỗi khổ của dân."
+        },
+        "lure": {
+          "lure": "Em đã thấy giá trị của việc đưa đối phương đến nơi mình chọn, thay vì đánh ở nơi đối phương chọn.",
+          "night_raid": "Đánh úp ban đêm tạo bất ngờ; câu hỏi là có đưa được cả đoàn thuyền vào trận địa hay không.",
+          "wait": "Kiên nhẫn là đức tính tốt; nhưng chờ quá lâu thì thế chủ động có thể rơi vào tay đối phương."
+        },
+        "ambush": {
+          "hidden_both": "Em đã biết đánh từ nhiều phía: đoàn thuyền giữa dòng khó xoay trở khi bị đánh từ hai bờ.",
+          "midstream": "Chặn giữa dòng là cách đánh can đảm; nhưng đối đầu trực diện thì hai bên cùng chịu tổn thất lớn.",
+          "cannon_only": "Giữ thuyền an toàn là thận trọng; nhưng không có thuyền chặn thì đối phương còn đường rút."
+        }
+      },
+      "encouragingConclusion": "Trận Rạch Gầm – Xoài Mút cho thấy chọn đúng nơi đánh và lòng dân ủng hộ có thể giúp một đạo quân ít hơn thắng đạo quân đông hơn. Hãy tiếp tục tìm đọc nguồn để kiểm chứng các chi tiết."
+    },
+    "coverImage": "lessons/rach-gam-xoai-mut-1785.webp",
+    "povConfig": {
+      "filmTitle": "Trận địa sông nước của Văn Đạt: Rạch Gầm – Xoài Mút (1785)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 17,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 8,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Trần Văn Đạt",
+        "role": "Thủy binh Tây Sơn trên sông Tiền",
+        "era": "1785",
+        "location": "Sông Tiền, Rạch Gầm – Xoài Mút (Mỹ Tho)"
+      },
+      "scenes": [
+        {
+          "year": "Năm 1784",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Quân Xiêm sang Gia Định",
+          "firstPersonLine": "Tôi là Trần Văn Đạt: bước sang mốc Năm 1784, tôi chứng kiến Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện. Vua Xiêm sai hai tướng Chiêu Tăng, Chiêu Sương đem quân và thuyền sang giúp. Quân Xiêm lấy được Rạch Giá, Ba Thắc, Trà Ôn, Mân Thít.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước sang mốc Năm 1784, tôi chứng kiến Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện. Vua Xiêm sai hai tướng Chiêu Tăng, Chiêu Sương đem quân và thuyền sang giúp. Quân Xiêm lấy được Rạch Giá, Ba Thắc, Trà Ôn, Mân Thít.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/rach-gam-xoai-mut-1785.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Năm 1784",
+            "subtext": "Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện. Vua X"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Năm 1784",
+              "detail": "Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 11
+        },
+        {
+          "year": "Cuối năm 1784",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Lòng dân oán giận",
+          "firstPersonLine": "Tôi là Trần Văn Đạt: bước sang mốc Cuối năm 1784, tôi chứng kiến Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó. Lòng người ở Gia Định oán giận, điều này về sau giúp quân Tây Sơn có thêm sự ủng hộ của dân vùng sông nước.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước sang mốc Cuối năm 1784, tôi chứng kiến Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó. Lòng người ở Gia Định oán giận, điều này về sau giúp quân Tây Sơn có thêm sự ủng hộ của dân vùng sông nước.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/rach-gam/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Cuối năm 1784",
+            "subtext": "Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó. Lòng người ở Gia Định o"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Năm 1784",
+              "detail": "Tiêm-vương tiếp đãi Nguyễn-vương rất hậu, và sai hai tướng là Chiêu Tăng 昭 曽, Chiêu Sương 昭 霜 đem hai vạn quân cùng 300 chiếc thuyền sang giúp Nguyễn-vương.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 11
+        },
+        {
+          "year": "Cuối năm 1784",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Nguyễn Huệ vào Gia Định",
+          "firstPersonLine": "Tôi là Trần Văn Đạt: bước sang mốc Cuối năm 1784, tôi chứng kiến Tướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, sai người về Quy Nhơn báo gấp. Vua Tây Sơn (Nguyễn Nhạc) sai Nguyễn Huệ đem binh vào chống giữ.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước sang mốc Cuối năm 1784, tôi chứng kiến Tướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, sai người về Quy Nhơn báo gấp. Vua Tây Sơn (Nguyễn Nhạc) sai Nguyễn Huệ đem binh vào chống giữ.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/xoai-mut/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Cuối năm 1784",
+            "subtext": "Tướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, s"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 11
+        },
+        {
+          "year": "Đầu năm 1785",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Chọn khúc sông, giấu quân",
+          "firstPersonLine": "Tôi là Trần Văn Đạt: bước sang mốc Đầu năm 1785, tôi chứng kiến Nguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa. Theo các tài liệu phổ thông, thuyền chiến được giấu trong các rạch nhánh và sau cù lao, bộ binh và pháo đặt trên bờ.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước sang mốc Đầu năm 1785, tôi chứng kiến Nguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa. Theo các tài liệu phổ thông, thuyền chiến được giấu trong các rạch nhánh và sau cù lao, bộ binh và pháo đặt trên bờ.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/tay-son/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "Đầu năm 1785",
+            "subtext": "Nguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa. Theo"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Cuối năm 1784",
+              "detail": "Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng 1 – 1785",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Trận đánh trên sông Tiền",
+          "firstPersonLine": "Tôi là Trần Văn Đạt: bước sang mốc Tháng 1 – 1785, tôi chứng kiến Quân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho. Quân Tây Sơn đổ ra đánh; quân Xiêm tan vỡ, chỉ còn vài nghìn người chạy theo đường bộ về nước.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước sang mốc Tháng 1 – 1785, tôi chứng kiến Quân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho. Quân Tây Sơn đổ ra đánh; quân Xiêm tan vỡ, chỉ còn vài nghìn người chạy theo đường bộ về nước.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/rach-gam-xoai-mut-1785.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "Tháng 1 – 1785",
+            "subtext": "Quân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho. Quân"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Cuối năm 1784",
+              "detail": "Từ đó quân Tiêm ỷ thế đi đến đâu quấy-nhiễu dân sự, làm nhiều điều tàn-ác, cho nên lòng người oán-hận lắm.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "Năm 1784",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Quân Xiêm sang Gia Định",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "Quân Xiêm sang Gia Định — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Văn Đạt, Thủy binh Tây Sơn trên sông Tiền. Ẩn mình dưới rặng bần xanh rậm ven cù lao Thới Sơn, chờ con nước ròng để tung trận phục kích trên sông Tiền, tôi bắt đầu ghi chép lại giai đoạn Năm 1784. Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Năm 1784: Quân Xiêm sang Gia Định. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "narration": "Tôi là Trần Văn Đạt, Thủy binh Tây Sơn trên sông Tiền. Ẩn mình dưới rặng bần xanh rậm ven cù lao Thới Sơn, chờ con nước ròng để tung trận phục kích trên sông Tiền, tôi bắt đầu ghi chép lại giai đoạn Năm 1784. Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Năm 1784: Quân Xiêm sang Gia Định. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước vào Năm 1784, tôi chứng kiến bối cảnh dẫn tới quân xiêm sang gia định. Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/rach-gam-xoai-mut-1785.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "Năm 1784",
+            "subtext": "Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Năm 1784",
+              "detail": "Năm 1784, Nguyễn Ánh sang Vọng Các (kinh đô Xiêm) xin binh cứu viện.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 69
+        },
+        {
+          "year": "Năm 1784",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Quân Xiêm sang Gia Định",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "Quân Xiêm sang Gia Định — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Năm 1784, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Vua Xiêm sai hai tướng Chiêu Tăng, Chiêu Sương đem quân và thuyền sang giúp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Năm 1784: Quân Xiêm sang Gia Định. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tiêm-vương tiếp đãi Nguyễn-vương rất hậu, và sai hai tướng là Chiêu Tăng 昭 曽, Chiêu Sương 昭 霜 đem hai vạn quân cùng 300 chiếc thuyền sang giúp Nguyễn-vương.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "narration": "Giữa tâm điểm của Năm 1784, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Vua Xiêm sai hai tướng Chiêu Tăng, Chiêu Sương đem quân và thuyền sang giúp. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Năm 1784: Quân Xiêm sang Gia Định. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tiêm-vương tiếp đãi Nguyễn-vương rất hậu, và sai hai tướng là Chiêu Tăng 昭 曽, Chiêu Sương 昭 霜 đem hai vạn quân cùng 300 chiếc thuyền sang giúp Nguyễn-vương.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "quickSummaryNarration": "Giữa tâm điểm Năm 1784, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Vua Xiêm sai hai tướng Chiêu Tăng, Chiêu Sương đem quân và thuyền sang giúp. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/rach-gam/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "Năm 1784",
+            "subtext": "Mốc Năm 1784: Quân Xiêm sang Gia Định."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Năm 1784",
+              "detail": "Tiêm-vương tiếp đãi Nguyễn-vương rất hậu, và sai hai tướng là Chiêu Tăng 昭 曽, Chiêu Sương 昭 霜 đem hai vạn quân cùng 300 chiếc thuyền sang giúp Nguyễn-vương.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 66
+        },
+        {
+          "year": "Năm 1784",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. Quân Xiêm sang Gia Định",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "Quân Xiêm sang Gia Định — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Năm 1784, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quân Xiêm lấy được Rạch Giá, Ba Thắc, Trà Ôn, Mân Thít, Sa Đéc. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Một đạo quân ngoại bang theo đường sông tiến vào đồng bằng. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Tiêm-vương tiếp đãi Nguyễn-vương rất hậu, và sai hai tướng là Chiêu Tăng 昭 曽, Chiêu Sương 昭 霜 đem hai vạn quân cùng 300 chiếc thuyền sang giúp Nguyễn-vương.”.",
+          "narration": "Khi khép lại chặng đường Năm 1784, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Quân Xiêm lấy được Rạch Giá, Ba Thắc, Trà Ôn, Mân Thít, Sa Đéc. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Một đạo quân ngoại bang theo đường sông tiến vào đồng bằng. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Tiêm-vương tiếp đãi Nguyễn-vương rất hậu, và sai hai tướng là Chiêu Tăng 昭 曽, Chiêu Sương 昭 霜 đem hai vạn quân cùng 300 chiếc thuyền sang giúp Nguyễn-vương.”.",
+          "quickSummaryNarration": "Khép lại chặng Năm 1784, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/xoai-mut/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Theo Việt Nam sử lược, vì sao lòng người ở Gia Định oán giận quân Xiêm? (Gợi ý thảo luận lớp học sau Chương 1. Quân Xiêm sang Gia Định)",
+            "discussionHint": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 0
+          },
+          "linked3DPhaseIndex": 0,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 72
+        },
+        {
+          "year": "Cuối năm 1784",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Lòng dân oán giận",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "Lòng dân oán giận — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. lòng dân oán giận, tôi — Trần Văn Đạt — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Cuối năm 1784. Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối năm 1784: Lòng dân oán giận. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "narration": "Bước sang chương 2. lòng dân oán giận, tôi — Trần Văn Đạt — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Cuối năm 1784. Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối năm 1784: Lòng dân oán giận. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước vào Cuối năm 1784, tôi chứng kiến bối cảnh dẫn tới lòng dân oán giận. Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/tay-son/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "Cuối năm 1784",
+            "subtext": "Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Cuối năm 1784",
+              "detail": "Quân Xiêm ỷ thế, đi đến đâu quấy nhiễu dân đến đó.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 66
+        },
+        {
+          "year": "Cuối năm 1784",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Lòng dân oán giận",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "Lòng dân oán giận — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Cuối năm 1784, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Lòng người ở Gia Định oán giận, điều này về sau giúp quân Tây Sơn có thêm sự ủng hộ của dân vùng sông nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối năm 1784: Lòng dân oán giận. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Từ đó quân Tiêm ỷ thế đi đến đâu quấy-nhiễu dân sự, làm nhiều điều tàn-ác, cho nên lòng người oán-hận lắm.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Quân đông mà mất lòng dân.",
+          "narration": "Giữa tâm điểm của Cuối năm 1784, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Lòng người ở Gia Định oán giận, điều này về sau giúp quân Tây Sơn có thêm sự ủng hộ của dân vùng sông nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối năm 1784: Lòng dân oán giận. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Từ đó quân Tiêm ỷ thế đi đến đâu quấy-nhiễu dân sự, làm nhiều điều tàn-ác, cho nên lòng người oán-hận lắm.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Quân đông mà mất lòng dân.",
+          "quickSummaryNarration": "Giữa tâm điểm Cuối năm 1784, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Lòng người ở Gia Định oán giận, điều này về sau giúp quân Tây Sơn có thêm sự ủng hộ của dân vùng sông nước.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/rach-gam-xoai-mut-1785.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "Cuối năm 1784",
+            "subtext": "Mốc Cuối năm 1784: Lòng dân oán giận."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Cuối năm 1784",
+              "detail": "Từ đó quân Tiêm ỷ thế đi đến đâu quấy-nhiễu dân sự, làm nhiều điều tàn-ác, cho nên lòng người oán-hận lắm.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 66
+        },
+        {
+          "year": "Cuối năm 1784",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. Lòng dân oán giận",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "Lòng dân oán giận — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Cuối năm 1784, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Quân đông mà mất lòng dân. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Từ đó quân Tiêm ỷ thế đi đến đâu quấy-nhiễu dân sự, làm nhiều điều tàn-ác, cho nên lòng người oán-hận lắm.”. Từ trải nghiệm của một nhân chứng như tôi, câu hỏi lớn đáng để cả lớp cùng suy ngẫm là: Vì sao Nguyễn Huệ chọn nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút thay vì đánh ngay khi gặp địch?",
+          "narration": "Khi khép lại chặng đường Cuối năm 1784, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Quân đông mà mất lòng dân. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Từ đó quân Tiêm ỷ thế đi đến đâu quấy-nhiễu dân sự, làm nhiều điều tàn-ác, cho nên lòng người oán-hận lắm.”. Từ trải nghiệm của một nhân chứng như tôi, câu hỏi lớn đáng để cả lớp cùng suy ngẫm là: Vì sao Nguyễn Huệ chọn nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút thay vì đánh ngay khi gặp địch?",
+          "quickSummaryNarration": "Khép lại chặng Cuối năm 1784, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/rach-gam-xoai-mut-1785.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”."
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Ai báo tin quân Xiêm về Quy Nhơn để Nguyễn Huệ được sai vào Nam? (Gợi ý thảo luận lớp học sau Chương 2. Lòng dân oán giận)",
+            "discussionHint": "Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+            "estimatedMinutes": 2,
+            "linked3DPhaseIndex": 1
+          },
+          "linked3DPhaseIndex": 1,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 77
+        },
+        {
+          "year": "Cuối năm 1784",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Nguyễn Huệ vào Gia Định",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "Nguyễn Huệ vào Gia Định — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. nguyễn huệ vào gia định, tôi — Trần Văn Đạt — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Cuối năm 1784. Tướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, sai người về Quy Nhơn báo gấp. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối năm 1784: Nguyễn Huệ vào Gia Định. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "narration": "Bước sang chương 3. nguyễn huệ vào gia định, tôi — Trần Văn Đạt — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Cuối năm 1784. Tướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, sai người về Quy Nhơn báo gấp. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Cuối năm 1784: Nguyễn Huệ vào Gia Định. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước vào Cuối năm 1784, tôi chứng kiến bối cảnh dẫn tới nguyễn huệ vào gia định. Tướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, sai người về Quy Nhơn báo gấp.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/rach-gam/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "Cuối năm 1784",
+            "subtext": "Tướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, sai"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Cuối năm 1784",
+              "detail": "Tướng Tây Sơn giữ Gia Định là Trương Văn Đa thấy thế lực quân Xiêm mạnh, sai người về Quy Nhơn báo gấp.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+          "durationSec": 67
+        },
+        {
+          "year": "Cuối năm 1784",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Nguyễn Huệ vào Gia Định",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "Nguyễn Huệ vào Gia Định — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Cuối năm 1784, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Vua Tây Sơn (Nguyễn Nhạc) sai Nguyễn Huệ đem binh vào chống giữ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối năm 1784: Nguyễn Huệ vào Gia Định. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tướng Tây-sơn giữ đất Gia-định là Trương văn Đa 張 文 多, thấy quân Tiêm-la sang đánh phá, thế-lực mạnh lắm, bèn sai người về Qui-nhơn phi-báo. Vua Tây-sơn sai Nguyễn Huệ 阮 惠 đem binh vào chống giữ.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh.",
+          "narration": "Giữa tâm điểm của Cuối năm 1784, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Vua Tây Sơn (Nguyễn Nhạc) sai Nguyễn Huệ đem binh vào chống giữ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Cuối năm 1784: Nguyễn Huệ vào Gia Định. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Tướng Tây-sơn giữ đất Gia-định là Trương văn Đa 張 文 多, thấy quân Tiêm-la sang đánh phá, thế-lực mạnh lắm, bèn sai người về Qui-nhơn phi-báo. Vua Tây-sơn sai Nguyễn Huệ 阮 惠 đem binh vào chống giữ.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh.",
+          "quickSummaryNarration": "Giữa tâm điểm Cuối năm 1784, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Vua Tây Sơn (Nguyễn Nhạc) sai Nguyễn Huệ đem binh vào chống giữ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "determined",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/xoai-mut/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "Cuối năm 1784",
+            "subtext": "Mốc Cuối năm 1784: Nguyễn Huệ vào Gia Định."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Cuối năm 1784",
+              "detail": "Tướng Tây-sơn giữ đất Gia-định là Trương văn Đa 張 文 多, thấy quân Tiêm-la sang đánh phá, thế-lực mạnh lắm, bèn sai người về Qui-nhơn phi-báo. Vua Tây-sơn sai Nguyễn Huệ 阮 惠 đem binh vào chống giữ.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+          "durationSec": 66
+        },
+        {
+          "year": "Cuối năm 1784",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. Nguyễn Huệ vào Gia Định",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "Nguyễn Huệ vào Gia Định — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Cuối năm 1784, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Quân tiếp viện từ Quy Nhơn vào Nam. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Tướng Tây-sơn giữ đất Gia-định là Trương văn Đa 張 文 多, thấy quân Tiêm-la sang đánh phá, thế-lực mạnh lắm, bèn sai người về Qui-nhơn phi-báo. Vua Tây-sơn sai Nguyễn Huệ 阮 惠 đem binh vào chống giữ.”.",
+          "narration": "Khi khép lại chặng đường Cuối năm 1784, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Quân tiếp viện từ Quy Nhơn vào Nam. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Tướng Tây-sơn giữ đất Gia-định là Trương văn Đa 張 文 多, thấy quân Tiêm-la sang đánh phá, thế-lực mạnh lắm, bèn sai người về Qui-nhơn phi-báo. Vua Tây-sơn sai Nguyễn Huệ 阮 惠 đem binh vào chống giữ.”.",
+          "quickSummaryNarration": "Khép lại chặng Cuối năm 1784, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/tay-son/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mú"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Nguyễn Huệ đánh quân Xiêm ở đâu? (Gợi ý thảo luận lớp học sau Chương 3. Nguyễn Huệ vào Gia Định)",
+            "discussionHint": "Nguyễn Huệ không đánh ngay mà nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút (phía trên Mỹ Tho), rồi mới đánh.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 2
+          },
+          "linked3DPhaseIndex": 2,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII, mục 7 “Nguyễn Huệ phá quân Tiêm-la”",
+          "durationSec": 72
+        },
+        {
+          "year": "Đầu năm 1785",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Chọn khúc sông, giấu quân",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "Chọn khúc sông, giấu quân — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. chọn khúc sông, giấu quân, tôi — Trần Văn Đạt — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Đầu năm 1785. Nguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Đầu năm 1785: Chọn khúc sông, giấu quân. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "narration": "Bước sang chương 4. chọn khúc sông, giấu quân, tôi — Trần Văn Đạt — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Đầu năm 1785. Nguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Đầu năm 1785: Chọn khúc sông, giấu quân. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước vào Đầu năm 1785, tôi chứng kiến bối cảnh dẫn tới chọn khúc sông, giấu quân. Nguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/rach-gam-xoai-mut-1785.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "Đầu năm 1785",
+            "subtext": "Nguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Đầu năm 1785",
+              "detail": "Nguyễn Huệ chọn khúc sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 66
+        },
+        {
+          "year": "Đầu năm 1785",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Chọn khúc sông, giấu quân",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "Chọn khúc sông, giấu quân — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Đầu năm 1785, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Theo các tài liệu phổ thông, thuyền chiến được giấu trong các rạch nhánh và sau cù lao, bộ binh và pháo đặt trên bờ, chờ đoàn thuyền Xiêm đi vào giữa khúc sông. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Đầu năm 1785: Chọn khúc sông, giấu quân. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Mai phục hai bên bờ và trong các rạch nhánh. Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào.",
+          "narration": "Giữa tâm điểm của Đầu năm 1785, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Theo các tài liệu phổ thông, thuyền chiến được giấu trong các rạch nhánh và sau cù lao, bộ binh và pháo đặt trên bờ, chờ đoàn thuyền Xiêm đi vào giữa khúc sông. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Đầu năm 1785: Chọn khúc sông, giấu quân. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước. Quan sát trực tiếp tại hiện trường, tôi rút ra nhận xét then chốt: Mai phục hai bên bờ và trong các rạch nhánh. Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào.",
+          "quickSummaryNarration": "Giữa tâm điểm Đầu năm 1785, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Theo các tài liệu phổ thông, thuyền chiến được giấu trong các rạch nhánh và sau cù lao, bộ binh và pháo đặt trên bờ, chờ đoàn thuyền Xiêm đi vào giữa khúc.",
+          "mood": "determined",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/rach-gam-xoai-mut-1785.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "Đầu năm 1785",
+            "subtext": "Mốc Đầu năm 1785: Chọn khúc sông, giấu quân."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Đầu năm 1785",
+              "detail": "Mốc Đầu năm 1785: Chọn khúc sông, giấu quân.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 78
+        },
+        {
+          "year": "Đầu năm 1785",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. Chọn khúc sông, giấu quân",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "Chọn khúc sông, giấu quân — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Đầu năm 1785, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Mai phục hai bên bờ và trong các rạch nhánh. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền. Từ trải nghiệm của một nhân chứng như tôi, câu hỏi lớn đáng để cả lớp cùng suy ngẫm là: Vì sao Nguyễn Huệ chọn nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút thay vì đánh ngay khi gặp địch?",
+          "narration": "Khi khép lại chặng đường Đầu năm 1785, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Mai phục hai bên bờ và trong các rạch nhánh. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền. Từ trải nghiệm của một nhân chứng như tôi, câu hỏi lớn đáng để cả lớp cùng suy ngẫm là: Vì sao Nguyễn Huệ chọn nhử quân Xiêm vào khúc sông Rạch Gầm – Xoài Mút thay vì đánh ngay khi gặp địch?",
+          "quickSummaryNarration": "Khép lại chặng Đầu năm 1785, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/rach-gam/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Nếu em là Nguyễn Huệ, em sẽ chọn nơi đánh quân Xiêm dựa vào những điều gì (địa hình, lòng dân, thời điểm)? Vì sao? (Gợi ý thảo luận lớp học sau Chương 4. Chọn khúc sông, giấu quân)",
+            "discussionHint": "Kết quả theo Việt Nam sử lược: quân Xiêm chỉ còn vài nghìn người, chạy theo đường bộ về nước.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 3
+          },
+          "linked3DPhaseIndex": 3,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 70
+        },
+        {
+          "year": "Tháng 1 – 1785",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Trận đánh trên sông Tiền",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Trận đánh trên sông Tiền — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. trận đánh trên sông tiền, tôi — Trần Văn Đạt — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Tháng 1 – 1785. Quân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng 1 – 1785: Trận đánh trên sông Tiền. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "narration": "Bước sang chương 5. trận đánh trên sông tiền, tôi — Trần Văn Đạt — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Tháng 1 – 1785. Quân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng 1 – 1785: Trận đánh trên sông Tiền. Đặt vào bức tranh chung của toàn bài, tôi thấy rõ bối cảnh lớn: Năm 1784, vua Xiêm sai Chiêu Tăng, Chiêu Sương đem quân và thuyền sang Gia Định giúp Nguyễn Ánh. Quân Xiêm đi đến đâu quấy nhiễu dân đến đó. Tướng Tây Sơn ở Gia Định là Trương Văn Đa báo về Quy Nhơn; Nguyễn Huệ được sai đem binh vào. Đầu năm 1785, Nguyễn Huệ nhử quân Xiêm đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho, rồi đánh một trận lớn.",
+          "quickSummaryNarration": "Tôi là Trần Văn Đạt: bước vào Tháng 1 – 1785, tôi chứng kiến bối cảnh dẫn tới trận đánh trên sông tiền. Quân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/xoai-mut/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "Tháng 1 – 1785",
+            "subtext": "Quân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho."
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Tháng 1 – 1785",
+              "detail": "Quân Xiêm bị nhử đến khúc sông Rạch Gầm – Xoài Mút, phía trên Mỹ Tho.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 66
+        },
+        {
+          "year": "Tháng 1 – 1785",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Trận đánh trên sông Tiền",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Trận đánh trên sông Tiền — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Tháng 1 – 1785, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Quân Tây Sơn đổ ra đánh; quân Xiêm tan vỡ, chỉ còn vài nghìn người chạy theo đường bộ về nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 1 – 1785: Trận đánh trên sông Tiền. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Nguyễn Huệ vào đến Gia-định nhử quân Tiêm-la đến gần Rạch-gằm và Xoài-mút ở phía trên Mỹ-tho, rồi đánh phá một trận, giết quân Tiêm chỉ còn được vài nghìn người, chạy theo đường thượng-đạo trốn về nước.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "narration": "Giữa tâm điểm của Tháng 1 – 1785, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Quân Tây Sơn đổ ra đánh; quân Xiêm tan vỡ, chỉ còn vài nghìn người chạy theo đường bộ về nước. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 1 – 1785: Trận đánh trên sông Tiền. Trong tư liệu gốc đối chiếu cùng thời, nội dung được khẳng định rất rõ: “Nguyễn Huệ vào đến Gia-định nhử quân Tiêm-la đến gần Rạch-gằm và Xoài-mút ở phía trên Mỹ-tho, rồi đánh phá một trận, giết quân Tiêm chỉ còn được vài nghìn người, chạy theo đường thượng-đạo trốn về nước.”. Mạch sự kiện ấy gắn liền với trọng tâm bài học mà tôi luôn nhấn mạnh: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "quickSummaryNarration": "Giữa tâm điểm Tháng 1 – 1785, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Quân Tây Sơn đổ ra đánh; quân Xiêm tan vỡ, chỉ còn vài nghìn người chạy theo đường bộ về nước.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "atlas/photos/tay-son/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "Tháng 1 – 1785",
+            "subtext": "Mốc Tháng 1 – 1785: Trận đánh trên sông Tiền."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng 1 – 1785",
+              "detail": "Nguyễn Huệ vào đến Gia-định nhử quân Tiêm-la đến gần Rạch-gằm và Xoài-mút ở phía trên Mỹ-tho, rồi đánh phá một trận, giết quân Tiêm chỉ còn được vài nghìn người, chạy theo đường thượng-đạo trốn về nước.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 68
+        },
+        {
+          "year": "Tháng 1 – 1785",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Trận đánh trên sông Tiền",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Trận đánh trên sông Tiền — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Tháng 1 – 1785, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Một trận quyết định trên sông. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Nguyễn Huệ vào đến Gia-định nhử quân Tiêm-la đến gần Rạch-gằm và Xoài-mút ở phía trên Mỹ-tho, rồi đánh phá một trận, giết quân Tiêm chỉ còn được vài nghìn người, chạy theo đường thượng-đạo trốn về nước.”.",
+          "narration": "Khi khép lại chặng đường Tháng 1 – 1785, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Một trận quyết định trên sông. Điều đó còn nối mạch trực tiếp sang nội dung tiếp theo của bài học: Quân Xiêm quấy nhiễu dân, “lòng người oán-hận lắm”. Tư liệu sách giáo khoa đã đúc kết ngắn gọn và chuẩn xác: “Nguyễn Huệ vào đến Gia-định nhử quân Tiêm-la đến gần Rạch-gằm và Xoài-mút ở phía trên Mỹ-tho, rồi đánh phá một trận, giết quân Tiêm chỉ còn được vài nghìn người, chạy theo đường thượng-đạo trốn về nước.”.",
+          "quickSummaryNarration": "Khép lại chặng Tháng 1 – 1785, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "documentary_archive",
+          "imageUrl": "lessons/rach-gam-xoai-mut-1785.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+              "pageRef": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Theo Việt Nam sử lược, vì sao lòng người ở Gia Định oán giận quân Xiêm? (Gợi ý thảo luận lớp học sau Chương 5. Trận đánh trên sông Tiền)",
+            "discussionHint": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+            "sgkCitation": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+            "estimatedMinutes": 1,
+            "linked3DPhaseIndex": 4
+          },
+          "linked3DPhaseIndex": 4,
+          "textbookSource": "Việt Nam sử lược (Trần Trọng Kim) — Quyển II (bản 1971), Phần IV, Chương VIII “Vận trung suy của chúa Nguyễn”",
+          "durationSec": 68
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 17,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 8,
+    "totalMin": 40
+  }
+}

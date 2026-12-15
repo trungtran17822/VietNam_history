@@ -143,6 +143,7 @@ export const lessonSchema = z
     opponent: text.optional(),
     year: text.optional(),
     era: text,
+    coverImage: text.optional(),
     atlasPlaceIds: z.array(text).optional(),
     teacher: text,
     class: text,

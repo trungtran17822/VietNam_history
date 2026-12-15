@@ -322,13 +322,10 @@
   .lesson-scene-popover-close { position: absolute; top: 2px; right: 2px; width: 32px; height: 32px; border: 0; background: transparent; color: inherit; font-size: 1.4rem; line-height: 1; cursor: pointer; border-radius: 6px; }
   .lesson-scene-popover-close:hover { background: var(--color-action-tint); }
   .scene-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--color-muted); font-size: 0.875rem; }
-  /* Timeline player (timeline-mode lessons): one round stop per milestone, the passed ones filled. */
-  .timeline-steps { padding: 2px 2px 6px; scroll-snap-type: x proximity; }
-  .timeline-dot { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; border: 2px solid var(--color-rule); background: var(--color-card); font-size: 0.8125rem; font-weight: 700; color: var(--color-lacquer); scroll-snap-align: center; transition-property: background-color, border-color, color, transform, scale; transition-duration: var(--dur-state); transition-timing-function: var(--ease); }
-  .timeline-dot:hover { border-color: var(--sepia); }
-  .timeline-dot.passed { background: var(--color-silk); border-color: var(--sepia); }
-  .timeline-dot.active { background: var(--color-lacquer); border-color: var(--color-lacquer); color: var(--color-page); transform: scale(1.1); }
-  @media (prefers-reduced-motion: reduce) { .timeline-dot { transition: none; } .timeline-dot.active { transform: none; } }
+  /* Full-bleed Cinema POV top 3.5px Stories progress bar (replaces legacy round milestone row). */
+  .timeline-steps { list-style: none; margin: 0; }
+  .timeline-dot { display: flex; align-items: flex-start; width: 100%; height: 20px; border: 0; border-radius: 4px; background: transparent; padding: 0; cursor: pointer; }
+  .timeline-dot:hover, .timeline-dot.passed, .timeline-dot.active { background: transparent; border: 0; transform: none; }
   .player-slider { width: 100%; accent-color: var(--color-action); min-height: 28px; }
   .time-readout { font-variant-numeric: tabular-nums; font-size: 0.875rem; font-weight: 600; min-width: 3.5rem; text-align: right; }
 
@@ -433,7 +430,7 @@
   .atlas-cluster-list button:hover, .atlas-cluster-list button:focus-visible { background: #efe6d5; }
   .atlas-hot.dim .tip { display: none; }
   .atlas-hot.match .diorama-medallion { box-shadow: 0 0 0 2.5px #f7f2e7, 0 0 14px 4px rgba(197, 155, 71, 0.85); }
-  .atlas-floating-card { position: absolute; right: 1rem; bottom: 1rem; z-index: 20; width: min(28rem, calc(100% - 2rem)); gap: 0.85rem; align-items: flex-start; padding: 0.9rem 1rem; border-radius: 12px; background: rgba(247, 242, 231, 0.96); border: 2px solid #c59b47; outline: 1px solid rgba(197, 155, 71, 0.45); outline-offset: -5px; box-shadow: 0 16px 38px rgba(14, 9, 6, 0.55); backdrop-filter: blur(6px); animation: atlas-card-in 280ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .atlas-floating-card { position: absolute; right: 1rem; bottom: 1rem; z-index: 20; width: min(28rem, calc(100% - 2rem)); gap: 0.85rem; align-items: flex-start; padding: 0.9rem 1rem; border-radius: 12px; background: rgba(247, 242, 231, 0.98); border: 2px solid #c59b47; outline: 1px solid rgba(197, 155, 71, 0.45); outline-offset: -5px; box-shadow: 0 16px 38px rgba(10, 41, 32, 0.45); animation: atlas-card-in 280ms cubic-bezier(0.22, 1, 0.36, 1); }
   @keyframes atlas-card-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
   .atlas-floating-close { position: absolute; right: 0.5rem; top: 0.35rem; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: var(--color-ink); font-size: 1.15rem; line-height: 1; cursor: pointer; }
   .atlas-floating-close:hover { background: rgba(197, 155, 71, 0.22); }
@@ -495,8 +492,105 @@ html:active-view-transition .cinematic-transition.active { view-transition-name:
 @keyframes doc-fade-in { from { opacity: 0; } to { opacity: 1; } }
 @keyframes ken-burns-a { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.08) translate(-1.8%, -1.2%); } }
 @keyframes ken-burns-b { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.08) translate(1.8%, -1%); } }
+@keyframes pov-zoom-in { from { transform: scale(1) translate3d(0, 0, 0); } to { transform: scale(1.1) translate3d(-1.5%, -1%, 0); } }
+@keyframes pov-pan-right { from { transform: scale(1.08) translate3d(-2.5%, 0, 0); } to { transform: scale(1.08) translate3d(2.5%, -0.8%, 0); } }
+@keyframes pov-zoom-out { from { transform: scale(1.11) translate3d(1%, -1%, 0); } to { transform: scale(1.01) translate3d(0, 0, 0); } }
+@keyframes pov-pan-left { from { transform: scale(1.08) translate3d(2.5%, 0, 0); } to { transform: scale(1.08) translate3d(-2.5%, -0.8%, 0); } }
+@keyframes pov-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+@keyframes pov-blink { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.12); } }
+@keyframes pov-wave { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1.25); } }
+@keyframes pov-snow-drift { from { transform: translate3d(0, -10%, 0); } to { transform: translate3d(-18px, 100%, 0); } }
+
+.pov-motion-zoom_in_slow.is-playing { animation: pov-zoom-in 12s linear forwards; }
+.pov-motion-pan_right_slow.is-playing { animation: pov-pan-right 12s linear forwards; }
+.pov-motion-zoom_out_slow.is-playing { animation: pov-zoom-out 12s linear forwards; }
+.pov-motion-pan_left_slow.is-playing { animation: pov-pan-left 12s linear forwards; }
+.pov-avatar-breathe { animation: pov-breathe 3.2s ease-in-out infinite; }
+.pov-avatar-eyes { transform-box: fill-box; transform-origin: center; animation: pov-blink 4.5s ease-in-out infinite; }
+.pov-wave-bar { transform-origin: bottom; animation: pov-wave 520ms ease-in-out infinite; }
+.pov-wave-2 { animation-delay: 140ms; }
+.pov-wave-3 { animation-delay: 280ms; }
+.pov-snow-layer { background-image: radial-gradient(2px 2px at 20% 25%, rgba(255,255,255,0.55) 50%, transparent 100%), radial-gradient(1.5px 1.5px at 55% 65%, rgba(255,255,255,0.45) 50%, transparent 100%), radial-gradient(2px 2px at 82% 35%, rgba(255,255,255,0.5) 50%, transparent 100%), radial-gradient(1.5px 1.5px at 36% 80%, rgba(255,255,255,0.4) 50%, transparent 100%); background-size: 220px 220px; animation: pov-snow-drift 11s linear infinite; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; scale: none !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
+/* Standardized stacking scale & Mobile/iPad touch ergonomics (Phase 12) */
+:root {
+  --z-atlas-marker: 15;
+  --z-atlas-popover: 25;
+  --z-atlas-drawer: 35;
+  --z-header: 40;
+  --z-menu: 50;
+  --z-drawer: 60;
+  --z-modal: 70;
+  --z-lightbox: 80;
+  --z-presentation: 85;
+  --z-toast: 90;
+  --z-hud: 95;
+  --z-transition: 100;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+@media (max-width: 767px) {
+  .btn,
+  .chip,
+  .tab,
+  .btn-cam-pill {
+    min-height: 44px;
+  }
+}
+
+/* Print stylesheet for Teacher Co-Pilot Exam Generator (@media print) */
+@media print {
+  .global-notice-strip,
+  .app-header,
+  .app-footer,
+  .no-print,
+  .dev-debug-hud,
+  .qa-funnel-box,
+  [aria-label="Dev Debug HUD"],
+  [aria-label="Hỏi đáp nhanh 3 tầng chuẩn SGK"] {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    overflow: visible !important;
+  }
+  .exam-print-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .exam-print-sheet header,
+  .exam-print-sheet figure,
+  .exam-print-sheet li,
+  .exam-print-sheet p,
+  .exam-print-sheet span {
+    background-color: transparent !important;
+    color: #000000 !important;
+  }
+  .exam-print-sheet .exam-answer-key {
+    break-before: page;
+    page-break-before: always;
+    margin-top: 0 !important;
+    padding-top: 12pt !important;
+    border-top: 2px solid #000000 !important;
+  }
 }

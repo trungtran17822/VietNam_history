@@ -16,7 +16,14 @@ module.exports = defineConfig({
     baseURL: `http://localhost:${FRONTEND_PORT}`,
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
-    acceptDownloads: true
+    acceptDownloads: true,
+    launchOptions: {
+      args: [
+        '--use-gl=angle',
+        '--use-angle=swiftshader',
+        '--enable-unsafe-swiftshader'
+      ]
+    }
   },
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'], viewport: { width: 1280, height: 720 } }, testIgnore: /layout\.spec/ },

@@ -1,13 +1,42 @@
 // The silk-map player: lazy three.js scene plus camera pills, timeline and play controls.
 // One component for every surface (lesson page, stages 2 and 4, editor preview); `prefix` keeps
 // the element ids the E2E suite and docs refer to (#btn-play-original, #timeline-slider-custom…).
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
+import { isFeatureEnabled } from '../config/featureFlags';
+import {
+  getTierOverride,
+  probeHardware,
+  subscribeTierOverride,
+  type HardwareTier
+} from '@packages/hardware-probe/index';
 import { isTimelineMode, type Lesson } from '../lib/lesson-schema';
 import { useDeviceProfile } from '../lib/prefs';
 import { chapterAt, computeLessonDuration, sectionProgress, stageBoundaries } from '../lib/timeline';
 import type { PresetName, SilkMapScene } from '../scene/silk-map';
-import { TimelinePlayer, type SceneHandle, type TimelineLesson } from './TimelinePlayer';
+import type { SceneHandle, TimelineLesson } from './TimelinePlayer';
 import { DongSonWatermark, Icon } from './ui';
+
+const LazyFallback2DScene = lazy(() =>
+  import('./Fallback2DScene').then((m) => ({ default: m.Fallback2DScene }))
+);
+const LazyProceduralPovPlayer = lazy(() =>
+  import('./ProceduralPovPlayer').then((m) => ({ default: m.ProceduralPovPlayer }))
+);
+const LazyTimelinePlayer = lazy(() =>
+  import('./TimelinePlayer').then((m) => ({ default: m.TimelinePlayer }))
+);
+
+function PlayerModeSkeleton({ label }: { label: string }) {
+  return (
+    <div
+      aria-busy="true"
+      className="flex min-h-[16rem] flex-col items-center justify-center gap-3 rounded-2xl border border-[#0A2920]/20 bg-[#0A2920]/5 p-6 text-center"
+    >
+      <span className="h-8 w-8 animate-pulse rounded-full border-3 border-[#0A2920]/25 border-t-[#0A2920]" aria-hidden="true" />
+      <p className="text-sm font-semibold text-[#0A2920]">{label}</p>
+    </div>
+  );
+}
 
 export type { SceneHandle };
 
@@ -24,9 +53,25 @@ type SceneLesson = Pick<Lesson, 'baseline'> &
   Partial<Pick<Lesson, 'sections' | 'simulationDisclaimer'>>;
 
 /** Mounts a SilkMapScene; destroys it on unmount so renderers never pile up. */
-export function SceneView({ lesson, id, onReady, onProgress }: { lesson: SceneLesson; id: string; onReady?: (scene: SilkMapScene | null) => void; onProgress?: (p: number) => void }) {
+export function SceneView({
+  lesson,
+  id,
+  tier = 1,
+  onReady,
+  onProgress
+}: {
+  lesson: SceneLesson;
+  id: string;
+  tier?: 1 | 2;
+  onReady?: (scene: SilkMapScene | null) => void;
+  onProgress?: (p: number) => void;
+}) {
   const mount = useRef<HTMLDivElement>(null);
   const profile = useDeviceProfile();
+  const effectiveProfile =
+    tier === 2
+      ? { ...profile, quality: 'low' as const, pixelRatio: Math.min(profile.pixelRatio, 1), shadows: false }
+      : profile;
   const scene = useRef<SilkMapScene | null>(null);
   const [failed, setFailed] = useState(false);
   const [ready, setReady] = useState(false);
@@ -39,7 +84,12 @@ export function SceneView({ lesson, id, onReady, onProgress }: { lesson: SceneLe
       .then(({ SilkMapScene }) => {
         if (cancelled || !mount.current) return;
         try {
-          scene.current = new SilkMapScene(mount.current, { lesson, profile, onProgressUpdate: (p) => progress.current?.(p) });
+          scene.current = new SilkMapScene(mount.current, {
+            lesson,
+            profile: effectiveProfile,
+            tier,
+            onProgressUpdate: (p) => progress.current?.(p)
+          });
           setReady(true);
           onReady?.(scene.current);
         } catch {
@@ -53,11 +103,11 @@ export function SceneView({ lesson, id, onReady, onProgress }: { lesson: SceneLe
       scene.current = null;
       onReady?.(null);
     };
-    // The scene is rebuilt only when the caller changes `key`; live edits go through the instance API.
+    // The scene is rebuilt only when the caller changes `key` or adaptive tier; live edits go through the instance API.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [tier]);
 
-  useEffect(() => scene.current?.setProfile(profile), [profile]);
+  useEffect(() => scene.current?.setProfile(effectiveProfile), [effectiveProfile]);
 
   return (
     <div id={id} ref={mount} className="player-canvas-mount" role="img" aria-label="Sa bàn minh họa diễn biến trận đánh">
@@ -74,6 +124,7 @@ export function formatReadout(progress: number, totalSeconds = 60) {
 type ScenePlayerProps = {
   lesson: SceneLesson;
   prefix: string;
+  tier?: 1 | 2;
   badge?: ReactNode;
   initialProgress?: number;
   onProgress?: (progress: number) => void;
@@ -83,7 +134,7 @@ type ScenePlayerProps = {
 };
 
 /** The 3D table with camera segmented control, chapter-synced timeline and play controls. */
-export function ScenePlayer({ lesson, prefix, badge, initialProgress = 0, onProgress, onScene, extraControls, speed }: ScenePlayerProps) {
+export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress = 0, onProgress, onScene, extraControls, speed }: ScenePlayerProps) {
   const scene = useRef<SilkMapScene | null>(null);
   const [progress, setProgress] = useState(initialProgress);
   const [playing, setPlaying] = useState(false);
@@ -158,6 +209,7 @@ export function ScenePlayer({ lesson, prefix, badge, initialProgress = 0, onProg
           <SceneView
             lesson={lesson}
             id={`viewport-${prefix}-canvas`}
+            tier={tier}
             onProgress={handleProgress}
             onReady={(s) => {
               scene.current = s;
@@ -391,7 +443,42 @@ function InteractiveShowcaseFrame({ src, title, subtitle }: { src: string; title
   );
 }
 
+function useAdaptiveTier(): HardwareTier {
+  const adaptiveEnabled = isFeatureEnabled('enableAdaptiveRender');
+  const [tier, setTier] = useState<HardwareTier>(() => (adaptiveEnabled ? getTierOverride() ?? 1 : 1));
+
+  useEffect(() => {
+    if (!adaptiveEnabled) {
+      setTier(1);
+      return;
+    }
+    let mounted = true;
+    probeHardware().then((profile) => {
+      if (mounted) setTier(profile.tier);
+    });
+    const unsub = subscribeTierOverride((override) => {
+      if (override) {
+        setTier(override);
+      } else {
+        probeHardware().then((profile) => {
+          if (mounted) setTier(profile.detectedTier);
+        });
+      }
+    });
+    return () => {
+      mounted = false;
+      unsub();
+    };
+  }, [adaptiveEnabled]);
+
+  return tier;
+}
+
 export function Player({ lesson, ...rest }: PlayerProps) {
+  const tier = useAdaptiveTier();
+  const motionOpt = isFeatureEnabled('enableMotionOptimization');
+  const [showProceduralPov, setShowProceduralPov] = useState(false);
+
   const showcase =
     lesson.id === 'bai-4-chien-tranh-the-gioi-2' && rest.prefix !== 'custom' ? (
       <InteractiveShowcaseFrame
@@ -407,18 +494,77 @@ export function Player({ lesson, ...rest }: PlayerProps) {
       />
     ) : null;
 
+  const povToggle = motionOpt && rest.prefix !== 'custom' ? (
+    <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[#0A2920]/20 bg-white px-3.5 py-2 text-xs">
+      <span className="font-medium text-[#0A2920]">
+        Trình kể chuyện Procedural POV siêu nhẹ (JSON-to-Media, không tải MP4)
+      </span>
+      <button
+        type="button"
+        className="rounded-md bg-[#0A2920] px-3 py-1 font-semibold text-white hover:bg-[#144234]"
+        onClick={() => setShowProceduralPov((v) => !v)}
+      >
+        {showProceduralPov ? 'Ẩn Procedural POV' : 'Mở Procedural POV'}
+      </button>
+    </div>
+  ) : null;
+
   if (isTimelineMode(lesson) || !lesson.simulation || !lesson.factions) {
     return (
       <>
         {showcase}
-        <TimelinePlayer lesson={lesson} {...rest} />
+        {povToggle}
+        {showProceduralPov && (
+          <Suspense fallback={<PlayerModeSkeleton label="Đang tải trình kể chuyện Procedural POV…" />}>
+            <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
+          </Suspense>
+        )}
+        <Suspense fallback={<PlayerModeSkeleton label="Đang tải trục thời gian tương tác…" />}>
+          <LazyTimelinePlayer lesson={lesson} {...rest} />
+        </Suspense>
       </>
     );
   }
+
+  if (isFeatureEnabled('enableAdaptiveRender') && tier === 3) {
+    return (
+      <>
+        {showcase}
+        {povToggle}
+        {showProceduralPov && (
+          <Suspense fallback={<PlayerModeSkeleton label="Đang tải trình kể chuyện Procedural POV…" />}>
+            <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
+          </Suspense>
+        )}
+        <Suspense fallback={<PlayerModeSkeleton label="Đang tải sa bàn 2D nhẹ cho máy cấu hình thấp…" />}>
+          <LazyFallback2DScene
+            lesson={{
+              id: lesson.id,
+              title: lesson.title,
+              baseline: lesson.baseline,
+              simulation: lesson.simulation,
+              factions: lesson.factions,
+              sections: lesson.sections,
+              simulationDisclaimer: lesson.simulationDisclaimer
+            }}
+            {...rest}
+          />
+        </Suspense>
+      </>
+    );
+  }
+
   return (
     <>
       {showcase}
+      {povToggle}
+      {showProceduralPov && (
+        <Suspense fallback={<PlayerModeSkeleton label="Đang tải trình kể chuyện Procedural POV…" />}>
+          <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
+        </Suspense>
+      )}
       <ScenePlayer
+        tier={tier === 2 ? 2 : 1}
         lesson={{
           baseline: lesson.baseline,
           simulation: lesson.simulation,

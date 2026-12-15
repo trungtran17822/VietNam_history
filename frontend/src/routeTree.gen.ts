@@ -11,7 +11,10 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AtlasRouteImport } from './routes/atlas'
+import { Route as CopilotRouteImport } from './routes/copilot'
 import { Route as FonttestRouteImport } from './routes/fonttest'
+import { Route as PracticeRouteImport } from './routes/practice'
+import { Route as ReviewRouteImport } from './routes/review'
 import { Route as StudentRouteImport } from './routes/student'
 import { Route as TeacherRouteImport } from './routes/teacher'
 import { Route as LessonIdIndexRouteImport } from './routes/lesson/$id/index'
@@ -29,9 +32,24 @@ const AtlasRoute = AtlasRouteImport.update({
   path: '/atlas',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CopilotRoute = CopilotRouteImport.update({
+  id: '/copilot',
+  path: '/copilot',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FonttestRoute = FonttestRouteImport.update({
   id: '/fonttest',
   path: '/fonttest',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PracticeRoute = PracticeRouteImport.update({
+  id: '/practice',
+  path: '/practice',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReviewRoute = ReviewRouteImport.update({
+  id: '/review',
+  path: '/review',
   getParentRoute: () => rootRouteImport,
 } as any)
 const StudentRoute = StudentRouteImport.update({
@@ -68,7 +86,10 @@ const LessonIdPreviewRoute = LessonIdPreviewRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/atlas': typeof AtlasRoute
+  '/copilot': typeof CopilotRoute
   '/fonttest': typeof FonttestRoute
+  '/practice': typeof PracticeRoute
+  '/review': typeof ReviewRoute
   '/student': typeof StudentRoute
   '/teacher': typeof TeacherRoute
   '/lesson/$id/edit': typeof LessonIdEditRoute
@@ -79,7 +100,10 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/atlas': typeof AtlasRoute
+  '/copilot': typeof CopilotRoute
   '/fonttest': typeof FonttestRoute
+  '/practice': typeof PracticeRoute
+  '/review': typeof ReviewRoute
   '/student': typeof StudentRoute
   '/teacher': typeof TeacherRoute
   '/lesson/$id/edit': typeof LessonIdEditRoute
@@ -91,7 +115,10 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/atlas': typeof AtlasRoute
+  '/copilot': typeof CopilotRoute
   '/fonttest': typeof FonttestRoute
+  '/practice': typeof PracticeRoute
+  '/review': typeof ReviewRoute
   '/student': typeof StudentRoute
   '/teacher': typeof TeacherRoute
   '/lesson/$id/edit': typeof LessonIdEditRoute
@@ -104,7 +131,10 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/atlas'
+    | '/copilot'
     | '/fonttest'
+    | '/practice'
+    | '/review'
     | '/student'
     | '/teacher'
     | '/lesson/$id/edit'
@@ -115,7 +145,10 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/atlas'
+    | '/copilot'
     | '/fonttest'
+    | '/practice'
+    | '/review'
     | '/student'
     | '/teacher'
     | '/lesson/$id/edit'
@@ -126,7 +159,10 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/atlas'
+    | '/copilot'
     | '/fonttest'
+    | '/practice'
+    | '/review'
     | '/student'
     | '/teacher'
     | '/lesson/$id/edit'
@@ -138,7 +174,10 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AtlasRoute: typeof AtlasRoute
+  CopilotRoute: typeof CopilotRoute
   FonttestRoute: typeof FonttestRoute
+  PracticeRoute: typeof PracticeRoute
+  ReviewRoute: typeof ReviewRoute
   StudentRoute: typeof StudentRoute
   TeacherRoute: typeof TeacherRoute
   LessonIdEditRoute: typeof LessonIdEditRoute
@@ -163,11 +202,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AtlasRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/copilot': {
+      id: '/copilot'
+      path: '/copilot'
+      fullPath: '/copilot'
+      preLoaderRoute: typeof CopilotRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/fonttest': {
       id: '/fonttest'
       path: '/fonttest'
       fullPath: '/fonttest'
       preLoaderRoute: typeof FonttestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/practice': {
+      id: '/practice'
+      path: '/practice'
+      fullPath: '/practice'
+      preLoaderRoute: typeof PracticeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/review': {
+      id: '/review'
+      path: '/review'
+      fullPath: '/review'
+      preLoaderRoute: typeof ReviewRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/student': {
@@ -218,7 +278,10 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AtlasRoute: AtlasRoute,
+  CopilotRoute: CopilotRoute,
   FonttestRoute: FonttestRoute,
+  PracticeRoute: PracticeRoute,
+  ReviewRoute: ReviewRoute,
   StudentRoute: StudentRoute,
   TeacherRoute: TeacherRoute,
   LessonIdEditRoute: LessonIdEditRoute,

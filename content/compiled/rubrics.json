@@ -1,0 +1,3757 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedFrom": "frontend/src/content/lessons/*.json (open_discussion questions & keyNotes)",
+  "rubrics": [
+    {
+      "id": "rubric-bai-1-lien-xo-b1-q7",
+      "lessonId": "bai-1-lien-xo",
+      "sourceQuestionId": "b1-q7",
+      "prompt": "Theo em, sự kiện nào quan trọng nhất trong giai đoạn 1918–1922? Vì sao?",
+      "rubricNodes": [
+        {
+          "id": "bai-1-lien-xo-b1-q7-core",
+          "concept": "Theo em, sự kiện nào quan trọng nhất trong giai đoạn 1918–1922? Vì sao?",
+          "requiredKeywords": [
+            "NEP",
+            "Gợi mở thảo luận",
+            "Học sinh có thể chọn NEP",
+            "bước ngoặt khôi phục kinh tế",
+            "ổn định lòng dân"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-1-lien-xo-b1-q7-evidence",
+          "concept": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+          "requiredKeywords": [
+            "1918",
+            "1920",
+            "3-1921",
+            "1922",
+            "1937",
+            "1913"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-1-lien-xo-b1-q8",
+      "lessonId": "bai-1-lien-xo",
+      "sourceQuestionId": "b1-q8",
+      "prompt": "Vì sao nước Nga chuyển từ chính sách cộng sản thời chiến sang NEP? Việc chuyển đổi đã mang lại kết quả gì?",
+      "rubricNodes": [
+        {
+          "id": "bai-1-lien-xo-b1-q8-core",
+          "concept": "Vì sao nước Nga chuyển từ chính sách cộng sản thời chiến sang NEP? Việc chuyển đổi đã mang lại kết quả gì?",
+          "requiredKeywords": [
+            "NEP",
+            "Gợi mở thảo luận",
+            "Sau nội chiến",
+            "đất nước khủng hoảng trầm trọng",
+            "chính sách cộng sản thời chiến không còn phù hợp trong hoà bình"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-1-lien-xo-b1-q8-evidence",
+          "concept": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+          "requiredKeywords": [
+            "1918",
+            "1920",
+            "3-1921",
+            "1922",
+            "1937",
+            "1913"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-1-lien-xo-b1-q9",
+      "lessonId": "bai-1-lien-xo",
+      "sourceQuestionId": "b1-q9",
+      "prompt": "Em hãy nêu ít nhất hai thành tựu và hai hạn chế của công cuộc xây dựng chủ nghĩa xã hội ở Liên Xô trước năm 1941. Số liệu điện và thép chứng minh điều gì?",
+      "rubricNodes": [
+        {
+          "id": "bai-1-lien-xo-b1-q9-core",
+          "concept": "Em hãy nêu ít nhất hai thành tựu và hai hạn chế của công cuộc xây dựng chủ nghĩa xã hội ở Liên Xô trước năm 1941. Số liệu điện và thép chứng minh điều gì?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Thành tựu công nghiệp hoá",
+            "sản lượng điện tăng từ 2",
+            "0 lên 48"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-1-lien-xo-b1-q9-evidence",
+          "concept": "Nội chiến 1918–1920 buộc Nhà nước Xô viết thực hiện chính sách cộng sản thời chiến để bảo vệ chính quyền cách mạng.",
+          "requiredKeywords": [
+            "1918",
+            "1920",
+            "3-1921",
+            "1922",
+            "1937",
+            "1913"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-2-chau-au-my-b2-q8",
+      "lessonId": "bai-2-chau-au-my",
+      "sourceQuestionId": "b2-q8",
+      "prompt": "Nêu nguyên nhân dẫn đến phong trào cách mạng ở châu Âu sau chiến tranh thế giới thứ nhất và hệ quả của phong trào.",
+      "rubricNodes": [
+        {
+          "id": "bai-2-chau-au-my-b2-q8-core",
+          "concept": "Nêu nguyên nhân dẫn đến phong trào cách mạng ở châu Âu sau chiến tranh thế giới thứ nhất và hệ quả của phong trào.",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Hậu quả nặng nề của chiến tranh",
+            "ảnh hưởng của Cách mạng tháng Mười Nga",
+            "làm sụp đổ nền quân chủ ở Đức"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-2-chau-au-my-b2-q8-evidence",
+          "concept": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+          "requiredKeywords": [
+            "1918",
+            "1923",
+            "3-1919",
+            "1929",
+            "1933",
+            "1932"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-2-chau-au-my-b2-q9",
+      "lessonId": "bai-2-chau-au-my",
+      "sourceQuestionId": "b2-q9",
+      "prompt": "Vì sao Anh, Pháp chọn cải cách kinh tế – xã hội còn Đức, I-ta-li-a đẩy mạnh phát xít hoá và tái vũ trang? Việc này tác động thế nào đến nền hoà bình thế giới?",
+      "rubricNodes": [
+        {
+          "id": "bai-2-chau-au-my-b2-q9-core",
+          "concept": "Vì sao Anh, Pháp chọn cải cách kinh tế – xã hội còn Đức, I-ta-li-a đẩy mạnh phát xít hoá và tái vũ trang? Việc này tác động thế nào đến nền hoà bình thế giới?",
+          "requiredKeywords": [
+            "Anh",
+            "Pháp",
+            "Gợi mở thảo luận",
+            "Pháp có thuộc địa rộng lớn",
+            "truyền thống dân chủ",
+            "thiết lập chế độ độc tài phát xít để gây chiến chia lại thế giới"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-2-chau-au-my-b2-q9-evidence",
+          "concept": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+          "requiredKeywords": [
+            "1918",
+            "1923",
+            "3-1919",
+            "1929",
+            "1933",
+            "1932"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-2-chau-au-my-b2-q10",
+      "lessonId": "bai-2-chau-au-my",
+      "sourceQuestionId": "b2-q10",
+      "prompt": "\"Thoả thuận mới\" đã giúp gì cho nước Mỹ và vì sao nó chưa giải quyết triệt để đại suy thoái?",
+      "rubricNodes": [
+        {
+          "id": "bai-2-chau-au-my-b2-q10-core",
+          "concept": "\"Thoả thuận mới\" đã giúp gì cho nước Mỹ và vì sao nó chưa giải quyết triệt để đại suy thoái?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Thoả thuận mới cứu vãn hệ thống tài chính"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-2-chau-au-my-b2-q10-evidence",
+          "concept": "Phong trào cách mạng 1918–1923 bùng nổ ở châu Âu, tiêu biểu tại Đức và Hung-ga-ri.",
+          "requiredKeywords": [
+            "1918",
+            "1923",
+            "3-1919",
+            "1929",
+            "1933",
+            "1932"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-3-chau-a-b3-q10",
+      "lessonId": "bai-3-chau-a",
+      "sourceQuestionId": "b3-q10",
+      "prompt": "Vì sao quân đội Nhật Bản có mặt ở Trung Quốc? Hãy nêu nguyên nhân từ tình hình kinh tế và chính trị của Nhật.",
+      "rubricNodes": [
+        {
+          "id": "bai-3-chau-a-b3-q10-core",
+          "concept": "Vì sao quân đội Nhật Bản có mặt ở Trung Quốc? Hãy nêu nguyên nhân từ tình hình kinh tế và chính trị của Nhật.",
+          "requiredKeywords": [
+            "1927",
+            "1930",
+            "Gợi mở thảo luận",
+            "Khủng hoảng kinh tế tài chính năm 1927",
+            "1930 làm cạn kiệt tài nguyên"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-3-chau-a-b3-q10-evidence",
+          "concept": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+          "requiredKeywords": [
+            "1931",
+            "1932",
+            "1937",
+            "1940",
+            "4-5-1919",
+            "1921"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-3-chau-a-b3-q11",
+      "lessonId": "bai-3-chau-a",
+      "sourceQuestionId": "b3-q11",
+      "prompt": "Vì sao có thể gọi hành động của Gan-đi trong cuộc đi bộ \"Muối\" là \"bất bạo động\"?",
+      "rubricNodes": [
+        {
+          "id": "bai-3-chau-a-b3-q11-core",
+          "concept": "Vì sao có thể gọi hành động của Gan-đi trong cuộc đi bộ \"Muối\" là \"bất bạo động\"?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Cuộc đi bộ không dùng vũ khí hay bạo lực",
+            "biểu tình tuần hành hoà bình ra biển tự lấy muối"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-3-chau-a-b3-q11-evidence",
+          "concept": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+          "requiredKeywords": [
+            "1931",
+            "1932",
+            "1937",
+            "1940",
+            "4-5-1919",
+            "1921"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-3-chau-a-b3-q12",
+      "lessonId": "bai-3-chau-a",
+      "sourceQuestionId": "b3-q12",
+      "prompt": "Trong các nhà lãnh đạo phong trào giải phóng dân tộc ở châu Á giai đoạn 1918–1945, em ấn tượng với ai nhất? Giải thích lí do.",
+      "rubricNodes": [
+        {
+          "id": "bai-3-chau-a-b3-q12-core",
+          "concept": "Trong các nhà lãnh đạo phong trào giải phóng dân tộc ở châu Á giai đoạn 1918–1945, em ấn tượng với ai nhất? Giải thích lí do.",
+          "requiredKeywords": [
+            "Gan-đi",
+            "Gợi mở thảo luận",
+            "Học sinh có thể nêu lãnh tụ Gan-đi",
+            "tinh thần bất bạo động",
+            "giản dị"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-3-chau-a-b3-q12-evidence",
+          "concept": "Nhật Bản quân phiệt hoá chính phủ, chiếm Phụng Thiên (1931), lập Mãn Châu quốc (1932) và xâm lược Trung Quốc (1937).",
+          "requiredKeywords": [
+            "1931",
+            "1932",
+            "1937",
+            "1940",
+            "4-5-1919",
+            "1921"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-4-chien-tranh-the-gioi-2-b4-q10",
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sourceQuestionId": "b4-q10",
+      "prompt": "Vì sao nhân loại bị đẩy vào cuộc chiến này? Nêu nguyên nhân sâu xa và nguyên nhân trực tiếp.",
+      "rubricNodes": [
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q10-core",
+          "concept": "Vì sao nhân loại bị đẩy vào cuộc chiến này? Nêu nguyên nhân sâu xa và nguyên nhân trực tiếp.",
+          "requiredKeywords": [
+            "Véc-xai",
+            "Gợi mở thảo luận"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q10-evidence",
+          "concept": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "requiredKeywords": [
+            "1938",
+            "1-9-1939",
+            "22-6-1941",
+            "7-12-1941",
+            "1-1-1942",
+            "11-1942"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-4-chien-tranh-the-gioi-2-b4-q11",
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sourceQuestionId": "b4-q11",
+      "prompt": "Theo em, đâu là nguyên nhân chính dẫn đến chiến tranh thế giới thứ hai: Hiệp ước Véc-xai, hành động của Hít-le hay chính sách nhân nhượng của các nước châu Âu? Có điểm gì tương đồng với nguyên nhân dẫn đến chiến tranh thế giới thứ nhất?",
+      "rubricNodes": [
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q11-core",
+          "concept": "Theo em, đâu là nguyên nhân chính dẫn đến chiến tranh thế giới thứ hai: Hiệp ước Véc-xai, hành động của Hít-le hay chính sách nhân nhượng của các nước châu Âu? Có điểm gì tương đồng với nguyên nhân dẫn đến chiến tranh thế giới thứ nhất?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Cả ba yếu tố tác động qua lại"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q11-evidence",
+          "concept": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "requiredKeywords": [
+            "1938",
+            "1-9-1939",
+            "22-6-1941",
+            "7-12-1941",
+            "1-1-1942",
+            "11-1942"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-4-chien-tranh-the-gioi-2-b4-q12",
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sourceQuestionId": "b4-q12",
+      "prompt": "Vì sao trận phản công Xta-lin-grát được coi là bước ngoặt quyết định của Chiến tranh thế giới thứ hai?",
+      "rubricNodes": [
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q12-core",
+          "concept": "Vì sao trận phản công Xta-lin-grát được coi là bước ngoặt quyết định của Chiến tranh thế giới thứ hai?",
+          "requiredKeywords": [
+            "Xta-lin-grát",
+            "Gợi mở thảo luận",
+            "bẻ gãy mũi nhọn quân sự tinh nhuệ nhất của phát xít"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q12-evidence",
+          "concept": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "requiredKeywords": [
+            "1938",
+            "1-9-1939",
+            "22-6-1941",
+            "7-12-1941",
+            "1-1-1942",
+            "11-1942"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-4-chien-tranh-the-gioi-2-b4-q13",
+      "lessonId": "bai-4-chien-tranh-the-gioi-2",
+      "sourceQuestionId": "b4-q13",
+      "prompt": "Phân tích những hậu quả của chiến tranh thế giới thứ hai đối với nhân loại. Vì sao cần giữ gìn kí ức về nạn diệt chủng Holocaust?",
+      "rubricNodes": [
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q13-core",
+          "concept": "Phân tích những hậu quả của chiến tranh thế giới thứ hai đối với nhân loại. Vì sao cần giữ gìn kí ức về nạn diệt chủng Holocaust?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Gần 60 triệu người chết",
+            "hơn nửa là dân thường",
+            "bảo vệ giá trị tự do và phẩm giá con người"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "bai-4-chien-tranh-the-gioi-2-b4-q13-evidence",
+          "concept": "Nguyên nhân chiến tranh: Mâu thuẫn đế quốc sau đại suy thoái và chính sách thoả hiệp nhân nhượng của Anh, Pháp tại Muy-ních (1938).",
+          "requiredKeywords": [
+            "1938",
+            "1-9-1939",
+            "22-6-1941",
+            "7-12-1941",
+            "1-1-1942",
+            "11-1942"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-chi-lang-xuong-giang-1427-cl-q4",
+      "lessonId": "chi-lang-xuong-giang-1427",
+      "sourceQuestionId": "cl-q4",
+      "prompt": "Bình Định Vương nói đánh viện binh là “làm một việc mà thành được hai”. Hai việc đó là gì, và em có thấy cách nghĩ này dùng được trong cuộc sống hôm nay không?",
+      "rubricNodes": [
+        {
+          "id": "chi-lang-xuong-giang-1427-cl-q4-core",
+          "concept": "Bình Định Vương nói đánh viện binh là “làm một việc mà thành được hai”. Hai việc đó là gì, và em có thấy cách nghĩ này dùng được trong cuộc sống hôm nay không?",
+          "requiredKeywords": [
+            "Gợi mở",
+            "việc thứ nhất là phá viện binh",
+            "Liên hệ",
+            "chọn việc then chốt để giải quyết nhiều việc cùng lúc"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "chi-lang-xuong-giang-1427-cl-q4-evidence",
+          "concept": "Bình Định Vương chọn đánh viện binh thay vì đánh thành Đông Quan: “Việc đánh thành là hạ sách” (Việt Nam sử lược).",
+          "requiredKeywords": [
+            "Việt Nam",
+            "Bình Định Vương chọn đánh viện binh thay vì đánh thành Đông Quan",
+            "“Việc đánh thành là hạ sách”",
+            "Việt Nam sử lược",
+            "“Dĩ dật đãi lao”"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-chien-dich-ho-chi-minh-1975-hcm-q4",
+      "lessonId": "chien-dich-ho-chi-minh-1975",
+      "sourceQuestionId": "hcm-q4",
+      "prompt": "Báo Guardian ngày 1 – 5 – 1975 đặt tít “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm”. Em có đồng ý với nhận định đó không? Vì sao?",
+      "rubricNodes": [
+        {
+          "id": "chien-dich-ho-chi-minh-1975-hcm-q4-core",
+          "concept": "Báo Guardian ngày 1 – 5 – 1975 đặt tít “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm”. Em có đồng ý với nhận định đó không? Vì sao?",
+          "requiredKeywords": [
+            "Câu hỏi lấy từ SGK tr",
+            "dùng tư liệu 18",
+            "phương châm “thắng lợi trọn vẹn với tổn thất ít nhất”",
+            "người dân vẫy chào đoàn quân"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "chien-dich-ho-chi-minh-1975-hcm-q4-evidence",
+          "concept": "Sau chiến thắng Phước Long, Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975 – 1976, nếu thời cơ đến thì giải phóng ngay trong năm 1975 (SGK tr. 99).",
+          "requiredKeywords": [
+            "1975",
+            "1976",
+            "Hồ Chí Minh",
+            "Sau chiến thắng Phước Long",
+            "Bộ Chính trị chủ trương giải phóng miền Nam trong hai năm 1975",
+            "nếu thời cơ đến thì giải phóng ngay trong năm 1975"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-dien-bien-phu-1954-dbp-q4",
+      "lessonId": "dien-bien-phu-1954",
+      "sourceQuestionId": "dbp-q4",
+      "prompt": "Vì sao cụm từ “Điện Biên Phủ – Việt Nam” trở thành niềm tự hào của nhiều dân tộc đang đấu tranh chống áp bức trên thế giới lúc bấy giờ?",
+      "rubricNodes": [
+        {
+          "id": "dien-bien-phu-1954-dbp-q4-core",
+          "concept": "Vì sao cụm từ “Điện Biên Phủ – Việt Nam” trở thành niềm tự hào của nhiều dân tộc đang đấu tranh chống áp bức trên thế giới lúc bấy giờ?",
+          "requiredKeywords": [
+            "La-tinh",
+            "Câu hỏi lấy từ phần mở đầu Bài 16",
+            "Gợi ý từ SGK tr",
+            "thắng lợi giáng đòn nặng nề vào tham vọng xâm lược",
+            "nô dịch của chủ nghĩa đế quốc"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "dien-bien-phu-1954-dbp-q4-evidence",
+          "concept": "Kế hoạch Na-va (5 – 1953) muốn tập trung quân chủ lực để “kết thúc chiến tranh trong danh dự”; chiến lược Đông – Xuân 1953 – 1954 của ta đánh vào hướng Pháp tương đối yếu, buộc Pháp phân tán (SGK tr. 83).",
+          "requiredKeywords": [
+            "1953",
+            "1954",
+            "Na-va",
+            "Pháp",
+            "Việt Nam",
+            "La-tinh"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-khang-chien-mong-nguyen-vuon-khong-mn-q4",
+      "lessonId": "khang-chien-mong-nguyen-vuon-khong",
+      "sourceQuestionId": "mn-q4",
+      "prompt": "Nhà Trần hai lần rời bỏ Thăng Long. Theo em, đó là quyết định khó khăn ở điểm nào, và vì sao nó lại giúp thắng cuộc chiến?",
+      "rubricNodes": [
+        {
+          "id": "khang-chien-mong-nguyen-vuon-khong-mn-q4-core",
+          "concept": "Nhà Trần hai lần rời bỏ Thăng Long. Theo em, đó là quyết định khó khăn ở điểm nào, và vì sao nó lại giúp thắng cuộc chiến?",
+          "requiredKeywords": [
+            "Gợi mở",
+            "mất kinh thành là mất danh dự và nhà cửa của dân",
+            "đổi lại giữ được triều đình",
+            "quân chủ lực"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "khang-chien-mong-nguyen-vuon-khong-mn-q4-evidence",
+          "concept": "Hội nghị Diên Hồng: các bô lão đồng thanh xin đánh; vua quyết ý kháng cự.",
+          "requiredKeywords": [
+            "1287",
+            "1288",
+            "Việt Nam",
+            "Hội nghị Diên Hồng",
+            "các bô lão đồng thanh xin đánh",
+            "vua quyết ý kháng cự"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-ngoc-hoi-ha-hoi-1789-q-3",
+      "lessonId": "ngoc-hoi-ha-hoi-1789",
+      "sourceQuestionId": "q-3",
+      "prompt": "Nếu là một người cầm quân năm 1789, em sẽ phân tích bài học gì về việc chọn thời điểm xuất kích vào đúng dịp Tết Nguyên Đán?",
+      "rubricNodes": [
+        {
+          "id": "ngoc-hoi-ha-hoi-1789-q-3-core",
+          "concept": "Nếu là một người cầm quân năm 1789, em sẽ phân tích bài học gì về việc chọn thời điểm xuất kích vào đúng dịp Tết Nguyên Đán?",
+          "requiredKeywords": [
+            "Gợi mở thảo luận",
+            "Yếu tố bất ngờ tuyệt đối khi quân địch say sưa tiệc tùng"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "ngoc-hoi-ha-hoi-1789-q-3-evidence",
+          "concept": "Chiến dịch giải phóng Thăng Long mùa xuân Kỷ Dậu 1789 là đỉnh cao nghệ thuật quân sự thần tốc, táo bạo, bất ngờ của dân tộc ta.",
+          "requiredKeywords": [
+            "1789",
+            "táo bạo",
+            "bất ngờ của dân tộc ta",
+            "Nghệ thuật hiệp đồng binh chủng mẫu mực",
+            "Kết hợp uy lực đột phá của tượng binh voi chiến"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-rach-gam-xoai-mut-1785-rg-q4",
+      "lessonId": "rach-gam-xoai-mut-1785",
+      "sourceQuestionId": "rg-q4",
+      "prompt": "Nếu em là Nguyễn Huệ, em sẽ chọn nơi đánh quân Xiêm dựa vào những điều gì (địa hình, lòng dân, thời điểm)? Vì sao?",
+      "rubricNodes": [
+        {
+          "id": "rach-gam-xoai-mut-1785-rg-q4-core",
+          "concept": "Nếu em là Nguyễn Huệ, em sẽ chọn nơi đánh quân Xiêm dựa vào những điều gì (địa hình, lòng dân, thời điểm)? Vì sao?",
+          "requiredKeywords": [
+            "Gợi mở",
+            "khúc sông có rạch nhánh và cù lao để giấu thuyền",
+            "dân vùng sông nước đang oán quân Xiêm",
+            "quân Xiêm đông nhưng đi trên sông lạ"
+          ],
+          "synonyms": [],
+          "weight": 0.6,
+          "contradictionTriggers": []
+        },
+        {
+          "id": "rach-gam-xoai-mut-1785-rg-q4-evidence",
+          "concept": "Quân Xiêm sang Gia Định năm 1784 theo lời cầu viện của Nguyễn Ánh; theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền.",
+          "requiredKeywords": [
+            "1784",
+            "Việt Nam",
+            "án-hận",
+            "theo Việt Nam sử lược có hai vạn quân và 300 chiếc thuyền",
+            "Quân Xiêm quấy nhiễu dân",
+            "“lòng người oán-hận lắm”"
+          ],
+          "synonyms": [],
+          "weight": 0.4,
+          "contradictionTriggers": []
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-5-phong-trao-1918-1930-b5-q7",
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sourceQuestionId": "b5-q7",
+      "prompt": "Tại sao sự kiện đấu tranh đòi thả Phan Bội Châu (1925) và lễ truy điệu, để tang Phan Châu Trinh (1926) lại có ý nghĩa quan trọng đối với phong trào dân tộc dân chủ những năm 1918 – 1930?",
+      "rubricNodes": [
+        {
+          "id": "bai-5-b5-q7-scale",
+          "concept": "Quy mô rộng lớn trên cả nước với sự tham gia của đông đảo các tầng lớp nhân dân, đặc biệt là trí thức, học sinh, sinh viên và báo chí",
+          "requiredKeywords": [
+            "quy mô cả nước",
+            "học sinh",
+            "sinh viên",
+            "báo chí",
+            "Phan Bội Châu",
+            "Phan Châu Trinh"
+          ],
+          "synonyms": [
+            "khắp cả nước",
+            "trí thức",
+            "Thực nghiệp Dân báo",
+            "Tập án Phan Bội Châu",
+            "20 000 bản",
+            "bãi khoá"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "chỉ diễn ra lẻ tẻ ở một địa phương",
+            "chỉ có giai cấp tư sản tham gia"
+          ]
+        },
+        {
+          "id": "bai-5-b5-q7-spirit",
+          "concept": "Thể hiện tinh thần yêu nước mạnh mẽ, lòng tôn kính các nhà chí sĩ và thái độ bất khuất phản đối lệnh cấm của thực dân Pháp",
+          "requiredKeywords": [
+            "yêu nước",
+            "phản đối thực dân Pháp",
+            "bãi khoá",
+            "quốc lễ"
+          ],
+          "synonyms": [
+            "lòng yêu nước",
+            "bất khuất",
+            "chống lệnh cấm",
+            "để tang",
+            "lạc quyên"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "thực dân Pháp ủng hộ và tổ chức lễ truy điệu",
+            "học sinh chấp nhận lệnh cấm để tang"
+          ]
+        },
+        {
+          "id": "bai-5-b5-q7-impact",
+          "concept": "Cổ vũ, giác ngộ và rèn luyện quần chúng, tạo động lực cho sự ra đời các tổ chức chính trị và cách mạng về sau",
+          "requiredKeywords": [
+            "giác ngộ",
+            "tổ chức chính trị",
+            "tiền đề",
+            "phong trào dân tộc dân chủ"
+          ],
+          "synonyms": [
+            "thức tỉnh quần chúng",
+            "tổ chức cách mạng",
+            "bước phát triển mới",
+            "rèn luyện quần chúng"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "làm phong trào yêu nước chấm dứt hoàn toàn"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-5-phong-trao-1918-1930-b5-q8",
+      "lessonId": "bai-5-phong-trao-1918-1930",
+      "sourceQuestionId": "b5-q8",
+      "prompt": "So sánh điểm giống và khác nhau giữa Việt Nam Quốc dân đảng và Tân Việt Cách mạng đảng; theo em, vì sao Việt Nam Quốc dân đảng không thể thành công?",
+      "rubricNodes": [
+        {
+          "id": "bai-5-b5-q8-similarity",
+          "concept": "Điểm giống nhau: cùng ra đời từ hội đoàn yêu nước công khai và hướng tới mục tiêu đánh đuổi thực dân Pháp, giành độc lập dân tộc",
+          "requiredKeywords": [
+            "hội đoàn yêu nước",
+            "đánh đuổi thực dân Pháp",
+            "độc lập"
+          ],
+          "synonyms": [
+            "đánh đổ đế quốc",
+            "tổ chức cách mạng",
+            "Nam đồng thư xã",
+            "Hội Phục Việt"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "hai tổ chức có cùng địa bàn hoạt động duy nhất ở Nam Kỳ"
+          ]
+        },
+        {
+          "id": "bai-5-b5-q8-difference",
+          "concept": "Điểm khác nhau về thời điểm, địa bàn, phương thức hoạt động và xu hướng chuyển biến (Việt Nam Quốc dân đảng 1927 ở Bắc Kỳ chủ trương ám sát, khởi nghĩa Yên Bái; Tân Việt 14–7–1928 ở Trung Kỳ truyền bá sách báo, phân hoá theo tư tưởng mác-xít)",
+          "requiredKeywords": [
+            "Bắc Kỳ",
+            "Trung Kỳ",
+            "khởi nghĩa Yên Bái",
+            "tư tưởng mác-xít",
+            "phân hoá"
+          ],
+          "synonyms": [
+            "1927",
+            "1928",
+            "Nguyễn Thái Học",
+            "Phó Đức Chính",
+            "ám sát Ba-danh",
+            "chủ nghĩa Mác – Lê-nin",
+            "Hội Việt Nam Cách mạng Thanh niên"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Việt Nam Quốc dân đảng đi theo chủ nghĩa Mác – Lê-nin",
+            "Tân Việt Cách mạng đảng phát động khởi nghĩa Yên Bái"
+          ]
+        },
+        {
+          "id": "bai-5-b5-q8-failure-cause",
+          "concept": "Nguyên nhân thất bại của Việt Nam Quốc dân đảng: bị thực dân Pháp vây ráp, khủng bố sau vụ ám sát Ba-danh (2–1929), khởi nghĩa trong thế bị động (9–2–1930), lực lượng chưa đủ mạnh",
+          "requiredKeywords": [
+            "bị động",
+            "vụ ám sát Ba-danh",
+            "khủng bố",
+            "vây ráp",
+            "thất bại"
+          ],
+          "synonyms": [
+            "Bazin",
+            "đàn áp",
+            "9 – 2 – 1930",
+            "thiếu chuẩn bị",
+            "thiếu đường lối khoa học",
+            "chưa tập hợp rộng rãi quần chúng"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "khởi nghĩa Yên Bái giành thắng lợi và lập chính quyền"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-6-nguyen-ai-quoc-thanh-lap-dang-b6-q7",
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sourceQuestionId": "b6-q7",
+      "prompt": "Phân tích vai trò của Nguyễn Ái Quốc trong quá trình chuẩn bị và thành lập Đảng Cộng sản Việt Nam (1918 – 1930).",
+      "rubricNodes": [
+        {
+          "id": "bai-6-b6-q7-path",
+          "concept": "Tìm thấy con đường cứu nước đúng đắn theo chủ nghĩa Mác – Lê-nin (1920) khi đọc Luận cương của Lê-nin và tham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua",
+          "requiredKeywords": [
+            "con đường cứu nước",
+            "Lê-nin",
+            "Đại hội Tua",
+            "1920"
+          ],
+          "synonyms": [
+            "Luận cương",
+            "Quốc tế thứ ba",
+            "Đảng Cộng sản Pháp",
+            "chủ nghĩa Mác – Lê-nin",
+            "cách mạng vô sản"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Nguyễn Ái Quốc chỉ theo con đường cải lương tư sản đến năm 1930"
+          ]
+        },
+        {
+          "id": "bai-6-b6-q7-preparation",
+          "concept": "Chuẩn bị về tư tưởng, chính trị và tổ chức thông qua báo Người cùng khổ (Le Paria), Hội Việt Nam Cách mạng Thanh niên (1925), Bản án chế độ thực dân Pháp (1925) và Đường Kách mệnh (1927)",
+          "requiredKeywords": [
+            "Hội Việt Nam Cách mạng Thanh niên",
+            "Đường Kách mệnh",
+            "Người cùng khổ",
+            "đào tạo cán bộ"
+          ],
+          "synonyms": [
+            "Le Paria",
+            "Bản án chế độ thực dân Pháp",
+            "Hội Liên hiệp thuộc địa",
+            "truyền bá lí luận",
+            "chuẩn bị tư tưởng",
+            "Quảng Châu"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Nguyễn Ái Quốc không tham gia đào tạo cán bộ cách mạng"
+          ]
+        },
+        {
+          "id": "bai-6-b6-q7-unification",
+          "concept": "Triệu tập, chủ trì Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930 tại Hương Cảng thành lập Đảng Cộng sản Việt Nam và soạn thảo Cương lĩnh chính trị đầu tiên",
+          "requiredKeywords": [
+            "Hội nghị hợp nhất",
+            "Đảng Cộng sản Việt Nam",
+            "Cương lĩnh chính trị đầu tiên",
+            "1930"
+          ],
+          "synonyms": [
+            "Cửu Long",
+            "Hương Cảng",
+            "Chính cương vắn tắt",
+            "Sách lược vắn tắt",
+            "Điều lệ vắn tắt",
+            "phái viên Quốc tế Cộng sản",
+            "hợp nhất ba tổ chức cộng sản"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "ba tổ chức cộng sản tự hợp nhất mà không có vai trò của Nguyễn Ái Quốc"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-6-nguyen-ai-quoc-thanh-lap-dang-b6-q8",
+      "lessonId": "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+      "sourceQuestionId": "b6-q8",
+      "prompt": "Em có đồng ý với nhận định: “Đảng Cộng sản Việt Nam ra đời chấm dứt thời kì cách mạng Việt Nam khủng hoảng về giai cấp lãnh đạo và đường lối cứu nước”? Hãy giải thích vì sao.",
+      "rubricNodes": [
+        {
+          "id": "bai-6-b6-q8-stance",
+          "concept": "Nêu rõ quan điểm đồng ý và chỉ ra bối cảnh khủng hoảng đường lối, giai cấp lãnh đạo của các phong trào yêu nước trước năm 1930",
+          "requiredKeywords": [
+            "đồng ý",
+            "khủng hoảng",
+            "giai cấp lãnh đạo",
+            "đường lối cứu nước"
+          ],
+          "synonyms": [
+            "tán thành",
+            "trước năm 1930",
+            "bế tắc đường lối",
+            "thất bại"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "không đồng ý vì trước năm 1930 đã có đường lối cứu nước thắng lợi"
+          ]
+        },
+        {
+          "id": "bai-6-b6-q8-leadership-platform",
+          "concept": "Khẳng định từ đầu năm 1930 cách mạng Việt Nam có chính đảng thống nhất của giai cấp vô sản lãnh đạo và có Cương lĩnh chính trị đầu tiên sáng tạo (tư tưởng cốt lõi: độc lập và tự do, kết hợp dân tộc và giai cấp)",
+          "requiredKeywords": [
+            "giai cấp vô sản",
+            "Cương lĩnh chính trị đầu tiên",
+            "độc lập",
+            "tự do"
+          ],
+          "synonyms": [
+            "giai cấp công nhân",
+            "chính đảng duy nhất",
+            "kết hợp vấn đề dân tộc và giai cấp",
+            "Nguyễn Ái Quốc soạn thảo"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Đảng ra đời vẫn chưa có cương lĩnh chính trị"
+          ]
+        },
+        {
+          "id": "bai-6-b6-q8-significance",
+          "concept": "Ý nghĩa bước ngoặt vĩ đại: chuẩn bị cho mọi thắng lợi về sau và gắn cách mạng Việt Nam thành bộ phận khăng khít của cách mạng thế giới",
+          "requiredKeywords": [
+            "bước ngoặt vĩ đại",
+            "cách mạng thế giới",
+            "chuẩn bị"
+          ],
+          "synonyms": [
+            "tất yếu",
+            "bộ phận khăng khít",
+            "bước phát triển về sau",
+            "thắng lợi về sau"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "cách mạng Việt Nam tách rời khỏi cách mạng thế giới"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-7-phong-trao-1930-1939-b7-q7",
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sourceQuestionId": "b7-q7",
+      "prompt": "Tại sao Xô viết Nghệ – Tĩnh được coi là đỉnh cao của phong trào cách mạng giai đoạn 1930 – 1931 và mang ý nghĩa lịch sử sâu sắc dù bị thực dân Pháp đàn áp?",
+      "rubricNodes": [
+        {
+          "id": "bai-7-b7-q7-soviet-power",
+          "concept": "Chỉ ra quy mô quyết liệt của phong trào công – nông Nghệ – Tĩnh (tháng 9 – 1930) và sự ra đời lần đầu tiên của Chính quyền Xô viết do nhân dân bầu lên",
+          "requiredKeywords": [
+            "Chính quyền Xô viết",
+            "Nghệ – Tĩnh",
+            "công – nông",
+            "nhân dân"
+          ],
+          "synonyms": [
+            "Cobet",
+            "tháng 9 – 1930",
+            "Nam Đàn",
+            "Thanh Chương",
+            "Hưng Nguyên",
+            "Can Lộc",
+            "Thạch Hà",
+            "chính quyền của dân"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Chính quyền Xô viết do thực dân Pháp lập ra"
+          ]
+        },
+        {
+          "id": "bai-7-b7-q7-policies",
+          "concept": "Trình bày được các chính sách tiến bộ của Chính quyền Xô viết trên 3 mặt: chính trị (xoá luật lệ cũ, lập tự vệ đỏ, tự do dân chủ), kinh tế (bỏ thuế vô lí, chia ruộng đất, thóc công), văn hoá – xã hội (mở lớp Quốc ngữ, xoá hủ tục)",
+          "requiredKeywords": [
+            "tự vệ đỏ",
+            "bãi bỏ thuế",
+            "ruộng đất",
+            "Quốc ngữ",
+            "hủ tục"
+          ],
+          "synonyms": [
+            "chính trị",
+            "kinh tế",
+            "văn hoá – xã hội",
+            "thóc công",
+            "tự do dân chủ",
+            "xoá bỏ chính quyền cũ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Chính quyền Xô viết tăng sưu thuế của nông dân"
+          ]
+        },
+        {
+          "id": "bai-7-b7-q7-significance",
+          "concept": "Ý nghĩa lịch sử sâu sắc dù bị đàn áp (vụ ném bom Hưng Nguyên 12–9–1930): chứng tỏ tinh thần oanh liệt, năng lực cách mạng của nhân dân lao động và rèn luyện lực lượng cho Cách mạng tháng Tám",
+          "requiredKeywords": [
+            "năng lực cách mạng",
+            "rèn luyện lực lượng",
+            "Cách mạng tháng Tám"
+          ],
+          "synonyms": [
+            "tinh thần oanh liệt",
+            "biển máu",
+            "12 – 9 – 1930",
+            "Hưng Nguyên",
+            "nhân dân lao động"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Xô viết Nghệ – Tĩnh không có tác động gì tới Cách mạng tháng Tám"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-7-phong-trao-1930-1939-b7-q8",
+      "lessonId": "bai-7-phong-trao-1930-1939",
+      "sourceQuestionId": "b7-q8",
+      "prompt": "Hãy nêu những bằng chứng lịch sử cho thấy phong trào dân chủ 1936 – 1939 đã huy động thành công sức mạnh quần chúng và giải thích bài học của Chủ tịch Hồ Chí Minh: “Việc gì đúng với nguyện vọng nhân dân thì được quần chúng nhân dân ủng hộ và hăng hái đấu tranh”.",
+      "rubricNodes": [
+        {
+          "id": "bai-7-b7-q8-evidence-mass",
+          "concept": "Nêu được ít nhất 2 bằng chứng lịch sử cụ thể về sức mạnh quần chúng: hàng trăm cuộc bãi công/bãi thị mỗi năm (1936–1938), Đông Dương Đại hội với khoảng 600 Uỷ ban Hành động ở Nam Kỳ (9–1936), mít tinh hơn 2 vạn người ngày 1–5–1938 tại khu Đấu xảo (Hà Nội)",
+          "requiredKeywords": [
+            "Đông Dương Đại hội",
+            "600 Uỷ ban Hành động",
+            "khu Đấu xảo",
+            "2 vạn người"
+          ],
+          "synonyms": [
+            "1 – 5 – 1938",
+            "Nguyễn An Ninh",
+            "bãi công",
+            "bãi thị",
+            "Mặt trận Dân chủ Đông Dương",
+            "mít tinh"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "phong trào 1936 – 1939 chỉ có vài chục người tham gia"
+          ]
+        },
+        {
+          "id": "bai-7-b7-q8-evidence-press-parliament",
+          "concept": "Nêu thêm hình thức đấu tranh công khai phong phú: thắng lợi nghị trường tại Viện Dân biểu Trung Kỳ (1937), Bắc Kỳ (1938) và mặt trận báo chí cách mạng – tiến bộ (Tiền phong, Dân chúng, Le Travail/Lao động)",
+          "requiredKeywords": [
+            "nghị trường",
+            "Viện Dân biểu",
+            "báo chí",
+            "Le Travail"
+          ],
+          "synonyms": [
+            "1937",
+            "1938",
+            "Tiền phong",
+            "Dân chúng",
+            "Lao động",
+            "Võ Nguyên Giáp",
+            "Trường Chinh"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "giai đoạn 1936 – 1939 không có đấu tranh nghị trường hay báo chí công khai"
+          ]
+        },
+        {
+          "id": "bai-7-b7-q8-lesson",
+          "concept": "Giải thích được bài học lòng dân: khẩu hiệu chống phát xít, chống chiến tranh, đòi tự do, dân chủ, cơm áo, hoà bình đáp ứng đúng nguyện vọng thiết thân của nhân dân nên đã giác ngộ và tập hợp thành lực lượng chính trị hùng hậu",
+          "requiredKeywords": [
+            "nguyện vọng nhân dân",
+            "tự do",
+            "dân chủ",
+            "cơm áo",
+            "hoà bình"
+          ],
+          "synonyms": [
+            "chống phát xít",
+            "mặt trận dân tộc thống nhất",
+            "lực lượng chính trị hùng hậu",
+            "quần chúng ủng hộ",
+            "giác ngộ chính trị"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "phong trào thành công mà không cần gắn với nguyện vọng của nhân dân"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-8-cach-mang-thang-tam-1945-b8-q7",
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sourceQuestionId": "b8-q7",
+      "prompt": "Vì sao Mặt trận Việt Minh lại thu hút được sự tham gia của đông đảo quần chúng nhân dân, và Khu Giải phóng Việt Bắc với “thủ đô” Tân Trào đóng vai trò gì trong thế trận Tổng khởi nghĩa tháng Tám năm 1945?",
+      "rubricNodes": [
+        {
+          "id": "b8-q7-viet-minh-appeal",
+          "concept": "Sức hút của Mặt trận Việt Minh nhờ mục tiêu giải phóng dân tộc và Mười chính sách lớn thiết thực",
+          "requiredKeywords": [
+            "Mặt trận Việt Minh",
+            "giải phóng dân tộc",
+            "Mười chính sách lớn",
+            "phá kho thóc Nhật"
+          ],
+          "synonyms": [
+            "Việt Nam độc lập đồng minh",
+            "tạm gác cách mạng ruộng đất",
+            "bỏ thuế khoá phu dịch",
+            "giảm tô",
+            "đại đoàn kết toàn dân"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "chỉ tập hợp riêng công nhân",
+            "không có chính sách cứu đói",
+            "Việt Minh thành lập năm 1945"
+          ]
+        },
+        {
+          "id": "b8-q7-tan-trao-springboard",
+          "concept": "Vai trò bàn đạp chính trị – quân sự của Khu Giải phóng Việt Bắc (4 – 6 – 1945) và thủ đô Tân Trào",
+          "requiredKeywords": [
+            "Khu Giải phóng Việt Bắc",
+            "Tân Trào",
+            "bàn đạp",
+            "Tổng khởi nghĩa"
+          ],
+          "synonyms": [
+            "căn cứ địa",
+            "6 tỉnh Việt Bắc",
+            "Đại hội Quốc dân",
+            "Hội nghị toàn quốc",
+            "Việt Nam Giải phóng quân"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Tân Trào ở Nam Bộ",
+            "Khu Giải phóng do Pháp trao trả",
+            "không có vai trò trong Tổng khởi nghĩa"
+          ]
+        },
+        {
+          "id": "b8-q7-timeline-evidence",
+          "concept": "Dẫn chứng mốc lịch sử chính xác gắn với tiến trình chuẩn bị và xuất phát tiến quân",
+          "requiredKeywords": [
+            "19 – 5 – 1941",
+            "4 – 6 – 1945",
+            "16 – 8 – 1945"
+          ],
+          "synonyms": [
+            "19/5/1941",
+            "4/6/1945",
+            "Thái Nguyên",
+            "Hà Nội",
+            "Quân lệnh số 1"
+          ],
+          "weight": 0.2,
+          "contradictionTriggers": [
+            "giành chính quyền trước năm 1944",
+            "Nhật đảo chính Pháp năm 1940"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-8-cach-mang-thang-tam-1945-b8-q8",
+      "lessonId": "bai-8-cach-mang-thang-tam-1945",
+      "sourceQuestionId": "b8-q8",
+      "prompt": "Phân tích nguyên nhân thắng lợi và ý nghĩa lịch sử của Cách mạng tháng Tám năm 1945; đánh giá vai trò của Đảng Cộng sản Đông Dương và nêu bài học lịch sử có thể vận dụng trong công cuộc xây dựng đất nước hiện nay.",
+      "rubricNodes": [
+        {
+          "id": "b8-q8-causes-and-party-role",
+          "concept": "Nguyên nhân chủ quan, khách quan và vai trò lãnh đạo, chớp thời cơ của Đảng Cộng sản Đông Dương đứng đầu là Hồ Chí Minh",
+          "requiredKeywords": [
+            "Đảng Cộng sản Đông Dương",
+            "Hồ Chí Minh",
+            "chớp thời cơ",
+            "đại đoàn kết",
+            "phát xít Nhật đầu hàng"
+          ],
+          "synonyms": [
+            "15 năm chuẩn bị",
+            "1930–1945",
+            "truyền thống yêu nước",
+            "Hồng quân Liên Xô và quân Đồng minh",
+            "nguyên nhân chủ quan",
+            "nguyên nhân khách quan"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "thắng lợi hoàn toàn nhờ may mắn",
+            "quân Đồng minh giành chính quyền thay nhân dân Việt Nam",
+            "không có sự chuẩn bị trước năm 1945"
+          ]
+        },
+        {
+          "id": "b8-q8-historical-significance",
+          "concept": "Ý nghĩa lịch sử đối với dân tộc Việt Nam và phong trào giải phóng dân tộc quốc tế",
+          "requiredKeywords": [
+            "Việt Nam Dân chủ Cộng hoà",
+            "xoá bỏ chế độ phong kiến",
+            "Pháp – Nhật",
+            "Lào và Cam-pu-chia"
+          ],
+          "synonyms": [
+            "2 – 9 – 1945",
+            "Tuyên ngôn Độc lập",
+            "lật đổ ách thống trị",
+            "cổ vũ các nước thuộc địa"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "chế độ phong kiến vẫn tiếp tục tồn tại",
+            "không ảnh hưởng đến quốc tế"
+          ]
+        },
+        {
+          "id": "b8-q8-modern-lesson",
+          "concept": "Liên hệ vận dụng bài học lịch sử trong công cuộc xây dựng đất nước hiện nay",
+          "requiredKeywords": [
+            "tự lực tự cường",
+            "đoàn kết toàn dân",
+            "nắm bắt thời cơ"
+          ],
+          "synonyms": [
+            "đem sức ta mà tự giải phóng cho ta",
+            "phát huy nội lực",
+            "chủ động hội nhập",
+            "xây dựng đất nước"
+          ],
+          "weight": 0.2,
+          "contradictionTriggers": [
+            "trông chờ hoàn toàn vào bên ngoài",
+            "đóng cửa biệt lập"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-9-chien-tranh-lanh-b9-q7",
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sourceQuestionId": "b9-q7",
+      "prompt": "Giải thích vì sao sau khi cùng chung chiến tuyến chống phát xít trong Chiến tranh thế giới thứ hai, Mỹ và Liên Xô lại rơi vào Chiến tranh lạnh từ năm 1947? Nhận xét mục đích phát động Chiến tranh lạnh của Mỹ.",
+      "rubricNodes": [
+        {
+          "id": "b9-q7-postwar-disagreements",
+          "concept": "Bất đồng giữa Mỹ – Anh và Liên Xô giai đoạn 1945 – 1947 về Đông Âu và nước Đức",
+          "requiredKeywords": [
+            "1945 – 1947",
+            "Đông Âu",
+            "chia cắt Đức",
+            "bất đồng"
+          ],
+          "synonyms": [
+            "Hội nghị I-an-ta",
+            "giải quyết hậu quả chiến tranh",
+            "hai siêu cường",
+            "đảng cộng sản ở Đông Âu"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Mỹ và Liên Xô đánh nhau trực tiếp năm 1945",
+            "Hội nghị I-an-ta phát động Chiến tranh lạnh"
+          ]
+        },
+        {
+          "id": "b9-q7-1947-turning-points",
+          "concept": "Hai mốc năm 1947: Học thuyết Tru-man (3 – 1947) và Hội nghị Sa-ra-ke Pô-re-ba (9 – 1947)",
+          "requiredKeywords": [
+            "Học thuyết Tru-man",
+            "tháng 3 – 1947",
+            "Giờ-đa-nốp",
+            "hai phe"
+          ],
+          "synonyms": [
+            "He-ri S. Tru-man",
+            "Sa-ra-ke Pô-re-ba",
+            "tháng 9 – 1947",
+            "chống chủ nghĩa cộng sản",
+            "phe đế quốc",
+            "phe xã hội chủ nghĩa"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Ru-dơ-ven phát động Chiến tranh lạnh",
+            "Chiến tranh lạnh bắt đầu năm 1955"
+          ]
+        },
+        {
+          "id": "b9-q7-us-objective",
+          "concept": "Nhận xét mục đích phát động Chiến tranh lạnh của Mỹ",
+          "requiredKeywords": [
+            "ngăn chặn Liên Xô",
+            "chủ nghĩa tư bản",
+            "chính sách thù địch"
+          ],
+          "synonyms": [
+            "giữ châu Âu trong quỹ đạo tư bản",
+            "chống chủ nghĩa cộng sản",
+            "gây sức ép lên Liên Xô"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "Mỹ muốn giúp Đông Âu xây dựng chủ nghĩa xã hội",
+            "Mỹ chủ trương giải trừ quân bị ngay năm 1947"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-9-chien-tranh-lanh-b9-q8",
+      "lessonId": "bai-9-chien-tranh-lanh",
+      "sourceQuestionId": "b9-q8",
+      "prompt": "Phân tích những biểu hiện chủ yếu và hậu quả của Chiến tranh lạnh (1947 – 1989) đối với thế giới và các quốc gia bị chia cắt như Đức, bán đảo Triều Tiên và Việt Nam.",
+      "rubricNodes": [
+        {
+          "id": "b9-q8-economic-military-blocs",
+          "concept": "Biểu hiện đối đầu qua hai khối kinh tế – quân sự và chạy đua vũ trang",
+          "requiredKeywords": [
+            "kế hoạch Mác-san",
+            "NATO",
+            "SEV",
+            "Vác-sa-va",
+            "chạy đua vũ trang"
+          ],
+          "synonyms": [
+            "13,3 tỉ đô la",
+            "1948",
+            "1949",
+            "1955",
+            "không giao tranh trực tiếp"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Mỹ và Liên Xô giao tranh trực tiếp quy mô toàn cầu",
+            "NATO do Liên Xô lập ra"
+          ]
+        },
+        {
+          "id": "b9-q8-local-wars-and-cuba",
+          "concept": "Các cuộc chiến tranh cục bộ và Khủng hoảng tên lửa ở Cu-ba (1962)",
+          "requiredKeywords": [
+            "chiến tranh cục bộ",
+            "Triều Tiên",
+            "Cu-ba",
+            "Việt Nam"
+          ],
+          "synonyms": [
+            "1950",
+            "3 triệu người",
+            "1962",
+            "Thổ Nhĩ Kỳ",
+            "1965",
+            "chiến tranh hạt nhân"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "không có người chết trong Chiến tranh lạnh",
+            "đã xảy ra chiến tranh hạt nhân ở Cu-ba năm 1962"
+          ]
+        },
+        {
+          "id": "b9-q8-consequences-and-division",
+          "concept": "Hậu quả kéo dài hơn 40 năm, chi phí quốc phòng cao, nỗi đau chia cắt và kết thúc năm 1989",
+          "requiredKeywords": [
+            "chi phí quốc phòng",
+            "Bức tường Béc-lin",
+            "chia cắt",
+            "1989"
+          ],
+          "synonyms": [
+            "Man-ta",
+            "hơn 40 năm",
+            "nguy cơ hạt nhân",
+            "hàng triệu sinh mạng",
+            "Đức, Việt Nam, bán đảo Triều Tiên"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Chiến tranh lạnh giúp giảm chi phí quốc phòng",
+            "Bức tường Béc-lin sụp đổ năm 1963"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-10-lien-xo-dong-au-1945-1991-b10-q7",
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sourceQuestionId": "b10-q7",
+      "prompt": "So sánh những thành tựu nổi bật về chính trị, kinh tế, xã hội, văn hoá của Liên Xô và các nước Đông Âu trong giai đoạn 1945 – nửa đầu thập niên 80.",
+      "rubricNodes": [
+        {
+          "id": "b10-q7-ussr-achievements",
+          "concept": "Thành tựu tái thiết, công nghiệp, khoa học vũ trụ và văn hoá – phúc lợi của Liên Xô",
+          "requiredKeywords": [
+            "kế hoạch 5 năm lần thứ 4",
+            "cường quốc công nghiệp thứ hai",
+            "Spút-nhích 1",
+            "Ga-ga-rin",
+            "phúc lợi xã hội"
+          ],
+          "synonyms": [
+            "2 600 tỉ rúp",
+            "bom nguyên tử 1949",
+            "Vô-xtốc 1",
+            "1957",
+            "1961",
+            "Đại học Lô-mô-nô-xốp",
+            "Sô-xta-cô-vích"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Liên Xô đứng đầu kinh tế vượt Mỹ",
+            "Mỹ phóng vệ tinh nhân tạo trước Liên Xô"
+          ]
+        },
+        {
+          "id": "b10-q7-eastern-europe-achievements",
+          "concept": "Thành tựu xây dựng nhà nước dân chủ nhân dân, tăng trưởng kinh tế qua SEV và phúc lợi ở Đông Âu",
+          "requiredKeywords": [
+            "nhà nước dân chủ nhân dân",
+            "SEV",
+            "Tiệp Khắc",
+            "Cộng hoà Dân chủ Đức",
+            "y tế miễn phí"
+          ],
+          "synonyms": [
+            "1944 – 1945",
+            "1950 – 1975",
+            "33% sản xuất công nghiệp thế giới",
+            "nông trang hoá",
+            "quốc hữu hoá",
+            "giáo dục phát triển"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Đông Âu không có tăng trưởng kinh tế giai đoạn 1950–1975",
+            "Đông Âu gia nhập kế hoạch Mác-san"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-10-lien-xo-dong-au-1945-1991-b10-q8",
+      "lessonId": "bai-10-lien-xo-dong-au-1945-1991",
+      "sourceQuestionId": "b10-q8",
+      "prompt": "Giải thích nguyên nhân sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và các nước Đông Âu (1989 – 1991) trên các mặt kinh tế, chính trị, xã hội và đối ngoại; chỉ ra tác động đối với không gian lãnh thổ của 11 nước SNG năm 1991.",
+      "rubricNodes": [
+        {
+          "id": "b10-q8-economic-social-roots",
+          "concept": "Nguyên nhân kinh tế – xã hội: mất cân đối, lệ thuộc dầu mỏ, giá dầu lao dốc và đời sống suy giảm",
+          "requiredKeywords": [
+            "thiên lệch công nghiệp nặng",
+            "lệ thuộc dầu mỏ",
+            "giá dầu lao dốc",
+            "đời sống suy giảm"
+          ],
+          "synonyms": [
+            "thiếu hàng tiêu dùng",
+            "nhập khẩu lương thực",
+            "thu nhập quốc dân giảm 10%",
+            "nợ nước ngoài tăng",
+            "biểu tình 1988"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "kinh tế Liên Xô năm 1990 tăng trưởng vượt bậc",
+            "không thiếu hàng tiêu dùng"
+          ]
+        },
+        {
+          "id": "b10-q8-political-foreign-collapse",
+          "concept": "Nguyên nhân chính trị – đối ngoại: tham nhũng, thiếu dân chủ, cải tổ thất bại và giải thể liên minh",
+          "requiredKeywords": [
+            "M. Goóc-ba-chốp",
+            "cải tổ thất bại",
+            "tham nhũng",
+            "thiếu dân chủ",
+            "SEV",
+            "Vác-sa-va"
+          ],
+          "synonyms": [
+            "vi phạm pháp chế",
+            "đảo chính tháng 8 – 1991",
+            "Bức tường Béc-lin 9 – 11 – 1989",
+            "28 – 6 – 1991",
+            "1 – 7 – 1991"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "công cuộc cải tổ năm 1985 thành công rực rỡ",
+            "SEV và Vác-sa-va vẫn tồn tại sau năm 1991"
+          ]
+        },
+        {
+          "id": "b10-q8-cis-territorial-impact",
+          "concept": "Sự tan rã Liên bang Xô viết tháng 12 – 1991 và không gian lãnh thổ 11 nước SNG",
+          "requiredKeywords": [
+            "21 – 12 – 1991",
+            "SNG",
+            "11 nước cộng hoà",
+            "25 – 12 – 1991"
+          ],
+          "synonyms": [
+            "Cộng đồng các quốc gia độc lập",
+            "Hiệp định giải tán Liên bang Xô viết",
+            "Liên bang Nga",
+            "U-crai-na",
+            "Bê-la-rút",
+            "Ca-dắc-x-tan",
+            "thay đổi bản đồ chính trị"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "Liên bang Xô viết tan rã năm 1985",
+            "SNG chỉ gồm 3 nước"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-11-q7",
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sourceQuestionId": "b11-q7",
+      "prompt": "Vì sao giai đoạn sau năm 1945 ở Mỹ và Tây Âu được gọi là “Ba mươi năm rực rỡ”, nhưng thực chất tăng trưởng đó không chỉ toàn “rực rỡ”?",
+      "rubricNodes": [
+        {
+          "id": "b11-q7-node-growth",
+          "concept": "Chứng minh được mặt “rực rỡ” về tăng trưởng kinh tế của Mỹ và Tây Âu giai đoạn sau 1945 bằng dẫn chứng SGK",
+          "requiredKeywords": [
+            "56,47%",
+            "kế hoạch Mác-san",
+            "trung tâm tài chính",
+            "540 tỉ USD"
+          ],
+          "synonyms": [
+            "tăng trưởng mạnh",
+            "thời kì hoàng kim",
+            "phục hồi nhanh",
+            "Niu Oóc",
+            "ba trung tâm tài chính"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "kinh tế Mỹ suy sụp ngay từ năm 1945",
+            "Tây Âu không nhận viện trợ của Mỹ"
+          ]
+        },
+        {
+          "id": "b11-q7-node-darkside",
+          "concept": "Chỉ ra được các mâu thuẫn chính trị – xã hội ở nước Mỹ: chênh lệch thu nhập, phân biệt chủng tộc – giới tính, chạy đua vũ trang và phản chiến Việt Nam",
+          "requiredKeywords": [
+            "phân biệt chủng tộc",
+            "chiến tranh Việt Nam",
+            "phản chiến",
+            "chạy đua vũ trang"
+          ],
+          "synonyms": [
+            "cách biệt thu nhập",
+            "phân biệt giới tính",
+            "Mác-tin Lu-thơ Kinh",
+            "bất ổn xã hội",
+            "chia rẽ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "xã hội Mỹ hoàn toàn bình đẳng ổn định",
+            "người dân Mỹ đồng thuận hoàn toàn với chiến tranh Việt Nam"
+          ]
+        },
+        {
+          "id": "b11-q7-node-crisis",
+          "concept": "Nêu được giới hạn kinh tế với cuộc khủng hoảng năng lượng năm 1973 gây lạm phát đi liền suy thoái và yêu cầu tái cấu trúc",
+          "requiredKeywords": [
+            "1973",
+            "khủng hoảng năng lượng",
+            "lạm phát",
+            "suy thoái"
+          ],
+          "synonyms": [
+            "kết thúc thời kì hoàng kim",
+            "tái cấu trúc",
+            "dịch vụ và tài chính",
+            "công nghệ thông tin"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "kinh tế Mỹ tăng trưởng liên tục không khủng hoảng đến năm 1991",
+            "khủng hoảng năng lượng xảy ra năm 1951"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-11-q8",
+      "lessonId": "bai-11-my-tay-au-1945-1991",
+      "sourceQuestionId": "b11-q8",
+      "prompt": "Sự kiện nào ảnh hưởng lớn nhất đến tình hình chính trị nước Mỹ những năm 70 của thế kỉ XX và bài học gì có thể rút ra từ tiến trình liên kết Tây Âu (1951–1993)?",
+      "rubricNodes": [
+        {
+          "id": "b11-q8-node-us70s",
+          "concept": "Xác định và giải thích sự kiện tác động lớn nhất đến chính trị Mỹ những năm 70 (thất bại trong chiến tranh Việt Nam, bê bối quốc gia và chuyển hướng đối ngoại 1972)",
+          "requiredKeywords": [
+            "chiến tranh Việt Nam",
+            "niềm tin",
+            "Ních-xơn",
+            "1972"
+          ],
+          "synonyms": [
+            "bê bối quốc gia",
+            "cải thiện quan hệ",
+            "Liên Xô",
+            "Trung Quốc",
+            "thất bại ở Việt Nam"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "chiến tranh Việt Nam không ảnh hưởng đến chính trị Mỹ",
+            "Ních-xơn cắt đứt quan hệ với Liên Xô và Trung Quốc năm 1972"
+          ]
+        },
+        {
+          "id": "b11-q8-node-eu-lesson",
+          "concept": "Nêu được tiến trình liên kết Tây Âu (ECSC 1951 → EEC 1957 → EC 1967 → Ma-xtrích 1991 → Liên minh châu Âu 1993) và bài học hoà giải Pháp – Đức, hợp tác vì hoà bình",
+          "requiredKeywords": [
+            "hoà giải Pháp – Đức",
+            "Liên minh châu Âu",
+            "Ma-xtrích",
+            "hợp tác"
+          ],
+          "synonyms": [
+            "ECSC",
+            "EEC",
+            "EC",
+            "1951",
+            "1993",
+            "hoà bình",
+            "phát triển bền vững",
+            "vượt qua chia rẽ"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Tây Âu thành công nhờ duy trì đối đầu Pháp – Đức",
+            "Liên minh châu Âu thành lập năm 1951"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-12-q7",
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sourceQuestionId": "b12-q7",
+      "prompt": "Hãy nêu những nét nổi bật về chính trị, kinh tế, xã hội của các nước Mỹ La-tinh giai đoạn 1945–1991 và lí giải nguyên nhân khiến kinh tế khu vực thiếu ổn định.",
+      "rubricNodes": [
+        {
+          "id": "b12-q7-node-politics",
+          "concept": "Trình bày được nét nổi bật chính trị Mỹ La-tinh: chống chế độ độc tài quân sự và sự can thiệp của Mỹ, cao trào “Lục địa bùng cháy” từ những năm 1960",
+          "requiredKeywords": [
+            "độc tài quân sự",
+            "can thiệp của Mỹ",
+            "Lục địa bùng cháy",
+            "1960"
+          ],
+          "synonyms": [
+            "chính phủ dân chủ",
+            "Chi-lê",
+            "Ni-ca-ra-goa",
+            "cách mạng Cu-ba"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Mỹ La-tinh không có chế độ độc tài quân sự",
+            "Mỹ không can thiệp vào chính trị Mỹ La-tinh"
+          ]
+        },
+        {
+          "id": "b12-q7-node-econ-social",
+          "concept": "Nêu được khó khăn kinh tế – xã hội đầu những năm 1980: suy thoái, nợ nước ngoài, lạm phát, khan hiếm hàng hoá, thất nghiệp, giàu nghèo và di cư",
+          "requiredKeywords": [
+            "1980",
+            "nợ nước ngoài",
+            "lạm phát",
+            "di cư"
+          ],
+          "synonyms": [
+            "suy thoái",
+            "khủng hoảng",
+            "thất nghiệp",
+            "khoảng cách giàu nghèo",
+            "khan hiếm hàng hoá"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "kinh tế Mỹ La-tinh luôn tăng trưởng ổn định không có nợ nước ngoài",
+            "không có tình trạng di cư tìm việc làm"
+          ]
+        },
+        {
+          "id": "b12-q7-node-cause",
+          "concept": "Giải thích được nguyên nhân cơ cấu: kinh tế chỉ dựa vào một ngành chủ chốt (dầu mỏ, cà phê) nên lệ thuộc biến động giá thị trường thế giới",
+          "requiredKeywords": [
+            "một ngành chủ chốt",
+            "dầu mỏ",
+            "cà phê",
+            "thị trường thế giới"
+          ],
+          "synonyms": [
+            "Vê-nê-du-ê-la",
+            "Mê-hi-cô",
+            "Cô-lôm-bi-a",
+            "lệ thuộc giá cả",
+            "đơn ngành"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Mỹ La-tinh không có tài nguyên dầu mỏ và cà phê",
+            "khủng hoảng do bị tàn phá trực tiếp trong Thế chiến II"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-12-q8",
+      "lessonId": "bai-12-my-la-tinh-1945-1991",
+      "sourceQuestionId": "b12-q8",
+      "prompt": "Em đánh giá thế nào về công cuộc xây dựng chủ nghĩa xã hội ở Cu-ba giai đoạn 1959–1991? Thành tựu nào đáng chú ý nhất và Cu-ba đã gặp khó khăn gì vào cuối giai đoạn?",
+      "rubricNodes": [
+        {
+          "id": "b12-q8-node-reforms",
+          "concept": "Nêu được các chính sách và thành tựu xây dựng CNXH ở Cu-ba dù bị Mỹ bao vây cấm vận (cải cách ruộng đất – giáo dục, quốc hữu hoá, công nghiệp – nông nghiệp, y tế, văn hoá, thể thao)",
+          "requiredKeywords": [
+            "bao vây",
+            "cấm vận",
+            "cải cách ruộng đất",
+            "y tế"
+          ],
+          "synonyms": [
+            "quốc hữu hoá",
+            "Phi-đen Cát-xtơ-rô",
+            "nông nghiệp đa dạng",
+            "văn hoá",
+            "thể thao",
+            "ủng hộ Việt Nam"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Cu-ba không bị Mỹ cấm vận",
+            "Cu-ba không tiến hành cải cách ruộng đất và giáo dục"
+          ]
+        },
+        {
+          "id": "b12-q8-node-literacy",
+          "concept": "Nhấn mạnh và lí giải được thành tựu nổi bật nhất về giáo dục (tỉ lệ người biết chữ 96%, cao nhất Mỹ La-tinh) hoặc y tế – xã hội",
+          "requiredKeywords": [
+            "96%",
+            "biết chữ",
+            "cao nhất",
+            "giáo dục"
+          ],
+          "synonyms": [
+            "tỉ lệ biết chữ",
+            "xoá mù chữ",
+            "chăm lo đời sống nhân dân",
+            "Mỹ La-tinh"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "tỉ lệ biết chữ của Cu-ba thấp nhất Mỹ La-tinh",
+            "Cu-ba chỉ phát triển dầu mỏ mà bỏ qua giáo dục"
+          ]
+        },
+        {
+          "id": "b12-q8-node-crisis",
+          "concept": "Đánh giá khách quan khó khăn cuối giai đoạn: Liên Xô tan rã kết hợp chậm cải cách phù hợp giữa vòng vây cấm vận của Mỹ dẫn đến khủng hoảng kinh tế kéo dài",
+          "requiredKeywords": [
+            "Liên Xô tan rã",
+            "chậm",
+            "cải cách",
+            "khủng hoảng"
+          ],
+          "synonyms": [
+            "cấm vận ngặt nghèo",
+            "khủng hoảng kinh tế kéo dài",
+            "khó khăn kinh tế"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Cu-ba không bị ảnh hưởng khi Liên Xô tan rã",
+            "kinh tế Cu-ba không gặp khủng hoảng sau năm 1991"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-13-q7",
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sourceQuestionId": "b13-q7",
+      "prompt": "So sánh những điểm nổi bật trong con đường phát triển của Nhật Bản, Trung Quốc và Ấn Độ từ năm 1945 đến năm 1991. Vì sao tình hình Trung Quốc xảy ra nhiều biến động giai đoạn 1958–1976?",
+      "rubricNodes": [
+        {
+          "id": "b13-q7-node-japan-india",
+          "concept": "Nêu được nét nổi bật của Nhật Bản (cải cách dân chủ, phát triển “thần kì” 1960–1973, trung tâm kinh tế – tài chính) và Ấn Độ (độc lập 1950, trung lập, tự túc lương thực, bom nguyên tử 1974, vệ tinh 1975, công nghệ thông tin Ban-ga-lo, Đê-li)",
+          "requiredKeywords": [
+            "thần kì",
+            "1960–1973",
+            "1950",
+            "công nghệ thông tin"
+          ],
+          "synonyms": [
+            "Hiến pháp 1946",
+            "trung tâm kinh tế tài chính",
+            "bom nguyên tử 1974",
+            "vệ tinh 1975",
+            "Ban-ga-lo",
+            "In-đi-ra Gan-đi"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "Nhật Bản không phát triển kinh tế sau năm 1945",
+            "Ấn Độ phụ thuộc hoàn toàn vào khối quân sự NATO"
+          ]
+        },
+        {
+          "id": "b13-q7-node-china-turmoil",
+          "concept": "Giải thích được nguyên nhân biến động ở Trung Quốc (1958–1976): đường lối “Ba ngọn cờ hồng” / “Đại nhảy vọt” (1958–1962) gây nạn đói 10–30 triệu người và “Đại cách mạng văn hoá vô sản” (1966–1976)",
+          "requiredKeywords": [
+            "Ba ngọn cờ hồng",
+            "Đại nhảy vọt",
+            "Đại cách mạng văn hoá vô sản",
+            "nạn đói"
+          ],
+          "synonyms": [
+            "1958–1962",
+            "1966–1976",
+            "10 đến 30 triệu người",
+            "tàn phá nặng nề",
+            "Mao Trạch Đông"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Đại nhảy vọt giúp nông nghiệp Trung Quốc tăng mạnh năm 1960",
+            "Cách mạng văn hoá mang lại ổn định kinh tế cho Trung Quốc"
+          ]
+        },
+        {
+          "id": "b13-q7-node-china-reform",
+          "concept": "Nêu được bước ngoặt cải cách – mở cửa của Đặng Tiểu Bình từ năm 1978 lấy phát triển kinh tế làm trọng tâm giúp tình hình dần ổn định cuối thập niên 80",
+          "requiredKeywords": [
+            "1978",
+            "Đặng Tiểu Bình",
+            "cải cách – mở cửa",
+            "kinh tế làm trọng tâm"
+          ],
+          "synonyms": [
+            "chủ nghĩa xã hội đặc sắc Trung Quốc",
+            "dần ổn định",
+            "cuối thập niên 80"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "Trung Quốc bắt đầu cải cách mở cửa từ năm 1949",
+            "cải cách mở cửa không tập trung vào kinh tế"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-13-q8",
+      "lessonId": "bai-13-chau-a-1945-1991",
+      "sourceQuestionId": "b13-q8",
+      "prompt": "Trình bày bước chuyển của tổ chức ASEAN từ năm 1967 đến năm 1992. Vì sao nguyên tắc của Hiệp ước Ba-li (1976) và mục tiêu năm 1991 có ý nghĩa lớn đối với hoà bình và phát triển của Đông Nam Á?",
+      "rubricNodes": [
+        {
+          "id": "b13-q8-node-timeline",
+          "concept": "Trình bày chính xác các mốc hình thành và phát triển ASEAN: Băng Cốc 8–8–1967 (5 nước), giai đoạn 1967–1976 lỏng lẻo, Hiệp ước Ba-li 1976, Bru-nây 1984, mục tiêu 1991, Việt Nam và Lào tham gia Hiệp ước Ba-li 1992",
+          "requiredKeywords": [
+            "8–8–1967",
+            "Băng Cốc",
+            "Hiệp ước Ba-li",
+            "1976"
+          ],
+          "synonyms": [
+            "5 nước",
+            "Bru-nây",
+            "1984",
+            "1991",
+            "1992",
+            "Việt Nam và Lào"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "ASEAN thành lập năm 1976 tại Hà Nội",
+            "Việt Nam là một trong 5 nước sáng lập ASEAN năm 1967"
+          ]
+        },
+        {
+          "id": "b13-q8-node-principles",
+          "concept": "Nêu đúng các nguyên tắc cơ bản của Hiệp ước Ba-li (1976): tôn trọng chủ quyền, không can thiệp nội bộ, không dùng vũ lực, giải quyết tranh chấp bằng hoà bình, hợp tác phát triển",
+          "requiredKeywords": [
+            "tôn trọng chủ quyền",
+            "không can thiệp",
+            "không sử dụng vũ lực",
+            "biện pháp hoà bình"
+          ],
+          "synonyms": [
+            "toàn vẹn lãnh thổ",
+            "công việc nội bộ",
+            "giải quyết tranh chấp",
+            "hợp tác phát triển"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Hiệp ước Ba-li cho phép can thiệp vũ lực vào nội bộ nhau",
+            "ASEAN là tổ chức liên minh quân sự"
+          ]
+        },
+        {
+          "id": "b13-q8-node-significance",
+          "concept": "Phân tích ý nghĩa của mục tiêu năm 1991 (“biến Đông Dương từ chiến trường thành thị trường”) và bước chuyển từ đối đầu sang hợp tác kinh tế, hoà bình khu vực",
+          "requiredKeywords": [
+            "chiến trường thành thị trường",
+            "Đông Dương",
+            "hợp tác kinh tế",
+            "hoà bình"
+          ],
+          "synonyms": [
+            "xây dựng lòng tin",
+            "hoà giải",
+            "ổn định khu vực",
+            "phát triển thịnh vượng"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "ASEAN duy trì đối đầu lâu dài với các nước Đông Dương sau năm 1991",
+            "ASEAN không thúc đẩy hợp tác kinh tế"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-14-b14-q7",
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sourceQuestionId": "b14-q7",
+      "prompt": "Qua tư liệu 14.2 và 14.5, vì sao Chủ tịch Hồ Chí Minh đặt nhiệm vụ diệt \"giặc đói\" và \"giặc dốt\" ngang hàng với chống ngoại xâm ngay trong năm đầu độc lập? Em hãy liên hệ câu nói \"Một dân tộc dốt là một dân tộc yếu\" với trách nhiệm học tập của học sinh hiện nay.",
+      "rubricNodes": [
+        {
+          "id": "b14-q7-n1",
+          "concept": "Giải thích tính cấp thiết của nhiệm vụ diệt \"giặc đói\" nhằm bảo đảm đời sống tối thiểu (có ăn, có mặc, có chỗ ở) và củng cố lòng tin nhân dân",
+          "requiredKeywords": [
+            "giặc đói",
+            "có ăn",
+            "nhường cơm sẻ áo",
+            "tăng gia sản xuất"
+          ],
+          "synonyms": [
+            "nạn đói",
+            "hũ gạo cứu đói",
+            "cứu đói",
+            "đời sống nhân dân"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "không cần diệt giặc đói",
+            "chỉ cần đánh giặc ngoại xâm"
+          ]
+        },
+        {
+          "id": "b14-q7-n2",
+          "concept": "Phân tích nhiệm vụ diệt \"giặc dốt\" trước thực trạng 90% dân số mù chữ qua Nha Bình dân học vụ (8 – 9 – 1945) và nâng cao dân trí",
+          "requiredKeywords": [
+            "giặc dốt",
+            "90%",
+            "Bình dân học vụ",
+            "mù chữ"
+          ],
+          "synonyms": [
+            "dân tộc dốt là một dân tộc yếu",
+            "xóa mù chữ",
+            "xoá mù chữ",
+            "8 – 9 – 1945"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "đa số dân số đã biết chữ",
+            "dân trí không ảnh hưởng sức mạnh dân tộc"
+          ]
+        },
+        {
+          "id": "b14-q7-n3",
+          "concept": "Liên hệ thực tiễn vai trò và trách nhiệm học tập, trau dồi tri thức của học sinh trong công cuộc xây dựng đất nước hiện nay",
+          "requiredKeywords": [
+            "học sinh",
+            "học tập",
+            "tri thức",
+            "xây dựng đất nước"
+          ],
+          "synonyms": [
+            "rèn luyện",
+            "phát triển bản thân",
+            "trách nhiệm thế hệ trẻ",
+            "cống hiến"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "học sinh không cần học",
+            "tri thức không còn quan trọng"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-14-b14-q8",
+      "lessonId": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+      "sourceQuestionId": "b14-q8",
+      "prompt": "Em hãy nhận xét về sự kết hợp giữa kiên quyết kháng chiến ở Nam Bộ và sách lược ngoại giao \"hoà để tiến\" của Chính phủ Việt Nam trong giai đoạn 1945 – 1946.",
+      "rubricNodes": [
+        {
+          "id": "b14-q8-n1",
+          "concept": "Nêu tinh thần kiên quyết kháng chiến chống Pháp tại Nam Bộ từ ngày 23 – 9 – 1945 và sự chi viện của cả nước qua các đoàn quân Nam tiến",
+          "requiredKeywords": [
+            "23 – 9 – 1945",
+            "Nam Bộ",
+            "Nam tiến",
+            "Sài Gòn"
+          ],
+          "synonyms": [
+            "23-9-1945",
+            "chi viện miền Nam",
+            "Ủy ban kháng chiến Nam Bộ",
+            "Uỷ ban kháng chiến Nam Bộ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Nam Bộ không kháng chiến",
+            "miền Bắc bỏ mặc miền Nam"
+          ]
+        },
+        {
+          "id": "b14-q8-n2",
+          "concept": "Trình bày sách lược \"hoà để tiến\" ứng phó Hiệp ước Hoa – Pháp (tháng 2 – 1946) bằng Hiệp định Sơ bộ (6 – 3 – 1946) và Tạm ước (14 – 9 – 1946)",
+          "requiredKeywords": [
+            "hoà để tiến",
+            "Hiệp định Sơ bộ",
+            "6 – 3 – 1946",
+            "Tạm ước"
+          ],
+          "synonyms": [
+            "hòa để tiến",
+            "6-3-1946",
+            "14 – 9 – 1946",
+            "Hiệp ước Hoa – Pháp"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Hiệp định Sơ bộ là đầu hàng Pháp",
+            "kí với quân Trung Hoa Dân quốc để đánh Pháp"
+          ]
+        },
+        {
+          "id": "b14-q8-n3",
+          "concept": "Nhận xét ý nghĩa: đẩy quân Trung Hoa Dân quốc về nước, tránh đối phó cùng lúc nhiều kẻ thù và tranh thủ thời gian củng cố lực lượng",
+          "requiredKeywords": [
+            "Trung Hoa Dân quốc",
+            "nhiều kẻ thù",
+            "thời gian",
+            "củng cố lực lượng"
+          ],
+          "synonyms": [
+            "chuẩn bị kháng chiến",
+            "giữ vững chính quyền",
+            "mềm dẻo",
+            "nguyên tắc độc lập"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "làm mất hoàn toàn độc lập",
+            "không có tác dụng gì"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-15-b15-q7",
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sourceQuestionId": "b15-q7",
+      "prompt": "Vì sao Đảng ta xác định cuộc kháng chiến chống thực dân Pháp phải mang tính chất \"toàn dân, toàn diện, trường kì, tự lực cánh sinh\"? Em hãy phân tích sự cần thiết của yếu tố \"trường kì\" trong bối cảnh năm 1946.",
+      "rubricNodes": [
+        {
+          "id": "b15-q7-n1",
+          "concept": "Nêu đủ và giải thích đúng bốn nội dung cốt lõi của đường lối kháng chiến: toàn dân, toàn diện, trường kì, tự lực cánh sinh",
+          "requiredKeywords": [
+            "toàn dân",
+            "toàn diện",
+            "trường kì",
+            "tự lực cánh sinh"
+          ],
+          "synonyms": [
+            "toàn dân kháng chiến",
+            "lâu dài",
+            "mọi mặt trận",
+            "tự cấp tự túc"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "đánh nhanh thắng nhanh",
+            "chỉ dựa vào viện trợ nước ngoài"
+          ]
+        },
+        {
+          "id": "b15-q7-n2",
+          "concept": "Phân tích lí do phải kháng chiến \"trường kì\" xuất phát từ so sánh lực lượng ban đầu giữa ta và thực dân Pháp còn chênh lệch lớn",
+          "requiredKeywords": [
+            "so sánh lực lượng",
+            "chênh lệch",
+            "lâu dài",
+            "vừa đánh vừa xây dựng"
+          ],
+          "synonyms": [
+            "địch mạnh ta yếu",
+            "phá âm mưu đánh nhanh thắng nhanh",
+            "chuyển hoá lực lượng",
+            "chuẩn bị lực lượng"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "vũ khí ta mạnh hơn Pháp năm 1946",
+            "có thể thắng ngay trong vài ngày"
+          ]
+        },
+        {
+          "id": "b15-q7-n3",
+          "concept": "Dẫn chứng văn kiện xác lập đường lối (Chỉ thị Toàn dân kháng chiến 12 – 12 – 1946, Lời kêu gọi 19 – 12 – 1946, Kháng chiến nhất định thắng lợi 3 – 1947)",
+          "requiredKeywords": [
+            "Lời kêu gọi toàn quốc kháng chiến",
+            "19 – 12 – 1946",
+            "Trường Chinh"
+          ],
+          "synonyms": [
+            "Chỉ thị Toàn dân kháng chiến",
+            "12 – 12 – 1946",
+            "Kháng chiến nhất định thắng lợi",
+            "Hồ Chí Minh"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "ban hành năm 1954",
+            "do thực dân Pháp soạn thảo"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-15-b15-q8",
+      "lessonId": "bai-15-khang-chien-chong-phap-1946-1950",
+      "sourceQuestionId": "b15-q8",
+      "prompt": "So sánh bối cảnh, tính chất chủ động và ý nghĩa chiến lược giữa chiến dịch Việt Bắc thu – đông 1947 và chiến dịch Biên giới thu – đông 1950.",
+      "rubricNodes": [
+        {
+          "id": "b15-q8-n1",
+          "concept": "Trình bày chiến dịch Việt Bắc thu – đông 1947: phản công bẻ gãy hai gọng kìm của 12 000 quân Pháp (Sông Lô – Đoan Hùng, đèo Bông Lau), bảo toàn cơ quan đầu não và làm thất bại \"đánh nhanh thắng nhanh\"",
+          "requiredKeywords": [
+            "Việt Bắc",
+            "1947",
+            "12 000",
+            "đánh nhanh thắng nhanh"
+          ],
+          "synonyms": [
+            "Sông Lô",
+            "Đoan Hùng",
+            "đèo Bông Lau",
+            "bảo toàn cơ quan đầu não",
+            "hai gọng kìm"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Việt Bắc là chiến dịch ta chủ động tiến công đầu tiên",
+            "Pháp chiếm được cơ quan đầu não năm 1947"
+          ]
+        },
+        {
+          "id": "b15-q8-n2",
+          "concept": "Trình bày chiến dịch Biên giới thu – đông 1950: chủ động mở chiến dịch tiến công Đông Khê, Đường số 4 để phá kế hoạch Rơ-ve, giải phóng 40 000 km² và khai thông biên giới Việt – Trung",
+          "requiredKeywords": [
+            "Biên giới",
+            "1950",
+            "Đông Khê",
+            "40 000 km²"
+          ],
+          "synonyms": [
+            "Rơ-ve",
+            "Đường số 4",
+            "Cao Bằng",
+            "khai thông biên giới Việt – Trung",
+            "Trần Cừ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Biên giới 1950 là chiến dịch phòng ngự bị động",
+            "kế hoạch Rơ-ve thành công"
+          ]
+        },
+        {
+          "id": "b15-q8-n3",
+          "concept": "Chỉ rõ bước chuyển chiến lược từ bị địch tiến công sang chủ động phản công (1947) rồi chủ động tiến công, giành thế chủ động trên chiến trường chính Bắc Bộ (1950)",
+          "requiredKeywords": [
+            "chủ động",
+            "chiến trường chính Bắc Bộ",
+            "bước chuyển"
+          ],
+          "synonyms": [
+            "giành thế chủ động",
+            "từ phản công sang tiến công",
+            "giai đoạn mới",
+            "trưởng thành"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "ta mất thế chủ động sau năm 1950",
+            "hai chiến dịch có tính chất giống hệt nhau"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-16-b16-q7",
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sourceQuestionId": "b16-q7",
+      "prompt": "Phân tích mối quan hệ giữa chiến thắng quân sự Điện Biên Phủ (7 – 5 – 1954) và thắng lợi ngoại giao tại Hội nghị Giơ-ne-vơ (21 – 7 – 1954). Vì sao hậu phương toàn diện 1951 – 1953 (kinh tế, văn hoá, giáo dục, dân công xe đạp thồ) là nền tảng của thắng lợi đó?",
+      "rubricNodes": [
+        {
+          "id": "b16-q7-n1",
+          "concept": "Phân tích tác động quyết định của chiến thắng Điện Biên Phủ (7 – 5 – 1954, 56 ngày đêm, bắt sống Đờ Ca-xtơ-ri) buộc Hội nghị Giơ-ne-vơ thảo luận về Đông Dương (8 – 5 – 1954)",
+          "requiredKeywords": [
+            "Điện Biên Phủ",
+            "7 – 5 – 1954",
+            "8 – 5 – 1954",
+            "Đờ Ca-xtơ-ri"
+          ],
+          "synonyms": [
+            "56 ngày đêm",
+            "17 giờ 30 phút",
+            "kế hoạch Na-va",
+            "quyết định trên bàn đàm phán"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Giơ-ne-vơ kí trước Điện Biên Phủ",
+            "Điện Biên Phủ không liên quan Hội nghị Giơ-ne-vơ"
+          ]
+        },
+        {
+          "id": "b16-q7-n2",
+          "concept": "Nêu nội dung và ý nghĩa pháp lí quốc tế của Hiệp định Giơ-ne-vơ (21 – 7 – 1954): công nhận độc lập, chủ quyền, toàn vẹn lãnh thổ, vĩ tuyến 17 tạm thời, tổng tuyển cử tháng 7 – 1956",
+          "requiredKeywords": [
+            "Giơ-ne-vơ",
+            "21 – 7 – 1954",
+            "độc lập",
+            "vĩ tuyến 17"
+          ],
+          "synonyms": [
+            "chủ quyền",
+            "toàn vẹn lãnh thổ",
+            "cơ sở pháp lí quốc tế",
+            "tháng 7 – 1956"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "vĩ tuyến 17 là biên giới vĩnh viễn",
+            "Pháp không công nhận độc lập của Việt Nam"
+          ]
+        },
+        {
+          "id": "b16-q7-n3",
+          "concept": "Chứng minh vai trò nền tảng của hậu phương toàn diện 1951 – 1953 (Đại hội II, cải cách ruộng đất, giáo dục 9 năm, Trần Đại Nghĩa, đoàn dân công xe đạp thồ)",
+          "requiredKeywords": [
+            "hậu phương",
+            "xe đạp thồ",
+            "cải cách ruộng đất",
+            "toàn dân"
+          ],
+          "synonyms": [
+            "dân công",
+            "Đảng Lao động Việt Nam",
+            "Trần Đại Nghĩa",
+            "giáo dục 9 năm",
+            "bồi dưỡng sức dân"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "hậu phương không đóng góp cho Điện Biên Phủ",
+            "chỉ cần bộ đội không cần dân công"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-16-b16-q8",
+      "lessonId": "bai-16-khang-chien-chong-phap-1951-1954",
+      "sourceQuestionId": "b16-q8",
+      "prompt": "Nêu các nguyên nhân thắng lợi và ý nghĩa lịch sử (trong nước và quốc tế) của cuộc kháng chiến chống thực dân Pháp (1945 – 1954). Vì sao \"Điện Biên Phủ – Việt Nam\" trở thành niềm tự hào của các dân tộc đấu tranh chống áp bức trên thế giới?",
+      "rubricNodes": [
+        {
+          "id": "b16-q8-n1",
+          "concept": "Trình bày đủ ba nhóm nguyên nhân thắng lợi: lãnh đạo của Đảng Lao động Việt Nam và Chủ tịch Hồ Chí Minh; sức mạnh toàn dân và Quân đội nhân dân Việt Nam (Đại tướng Võ Nguyên Giáp); liên minh Đông Dương và ủng hộ quốc tế",
+          "requiredKeywords": [
+            "Đảng Lao động Việt Nam",
+            "Hồ Chí Minh",
+            "toàn dân",
+            "Đông Dương"
+          ],
+          "synonyms": [
+            "Võ Nguyên Giáp",
+            "Quân đội nhân dân Việt Nam",
+            "Trung Quốc",
+            "Liên Xô",
+            "đường lối kháng chiến"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "thắng lợi chỉ nhờ may mắn",
+            "không có sự ủng hộ quốc tế"
+          ]
+        },
+        {
+          "id": "b16-q8-n2",
+          "concept": "Nêu ý nghĩa lịch sử trong nước: chấm dứt gần một thế kỉ thực dân Pháp đô hộ, giải phóng miền Bắc để xây dựng chủ nghĩa xã hội và làm hậu phương cho miền Nam",
+          "requiredKeywords": [
+            "một thế kỉ",
+            "miền Bắc",
+            "hậu phương",
+            "chủ nghĩa xã hội"
+          ],
+          "synonyms": [
+            "chấm dứt đô hộ",
+            "giải phóng miền Bắc",
+            "thống nhất đất nước"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "cả hai miền đều giải phóng hoàn toàn năm 1954",
+            "Pháp tiếp tục đô hộ miền Bắc"
+          ]
+        },
+        {
+          "id": "b16-q8-n3",
+          "concept": "Phân tích tầm vóc quốc tế: giáng đòn nặng vào chủ nghĩa đế quốc, mở đầu sự tan rã hệ thống thuộc địa thực dân và cổ vũ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh",
+          "requiredKeywords": [
+            "hệ thống thuộc địa",
+            "giải phóng dân tộc",
+            "châu Á",
+            "châu Phi"
+          ],
+          "synonyms": [
+            "Mỹ La-tinh",
+            "tan rã",
+            "chủ nghĩa đế quốc",
+            "dienbienphuer"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "chỉ có ảnh hưởng trong nước",
+            "không tác động tới phong trào giải phóng dân tộc"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-17-viet-nam-1954-1965-b17-q7",
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sourceQuestionId": "b17-q7",
+      "prompt": "Em hãy phân tích vai trò của những thành tựu xây dựng miền Bắc xã hội chủ nghĩa (1954–1965) đối với cuộc đấu tranh chống Mỹ, cứu nước ở miền Nam.",
+      "rubricNodes": [
+        {
+          "id": "b17-q7-n1",
+          "concept": "Thành tựu xây dựng kinh tế – xã hội miền Bắc (1954–1965)",
+          "requiredKeywords": [
+            "cải cách ruộng đất",
+            "hợp tác xã",
+            "5 tấn lúa",
+            "công nghiệp nặng",
+            "Bắc – Hưng – Hải"
+          ],
+          "synonyms": [
+            "kế hoạch 5 năm lần thứ nhất",
+            "gang thép Thái Nguyên",
+            "giáo dục y tế miễn phí",
+            "sửa sai năm 1957"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "miền Bắc không xây dựng chủ nghĩa xã hội",
+            "miền Bắc bị Mỹ chiếm đóng năm 1954"
+          ]
+        },
+        {
+          "id": "b17-q7-n2",
+          "concept": "Vai trò hậu phương lớn chi viện sức người, sức của qua đường Trường Sơn",
+          "requiredKeywords": [
+            "hậu phương lớn",
+            "đường Trường Sơn",
+            "1959",
+            "chi viện",
+            "tiền tuyến miền Nam"
+          ],
+          "synonyms": [
+            "vũ khí lương thực thuốc men",
+            "bộ đội chi viện",
+            "Đại hội III tháng 9-1960"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "miền Bắc tách rời không chi viện miền Nam",
+            "đường Trường Sơn mở năm 1975"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-17-viet-nam-1954-1965-b17-q8",
+      "lessonId": "bai-17-viet-nam-1954-1965",
+      "sourceQuestionId": "b17-q8",
+      "prompt": "Theo em, vì sao quân dân miền Nam đánh bại được chiến lược “Chiến tranh đặc biệt” của Mỹ (1961–1965) dù chênh lệch lớn về vũ khí và phương tiện chiến tranh?",
+      "rubricNodes": [
+        {
+          "id": "b17-q8-n1",
+          "concept": "Thắng lợi quân sự đánh bại chiến thuật trực thăng vận, thiết xa vận",
+          "requiredKeywords": [
+            "Ấp Bắc",
+            "1963",
+            "Bình Giã",
+            "Ba Gia",
+            "trực thăng vận"
+          ],
+          "synonyms": [
+            "thiết xa vận",
+            "An Lão",
+            "2-1-1963",
+            "Mặt trận Dân tộc Giải phóng"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "quân Mỹ trực tiếp đổ bộ ồ ạt trong Chiến tranh đặc biệt 1961",
+            "Ấp Bắc thất bại"
+          ]
+        },
+        {
+          "id": "b17-q8-n2",
+          "concept": "Phong trào phá ấp chiến lược làm phá sản quốc sách bình định",
+          "requiredKeywords": [
+            "ấp chiến lược",
+            "13 800",
+            "bình định",
+            "giải phóng nông thôn"
+          ],
+          "synonyms": [
+            "phá ấp về làng",
+            "8 000 ấp năm 1962",
+            "12 700 ấp năm 1964"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Mỹ thành công lập toàn bộ ấp chiến lược"
+          ]
+        },
+        {
+          "id": "b17-q8-n3",
+          "concept": "Đấu tranh chính trị đô thị làm khủng hoảng, sụp đổ chính quyền Ngô Đình Diệm",
+          "requiredKeywords": [
+            "đấu tranh chính trị",
+            "Thích Quảng Đức",
+            "Ngô Đình Diệm",
+            "1963"
+          ],
+          "synonyms": [
+            "đô thị Sài Gòn Huế",
+            "1-11-1963",
+            "đảo chính lật đổ"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "chính quyền Ngô Đình Diệm tồn tại tới năm 1975"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-18-viet-nam-1965-1975-b18-q7",
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sourceQuestionId": "b18-q7",
+      "prompt": "Em hãy trình bày vai trò hậu phương lớn của miền Bắc (1965–1975) và giải thích vì sao thắng lợi 12 ngày đêm “Điện Biên Phủ trên không” (12 – 1972) cùng sự chi viện của miền Bắc có ý nghĩa sống còn đối với Đại thắng Xuân 1975.",
+      "rubricNodes": [
+        {
+          "id": "b18-q7-n1",
+          "concept": "Đánh bại hai lần chiến tranh phá hoại và kì tích Điện Biên Phủ trên không (12-1972)",
+          "requiredKeywords": [
+            "Điện Biên Phủ trên không",
+            "1972",
+            "B52",
+            "Hiệp định Pa-ri",
+            "3 243 máy bay"
+          ],
+          "synonyms": [
+            "12 ngày đêm",
+            "61 B52",
+            "27-1-1973",
+            "18 đến 29-12-1972"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Mỹ thắng ở Hà Nội tháng 12-1972",
+            "Hiệp định Pa-ri kí năm 1954"
+          ]
+        },
+        {
+          "id": "b18-q7-n2",
+          "concept": "Chi viện sức người, sức của quyết định cho Đại thắng Xuân 1975",
+          "requiredKeywords": [
+            "hậu phương lớn",
+            "26 vạn tấn",
+            "120 nghìn",
+            "chi viện",
+            "Xuân 1975"
+          ],
+          "synonyms": [
+            "vũ khí lương thực thuốc men",
+            "một ngày bằng 20 năm",
+            "bảo đảm vật chất kĩ thuật"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "miền Bắc ngừng chi viện sau năm 1968"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-18-viet-nam-1965-1975-b18-q8",
+      "lessonId": "bai-18-viet-nam-1965-1975",
+      "sourceQuestionId": "b18-q8",
+      "prompt": "Dựa vào Tư liệu 18.18 (báo Guardian ngày 1 – 5 – 1975) và kiến thức Bài 18, em có đồng ý với nhận định “Sài Gòn đầu hàng với tiếng thở phào nhẹ nhõm” không? Từ đó nêu nguyên nhân thắng lợi và ý nghĩa lịch sử của cuộc kháng chiến chống Mỹ, cứu nước.",
+      "rubricNodes": [
+        {
+          "id": "b18-q8-n1",
+          "concept": "Đánh giá phương châm Chiến dịch Hồ Chí Minh và giá trị hoà bình 30-4-1975",
+          "requiredKeywords": [
+            "Chiến dịch Hồ Chí Minh",
+            "30-4-1975",
+            "tổn thất ít nhất",
+            "hoà bình",
+            "Dinh Độc Lập"
+          ],
+          "synonyms": [
+            "báo Guardian",
+            "Sài Gòn nguyên vẹn",
+            "vẫy chào quân giải phóng",
+            "11 giờ 30 phút"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Sài Gòn bị tàn phá hoàn toàn ngày 30-4-1975"
+          ]
+        },
+        {
+          "id": "b18-q8-n2",
+          "concept": "Nguyên nhân thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước",
+          "requiredKeywords": [
+            "lãnh đạo của Đảng",
+            "yêu nước",
+            "hậu phương miền Bắc",
+            "đoàn kết",
+            "ủng hộ quốc tế"
+          ],
+          "synonyms": [
+            "Chủ tịch Hồ Chí Minh",
+            "Liên Xô Trung Quốc",
+            "Lào Cam-pu-chia",
+            "con người Việt Nam dũng cảm thông minh"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "thắng lợi chỉ nhờ yếu tố bên ngoài"
+          ]
+        },
+        {
+          "id": "b18-q8-n3",
+          "concept": "Ý nghĩa lịch sử đối với dân tộc và thế giới",
+          "requiredKeywords": [
+            "thống nhất đất nước",
+            "độc lập",
+            "chủ nghĩa xã hội",
+            "giải phóng dân tộc"
+          ],
+          "synonyms": [
+            "kết thúc 21 năm chống Mỹ",
+            "cổ vũ phong trào thế giới",
+            "kỉ nguyên mới"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "đất nước vẫn bị chia cắt sau năm 1975"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-19-viet-nam-1976-1991-b19-q7",
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sourceQuestionId": "b19-q7",
+      "prompt": "Em hãy trình bày ý nghĩa lịch sử của cuộc đấu tranh bảo vệ biên giới Tây Nam (1975–1979), biên giới phía Bắc (1979–1989) và bảo vệ chủ quyền đối với Quần đảo Hoàng Sa và Quần đảo Trường Sa.",
+      "rubricNodes": [
+        {
+          "id": "b19-q7-n1",
+          "concept": "Bảo vệ biên giới Tây Nam (1975–1979) và nghĩa vụ quốc tế giúp Cam-pu-chia",
+          "requiredKeywords": [
+            "biên giới Tây Nam",
+            "Pôn Pốt",
+            "Ba Chúc",
+            "Phnôm Pênh",
+            "1979"
+          ],
+          "synonyms": [
+            "7-1-1979",
+            "thoát khỏi diệt chủng",
+            "Phú Quốc Thổ Chu",
+            "tự vệ chính nghĩa"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Việt Nam xâm lược Cam-pu-chia",
+            "không có thảm sát Ba Chúc"
+          ]
+        },
+        {
+          "id": "b19-q7-n2",
+          "concept": "Bảo vệ biên giới phía Bắc (1979–1989) và toàn vẹn lãnh thổ",
+          "requiredKeywords": [
+            "biên giới phía Bắc",
+            "17-2-1979",
+            "Vị Xuyên",
+            "toàn vẹn lãnh thổ"
+          ],
+          "synonyms": [
+            "Tổng động viên 5-3-1979",
+            "600 000 quân",
+            "1984–1985",
+            "độc lập chủ quyền"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "không xảy ra chiến sự biên giới phía Bắc năm 1979"
+          ]
+        },
+        {
+          "id": "b19-q7-n3",
+          "concept": "Khẳng định và bảo vệ chủ quyền Quần đảo Hoàng Sa và Quần đảo Trường Sa",
+          "requiredKeywords": [
+            "Quần đảo Hoàng Sa",
+            "Quần đảo Trường Sa",
+            "14-3-1988",
+            "Gạc Ma",
+            "64 chiến sĩ"
+          ],
+          "synonyms": [
+            "Đà Nẵng",
+            "Khánh Hoà",
+            "Cô Lin Len Đao",
+            "HQ 505",
+            "chủ quyền biển đảo"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Hoàng Sa không thuộc Việt Nam",
+            "Trường Sa không thuộc Việt Nam",
+            "Hoàng Sa thuộc Trung Quốc",
+            "Trường Sa thuộc Trung Quốc"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-19-viet-nam-1976-1991-b19-q8",
+      "lessonId": "bai-19-viet-nam-1976-1991",
+      "sourceQuestionId": "b19-q8",
+      "prompt": "Theo em, thành tựu nổi bật nhất của bước đầu công cuộc Đổi mới (1986–1991) là gì? Em đánh giá như thế nào về cả thành tựu lẫn hạn chế của giai đoạn này?",
+      "rubricNodes": [
+        {
+          "id": "b19-q8-n1",
+          "concept": "Đường lối Đổi mới Đại hội VI (12-1986) và thành tựu bước ngoặt lương thực 1989",
+          "requiredKeywords": [
+            "Đại hội VI",
+            "1986",
+            "Nguyễn Văn Linh",
+            "1,5 triệu tấn gạo",
+            "1989"
+          ],
+          "synonyms": [
+            "ba chương trình kinh tế",
+            "xuất khẩu gạo",
+            "kinh tế nhiều thành phần",
+            "đổi mới toàn diện"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "Đổi mới bắt đầu năm 1975",
+            "Việt Nam vẫn thiếu gạo năm 1989"
+          ]
+        },
+        {
+          "id": "b19-q8-n2",
+          "concept": "Đánh giá khách quan những hạn chế giai đoạn 1986–1991",
+          "requiredKeywords": [
+            "lạm phát",
+            "mất cân đối",
+            "thiếu việc làm",
+            "Đại hội VII",
+            "1991"
+          ],
+          "synonyms": [
+            "tiền lương chưa hợp lí",
+            "khó khăn kinh tế",
+            "tiếp tục đổi mới"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "giai đoạn 1986-1991 không còn hạn chế nào"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-20-trat-tu-the-gioi-moi-1991-nay-b20-q7",
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sourceQuestionId": "b20-q7",
+      "prompt": "Hãy so sánh xu hướng hình thành trật tự thế giới cuối thế kỉ XX với đầu thế kỉ XXI và giải thích vì sao Mỹ không thể tiếp tục duy trì trật tự thế giới đơn cực.",
+      "rubricNodes": [
+        {
+          "id": "b20-q7-node-unipolar-late-20c",
+          "concept": "Trật tự thế giới cuối thế kỉ XX định hình theo xu hướng đơn cực sau khi Liên Xô tan rã (1991), với Mỹ là siêu cường duy nhất",
+          "requiredKeywords": [
+            "đơn cực",
+            "Mỹ",
+            "siêu cường duy nhất",
+            "1991"
+          ],
+          "synonyms": [
+            "Liên Xô tan rã",
+            "Trật tự hai cực I-an-ta sụp đổ",
+            "cuối thế kỉ XX",
+            "thời gian ngắn"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Liên Xô vẫn giữ vị thế siêu cường sau 1991",
+            "cuối thế kỉ XX đã là trật tự đa cực hoàn chỉnh",
+            "trật tự hai cực I-an-ta tiếp tục tồn tại đến thế kỉ XXI"
+          ]
+        },
+        {
+          "id": "b20-q7-node-multipolar-21c",
+          "concept": "Đầu thế kỉ XXI (từ thập niên thứ hai) chuyển sang xu hướng đa cực với sự cạnh tranh của nhiều trung tâm quyền lực",
+          "requiredKeywords": [
+            "đa cực",
+            "Trung Quốc",
+            "Nga",
+            "Liên minh châu Âu"
+          ],
+          "synonyms": [
+            "nhiều trung tâm",
+            "Ấn Độ",
+            "Nhật Bản",
+            "Vành đai, con đường",
+            "thập niên thứ hai của thế kỉ XXI"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "thế kỉ XXI chỉ có một cực duy nhất",
+            "các cường quốc không cạnh tranh quyền lực",
+            "Mỹ duy trì mãi trật tự đơn cực"
+          ]
+        },
+        {
+          "id": "b20-q7-node-us-decline-causes",
+          "concept": "Nguyên nhân Mỹ không thể duy trì đơn cực: chiến tranh can thiệp Áp-ga-ni-xtan, I-rắc (từ 2001) và khủng hoảng tài chính 2008–2009 làm suy giảm sức mạnh kinh tế – quân sự",
+          "requiredKeywords": [
+            "Áp-ga-ni-xtan",
+            "I-rắc",
+            "2008",
+            "suy giảm sức mạnh"
+          ],
+          "synonyms": [
+            "khủng hoảng tài chính 2008–2009",
+            "11–9–2001",
+            "chiến tranh can thiệp",
+            "kinh tế – quân sự",
+            "2009"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "Mỹ tự nguyện từ bỏ siêu cường mà không gặp khủng hoảng",
+            "khủng hoảng 2008–2009 giúp sức mạnh quân sự Mỹ tăng vọt",
+            "Mỹ không can thiệp quân sự sau năm 2001"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-20-trat-tu-the-gioi-moi-1991-nay-b20-q8",
+      "lessonId": "bai-20-trat-tu-the-gioi-moi-1991-nay",
+      "sourceQuestionId": "b20-q8",
+      "prompt": "Theo em, tuyên bố “Việt Nam là bạn, là đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế” phản ánh Việt Nam hướng đến xu hướng nào của trật tự thế giới sau Chiến tranh lạnh (1991)?",
+      "rubricNodes": [
+        {
+          "id": "b20-q8-node-dialogue-cooperation",
+          "concept": "Phản ánh xu hướng chủ đạo của trật tự đa cực sau năm 1991 là đối thoại, hợp tác và lấy phát triển kinh tế làm trung tâm",
+          "requiredKeywords": [
+            "đối thoại",
+            "hợp tác",
+            "phát triển kinh tế",
+            "đa cực"
+          ],
+          "synonyms": [
+            "xu hướng chủ đạo",
+            "tổ chức khu vực và quốc tế",
+            "cùng phát triển",
+            "hội nhập quốc tế"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "hướng đến đối đầu quân sự",
+            "đóng cửa biệt lập với thế giới",
+            "ủng hộ trật tự đơn cực áp đặt"
+          ]
+        },
+        {
+          "id": "b20-q8-node-peace-intl-law",
+          "concept": "Nhấn mạnh thiện chí duy trì hoà bình, giải quyết bất đồng hoà bình và tôn trọng luật pháp quốc tế, chủ quyền, toàn vẹn lãnh thổ",
+          "requiredKeywords": [
+            "hoà bình",
+            "luật pháp quốc tế",
+            "chủ quyền",
+            "toàn vẹn lãnh thổ"
+          ],
+          "synonyms": [
+            "Liên hợp quốc",
+            "tôn trọng sự khác biệt về chế độ chính trị",
+            "giải quyết bất đồng",
+            "thiện chí"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "sử dụng vũ lực để giải quyết bất đồng",
+            "không cần tôn trọng luật pháp quốc tế",
+            "can thiệp vào chủ quyền nước khác"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-21-nga-my-1991-nay-b21-q7",
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sourceQuestionId": "b21-q7",
+      "prompt": "Dựa vào Tư liệu 21.2 và 21.4, hãy nêu nhận xét và so sánh về tốc độ tăng trưởng kinh tế (GDP) của Liên bang Nga và nước Mỹ giai đoạn 1991–2021.",
+      "rubricNodes": [
+        {
+          "id": "b21-q7-node-russia-gdp",
+          "concept": "Kinh tế Nga suy giảm âm giai đoạn 1991–1995 (-5,0% năm 1991), phục hồi từ 1996–1997, tăng mạnh năm 2000 (10,0%) dưới thời V. Pu-tin nhưng còn phụ thuộc xuất khẩu nguyên, nhiên liệu",
+          "requiredKeywords": [
+            "1991–1995",
+            "âm",
+            "2000",
+            "nguyên, nhiên liệu"
+          ],
+          "synonyms": [
+            "-5,0%",
+            "10,0%",
+            "phục hồi từ 1996",
+            "tư nhân hoá ồ ạt",
+            "quy mô chưa đủ mạnh"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "GDP Nga luôn dương từ 1991 đến 2021",
+            "Nga trở thành nền kinh tế đứng đầu thế giới",
+            "Nga không phụ thuộc xuất khẩu nguyên, nhiên liệu"
+          ]
+        },
+        {
+          "id": "b21-q7-node-us-gdp",
+          "concept": "Kinh tế Mỹ chỉ suy thoái ngắn đầu thập niên 1990 (-0,1% năm 1991), trải qua các đợt suy thoái 2000–2003 và 2008–2009 (-2,6% năm 2009) nhưng vẫn giữ vị trí đứng đầu thế giới",
+          "requiredKeywords": [
+            "đứng đầu thế giới",
+            "suy thoái",
+            "2008–2009",
+            "Mỹ"
+          ],
+          "synonyms": [
+            "-0,1%",
+            "-2,6%",
+            "2000–2003",
+            "4,4%",
+            "tăng trưởng vững mạnh"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "kinh tế Mỹ không bao giờ suy thoái",
+            "Mỹ đánh mất vị trí kinh tế đứng đầu thế giới",
+            "Mỹ suy thoái sâu hơn Nga trong giai đoạn 1991–1995"
+          ]
+        },
+        {
+          "id": "b21-q7-node-covid-comparison",
+          "concept": "Điểm chung 2020–2021: cả hai nước cùng suy giảm âm năm 2020 do dịch Covid-19 (Nga -2,7%, Mỹ -2,8%) và nhanh chóng phục hồi năm 2021 (Nga 4,7%, Mỹ 5,9%)",
+          "requiredKeywords": [
+            "Covid-19",
+            "2020",
+            "2021",
+            "phục hồi"
+          ],
+          "synonyms": [
+            "-2,7%",
+            "-2,8%",
+            "4,7%",
+            "5,9%",
+            "cùng tăng trưởng âm"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "Covid-19 không ảnh hưởng tới GDP Nga và Mỹ",
+            "năm 2021 cả Nga và Mỹ tiếp tục tăng trưởng âm"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-21-nga-my-1991-nay-b21-q8",
+      "lessonId": "bai-21-nga-my-1991-nay",
+      "sourceQuestionId": "b21-q8",
+      "prompt": "Hãy chọn một vấn đề chính trị hoặc kinh tế của nước Mỹ hoặc Liên bang Nga từ năm 1991 đến nay mà em cho là có ảnh hưởng tiêu cực đến sự phát triển của quốc gia đó và giải thích lí do.",
+      "rubricNodes": [
+        {
+          "id": "b21-q8-node-problem-identification",
+          "concept": "Xác định đúng một vấn đề chính trị hoặc kinh tế có thật trong SGK của Liên bang Nga hoặc nước Mỹ từ năm 1991 đến nay",
+          "requiredKeywords": [
+            "Tréc-xni-a",
+            "nguyên, nhiên liệu",
+            "khủng bố",
+            "bạo loạn"
+          ],
+          "synonyms": [
+            "tư nhân hoá ồ ạt",
+            "11–9–2001",
+            "6–1–2021",
+            "phân biệt chủng tộc",
+            "xả súng",
+            "rò rỉ tài liệu mật",
+            "suy thoái 2008–2009"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "Nga và Mỹ không có bất kì vấn đề tiêu cực nào",
+            "chọn sự kiện ngoài giai đoạn 1991 đến nay như Chiến tranh thế giới thứ nhất"
+          ]
+        },
+        {
+          "id": "b21-q8-node-impact-reasoning",
+          "concept": "Giải thích hợp lí tác động tiêu cực của vấn đề đã chọn tới sự ổn định chính trị, an ninh xã hội hoặc năng lực phát triển kinh tế bền vững",
+          "requiredKeywords": [
+            "ảnh hưởng tiêu cực",
+            "ổn định",
+            "phát triển",
+            "hệ quả"
+          ],
+          "synonyms": [
+            "rối loạn kinh tế",
+            "bất ổn chính trị",
+            "chia rẽ xã hội",
+            "giảm tăng trưởng",
+            "tổn hại an ninh",
+            "thiếu bền vững"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "bạo loạn và khủng bố giúp kinh tế tăng trưởng tốt hơn",
+            "phụ thuộc nguyên liệu thô là lợi thế tuyệt đối không có rủi ro"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-22-chau-a-1991-nay-b22-q7",
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sourceQuestionId": "b22-q7",
+      "prompt": "Hãy nêu nhận xét về tốc độ tăng trưởng kinh tế giai đoạn 1991–2021 của Trung Quốc, Nhật Bản, Hàn Quốc và cho biết mỗi nước đang phải đối mặt với thách thức xã hội nổi bật nào cần ưu tiên giải quyết?",
+      "rubricNodes": [
+        {
+          "id": "b22-q7-node-nea-growth",
+          "concept": "Nhận xét đúng kinh tế Đông Bắc Á 1991–2021: cả ba là nền kinh tế hàng đầu thế giới, Trung Quốc tăng nhanh nhất (WTO 2001, thứ hai thế giới 2010), Nhật Bản phục hồi từ 2000, Hàn Quốc vững chắc sau 1997, cùng phục hồi năm 2021 sau Covid-19",
+          "requiredKeywords": [
+            "Trung Quốc",
+            "WTO",
+            "2010",
+            "Covid-19"
+          ],
+          "synonyms": [
+            "nhanh nhất",
+            "lớn thứ hai thế giới",
+            "khủng hoảng 1997",
+            "phục hồi 2021",
+            "GDP/người tăng mạnh",
+            "công nghệ cao"
+          ],
+          "weight": 0.45,
+          "contradictionTriggers": [
+            "Nhật Bản có tốc độ tăng trưởng GDP nhanh nhất Đông Bắc Á",
+            "Trung Quốc vượt Mỹ thành nền kinh tế số một thế giới năm 2010",
+            "năm 2020 Nhật Bản và Hàn Quốc tăng trưởng cao kỉ lục"
+          ]
+        },
+        {
+          "id": "b22-q7-node-social-challenges",
+          "concept": "Chỉ đúng thách thức xã hội trọng tâm của từng nước: phân hoá giàu nghèo (Trung Quốc), dân số già và tỉ lệ sinh thấp (Nhật Bản), cạnh tranh việc làm cho thanh niên (Hàn Quốc) và tham nhũng (Trung Quốc, Hàn Quốc)",
+          "requiredKeywords": [
+            "phân hoá giàu nghèo",
+            "dân số già",
+            "việc làm",
+            "tham nhũng"
+          ],
+          "synonyms": [
+            "tỉ lệ kết hôn và sinh con thấp",
+            "thiếu hụt nguồn lực lao động",
+            "thanh niên Hàn Quốc",
+            "cạnh tranh khốc liệt",
+            "an sinh xã hội"
+          ],
+          "weight": 0.55,
+          "contradictionTriggers": [
+            "Nhật Bản đối mặt bùng nổ dân số trẻ dư thừa lao động",
+            "Trung Quốc không có sự phân hoá giàu nghèo",
+            "Đông Bắc Á không còn bất kì thách thức xã hội nào"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-22-chau-a-1991-nay-b22-q8",
+      "lessonId": "bai-22-chau-a-1991-nay",
+      "sourceQuestionId": "b22-q8",
+      "prompt": "Tại sao Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) là một thành tựu quan trọng của tiến trình hợp tác khu vực ASEAN và sự hình thành Cộng đồng ASEAN (2015) mang lại lợi ích gì cho các nước Đông Nam Á?",
+      "rubricNodes": [
+        {
+          "id": "b22-q8-node-doc-significance",
+          "concept": "DOC là thành tựu hợp tác quan trọng vì cam kết tự do hàng hải, hàng không (điều 3), giải quyết tranh chấp bằng biện pháp hoà bình, không dùng vũ lực (điều 4) và tự kiềm chế không làm phức tạp thêm tranh chấp (điều 5)",
+          "requiredKeywords": [
+            "DOC",
+            "tự do hàng hải",
+            "biện pháp hoà bình",
+            "tự kiềm chế"
+          ],
+          "synonyms": [
+            "không đe doạ hay sử dụng vũ lực",
+            "tự do bay",
+            "không làm phức tạp tranh chấp",
+            "hoà bình và ổn định",
+            "Biển Đông"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "DOC cho phép sử dụng vũ lực giải quyết tranh chấp",
+            "DOC cấm quyền tự do hàng hải trên Biển Đông",
+            "DOC chỉ là hiệp định thể thao khu vực"
+          ]
+        },
+        {
+          "id": "b22-q8-node-asean-community-2015",
+          "concept": "Cộng đồng ASEAN (2015) với ba trụ cột an ninh – chính trị, kinh tế và văn hoá – xã hội nâng tầm liên kết, gắn bó hơn 650 triệu dân của 11 quốc gia, tạo cộng đồng kinh tế lớn thứ 5 thế giới (30% dân số, 32% GDP toàn cầu)",
+          "requiredKeywords": [
+            "2015",
+            "ba trụ cột",
+            "an ninh – chính trị",
+            "kinh tế"
+          ],
+          "synonyms": [
+            "văn hoá – xã hội",
+            "650 triệu",
+            "lớn thứ 5 thế giới",
+            "30% số dân",
+            "32% GDP toàn cầu",
+            "hợp tác và cùng phát triển thịnh vượng"
+          ],
+          "weight": 0.5,
+          "contradictionTriggers": [
+            "Cộng đồng ASEAN chỉ có một trụ cột quân sự",
+            "Cộng đồng ASEAN thành lập năm 1995",
+            "ASEAN làm chia rẽ các quốc gia Đông Nam Á"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-23-cong-cuoc-doi-moi-1991-nay-b23-q7",
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sourceQuestionId": "b23-q7",
+      "prompt": "Em hãy phân tích biểu hiện cho thấy nền kinh tế Việt Nam từ năm 1991 đến nay từng bước phát triển theo hướng hiện đại hoá và hội nhập sâu rộng.",
+      "rubricNodes": [
+        {
+          "id": "b23-q7-growth-structure",
+          "concept": "Tăng trưởng GDP bền vững, thoát nhóm thu nhập thấp từ 2008 và chuyển dịch cơ cấu sang công nghiệp – dịch vụ (khoảng 70% GDP năm 2020)",
+          "requiredKeywords": [
+            "thu nhập trung bình thấp",
+            "công nghiệp và dịch vụ",
+            "2008",
+            "70%"
+          ],
+          "synonyms": [
+            "tăng trưởng bền vững",
+            "gdp gấp 12,5 lần",
+            "2 714 usd",
+            "2714 usd",
+            "ngành kinh tế chủ lực",
+            "ra khỏi nhóm thu nhập thấp"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "vẫn là nước thu nhập thấp",
+            "kinh tế suy giảm liên tục",
+            "nông nghiệp chiếm 70% gdp",
+            "thu nhập cao từ năm 2008"
+          ]
+        },
+        {
+          "id": "b23-q7-agriculture-infra",
+          "concept": "Nông nghiệp phát triển liên tục theo hướng hiện đại gắn với mô hình cánh đồng mẫu lớn và liên kết bốn nhà",
+          "requiredKeywords": [
+            "nông nghiệp",
+            "liên kết bốn nhà",
+            "cánh đồng mẫu lớn"
+          ],
+          "synonyms": [
+            "an giang",
+            "nhà nông",
+            "nhà doanh nghiệp",
+            "nhà khoa học",
+            "cầu tân vũ – lạch huyện",
+            "ổn định cuộc sống"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "xoá bỏ hoàn toàn nông nghiệp",
+            "nông nghiệp ngừng phát triển"
+          ]
+        },
+        {
+          "id": "b23-q7-integration",
+          "concept": "Hội nhập kinh tế quốc tế sâu rộng qua các tổ chức và hiệp định thương mại (AFTA 1993, ASEAN 1995, WTO 2007, CPTPP, EVFTA 2020)",
+          "requiredKeywords": [
+            "WTO",
+            "2007",
+            "ASEAN",
+            "EVFTA"
+          ],
+          "synonyms": [
+            "hội nhập sâu",
+            "afta",
+            "1993",
+            "1995",
+            "cptpp",
+            "2020",
+            "hiệp định thương mại với mỹ",
+            "hiệp định thương mại với trung quốc",
+            "hiệp định khung với eu"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "đóng cửa không hội nhập",
+            "gia nhập wto năm 1995",
+            "gia nhập asean năm 2007",
+            "không tham gia wto"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-23-cong-cuoc-doi-moi-1991-nay-b23-q8",
+      "lessonId": "bai-23-cong-cuoc-doi-moi-1991-nay",
+      "sourceQuestionId": "b23-q8",
+      "prompt": "Em có nhận xét gì về ý nghĩa của nguyên tắc “kiểm soát quyền lực” trong Hiến pháp năm 2013 và mối liên hệ giữa thành tựu chính trị, quốc phòng – an ninh với đời sống nhân dân?",
+      "rubricNodes": [
+        {
+          "id": "b23-q8-constitution-2013",
+          "concept": "Ý nghĩa nguyên tắc “kiểm soát quyền lực” lần đầu tiên được ghi nhận trong Hiến pháp năm 2013 giữa lập pháp, hành pháp, tư pháp",
+          "requiredKeywords": [
+            "kiểm soát quyền lực",
+            "Hiến pháp năm 2013",
+            "lập pháp",
+            "hành pháp",
+            "tư pháp"
+          ],
+          "synonyms": [
+            "hiến pháp 2013",
+            "phân công phối hợp kiểm soát",
+            "nhà nước pháp quyền",
+            "giám sát phản biện xã hội",
+            "mặt trận tổ quốc",
+            "chống lạm quyền"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "không có sự kiểm soát quyền lực",
+            "hiến pháp 2013 bỏ quyền tư pháp",
+            "quyền lực không phân công"
+          ]
+        },
+        {
+          "id": "b23-q8-diplomacy-defense",
+          "concept": "Ổn định chính trị, uy tín đối ngoại rộng mở (189/193 nước, 30 đối tác, trọng trách 2020–2021) và quốc phòng – an ninh vững chắc (bảo vệ chủ quyền, hạng 41/163 chỉ số hoà bình 2023)",
+          "requiredKeywords": [
+            "189/193",
+            "chủ quyền",
+            "41/163",
+            "hoà bình"
+          ],
+          "synonyms": [
+            "độc lập chủ quyền toàn vẹn lãnh thổ",
+            "30 nước",
+            "đối tác chiến lược",
+            "chủ tịch asean",
+            "hội đồng bảo an",
+            "hiện đại hoá quân đội",
+            "hợp tác quốc phòng đa phương",
+            "2023"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "bị cô lập ngoại giao",
+            "không bảo vệ được chủ quyền",
+            "giảm hạng chỉ số hoà bình năm 2023"
+          ]
+        },
+        {
+          "id": "b23-q8-link-people-life",
+          "concept": "Mối liên hệ: môi trường chính trị ổn định và hoà bình giúp nâng cao đời sống nhân dân, phát triển giáo dục và chỉ số phát triển con người",
+          "requiredKeywords": [
+            "đời sống nhân dân",
+            "chỉ số phát triển con người",
+            "giáo dục"
+          ],
+          "synonyms": [
+            "bình yên",
+            "hạnh phúc",
+            "52 quốc gia",
+            "phổ cập trung học cơ sở",
+            "2010",
+            "92,08%",
+            "99%",
+            "tạo môi trường phát triển"
+          ],
+          "weight": 0.25,
+          "contradictionTriggers": [
+            "chính trị không liên quan đến đời sống",
+            "quốc phòng không ảnh hưởng kinh tế"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-24-cach-mang-khkt-toan-cau-hoa-b24-q7",
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sourceQuestionId": "b24-q7",
+      "prompt": "Phân tích những tác động tích cực và thách thức mà cách mạng khoa học công nghệ mang đến cho Việt Nam hiện nay.",
+      "rubricNodes": [
+        {
+          "id": "b24-q7-production-egov",
+          "concept": "Tác động tích cực trong sản xuất hiện đại (Thaco Chu Lai) và quản lí hành chính (Chính phủ điện tử minh bạch, người dân giám sát)",
+          "requiredKeywords": [
+            "Chính phủ điện tử",
+            "minh bạch",
+            "sản xuất"
+          ],
+          "synonyms": [
+            "quản lí hành chính",
+            "giám sát chính quyền",
+            "hiệu quả quản trị",
+            "thaco",
+            "chu lai",
+            "dây chuyền lắp ráp ô tô"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "chính phủ điện tử làm giảm minh bạch",
+            "công nghệ không tác động đến sản xuất"
+          ]
+        },
+        {
+          "id": "b24-q7-edu-health-society",
+          "concept": "Tác động tích cực trong giáo dục, y tế và đời sống xã hội (dạy học môi trường số, AI trong y khoa, mạng xã hội, ngành nghề mới)",
+          "requiredKeywords": [
+            "môi trường số",
+            "trí tuệ nhân tạo",
+            "y khoa",
+            "ngành nghề mới"
+          ],
+          "synonyms": [
+            "dạy học linh hoạt",
+            "giáo dục số",
+            "ai trong y khoa",
+            "y tế",
+            "mạng xã hội",
+            "kết nối liên lạc"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "không tạo ra ngành nghề mới",
+            "trí tuệ nhân tạo không dùng trong y tế"
+          ]
+        },
+        {
+          "id": "b24-q7-challenges",
+          "concept": "Chỉ rõ thách thức đối với xã hội Việt Nam hiện đại: lệ thuộc công nghệ, tin giả và xâm phạm đời sống cá nhân",
+          "requiredKeywords": [
+            "lệ thuộc vào công nghệ",
+            "tin giả",
+            "xâm phạm đời sống cá nhân"
+          ],
+          "synonyms": [
+            "phụ thuộc công nghệ",
+            "thông tin sai lệch",
+            "lộ thông tin cá nhân",
+            "quyền riêng tư",
+            "thách thức công nghệ"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "cách mạng công nghệ hoàn toàn không có thách thức",
+            "mạng xã hội không có tin giả"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-bai-24-cach-mang-khkt-toan-cau-hoa-b24-q8",
+      "lessonId": "bai-24-cach-mang-khkt-toan-cau-hoa",
+      "sourceQuestionId": "b24-q8",
+      "prompt": "Từ cơ hội và thách thức của xu thế toàn cầu hoá đối với Việt Nam, em hãy đề xuất các biện pháp cụ thể để giữ gìn và phát huy bản sắc văn hoá dân tộc hiện nay.",
+      "rubricNodes": [
+        {
+          "id": "b24-q8-opportunities",
+          "concept": "Nêu được các cơ hội của Việt Nam trong toàn cầu hoá (thu hút đầu tư nước ngoài, công nghệ hiện đại, chuyển dịch cơ cấu kinh tế, tạo việc làm, nâng uy tín quốc tế)",
+          "requiredKeywords": [
+            "đầu tư nước ngoài",
+            "công nghệ hiện đại",
+            "việc làm",
+            "uy tín quốc tế"
+          ],
+          "synonyms": [
+            "chuyển dịch cơ cấu kinh tế",
+            "nâng cao mức sống",
+            "thị trường mở",
+            "hợp tác giải quyết vấn đề toàn cầu"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "toàn cầu hoá chỉ có mặt tiêu cực",
+            "toàn cầu hoá làm giảm đầu tư nước ngoài"
+          ]
+        },
+        {
+          "id": "b24-q8-challenges",
+          "concept": "Nêu được thách thức của toàn cầu hoá với Việt Nam (mai một bản sắc văn hoá dân tộc, cạnh tranh thị trường hàng hoá – lao động, ô nhiễm môi trường, dịch bệnh, khoảng cách giàu nghèo)",
+          "requiredKeywords": [
+            "mai một bản sắc văn hoá",
+            "cạnh tranh",
+            "ô nhiễm môi trường"
+          ],
+          "synonyms": [
+            "đánh mất bản sắc",
+            "truyền thống dân tộc",
+            "hàng hoá lao động",
+            "khoảng cách giàu nghèo",
+            "dịch bệnh",
+            "tầng ô-dôn",
+            "cạn kiệt tài nguyên"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "toàn cầu hoá không gây nguy cơ mất bản sắc",
+            "không có cạnh tranh lao động"
+          ]
+        },
+        {
+          "id": "b24-q8-cultural-preservation",
+          "concept": "Đề xuất biện pháp thiết thực giữ gìn và phát huy bản sắc văn hoá dân tộc (tìm hiểu di sản – lịch sử, tiếp thu có chọn lọc, dùng công nghệ số lan toả văn hoá Việt)",
+          "requiredKeywords": [
+            "giữ gìn",
+            "bản sắc văn hoá",
+            "tiếp thu có chọn lọc"
+          ],
+          "synonyms": [
+            "hoà nhập không hoà tan",
+            "bảo tồn di sản",
+            "giữ gìn tiếng việt",
+            "quảng bá văn hoá truyền thống",
+            "lan toả trên mạng xã hội",
+            "tự hào lịch sử dân tộc"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "từ bỏ văn hoá truyền thống để hội nhập",
+            "đóng cửa tuyệt đối với văn hoá thế giới"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-chu-de-3-chu-quyen-bien-dong-cd3-q7",
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sourceQuestionId": "cd3-q7",
+      "prompt": "Dựa vào chứng cứ lịch sử và pháp lí trong bài, hãy chứng minh Nhà nước Việt Nam là nhà nước đầu tiên xác lập và thực thi chủ quyền liên tục, hoà bình đối với Quần đảo Hoàng Sa (TP. Đà Nẵng) và Quần đảo Trường Sa (tỉnh Khánh Hòa).",
+      "rubricNodes": [
+        {
+          "id": "cd3-q7-archaeology-archives-maps",
+          "concept": "Dẫn chứng khảo cổ, thư tịch và bản đồ cổ Việt Nam – quốc tế (văn hoá Sa Huỳnh, Phủ biên tạp lục, Hải đội Hoàng Sa – Bắc Hải, Cửu đỉnh 1837, Thiên Nam tứ chí lộ đồ thư, Đại Nam nhất thống toàn đồ 1838, Át-lát Diu-ni-vơ-seo 1827 của Phi-líp Van-đơ-ma-len)",
+          "requiredKeywords": [
+            "Quần đảo Hoàng Sa",
+            "Quần đảo Trường Sa",
+            "Phủ biên tạp lục",
+            "Đại Nam nhất thống toàn đồ"
+          ],
+          "synonyms": [
+            "văn hoá sa huỳnh",
+            "gốm thời trần lê",
+            "lê quý đôn",
+            "hải đội hoàng sa",
+            "bắc hải",
+            "cửu đỉnh",
+            "1837",
+            "1838",
+            "thiên nam tứ chí lộ đồ thư",
+            "bãi cát vàng",
+            "vạn lý trường sa",
+            "phi-líp van-đơ-ma-len",
+            "át-lát diu-ni-vơ-seo",
+            "1827",
+            "đại nam nhất thống chí"
+          ],
+          "weight": 0.4,
+          "contradictionTriggers": [
+            "hoàng sa không thuộc việt nam",
+            "trường sa không thuộc việt nam",
+            "hoàng sa thuộc trung quốc",
+            "trường sa thuộc trung quốc",
+            "đường lưỡi bò hợp pháp",
+            "đường chín đoạn hợp pháp",
+            "việt nam không có chứng cứ lịch sử",
+            "hai quần đảo là vùng đất vô chủ hiện nay"
+          ]
+        },
+        {
+          "id": "cd3-q7-continuous-effective-occupation",
+          "concept": "Quá trình thực thi chủ quyền liên tục qua 3 chặng (trước 1884: chúa Nguyễn, Tây Sơn, nhà Nguyễn; 1884–1975: Pháp, Chính quyền Sài Gòn; 1975–nay: CHXHCN Việt Nam) đáp ứng nguyên tắc chiếm hữu thật sự (Định ước Béc-lin 1885, Tuyên bố Lau-xăng 1888)",
+          "requiredKeywords": [
+            "liên tục",
+            "chiếm hữu thật sự",
+            "hoà bình"
+          ],
+          "synonyms": [
+            "nhà nước đầu tiên",
+            "chúa nguyễn",
+            "thế kỉ xvii",
+            "tây sơn",
+            "nhà nguyễn",
+            "1884",
+            "1975",
+            "định ước béc-lin",
+            "1885",
+            "lau-xăng",
+            "1888",
+            "xâm chiếm bằng vũ lực là phi pháp"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "việt nam đã từ bỏ chủ quyền",
+            "dùng vũ lực chiếm đảo là hợp pháp",
+            "chủ quyền việt nam bị gián đoạn trước 1975",
+            "việt nam mới xác lập chủ quyền từ năm 1975"
+          ]
+        },
+        {
+          "id": "cd3-q7-legal-unclos-2012",
+          "concept": "Cơ sở pháp lí hiện đại: Công ước Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982, phê chuẩn năm 1994) với 5 vùng biển và Luật Biển Việt Nam năm 2012",
+          "requiredKeywords": [
+            "1982",
+            "1994",
+            "Luật Biển Việt Nam",
+            "2012"
+          ],
+          "synonyms": [
+            "unclos 1982",
+            "công ước liên hợp quốc về luật biển",
+            "nội thuỷ",
+            "lãnh hải",
+            "vùng tiếp giáp lãnh hải",
+            "vùng đặc quyền kinh tế",
+            "thềm lục địa",
+            "tuyên bố 1977",
+            "đường cơ sở thẳng",
+            "điều 3"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "việt nam chưa phê chuẩn unclos 1982",
+            "việt nam không có luật biển",
+            "unclos 1982 không áp dụng ở biển đông",
+            "việt nam chỉ có 2 vùng biển"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "rubric-chu-de-3-chu-quyen-bien-dong-cd3-q8",
+      "lessonId": "chu-de-3-chu-quyen-bien-dong",
+      "sourceQuestionId": "cd3-q8",
+      "prompt": "Phân tích vai trò chiến lược của biển đảo Việt Nam đối với sự nghiệp xây dựng và bảo vệ Tổ quốc, từ đó nêu những hành động cụ thể thể hiện trách nhiệm của học sinh đối với chủ quyền Biển Đông.",
+      "rubricNodes": [
+        {
+          "id": "cd3-q8-defense-sovereignty",
+          "concept": "Vai trò quốc phòng – an ninh: bờ biển dài khoảng 3 260 km, vùng biển khoảng 1 triệu km², phòng tuyến phía đông và “cột mốc chủ quyền” (Quần đảo Hoàng Sa, Quần đảo Trường Sa, hải đăng Đá Lát 42 m)",
+          "requiredKeywords": [
+            "phòng tuyến",
+            "cột mốc chủ quyền",
+            "3 260 km"
+          ],
+          "synonyms": [
+            "3260 km",
+            "1 triệu km2",
+            "sân trước",
+            "cửa ngõ quốc gia",
+            "quần đảo hoàng sa",
+            "quần đảo trường sa",
+            "hải đăng đá lát",
+            "42 m",
+            "kiểm soát không lưu",
+            "trạm thông tin"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "biển đảo không có vai trò quốc phòng",
+            "hoàng sa trường sa không phải của việt nam",
+            "không cần giữ các đảo xa bờ"
+          ]
+        },
+        {
+          "id": "cd3-q8-maritime-economy",
+          "concept": "Vai trò kinh tế biển tổng hợp (hải sản, khoáng sản, du lịch, cảng nước sâu, tuyến hàng hải huyết mạch, ngư dân bám biển) tạo sức mạnh tổng hợp quốc gia",
+          "requiredKeywords": [
+            "kinh tế biển",
+            "tài nguyên",
+            "sức mạnh tổng hợp quốc gia"
+          ],
+          "synonyms": [
+            "hải sản",
+            "khoáng sản",
+            "cảng biển nước sâu",
+            "giao thông huyết mạch",
+            "ngư dân bám biển",
+            "bình định",
+            "du lịch biển"
+          ],
+          "weight": 0.3,
+          "contradictionTriggers": [
+            "kinh tế biển không góp phần bảo vệ chủ quyền",
+            "biển đông không có tiềm năng tài nguyên"
+          ]
+        },
+        {
+          "id": "cd3-q8-student-responsibility",
+          "concept": "Hành động cụ thể của học sinh: học tập nắm vững chứng cứ lịch sử – pháp lí, sử dụng và bảo vệ bản đồ chuẩn chủ quyền, tuyên truyền hoà bình, bảo vệ môi trường biển và hướng về chiến sĩ – ngư dân",
+          "requiredKeywords": [
+            "học tập",
+            "tuyên truyền",
+            "bảo vệ chủ quyền"
+          ],
+          "synonyms": [
+            "nắm vững chứng cứ lịch sử pháp lí",
+            "không chia sẻ bản đồ sai lệch",
+            "bảo vệ môi trường biển",
+            "viết thư động viên chiến sĩ",
+            "ủng hộ ngư dân",
+            "giải quyết tranh chấp bằng biện pháp hoà bình"
+          ],
+          "weight": 0.35,
+          "contradictionTriggers": [
+            "học sinh còn nhỏ không có trách nhiệm",
+            "cổ suý sử dụng vũ lực cực đoan",
+            "chia sẻ bản đồ thiếu hoàng sa trường sa"
+          ]
+        }
+      ],
+      "verifiedByHitl": false,
+      "status": "draft_needs_hitl"
+    }
+  ]
+}

@@ -2,7 +2,9 @@
 // illustration atlas can use them without loading the 3D map; the 3D AtlasView (on hold) uses them too.
 import { Link } from '@tanstack/react-router';
 import { useEffect, useMemo, useState, type ReactNode, type RefObject } from 'react';
+import type { KnowledgeGraphNode } from '@schemas/index';
 import { Icon } from '../../components/ui';
+import { loadCompiledKnowledgeGraph } from '../../data/contentLoader';
 import { currentUser } from '../../lib/auth';
 import { getAllLessons, isVisibleForStudent } from '../../lib/storage';
 import { ARCHIPELAGOS, ARCHIPELAGO_DETAILS, KIND_COLORS, KIND_LABEL, LANDMARKS, PROVINCES, REGIONS } from './places';
@@ -257,9 +259,52 @@ export function AtlasDetailModal({
           return lessonsFor([unit!.id, ...inside.map((l) => l.id)], inside.flatMap((l) => l.lessonIds ?? []));
         })();
 
+  const [linkedKgEvents, setLinkedKgEvents] = useState<KnowledgeGraphNode[]>([]);
+
+  useEffect(() => {
+    let active = true;
+    loadCompiledKnowledgeGraph()
+      .then((kg) => {
+        if (!active) return;
+        const matchIds = new Set<string>([id]);
+        if (landmark) matchIds.add(landmark.provinceId);
+        if (arch) matchIds.add(arch.provinceId);
+
+        const locationNodeIds = new Set(
+          kg.nodes
+            .filter(
+              (n) =>
+                (n.deepLink.targetType === 'atlas' && matchIds.has(n.deepLink.id)) ||
+                (n.tags ?? []).some((t) => matchIds.has(t))
+            )
+            .map((n) => n.id)
+        );
+        const nodeById = new Map(kg.nodes.map((n) => [n.id, n]));
+        const related: KnowledgeGraphNode[] = [];
+        const seen = new Set<string>();
+
+        for (const edge of kg.edges) {
+          let other: KnowledgeGraphNode | undefined;
+          if (locationNodeIds.has(edge.source)) other = nodeById.get(edge.target);
+          else if (locationNodeIds.has(edge.target)) other = nodeById.get(edge.source);
+          if (other && other.type !== 'location' && !seen.has(other.id)) {
+            seen.add(other.id);
+            related.push(other);
+          }
+        }
+        setLinkedKgEvents(related.slice(0, 5));
+      })
+      .catch(() => {
+        if (active) setLinkedKgEvents([]);
+      });
+    return () => {
+      active = false;
+    };
+  }, [id, landmark, arch]);
+
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#140d08]/75 p-3 backdrop-blur-[3px]"
+      className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center bg-[#0A2920]/85 p-3"
       role="dialog"
       aria-modal="true"
       aria-labelledby="atlas-modal-title"
@@ -292,7 +337,7 @@ export function AtlasDetailModal({
             </h2>
             <p className="mt-0.5 text-sm font-medium muted">
               {landmark ? (
-                <button type="button" className="underline underline-offset-3 hover:text-ink" onClick={() => onChoose(landmark.provinceId)}>
+                <button type="button" className="min-h-[44px] py-1 underline underline-offset-3 hover:text-ink" onClick={() => onChoose(landmark.provinceId)}>
                   {subtitle}
                 </button>
               ) : (
@@ -302,7 +347,7 @@ export function AtlasDetailModal({
           </div>
           <button
             type="button"
-            className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-[#C59B47]/60 bg-[#F7F2E7] text-lg font-bold text-ink transition-colors hover:bg-[#C59B47]/20"
+            className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[#C59B47]/60 bg-[#F7F2E7] text-xl font-bold text-ink transition-colors hover:bg-[#C59B47]/20"
             aria-label="Đóng"
             onClick={onClose}
           >
@@ -437,16 +482,48 @@ export function AtlasDetailModal({
             )}
           </section>
 
+          {/* Cross-linked Historical Events from Knowledge Graph */}
+          {linkedKgEvents.length > 0 && (
+            <section
+              aria-label="Liên hệ sự kiện lịch sử tại địa danh này"
+              className="rounded-xl border border-[#0A2920]/25 bg-white p-4"
+            >
+              <h3 className="text-xs font-bold uppercase tracking-wider text-[#0A2920]">
+                Liên hệ sự kiện lịch sử tại địa danh này (Knowledge Graph)
+              </h3>
+              <ul className="mt-2.5 space-y-2">
+                {linkedKgEvents.map((ev) => (
+                  <li key={ev.id} className="rounded-lg border border-[#0A2920]/15 bg-[#F7F9F8] p-2.5 text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="font-bold text-[#0A2920]">{ev.label}</span>
+                      {ev.year && <span className="rounded bg-[#0A2920]/10 px-2 py-0.5 font-semibold text-[#0A2920]">{ev.year}</span>}
+                    </div>
+                    <p className="mt-1 leading-relaxed text-ink/90">{ev.summary}</p>
+                    {ev.deepLink.targetType === 'lesson' && (
+                      <Link
+                        to="/lesson/$id"
+                        params={{ id: ev.deepLink.id }}
+                        className="mt-1.5 inline-flex min-h-[44px] items-center font-semibold text-[#0A2920] underline underline-offset-2"
+                      >
+                        Mở bài học lịch sử liên quan →
+                      </Link>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {zoomedUrl && (
             <div
-              className="fixed inset-0 z-[60] flex items-center justify-center bg-black/90 p-4"
+              className="fixed inset-0 z-[var(--z-lightbox)] flex items-center justify-center bg-black/90 p-4"
               role="dialog"
               aria-label={`Ảnh phóng to: ${title}`}
               onClick={() => setZoomedUrl(null)}
             >
               <button
                 type="button"
-                className="absolute right-4 top-4 grid h-10 w-10 place-items-center rounded-full border border-[#C59B47] bg-[#1b130e] text-xl font-bold text-[#F7F2E7]"
+                className="absolute right-4 top-4 grid h-11 w-11 place-items-center rounded-full border border-[#C59B47] bg-[#1b130e] text-xl font-bold text-[#F7F2E7]"
                 aria-label="Đóng ảnh phóng to"
                 onClick={() => setZoomedUrl(null)}
               >

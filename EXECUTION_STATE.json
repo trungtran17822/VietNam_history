@@ -1,0 +1,171 @@
+{
+  "project": "cham-su",
+  "branch": "feat/scale-architecture-v1",
+  "stage": "10/10",
+  "updatedAt": "2026-12-11T23:58:30+07:00",
+  "baseline": {
+    "buildCommand": "npm run build",
+    "outputDirectory": "frontend/dist",
+    "totalDistKB": 27160.79,
+    "assetsDirKB": 9049.37,
+    "distFileCount": 365,
+    "initialJsGzipKB": {
+      "indexHtml": 121.1,
+      "classroomHtml": 111.0,
+      "budgetKB": 200
+    },
+    "largestLazyChunksKB": {
+      "silkMapThreeJs": 634.16,
+      "atlas": 234.35,
+      "landmarks": 125.9
+    },
+    "testsAtBaseline": {
+      "tsc": "pass",
+      "vitestUnit": "153/153 pass",
+      "backendUnit": "21/21 pass",
+      "atlasTests": "30/30 pass",
+      "bundleBudget": "pass"
+    }
+  },
+  "phases": {
+    "phase_0": {
+      "name": "Audit & Baseline",
+      "status": "completed",
+      "commitMessage": "chore(phase-0): audit repo baseline and init state tracker",
+      "completedAt": "2026-12-10T23:09:00+07:00"
+    },
+    "phase_1": {
+      "name": "Multi-Agent Specs & Feature Flags",
+      "status": "completed",
+      "commitMessage": "chore(phase-1): add multi-agent specs and feature flags",
+      "completedAt": "2026-12-10T23:11:00+07:00"
+    },
+    "phase_2": {
+      "name": "Contract-First Zod Schemas & Decouple PoC Content",
+      "status": "completed",
+      "commitMessage": "feat(phase-2): define zod schemas and decouple poc content to compiled json",
+      "completedAt": "2026-12-10T23:16:30+07:00"
+    },
+    "phase_3": {
+      "name": "CI/CD Guardrails & Load Simulation (350-500 CCU)",
+      "status": "completed",
+      "commitMessage": "chore(phase-3): add automated ci guardrails and load simulation script",
+      "completedAt": "2026-12-10T23:18:30+07:00"
+    },
+    "phase_4": {
+      "name": "Adaptive Rendering, Motion Optimization, Offline PWA & Zero-PII LAN Relay",
+      "status": "done",
+      "commitMessage": "feat(phase-4): add hardware probe motion engine sha256 offline pwa and zero-pii lan relay",
+      "completedAt": "2026-12-10T23:29:30+07:00"
+    },
+    "phase_5": {
+      "name": "Edge-AI Worker, RAM Time-Multiplexing, Int8 Semantic Index, On-Device TTS & FSRS Review",
+      "status": "done",
+      "commitMessage": "feat(phase-5): add edge-ai worker ram time-multiplexing int8 index on-device tts and fsrs review",
+      "completedAt": "2026-12-10T23:39:00+07:00"
+    },
+    "phase_6": {
+      "name": "Teacher Co-Pilot, Micro-Rubric, 3-Tier QA Funnel, Content Compiler & Asset Compressor",
+      "status": "done",
+      "commitMessage": "feat(phase-6): add teacher copilot micro-rubric qa funnel content compiler and asset compressor",
+      "completedAt": "2026-12-10T23:46:30+07:00"
+    },
+    "phase_7": {
+      "name": "Final Technical Audit, Zero-TODO Check & Full Verification",
+      "status": "done",
+      "commitMessage": "docs(phase-7-8): finalize full audit verification report and dev handover",
+      "completedAt": "2026-12-10T23:50:00+07:00"
+    },
+    "phase_8": {
+      "name": "Dev Handover, Field Test Playbook & Release Readiness (Local Lock)",
+      "status": "done",
+      "commitMessage": "docs(phase-7-8): finalize full audit verification report and dev handover",
+      "completedAt": "2026-12-10T23:50:00+07:00"
+    },
+    "phase_9": {
+      "name": "Closing the Final 15%: LLM Compiler CLI, QA Tier 2/3, Edge-AI Runtime & Adversarial Tests",
+      "status": "done",
+      "commitMessage": "feat(phase-9): complete llm compiler cli qa tier-2-3 edge-ai runtime and adversarial test suite",
+      "completedAt": "2026-12-11T00:13:00+07:00"
+    },
+    "9": {
+      "status": "done",
+      "commit": "feat(phase-9): complete llm compiler cli qa tier-2-3 edge-ai runtime and adversarial test suite",
+      "completedAt": "2026-12-11T00:13:00+07:00"
+    },
+    "phase_10": {
+      "name": "Field-Ready LAN & Realistic Load Hardening",
+      "status": "done",
+      "commitMessage": "feat(phase-10): add pure-js sha256 lan fallback qr teacher launcher zlib compression and classroom load profile",
+      "completedAt": "2026-12-11T23:12:00+07:00"
+    },
+    "10": "done",
+    "phase_11": {
+      "name": "Physical Asset Compression & Bundle Diet",
+      "status": "done",
+      "commitMessage": "perf(phase-11): compress heavy media assets deduplicate dist and optimize lazy chunk splitting",
+      "completedAt": "2026-12-11T23:25:00+07:00"
+    },
+    "11": "done",
+    "phase_12": {
+      "name": "Mobile/iPad UX Polish, HITL Review Workflow & Geography Grade 9 Depth",
+      "status": "done",
+      "commitMessage": "feat(phase-12): polish mobile ipad ux add hitl teacher review workflow and enrich grade-9 geography",
+      "completedAt": "2026-12-11T23:35:00+07:00"
+    },
+    "12": "done",
+    "phase_13": {
+      "name": "100-Case AI Eval Harness, Real-Device Telemetry Collector & Final Technical Dossier",
+      "status": "done",
+      "commitMessage": "feat(phase-13): add 100-case ai eval harness real-device benchmark runner and final technical dossier",
+      "completedAt": "2026-12-11T23:58:30+07:00"
+    },
+    "13": "done"
+  },
+  "finalVerification": {
+    "verifyAll": "pass (exit 0)",
+    "verifyAdversarial": "6/6 pass",
+    "verifyEval100": "PASS (G1 Top-1=98%, Top-3=100%, Citation=100%, p95=2.94ms; G2 CacheHit=100%, ZeroLLM=100%; G3 Refusal=100%, Sovereignty=100%)",
+    "verifyEdgeContract": "pass (0 leaks, 100% SHA-256 & eval sync)",
+    "vitestUnit": "179/179 pass (17 files)",
+    "backendUnit": "21/21 pass",
+    "atlasTests": "30/30 pass",
+    "groundingAudit": "4/4 SGK Grade 9 pass",
+    "mjsSyntaxCheck": "all pass",
+    "todoStubCount": 0,
+    "toolsOrApiImportInFrontend": 0,
+    "backdropBlurCount": 0,
+    "initialJsGzipKB": {
+      "indexHtml": 121.3,
+      "classroomHtml": 115.4,
+      "budgetKB": 200
+    },
+    "payloadSizesKB": {
+      "knowledgeGraph": 97.15,
+      "semanticIndexInt8": 168.40,
+      "ttsManifestScenes": 46,
+      "compiledManifestFiles": 15,
+      "totalDist": 21013.45,
+      "totalDistEstGzip": 17960.96,
+      "assetsDir": 2751.25,
+      "lessonPageChunkRaw": 39.44,
+      "silkMapAppChunkRaw": 85.67,
+      "vendorThreeLazyChunkRaw": 535.02
+    },
+    "lanRelayPhase10": {
+      "atlasCompressionSavedPct": 83.9,
+      "classroomLoad100Ccu": "510/510 ok (0% err), p50=40.5ms, p95=74.7ms, 8.20MB vs 40.16MB (-79.6%)",
+      "classroomLoad350Ccu": "1785/1785 ok (0% err), p50=120.8ms, p95=246.4ms, 28.72MB vs 140.56MB (-79.6%)"
+    },
+    "phase11BundleDiet": {
+      "totalDistBeforeMB": 27.86,
+      "totalDistAfterMB": 20.46,
+      "totalDistSavedMB": 7.40,
+      "assetsDirBeforeMB": 9.19,
+      "assetsDirAfterMB": 2.63,
+      "assetsDirSavedPct": 71.4,
+      "overBudgetMediaFiles": 0,
+      "brokenAssetLinks": 0
+    }
+  }
+}

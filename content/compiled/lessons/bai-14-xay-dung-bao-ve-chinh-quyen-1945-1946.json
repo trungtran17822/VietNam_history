@@ -1,0 +1,2188 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+  "title": "Bài 14. Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946)",
+  "grade": "Khối 9",
+  "textbook": "Lịch sử và Địa lí 9 – Chân trời sáng tạo, Chương 4, Bài 14, trang 69–73 (NXB Giáo dục Việt Nam)",
+  "era": "1945–1946",
+  "revision": 2,
+  "timeline": [
+    {
+      "year": "2 – 9 – 1945",
+      "event": "Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn",
+      "sectionId": "sec-3",
+      "timeLabel": "2 – 9 – 1945"
+    },
+    {
+      "year": "3 – 9 – 1945",
+      "event": "Phiên họp đầu tiên của Chính phủ đề ra các công việc cấp bách của Nhà nước Việt Nam Dân chủ Cộng hoà",
+      "sectionId": "sec-1",
+      "timeLabel": "3 – 9 – 1945"
+    },
+    {
+      "year": "8 – 9 – 1945",
+      "event": "Chủ tịch Hồ Chí Minh kí sắc lệnh thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ",
+      "sectionId": "sec-2",
+      "timeLabel": "8 – 9 – 1945"
+    },
+    {
+      "year": "23 – 9 – 1945",
+      "event": "Quân Pháp được quân Anh tiếp tay đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ, mở đầu cuộc chiến tranh xâm lược Việt Nam lần thứ hai; nhân dân Nam Bộ đứng lên kháng chiến",
+      "sectionId": "sec-3",
+      "timeLabel": "23 – 9 – 1945"
+    },
+    {
+      "year": "1 – 10 – 1945",
+      "event": "Đoàn quân Nam tiến từ ga Hàng Cỏ (Hà Nội) lên đường chi viện mặt trận Nam Bộ",
+      "sectionId": "sec-3",
+      "timeLabel": "Tháng 10 – 1945"
+    },
+    {
+      "year": "6 – 1 – 1946",
+      "event": "Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia",
+      "sectionId": "sec-1",
+      "timeLabel": "6 – 1 – 1946"
+    },
+    {
+      "year": "Tháng 2 – 1946",
+      "event": "Hiệp ước Hoa – Pháp được kí kết, Pháp nhượng quyền lợi kinh tế cho Trung Hoa Dân quốc để đưa quân ra Bắc",
+      "sectionId": "sec-4",
+      "timeLabel": "Tháng 2 – 1946"
+    },
+    {
+      "year": "6 – 3 – 1946",
+      "event": "Chính phủ Việt Nam kí với Pháp bản Hiệp định Sơ bộ theo sách lược \"hoà để tiến\", đẩy quân Trung Hoa Dân quốc về nước",
+      "sectionId": "sec-4",
+      "timeLabel": "6 – 3 – 1946"
+    },
+    {
+      "year": "Tháng 3 – 1946",
+      "event": "Quốc hội thông qua danh sách Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch",
+      "sectionId": "sec-1",
+      "timeLabel": "Tháng 3 – 1946"
+    },
+    {
+      "year": "Tháng 5 – 1946",
+      "event": "Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam",
+      "sectionId": "sec-1",
+      "timeLabel": "Tháng 5 – 1946"
+    },
+    {
+      "year": "14 – 9 – 1946",
+      "event": "Tại Pa-ri, Chủ tịch Hồ Chí Minh kí Tạm ước Việt – Pháp để tranh thủ thêm thời gian chuẩn bị lực lượng",
+      "sectionId": "sec-4",
+      "timeLabel": "14 – 9 – 1946"
+    },
+    {
+      "year": "Tháng 11 – 1946",
+      "event": "Quốc hội ban hành Hiến pháp đầu tiên của Việt Nam; Chính phủ phát hành tiền Việt Nam",
+      "sectionId": "sec-1",
+      "timeLabel": "Tháng 11 – 1946"
+    }
+  ],
+  "scenes3D": [],
+  "fallback2D": {
+    "mode": "timeline_documentary",
+    "coverImage": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+    "summary": "Trong hơn một năm đầu sau Cách mạng tháng Tám (từ tháng 9 – 1945 đến tháng 12 – 1946), nước Việt Nam Dân chủ Cộng hoà đứng trước tình thế \"sơn hà nguy biến\" với nạn đói, nạn dốt, ngân khố trống rỗng và thù trong giặc ngoài. Chính phủ do Chủ tịch Hồ Chí Minh đứng đầu đã củng cố chính quyền dân chủ, diệt giặc đói, giặc dốt, phát động toàn quốc chi viện Nam Bộ kháng chiến và thực hiện sách lược ngoại giao \"hoà để tiến\" đầy khéo léo.",
+    "stepImages": [
+      "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+      "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+      "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+      "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp"
+    ],
+    "status": "draft_needs_hitl"
+  },
+  "proceduralPov": {
+    "scenes": [
+      {
+        "id": "b14-c1-b1",
+        "order": 0,
+        "timeLabel": "Tháng 8 – 9 – 1945",
+        "title": "Chương 1 · Nguyên nhân: Đất nước trong tình thế \"sơn hà nguy biến\"",
+        "visualCue": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 3 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân.",
+        "chapterCheckpoint": {
+          "prompt": "Sau Cách mạng tháng Tám năm 1945, quân đội nước nào vào giải giáp quân Nhật ở phía bắc và phía nam vĩ tuyến 16 tại Việt Nam? (Gợi ý thảo luận lớp học sau Chương 1. 1. Xây dựng và củng cố chính quyền)",
+          "discussionHint": "Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân Anh – Pháp ở phía nam, nạn đói, ngân khố trống rỗng và 90% dân số mù chữ.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+          "estimatedMinutes": 2
+        }
+      },
+      {
+        "id": "b14-c1-b2",
+        "order": 1,
+        "timeLabel": "3 – 9 – 1945 đến 6 – 1 – 1946",
+        "title": "Chương 1 · Diễn biến: Tổng tuyển cử và dựng nền pháp lí đầu tiên",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng 23 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng.",
+        "chapterCheckpoint": {
+          "prompt": "Sự kiện nào ngày 6 – 1 – 1946 đánh dấu bước ngoặt quan trọng trong việc xây dựng cơ sở pháp lí của Nhà nước Việt Nam Dân chủ Cộng hoà? (Gợi ý thảo luận lớp học sau Chương 2. 2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính)",
+          "discussionHint": "Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng chiến; tháng 11 – 1946 ban hành Hiến pháp đầu tiên.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+          "estimatedMinutes": 2
+        }
+      },
+      {
+        "id": "b14-c1-b3",
+        "order": 2,
+        "timeLabel": "Tháng 3 – 11 – 1946",
+        "title": "Chương 1 · Hậu quả: Hiến pháp đầu tiên và Quân đội Quốc gia ra đời",
+        "visualCue": "atlas/photos/cot-co-ha-noi/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 2 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân.",
+        "chapterCheckpoint": {
+          "prompt": "Trong phong trào giải quyết khó khăn tài chính năm 1945, nhà tư sản yêu nước Trịnh Văn Bô đã đóng góp tiêu biểu nào cho Chính phủ Cách mạng lâm thời? (Gợi ý thảo luận lớp học sau Chương 3. 3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ)",
+          "discussionHint": "Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân.",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+          "estimatedMinutes": 1
+        }
+      },
+      {
+        "id": "b14-c2-b1",
+        "order": 3,
+        "timeLabel": "Tháng 9 – 1945",
+        "title": "Chương 2 · Nguyên nhân: Ba thứ giặc đe doạ vận mệnh non trẻ",
+        "visualCue": "atlas/photos/ben-nha-rong/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 3 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài).",
+        "chapterCheckpoint": {
+          "prompt": "Biện pháp nào sau đây thuộc giải pháp lâu dài của Chính phủ nhằm giải quyết tận gốc nạn đói sau Cách mạng tháng Tám năm 1945? (Gợi ý thảo luận lớp học sau Chương 4. 4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền)",
+          "discussionHint": "Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "estimatedMinutes": 1
+        }
+      },
+      {
+        "id": "b14-c2-b2",
+        "order": 4,
+        "timeLabel": "8 – 9 – 1945 đến 1 – 1946",
+        "title": "Chương 2 · Diễn biến: Hũ gạo cứu đói, Tuần lễ vàng và Bình dân học vụ",
+        "visualCue": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 11 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946))",
+          "discussionHint": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "estimatedMinutes": 1
+        }
+      },
+      {
+        "id": "b14-c2-b3",
+        "order": 5,
+        "timeLabel": "Tháng 11 – 1946",
+        "title": "Chương 2 · Hậu quả: Đẩy lùi nạn đói, phát hành tiền Việt Nam và nâng cao dân trí",
+        "visualCue": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 11 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946))",
+          "discussionHint": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "estimatedMinutes": 1
+        }
+      },
+      {
+        "id": "b14-c3-b1",
+        "order": 6,
+        "timeLabel": "2 – 9 đến 23 – 9 – 1945",
+        "title": "Chương 3 · Nguyên nhân: Tiếng súng thực dân Pháp nổ ra ở Sài Gòn",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 11 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946))",
+          "discussionHint": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "estimatedMinutes": 1
+        }
+      },
+      {
+        "id": "b14-c3-b2",
+        "order": 7,
+        "timeLabel": "Cuối tháng 9 – 10 – 1945",
+        "title": "Chương 3 · Diễn biến: Nam Bộ bao vây địch và đoàn quân Nam tiến rời ga Hàng Cỏ",
+        "visualCue": "atlas/photos/cot-co-ha-noi/0.webp",
+        "durationSec": 13,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 11 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946))",
+          "discussionHint": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "estimatedMinutes": 1
+        }
+      },
+      {
+        "id": "b14-c3-b3",
+        "order": 8,
+        "timeLabel": "Cuối năm 1945",
+        "title": "Chương 3 · Hậu quả: Phá bước tiến ban đầu của Pháp và kết nối Bắc – Nam một lòng",
+        "visualCue": "atlas/photos/ben-nha-rong/0.webp",
+        "durationSec": 11,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 11 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946))",
+          "discussionHint": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "estimatedMinutes": 1
+        }
+      },
+      {
+        "id": "b14-c4-b1",
+        "order": 9,
+        "timeLabel": "Tháng 2 – 1946",
+        "title": "Chương 4 · Nguyên nhân: Hiệp ước Hoa – Pháp và thế gọng kìm thù trong giặc ngoài",
+        "visualCue": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 11 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946))",
+          "discussionHint": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "estimatedMinutes": 1
+        }
+      },
+      {
+        "id": "b14-c4-b2",
+        "order": 10,
+        "timeLabel": "6 – 3 đến 14 – 9 – 1946",
+        "title": "Chương 4 · Diễn biến: Sách lược \"hoà để tiến\", Hiệp định Sơ bộ và Tạm ước Pa-ri",
+        "visualCue": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+        "durationSec": 14,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 11 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946))",
+          "discussionHint": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "estimatedMinutes": 1
+        }
+      },
+      {
+        "id": "b14-c4-b3",
+        "order": 11,
+        "timeLabel": "Cuối năm 1946",
+        "title": "Chương 4 · Hậu quả: Đẩy quân Trung Hoa Dân quốc về nước, giữ vững thời gian vàng",
+        "visualCue": "atlas/photos/hoang-thanh-thang-long/0.webp",
+        "durationSec": 12,
+        "status": "draft_needs_hitl",
+        "quickSummaryNarration": "Khép lại chặng Tháng 11 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+        "chapterCheckpoint": {
+          "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946))",
+          "discussionHint": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+          "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "estimatedMinutes": 1
+        }
+      }
+    ],
+    "cameraKeyframes": [
+      {
+        "sceneId": "b14-c1-b1",
+        "timeSec": 0,
+        "zoom": 1.02,
+        "panX": -0.06,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c1-b2",
+        "timeSec": 12,
+        "zoom": 1.08,
+        "panX": 0.04,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c1-b3",
+        "timeSec": 25,
+        "zoom": 1.04,
+        "panX": -0.03,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c2-b1",
+        "timeSec": 37,
+        "zoom": 1.05,
+        "panX": 0.05,
+        "panY": -0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c2-b2",
+        "timeSec": 49,
+        "zoom": 1.1,
+        "panX": -0.04,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c2-b3",
+        "timeSec": 63,
+        "zoom": 1.03,
+        "panX": 0.06,
+        "panY": -0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c3-b1",
+        "timeSec": 75,
+        "zoom": 1.09,
+        "panX": -0.05,
+        "panY": 0.03,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c3-b2",
+        "timeSec": 87,
+        "zoom": 1.06,
+        "panX": 0.04,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c3-b3",
+        "timeSec": 100,
+        "zoom": 1.02,
+        "panX": -0.02,
+        "panY": 0.01,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c4-b1",
+        "timeSec": 111,
+        "zoom": 1.07,
+        "panX": 0.05,
+        "panY": 0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c4-b2",
+        "timeSec": 123,
+        "zoom": 1.11,
+        "panX": -0.06,
+        "panY": -0.02,
+        "easing": "ken_burns"
+      },
+      {
+        "sceneId": "b14-c4-b3",
+        "timeSec": 137,
+        "zoom": 1.04,
+        "panX": 0.02,
+        "panY": 0,
+        "easing": "ken_burns"
+      }
+    ],
+    "subtitles": [
+      {
+        "sceneId": "b14-c1-b1",
+        "startSec": 0,
+        "endSec": 12,
+        "text": "Tôi là Nguyễn Minh Khôi, phóng viên trẻ của báo Cứu Quốc tại Hà Nội. Mùa thu năm 1945, khi niềm vui Độc lập còn chưa kịp lắng, tôi ghi chép trong sổ tay cảnh nước nhà đứng trước tình thế \"sơn hà nguy biến\": phía bắc vĩ tuyến 16 có quân Trung Hoa Dân quốc cùng tay sai lăm le lật đổ chính quyền, phía nam quân Anh mở đường cho thực dân Pháp trở lại."
+      },
+      {
+        "sceneId": "b14-c1-b2",
+        "startSec": 12,
+        "endSec": 25,
+        "text": "Từ phiên họp đầu tiên ngày 3 – 9 – 1945, Chính phủ lập tức vạch ra những việc cấp bách nhất. Sáng ngày 6 – 1 – 1946, tôi hoà vào dòng người đi bỏ phiếu Tổng tuyển cử bầu Quốc hội khoá I; hơn 90% cử tri cả nước đã tự tay chọn đại biểu của mình, khiến tờ số đặc biệt của báo Quốc hội phát hành hết veo ngay từ sớm."
+      },
+      {
+        "sceneId": "b14-c1-b3",
+        "startSec": 25,
+        "endSec": 37,
+        "text": "Nhờ lá phiếu dân chủ ấy, tháng 3 – 1946 Quốc hội thông qua Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch, rồi tháng 11 – 1946 ban hành bản Hiến pháp đầu tiên. Cùng lúc, Việt Nam Giải phóng quân chuyển thành Vệ quốc đoàn và đến tháng 5 – 1946 mang tên Quân đội Quốc gia Việt Nam, bên cạnh hàng vạn dân quân tự vệ khắp thôn xã."
+      },
+      {
+        "sceneId": "b14-c2-b1",
+        "startSec": 37,
+        "endSec": 49,
+        "text": "Đi dọc những con phố Hà Nội mùa thu 1945, tôi tận mắt chứng kiến di sản nặng nề của chế độ cũ: nông nghiệp mất mùa khiến nguy cơ nạn đói mới rình rập, ngân khố quốc gia trống rỗng, và tới 90% đồng bào chưa biết đọc, biết viết."
+      },
+      {
+        "sceneId": "b14-c2-b2",
+        "startSec": 49,
+        "endSec": 63,
+        "text": "Chính phủ phát động phong trào \"nhường cơm sẻ áo\", lập hũ gạo cứu đói, tăng gia sản xuất, xoá thuế thân; đại biểu Ngô Tử Hạ dẫn đoàn cứu tế đi quyên góp gạo từng nhà. Trong \"Quỹ độc lập\" và \"Tuần lễ vàng\", tôi chứng kiến nhà tư sản yêu nước Trịnh Văn Bô – chủ ngôi nhà số 48 phố Hàng Ngang – ủng hộ tới 5 147 lạng vàng. Sau sắc lệnh ngày 8 – 9 – 1945, các lớp Bình dân học vụ sáng đèn khắp phố phường."
+      },
+      {
+        "sceneId": "b14-c2-b3",
+        "startSec": 63,
+        "endSec": 75,
+        "text": "Nhờ lòng dân đồng thuận, nạn đói từng bước bị đẩy lùi và sản xuất nông nghiệp phục hồi. Tháng 11 – 1946, tôi cầm trên tay tờ tiền Việt Nam mới phát hành — biểu tượng chủ quyền tài chính. Các trường phổ thông, đại học khai giảng từ tháng 9 – 1945 theo tinh thần dân tộc, dân chủ, hiện thực hoá lời Bác Hồ rằng \"một dân tộc dốt là một dân tộc yếu\"."
+      },
+      {
+        "sceneId": "b14-c3-b1",
+        "startSec": 75,
+        "endSec": 87,
+        "text": "Tin điện từ miền Nam gửi ra toà soạn khiến chúng tôi thắt lòng: ngay ngày 2 – 9 – 1945, thực dân Pháp đã xả súng vào đoàn người mít tinh mừng Độc lập ở Sài Gòn – Chợ Lớn. Rạng sáng 23 – 9 – 1945, được quân Anh tiếp tay, quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ, mở đầu cuộc xâm lược Việt Nam lần thứ hai."
+      },
+      {
+        "sceneId": "b14-c3-b2",
+        "startSec": 87,
+        "endSec": 100,
+        "text": "Đáp lại Lời kêu gọi của Uỷ ban kháng chiến Nam Bộ ngày 23 – 9 – 1945, đồng bào Sài Gòn – Chợ Lớn đóng cửa công sở, trường học, nhà máy, cắt điện nước, tập kích sân bay Tân Sơn Nhất và đánh phá tàu Pháp tại bến Sài Gòn. Sáng ngày 1 – 10 – 1945, tôi có mặt tại ga Hàng Cỏ ghi lại khoảnh khắc xúc động khi đơn vị Nam tiến đầu tiên lên tàu chi viện miền Nam."
+      },
+      {
+        "sceneId": "b14-c3-b3",
+        "startSec": 100,
+        "endSec": 111,
+        "text": "Khi Pháp mở rộng đánh chiếm Nam Bộ và Nam Trung Bộ trong tháng 10 – 1945, phong trào toàn quốc ủng hộ Nam Bộ kháng chiến đã kết nối cả đất nước thành một khối thống nhất. Cuộc chiến đấu kiên cường của quân dân Nam Bộ đã giáng đòn cảnh cáo vào dã tâm xâm lược của thực dân Pháp."
+      },
+      {
+        "sceneId": "b14-c4-b1",
+        "startSec": 111,
+        "endSec": 123,
+        "text": "Bước sang tháng 2 – 1946, toà soạn nhận tin chấn động: Pháp và Trung Hoa Dân quốc kí Hiệp ước Hoa – Pháp, theo đó Pháp nhượng một số quyền lợi kinh tế để đổi lấy quyền đưa quân ra miền Bắc. Trước thế gọng kìm đó, nếu đánh cùng lúc nhiều kẻ thù sẽ vô cùng bất lợi cho chính quyền non trẻ."
+      },
+      {
+        "sceneId": "b14-c4-b2",
+        "startSec": 123,
+        "endSec": 137,
+        "text": "Chính phủ đã chọn sách lược \"hoà để tiến\" đầy bản lĩnh: ngày 6 – 3 – 1946 kí bản Hiệp định Sơ bộ với Pháp. Khi quan hệ Việt – Pháp tiếp tục căng thẳng, Chủ tịch Hồ Chí Minh sang thăm chính thức nước Pháp, đối thoại hoà bình với Thủ tướng Pháp G. Bi-đôn ngày 2 – 7 – 1946 và kí Tạm ước Việt – Pháp tại Pa-ri ngày 14 – 9 – 1946."
+      },
+      {
+        "sceneId": "b14-c4-b3",
+        "startSec": 137,
+        "endSec": 149,
+        "text": "Gấp lại cuốn sổ phóng sự cuối năm 1946, tôi hiểu sâu sắc giá trị của nước cờ ngoại giao ấy: chúng tôi đã đẩy được quân Trung Hoa Dân quốc về nước, tránh phải đối phó cùng lúc với nhiều kẻ thù và tranh thủ thêm những tháng ngày quý giá để củng cố lực lượng trước thử thách mới."
+      }
+    ],
+    "narrationText": "Tôi là Nguyễn Minh Khôi, phóng viên trẻ của báo Cứu Quốc tại Hà Nội. Mùa thu năm 1945, khi niềm vui Độc lập còn chưa kịp lắng, tôi ghi chép trong sổ tay cảnh nước nhà đứng trước tình thế \"sơn hà nguy biến\": phía bắc vĩ tuyến 16 có quân Trung Hoa Dân quốc cùng tay sai lăm le lật đổ chính quyền, phía nam quân Anh mở đường cho thực dân Pháp trở lại.\n\nTừ phiên họp đầu tiên ngày 3 – 9 – 1945, Chính phủ lập tức vạch ra những việc cấp bách nhất. Sáng ngày 6 – 1 – 1946, tôi hoà vào dòng người đi bỏ phiếu Tổng tuyển cử bầu Quốc hội khoá I; hơn 90% cử tri cả nước đã tự tay chọn đại biểu của mình, khiến tờ số đặc biệt của báo Quốc hội phát hành hết veo ngay từ sớm. Nhờ lá phiếu dân chủ ấy, tháng 3 – 1946 Quốc hội thông qua Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch, rồi tháng 11 – 1946 ban hành bản Hiến pháp đầu tiên. Cùng lúc, Việt Nam Giải phóng quân chuyển thành Vệ quốc đoàn và đến tháng 5 – 1946 mang tên Quân đội Quốc gia Việt Nam, bên cạnh hàng vạn dân quân tự vệ khắp thôn xã.\n\nĐi dọc những con phố Hà Nội mùa thu 1945, tôi tận mắt chứng kiến di sản nặng nề của chế độ cũ: nông nghiệp mất mùa khiến nguy cơ nạn đói mới rình rập, ngân khố quốc gia trống rỗng, và tới 90% đồng bào chưa biết đọc, biết viết. Chính phủ phát động phong trào \"nhường cơm sẻ áo\", lập hũ gạo cứu đói, tăng gia sản xuất, xoá thuế thân; đại biểu Ngô Tử Hạ dẫn đoàn cứu tế đi quyên góp gạo từng nhà. Trong \"Quỹ độc lập\" và \"Tuần lễ vàng\", tôi chứng kiến nhà tư sản yêu nước Trịnh Văn Bô – chủ ngôi nhà số 48 phố Hàng Ngang – ủng hộ tới 5 147 lạng vàng. Sau sắc lệnh ngày 8 – 9 – 1945, các lớp Bình dân học vụ sáng đèn khắp phố phường. Nhờ lòng dân đồng thuận, nạn đói từng bước bị đẩy lùi, tháng 11 – 1946 tiền Việt Nam được phát hành, và trường học các cấp khai giảng từ tháng 9 – 1945 theo tinh thần dân tộc, dân chủ.\n\nTin điện từ miền Nam gửi ra toà soạn khiến chúng tôi thắt lòng: ngay ngày 2 – 9 – 1945, thực dân Pháp đã xả súng vào đoàn người mít tinh mừng Độc lập ở Sài Gòn – Chợ Lớn. Rạng sáng 23 – 9 – 1945, được quân Anh tiếp tay, quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ, mở đầu cuộc xâm lược Việt Nam lần thứ hai. Đáp lại Lời kêu gọi của Uỷ ban kháng chiến Nam Bộ ngày 23 – 9 – 1945, đồng bào Sài Gòn – Chợ Lớn đóng cửa công sở, trường học, nhà máy, cắt điện nước, tập kích sân bay Tân Sơn Nhất và đánh phá tàu Pháp tại bến Sài Gòn. Sáng ngày 1 – 10 – 1945, tôi có mặt tại ga Hàng Cỏ ghi lại khoảnh khắc đơn vị Nam tiến lên tàu chi viện miền Nam.\n\nBước sang tháng 2 – 1946, Pháp và Trung Hoa Dân quốc kí Hiệp ước Hoa – Pháp để Pháp đưa quân ra Bắc. Chính phủ đã chọn sách lược \"hoà để tiến\": ngày 6 – 3 – 1946 kí Hiệp định Sơ bộ với Pháp, đẩy quân Trung Hoa Dân quốc về nước. Khi quan hệ Việt – Pháp căng thẳng, Chủ tịch Hồ Chí Minh đối thoại hoà bình với Thủ tướng Pháp G. Bi-đôn ngày 2 – 7 – 1946 và kí Tạm ước Việt – Pháp tại Pa-ri ngày 14 – 9 – 1946, tranh thủ thêm thời gian quý giá để chuẩn bị lực lượng cho cuộc kháng chiến lâu dài.",
+    "status": "draft_needs_hitl"
+  },
+  "checkpoints": [
+    {
+      "id": "b14-q1",
+      "prompt": "Sau Cách mạng tháng Tám năm 1945, quân đội nước nào vào giải giáp quân Nhật ở phía bắc và phía nam vĩ tuyến 16 tại Việt Nam?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b14-q1-a",
+          "text": "Phía bắc là quân Trung Hoa Dân quốc; phía nam là quân Anh",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 69: phía bắc vĩ tuyến 16 là quân Trung Hoa Dân quốc cùng tay sai; phía nam là quân Anh mở đường cho thực dân Pháp quay lại chiếm Nam Bộ."
+        },
+        {
+          "id": "b14-q1-b",
+          "text": "Phía bắc là quân Anh; phía nam là quân Trung Hoa Dân quốc",
+          "isCorrect": false,
+          "explanation": "Đảo ngược khu vực: quân Trung Hoa Dân quốc vào phía bắc vĩ tuyến 16, còn quân Anh vào phía nam."
+        },
+        {
+          "id": "b14-q1-c",
+          "text": "Phía bắc là quân Liên Xô; phía nam là quân Mỹ",
+          "isCorrect": false,
+          "explanation": "Theo SGK tr. 69, lực lượng phe Đồng minh vào giải giáp quân Nhật ở Việt Nam là quân Trung Hoa Dân quốc (phía bắc) và quân Anh (phía nam)."
+        },
+        {
+          "id": "b14-q1-d",
+          "text": "Cả hai miền đều do quân Pháp trực tiếp giải giáp quân Nhật",
+          "isCorrect": false,
+          "explanation": "Quân Pháp không phải lực lượng danh nghĩa giải giáp mà dựa vào quân Anh mở đường ở phía nam và Hiệp ước Hoa – Pháp ở phía bắc để quay lại xâm lược."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b14-q2",
+      "prompt": "Sự kiện nào ngày 6 – 1 – 1946 đánh dấu bước ngoặt quan trọng trong việc xây dựng cơ sở pháp lí của Nhà nước Việt Nam Dân chủ Cộng hoà?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-1",
+      "options": [
+        {
+          "id": "b14-q2-a",
+          "text": "Kí Hiệp định Sơ bộ Việt – Pháp",
+          "isCorrect": false,
+          "explanation": "Hiệp định Sơ bộ được kí vào ngày 6 – 3 – 1946, không phải ngày 6 – 1 – 1946."
+        },
+        {
+          "id": "b14-q2-b",
+          "text": "Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 70: ngày 6 – 1 – 1946, cuộc Tổng tuyển cử bầu đại biểu Quốc hội diễn ra trên cả nước với hơn 90% cử tri tham gia."
+        },
+        {
+          "id": "b14-q2-c",
+          "text": "Quốc hội ban hành bản Hiến pháp đầu tiên của Việt Nam",
+          "isCorrect": false,
+          "explanation": "Hiến pháp đầu tiên được Quốc hội ban hành vào tháng 11 – 1946, sau cuộc Tổng tuyển cử ngày 6 – 1 – 1946."
+        },
+        {
+          "id": "b14-q2-d",
+          "text": "Đổi tên Vệ quốc đoàn thành Quân đội Quốc gia Việt Nam",
+          "isCorrect": false,
+          "explanation": "Sự kiện đổi tên thành Quân đội Quốc gia Việt Nam diễn ra vào tháng 5 – 1946."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b14-q3",
+      "prompt": "Trong phong trào giải quyết khó khăn tài chính năm 1945, nhà tư sản yêu nước Trịnh Văn Bô đã đóng góp tiêu biểu nào cho Chính phủ Cách mạng lâm thời?",
+      "type": "multiple_choice",
+      "bloomLevel": "remember",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b14-q3-a",
+          "text": "Đứng đầu đoàn cứu tế gạo của Quốc hội khoá I",
+          "isCorrect": false,
+          "explanation": "Trưởng hội đoàn cứu tế, cứu đói của Quốc hội khoá I là đại biểu Quốc hội Ngô Tử Hạ (SGK tr. 70)."
+        },
+        {
+          "id": "b14-q3-b",
+          "text": "Phụ trách Nha Bình dân học vụ toàn quốc",
+          "isCorrect": false,
+          "explanation": "Nha Bình dân học vụ là cơ quan chống nạn mù chữ thành lập ngày 8 – 9 – 1945, không phải lĩnh vực đóng góp được nêu về ông Trịnh Văn Bô."
+        },
+        {
+          "id": "b14-q3-c",
+          "text": "Ủng hộ 5 147 lạng vàng trong \"Tuần lễ vàng\"",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 71: ông Trịnh Văn Bô (chủ nhà số 48 phố Hàng Ngang) đã ủng hộ Chính phủ Cách mạng lâm thời 5 147 lạng vàng trong \"Tuần lễ vàng\"."
+        },
+        {
+          "id": "b14-q3-d",
+          "text": "Chế tạo vũ khí tại công binh xưởng ở chiến khu",
+          "isCorrect": false,
+          "explanation": "SGK tr. 71 giới thiệu Trịnh Văn Bô là nhà tư sản yêu nước ủng hộ 5 147 lạng vàng cho \"Tuần lễ vàng\"."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b14-q4",
+      "prompt": "Biện pháp nào sau đây thuộc giải pháp lâu dài của Chính phủ nhằm giải quyết tận gốc nạn đói sau Cách mạng tháng Tám năm 1945?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-2",
+      "options": [
+        {
+          "id": "b14-q4-a",
+          "text": "Phát động phong trào \"nhường cơm sẻ áo\" và lập hũ gạo cứu đói",
+          "isCorrect": false,
+          "explanation": "Đây là biện pháp cấp bách trước mắt để cứu người dân qua cơn đói ngay lập tức (SGK tr. 70)."
+        },
+        {
+          "id": "b14-q4-b",
+          "text": "Đẩy mạnh tăng gia sản xuất, giảm tô, xoá bỏ thuế thân và chia lại ruộng đất công công bằng",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 71: đây là các biện pháp lâu dài giúp phục hồi sản xuất nông nghiệp và đẩy lùi nạn đói bền vững."
+        },
+        {
+          "id": "b14-q4-c",
+          "text": "Thành lập Nha Bình dân học vụ và mở lớp học buổi tối",
+          "isCorrect": false,
+          "explanation": "Đây là biện pháp diệt \"giặc dốt\", không phải biện pháp giải quyết nạn đói."
+        },
+        {
+          "id": "b14-q4-d",
+          "text": "Tổ chức đoàn tàu điện chở gạo cứu trợ thiên tai",
+          "isCorrect": false,
+          "explanation": "Chở gạo cứu trợ là hoạt động cứu tế trước mắt tại các vùng bị thiên tai."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b14-q5",
+      "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết?",
+      "type": "multiple_choice",
+      "bloomLevel": "understand",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b14-q5-a",
+          "text": "Để đẩy quân Trung Hoa Dân quốc về nước, tránh phải đối phó cùng lúc với nhiều kẻ thù và có thêm thời gian củng cố lực lượng",
+          "isCorrect": true,
+          "explanation": "Chính xác theo SGK tr. 73: sách lược \"hoà để tiến\" qua Hiệp định Sơ bộ (6 – 3 – 1946) giúp đẩy quân Trung Hoa Dân quốc về nước và tạo điều kiện xây dựng lực lượng."
+        },
+        {
+          "id": "b14-q5-b",
+          "text": "Vì thực dân Pháp đã tự nguyện rút hết quân khỏi Nam Bộ và Nam Trung Bộ",
+          "isCorrect": false,
+          "explanation": "Pháp vẫn giữ dã tâm xâm lược và đang mở rộng chiến tranh ở Nam Bộ, Nam Trung Bộ."
+        },
+        {
+          "id": "b14-q5-c",
+          "text": "Để liên minh quân sự với quân Trung Hoa Dân quốc chống lại quân Anh",
+          "isCorrect": false,
+          "explanation": "Quân Trung Hoa Dân quốc và tay sai vốn yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng."
+        },
+        {
+          "id": "b14-q5-d",
+          "text": "Vì Chính phủ Việt Nam chưa tổ chức được cuộc Tổng tuyển cử bầu Quốc hội",
+          "isCorrect": false,
+          "explanation": "Cuộc Tổng tuyển cử bầu Quốc hội đã diễn ra thành công từ ngày 6 – 1 – 1946."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b14-q6",
+      "prompt": "Hãy sắp xếp các sự kiện lịch sử sau theo đúng trình tự thời gian từ tháng 9 – 1945 đến tháng 11 – 1946:",
+      "type": "multiple_choice",
+      "bloomLevel": "apply",
+      "sectionId": "sec-4",
+      "options": [
+        {
+          "id": "b14-q6-a",
+          "text": "Pháp nổ súng đánh chiếm Sài Gòn (23 – 9 – 1945) → Tổng tuyển cử bầu Quốc hội (6 – 1 – 1946) → Kí Hiệp định Sơ bộ (6 – 3 – 1946) → Kí Tạm ước Việt – Pháp (14 – 9 – 1946) → Ban hành Hiến pháp đầu tiên (11 – 1946)",
+          "isCorrect": true,
+          "explanation": "Đúng trình tự lịch sử theo SGK Bài 14: 23 – 9 – 1945 → 6 – 1 – 1946 → 6 – 3 – 1946 → 14 – 9 – 1946 → tháng 11 – 1946."
+        },
+        {
+          "id": "b14-q6-b",
+          "text": "Tổng tuyển cử bầu Quốc hội (6 – 1 – 1946) → Pháp nổ súng đánh chiếm Sài Gòn (23 – 9 – 1945) → Kí Hiệp định Sơ bộ (6 – 3 – 1946) → Ban hành Hiến pháp đầu tiên (11 – 1946) → Kí Tạm ước Việt – Pháp (14 – 9 – 1946)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Pháp nổ súng ở Sài Gòn (23 – 9 – 1945) diễn ra trước Tổng tuyển cử (6 – 1 – 1946), và Tạm ước (14 – 9 – 1946) diễn ra trước Hiến pháp (tháng 11 – 1946)."
+        },
+        {
+          "id": "b14-q6-c",
+          "text": "Pháp nổ súng đánh chiếm Sài Gòn (23 – 9 – 1945) → Kí Hiệp định Sơ bộ (6 – 3 – 1946) → Tổng tuyển cử bầu Quốc hội (6 – 1 – 1946) → Kí Tạm ước Việt – Pháp (14 – 9 – 1946) → Ban hành Hiến pháp đầu tiên (11 – 1946)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Tổng tuyển cử (6 – 1 – 1946) diễn ra trước khi kí Hiệp định Sơ bộ (6 – 3 – 1946)."
+        },
+        {
+          "id": "b14-q6-d",
+          "text": "Pháp nổ súng đánh chiếm Sài Gòn (23 – 9 – 1945) → Tổng tuyển cử bầu Quốc hội (6 – 1 – 1946) → Kí Tạm ước Việt – Pháp (14 – 9 – 1946) → Kí Hiệp định Sơ bộ (6 – 3 – 1946) → Ban hành Hiến pháp đầu tiên (11 – 1946)",
+          "isCorrect": false,
+          "explanation": "Sai thứ tự: Hiệp định Sơ bộ (6 – 3 – 1946) được kí trước Tạm ước Việt – Pháp (14 – 9 – 1946)."
+        }
+      ],
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b14-q7",
+      "prompt": "Qua tư liệu 14.2 và 14.5, vì sao Chủ tịch Hồ Chí Minh đặt nhiệm vụ diệt \"giặc đói\" và \"giặc dốt\" ngang hàng với chống ngoại xâm ngay trong năm đầu độc lập? Em hãy liên hệ câu nói \"Một dân tộc dốt là một dân tộc yếu\" với trách nhiệm học tập của học sinh hiện nay.",
+      "type": "open_discussion",
+      "bloomLevel": "apply",
+      "sectionId": "sec-2",
+      "guide": "Gợi ý theo SGK tr. 70–71, 73: Sau Cách mạng tháng Tám, nạn đói đe doạ trực tiếp sự sống còn (dân cần có ăn, có mặc, có chỗ ở) còn hơn 90% dân số mù chữ cản trở quyền làm chủ và xây dựng đất nước. Diệt giặc đói, giặc dốt củng cố sức dân và lòng tin vào chính quyền. Liên hệ hiện nay: học sinh cần tích cực học tập, trau dồi tri thức và kĩ năng để góp phần xây dựng đất nước vững mạnh.",
+      "status": "draft_needs_hitl"
+    },
+    {
+      "id": "b14-q8",
+      "prompt": "Em hãy nhận xét về sự kết hợp giữa kiên quyết kháng chiến ở Nam Bộ và sách lược ngoại giao \"hoà để tiến\" của Chính phủ Việt Nam trong giai đoạn 1945 – 1946.",
+      "type": "open_discussion",
+      "bloomLevel": "understand",
+      "sectionId": "sec-4",
+      "guide": "Gợi ý theo SGK tr. 72–73: Ở Nam Bộ, quân dân kiên quyết chiến đấu và cả nước chi viện qua đoàn quân Nam tiến để bảo vệ độc lập. Trên mặt trận ngoại giao, Chính phủ mềm dẻo kí Hiệp định Sơ bộ (6 – 3 – 1946) và Tạm ước (14 – 9 – 1946) nhằm đẩy quân Trung Hoa Dân quốc về nước, tránh đối đầu nhiều kẻ thù cùng lúc và tranh thủ thời gian củng cố lực lượng.",
+      "status": "draft_needs_hitl"
+    }
+  ],
+  "textbookSource": {
+    "citation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo, Chương 4, Bài 14, trang 69–73 (NXB Giáo dục Việt Nam)",
+    "sourceFile": "content/raw-sgk/ls9/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.md",
+    "pages": "trang 69–73",
+    "reviewFlags": [
+      "Giữ nguyên phiên âm tên riêng theo SGK: G. Bi-đôn (G. Bidault), Pa-ri.",
+      "Giữ nguyên số liệu SGK: 5 147 lạng vàng, hơn 90% cử tri, 90% dân số mù chữ.",
+      "Nhân vật dẫn chuyện POV (phóng viên Nguyễn Minh Khôi) là nhân vật kể chuyện sư phạm hư cấu để kết nối tư liệu SGK."
+    ]
+  },
+  "verifiedByHitl": false,
+  "status": "draft_needs_hitl",
+  "runtimeV2": {
+    "schemaVersion": 2,
+    "revision": 2,
+    "id": "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+    "title": "Bài 14. Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946)",
+    "subtitle": "Vượt qua tình thế \"sơn hà nguy biến\" trong năm đầu sau Cách mạng tháng Tám",
+    "commander": "Chính phủ nước Việt Nam Dân chủ Cộng hoà (Chủ tịch Hồ Chí Minh)",
+    "opponent": "Thực dân Pháp xâm lược trở lại, quân Trung Hoa Dân quốc và tay sai, nạn đói, nạn dốt",
+    "year": "9 – 1945 đến 12 – 1946",
+    "era": "1945–1946",
+    "atlasPlaceIds": [
+      "hoang-thanh-thang-long",
+      "ben-nha-rong",
+      "cot-co-ha-noi"
+    ],
+    "teacher": "Thầy Nguyễn Văn Hưng",
+    "class": "Lớp 9A1",
+    "date": "2026-12-12",
+    "subject": "Lịch sử và Địa lí",
+    "grade": "Khối 9",
+    "period": "Tiết 1 · 45 phút",
+    "objectives": "Nhận biết các biện pháp chủ yếu xây dựng, củng cố chính quyền cách mạng và giải quyết khó khăn về kinh tế, văn hoá, giáo dục, quân sự,... trong năm đầu sau Cách mạng tháng Tám năm 1945; trình bày nét chính về cuộc kháng chiến chống thực dân Pháp xâm lược của nhân dân Nam Bộ.",
+    "focusQuestion": "Trước tình thế \"sơn hà nguy biến\" sau Cách mạng tháng Tám năm 1945, Chính phủ và nhân dân Việt Nam đã thực hiện những chủ trương, biện pháp nào để giữ vững chính quyền và bảo vệ độc lập?",
+    "status": "Nháp",
+    "isPilot": false,
+    "disclaimer": "Nội dung minh hoạ, chưa được chuyên gia duyệt",
+    "simulationDisclaimer": "ĐÂY LÀ MÔ PHỎNG DỰA TRÊN GIẢ ĐỊNH SƯ PHẠM MINH HOẠ, KHÔNG PHẢI SỰ THẬT LỊCH SỬ. Các chỉ số thang /100 giúp học sinh phân tích và phản biện sách lược lịch sử.",
+    "introSummary": "Từ tháng 9 – 1945 đến tháng 12 – 1946, nước Việt Nam Dân chủ Cộng hoà đối mặt đồng thời với giặc đói, giặc dốt, ngân khố trống rỗng và thù trong giặc ngoài. Bằng sức mạnh toàn dân và sách lược ngoại giao mềm dẻo \"hoà để tiến\", Chính phủ đã giữ vững chính quyền cách mạng và chuẩn bị lực lượng cho giai đoạn mới.",
+    "explorationMode": "storytime_pov",
+    "sourceCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo, Chương 4, Bài 14, trang 69–73 (NXB Giáo dục Việt Nam)",
+    "timeline": [
+      {
+        "year": "2 – 9 – 1945",
+        "event": "Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn"
+      },
+      {
+        "year": "3 – 9 – 1945",
+        "event": "Phiên họp đầu tiên của Chính phủ đề ra các công việc cấp bách"
+      },
+      {
+        "year": "8 – 9 – 1945",
+        "event": "Thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ"
+      },
+      {
+        "year": "23 – 9 – 1945",
+        "event": "Quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ; nhân dân Nam Bộ kháng chiến"
+      },
+      {
+        "year": "1 – 10 – 1945",
+        "event": "Đơn vị Nam tiến tại ga Hàng Cỏ (Hà Nội) lên đường chi viện Nam Bộ"
+      },
+      {
+        "year": "6 – 1 – 1946",
+        "event": "Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia"
+      },
+      {
+        "year": "Tháng 2 – 1946",
+        "event": "Kí Hiệp ước Hoa – Pháp"
+      },
+      {
+        "year": "6 – 3 – 1946",
+        "event": "Kí Hiệp định Sơ bộ Việt – Pháp theo sách lược \"hoà để tiến\""
+      },
+      {
+        "year": "Tháng 3 – 1946",
+        "event": "Quốc hội thông qua Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch"
+      },
+      {
+        "year": "Tháng 5 – 1946",
+        "event": "Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam"
+      },
+      {
+        "year": "14 – 9 – 1946",
+        "event": "Chủ tịch Hồ Chí Minh kí Tạm ước Việt – Pháp tại Pa-ri"
+      },
+      {
+        "year": "Tháng 11 – 1946",
+        "event": "Ban hành Hiến pháp đầu tiên của Việt Nam và phát hành tiền Việt Nam"
+      }
+    ],
+    "reviewFlags": [
+      "Giữ nguyên phiên âm tên riêng theo SGK: G. Bi-đôn (G. Bidault), Pa-ri.",
+      "Giữ nguyên số liệu SGK: 5 147 lạng vàng, hơn 90% cử tri, 90% dân số mù chữ."
+    ],
+    "sections": [
+      {
+        "id": "sec-1",
+        "title": "1. Xây dựng và củng cố chính quyền",
+        "narration": "Từ tháng 8 – 1945, quân Trung Hoa Dân quốc cùng tay sai tiến vào phía bắc vĩ tuyến 16 âm mưu lật đổ chính quyền, còn quân Anh vào phía nam mở đường cho thực dân Pháp quay lại chiếm Nam Bộ. Trong nước, nông nghiệp mất mùa, nguy cơ nạn đói mới, ngân khố trống rỗng và 90% dân số mù chữ. Ngày 3 – 9 – 1945, Chính phủ họp phiên đầu tiên đề ra các công việc cấp bách. Ngày 6 – 1 – 1946, Tổng tuyển cử bầu đại biểu Quốc hội diễn ra trên cả nước với hơn 90% cử tri tham gia; tháng 3 – 1946 thành lập Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch; tháng 11 – 1946 ban hành Hiến pháp đầu tiên. Việt Nam Giải phóng quân đổi thành Vệ quốc đoàn rồi Quân đội Quốc gia Việt Nam (tháng 5 – 1946), cùng hàng vạn dân quân tự vệ khắp cả nước.",
+        "caption": "Củng cố bộ máy nhà nước hợp hiến và xây dựng lực lượng vũ trang cách mạng.",
+        "timelineRange": 0.25,
+        "timeLabel": "9 – 1945 đến 11 – 1946",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 14, mục 1, trang 69–70",
+          "quote": "Ngày 6 – 1 – 1946, Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia; tháng 11 – 1946, Quốc hội ban hành Hiến pháp đầu tiên của Việt Nam.",
+          "note": "Kèm Hình 14.1: Số đặc biệt của báo Quốc hội ra ngày Tổng tuyển cử, 6 – 1 – 1946."
+        }
+      },
+      {
+        "id": "sec-2",
+        "title": "2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính",
+        "narration": "Để diệt \"giặc đói\", trước mắt Chính phủ phát động phong trào \"nhường cơm sẻ áo\", lập hũ gạo cứu đói, cứu trợ vùng đói và nghiêm trị đầu cơ tích trữ; lâu dài đẩy mạnh tăng gia sản xuất, giảm tô, xoá thuế thân và chia lại ruộng đất công. Về tài chính, nhân dân quyên góp cho \"Quỹ độc lập\" và \"Tuần lễ vàng\" (nhà tư sản yêu nước Trịnh Văn Bô ủng hộ 5 147 lạng vàng); tháng 11 – 1946 phát hành tiền Việt Nam. Về văn hoá – giáo dục, ngày 8 – 9 – 1945 thành lập Nha Bình dân học vụ chống nạn mù chữ; tháng 9 – 1945 trường học các cấp phổ thông và đại học khai giảng theo tinh thần dân tộc, dân chủ.",
+        "caption": "Sức dân đồng lòng đẩy lùi giặc đói, giặc dốt và xây dựng nền tài chính độc lập.",
+        "timelineRange": 0.5,
+        "timeLabel": "9 – 1945 đến 11 – 1946",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 14, mục 2, trang 70–71",
+          "quote": "Ngày 8 – 9 – 1945, Hồ Chủ tịch kí sắc lệnh thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ; trong \"Tuần lễ vàng\", ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng.",
+          "note": "Tư liệu 14.2 (Báo Cứu Quốc, 11 – 1 – 1946) và Tư liệu 14.5 (Hồ Chí Minh toàn tập, tập 4, tr. 7)."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ",
+        "narration": "Ngày 2 – 9 – 1945, thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn. Rạng sáng 23 – 9 – 1945, được quân Anh tiếp tay, quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ và cơ quan tự vệ Sài Gòn, mở đầu cuộc xâm lược Việt Nam lần thứ hai. Quân dân Sài Gòn – Chợ Lớn tập kích sân bay Tân Sơn Nhất, đánh phá tàu Pháp tại bến Sài Gòn, đóng cửa công sở, trường học, nhà máy, cắt điện nước để bao vây địch. Tháng 10 – 1945, khi Pháp mở rộng đánh chiếm Nam Bộ và Nam Trung Bộ, cả nước hưởng ứng phong trào ủng hộ Nam Bộ kháng chiến, tổ chức các đoàn quân Nam tiến chi viện sức người, sức của.",
+        "caption": "Nam Bộ kiên cường nổ súng giữ nước, cả nước hướng về miền Nam qua các đoàn quân Nam tiến.",
+        "timelineRange": 0.75,
+        "timeLabel": "9 – 1945 đến cuối năm 1945",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 14, mục 3, trang 72",
+          "quote": "Rạng sáng 23 – 9 – 1945, được quân Anh tiếp tay, quân Pháp nổ súng đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ và cơ quan tự vệ thành phố Sài Gòn, mở đầu cuộc chiến tranh xâm lược Việt Nam lần thứ hai.",
+          "note": "Kèm Tư liệu 14.7 (Lời kêu gọi của Uỷ ban kháng chiến Nam Bộ, 23 – 9 – 1945) và Hình 14.9 (đơn vị Nam tiến tại ga Hàng Cỏ, 1 – 10 – 1945)."
+        }
+      },
+      {
+        "id": "sec-4",
+        "title": "4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền",
+        "narration": "Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng. Tháng 2 – 1946, Hiệp ước Hoa – Pháp được kí kết để Pháp đưa quân ra Bắc. Trước tình thế đó, Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), đẩy quân Trung Hoa Dân quốc về nước. Khi quan hệ Việt – Pháp tiếp tục căng thẳng, trong chuyến thăm chính thức nước Pháp (gặp Thủ tướng Pháp G. Bi-đôn ngày 2 – 7 – 1946), Chủ tịch Hồ Chí Minh kí bản Tạm ước Việt – Pháp ngày 14 – 9 – 1946 tại Pa-ri để tranh thủ thêm thời gian chuẩn bị cho cuộc kháng chiến.",
+        "caption": "Sách lược \"hoà để tiến\" đẩy quân Trung Hoa Dân quốc về nước và giành thời gian chuẩn bị kháng chiến.",
+        "timelineRange": 1,
+        "timeLabel": "Tháng 2 – tháng 9 – 1946",
+        "source": {
+          "book": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam)",
+          "chapter": "Chương 4, Bài 14, mục 4, trang 73",
+          "quote": "Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), qua đó đẩy quân Trung Hoa Dân quốc về nước; ngày 14 – 9 – 1946, Hồ Chủ tịch kí bản Tạm ước Việt – Pháp tại Pa-ri.",
+          "note": "Kèm Hình 14.10: Chủ tịch Hồ Chí Minh đối thoại hoà bình với Thủ tướng Pháp G. Bi-đôn (G. Bidault) tại Pa-ri, 2 – 7 – 1946."
+        }
+      }
+    ],
+    "keyNotes": [
+      "Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân Anh – Pháp ở phía nam, nạn đói, ngân khố trống rỗng và 90% dân số mù chữ.",
+      "Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng chiến; tháng 11 – 1946 ban hành Hiến pháp đầu tiên.",
+      "Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân.",
+      "Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài).",
+      "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+      "Ngày 8 – 9 – 1945 thành lập Nha Bình dân học vụ chống nạn mù chữ; tháng 9 – 1945 khai giảng trường học các cấp theo tinh thần dân tộc, dân chủ.",
+      "Rạng sáng 23 – 9 – 1945, quân dân Nam Bộ nổ súng kháng chiến chống thực dân Pháp; cả nước tổ chức các đoàn quân Nam tiến chi viện.",
+      "Sách lược \"hoà để tiến\" với Hiệp định Sơ bộ (6 – 3 – 1946) và Tạm ước Việt – Pháp (14 – 9 – 1946) giúp đẩy quân Trung Hoa Dân quốc về nước và kéo dài thời gian chuẩn bị kháng chiến."
+    ],
+    "privateNotes": "Sổ tay Sư phạm Nội bộ (Giáo viên):\n- Hướng dẫn học sinh lập bảng thống kê 3 cột (Khó khăn – Biện pháp – Kết quả) theo mục Luyện tập SGK tr. 73.\n- Khai thác tư liệu 14.2 và 14.5 để làm rõ tư tưởng lấy dân làm gốc của Chủ tịch Hồ Chí Minh.\n- Nhấn mạnh ý nghĩa sách lược \"hoà để tiến\" trong bối cảnh Hiệp ước Hoa – Pháp tháng 2 – 1946.\n- Lưu ý học sinh: các chỉ số mô phỏng thang /100 ở bước phản biện chỉ mang tính minh hoạ sư phạm.",
+    "questions": [
+      {
+        "id": "b14-q1",
+        "text": "Sau Cách mạng tháng Tám năm 1945, quân đội nước nào vào giải giáp quân Nhật ở phía bắc và phía nam vĩ tuyến 16 tại Việt Nam?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b14-q1-a",
+            "text": "Phía bắc là quân Trung Hoa Dân quốc; phía nam là quân Anh",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 69: phía bắc vĩ tuyến 16 là quân Trung Hoa Dân quốc cùng tay sai; phía nam là quân Anh mở đường cho thực dân Pháp quay lại chiếm Nam Bộ."
+          },
+          {
+            "id": "b14-q1-b",
+            "text": "Phía bắc là quân Anh; phía nam là quân Trung Hoa Dân quốc",
+            "isCorrect": false,
+            "explanation": "Đảo ngược khu vực: quân Trung Hoa Dân quốc vào phía bắc vĩ tuyến 16, còn quân Anh vào phía nam."
+          },
+          {
+            "id": "b14-q1-c",
+            "text": "Phía bắc là quân Liên Xô; phía nam là quân Mỹ",
+            "isCorrect": false,
+            "explanation": "Theo SGK tr. 69, lực lượng phe Đồng minh vào giải giáp quân Nhật ở Việt Nam là quân Trung Hoa Dân quốc (phía bắc) và quân Anh (phía nam)."
+          },
+          {
+            "id": "b14-q1-d",
+            "text": "Cả hai miền đều do quân Pháp trực tiếp giải giáp quân Nhật",
+            "isCorrect": false,
+            "explanation": "Quân Pháp không phải lực lượng danh nghĩa giải giáp mà dựa vào quân Anh mở đường ở phía nam và Hiệp ước Hoa – Pháp ở phía bắc để quay lại xâm lược."
+          }
+        ]
+      },
+      {
+        "id": "b14-q2",
+        "text": "Sự kiện nào ngày 6 – 1 – 1946 đánh dấu bước ngoặt quan trọng trong việc xây dựng cơ sở pháp lí của Nhà nước Việt Nam Dân chủ Cộng hoà?",
+        "type": "multiple_choice",
+        "sectionId": "sec-1",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b14-q2-a",
+            "text": "Kí Hiệp định Sơ bộ Việt – Pháp",
+            "isCorrect": false,
+            "explanation": "Hiệp định Sơ bộ được kí vào ngày 6 – 3 – 1946, không phải ngày 6 – 1 – 1946."
+          },
+          {
+            "id": "b14-q2-b",
+            "text": "Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 70: ngày 6 – 1 – 1946, cuộc Tổng tuyển cử bầu đại biểu Quốc hội diễn ra trên cả nước với hơn 90% cử tri tham gia."
+          },
+          {
+            "id": "b14-q2-c",
+            "text": "Quốc hội ban hành bản Hiến pháp đầu tiên của Việt Nam",
+            "isCorrect": false,
+            "explanation": "Hiến pháp đầu tiên được Quốc hội ban hành vào tháng 11 – 1946, sau cuộc Tổng tuyển cử ngày 6 – 1 – 1946."
+          },
+          {
+            "id": "b14-q2-d",
+            "text": "Đổi tên Vệ quốc đoàn thành Quân đội Quốc gia Việt Nam",
+            "isCorrect": false,
+            "explanation": "Sự kiện đổi tên thành Quân đội Quốc gia Việt Nam diễn ra vào tháng 5 – 1946."
+          }
+        ]
+      },
+      {
+        "id": "b14-q3",
+        "text": "Trong phong trào giải quyết khó khăn tài chính năm 1945, nhà tư sản yêu nước Trịnh Văn Bô đã đóng góp tiêu biểu nào cho Chính phủ Cách mạng lâm thời?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b14-q3-a",
+            "text": "Đứng đầu đoàn cứu tế gạo của Quốc hội khoá I",
+            "isCorrect": false,
+            "explanation": "Trưởng hội đoàn cứu tế, cứu đói của Quốc hội khoá I là đại biểu Quốc hội Ngô Tử Hạ (SGK tr. 70)."
+          },
+          {
+            "id": "b14-q3-b",
+            "text": "Phụ trách Nha Bình dân học vụ toàn quốc",
+            "isCorrect": false,
+            "explanation": "Nha Bình dân học vụ là cơ quan chống nạn mù chữ thành lập ngày 8 – 9 – 1945, không phải lĩnh vực đóng góp được nêu về ông Trịnh Văn Bô."
+          },
+          {
+            "id": "b14-q3-c",
+            "text": "Ủng hộ 5 147 lạng vàng trong \"Tuần lễ vàng\"",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 71: ông Trịnh Văn Bô (chủ nhà số 48 phố Hàng Ngang) đã ủng hộ Chính phủ Cách mạng lâm thời 5 147 lạng vàng trong \"Tuần lễ vàng\"."
+          },
+          {
+            "id": "b14-q3-d",
+            "text": "Chế tạo vũ khí tại công binh xưởng ở chiến khu",
+            "isCorrect": false,
+            "explanation": "SGK tr. 71 giới thiệu Trịnh Văn Bô là nhà tư sản yêu nước ủng hộ 5 147 lạng vàng cho \"Tuần lễ vàng\"."
+          }
+        ]
+      },
+      {
+        "id": "b14-q4",
+        "text": "Biện pháp nào sau đây thuộc giải pháp lâu dài của Chính phủ nhằm giải quyết tận gốc nạn đói sau Cách mạng tháng Tám năm 1945?",
+        "type": "multiple_choice",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b14-q4-a",
+            "text": "Phát động phong trào \"nhường cơm sẻ áo\" và lập hũ gạo cứu đói",
+            "isCorrect": false,
+            "explanation": "Đây là biện pháp cấp bách trước mắt để cứu người dân qua cơn đói ngay lập tức (SGK tr. 70)."
+          },
+          {
+            "id": "b14-q4-b",
+            "text": "Đẩy mạnh tăng gia sản xuất, giảm tô, xoá bỏ thuế thân và chia lại ruộng đất công công bằng",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 71: đây là các biện pháp lâu dài giúp phục hồi sản xuất nông nghiệp và đẩy lùi nạn đói bền vững."
+          },
+          {
+            "id": "b14-q4-c",
+            "text": "Thành lập Nha Bình dân học vụ và mở lớp học buổi tối",
+            "isCorrect": false,
+            "explanation": "Đây là biện pháp diệt \"giặc dốt\", không phải biện pháp giải quyết nạn đói."
+          },
+          {
+            "id": "b14-q4-d",
+            "text": "Tổ chức đoàn tàu điện chở gạo cứu trợ thiên tai",
+            "isCorrect": false,
+            "explanation": "Chở gạo cứu trợ là hoạt động cứu tế trước mắt tại các vùng bị thiên tai."
+          }
+        ]
+      },
+      {
+        "id": "b14-q5",
+        "text": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết?",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b14-q5-a",
+            "text": "Để đẩy quân Trung Hoa Dân quốc về nước, tránh phải đối phó cùng lúc với nhiều kẻ thù và có thêm thời gian củng cố lực lượng",
+            "isCorrect": true,
+            "explanation": "Chính xác theo SGK tr. 73: sách lược \"hoà để tiến\" qua Hiệp định Sơ bộ (6 – 3 – 1946) giúp đẩy quân Trung Hoa Dân quốc về nước và tạo điều kiện xây dựng lực lượng."
+          },
+          {
+            "id": "b14-q5-b",
+            "text": "Vì thực dân Pháp đã tự nguyện rút hết quân khỏi Nam Bộ và Nam Trung Bộ",
+            "isCorrect": false,
+            "explanation": "Pháp vẫn giữ dã tâm xâm lược và đang mở rộng chiến tranh ở Nam Bộ, Nam Trung Bộ."
+          },
+          {
+            "id": "b14-q5-c",
+            "text": "Để liên minh quân sự với quân Trung Hoa Dân quốc chống lại quân Anh",
+            "isCorrect": false,
+            "explanation": "Quân Trung Hoa Dân quốc và tay sai vốn yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng."
+          },
+          {
+            "id": "b14-q5-d",
+            "text": "Vì Chính phủ Việt Nam chưa tổ chức được cuộc Tổng tuyển cử bầu Quốc hội",
+            "isCorrect": false,
+            "explanation": "Cuộc Tổng tuyển cử bầu Quốc hội đã diễn ra thành công từ ngày 6 – 1 – 1946."
+          }
+        ]
+      },
+      {
+        "id": "b14-q6",
+        "text": "Hãy sắp xếp các sự kiện lịch sử sau theo đúng trình tự thời gian từ tháng 9 – 1945 đến tháng 11 – 1946:",
+        "type": "multiple_choice",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "options": [
+          {
+            "id": "b14-q6-a",
+            "text": "Pháp nổ súng đánh chiếm Sài Gòn (23 – 9 – 1945) → Tổng tuyển cử bầu Quốc hội (6 – 1 – 1946) → Kí Hiệp định Sơ bộ (6 – 3 – 1946) → Kí Tạm ước Việt – Pháp (14 – 9 – 1946) → Ban hành Hiến pháp đầu tiên (11 – 1946)",
+            "isCorrect": true,
+            "explanation": "Đúng trình tự lịch sử theo SGK Bài 14: 23 – 9 – 1945 → 6 – 1 – 1946 → 6 – 3 – 1946 → 14 – 9 – 1946 → tháng 11 – 1946."
+          },
+          {
+            "id": "b14-q6-b",
+            "text": "Tổng tuyển cử bầu Quốc hội (6 – 1 – 1946) → Pháp nổ súng đánh chiếm Sài Gòn (23 – 9 – 1945) → Kí Hiệp định Sơ bộ (6 – 3 – 1946) → Ban hành Hiến pháp đầu tiên (11 – 1946) → Kí Tạm ước Việt – Pháp (14 – 9 – 1946)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Pháp nổ súng ở Sài Gòn (23 – 9 – 1945) diễn ra trước Tổng tuyển cử (6 – 1 – 1946), và Tạm ước (14 – 9 – 1946) diễn ra trước Hiến pháp (tháng 11 – 1946)."
+          },
+          {
+            "id": "b14-q6-c",
+            "text": "Pháp nổ súng đánh chiếm Sài Gòn (23 – 9 – 1945) → Kí Hiệp định Sơ bộ (6 – 3 – 1946) → Tổng tuyển cử bầu Quốc hội (6 – 1 – 1946) → Kí Tạm ước Việt – Pháp (14 – 9 – 1946) → Ban hành Hiến pháp đầu tiên (11 – 1946)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Tổng tuyển cử (6 – 1 – 1946) diễn ra trước khi kí Hiệp định Sơ bộ (6 – 3 – 1946)."
+          },
+          {
+            "id": "b14-q6-d",
+            "text": "Pháp nổ súng đánh chiếm Sài Gòn (23 – 9 – 1945) → Tổng tuyển cử bầu Quốc hội (6 – 1 – 1946) → Kí Tạm ước Việt – Pháp (14 – 9 – 1946) → Kí Hiệp định Sơ bộ (6 – 3 – 1946) → Ban hành Hiến pháp đầu tiên (11 – 1946)",
+            "isCorrect": false,
+            "explanation": "Sai thứ tự: Hiệp định Sơ bộ (6 – 3 – 1946) được kí trước Tạm ước Việt – Pháp (14 – 9 – 1946)."
+          }
+        ]
+      },
+      {
+        "id": "b14-q7",
+        "text": "Qua tư liệu 14.2 và 14.5, vì sao Chủ tịch Hồ Chí Minh đặt nhiệm vụ diệt \"giặc đói\" và \"giặc dốt\" ngang hàng với chống ngoại xâm ngay trong năm đầu độc lập? Em hãy liên hệ câu nói \"Một dân tộc dốt là một dân tộc yếu\" với trách nhiệm học tập của học sinh hiện nay.",
+        "type": "open_discussion",
+        "sectionId": "sec-2",
+        "isEmperorQuestion": false,
+        "isExplanationReleased": true,
+        "guide": "Gợi ý theo SGK tr. 70–71, 73: Sau Cách mạng tháng Tám, nạn đói đe doạ trực tiếp sự sống còn (dân cần có ăn, có mặc, có chỗ ở) còn hơn 90% dân số mù chữ cản trở quyền làm chủ và xây dựng đất nước. Diệt giặc đói, giặc dốt củng cố sức dân và lòng tin vào chính quyền. Liên hệ hiện nay: học sinh cần tích cực học tập, trau dồi tri thức và kĩ năng để góp phần xây dựng đất nước vững mạnh."
+      },
+      {
+        "id": "b14-q8",
+        "text": "Em hãy nhận xét về sự kết hợp giữa kiên quyết kháng chiến ở Nam Bộ và sách lược ngoại giao \"hoà để tiến\" của Chính phủ Việt Nam trong giai đoạn 1945 – 1946.",
+        "type": "open_discussion",
+        "sectionId": "sec-4",
+        "isEmperorQuestion": true,
+        "isExplanationReleased": true,
+        "guide": "Gợi ý theo SGK tr. 72–73: Ở Nam Bộ, quân dân kiên quyết chiến đấu và cả nước chi viện qua đoàn quân Nam tiến để bảo vệ độc lập. Trên mặt trận ngoại giao, Chính phủ mềm dẻo kí Hiệp định Sơ bộ (6 – 3 – 1946) và Tạm ước (14 – 9 – 1946) nhằm đẩy quân Trung Hoa Dân quốc về nước, tránh đối đầu nhiều kẻ thù cùng lúc và tranh thủ thời gian củng cố lực lượng."
+      }
+    ],
+    "comparisonMetrics": [
+      {
+        "id": "prep_time",
+        "label": "Thời gian củng cố lực lượng",
+        "unit": " / 100",
+        "origFormatted": "90 / 100"
+      },
+      {
+        "id": "conflict_risk",
+        "label": "Áp lực đa mặt trận",
+        "unit": " / 100",
+        "origFormatted": "35 / 100"
+      },
+      {
+        "id": "sovereignty_pos",
+        "label": "Thế đứng chính quyền non trẻ",
+        "unit": " / 100",
+        "origFormatted": "88 / 100"
+      }
+    ],
+    "baseline": {
+      "durationHours": 90,
+      "casualties": 35,
+      "positionScore": 88,
+      "ratingText": "Giữ vững chính quyền, đẩy quân Trung Hoa Dân quốc về nước và giành thời gian chuẩn bị kháng chiến",
+      "minDurationHours": 0,
+      "minCasualties": 0
+    },
+    "question": {
+      "character": {
+        "name": "Phóng viên Nguyễn Minh Khôi",
+        "dynasty": "Nhân chứng kể chuyện · Toà soạn báo Cứu Quốc (Hà Nội, 1945–1946)",
+        "greeting": "Chào bạn đồng hành!",
+        "speech": "Tháng 2 – 1946, Hiệp ước Hoa – Pháp đặt chính quyền non trẻ trước tình thế ngàn cân treo sợi tóc. Tôi đã chứng kiến Chính phủ chọn sách lược \"hoà để tiến\" qua Hiệp định Sơ bộ (6 – 3 – 1946). Nếu đặt mình vào hoàn cảnh tháng 3 – 1946, bạn sẽ chọn đối sách nào?"
+      },
+      "originalLabel": "Sách lược lịch sử tháng 3 – 1946",
+      "variables": [
+        {
+          "id": "var-diplomacy-1946",
+          "title": "Đối sách ngoại giao sau Hiệp ước Hoa – Pháp (tháng 2 – 1946)",
+          "description": "Chọn cách ứng xử của Chính phủ Việt Nam khi Pháp và Trung Hoa Dân quốc thoả hiệp đưa quân Pháp ra miền Bắc:",
+          "options": [
+            {
+              "id": "opt-hoa-de-tien",
+              "isOriginal": true,
+              "name": "Thực hiện sách lược \"hoà để tiến\", kí Hiệp định Sơ bộ (6 – 3 – 1946) và Tạm ước (14 – 9 – 1946)",
+              "shortName": "Hoà để tiến",
+              "desc": "Chủ động đàm phán với Pháp để đẩy quân Trung Hoa Dân quốc về nước và kéo dài thời gian xây dựng lực lượng.",
+              "timeDelta": 0,
+              "casualtyDelta": 0,
+              "positionScoreDelta": 0,
+              "assumptions": "Bám sát SGK tr. 73: đẩy quân Trung Hoa Dân quốc về nước, tránh đối phó cùng lúc nhiều kẻ thù, củng cố Quốc hội, Hiến pháp và quân đội."
+            },
+            {
+              "id": "opt-fight-all-immediately",
+              "isOriginal": false,
+              "name": "Từ chối đàm phán, đồng loạt nổ súng chống cả quân Pháp lẫn quân Trung Hoa Dân quốc ngay tháng 3 – 1946",
+              "shortName": "Đánh ngay hai mặt trận",
+              "desc": "Không nhân nhượng trên bàn đàm phán, mở chiến tranh toàn diện ngay khi lực lượng còn rất non trẻ.",
+              "timeDelta": -40,
+              "casualtyDelta": 45,
+              "positionScoreDelta": -28,
+              "assumptions": "Giả định mô phỏng sư phạm: chính quyền non trẻ bị chia lửa trên nhiều mặt trận khi chưa kịp hoàn tất củng cố tài chính, Hiến pháp và lực lượng vũ trang."
+            }
+          ]
+        }
+      ]
+    },
+    "explanations": {
+      "intro": "Đặt mình vào tình thế tháng 3 – 1946 giúp bạn thấy rõ bản lĩnh \"dĩ bất biến, ứng vạn biến\" của Chính phủ nước Việt Nam Dân chủ Cộng hoà.",
+      "variableFeedbacks": {
+        "var-diplomacy-1946": {
+          "opt-hoa-de-tien": "Sách lược \"hoà để tiến\" giúp loại bỏ một kẻ thù nguy hiểm ở miền Bắc là quân Trung Hoa Dân quốc mà không phải đổ máu, đồng thời đem lại hơn 9 tháng quý báu để xây dựng Hiến pháp, tiền tệ và quân đội.",
+          "opt-fight-all-immediately": "Tinh thần quyết chiến đáng trân trọng, nhưng đánh cùng lúc cả hai đối thủ mạnh ngay tháng 3 – 1946 sẽ khiến chính quyền non trẻ rơi vào thế bị bao vây toàn diện."
+        }
+      },
+      "encouragingConclusion": "Giữ nước không chỉ bằng lòng dũng cảm ngoài mặt trận mà còn bằng trí tuệ tỉnh táo trên bàn ngoại giao và sức mạnh đoàn kết của toàn dân."
+    },
+    "povPersona": {
+      "id": "nguyen-minh-khoi",
+      "name": "Nguyễn Minh Khôi",
+      "role": "Phóng viên trẻ báo Cứu Quốc",
+      "era": "1945–1946",
+      "location": "Hà Nội (liên lạc tin điện với Sài Gòn và Pa-ri)",
+      "perspective": "first_person_witness",
+      "voiceStyle": "Chân thực, nhiệt huyết, giàu chi tiết báo chí thời cuộc",
+      "openingLine": "Tôi là Nguyễn Minh Khôi, phóng viên trẻ của báo Cứu Quốc tại Hà Nội mùa thu năm 1945."
+    },
+    "povChapters": [
+      {
+        "id": "b14-ch1",
+        "chapterNumber": 1,
+        "title": "Xây dựng và củng cố chính quyền cách mạng",
+        "timeLabel": "9 – 1945 đến 11 – 1946",
+        "sectionId": "sec-1",
+        "beats": [
+          {
+            "sceneId": "b14-c1-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Tình thế \"sơn hà nguy biến\"",
+            "mood": "lo âu",
+            "narration": "Phía bắc vĩ tuyến 16 có quân Trung Hoa Dân quốc và tay sai, phía nam quân Anh mở đường cho Pháp quay lại; trong nước đói nghèo, ngân khố trống rỗng.",
+            "sgkFact": "SGK tr. 69: 90% dân số mù chữ, nông nghiệp mất mùa, thù trong giặc ngoài đe doạ chính quyền non trẻ."
+          },
+          {
+            "sceneId": "b14-c1-b2",
+            "beatType": "Diễn biến",
+            "title": "Phiên họp 3 – 9 – 1945 và Tổng tuyển cử 6 – 1 – 1946",
+            "mood": "hào hứng",
+            "narration": "Hơn 90% cử tri cả nước đi bỏ phiếu bầu Quốc hội khoá I ngày 6 – 1 – 1946.",
+            "sgkFact": "SGK tr. 70: Hình 14.1 báo Quốc hội số đặc biệt ngày 6 – 1 – 1946."
+          },
+          {
+            "sceneId": "b14-c1-b3",
+            "beatType": "Hậu quả",
+            "title": "Hiến pháp đầu tiên và Quân đội Quốc gia",
+            "mood": "hy vọng",
+            "narration": "Tháng 3 – 1946 lập Chính phủ Liên hiệp kháng chiến, tháng 5 – 1946 đổi tên thành Quân đội Quốc gia Việt Nam, tháng 11 – 1946 ban hành Hiến pháp đầu tiên.",
+            "sgkFact": "SGK tr. 70: Xác lập cơ sở pháp lí vững chắc và lực lượng vũ trang bảo vệ đất nước."
+          }
+        ]
+      },
+      {
+        "id": "b14-ch2",
+        "chapterNumber": 2,
+        "title": "Diệt giặc đói, giặc dốt và gỡ khó tài chính",
+        "timeLabel": "9 – 1945 đến 11 – 1946",
+        "sectionId": "sec-2",
+        "beats": [
+          {
+            "sceneId": "b14-c2-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Di sản đói nghèo, mù chữ và kho bạc trống rỗng",
+            "mood": "nghiêm túc",
+            "narration": "Nạn đói, ngân khố cạn kiệt và 90% dân số mù chữ đe doạ trực tiếp đời sống và năng lực làm chủ của nhân dân.",
+            "sgkFact": "SGK tr. 70–71: Tư liệu 14.2 nêu ba việc cấp thiết: làm cho dân có ăn, có mặc, có chỗ ở."
+          },
+          {
+            "sceneId": "b14-c2-b2",
+            "beatType": "Diễn biến",
+            "title": "Hũ gạo cứu đói, Tuần lễ vàng và Bình dân học vụ",
+            "mood": "hào hứng",
+            "narration": "Toàn dân nhường cơm sẻ áo, tăng gia sản xuất; nhà tư sản Trịnh Văn Bô ủng hộ 5 147 lạng vàng; Nha Bình dân học vụ thành lập ngày 8 – 9 – 1945.",
+            "sgkFact": "SGK tr. 71: Nhà số 48 phố Hàng Ngang, 5 147 lạng vàng, đại biểu Ngô Tử Hạ cứu trợ gạo."
+          },
+          {
+            "sceneId": "b14-c2-b3",
+            "beatType": "Hậu quả",
+            "title": "Đẩy lùi nạn đói, tiền Việt Nam lưu hành, giáo dục đổi mới",
+            "mood": "hy vọng",
+            "narration": "Sản xuất nông nghiệp phục hồi, tiền Việt Nam phát hành tháng 11 – 1946, các cấp học khai giảng từ tháng 9 – 1945.",
+            "sgkFact": "SGK tr. 71: Tư liệu 14.5 khẳng định \"Một dân tộc dốt là một dân tộc yếu\"."
+          }
+        ]
+      },
+      {
+        "id": "b14-ch3",
+        "chapterNumber": 3,
+        "title": "Kháng chiến chống thực dân Pháp ở Nam Bộ",
+        "timeLabel": "9 – 1945 đến cuối năm 1945",
+        "sectionId": "sec-3",
+        "beats": [
+          {
+            "sceneId": "b14-c3-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Pháp nổ súng ở Sài Gòn ngày 23 – 9 – 1945",
+            "mood": "lo âu",
+            "narration": "Sau vụ xả súng ngày 2 – 9 – 1945, rạng sáng 23 – 9 – 1945 Pháp được quân Anh tiếp tay đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ.",
+            "sgkFact": "SGK tr. 72: Mở đầu cuộc chiến tranh xâm lược Việt Nam lần thứ hai."
+          },
+          {
+            "sceneId": "b14-c3-b2",
+            "beatType": "Diễn biến",
+            "title": "Bao vây địch ở Sài Gòn và đoàn quân Nam tiến",
+            "mood": "nghiêm túc",
+            "narration": "Nhân dân Sài Gòn – Chợ Lớn cắt điện nước, tập kích Tân Sơn Nhất, bến Sài Gòn; ngày 1 – 10 – 1945 đơn vị Nam tiến rời ga Hàng Cỏ chi viện.",
+            "sgkFact": "SGK tr. 72: Tư liệu 14.7 Lời kêu gọi của Uỷ ban kháng chiến Nam Bộ và Hình 14.8, 14.9."
+          },
+          {
+            "sceneId": "b14-c3-b3",
+            "beatType": "Hậu quả",
+            "title": "Khối đại đoàn kết Bắc – Nam trước dã tâm xâm lược",
+            "mood": "hy vọng",
+            "narration": "Phong trào toàn quốc ủng hộ Nam Bộ kháng chiến khơi dậy ý chí bảo vệ độc lập thống nhất của cả dân tộc.",
+            "sgkFact": "SGK tr. 72: Cả nước chi viện sức người, sức của khi Pháp mở rộng ra Nam Bộ và Nam Trung Bộ (tháng 10 – 1945)."
+          }
+        ]
+      },
+      {
+        "id": "b14-ch4",
+        "chapterNumber": 4,
+        "title": "Đấu tranh chính trị, ngoại giao \"hoà để tiến\"",
+        "timeLabel": "Tháng 2 – tháng 9 – 1946",
+        "sectionId": "sec-4",
+        "beats": [
+          {
+            "sceneId": "b14-c4-b1",
+            "beatType": "Nguyên nhân",
+            "title": "Hiệp ước Hoa – Pháp tháng 2 – 1946",
+            "mood": "lo âu",
+            "narration": "Pháp nhượng quyền lợi kinh tế cho Trung Hoa Dân quốc để được đưa quân ra Bắc, đặt Việt Nam trước nguy cơ thù trong giặc ngoài cấu kết.",
+            "sgkFact": "SGK tr. 73: Quân Trung Hoa Dân quốc yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền."
+          },
+          {
+            "sceneId": "b14-c4-b2",
+            "beatType": "Diễn biến",
+            "title": "Hiệp định Sơ bộ (6 – 3 – 1946) và Tạm ước (14 – 9 – 1946)",
+            "mood": "nghiêm túc",
+            "narration": "Chính phủ kí Hiệp định Sơ bộ, đối thoại hoà bình với Thủ tướng Pháp G. Bi-đôn (2 – 7 – 1946) và kí Tạm ước Việt – Pháp tại Pa-ri.",
+            "sgkFact": "SGK tr. 73: Hình 14.10 Chủ tịch Hồ Chí Minh gặp G. Bi-đôn tại Dinh Thủ tướng, Pa-ri."
+          },
+          {
+            "sceneId": "b14-c4-b3",
+            "beatType": "Hậu quả",
+            "title": "Đẩy quân Trung Hoa Dân quốc về nước, giữ thời gian vàng",
+            "mood": "hy vọng",
+            "narration": "Việt Nam tránh được chiến tranh hai mặt trận và có thêm thời gian xây dựng lực lượng cho cuộc kháng chiến lâu dài.",
+            "sgkFact": "SGK tr. 73: Hoàn thành mục tiêu sách lược \"hoà để tiến\" năm 1946."
+          }
+        ]
+      }
+    ],
+    "coverImage": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+    "povConfig": {
+      "filmTitle": "Trang sổ của cô Lan: Năm đầu tiên giữ vững nền độc lập (1945–1946)",
+      "lessonDurationTargetMin": 40,
+      "classPacingSummary": {
+        "warmupMin": 3,
+        "povNarrationMin": 18,
+        "hotspotExploreMin": 5,
+        "chapterDiscussionsMin": 7,
+        "wrapupPracticeMin": 7,
+        "totalMin": 40
+      },
+      "narrator": {
+        "name": "Trần Thị Lan",
+        "role": "Giáo viên lớp Bình dân học vụ tại Hà Nội",
+        "era": "1945–1946",
+        "location": "Hà Nội & Nam Bộ"
+      },
+      "scenes": [
+        {
+          "year": "2 – 9 – 1945",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Xây dựng và củng cố chính quyền — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc 2 – 9 – 1945, tôi chứng kiến Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc 2 – 9 – 1945, tôi chứng kiến Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "2 – 9 – 1945",
+            "subtext": "Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gò"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2 – 9 – 1945",
+              "detail": "Từ tháng 8 – 1945, quân Trung Hoa Dân quốc cùng tay sai tiến vào phía bắc vĩ tuyến 16 âm mưu lật đổ chính quyền, còn quân Anh vào phía nam mở đường cho thực dân Pháp quay lại chiếm Nam Bộ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+          "durationSec": 11
+        },
+        {
+          "year": "3 – 9 – 1945",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Xây dựng và củng cố chính quyền — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc 3 – 9 – 1945, tôi chứng kiến Phiên họp đầu tiên của Chính phủ đề ra các công việc cấp bách. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc 3 – 9 – 1945, tôi chứng kiến Phiên họp đầu tiên của Chính phủ đề ra các công việc cấp bách. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "3 – 9 – 1945",
+            "subtext": "Phiên họp đầu tiên của Chính phủ đề ra các công việc cấp bách"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 3 – 9 – 1945",
+              "detail": "Ngày 6 – 1 – 1946, Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia; tháng 11 – 1946, Quốc hội ban hành Hiến pháp đầu tiên của Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+          "durationSec": 11
+        },
+        {
+          "year": "8 – 9 – 1945",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Xây dựng và củng cố chính quyền — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc 8 – 9 – 1945, tôi chứng kiến Thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc 8 – 9 – 1945, tôi chứng kiến Thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/cot-co-ha-noi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "8 – 9 – 1945",
+            "subtext": "Thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân Anh – Pháp ở phía nam, nạn đói, ngân khố trống rỗng và 90% dân số mù chữ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+          "durationSec": 11
+        },
+        {
+          "year": "23 – 9 – 1945",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc 23 – 9 – 1945, tôi chứng kiến Quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ; nhân dân Nam Bộ kháng chiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc 23 – 9 – 1945, tôi chứng kiến Quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ; nhân dân Nam Bộ kháng chiến. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "winter_siege",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "23 – 9 – 1945",
+            "subtext": "Quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ; nhân dân Nam Bộ kháng "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 8 – 9 – 1945",
+              "detail": "Để diệt \"giặc đói\", trước mắt Chính phủ phát động phong trào \"nhường cơm sẻ áo\", lập hũ gạo cứu đói, cứu trợ vùng đói và nghiêm trị đầu cơ tích trữ; lâu dài đẩy mạnh tăng gia sản xuất, giảm tô, xoá thuế thân và chia lại ruộng đất công.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+          "durationSec": 11
+        },
+        {
+          "year": "1 – 10 – 1945",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc 1 – 10 – 1945, tôi chứng kiến Đơn vị Nam tiến tại ga Hàng Cỏ (Hà Nội) lên đường chi viện Nam Bộ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc 1 – 10 – 1945, tôi chứng kiến Đơn vị Nam tiến tại ga Hàng Cỏ (Hà Nội) lên đường chi viện Nam Bộ. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "1 – 10 – 1945",
+            "subtext": "Đơn vị Nam tiến tại ga Hàng Cỏ (Hà Nội) lên đường chi viện Nam Bộ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 23 – 9 – 1945",
+              "detail": "Ngày 8 – 9 – 1945, Hồ Chủ tịch kí sắc lệnh thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ; trong \"Tuần lễ vàng\", ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+          "durationSec": 11
+        },
+        {
+          "year": "6 – 1 – 1946",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc 6 – 1 – 1946, tôi chứng kiến Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc 6 – 1 – 1946, tôi chứng kiến Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "6 – 1 – 1946",
+            "subtext": "Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham g"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng chiến; tháng 11 – 1946 ban hành Hiến pháp đầu tiên.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng 2 – 1946",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc Tháng 2 – 1946, tôi chứng kiến Kí Hiệp ước Hoa – Pháp. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc Tháng 2 – 1946, tôi chứng kiến Kí Hiệp ước Hoa – Pháp. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "Tháng 2 – 1946",
+            "subtext": "Kí Hiệp ước Hoa – Pháp"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1 – 10 – 1945",
+              "detail": "Ngày 2 – 9 – 1945, thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+          "durationSec": 11
+        },
+        {
+          "year": "6 – 3 – 1946",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc 6 – 3 – 1946, tôi chứng kiến Kí Hiệp định Sơ bộ Việt – Pháp theo sách lược \"hoà để tiến\". Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc 6 – 3 – 1946, tôi chứng kiến Kí Hiệp định Sơ bộ Việt – Pháp theo sách lược \"hoà để tiến\". Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/cot-co-ha-noi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "6 – 3 – 1946",
+            "subtext": "Kí Hiệp định Sơ bộ Việt – Pháp theo sách lược \"hoà để tiến\""
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 6 – 1 – 1946",
+              "detail": "Rạng sáng 23 – 9 – 1945, được quân Anh tiếp tay, quân Pháp nổ súng đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ và cơ quan tự vệ thành phố Sài Gòn, mở đầu cuộc chiến tranh xâm lược Việt Nam lần thứ hai.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng 3 – 1946",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc Tháng 3 – 1946, tôi chứng kiến Quốc hội thông qua Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc Tháng 3 – 1946, tôi chứng kiến Quốc hội thông qua Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Tháng 3 – 1946",
+            "subtext": "Quốc hội thông qua Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng 5 – 1946",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc Tháng 5 – 1946, tôi chứng kiến Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc Tháng 5 – 1946, tôi chứng kiến Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch sử.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "Tháng 5 – 1946",
+            "subtext": "Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 6 – 3 – 1946",
+              "detail": "Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "durationSec": 11
+        },
+        {
+          "year": "14 – 9 – 1946",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền — Diễn biến bước ngoặt",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc 14 – 9 – 1946, tôi chứng kiến Chủ tịch Hồ Chí Minh kí Tạm ước Việt – Pháp tại Pa-ri. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc 14 – 9 – 1946, tôi chứng kiến Chủ tịch Hồ Chí Minh kí Tạm ước Việt – Pháp tại Pa-ri. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả lịch.",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "14 – 9 – 1946",
+            "subtext": "Chủ tịch Hồ Chí Minh kí Tạm ước Việt – Pháp tại Pa-ri"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng 3 – 1946",
+              "detail": "Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), qua đó đẩy quân Trung Hoa Dân quốc về nước; ngày 14 – 9 – 1946, Hồ Chủ tịch kí bản Tạm ước Việt – Pháp tại Pa-ri.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 58,
+              "y": 48
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "durationSec": 11
+        },
+        {
+          "year": "Tháng 11 – 1946",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Tôi là Trần Thị Lan: bước sang mốc Tháng 11 – 1946, tôi chứng kiến Ban hành Hiến pháp đầu tiên của Việt Nam và phát hành tiền Việt Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước sang mốc Tháng 11 – 1946, tôi chứng kiến Ban hành Hiến pháp đầu tiên của Việt Nam và phát hành tiền Việt Nam. Tôi ghi lại mốc chuyển biến trọng tâm này theo đúng tư liệu sách giáo khoa để cả lớp nắm vững mạch nhân quả.",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Tháng 11 – 1946",
+            "subtext": "Ban hành Hiến pháp đầu tiên của Việt Nam và phát hành tiền Việt Nam"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "durationSec": 11
+        }
+      ],
+      "scenes40m": [
+        {
+          "year": "2 – 9 – 1945",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Xây dựng và củng cố chính quyền",
+          "beatType": "cause",
+          "phaseLabel": "Chương 1 · Nguyên nhân & Bối cảnh",
+          "title": "1. Xây dựng và củng cố chính quyền — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Tôi là Trần Thị Lan, Giáo viên lớp Bình dân học vụ tại Hà Nội. Bên chiếc hũ gạo cứu đói, lớp học chữ đêm khuya và thùng phiếu Tổng tuyển cử ngày 6-1-1946, tôi bắt đầu ghi chép lại giai đoạn 9 – 1945 đến 11 – 1946. Từ tháng 8 – 1945, quân Trung Hoa Dân quốc cùng tay sai tiến vào phía bắc vĩ tuyến 16 âm mưu lật đổ chính quyền, còn quân Anh vào phía nam mở đường cho thực dân Pháp quay lại chiếm Nam Bộ. Trong nước, nông nghiệp mất mùa, nguy cơ nạn đói mới, ngân khố trống rỗng và 90% dân số mù chữ. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2 – 9 – 1945: Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 14. Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946)\".",
+          "narration": "Tôi là Trần Thị Lan, Giáo viên lớp Bình dân học vụ tại Hà Nội. Bên chiếc hũ gạo cứu đói, lớp học chữ đêm khuya và thùng phiếu Tổng tuyển cử ngày 6-1-1946, tôi bắt đầu ghi chép lại giai đoạn 9 – 1945 đến 11 – 1946. Từ tháng 8 – 1945, quân Trung Hoa Dân quốc cùng tay sai tiến vào phía bắc vĩ tuyến 16 âm mưu lật đổ chính quyền, còn quân Anh vào phía nam mở đường cho thực dân Pháp quay lại chiếm Nam Bộ. Trong nước, nông nghiệp mất mùa, nguy cơ nạn đói mới, ngân khố trống rỗng và 90% dân số mù chữ. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 2 – 9 – 1945: Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn. Ghi chép thực tế quanh tôi cho thấy rõ: title: \"Bài 14. Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946)\".",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước vào 9 – 1945 đến 11 – 1946, tôi chứng kiến bối cảnh dẫn tới 1. xây dựng và củng cố chính quyền. Từ tháng 8 – 1945, quân Trung Hoa Dân quốc cùng tay sai tiến vào phía bắc vĩ tuyến 16 âm mưu lật đổ chính.",
+          "mood": "worried",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Nguyên nhân",
+            "metric": "2 – 9 – 1945",
+            "subtext": "Từ tháng 8 – 1945, quân Trung Hoa Dân quốc cùng tay sai tiến vào phía bắc vĩ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 2 – 9 – 1945",
+              "detail": "Từ tháng 8 – 1945, quân Trung Hoa Dân quốc cùng tay sai tiến vào phía bắc vĩ tuyến 16 âm mưu lật đổ chính quyền, còn quân Anh vào phía nam mở đường cho thực dân Pháp quay lại chiếm Nam Bộ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+          "durationSec": 77
+        },
+        {
+          "year": "3 – 9 – 1945",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Xây dựng và củng cố chính quyền",
+          "beatType": "events",
+          "phaseLabel": "Chương 1 · Diễn biến trọng tâm",
+          "title": "1. Xây dựng và củng cố chính quyền — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 9 – 1945 đến 11 – 1946, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 3 – 9 – 1945, Chính phủ họp phiên đầu tiên đề ra các công việc cấp bách. Ngày 6 – 1 – 1946, Tổng tuyển cử bầu đại biểu Quốc hội diễn ra trên cả nước với hơn 90% cử tri tham gia; tháng 3 – 1946 thành lập Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch; tháng 11 – 1946 ban hành Hiến pháp đầu tiên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2 – 9 – 1945: Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 3 – 9 – 1945: Phiên họp đầu tiên của Chính phủ đề ra các công việc cấp bách. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 4. Việt Nam từ năm 1945 đến năm 1991\".",
+          "narration": "Giữa tâm điểm của 9 – 1945 đến 11 – 1946, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Ngày 3 – 9 – 1945, Chính phủ họp phiên đầu tiên đề ra các công việc cấp bách. Ngày 6 – 1 – 1946, Tổng tuyển cử bầu đại biểu Quốc hội diễn ra trên cả nước với hơn 90% cử tri tham gia; tháng 3 – 1946 thành lập Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch; tháng 11 – 1946 ban hành Hiến pháp đầu tiên. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 2 – 9 – 1945: Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 3 – 9 – 1945: Phiên họp đầu tiên của Chính phủ đề ra các công việc cấp bách. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: chapter: \"Chương 4. Việt Nam từ năm 1945 đến năm 1991\".",
+          "quickSummaryNarration": "Giữa tâm điểm 3 – 9 – 1945, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Ngày 3 – 9 – 1945, Chính phủ họp phiên đầu tiên đề ra các công việc cấp bách.",
+          "mood": "passionate",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Diễn biến",
+            "metric": "3 – 9 – 1945",
+            "subtext": "Mốc 2 – 9 – 1945: Thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 3 – 9 – 1945",
+              "detail": "Ngày 6 – 1 – 1946, Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia; tháng 11 – 1946, Quốc hội ban hành Hiến pháp đầu tiên của Việt Nam.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân Anh – Pháp ở phía nam, nạn đói, ngân khố trống rỗng và 90% dân số mù chữ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+          "durationSec": 79
+        },
+        {
+          "year": "3 – 9 – 1945",
+          "chapterIndex": 0,
+          "chapterTitle": "Chương 1. 1. Xây dựng và củng cố chính quyền",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 1 · Hệ quả & Ý nghĩa",
+          "title": "1. Xây dựng và củng cố chính quyền — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 9 – 1945 đến 11 – 1946, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Việt Nam Giải phóng quân đổi thành Vệ quốc đoàn rồi Quân đội Quốc gia Việt Nam (tháng 5 – 1946), cùng hàng vạn dân quân tự vệ khắp cả nước. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân Anh – Pháp ở phía nam, nạn đói, ngân khố trống rỗng và 90% dân số mù chữ. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Củng cố bộ máy nhà nước hợp hiến và xây dựng lực lượng vũ trang cách mạng. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Nhận biết các biện pháp chủ yếu xây dựng, củng cố chính quyền cách mạng và giải quyết khó khăn về kinh tế, văn hoá, giáo dục, quân sự,...",
+          "narration": "Khi khép lại chặng đường 9 – 1945 đến 11 – 1946, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Việt Nam Giải phóng quân đổi thành Vệ quốc đoàn rồi Quân đội Quốc gia Việt Nam (tháng 5 – 1946), cùng hàng vạn dân quân tự vệ khắp cả nước. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân Anh – Pháp ở phía nam, nạn đói, ngân khố trống rỗng và 90% dân số mù chữ. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Củng cố bộ máy nhà nước hợp hiến và xây dựng lực lượng vũ trang cách mạng. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Nhận biết các biện pháp chủ yếu xây dựng, củng cố chính quyền cách mạng và giải quyết khó khăn về kinh tế, văn hoá, giáo dục, quân sự,...",
+          "quickSummaryNarration": "Khép lại chặng 3 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân.",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/cot-co-ha-noi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 1 · Ý nghĩa",
+            "metric": "Chốt Chương 1",
+            "subtext": "Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình "
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 1",
+              "detail": "Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân Anh – Pháp ở phía nam, nạn đói, ngân khố trống rỗng và 90% dân số mù chữ.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sau Cách mạng tháng Tám năm 1945, quân đội nước nào vào giải giáp quân Nhật ở phía bắc và phía nam vĩ tuyến 16 tại Việt Nam? (Gợi ý thảo luận lớp học sau Chương 1. 1. Xây dựng và củng cố chính quyền)",
+            "discussionHint": "Sau Cách mạng tháng Tám (1945), nước Việt Nam Dân chủ Cộng hoà đối mặt tình thế \"sơn hà nguy biến\": quân Trung Hoa Dân quốc ở phía bắc, quân Anh – Pháp ở phía nam, nạn đói, ngân khố trống rỗng và 90% dân số mù chữ.",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 1, trang 69–70",
+          "durationSec": 81
+        },
+        {
+          "year": "8 – 9 – 1945",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính",
+          "beatType": "cause",
+          "phaseLabel": "Chương 2 · Nguyên nhân & Bối cảnh",
+          "title": "2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 2. 2. diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính, tôi — Trần Thị Lan — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 9 – 1945 đến 11 – 1946. Để diệt \"giặc đói\", trước mắt Chính phủ phát động phong trào \"nhường cơm sẻ áo\", lập hũ gạo cứu đói, cứu trợ vùng đói và nghiêm trị đầu cơ tích trữ; lâu dài đẩy mạnh tăng gia sản xuất, giảm tô, xoá thuế thân và chia lại ruộng đất công. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 8 – 9 – 1945: Thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ. Ghi chép thực tế quanh tôi cho thấy rõ: Khó khăn nội tại: nông nghiệp mất mùa, nguy cơ nạn đói mới, ngân khố trống rỗng, 90% dân số mù chữ.",
+          "narration": "Bước sang chương 2. 2. diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính, tôi — Trần Thị Lan — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 9 – 1945 đến 11 – 1946. Để diệt \"giặc đói\", trước mắt Chính phủ phát động phong trào \"nhường cơm sẻ áo\", lập hũ gạo cứu đói, cứu trợ vùng đói và nghiêm trị đầu cơ tích trữ; lâu dài đẩy mạnh tăng gia sản xuất, giảm tô, xoá thuế thân và chia lại ruộng đất công. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 8 – 9 – 1945: Thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ. Ghi chép thực tế quanh tôi cho thấy rõ: Khó khăn nội tại: nông nghiệp mất mùa, nguy cơ nạn đói mới, ngân khố trống rỗng, 90% dân số mù chữ.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước vào 9 – 1945 đến 11 – 1946, tôi chứng kiến bối cảnh dẫn tới 2. diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính. Để diệt \"giặc đói\", trước mắt Chính phủ phát động phong trào \"nhường cơm sẻ áo\", lập hũ gạo.",
+          "mood": "worried",
+          "motion": "pan_left_slow",
+          "visualTheme": "winter_siege",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Nguyên nhân",
+            "metric": "8 – 9 – 1945",
+            "subtext": "Để diệt \"giặc đói\", trước mắt Chính phủ phát động phong trào \"nhường cơm sẻ "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 8 – 9 – 1945",
+              "detail": "Để diệt \"giặc đói\", trước mắt Chính phủ phát động phong trào \"nhường cơm sẻ áo\", lập hũ gạo cứu đói, cứu trợ vùng đói và nghiêm trị đầu cơ tích trữ; lâu dài đẩy mạnh tăng gia sản xuất, giảm tô, xoá thuế thân và chia lại ruộng đất công.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+          "durationSec": 66
+        },
+        {
+          "year": "23 – 9 – 1945",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính",
+          "beatType": "events",
+          "phaseLabel": "Chương 2 · Diễn biến trọng tâm",
+          "title": "2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 9 – 1945 đến 11 – 1946, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về tài chính, nhân dân quyên góp cho \"Quỹ độc lập\" và \"Tuần lễ vàng\" (nhà tư sản yêu nước Trịnh Văn Bô ủng hộ 5 147 lạng vàng); tháng 11 – 1946 phát hành tiền Việt Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 8 – 9 – 1945: Thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 23 – 9 – 1945: Quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ; nhân dân Nam Bộ kháng chiến. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Ngày 3 – 9 – 1945: Phiên họp đầu tiên của Chính phủ đề ra các công việc cấp bách của Nhà nước Việt Nam Dân chủ Cộng hoà.",
+          "narration": "Giữa tâm điểm của 9 – 1945 đến 11 – 1946, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Về tài chính, nhân dân quyên góp cho \"Quỹ độc lập\" và \"Tuần lễ vàng\" (nhà tư sản yêu nước Trịnh Văn Bô ủng hộ 5 147 lạng vàng); tháng 11 – 1946 phát hành tiền Việt Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 8 – 9 – 1945: Thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 23 – 9 – 1945: Quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ; nhân dân Nam Bộ kháng chiến. Thực tiễn diễn ra trước mắt chúng tôi khẳng định: Ngày 3 – 9 – 1945: Phiên họp đầu tiên của Chính phủ đề ra các công việc cấp bách của Nhà nước Việt Nam Dân chủ Cộng hoà.",
+          "quickSummaryNarration": "Giữa tâm điểm 23 – 9 – 1945, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Về tài chính, nhân dân quyên góp cho \"Quỹ độc lập\" và \"Tuần lễ vàng\" (nhà tư sản yêu nước Trịnh Văn Bô ủng hộ 5 147 lạng vàng); tháng 11.",
+          "mood": "passionate",
+          "motion": "zoom_in_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Diễn biến",
+            "metric": "23 – 9 – 1945",
+            "subtext": "Mốc 8 – 9 – 1945: Thành lập Nha Bình dân học vụ, phát động toàn dân chống nạ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 23 – 9 – 1945",
+              "detail": "Ngày 8 – 9 – 1945, Hồ Chủ tịch kí sắc lệnh thành lập Nha Bình dân học vụ, phát động toàn dân chống nạn mù chữ; trong \"Tuần lễ vàng\", ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng chiến; tháng 11 – 1946 ban hành Hiến pháp đầu tiên.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+          "durationSec": 71
+        },
+        {
+          "year": "23 – 9 – 1945",
+          "chapterIndex": 1,
+          "chapterTitle": "Chương 2. 2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 2 · Hệ quả & Ý nghĩa",
+          "title": "2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 9 – 1945 đến 11 – 1946, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Về văn hoá – giáo dục, ngày 8 – 9 – 1945 thành lập Nha Bình dân học vụ chống nạn mù chữ; tháng 9 – 1945 trường học các cấp phổ thông và đại học khai giảng theo tinh thần dân tộc, dân chủ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng chiến; tháng 11 – 1946 ban hành Hiến pháp đầu tiên. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sức dân đồng lòng đẩy lùi giặc đói, giặc dốt và xây dựng nền tài chính độc lập. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: 6 – 1 – 1946: Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia.",
+          "narration": "Khi khép lại chặng đường 9 – 1945 đến 11 – 1946, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Về văn hoá – giáo dục, ngày 8 – 9 – 1945 thành lập Nha Bình dân học vụ chống nạn mù chữ; tháng 9 – 1945 trường học các cấp phổ thông và đại học khai giảng theo tinh thần dân tộc, dân chủ. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng chiến; tháng 11 – 1946 ban hành Hiến pháp đầu tiên. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sức dân đồng lòng đẩy lùi giặc đói, giặc dốt và xây dựng nền tài chính độc lập. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: 6 – 1 – 1946: Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia.",
+          "quickSummaryNarration": "Khép lại chặng 23 – 9 – 1945, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng.",
+          "mood": "hopeful",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 2 · Ý nghĩa",
+            "metric": "Chốt Chương 2",
+            "subtext": "Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hộ"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 2",
+              "detail": "Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng chiến; tháng 11 – 1946 ban hành Hiến pháp đầu tiên.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Sự kiện nào ngày 6 – 1 – 1946 đánh dấu bước ngoặt quan trọng trong việc xây dựng cơ sở pháp lí của Nhà nước Việt Nam Dân chủ Cộng hoà? (Gợi ý thảo luận lớp học sau Chương 2. 2. Diệt giặc đói, giặc dốt và giải quyết khó khăn về tài chính)",
+            "discussionHint": "Ngày 6 – 1 – 1946, hơn 90% cử tri cả nước tham gia Tổng tuyển cử bầu Quốc hội; tháng 3 – 1946 lập Chính phủ Liên hiệp kháng chiến; tháng 11 – 1946 ban hành Hiến pháp đầu tiên.",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+            "estimatedMinutes": 2
+          },
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 2, trang 70–71",
+          "durationSec": 82
+        },
+        {
+          "year": "1 – 10 – 1945",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ",
+          "beatType": "cause",
+          "phaseLabel": "Chương 3 · Nguyên nhân & Bối cảnh",
+          "title": "3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 3. 3. kháng chiến chống thực dân pháp trở lại xâm lược nam bộ, tôi — Trần Thị Lan — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 9 – 1945 đến cuối năm 1945. Ngày 2 – 9 – 1945, thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn. Rạng sáng 23 – 9 – 1945, được quân Anh tiếp tay, quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ và cơ quan tự vệ Sài Gòn, mở đầu cuộc xâm lược Việt Nam lần thứ hai. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1 – 10 – 1945: Đơn vị Nam tiến tại ga Hàng Cỏ (Hà Nội) lên đường chi viện Nam Bộ. Ghi chép thực tế quanh tôi cho thấy rõ: Xác định nhiệm vụ quan trọng nhất của Nhà nước sau Cách mạng tháng Tám năm 1945 theo Chủ tịch Hồ Chí Minh (qua tư liệu 14.2).",
+          "narration": "Bước sang chương 3. 3. kháng chiến chống thực dân pháp trở lại xâm lược nam bộ, tôi — Trần Thị Lan — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 9 – 1945 đến cuối năm 1945. Ngày 2 – 9 – 1945, thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn. Rạng sáng 23 – 9 – 1945, được quân Anh tiếp tay, quân Pháp đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ và cơ quan tự vệ Sài Gòn, mở đầu cuộc xâm lược Việt Nam lần thứ hai. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 1 – 10 – 1945: Đơn vị Nam tiến tại ga Hàng Cỏ (Hà Nội) lên đường chi viện Nam Bộ. Ghi chép thực tế quanh tôi cho thấy rõ: Xác định nhiệm vụ quan trọng nhất của Nhà nước sau Cách mạng tháng Tám năm 1945 theo Chủ tịch Hồ Chí Minh (qua tư liệu 14.2).",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước vào 9 – 1945 đến cuối năm 1945, tôi chứng kiến bối cảnh dẫn tới 3. kháng chiến chống thực dân pháp trở lại xâm lược nam bộ. Ngày 2 – 9 – 1945, thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập.",
+          "mood": "worried",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Nguyên nhân",
+            "metric": "1 – 10 – 1945",
+            "subtext": "Ngày 2 – 9 – 1945, thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Đ"
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 1 – 10 – 1945",
+              "detail": "Ngày 2 – 9 – 1945, thực dân Pháp xả súng vào đoàn người mít tinh mừng ngày Độc lập tại Sài Gòn – Chợ Lớn.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+          "durationSec": 73
+        },
+        {
+          "year": "6 – 1 – 1946",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ",
+          "beatType": "events",
+          "phaseLabel": "Chương 3 · Diễn biến trọng tâm",
+          "title": "3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 9 – 1945 đến cuối năm 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Quân dân Sài Gòn – Chợ Lớn tập kích sân bay Tân Sơn Nhất, đánh phá tàu Pháp tại bến Sài Gòn, đóng cửa công sở, trường học, nhà máy, cắt điện nước để bao vây địch. Tháng 10 – 1945, khi Pháp mở rộng đánh chiếm Nam Bộ và Nam Trung Bộ, cả nước hưởng ứng phong trào ủng hộ Nam Bộ kháng chiến, tổ chức các đoàn quân Nam tiến chi viện sức người, sức của. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1 – 10 – 1945: Đơn vị Nam tiến tại ga Hàng Cỏ (Hà Nội) lên đường chi viện Nam Bộ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 6 – 1 – 1946: Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 2 – 1946: Kí Hiệp ước Hoa – Pháp.",
+          "narration": "Giữa tâm điểm của 9 – 1945 đến cuối năm 1945, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Quân dân Sài Gòn – Chợ Lớn tập kích sân bay Tân Sơn Nhất, đánh phá tàu Pháp tại bến Sài Gòn, đóng cửa công sở, trường học, nhà máy, cắt điện nước để bao vây địch. Tháng 10 – 1945, khi Pháp mở rộng đánh chiếm Nam Bộ và Nam Trung Bộ, cả nước hưởng ứng phong trào ủng hộ Nam Bộ kháng chiến, tổ chức các đoàn quân Nam tiến chi viện sức người, sức của. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 1 – 10 – 1945: Đơn vị Nam tiến tại ga Hàng Cỏ (Hà Nội) lên đường chi viện Nam Bộ. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 6 – 1 – 1946: Tổng tuyển cử bầu đại biểu Quốc hội trên cả nước với hơn 90% cử tri tham gia. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 2 – 1946: Kí Hiệp ước Hoa – Pháp.",
+          "quickSummaryNarration": "Giữa tâm điểm 6 – 1 – 1946, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Quân dân Sài Gòn – Chợ Lớn tập kích sân bay Tân Sơn Nhất, đánh phá tàu Pháp tại bến Sài Gòn, đóng cửa công sở, trường học, nhà máy, cắt.",
+          "mood": "passionate",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/cot-co-ha-noi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Diễn biến",
+            "metric": "6 – 1 – 1946",
+            "subtext": "Mốc 1 – 10 – 1945: Đơn vị Nam tiến tại ga Hàng Cỏ (Hà Nội) lên đường chi việ"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 6 – 1 – 1946",
+              "detail": "Rạng sáng 23 – 9 – 1945, được quân Anh tiếp tay, quân Pháp nổ súng đánh chiếm trụ sở Uỷ ban nhân dân Nam Bộ và cơ quan tự vệ thành phố Sài Gòn, mở đầu cuộc chiến tranh xâm lược Việt Nam lần thứ hai.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+          "durationSec": 81
+        },
+        {
+          "year": "Tháng 2 – 1946",
+          "chapterIndex": 2,
+          "chapterTitle": "Chương 3. 3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 3 · Hệ quả & Ý nghĩa",
+          "title": "3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 9 – 1945 đến cuối năm 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nam Bộ kiên cường nổ súng giữ nước, cả nước hướng về miền Nam qua các đoàn quân Nam tiến. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Hình 14.3*: Đoàn cứu tế, cứu đói của Quốc hội khoá 1 đi quyên góp gạo (Trưởng hội là đại biểu Quốc hội Ngô Tử Hạ).",
+          "narration": "Khi khép lại chặng đường 9 – 1945 đến cuối năm 1945, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân. Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Nam Bộ kiên cường nổ súng giữ nước, cả nước hướng về miền Nam qua các đoàn quân Nam tiến. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: *Hình 14.3*: Đoàn cứu tế, cứu đói của Quốc hội khoá 1 đi quyên góp gạo (Trưởng hội là đại biểu Quốc hội Ngô Tử Hạ).",
+          "quickSummaryNarration": "Khép lại chặng Tháng 2 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân.",
+          "mood": "hopeful",
+          "motion": "zoom_in_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 3 · Ý nghĩa",
+            "metric": "Chốt Chương 3",
+            "subtext": "Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực l"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 3",
+              "detail": "Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Trong phong trào giải quyết khó khăn tài chính năm 1945, nhà tư sản yêu nước Trịnh Văn Bô đã đóng góp tiêu biểu nào cho Chính phủ Cách mạng lâm thời? (Gợi ý thảo luận lớp học sau Chương 3. 3. Kháng chiến chống thực dân Pháp trở lại xâm lược Nam Bộ)",
+            "discussionHint": "Tháng 5 – 1946, Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam; lực lượng dân quân tự vệ phát triển rộng khắp toàn dân.",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 3, trang 72",
+          "durationSec": 66
+        },
+        {
+          "year": "6 – 3 – 1946",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền",
+          "beatType": "cause",
+          "phaseLabel": "Chương 4 · Nguyên nhân & Bối cảnh",
+          "title": "4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 4. 4. đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền, tôi — Trần Thị Lan — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Tháng 2 – tháng 9 – 1946. Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng. Tháng 2 – 1946, Hiệp ước Hoa – Pháp được kí kết để Pháp đưa quân ra Bắc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 6 – 3 – 1946: Kí Hiệp định Sơ bộ Việt – Pháp theo sách lược \"hoà để tiến\". Ghi chép thực tế quanh tôi cho thấy rõ: Tháng 9 – 1945: Trường học các cấp phổ thông và đại học khai giảng; bước đầu đổi mới nội dung và phương pháp giáo dục theo tinh thần dân tộc, dân chủ.",
+          "narration": "Bước sang chương 4. 4. đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền, tôi — Trần Thị Lan — tiếp tục dõi theo những chuyển biến mới trong giai đoạn Tháng 2 – tháng 9 – 1946. Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng. Tháng 2 – 1946, Hiệp ước Hoa – Pháp được kí kết để Pháp đưa quân ra Bắc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc 6 – 3 – 1946: Kí Hiệp định Sơ bộ Việt – Pháp theo sách lược \"hoà để tiến\". Ghi chép thực tế quanh tôi cho thấy rõ: Tháng 9 – 1945: Trường học các cấp phổ thông và đại học khai giảng; bước đầu đổi mới nội dung và phương pháp giáo dục theo tinh thần dân tộc, dân chủ.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước vào Tháng 2 – tháng 9 – 1946, tôi chứng kiến bối cảnh dẫn tới 4. đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền. Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay sai yêu.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Nguyên nhân",
+            "metric": "6 – 3 – 1946",
+            "subtext": "Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh 6 – 3 – 1946",
+              "detail": "Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "durationSec": 68
+        },
+        {
+          "year": "Tháng 3 – 1946",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền",
+          "beatType": "events",
+          "phaseLabel": "Chương 4 · Diễn biến trọng tâm",
+          "title": "4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của Tháng 2 – tháng 9 – 1946, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trước tình thế đó, Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), đẩy quân Trung Hoa Dân quốc về nước. Khi quan hệ Việt – Pháp tiếp tục căng thẳng, trong chuyến thăm chính thức nước Pháp (gặp Thủ tướng Pháp G. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 6 – 3 – 1946: Kí Hiệp định Sơ bộ Việt – Pháp theo sách lược \"hoà để tiến\". Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 3 – 1946: Quốc hội thông qua Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch.",
+          "narration": "Giữa tâm điểm của Tháng 2 – tháng 9 – 1946, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trước tình thế đó, Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), đẩy quân Trung Hoa Dân quốc về nước. Khi quan hệ Việt – Pháp tiếp tục căng thẳng, trong chuyến thăm chính thức nước Pháp (gặp Thủ tướng Pháp G. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 6 – 3 – 1946: Kí Hiệp định Sơ bộ Việt – Pháp theo sách lược \"hoà để tiến\". Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 3 – 1946: Quốc hội thông qua Chính phủ Liên hiệp kháng chiến do Hồ Chí Minh làm Chủ tịch.",
+          "quickSummaryNarration": "Giữa tâm điểm Tháng 3 – 1946, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Trước tình thế đó, Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), đẩy quân Trung.",
+          "mood": "passionate",
+          "motion": "zoom_out_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Diễn biến",
+            "metric": "Tháng 3 – 1946",
+            "subtext": "Mốc 6 – 3 – 1946: Kí Hiệp định Sơ bộ Việt – Pháp theo sách lược \"hoà để tiến"
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu Tháng 3 – 1946",
+              "detail": "Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), qua đó đẩy quân Trung Hoa Dân quốc về nước; ngày 14 – 9 – 1946, Hồ Chủ tịch kí bản Tạm ước Việt – Pháp tại Pa-ri.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "durationSec": 66
+        },
+        {
+          "year": "Tháng 3 – 1946",
+          "chapterIndex": 3,
+          "chapterTitle": "Chương 4. 4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 4 · Hệ quả & Ý nghĩa",
+          "title": "4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường Tháng 2 – tháng 9 – 1946, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bi-đôn ngày 2 – 7 – 1946), Chủ tịch Hồ Chí Minh kí bản Tạm ước Việt – Pháp ngày 14 – 9 – 1946 tại Pa-ri để tranh thủ thêm thời gian chuẩn bị cho cuộc kháng chiến. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sách lược \"hoà để tiến\" đẩy quân Trung Hoa Dân quốc về nước và giành thời gian chuẩn bị kháng chiến. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Câu hỏi định hướng: Trình bày nét chính cuộc kháng chiến chống thực dân Pháp trở lại xâm lược của nhân dân Nam Bộ và tinh thần kháng chiến thể hiện qua tư liệu 14.7.",
+          "narration": "Khi khép lại chặng đường Tháng 2 – tháng 9 – 1946, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bi-đôn ngày 2 – 7 – 1946), Chủ tịch Hồ Chí Minh kí bản Tạm ước Việt – Pháp ngày 14 – 9 – 1946 tại Pa-ri để tranh thủ thêm thời gian chuẩn bị cho cuộc kháng chiến. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sách lược \"hoà để tiến\" đẩy quân Trung Hoa Dân quốc về nước và giành thời gian chuẩn bị kháng chiến. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Câu hỏi định hướng: Trình bày nét chính cuộc kháng chiến chống thực dân Pháp trở lại xâm lược của nhân dân Nam Bộ và tinh thần kháng chiến thể hiện qua tư liệu 14.7.",
+          "quickSummaryNarration": "Khép lại chặng Tháng 3 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài).",
+          "mood": "hopeful",
+          "motion": "pan_left_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/hoang-thanh-thang-long/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 4 · Ý nghĩa",
+            "metric": "Chốt Chương 4",
+            "subtext": "Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gi"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 4",
+              "detail": "Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Biện pháp nào sau đây thuộc giải pháp lâu dài của Chính phủ nhằm giải quyết tận gốc nạn đói sau Cách mạng tháng Tám năm 1945? (Gợi ý thảo luận lớp học sau Chương 4. 4. Đấu tranh chính trị, ngoại giao để bảo vệ độc lập, chủ quyền)",
+            "discussionHint": "Diệt giặc đói bằng \"nhường cơm sẻ áo\", hũ gạo cứu đói (trước mắt) và tăng gia sản xuất, giảm tô, xoá thuế thân (lâu dài).",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "durationSec": 80
+        },
+        {
+          "year": "Tháng 5 – 1946",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946)",
+          "beatType": "cause",
+          "phaseLabel": "Chương 5 · Nguyên nhân & Bối cảnh",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946) — Bối cảnh khởi nguồn",
+          "firstPersonLine": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — xây dựng và bảo vệ chính quyền nước việt nam dân chủ cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946), tôi — Trần Thị Lan — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945–1946. Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng. Tháng 2 – 1946, Hiệp ước Hoa – Pháp được kí kết để Pháp đưa quân ra Bắc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng 5 – 1946: Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam. Ghi chép thực tế quanh tôi cho thấy rõ: *Hình 14.8*: Quang cảnh chợ Bến Thành, Sài Gòn ngày đầu kháng chiến chống thực dân Pháp, 23 – 9 – 1945.",
+          "narration": "Bước sang chương 5. ý nghĩa lịch sử và bài học trọng tâm — xây dựng và bảo vệ chính quyền nước việt nam dân chủ cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946), tôi — Trần Thị Lan — tiếp tục dõi theo những chuyển biến mới trong giai đoạn 1945–1946. Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng. Tháng 2 – 1946, Hiệp ước Hoa – Pháp được kí kết để Pháp đưa quân ra Bắc. Từ góc nhìn nhân chứng, tôi đặc biệt chú ý mốc mở đầu: Mốc Tháng 5 – 1946: Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam. Ghi chép thực tế quanh tôi cho thấy rõ: *Hình 14.8*: Quang cảnh chợ Bến Thành, Sài Gòn ngày đầu kháng chiến chống thực dân Pháp, 23 – 9 – 1945.",
+          "quickSummaryNarration": "Tôi là Trần Thị Lan: bước vào 1945–1946, tôi chứng kiến bối cảnh dẫn tới ý nghĩa lịch sử và bài học trọng tâm — xây dựng và bảo vệ chính quyền nước việt nam dân chủ cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946). Trong khi Pháp đánh chiếm.",
+          "mood": "determined",
+          "motion": "zoom_in_slow",
+          "visualTheme": "great_patriotic_war",
+          "imageUrl": "atlas/photos/cot-co-ha-noi/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Nguyên nhân",
+            "metric": "Tháng 5 – 1946",
+            "subtext": "Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay "
+          },
+          "loreChips": [
+            {
+              "label": "Bối cảnh Tháng 5 – 1946",
+              "detail": "Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi và âm mưu lật đổ chính quyền cách mạng.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 64,
+              "y": 42
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "durationSec": 68
+        },
+        {
+          "year": "14 – 9 – 1946",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946)",
+          "beatType": "events",
+          "phaseLabel": "Chương 5 · Diễn biến trọng tâm",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946) — Diễn biến bước ngoặt",
+          "firstPersonLine": "Giữa tâm điểm của 1945–1946, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trước tình thế đó, Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), đẩy quân Trung Hoa Dân quốc về nước. Khi quan hệ Việt – Pháp tiếp tục căng thẳng, trong chuyến thăm chính thức nước Pháp (gặp Thủ tướng Pháp G. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 5 – 1946: Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 14 – 9 – 1946: Chủ tịch Hồ Chí Minh kí Tạm ước Việt – Pháp tại Pa-ri. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 11 – 1946: Ban hành Hiến pháp đầu tiên của Việt Nam và phát hành tiền Việt Nam.",
+          "narration": "Giữa tâm điểm của 1945–1946, tôi và những người xung quanh trực tiếp sống qua những diễn biến dồn dập nhất của giai đoạn này. Trước tình thế đó, Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), đẩy quân Trung Hoa Dân quốc về nước. Khi quan hệ Việt – Pháp tiếp tục căng thẳng, trong chuyến thăm chính thức nước Pháp (gặp Thủ tướng Pháp G. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 5 – 1946: Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc 14 – 9 – 1946: Chủ tịch Hồ Chí Minh kí Tạm ước Việt – Pháp tại Pa-ri. Tôi ghi chép sát sao từng chuyển biến cụ thể — Mốc Tháng 11 – 1946: Ban hành Hiến pháp đầu tiên của Việt Nam và phát hành tiền Việt Nam.",
+          "quickSummaryNarration": "Giữa tâm điểm 14 – 9 – 1946, chúng tôi trực tiếp chứng kiến các sự kiện then chốt định hình cục diện. Trước tình thế đó, Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), đẩy quân.",
+          "mood": "determined",
+          "motion": "pan_right_slow",
+          "visualTheme": "union_founding",
+          "imageUrl": "atlas/photos/ben-nha-rong/0.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Diễn biến",
+            "metric": "14 – 9 – 1946",
+            "subtext": "Mốc Tháng 5 – 1946: Vệ quốc đoàn đổi tên thành Quân đội Quốc gia Việt Nam."
+          },
+          "loreChips": [
+            {
+              "label": "Tư liệu 14 – 9 – 1946",
+              "detail": "Chính phủ Việt Nam chọn sách lược \"hoà để tiến\", chủ động kí với Pháp bản Hiệp định Sơ bộ (6 – 3 – 1946), qua đó đẩy quân Trung Hoa Dân quốc về nước; ngày 14 – 9 – 1946, Hồ Chủ tịch kí bản Tạm ước Việt – Pháp tại Pa-ri.",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 58,
+              "y": 48
+            },
+            {
+              "label": "Điểm chốt SGK",
+              "detail": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 74,
+              "y": 36
+            }
+          ],
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "durationSec": 71
+        },
+        {
+          "year": "Tháng 11 – 1946",
+          "chapterIndex": 4,
+          "chapterTitle": "Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946)",
+          "beatType": "consequence",
+          "phaseLabel": "Chương 5 · Hệ quả & Ý nghĩa",
+          "title": "Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946) — Kết quả & Ý nghĩa lịch sử",
+          "firstPersonLine": "Khi khép lại chặng đường 1945–1946, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bi-đôn ngày 2 – 7 – 1946), Chủ tịch Hồ Chí Minh kí bản Tạm ước Việt – Pháp ngày 14 – 9 – 1946 tại Pa-ri để tranh thủ thêm thời gian chuẩn bị cho cuộc kháng chiến. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sách lược \"hoà để tiến\" đẩy quân Trung Hoa Dân quốc về nước và giành thời gian chuẩn bị kháng chiến. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc, quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi kinh tế, chính trị, âm mưu lật đổ chính quyền cách mạng.",
+          "narration": "Khi khép lại chặng đường 1945–1946, tôi dừng bút nhìn lại toàn bộ kết quả, hệ quả và ý nghĩa lịch sử sâu sắc còn vang vọng về sau. Bi-đôn ngày 2 – 7 – 1946), Chủ tịch Hồ Chí Minh kí bản Tạm ước Việt – Pháp ngày 14 – 9 – 1946 tại Pa-ri để tranh thủ thêm thời gian chuẩn bị cho cuộc kháng chiến. Bài học lớn nhất mà chúng tôi chiêm nghiệm được là: Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946). Tổng kết lại giai đoạn này, giá trị cốt lõi thể hiện rõ ở chỗ: Sách lược \"hoà để tiến\" đẩy quân Trung Hoa Dân quốc về nước và giành thời gian chuẩn bị kháng chiến. Nhìn từ góc độ lịch sử, các tư liệu đối chiếu chỉ ra: Trong khi Pháp đánh chiếm Nam Bộ, ở phía bắc, quân Trung Hoa Dân quốc và tay sai yêu sách nhiều quyền lợi kinh tế, chính trị, âm mưu lật đổ chính quyền cách mạng.",
+          "quickSummaryNarration": "Khép lại chặng Tháng 11 – 1946, tôi nhìn lại kết quả và ý nghĩa lịch sử lâu dài của giai đoạn này. Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+          "mood": "hopeful",
+          "motion": "zoom_out_slow",
+          "visualTheme": "victory_dawn",
+          "imageUrl": "lessons/bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946.webp",
+          "infographic": {
+            "eyebrow": "Chương 5 · Ý nghĩa",
+            "metric": "Chốt Chương 5",
+            "subtext": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng"
+          },
+          "loreChips": [
+            {
+              "label": "Ý nghĩa Chương 5",
+              "detail": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+              "pageRef": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+              "x": 66,
+              "y": 44
+            }
+          ],
+          "chapterCheckpoint": {
+            "prompt": "Vì sao Chính phủ Việt Nam chủ động kí Hiệp định Sơ bộ (6 – 3 – 1946) với Pháp ngay sau khi Hiệp ước Hoa – Pháp được kí kết? (Gợi ý thảo luận lớp học sau Chương 5. Ý nghĩa lịch sử và bài học trọng tâm — Xây dựng và bảo vệ chính quyền nước Việt Nam Dân chủ Cộng hoà (từ tháng 9 – 1945 đến tháng 12 – 1946))",
+            "discussionHint": "Giải quyết tài chính qua \"Quỹ độc lập\", \"Tuần lễ vàng\" (ông Trịnh Văn Bô ủng hộ 5 147 lạng vàng) và phát hành tiền Việt Nam (tháng 11 – 1946).",
+            "sgkCitation": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+            "estimatedMinutes": 1
+          },
+          "textbookSource": "Lịch sử và Địa lí 9 – Chân trời sáng tạo (NXB Giáo dục Việt Nam) — Chương 4, Bài 14, mục 4, trang 73",
+          "durationSec": 79
+        }
+      ]
+    }
+  },
+  "lessonDurationTargetMin": 40,
+  "classPacingSummary": {
+    "warmupMin": 3,
+    "povNarrationMin": 18,
+    "hotspotExploreMin": 5,
+    "chapterDiscussionsMin": 7,
+    "wrapupPracticeMin": 7,
+    "totalMin": 40
+  }
+}

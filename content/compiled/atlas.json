@@ -1,0 +1,5388 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedFrom": "frontend/src/content/atlas/{landmarks.json,provinces.topo.json,photos.json,illustration-v2.json}",
+  "attribution": "Bản đồ © OpenStreetMap contributors, Natural Earth, SRTM",
+  "provinces": [
+    {
+      "id": "an-giang",
+      "name": "An Giang",
+      "type": "tinh",
+      "region": "Nam Bộ",
+      "label": [
+        10.45,
+        105.127
+      ]
+    },
+    {
+      "id": "bac-ninh",
+      "name": "Bắc Ninh",
+      "type": "thanh-pho",
+      "region": "Bắc Bộ",
+      "label": [
+        21.364,
+        106.661
+      ]
+    },
+    {
+      "id": "ca-mau",
+      "name": "Cà Mau",
+      "type": "tinh",
+      "region": "Nam Bộ",
+      "label": [
+        9.13,
+        105.121
+      ]
+    },
+    {
+      "id": "cao-bang",
+      "name": "Cao Bằng",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        22.641,
+        106.369
+      ]
+    },
+    {
+      "id": "can-tho",
+      "name": "Cần Thơ",
+      "type": "thanh-pho",
+      "region": "Nam Bộ",
+      "label": [
+        9.674,
+        105.791
+      ]
+    },
+    {
+      "id": "da-nang",
+      "name": "Đà Nẵng",
+      "type": "thanh-pho",
+      "region": "Trung Bộ",
+      "label": [
+        15.618,
+        108.016
+      ]
+    },
+    {
+      "id": "dak-lak",
+      "name": "Đắk Lắk",
+      "type": "tinh",
+      "region": "Trung Bộ",
+      "label": [
+        12.697,
+        108.325
+      ]
+    },
+    {
+      "id": "dien-bien",
+      "name": "Điện Biên",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        21.721,
+        103.274
+      ]
+    },
+    {
+      "id": "dong-nai",
+      "name": "Đồng Nai",
+      "type": "thanh-pho",
+      "region": "Nam Bộ",
+      "label": [
+        11.741,
+        106.966
+      ]
+    },
+    {
+      "id": "dong-thap",
+      "name": "Đồng Tháp",
+      "type": "tinh",
+      "region": "Nam Bộ",
+      "label": [
+        10.385,
+        105.747
+      ]
+    },
+    {
+      "id": "gia-lai",
+      "name": "Gia Lai",
+      "type": "tinh",
+      "region": "Trung Bộ",
+      "label": [
+        13.892,
+        108.377
+      ]
+    },
+    {
+      "id": "ha-noi",
+      "name": "Hà Nội",
+      "type": "thanh-pho",
+      "region": "Bắc Bộ",
+      "label": [
+        21.037,
+        105.728
+      ]
+    },
+    {
+      "id": "ha-tinh",
+      "name": "Hà Tĩnh",
+      "type": "tinh",
+      "region": "Trung Bộ",
+      "label": [
+        18.29,
+        105.733
+      ]
+    },
+    {
+      "id": "hai-phong",
+      "name": "Hải Phòng",
+      "type": "thanh-pho",
+      "region": "Bắc Bộ",
+      "label": [
+        20.869,
+        106.515
+      ]
+    },
+    {
+      "id": "ho-chi-minh",
+      "name": "Hồ Chí Minh",
+      "type": "thanh-pho",
+      "region": "Nam Bộ",
+      "label": [
+        11.167,
+        106.647
+      ]
+    },
+    {
+      "id": "hue",
+      "name": "Huế",
+      "type": "thanh-pho",
+      "region": "Trung Bộ",
+      "label": [
+        16.337,
+        107.443
+      ]
+    },
+    {
+      "id": "hung-yen",
+      "name": "Hưng Yên",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        20.507,
+        106.37
+      ]
+    },
+    {
+      "id": "khanh-hoa",
+      "name": "Khánh Hòa",
+      "type": "tinh",
+      "region": "Trung Bộ",
+      "label": [
+        11.896,
+        108.895
+      ]
+    },
+    {
+      "id": "lai-chau",
+      "name": "Lai Châu",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        22.392,
+        103.321
+      ]
+    },
+    {
+      "id": "lang-son",
+      "name": "Lạng Sơn",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        21.95,
+        106.41
+      ]
+    },
+    {
+      "id": "lao-cai",
+      "name": "Lào Cai",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        21.856,
+        104.631
+      ]
+    },
+    {
+      "id": "lam-dong",
+      "name": "Lâm Đồng",
+      "type": "tinh",
+      "region": "Trung Bộ",
+      "label": [
+        11.633,
+        108
+      ]
+    },
+    {
+      "id": "nghe-an",
+      "name": "Nghệ An",
+      "type": "tinh",
+      "region": "Trung Bộ",
+      "label": [
+        19.241,
+        104.889
+      ]
+    },
+    {
+      "id": "ninh-binh",
+      "name": "Ninh Bình",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        20.281,
+        106.035
+      ]
+    },
+    {
+      "id": "phu-tho",
+      "name": "Phú Thọ",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        20.764,
+        105.282
+      ]
+    },
+    {
+      "id": "quang-ngai",
+      "name": "Quảng Ngãi",
+      "type": "tinh",
+      "region": "Trung Bộ",
+      "label": [
+        14.636,
+        107.904
+      ]
+    },
+    {
+      "id": "quang-ninh",
+      "name": "Quảng Ninh",
+      "type": "thanh-pho",
+      "region": "Bắc Bộ",
+      "label": [
+        21.196,
+        107.176
+      ]
+    },
+    {
+      "id": "quang-tri",
+      "name": "Quảng Trị",
+      "type": "tinh",
+      "region": "Trung Bộ",
+      "label": [
+        16.837,
+        106.864
+      ]
+    },
+    {
+      "id": "son-la",
+      "name": "Sơn La",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        21.302,
+        103.845
+      ]
+    },
+    {
+      "id": "tay-ninh",
+      "name": "Tây Ninh",
+      "type": "tinh",
+      "region": "Nam Bộ",
+      "label": [
+        11.508,
+        106.154
+      ]
+    },
+    {
+      "id": "thai-nguyen",
+      "name": "Thái Nguyên",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        22.211,
+        105.818
+      ]
+    },
+    {
+      "id": "thanh-hoa",
+      "name": "Thanh Hóa",
+      "type": "tinh",
+      "region": "Trung Bộ",
+      "label": [
+        19.908,
+        105.524
+      ]
+    },
+    {
+      "id": "tuyen-quang",
+      "name": "Tuyên Quang",
+      "type": "tinh",
+      "region": "Bắc Bộ",
+      "label": [
+        22.54,
+        105.03
+      ]
+    },
+    {
+      "id": "vinh-long",
+      "name": "Vĩnh Long",
+      "type": "tinh",
+      "region": "Nam Bộ",
+      "label": [
+        9.782,
+        106.323
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "co-loa",
+      "name": "Thành Cổ Loa",
+      "kind": "kinh-do",
+      "aliases": [
+        "Cổ Loa",
+        "Âu Lạc"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        21.11341,
+        105.87321
+      ],
+      "era": "Thế kỷ III TCN",
+      "summary": "Thành cổ nhiều vòng lũy, gắn với kinh đô nước Âu Lạc thời An Dương Vương. Năm 939, Ngô Quyền xưng vương và cũng đóng đô tại đây. Là di tích quốc gia đặc biệt.",
+      "qid": "Q798059",
+      "sources": [
+        {
+          "title": "Wikidata Q798059 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q798059",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Thành Cổ Loa (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A0nh_C%E1%BB%95_Loa",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "Thế kỷ III – II TCN",
+          "name": "Kinh đô Âu Lạc & Kháng chiến chống Triệu Đà",
+          "detail": "An Dương Vương xây thành xoáy trôn ốc 3 vòng và chế tạo nỏ Liên Châu bảo vệ nước Âu Lạc."
+        },
+        {
+          "period": "939",
+          "name": "Ngô Quyền xưng vương, định đô tại Cổ Loa",
+          "detail": "Sau chiến thắng Bạch Đằng, Ngô Quyền chọn Cổ Loa làm kinh đô khẳng định nền tự chủ dân tộc."
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Co_Loa_Citadel_temple.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/An_Duong_Vuong_Temple_Co_Loa.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Co_Loa_ancient_ramparts.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ngoc_Well_Co_Loa.jpg?width=1280"
+      ],
+      "priority": 4,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "hoa-lu",
+      "name": "Cố đô Hoa Lư",
+      "kind": "kinh-do",
+      "tags": [
+        "unesco"
+      ],
+      "aliases": [
+        "Hoa Lư",
+        "Đại Cồ Việt"
+      ],
+      "provinceId": "ninh-binh",
+      "coords": [
+        20.25528,
+        105.95417
+      ],
+      "era": "968–1010",
+      "summary": "Kinh đô nước Đại Cồ Việt dưới các triều Đinh, Tiền Lê và đầu triều Lý (968–1010), trước khi Lý Thái Tổ dời đô ra Thăng Long. Nằm trong Quần thể danh thắng Tràng An và là di tích quốc gia đặc biệt.",
+      "qid": "Q2421186",
+      "sources": [
+        {
+          "title": "Wikidata Q2421186 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q2421186",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Cố đô Hoa Lư (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%91_%C4%91%C3%B4_Hoa_L%C6%B0",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di sản Thế giới UNESCO (Quần thể Tràng An, 2014) · Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "968 – 981",
+          "name": "Kinh đô Đại Cồ Việt – Xuất quân phá Tống",
+          "detail": "Đinh Bộ Lĩnh dẹp loạn 12 sứ quân, dựng đô Hoa Lư; năm 981 Lê Hoàn từ đây xuất quân đại phá quân Tống."
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hoa_Lu_Ancient_Capital.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dinh_Tien_Hoang_Temple_Hoa_Lu.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Dai_Hanh_Temple_Hoa_Lu.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_Ninh_Binh_karst.jpg?width=1280"
+      ],
+      "priority": 4,
+      "clusterGroup": "ninh-binh"
+    },
+    {
+      "id": "hoang-thanh-thang-long",
+      "name": "Hoàng thành Thăng Long",
+      "kind": "kinh-do",
+      "tags": [
+        "unesco"
+      ],
+      "aliases": [
+        "Thăng Long",
+        "Đông Kinh",
+        "Kinh thành Thăng Long"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        21.0325,
+        105.83972
+      ],
+      "era": "Từ 1010",
+      "summary": "Khu trung tâm kinh thành Thăng Long, nơi các triều Lý, Trần, Lê đóng đô từ năm 1010; các lớp khảo cổ còn ghi dấu thời trước Thăng Long và thành Hà Nội thời Nguyễn. UNESCO công nhận là Di sản văn hóa thế giới năm 2010; là di tích quốc gia đặc biệt.",
+      "qid": "Q206219",
+      "sources": [
+        {
+          "title": "Wikidata Q206219 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q206219",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Hoàng thành Thăng Long (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_th%C3%A0nh_Th%C4%83ng_Long",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 1328",
+          "url": "https://whc.unesco.org/en/list/1328",
+          "license": "CC BY-SA 3.0 IGO"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di sản Văn hóa Thế giới UNESCO (2010) · Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "1075 – 1077",
+          "name": "Phòng thủ kinh thành trong kháng chiến chống Tống",
+          "detail": "Triều Lý củng cố thành Đại La – Thăng Long làm hậu phương vững chắc cho phòng tuyến sông Như Nguyệt."
+        },
+        {
+          "period": "1258, 1285, 1288",
+          "name": "Ba lần kháng chiến chống quân Nguyên – Mông",
+          "detail": "Vua tôi nhà Trần thực hiện kế sách Vườn không nhà trống rời Thăng Long, rồi phản công giải phóng kinh thành."
+        },
+        {
+          "period": "1427",
+          "name": "Vây thành Đông Quan (Khởi nghĩa Lam Sơn)",
+          "detail": "Nghĩa quân Lê Lợi vây hãm thành Đông Quan, buộc Vương Thông phải dự Hội thề Đông Quan rút quân về nước."
+        },
+        {
+          "period": "12/1946 & 10/10/1954",
+          "name": "Toàn quốc kháng chiến & Ngày Giải phóng Thủ đô",
+          "detail": "Trung đoàn Thủ đô chiến đấu 60 ngày đêm bảo vệ Hà Nội (1946) và tiến về tiếp quản Hoàng thành ngày 10/10/1954."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doan_Mon_gate_-_Imperial_Citadel_of_Thang_Long.jpg?width=800",
+          "caption": "Đoan Môn – Cửa vào Cấm thành Thăng Long",
+          "credit": "Wikimedia Commons"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanoi_Flag_Tower_2018.jpg?width=800",
+          "caption": "Cột cờ Hà Nội trong khuôn viên Hoàng thành",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Doan_Mon_gate_-_Imperial_Citadel_of_Thang_Long.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hanoi_Flag_Tower_2018.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kinh_Thien_Palace_dragon_steps.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bac_Mon_Hanoi_Citadel.jpg?width=1280"
+      ],
+      "priority": 4,
+      "clusterGroup": "ha-noi",
+      "lessonIds": [
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946",
+        "bai-15-khang-chien-chong-phap-1946-1950",
+        "bai-19-viet-nam-1976-1991",
+        "bai-23-cong-cuoc-doi-moi-1991-nay"
+      ]
+    },
+    {
+      "id": "thanh-nha-ho",
+      "name": "Thành nhà Hồ",
+      "kind": "kinh-do",
+      "tags": [
+        "unesco"
+      ],
+      "aliases": [
+        "Tây Đô",
+        "Thành Tây Giai",
+        "Đại Ngu"
+      ],
+      "provinceId": "thanh-hoa",
+      "coords": [
+        20.07806,
+        105.60472
+      ],
+      "era": "1397",
+      "summary": "Kinh đô nước Đại Ngu thời nhà Hồ, xây bằng những khối đá lớn trong khoảng ba tháng đầu năm 1397. UNESCO công nhận là Di sản văn hóa thế giới năm 2011.",
+      "qid": "Q190060",
+      "sources": [
+        {
+          "title": "Wikidata Q190060 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q190060",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Thành nhà Hồ (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A0nh_nh%C3%A0_H%E1%BB%93",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 1358",
+          "url": "https://whc.unesco.org/en/list/1358",
+          "license": "CC BY-SA 3.0 IGO"
+        }
+      ],
+      "illustrative": true,
+      "priority": 4,
+      "clusterGroup": "thanh-hoa"
+    },
+    {
+      "id": "kinh-thanh-hue",
+      "name": "Kinh thành Huế",
+      "kind": "kinh-do",
+      "tags": [
+        "unesco"
+      ],
+      "aliases": [
+        "Đại Nội",
+        "Phú Xuân",
+        "Cố đô Huế",
+        "Hoàng thành Huế"
+      ],
+      "provinceId": "hue",
+      "coords": [
+        16.46972,
+        107.57778
+      ],
+      "era": "1802–1945",
+      "summary": "Kinh thành của triều Nguyễn, nơi đóng đô từ 1802 đến 1945. Thành khởi công năm 1805 và hoàn chỉnh dưới thời Minh Mạng; là một phần của Quần thể di tích Cố đô Huế, được UNESCO công nhận năm 1993.",
+      "qid": "Q877185",
+      "sources": [
+        {
+          "title": "Wikidata Q877185 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q877185",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Kinh thành Huế (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Kinh_th%C3%A0nh_Hu%E1%BA%BF",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 678-001",
+          "url": "https://whc.unesco.org/en/list/678",
+          "license": "CC BY-SA 3.0 IGO"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di sản Văn hóa Thế giới UNESCO (1993) · Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "05/07/1885",
+          "name": "Cuộc phản công tại Kinh thành Huế (Sự biến Ất Dậu)",
+          "detail": "Tôn Thất Thuyết chỉ huy quân triều đình tập kích đồn Mang Cá và Tòa Khâm sứ Pháp, mở đầu phong trào Cần Vương."
+        },
+        {
+          "period": "19/12/1946 – 02/1947",
+          "name": "Toàn quốc kháng chiến tại mặt trận Huế",
+          "detail": "Quân dân Thừa Thiên – Huế bao vây, kìm chân quân Pháp suốt 50 ngày đêm trong lòng thành phố."
+        },
+        {
+          "period": "31/01 – 25/02/1968",
+          "name": "Chiến dịch Tổng tiến công Tết Mậu Thân tại Huế",
+          "detail": "Quân Giải phóng làm chủ phần lớn Kinh thành và nội đô Huế suốt 25 ngày đêm trong trận đánh ác liệt bậc nhất."
+        },
+        {
+          "period": "25 – 26/03/1975",
+          "name": "Chiến dịch Trị Thiên – Huế giải phóng Cố đô",
+          "detail": "Cờ Giải phóng tung bay trên đỉnh Kỳ Đài Ngọ Môn, giải phóng hoàn toàn Thừa Thiên – Huế."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ngo_Mon_Gate,_Hue.jpg?width=800",
+          "caption": "Ngọ Môn – Cửa chính phía Nam Hoàng thành Huế",
+          "credit": "Wikimedia Commons"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_tower_of_Hue.jpg?width=800",
+          "caption": "Kỳ Đài trước Ngọ Môn Kinh thành Huế",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ngo_Mon_Gate,_Hue.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_Hoa_Palace,_Hue.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_tower_of_Hue.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Perfume_River_Hue_Vietnam.jpg?width=1280"
+      ],
+      "priority": 4,
+      "clusterGroup": "hue",
+      "lessonIds": [
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-18-viet-nam-1965-1975"
+      ]
+    },
+    {
+      "id": "vinh-ha-long",
+      "name": "Vịnh Hạ Long",
+      "kind": "unesco",
+      "tags": [
+        "danh-thang"
+      ],
+      "aliases": [
+        "Hạ Long",
+        "Cát Bà"
+      ],
+      "provinceId": "quang-ninh",
+      "coords": [
+        20.9,
+        107.2
+      ],
+      "era": "UNESCO 1994",
+      "summary": "Vùng vịnh có gần hai nghìn hòn đảo lớn nhỏ, phần lớn là đảo đá vôi, ở bờ tây vịnh Bắc Bộ. UNESCO công nhận là Di sản thiên nhiên thế giới năm 1994; năm 2023 di sản được mở rộng thành Vịnh Hạ Long – quần đảo Cát Bà.",
+      "qid": "Q190128",
+      "sources": [
+        {
+          "title": "Wikidata Q190128 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q190128",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Vịnh Hạ Long (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%E1%BB%8Bnh_H%E1%BA%A1_Long",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 672",
+          "url": "https://whc.unesco.org/en/list/672",
+          "license": "CC BY-SA 3.0 IGO"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di sản Thiên nhiên Thế giới UNESCO (1994, 2000)",
+      "battles": [
+        {
+          "period": "1288",
+          "name": "Hải chiến Vân Đồn – Vịnh Hạ Long (chống Nguyên – Mông)",
+          "detail": "Trần Khánh Dư mai phục tại vùng biển Vân Đồn – cửa Lục, đánh tan đoàn thuyền lương của Trương Văn Hổ, góp phần quyết định thắng lợi Bạch Đằng."
+        },
+        {
+          "period": "05/08/1964",
+          "name": "Trận đầu đánh thắng hải quân Mỹ tại vùng biển Quảng Ninh",
+          "detail": "Quân dân vùng biển Hạ Long – Bãi Cháy bắn rơi máy bay Mỹ ngay trong ngày đầu chiến tranh phá hoại miền Bắc."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Halong_Bay_view.jpg?width=800",
+          "caption": "Toàn cảnh đá vôi trên Vịnh Hạ Long",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Halong_Bay_view.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ha_Long_Bay_islets.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sung_Sot_Cave_Ha_Long.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Titop_Island_Ha_Long_Bay.jpg?width=1280"
+      ],
+      "priority": 4,
+      "clusterGroup": "quang-ninh"
+    },
+    {
+      "id": "pho-co-hoi-an",
+      "name": "Phố cổ Hội An",
+      "kind": "unesco",
+      "aliases": [
+        "Hội An",
+        "Faifo"
+      ],
+      "provinceId": "da-nang",
+      "coords": [
+        15.87714,
+        108.32863
+      ],
+      "era": "Thế kỷ XVII–XVIII",
+      "summary": "Đô thị cổ ở hạ lưu sông Thu Bồn, từng là thương cảng quốc tế sầm uất, nơi thuyền buôn Nhật Bản, Trung Hoa và phương Tây lui tới trong thế kỷ XVII–XVIII. UNESCO công nhận là Di sản văn hóa thế giới năm 1999.",
+      "qid": "Q5965459",
+      "sources": [
+        {
+          "title": "Wikidata Q5965459 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q5965459",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Phố cổ Hội An (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ph%E1%BB%91_c%E1%BB%95_H%E1%BB%99i_An",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 948",
+          "url": "https://whc.unesco.org/en/list/948",
+          "license": "CC BY-SA 3.0 IGO"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di sản Văn hóa Thế giới UNESCO (1999) · Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "Thế kỷ XVII – XVIII",
+          "name": "Thương cảng quốc tế Đàng Trong",
+          "detail": "Hội An là thương cảng sầm uất nhất Đàng Trong thời chúa Nguyễn, giao thương với Nhật Bản, Trung Hoa và phương Tây."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Bridge_Hoi_An.jpg?width=800",
+          "caption": "Chùa Cầu – Biểu tượng kiến trúc phố cổ Hội An",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Bridge_Hoi_An.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hoi_An_lanterns_at_night.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thu_Bon_River_Hoi_An.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tan_Ky_Old_House_Hoi_An.jpg?width=1280"
+      ],
+      "priority": 4,
+      "clusterGroup": "da-nang",
+      "lessonIds": [
+        "bai-24-cach-mang-khkt-toan-cau-hoa"
+      ]
+    },
+    {
+      "id": "thanh-dia-my-son",
+      "name": "Thánh địa Mỹ Sơn",
+      "kind": "unesco",
+      "aliases": [
+        "Mỹ Sơn"
+      ],
+      "provinceId": "da-nang",
+      "coords": [
+        15.76324,
+        108.12445
+      ],
+      "era": "Chăm Pa",
+      "summary": "Quần thể đền tháp Chăm Pa trong một thung lũng có núi bao quanh, từng là nơi cúng tế của các vương triều Chăm Pa. UNESCO công nhận là Di sản văn hóa thế giới năm 1999; là di tích quốc gia đặc biệt.",
+      "qid": "Q391406",
+      "sources": [
+        {
+          "title": "Wikidata Q391406 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q391406",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Thánh địa Mỹ Sơn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A1nh_%C4%91%E1%BB%8Ba_M%E1%BB%B9_S%C6%A1n",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 949",
+          "url": "https://whc.unesco.org/en/list/949",
+          "license": "CC BY-SA 3.0 IGO"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di sản Văn hóa Thế giới UNESCO (1999) · Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "Thế kỷ IV – XIII",
+          "name": "Trung tâm thánh địa vương quốc Chăm-pa",
+          "detail": "Quần thể hơn 70 đền tháp gạch nung kiến trúc Chăm-pa cổ kính nằm trong thung lũng Duy Xuyên."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_Sanctuary_Vietnam.jpg?width=800",
+          "caption": "Quần thể tháp Chăm tại Thánh địa Mỹ Sơn",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_Sanctuary_Vietnam.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_Group_B_C_D.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_brick_temple_carving.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/My_Son_valley_Quang_Nam.jpg?width=1280"
+      ],
+      "priority": 4,
+      "clusterGroup": "da-nang"
+    },
+    {
+      "id": "phong-nha-ke-bang",
+      "name": "Vườn quốc gia Phong Nha – Kẻ Bàng",
+      "kind": "unesco",
+      "tags": [
+        "danh-thang"
+      ],
+      "aliases": [
+        "Phong Nha",
+        "Kẻ Bàng",
+        "Sơn Đoòng"
+      ],
+      "provinceId": "quang-tri",
+      "coords": [
+        17.53333,
+        106.15
+      ],
+      "era": "UNESCO 2003",
+      "summary": "Vườn quốc gia trên vùng núi đá vôi rộng lớn giáp biên giới Lào, nổi tiếng với hệ thống hang động. UNESCO công nhận là Di sản thiên nhiên thế giới năm 2003.",
+      "qid": "Q23513",
+      "sources": [
+        {
+          "title": "Wikidata Q23513 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q23513",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Vườn quốc gia Phong Nha – Kẻ Bàng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_Phong_Nha_%E2%80%93_K%E1%BA%BB_B%C3%A0ng",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 951",
+          "url": "https://whc.unesco.org/en/list/951",
+          "license": "CC BY-SA 3.0 IGO"
+        }
+      ],
+      "illustrative": true,
+      "priority": 4,
+      "clusterGroup": "quang-tri"
+    },
+    {
+      "id": "trang-an",
+      "name": "Quần thể danh thắng Tràng An",
+      "kind": "unesco",
+      "tags": [
+        "danh-thang"
+      ],
+      "aliases": [
+        "Tràng An",
+        "Tam Cốc",
+        "Bích Động"
+      ],
+      "provinceId": "ninh-binh",
+      "coords": [
+        20.2557,
+        105.9156
+      ],
+      "era": "UNESCO 2014",
+      "summary": "Vùng núi đá vôi, hang động, sông và đầm ngập nước ở Ninh Bình, bao gồm cả khu cố đô Hoa Lư. UNESCO công nhận năm 2014; đây là di sản hỗn hợp văn hóa và thiên nhiên đầu tiên của Việt Nam.",
+      "qid": "Q10810559",
+      "sources": [
+        {
+          "title": "Wikidata Q10810559 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10810559",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Quần thể danh thắng Tràng An (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A7n_th%E1%BB%83_danh_th%E1%BA%AFng_Tr%C3%A0ng_An",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 1438",
+          "url": "https://whc.unesco.org/en/list/1438",
+          "license": "CC BY-SA 3.0 IGO"
+        }
+      ],
+      "illustrative": true,
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_Ninh_Binh_karst.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_Scenic_Landscape_Complex.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_boats_Ninh_Binh.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Trang_An_limestone_mountains.jpg?width=1200"
+      ],
+      "priority": 4,
+      "clusterGroup": "ninh-binh"
+    },
+    {
+      "id": "yen-tu",
+      "name": "Quần thể Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc",
+      "kind": "unesco",
+      "aliases": [
+        "Yên Tử",
+        "Trúc Lâm",
+        "Vĩnh Nghiêm",
+        "Côn Sơn"
+      ],
+      "provinceId": "quang-ninh",
+      "coords": [
+        21.0768,
+        106.719
+      ],
+      "era": "Thời Trần",
+      "summary": "Chuỗi di tích và danh thắng ở Quảng Ninh, Hải Phòng và Bắc Ninh, gắn với sự ra đời và lan tỏa của Thiền phái Trúc Lâm thời Trần. UNESCO công nhận là Di sản văn hóa thế giới ngày 12/7/2025.",
+      "qid": "Q16481408",
+      "sources": [
+        {
+          "title": "Wikidata Q16481408 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q16481408",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Quần thể di tích và danh thắng Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_v%C3%A0_danh_th%E1%BA%AFng_Y%C3%AAn_T%E1%BB%AD_%E2%80%93_V%C4%A9nh_Nghi%C3%AAm_%E2%80%93_C%C3%B4n_S%C6%A1n%2C_Ki%E1%BA%BFp_B%E1%BA%A1c",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 1732",
+          "url": "https://whc.unesco.org/en/list/1732",
+          "license": "CC BY-SA 3.0 IGO"
+        }
+      ],
+      "illustrative": true,
+      "priority": 4,
+      "clusterGroup": "quang-ninh"
+    },
+    {
+      "id": "bach-dang",
+      "name": "Sông Bạch Đằng",
+      "kind": "chien-truong",
+      "aliases": [
+        "Bạch Đằng Giang",
+        "Bãi cọc Bạch Đằng"
+      ],
+      "provinceId": "hai-phong",
+      "coords": [
+        20.8442,
+        106.6317
+      ],
+      "era": "938 · 1288",
+      "summary": "Con sông nay là ranh giới giữa Hải Phòng và Quảng Ninh. Tại đây Ngô Quyền đánh tan quân Nam Hán năm 938, và quân dân nhà Trần đánh bại thủy quân Nguyên năm 1288; cả hai trận đều dựa vào bãi cọc và con nước triều. Di tích Bạch Đằng là di tích quốc gia đặc biệt.",
+      "lessonIds": [
+        "khang-chien-mong-nguyen-vuon-khong"
+      ],
+      "qid": "Q4838688",
+      "sources": [
+        {
+          "title": "Wikidata Q4838688 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q4838688",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Sông Bạch Đằng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/S%C3%B4ng_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt (Bãi cọc Bạch Đằng)",
+      "battles": [
+        {
+          "period": "938",
+          "name": "Chiến thắng Bạch Đằng lần thứ nhất (Ngô Quyền)",
+          "detail": "Ngô Quyền lợi dụng thủy triều và bãi cọc gỗ bịt sắt, đánh tan thủy quân Nam Hán do Lưu Hoằng Tháo chỉ huy, chấm dứt hơn 1000 năm Bắc thuộc."
+        },
+        {
+          "period": "981",
+          "name": "Chiến thắng Bạch Đằng lần thứ hai (Lê Hoàn)",
+          "detail": "Vua Lê Đại Hành đóng cọc ngăn sông, đánh bại thủy quân nhà Tống do Hầu Nhân Bảo chỉ huy."
+        },
+        {
+          "period": "09/04/1288",
+          "name": "Chiến thắng Bạch Đằng lần thứ ba (Trần Hưng Đạo)",
+          "detail": "Trần Quốc Tuấn nhử hạm đội Ô Mã Nhi vào bãi cọc khi nước triều rút, bắt sống toàn bộ tướng giặc, kết thúc thắng lợi kháng chiến chống Nguyên – Mông lần 3."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bai_coc_Bach_Dang.jpg?width=800",
+          "caption": "Khu di tích bãi cọc gỗ trên sông Bạch Đằng",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bai_coc_Bach_Dang.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bach_Dang_River_Vietnam.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bach_Dang_Giang_relic_site.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bach_Dang_stakes_museum.jpg?width=1280"
+      ],
+      "priority": 5,
+      "clusterGroup": "hai-phong"
+    },
+    {
+      "id": "nhu-nguyet",
+      "name": "Phòng tuyến sông Như Nguyệt",
+      "kind": "chien-truong",
+      "aliases": [
+        "Như Nguyệt",
+        "Sông Cầu"
+      ],
+      "provinceId": "bac-ninh",
+      "coords": [
+        21.22538,
+        106.03077
+      ],
+      "era": "1077",
+      "summary": "Khúc sông Cầu nơi quân Đại Việt do Lý Thường Kiệt chỉ huy chặn đánh quân Tống năm 1077, trận quyết định của cuộc kháng chiến chống Tống.",
+      "qid": "Q10829781",
+      "sources": [
+        {
+          "title": "Wikidata Q10829781 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10829781",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Trận Như Nguyệt (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_Nh%C6%B0_Nguy%E1%BB%87t",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 3,
+      "clusterGroup": "bac-ninh"
+    },
+    {
+      "id": "chi-lang",
+      "name": "Ải Chi Lăng",
+      "kind": "chien-truong",
+      "aliases": [
+        "Chi Lăng"
+      ],
+      "provinceId": "lang-son",
+      "coords": [
+        21.573556,
+        106.502583
+      ],
+      "coordsFrom": "osm:node/4753933781",
+      "coordsNote": "Ải Chi Lăng chưa có toạ độ trên Wikidata; điểm trên bản đồ là khu dân cư Chi Lăng trong thung lũng (OpenStreetMap).",
+      "era": "1427",
+      "summary": "Thung lũng hẹp giữa núi đá trên đường từ Lạng Sơn về Thăng Long. Năm 1427 nghĩa quân Lam Sơn phục kích tại đây, tướng Liễu Thăng của quân Minh tử trận. Là di tích quốc gia đặc biệt.",
+      "lessonIds": [
+        "chi-lang-xuong-giang-1427",
+        "bai-15-khang-chien-chong-phap-1946-1950"
+      ],
+      "qid": "Q10842855",
+      "sources": [
+        {
+          "title": "Wikidata Q10842855",
+          "url": "https://www.wikidata.org/wiki/Q10842855",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "OpenStreetMap node/4753933781 (toạ độ)",
+          "url": "https://www.openstreetmap.org/node/4753933781",
+          "license": "ODbL 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chi Lăng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Chi_L%C4%83ng",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "981",
+          "name": "Trận Chi Lăng chống quân Tống",
+          "detail": "Quân Đại Cồ Việt phục kích đánh bại cánh quân bộ nhà Tống tại ải Chi Lăng."
+        },
+        {
+          "period": "10/10/1427",
+          "name": "Chiến thắng Chi Lăng – Xương Giang (Khởi nghĩa Lam Sơn)",
+          "detail": "Tướng Trần Lựu, Lê Sát phục kích tại thung lũng Chi Lăng, chém chết chủ tướng nhà Minh Liễu Thăng tại núi Mã Yên, mở đường đại thắng Xương Giang."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ai_Chi_Lang.jpg?width=800",
+          "caption": "Cửa ải Chi Lăng giữa hai dãy núi đá vôi Lạng Sơn",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ai_Chi_Lang.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Lang_Pass_Lang_Son.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Lang_Victory_Monument.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Quy_Mon_Quan_Chi_Lang.jpg?width=1280"
+      ],
+      "priority": 5,
+      "clusterGroup": "lang-son"
+    },
+    {
+      "id": "xuong-giang",
+      "name": "Thành Xương Giang",
+      "kind": "chien-truong",
+      "aliases": [
+        "Xương Giang"
+      ],
+      "provinceId": "bac-ninh",
+      "coords": [
+        21.29136,
+        106.21498
+      ],
+      "era": "1427",
+      "summary": "Thành do quân Minh xây đầu thế kỷ XV. Năm 1427 nghĩa quân Lam Sơn hạ thành, rồi tiêu diệt đạo viện binh của quân Minh trên cánh đồng Xương Giang. Địa điểm chiến thắng Xương Giang là di tích quốc gia đặc biệt.",
+      "lessonIds": [
+        "chi-lang-xuong-giang-1427"
+      ],
+      "qid": "Q30923609",
+      "sources": [
+        {
+          "title": "Wikidata Q30923609 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q30923609",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Thành Xương Giang (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A0nh_X%C6%B0%C6%A1ng_Giang",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 5,
+      "clusterGroup": "bac-ninh"
+    },
+    {
+      "id": "rach-gam",
+      "name": "Rạch Gầm",
+      "kind": "chien-truong",
+      "aliases": [
+        "Rạch Gầm – Xoài Mút",
+        "Sông Tiền"
+      ],
+      "provinceId": "dong-thap",
+      "coords": [
+        10.351471,
+        106.232359
+      ],
+      "coordsFrom": "osm:way/522522920",
+      "coordsNote": "Toạ độ của con rạch Rạch Gầm trên OpenStreetMap; Wikidata chỉ có toạ độ chung của trận đánh.",
+      "era": "1785",
+      "summary": "Con rạch đổ ra sông Tiền, một đầu của trận địa mai phục Nguyễn Huệ bố trí trên khúc sông Rạch Gầm – Xoài Mút, nơi quân Tây Sơn đánh tan quân Xiêm tháng 1 năm 1785. Địa điểm chiến thắng Rạch Gầm – Xoài Mút là di tích quốc gia đặc biệt.",
+      "lessonIds": [
+        "rach-gam-xoai-mut-1785"
+      ],
+      "qid": "Q1047091",
+      "sources": [
+        {
+          "title": "Wikidata Q1047091",
+          "url": "https://www.wikidata.org/wiki/Q1047091",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "OpenStreetMap way/522522920 (toạ độ)",
+          "url": "https://www.openstreetmap.org/way/522522920",
+          "license": "ODbL 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Trận Rạch Gầm – Xoài Mút (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_R%E1%BA%A1ch_G%E1%BA%A7m_%E2%80%93_Xo%C3%A0i_M%C3%BAt",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "19 – 20/01/1785",
+          "name": "Trận Rạch Gầm – Xoài Mút",
+          "detail": "Nguyễn Huệ bố trí phục binh thủy bộ trên sông Tiền đoạn từ Rạch Gầm đến Xoài Mút, tiêu diệt gần 5 vạn quân Xiêm xâm lược chỉ trong một ngày đêm."
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rach_Gam_Xoai_Mut_monument.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tien_River_My_Tho.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Nguyen_Hue_statue_Tien_Giang.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rach_Gam_Xoai_Mut_museum.jpg?width=1280"
+      ],
+      "priority": 5,
+      "clusterGroup": "dong-thap"
+    },
+    {
+      "id": "xoai-mut",
+      "name": "Rạch Xoài Mút",
+      "kind": "chien-truong",
+      "aliases": [
+        "Xoài Hột",
+        "Xoài Mút"
+      ],
+      "provinceId": "dong-thap",
+      "coords": [
+        10.359764,
+        106.301518
+      ],
+      "coordsFrom": "osm:way/482915518",
+      "coordsNote": "Toạ độ của rạch Xoài Hột trên OpenStreetMap; Wikidata chưa có toạ độ.",
+      "era": "1785",
+      "summary": "Con rạch nay gọi là rạch Xoài Hột, đổ ra sông Tiền; đầu còn lại của trận địa mai phục Rạch Gầm – Xoài Mút năm 1785.",
+      "lessonIds": [
+        "rach-gam-xoai-mut-1785"
+      ],
+      "qid": "Q109435571",
+      "sources": [
+        {
+          "title": "Wikidata Q109435571",
+          "url": "https://www.wikidata.org/wiki/Q109435571",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "OpenStreetMap way/482915518 (toạ độ)",
+          "url": "https://www.openstreetmap.org/way/482915518",
+          "license": "ODbL 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Rạch Xoài Hột (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/R%E1%BA%A1ch_Xo%C3%A0i_H%E1%BB%99t",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt (cụm di tích Rạch Gầm – Xoài Mút)",
+      "battles": [
+        {
+          "period": "19 – 20/01/1785",
+          "name": "Khóa chặt đầu phía Đông trận địa Rạch Gầm – Xoài Mút",
+          "detail": "Quân Tây Sơn khóa chặt lối thoát ở cửa Xoài Mút và cù lao Thới Sơn, đánh tan hạm đội Xiêm."
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rach_Gam_Xoai_Mut_monument.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tien_River_My_Tho.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thoi_Son_island_Mekong.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rach_Gam_Xoai_Mut_museum.jpg?width=1280"
+      ],
+      "priority": 5,
+      "clusterGroup": "dong-thap"
+    },
+    {
+      "id": "ha-hoi",
+      "name": "Đồn Hạ Hồi",
+      "kind": "chien-truong",
+      "aliases": [
+        "Hà Hồi",
+        "Đồn Hà Hồi"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        20.86056,
+        105.875
+      ],
+      "coordsNote": "Toạ độ là trung tâm xã Hà Hồi cũ (Thường Tín), không phải vị trí chính xác của đồn.",
+      "era": "1789",
+      "summary": "Đồn của quân Thanh ở Thường Tín, phía nam Thăng Long. Đêm mùng 3 Tết Kỷ Dậu (1789), quân Tây Sơn vây đồn và buộc quân giữ đồn đầu hàng.",
+      "lessonIds": [
+        "ngoc-hoi-ha-hoi-1789"
+      ],
+      "qid": "Q10770529",
+      "sources": [
+        {
+          "title": "Wikidata Q10770529 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10770529",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Hà Hồi (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/H%C3%A0_H%E1%BB%93i",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 5,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "ngoc-hoi",
+      "name": "Đồn Ngọc Hồi",
+      "kind": "chien-truong",
+      "aliases": [
+        "Ngọc Hồi"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        20.91778,
+        105.84139
+      ],
+      "coordsNote": "Toạ độ là trung tâm xã Ngọc Hồi cũ (Thanh Trì), không phải vị trí chính xác của đồn.",
+      "era": "1789",
+      "summary": "Đồn lũy lớn của quân Thanh ở cửa ngõ phía nam Thăng Long, bị quân Tây Sơn đánh hạ rạng sáng mùng 5 Tết Kỷ Dậu (1789).",
+      "lessonIds": [
+        "ngoc-hoi-ha-hoi-1789"
+      ],
+      "qid": "Q10800616",
+      "sources": [
+        {
+          "title": "Wikidata Q10800616 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10800616",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Ngọc Hồi (xã) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ng%E1%BB%8Dc_H%E1%BB%93i_(x%C3%A3)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Lịch sử Chiến thắng Ngọc Hồi – Đống Đa (1789)",
+      "battles": [
+        {
+          "period": "30/01/1789 (Mùng 5 Tết Kỷ Dậu)",
+          "name": "Trận công phá đồn Ngọc Hồi",
+          "detail": "Vua Quang Trung trực tiếp chỉ huy đại quân Tây Sơn dùng rơm ướt làm mộc chắn, tượng binh và hỏa hổ đánh sập phòng tuyến kiên cố nhất của quân Thanh."
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Go_Dong_Da_Hanoi.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Trung_statue_Dong_Da.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ngoc_Hoi_victory_monument.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dong_Da_Mound_temple.jpg?width=1280"
+      ],
+      "priority": 5,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "dong-da",
+      "name": "Gò Đống Đa",
+      "kind": "chien-truong",
+      "aliases": [
+        "Đống Đa",
+        "Ngọc Hồi – Đống Đa"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        21.012,
+        105.824
+      ],
+      "era": "1789",
+      "summary": "Gò đất bên phố Tây Sơn, Hà Nội, gắn với chiến thắng của quân Tây Sơn trước quân Thanh dịp Tết Kỷ Dậu 1789. Là di tích quốc gia đặc biệt.",
+      "lessonIds": [
+        "ngoc-hoi-ha-hoi-1789"
+      ],
+      "qid": "Q10763516",
+      "sources": [
+        {
+          "title": "Wikidata Q10763516 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10763516",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Gò Đống Đa (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/G%C3%B2_%C4%90%E1%BB%91ng_%C4%90a",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt (Gò Đống Đa)",
+      "battles": [
+        {
+          "period": "30/01/1789 (Mùng 5 Tết Kỷ Dậu)",
+          "name": "Trận tập kích đồn Khương Thượng – Đống Đa",
+          "detail": "Đô đốc Long tiến công bất ngờ vào đồn Khương Thượng lúc rạng sáng, khiến Sầm Nghi Đống tự vẫn và làm tan rã bộ chỉ huy quân Thanh."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Go_Dong_Da_Hanoi.jpg?width=800",
+          "caption": "Công viên văn hóa Gò Đống Đa, Hà Nội",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Go_Dong_Da_Hanoi.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Trung_statue_Dong_Da.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dong_Da_Mound_relief.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dong_Da_Festival_Hanoi.jpg?width=1280"
+      ],
+      "priority": 5,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "dien-bien-phu",
+      "name": "Chiến trường Điện Biên Phủ",
+      "kind": "chien-truong",
+      "aliases": [
+        "Điện Biên Phủ",
+        "Mường Thanh",
+        "Đồi A1"
+      ],
+      "provinceId": "dien-bien",
+      "coords": [
+        21.38694,
+        103.01556
+      ],
+      "era": "1954",
+      "summary": "Lòng chảo Mường Thanh, nơi Quân đội nhân dân Việt Nam bao vây và tiêu diệt tập đoàn cứ điểm của quân Pháp, kết thúc ngày 7/5/1954; chiến thắng mở đường cho Hiệp định Genève. Là di tích quốc gia đặc biệt.",
+      "lessonIds": [
+        "dien-bien-phu-1954",
+        "bai-16-khang-chien-chong-phap-1951-1954"
+      ],
+      "qid": "Q604897",
+      "sources": [
+        {
+          "title": "Wikidata Q604897 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q604897",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chiến dịch Điện Biên Phủ (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_%C4%90i%E1%BB%87n_Bi%C3%AAn_Ph%E1%BB%A7",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "13/03 – 07/05/1954",
+          "name": "Chiến dịch Điện Biên Phủ (56 ngày đêm)",
+          "detail": "Đại tướng Võ Nguyên Giáp chỉ huy quân dân ta qua 3 đợt tiến công, tiêu diệt tập đoàn cứ điểm mạnh nhất Đông Dương của Pháp, buộc Pháp ký Hiệp định Genève."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dien_Bien_Phu_victory_monument.jpg?width=800",
+          "caption": "Tượng đài Chiến thắng Điện Biên Phủ trên đồi D1",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dien_Bien_Phu_victory_monument.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Muong_Thanh_bridge_Dien_Bien.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/De_Castries_bunker_Dien_Bien_Phu.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hill_A1_Dien_Bien_Phu.jpg?width=1280"
+      ],
+      "priority": 5,
+      "clusterGroup": "dien-bien"
+    },
+    {
+      "id": "thanh-co-quang-tri",
+      "name": "Thành cổ Quảng Trị",
+      "kind": "chien-truong",
+      "aliases": [
+        "Cổ thành Quảng Trị"
+      ],
+      "provinceId": "quang-tri",
+      "coords": [
+        16.75392,
+        107.18951
+      ],
+      "era": "1972",
+      "summary": "Thành xây dưới triều Nguyễn, đầu thế kỷ XIX. Năm 1972 là nơi diễn ra 81 ngày đêm chiến đấu ác liệt. Là di tích quốc gia đặc biệt.",
+      "qid": "Q10825609",
+      "sources": [
+        {
+          "title": "Wikidata Q10825609 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10825609",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Thành cổ Quảng Trị (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_Tr%E1%BB%8B",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "28/06 – 16/09/1972",
+          "name": "81 ngày đêm bảo vệ Thành cổ Quảng Trị (Mùa hè đỏ lửa)",
+          "detail": "Quân Giải phóng bám trụ kiên cường dưới hàng trăm nghìn tấn bom đạn bảo vệ Thành cổ, tạo thế mạnh trên bàn đàm phán Hội nghị Paris."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Tri_ancient_citadel.jpg?width=800",
+          "caption": "Đài tưởng niệm trung tâm Thành cổ Quảng Trị",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Tri_ancient_citadel.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Tri_Citadel_memorial.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thach_Han_River_Quang_Tri.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Quang_Tri_Citadel_gate.jpg?width=1280"
+      ],
+      "priority": 3,
+      "clusterGroup": "quang-tri",
+      "lessonIds": [
+        "bai-18-viet-nam-1965-1975"
+      ]
+    },
+    {
+      "id": "den-hung",
+      "name": "Đền Hùng",
+      "kind": "di-tich",
+      "aliases": [
+        "Hùng Vương",
+        "Nghĩa Lĩnh",
+        "Giỗ Tổ"
+      ],
+      "provinceId": "phu-tho",
+      "coords": [
+        21.36553,
+        105.32463
+      ],
+      "era": "Văn Lang (truyền thuyết)",
+      "summary": "Quần thể đền chùa trên núi Nghĩa Lĩnh thờ các Vua Hùng, nơi tổ chức Giỗ Tổ Hùng Vương hằng năm vào ngày 10 tháng 3 âm lịch. Là di tích quốc gia đặc biệt.",
+      "qid": "Q5964889",
+      "sources": [
+        {
+          "title": "Wikidata Q5964889 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q5964889",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Đền Hùng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_H%C3%B9ng",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "phu-tho"
+    },
+    {
+      "id": "van-mieu",
+      "name": "Văn Miếu – Quốc Tử Giám",
+      "kind": "di-tich",
+      "aliases": [
+        "Văn Miếu",
+        "Quốc Tử Giám"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        21.02861,
+        105.83556
+      ],
+      "era": "1070",
+      "summary": "Quần thể gồm Văn Miếu thờ Khổng Tử và Quốc Tử Giám, được coi là trường đại học đầu tiên của Việt Nam, ở phía nam kinh thành Thăng Long thời Lý. Là di tích quốc gia đặc biệt.",
+      "qid": "Q1202019",
+      "sources": [
+        {
+          "title": "Wikidata Q1202019 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1202019",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Văn Miếu – Quốc Tử Giám (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C4%83n_Mi%E1%BA%BFu_%E2%80%93_Qu%E1%BB%91c_T%E1%BB%AD_Gi%C3%A1m",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Khue_Van_Cac_Temple_of_Literature.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Literature_Hanoi_gate.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Turtle_steles_Temple_of_Literature.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dai_Thanh_Sanctuary_Hanoi.jpg?width=1200"
+      ],
+      "priority": 2,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "chua-mot-cot",
+      "name": "Chùa Một Cột",
+      "kind": "di-tich",
+      "aliases": [
+        "Diên Hựu",
+        "Liên Hoa Đài"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        21.03575,
+        105.83343
+      ],
+      "era": "1049",
+      "summary": "Ngôi chùa có điện thờ đặt trên một cột trụ, thuộc quần thể chùa Diên Hựu dựng thời Lý.",
+      "qid": "Q1186292",
+      "sources": [
+        {
+          "title": "Wikidata Q1186292 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1186292",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Một Cột (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_M%E1%BB%99t_C%E1%BB%99t",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/One_Pillar_Pagoda_Hanoi.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Chua_Mot_Cot_Hanoi.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/One_Pillar_Pagoda_lotus_pond.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dien_Huu_Pagoda_Hanoi.jpg?width=1200"
+      ],
+      "priority": 2,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "den-kiep-bac",
+      "name": "Đền Kiếp Bạc",
+      "kind": "di-tich",
+      "tags": [
+        "unesco"
+      ],
+      "aliases": [
+        "Kiếp Bạc",
+        "Trần Hưng Đạo",
+        "Vạn Kiếp"
+      ],
+      "provinceId": "hai-phong",
+      "coords": [
+        21.15105,
+        106.32759
+      ],
+      "era": "Thế kỷ XIII",
+      "summary": "Đền thờ Hưng Đạo Đại Vương Trần Quốc Tuấn, người chỉ huy quân dân Đại Việt kháng chiến chống quân Mông – Nguyên. Thuộc cụm Côn Sơn – Kiếp Bạc trong di sản thế giới Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc.",
+      "lessonIds": [
+        "khang-chien-mong-nguyen-vuon-khong"
+      ],
+      "qid": "Q10841684",
+      "sources": [
+        {
+          "title": "Wikidata Q10841684 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10841684",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Đền Kiếp Bạc (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_Ki%E1%BA%BFp_B%E1%BA%A1c",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 5,
+      "clusterGroup": "hai-phong"
+    },
+    {
+      "id": "lam-kinh",
+      "name": "Lam Kinh",
+      "kind": "di-tich",
+      "aliases": [
+        "Lam Sơn",
+        "Lê Lợi"
+      ],
+      "provinceId": "thanh-hoa",
+      "coords": [
+        19.92985,
+        105.40709
+      ],
+      "era": "Thế kỷ XV",
+      "summary": "Khu di tích ở quê hương Lam Sơn của Lê Lợi, người lãnh đạo khởi nghĩa Lam Sơn (1418–1428). Sau khi lên ngôi, Lê Thái Tổ cho xây dựng cung điện, lăng miếu tại đây. Là di tích quốc gia đặc biệt.",
+      "lessonIds": [
+        "chi-lang-xuong-giang-1427"
+      ],
+      "qid": "Q10784247",
+      "sources": [
+        {
+          "title": "Wikidata Q10784247 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10784247",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lam Kinh (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Lam_Kinh",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 5,
+      "clusterGroup": "thanh-hoa"
+    },
+    {
+      "id": "pho-hien",
+      "name": "Phố Hiến",
+      "kind": "di-tich",
+      "provinceId": "hung-yen",
+      "coords": [
+        20.6409,
+        106.05692
+      ],
+      "era": "Thế kỷ XVI–XVII",
+      "summary": "Thương cảng sầm uất bên bờ tả ngạn sông Hồng trong thế kỷ XVI–XVII. Khu di tích Phố Hiến là di tích quốc gia đặc biệt.",
+      "qid": "Q10807145",
+      "sources": [
+        {
+          "title": "Wikidata Q10807145 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10807145",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Quần thể di tích Phố Hiến (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_Ph%E1%BB%91_Hi%E1%BA%BFn",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "hung-yen"
+    },
+    {
+      "id": "chua-thien-mu",
+      "name": "Chùa Thiên Mụ",
+      "kind": "di-tich",
+      "tags": [
+        "unesco"
+      ],
+      "aliases": [
+        "Linh Mụ"
+      ],
+      "provinceId": "hue",
+      "coords": [
+        16.4536,
+        107.54481
+      ],
+      "era": "1601",
+      "summary": "Ngôi chùa cổ trên đồi Hà Khê bên sông Hương, khởi lập năm 1601 thời chúa Nguyễn Hoàng; là một thành phần của Quần thể di tích Cố đô Huế.",
+      "qid": "Q975568",
+      "sources": [
+        {
+          "title": "Wikidata Q975568 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q975568",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Thiên Mụ (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Thi%C3%AAn_M%E1%BB%A5",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "UNESCO World Heritage List 678-002",
+          "url": "https://whc.unesco.org/en/list/678",
+          "license": "CC BY-SA 3.0 IGO"
+        }
+      ],
+      "illustrative": true,
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thien_Mu_Pagoda_Hue.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Phuoc_Duyen_tower_Thien_Mu_Pagoda.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thien_Mu_Pagoda_from_Perfume_River.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Thien_Mu_Pagoda_gate.jpg?width=1200"
+      ],
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "tay-son",
+      "name": "Khu di tích Tây Sơn Tam Kiệt",
+      "kind": "di-tich",
+      "aliases": [
+        "Bảo tàng Quang Trung",
+        "Quang Trung",
+        "Nguyễn Huệ",
+        "Tây Sơn"
+      ],
+      "provinceId": "gia-lai",
+      "coords": [
+        13.92058,
+        108.92083
+      ],
+      "era": "Thế kỷ XVIII",
+      "summary": "Quê hương của ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ; Bảo tàng Quang Trung được xây trên nền nhà cũ của gia đình. Khu đền thờ Tây Sơn Tam Kiệt là di tích quốc gia đặc biệt.",
+      "lessonIds": [
+        "rach-gam-xoai-mut-1785",
+        "ngoc-hoi-ha-hoi-1789"
+      ],
+      "qid": "Q98137184",
+      "sources": [
+        {
+          "title": "Wikidata Q98137184 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q98137184",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Bảo tàng Quang Trung (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A3o_t%C3%A0ng_Quang_Trung",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 5,
+      "clusterGroup": "gia-lai"
+    },
+    {
+      "id": "thap-po-nagar",
+      "name": "Tháp Po Nagar",
+      "kind": "di-tich",
+      "aliases": [
+        "Tháp Bà",
+        "Ponagar"
+      ],
+      "provinceId": "khanh-hoa",
+      "coords": [
+        12.26528,
+        109.19556
+      ],
+      "era": "Chăm Pa",
+      "summary": "Đền tháp Chăm Pa trên một ngọn đồi nhỏ ở cửa sông Cái, Nha Trang, thờ nữ thần Po Inư Nagar.",
+      "qid": "Q600269",
+      "sources": [
+        {
+          "title": "Wikidata Q600269 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q600269",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Tháp Po Nagar (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A1p_Po_Nagar",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "khanh-hoa"
+    },
+    {
+      "id": "po-klong-garai",
+      "name": "Tháp Po Klong Garai",
+      "kind": "di-tich",
+      "aliases": [
+        "Pô Klong Garai",
+        "Tháp Chàm"
+      ],
+      "provinceId": "khanh-hoa",
+      "coords": [
+        11.60183,
+        108.94653
+      ],
+      "era": "Chăm Pa",
+      "summary": "Cụm ba tháp Chăm gồm tháp chính, tháp lửa và tháp cổng, thờ vua Po Klong Garai. Là di tích quốc gia đặc biệt.",
+      "qid": "Q1069757",
+      "sources": [
+        {
+          "title": "Wikidata Q1069757 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1069757",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Tháp Po Klong Garai (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A1p_Po_Klong_Garai",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "khanh-hoa"
+    },
+    {
+      "id": "oc-eo",
+      "name": "Di chỉ Óc Eo – Ba Thê",
+      "kind": "di-tich",
+      "aliases": [
+        "Óc Eo",
+        "Ba Thê",
+        "Phù Nam"
+      ],
+      "provinceId": "an-giang",
+      "coords": [
+        10.23294,
+        105.16299
+      ],
+      "era": "Phù Nam",
+      "summary": "Di chỉ khảo cổ ở khu vực núi Ba Thê, gắn với văn hóa Óc Eo và vương quốc Phù Nam; được khai quật lần đầu năm 1944. Óc Eo – Ba Thê là di tích quốc gia đặc biệt.",
+      "qid": "Q2344822",
+      "sources": [
+        {
+          "title": "Wikidata Q2344822 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q2344822",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Óc Eo (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C3%93c_Eo",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "an-giang"
+    },
+    {
+      "id": "go-thap",
+      "name": "Khu di tích Gò Tháp",
+      "kind": "di-tich",
+      "aliases": [
+        "Gò Tháp",
+        "Thiên Hộ Dương"
+      ],
+      "provinceId": "dong-thap",
+      "coords": [
+        10.59742,
+        105.82495
+      ],
+      "era": "Phù Nam · thế kỷ XIX",
+      "summary": "Khu di tích khảo cổ giữa Đồng Tháp Mười gắn với văn hóa Óc Eo, đồng thời là căn cứ của cuộc khởi nghĩa Thiên Hộ Dương chống Pháp thế kỷ XIX. Là di tích quốc gia đặc biệt.",
+      "qid": "Q10763514",
+      "sources": [
+        {
+          "title": "Wikidata Q10763514 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10763514",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Gò Tháp (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/G%C3%B2_Th%C3%A1p",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "dong-thap"
+    },
+    {
+      "id": "ben-nha-rong",
+      "name": "Bến Nhà Rồng",
+      "kind": "di-tich",
+      "aliases": [
+        "Nhà Rồng"
+      ],
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.76824,
+        106.7068
+      ],
+      "era": "1911",
+      "summary": "Nơi Nguyễn Tất Thành lên tàu ra đi tìm đường cứu nước ngày 5/6/1911; nay là Bảo tàng Hồ Chí Minh – chi nhánh TP Hồ Chí Minh.",
+      "qid": "Q10743440",
+      "sources": [
+        {
+          "title": "Wikidata Q10743440 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10743440",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Bến Nhà Rồng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/B%E1%BA%BFn_Nh%C3%A0_R%E1%BB%93ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Lịch sử – Văn hóa cấp Quốc gia",
+      "battles": [
+        {
+          "period": "05/06/1911",
+          "name": "Nguyễn Tất Thành ra đi tìm đường cứu nước",
+          "detail": "Từ Bến Nhà Rồng, người thanh niên Nguyễn Tất Thành lên tàu Amiral Latouche-Tréville bắt đầu hành trình 30 năm tìm đường giải phóng dân tộc."
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Nha_Rong_Ho_Chi_Minh_Museum.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Nha_Rong_Wharf_Saigon_River.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ho_Chi_Minh_Museum_Saigon_roof.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Saigon_Port_Nha_Rong.jpg?width=1280"
+      ],
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh",
+      "lessonIds": [
+        "bai-5-phong-trao-1918-1930",
+        "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946"
+      ]
+    },
+    {
+      "id": "kim-lien",
+      "name": "Khu di tích Kim Liên",
+      "kind": "di-tich",
+      "aliases": [
+        "Làng Sen",
+        "Hoàng Trù",
+        "Nam Đàn"
+      ],
+      "provinceId": "nghe-an",
+      "coords": [
+        18.67402,
+        105.55443
+      ],
+      "era": "1890",
+      "summary": "Khu di tích ở xã Kim Liên, Nghệ An, gồm làng Hoàng Trù quê ngoại, nơi Chủ tịch Hồ Chí Minh sinh năm 1890, và làng Sen quê nội. Là di tích quốc gia đặc biệt.",
+      "qid": "Q6409093",
+      "sources": [
+        {
+          "title": "Wikidata Q6409093 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q6409093",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Khu di tích lịch sử Kim Liên (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Khu_di_t%C3%ADch_l%E1%BB%8Bch_s%E1%BB%AD_Kim_Li%C3%AAn",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "nghe-an",
+      "lessonIds": [
+        "bai-6-nguyen-ai-quoc-thanh-lap-dang",
+        "bai-7-phong-trao-1930-1939"
+      ]
+    },
+    {
+      "id": "hoa-lo",
+      "name": "Nhà tù Hỏa Lò",
+      "kind": "di-tich",
+      "aliases": [
+        "Hỏa Lò",
+        "Maison Centrale"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        21.02528,
+        105.84639
+      ],
+      "era": "Thời Pháp thuộc",
+      "summary": "Nhà tù do thực dân Pháp xây dựng ở Hà Nội, nơi từng giam giữ nhiều nhà cách mạng Việt Nam.",
+      "qid": "Q1359941",
+      "sources": [
+        {
+          "title": "Wikidata Q1359941 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1359941",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Nhà tù Hỏa Lò (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Nh%C3%A0_t%C3%B9_H%E1%BB%8Fa_L%C3%B2",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "ha-noi",
+      "lessonIds": [
+        "bai-5-phong-trao-1918-1930",
+        "bai-7-phong-trao-1930-1939"
+      ]
+    },
+    {
+      "id": "nha-tu-con-dao",
+      "name": "Nhà tù Côn Đảo",
+      "kind": "di-tich",
+      "aliases": [
+        "Côn Đảo",
+        "Côn Lôn"
+      ],
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        8.6889,
+        106.6148
+      ],
+      "era": "1862–1975",
+      "summary": "Hệ thống nhà tù do thực dân Pháp lập trên đảo Côn Sơn từ năm 1862 để giam giữ tù chính trị, tiếp tục được sử dụng trong Chiến tranh Việt Nam. Là di tích quốc gia đặc biệt.",
+      "qid": "Q2879088",
+      "sources": [
+        {
+          "title": "Wikidata Q2879088 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q2879088",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Nhà tù Côn Đảo (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Nh%C3%A0_t%C3%B9_C%C3%B4n_%C4%90%E1%BA%A3o",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh",
+      "lessonIds": [
+        "bai-7-phong-trao-1930-1939"
+      ]
+    },
+    {
+      "id": "pac-bo",
+      "name": "Khu di tích Pác Bó",
+      "kind": "di-tich",
+      "aliases": [
+        "Pác Bó",
+        "Hang Cốc Bó",
+        "Suối Lê-nin"
+      ],
+      "provinceId": "cao-bang",
+      "coords": [
+        22.978,
+        106.054
+      ],
+      "era": "1941",
+      "summary": "Khu di tích ở xã Trường Hà, Cao Bằng, nơi Nguyễn Ái Quốc sống và làm việc sau khi trở về nước năm 1941. Là di tích quốc gia đặc biệt.",
+      "qid": "Q7263979",
+      "sources": [
+        {
+          "title": "Wikidata Q7263979 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7263979",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Khu di tích Pác Bó (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Khu_di_t%C3%ADch_P%C3%A1c_B%C3%B3",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "cao-bang",
+      "lessonIds": [
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-15-khang-chien-chong-phap-1946-1950"
+      ]
+    },
+    {
+      "id": "tan-trao",
+      "name": "Chiến khu Tân Trào",
+      "kind": "di-tich",
+      "aliases": [
+        "Tân Trào",
+        "Đình Tân Trào"
+      ],
+      "provinceId": "tuyen-quang",
+      "coords": [
+        21.77722,
+        105.46806
+      ],
+      "coordsNote": "Toạ độ là trung tâm xã Tân Trào.",
+      "era": "1945",
+      "summary": "Trung tâm khu giải phóng năm 1945, nơi họp Quốc dân Đại hội Tân Trào ngay trước Cách mạng tháng Tám. Là di tích quốc gia đặc biệt.",
+      "qid": "Q10830937",
+      "sources": [
+        {
+          "title": "Wikidata Q10830937 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10830937",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Tân Trào (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/T%C3%A2n_Tr%C3%A0o",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "tuyen-quang",
+      "lessonIds": [
+        "bai-8-cach-mang-thang-tam-1945",
+        "bai-15-khang-chien-chong-phap-1946-1950"
+      ]
+    },
+    {
+      "id": "atk-dinh-hoa",
+      "name": "An toàn khu (ATK) Định Hóa",
+      "kind": "di-tich",
+      "aliases": [
+        "ATK",
+        "An toàn khu",
+        "Định Hóa"
+      ],
+      "provinceId": "thai-nguyen",
+      "coords": [
+        21.89722,
+        105.63361
+      ],
+      "coordsNote": "Toạ độ là trung tâm huyện Định Hóa cũ.",
+      "era": "1947–1954",
+      "summary": "Căn cứ an toàn của các cơ quan đầu não trong kháng chiến chống thực dân Pháp. Là di tích quốc gia đặc biệt.",
+      "qid": "Q5278299",
+      "sources": [
+        {
+          "title": "Wikidata Q5278299 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q5278299",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Định Hóa (huyện) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Bnh_H%C3%B3a_(huy%E1%BB%87n)",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "thai-nguyen",
+      "lessonIds": [
+        "bai-15-khang-chien-chong-phap-1946-1950",
+        "bai-16-khang-chien-chong-phap-1951-1954"
+      ]
+    },
+    {
+      "id": "hien-luong",
+      "name": "Đôi bờ Hiền Lương – Bến Hải",
+      "kind": "di-tich",
+      "aliases": [
+        "Cầu Hiền Lương",
+        "Bến Hải",
+        "Vĩ tuyến 17"
+      ],
+      "provinceId": "quang-tri",
+      "coords": [
+        17.00437,
+        107.05175
+      ],
+      "era": "1954–1975",
+      "summary": "Cây cầu bắc qua sông Bến Hải ở vĩ tuyến 17, ranh giới tạm thời chia cắt hai miền Nam – Bắc từ 1954 đến 1975. Là di tích quốc gia đặc biệt.",
+      "qid": "Q1537236",
+      "sources": [
+        {
+          "title": "Wikidata Q1537236 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1537236",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Cầu Hiền Lương (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Hi%E1%BB%81n_L%C6%B0%C6%A1ng",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "quang-tri",
+      "lessonIds": [
+        "bai-16-khang-chien-chong-phap-1951-1954",
+        "bai-17-viet-nam-1954-1965"
+      ]
+    },
+    {
+      "id": "dia-dao-vinh-moc",
+      "name": "Địa đạo Vịnh Mốc",
+      "kind": "di-tich",
+      "aliases": [
+        "Vịnh Mốc"
+      ],
+      "provinceId": "quang-tri",
+      "coords": [
+        17.073,
+        107.111
+      ],
+      "era": "Chiến tranh Việt Nam",
+      "summary": "Làng hầm dưới lòng đất ở bờ bắc sông Bến Hải, nơi người dân trú ẩn và sinh hoạt trong những năm bom đạn của Chiến tranh Việt Nam.",
+      "qid": "Q738218",
+      "sources": [
+        {
+          "title": "Wikidata Q738218 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q738218",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Địa đạo Vịnh Mốc (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Ba_%C4%91%E1%BA%A1o_V%E1%BB%8Bnh_M%E1%BB%91c",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "quang-tri",
+      "lessonIds": [
+        "bai-17-viet-nam-1954-1965"
+      ]
+    },
+    {
+      "id": "nghia-trang-truong-son",
+      "name": "Nghĩa trang liệt sĩ Trường Sơn",
+      "kind": "di-tich",
+      "aliases": [
+        "Đường Trường Sơn",
+        "Đường mòn Hồ Chí Minh"
+      ],
+      "provinceId": "quang-tri",
+      "coords": [
+        16.95862,
+        106.95486
+      ],
+      "era": "Chiến tranh Việt Nam",
+      "summary": "Nơi quy tập phần mộ các liệt sĩ đã hy sinh trên tuyến đường Trường Sơn – đường Hồ Chí Minh.",
+      "qid": "Q7849235",
+      "sources": [
+        {
+          "title": "Wikidata Q7849235 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7849235",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Nghĩa trang liệt sĩ Trường Sơn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ngh%C4%A9a_trang_li%E1%BB%87t_s%C4%A9_Tr%C6%B0%E1%BB%9Dng_S%C6%A1n",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "quang-tri",
+      "lessonIds": [
+        "bai-17-viet-nam-1954-1965"
+      ]
+    },
+    {
+      "id": "dia-dao-cu-chi",
+      "name": "Địa đạo Củ Chi",
+      "kind": "di-tich",
+      "aliases": [
+        "Củ Chi"
+      ],
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        11.061,
+        106.526
+      ],
+      "era": "1946–1975",
+      "summary": "Hệ thống đường hầm dưới lòng đất ở xã An Nhơn Tây, được đào và mở rộng qua hai cuộc kháng chiến, có cả nơi ở, bếp, kho và nơi làm việc. Là di tích quốc gia đặc biệt.",
+      "qid": "Q192721",
+      "sources": [
+        {
+          "title": "Wikidata Q192721 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q192721",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Địa đạo Củ Chi (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Ba_%C4%91%E1%BA%A1o_C%E1%BB%A7_Chi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "1948 – 1975",
+          "name": "Thành đồng đất thép – Hệ thống địa đạo 250 km",
+          "detail": "Quân dân Củ Chi đào mạng lưới địa đạo 3 tầng dưới lòng đất, bẻ gãy nhiều cuộc hành quân càn quét lớn như Cedar Falls (1967)."
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cu_Chi_tunnels_entrance.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cu_Chi_Tunnels_M41_tank.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cu_Chi_tunnels_underground_room.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Duoc_memorial_temple_Cu_Chi.jpg?width=1280"
+      ],
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh",
+      "lessonIds": [
+        "bai-17-viet-nam-1954-1965",
+        "bai-18-viet-nam-1965-1975"
+      ]
+    },
+    {
+      "id": "dinh-doc-lap",
+      "name": "Dinh Độc Lập",
+      "kind": "di-tich",
+      "aliases": [
+        "Hội trường Thống Nhất",
+        "Dinh Norodom",
+        "30/4/1975"
+      ],
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.77705,
+        106.69537
+      ],
+      "era": "1975",
+      "summary": "Dinh thự từng là nơi ở và làm việc của Tổng thống Việt Nam Cộng hòa. Trưa 30/4/1975, xe tăng Quân Giải phóng tiến vào dinh, kết thúc Chiến dịch Hồ Chí Minh. Là di tích quốc gia đặc biệt.",
+      "lessonIds": [
+        "chien-dich-ho-chi-minh-1975",
+        "bai-18-viet-nam-1965-1975",
+        "bai-23-cong-cuoc-doi-moi-1991-nay"
+      ],
+      "qid": "Q933384",
+      "sources": [
+        {
+          "title": "Wikidata Q933384 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q933384",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Dinh Độc Lập (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Dinh_%C4%90%E1%BB%99c_L%E1%BA%ADp",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "battles": [
+        {
+          "period": "11:30 ngày 30/04/1975",
+          "name": "Chiến dịch Hồ Chí Minh – Xe tăng tiến vào Dinh Độc Lập",
+          "detail": "Xe tăng 390 và 843 thuộc Lữ đoàn 203 húc đổ cổng Dinh Độc Lập, buộc chính quyền Sài Gòn đầu hàng vô điều kiện, thống nhất đất nước."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Independence_Palace_-_Ho_Chi_Minh_City.jpg?width=800",
+          "caption": "Mặt tiền Dinh Độc Lập tại Thành phố Hồ Chí Minh",
+          "credit": "Wikimedia Commons"
+        }
+      ],
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Independence_Palace_-_Ho_Chi_Minh_City.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tank_390_Independence_Palace.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Independence_Palace_conference_hall.jpg?width=1280",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Independence_Palace_facade_garden.jpg?width=1280"
+      ],
+      "priority": 5,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "chua-huong",
+      "name": "Quần thể Hương Sơn (Chùa Hương)",
+      "kind": "di-tich",
+      "tags": [
+        "danh-thang"
+      ],
+      "aliases": [
+        "Chùa Hương",
+        "Hương Sơn",
+        "Hương Tích"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        20.61833,
+        105.7475
+      ],
+      "summary": "Quần thể chùa, đền, đình trong vùng núi đá vôi Hương Sơn, trung tâm là chùa Trong trong động Hương Tích bên sông Đáy. Là di tích quốc gia đặc biệt.",
+      "qid": "Q7168306",
+      "sources": [
+        {
+          "title": "Wikidata Q7168306 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7168306",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Hương (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_H%C6%B0%C6%A1ng",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 2,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "ho-hoan-kiem",
+      "name": "Hồ Hoàn Kiếm",
+      "kind": "danh-thang",
+      "tags": [
+        "di-tich"
+      ],
+      "aliases": [
+        "Hồ Gươm",
+        "Đền Ngọc Sơn"
+      ],
+      "provinceId": "ha-noi",
+      "coords": [
+        21.02889,
+        105.8525
+      ],
+      "summary": "Hồ nước ngọt tự nhiên ở trung tâm Hà Nội, gắn với truyền thuyết vua Lê Lợi trả gươm. Hồ Hoàn Kiếm và đền Ngọc Sơn là di tích quốc gia đặc biệt.",
+      "qid": "Q1151254",
+      "sources": [
+        {
+          "title": "Wikidata Q1151254 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1151254",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Hồ Hoàn Kiếm (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Ho%C3%A0n_Ki%E1%BA%BFm",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Di tích quốc gia đặc biệt (Việt Nam), danh sách xếp hạng",
+          "url": "https://vi.wikipedia.org/wiki/Di_t%C3%ADch_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_(Vi%E1%BB%87t_Nam)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "realPhotos": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hoan_Kiem_Lake_Hanoi.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Turtle_Tower_Hoan_Kiem_Lake.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/The_Huc_Bridge_Hanoi.jpg?width=1200",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Ngoc_Son_Temple_Hanoi.jpg?width=1200"
+      ],
+      "priority": 1,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "fansipan",
+      "name": "Đỉnh Fansipan",
+      "kind": "danh-thang",
+      "aliases": [
+        "Phan Xi Păng",
+        "Hoàng Liên Sơn"
+      ],
+      "provinceId": "lao-cai",
+      "coords": [
+        22.30333,
+        103.77531
+      ],
+      "summary": "Đỉnh núi cao nhất Việt Nam và bán đảo Đông Dương, khoảng 3.147 m, trên dãy Hoàng Liên Sơn.",
+      "qid": "Q123782",
+      "sources": [
+        {
+          "title": "Wikidata Q123782 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q123782",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Fansipan (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Fansipan",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "lao-cai"
+    },
+    {
+      "id": "sa-pa",
+      "name": "Sa Pa",
+      "kind": "danh-thang",
+      "aliases": [
+        "Sapa"
+      ],
+      "provinceId": "lao-cai",
+      "coords": [
+        22.3357,
+        103.84169
+      ],
+      "summary": "Vùng núi cao trên dãy Hoàng Liên Sơn, nổi tiếng với khí hậu mát mẻ và ruộng bậc thang.",
+      "qid": "Q7395483",
+      "sources": [
+        {
+          "title": "Wikidata Q7395483 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7395483",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Sa Pa (thị xã) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Sa_Pa_(th%E1%BB%8B_x%C3%A3)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "lao-cai"
+    },
+    {
+      "id": "mu-cang-chai",
+      "name": "Mù Cang Chải",
+      "kind": "danh-thang",
+      "aliases": [
+        "Mù Căng Chải",
+        "Ruộng bậc thang"
+      ],
+      "provinceId": "lao-cai",
+      "coords": [
+        21.833,
+        104.167
+      ],
+      "summary": "Vùng núi nổi tiếng với những thửa ruộng bậc thang của đồng bào Mông.",
+      "qid": "Q10796264",
+      "sources": [
+        {
+          "title": "Wikidata Q10796264 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10796264",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Mù Cang Chải (huyện) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/M%C3%B9_Cang_Ch%E1%BA%A3i_(huy%E1%BB%87n)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "lao-cai"
+    },
+    {
+      "id": "dong-van",
+      "name": "Cao nguyên đá Đồng Văn",
+      "kind": "danh-thang",
+      "aliases": [
+        "Đồng Văn",
+        "Hà Giang"
+      ],
+      "provinceId": "tuyen-quang",
+      "coords": [
+        23.19222,
+        105.19694
+      ],
+      "summary": "Vùng cao nguyên núi đá vôi ở cực bắc Việt Nam, được UNESCO công nhận là Công viên địa chất toàn cầu năm 2010.",
+      "qid": "Q10744325",
+      "sources": [
+        {
+          "title": "Wikidata Q10744325 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10744325",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Cao nguyên đá Đồng Văn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Cao_nguy%C3%AAn_%C4%91%C3%A1_%C4%90%E1%BB%93ng_V%C4%83n",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "tuyen-quang"
+    },
+    {
+      "id": "ma-pi-leng",
+      "name": "Đèo Mã Pí Lèng",
+      "kind": "danh-thang",
+      "aliases": [
+        "Mã Pì Lèng",
+        "Nho Quế"
+      ],
+      "provinceId": "tuyen-quang",
+      "coords": [
+        23.24,
+        105.4
+      ],
+      "summary": "Đèo trên quốc lộ 4C (đường Hạnh Phúc) giữa Đồng Văn và Mèo Vạc, nhìn xuống hẻm sông Nho Quế.",
+      "qid": "Q6949928",
+      "sources": [
+        {
+          "title": "Wikidata Q6949928 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q6949928",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Đèo Mã Pí Lèng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_M%C3%A3_P%C3%AD_L%C3%A8ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "tuyen-quang"
+    },
+    {
+      "id": "thac-ban-gioc",
+      "name": "Thác Bản Giốc",
+      "kind": "danh-thang",
+      "aliases": [
+        "Bản Giốc"
+      ],
+      "provinceId": "cao-bang",
+      "coords": [
+        22.85639,
+        106.72194
+      ],
+      "summary": "Nhóm thác trên sông Quây Sơn ở biên giới Việt Nam – Trung Quốc, phần phía Việt Nam thuộc xã Đàm Thủy, Cao Bằng.",
+      "qid": "Q983252",
+      "sources": [
+        {
+          "title": "Wikidata Q983252 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q983252",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Thác Bản Giốc (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "cao-bang"
+    },
+    {
+      "id": "ho-ba-be",
+      "name": "Hồ Ba Bể",
+      "kind": "danh-thang",
+      "aliases": [
+        "Ba Bể"
+      ],
+      "provinceId": "thai-nguyen",
+      "coords": [
+        22.40528,
+        105.61528
+      ],
+      "summary": "Hồ nước ngọt tự nhiên lớn nhất Việt Nam, nằm trong Vườn quốc gia Ba Bể.",
+      "qid": "Q1328473",
+      "sources": [
+        {
+          "title": "Wikidata Q1328473 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1328473",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Hồ Ba Bể (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Ba_B%E1%BB%83",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "thai-nguyen"
+    },
+    {
+      "id": "cuc-phuong",
+      "name": "Vườn quốc gia Cúc Phương",
+      "kind": "danh-thang",
+      "aliases": [
+        "Cúc Phương"
+      ],
+      "provinceId": "ninh-binh",
+      "coords": [
+        20.31667,
+        105.60833
+      ],
+      "summary": "Vườn quốc gia đầu tiên của Việt Nam (1962), với rừng mưa nhiệt đới trên núi đá vôi giữa Ninh Bình, Phú Thọ và Thanh Hóa.",
+      "qid": "Q478280",
+      "sources": [
+        {
+          "title": "Wikidata Q478280 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q478280",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Vườn quốc gia Cúc Phương (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_C%C3%BAc_Ph%C6%B0%C6%A1ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "ninh-binh"
+    },
+    {
+      "id": "bach-ma",
+      "name": "Vườn quốc gia Bạch Mã",
+      "kind": "danh-thang",
+      "aliases": [
+        "Bạch Mã"
+      ],
+      "provinceId": "hue",
+      "coords": [
+        16.2,
+        107.86667
+      ],
+      "summary": "Vườn quốc gia ở phía nam Huế, thành lập năm 1991.",
+      "qid": "Q649680",
+      "sources": [
+        {
+          "title": "Wikidata Q649680 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q649680",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Vườn quốc gia Bạch Mã (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_B%E1%BA%A1ch_M%C3%A3",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "ngu-hanh-son",
+      "name": "Ngũ Hành Sơn",
+      "kind": "danh-thang",
+      "aliases": [
+        "Non Nước",
+        "Núi Đá Non Nước"
+      ],
+      "provinceId": "da-nang",
+      "coords": [
+        16,
+        108.26
+      ],
+      "summary": "Cụm núi đá vôi nhô lên trên bãi cát ven biển phía đông nam Đà Nẵng, có nhiều hang động và chùa chiền.",
+      "qid": "Q6755207",
+      "sources": [
+        {
+          "title": "Wikidata Q6755207 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q6755207",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Ngũ Hành Sơn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ng%C5%A9_H%C3%A0nh_S%C6%A1n",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "da-nang"
+    },
+    {
+      "id": "cu-lao-cham",
+      "name": "Cù lao Chàm",
+      "kind": "danh-thang",
+      "aliases": [
+        "Cù Lao Chàm"
+      ],
+      "provinceId": "da-nang",
+      "coords": [
+        15.952,
+        108.512
+      ],
+      "coordsFrom": "osm:relation/10354855",
+      "coordsNote": "Tâm quần đảo theo đường bao OSM; toạ độ Wikidata lệch ra biển ~15 km.",
+      "summary": "Cụm đảo ngoài khơi Hội An, nay thuộc xã đảo Tân Hiệp, thành phố Đà Nẵng.",
+      "qid": "Q386184",
+      "sources": [
+        {
+          "title": "Wikidata Q386184",
+          "url": "https://www.wikidata.org/wiki/Q386184",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "OpenStreetMap relation/10354855 (toạ độ)",
+          "url": "https://www.openstreetmap.org/relation/10354855",
+          "license": "ODbL 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Cù lao Chàm (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/C%C3%B9_lao_Ch%C3%A0m",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "da-nang"
+    },
+    {
+      "id": "ly-son",
+      "name": "Đảo Lý Sơn",
+      "kind": "danh-thang",
+      "aliases": [
+        "Cù lao Ré",
+        "Lý Sơn"
+      ],
+      "provinceId": "quang-ngai",
+      "coords": [
+        15.38083,
+        109.1175
+      ],
+      "summary": "Đảo hình thành từ núi lửa, nay là đặc khu thuộc tỉnh Quảng Ngãi; quê hương của nhiều người lính Hải đội Hoàng Sa thời chúa Nguyễn.",
+      "qid": "Q1320095",
+      "sources": [
+        {
+          "title": "Wikidata Q1320095 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1320095",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lý Sơn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C3%BD_S%C6%A1n",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "quang-ngai",
+      "lessonIds": [
+        "chu-de-3-chu-quyen-bien-dong"
+      ]
+    },
+    {
+      "id": "ganh-da-dia",
+      "name": "Gành Đá Đĩa",
+      "kind": "danh-thang",
+      "aliases": [
+        "Ghềnh Đá Đĩa"
+      ],
+      "provinceId": "dak-lak",
+      "coords": [
+        13.335,
+        109.298
+      ],
+      "summary": "Đoạn bờ biển có các cột đá bazan hình lăng trụ xếp sát nhau, ở xã Tuy An Đông.",
+      "qid": "Q20984274",
+      "sources": [
+        {
+          "title": "Wikidata Q20984274 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q20984274",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Gành Đá Đĩa (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "dak-lak"
+    },
+    {
+      "id": "ho-lak",
+      "name": "Hồ Lắk",
+      "kind": "danh-thang",
+      "aliases": [
+        "Buôn Jun",
+        "Lắk"
+      ],
+      "provinceId": "dak-lak",
+      "coords": [
+        12.4225,
+        108.18
+      ],
+      "summary": "Hồ nước ngọt tự nhiên lớn ở Tây Nguyên, bên buôn Jun của người M'Nông.",
+      "qid": "Q10771975",
+      "sources": [
+        {
+          "title": "Wikidata Q10771975 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10771975",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Hồ Lắk (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/H%E1%BB%93_L%E1%BA%AFk",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "dak-lak"
+    },
+    {
+      "id": "ho-xuan-huong",
+      "name": "Hồ Xuân Hương",
+      "kind": "danh-thang",
+      "aliases": [
+        "Đà Lạt"
+      ],
+      "provinceId": "lam-dong",
+      "coords": [
+        11.94185,
+        108.44684
+      ],
+      "summary": "Hồ nhân tạo hình trăng lưỡi liềm ở trung tâm Đà Lạt.",
+      "qid": "Q10772055",
+      "sources": [
+        {
+          "title": "Wikidata Q10772055 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10772055",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Hồ Xuân Hương (hồ nước) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "lam-dong"
+    },
+    {
+      "id": "mui-ne",
+      "name": "Mũi Né",
+      "kind": "danh-thang",
+      "aliases": [
+        "Đồi cát Mũi Né",
+        "Phan Thiết"
+      ],
+      "provinceId": "lam-dong",
+      "coords": [
+        10.982,
+        108.25118
+      ],
+      "summary": "Vùng biển có những đồi cát ven bờ, nay là phường Mũi Né, tỉnh Lâm Đồng.",
+      "qid": "Q1317125",
+      "sources": [
+        {
+          "title": "Wikidata Q1317125 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1317125",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Mũi Né (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/M%C5%A9i_N%C3%A9",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "lam-dong"
+    },
+    {
+      "id": "cat-tien",
+      "name": "Vườn quốc gia Cát Tiên",
+      "kind": "danh-thang",
+      "aliases": [
+        "Cát Tiên",
+        "Nam Cát Tiên"
+      ],
+      "provinceId": "dong-nai",
+      "coords": [
+        11.34722,
+        107.15139
+      ],
+      "summary": "Vườn quốc gia bảo tồn rừng nhiệt đới đất thấp, cách TP Hồ Chí Minh khoảng 150 km về phía bắc.",
+      "qid": "Q1421202",
+      "sources": [
+        {
+          "title": "Wikidata Q1421202 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1421202",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Vườn quốc gia Cát Tiên (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_C%C3%A1t_Ti%C3%AAn",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "dong-nai"
+    },
+    {
+      "id": "nui-ba-den",
+      "name": "Núi Bà Đen",
+      "kind": "danh-thang",
+      "aliases": [
+        "Bà Đen"
+      ],
+      "provinceId": "tay-ninh",
+      "coords": [
+        11.36667,
+        106.16667
+      ],
+      "summary": "Ngọn núi lửa đã tắt, cao khoảng 986 m, cao nhất Nam Bộ.",
+      "qid": "Q4922113",
+      "sources": [
+        {
+          "title": "Wikidata Q4922113 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q4922113",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Núi Bà Đen (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/N%C3%BAi_B%C3%A0_%C4%90en",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "tay-ninh"
+    },
+    {
+      "id": "con-dao",
+      "name": "Vườn quốc gia Côn Đảo",
+      "kind": "danh-thang",
+      "aliases": [
+        "Côn Sơn"
+      ],
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        8.69167,
+        106.63333
+      ],
+      "summary": "Vườn quốc gia trên quần đảo Côn Đảo, thành lập năm 1993, bảo tồn rừng và hệ sinh thái biển.",
+      "qid": "Q1258339",
+      "sources": [
+        {
+          "title": "Wikidata Q1258339 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1258339",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Vườn quốc gia Côn Đảo (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_C%C3%B4n_%C4%90%E1%BA%A3o",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "cho-noi-cai-rang",
+      "name": "Chợ nổi Cái Răng",
+      "kind": "danh-thang",
+      "aliases": [
+        "Cái Răng"
+      ],
+      "provinceId": "can-tho",
+      "coords": [
+        10.005,
+        105.746
+      ],
+      "summary": "Chợ nổi đầu mối trên sông Cần Thơ, chuyên mua bán trái cây và nông sản; là Di sản văn hóa phi vật thể quốc gia từ năm 2016.",
+      "qid": "Q10748803",
+      "sources": [
+        {
+          "title": "Wikidata Q10748803 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10748803",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chợ nổi Cái Răng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "can-tho"
+    },
+    {
+      "id": "tram-chim",
+      "name": "Vườn quốc gia Tràm Chim",
+      "kind": "danh-thang",
+      "aliases": [
+        "Tràm Chim",
+        "Đồng Tháp Mười",
+        "Sếu đầu đỏ"
+      ],
+      "provinceId": "dong-thap",
+      "coords": [
+        10.725,
+        105.517
+      ],
+      "summary": "Vùng đất ngập nước Đồng Tháp Mười, nơi có sếu đầu đỏ, một loài chim quý hiếm.",
+      "qid": "Q586985",
+      "sources": [
+        {
+          "title": "Wikidata Q586985 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q586985",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Vườn quốc gia Tràm Chim (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_Tr%C3%A0m_Chim",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "dong-thap"
+    },
+    {
+      "id": "phu-quoc",
+      "name": "Đảo Phú Quốc",
+      "kind": "danh-thang",
+      "aliases": [
+        "Phú Quốc"
+      ],
+      "provinceId": "an-giang",
+      "coords": [
+        10.22889,
+        103.95722
+      ],
+      "summary": "Đảo lớn nhất Việt Nam, nay là đặc khu thuộc tỉnh An Giang.",
+      "qid": "Q146695",
+      "sources": [
+        {
+          "title": "Wikidata Q146695 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q146695",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Phú Quốc (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ph%C3%BA_Qu%E1%BB%91c",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "an-giang",
+      "lessonIds": [
+        "bai-19-viet-nam-1976-1991"
+      ]
+    },
+    {
+      "id": "mui-ca-mau",
+      "name": "Mũi Cà Mau",
+      "kind": "danh-thang",
+      "aliases": [
+        "Đất Mũi",
+        "Mũi Bãi Bùng"
+      ],
+      "provinceId": "ca-mau",
+      "coords": [
+        8.63167,
+        104.71389
+      ],
+      "summary": "Mũi đất cực nam trên đất liền của Việt Nam, vẫn tiếp tục lấn ra biển nhờ phù sa.",
+      "qid": "Q1394226",
+      "sources": [
+        {
+          "title": "Wikidata Q1394226 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1394226",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Mũi Cà Mau (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/M%C5%A9i_C%C3%A0_Mau",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "priority": 1,
+      "clusterGroup": "ca-mau"
+    },
+    {
+      "id": "nha-tu-son-la",
+      "name": "Nhà tù Sơn La",
+      "kind": "di-tich",
+      "provinceId": "son-la",
+      "coords": [
+        21.33112,
+        103.9054
+      ],
+      "era": "Thời Pháp thuộc",
+      "summary": "Nhà tù do thực dân Pháp xây dựng tại trung tâm thành phố Sơn La để giam giữ những người làm cách mạng Việt Nam, qua ba lần mở rộng. Nay là Di tích lịch sử quốc gia đặc biệt, điểm tham quan giàu ý nghĩa.",
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "qid": "Q10800919",
+      "sources": [
+        {
+          "title": "Wikidata Q10800919 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10800919",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Nhà tù Sơn La (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Nh%C3%A0_t%C3%B9_S%C6%A1n_La",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "son-la"
+    },
+    {
+      "id": "deo-o-quy-ho",
+      "name": "Đèo Ô Quý Hồ",
+      "kind": "danh-thang",
+      "provinceId": "lai-chau",
+      "coords": [
+        22.35333,
+        103.76444
+      ],
+      "era": "Thời hiện đại",
+      "summary": "Con đèo trên quốc lộ 4D ở vùng giáp ranh Lào Cai và Lai Châu, cắt ngang dãy Hoàng Liên Sơn. Được xếp vào một trong tứ đại đỉnh đèo của miền Bắc, nổi tiếng với cảnh núi non hùng vĩ.",
+      "qid": "Q10840552",
+      "sources": [
+        {
+          "title": "Wikidata Q10840552 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10840552",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Đèo Ô Quý Hồ (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_%C3%94_Qu%C3%BD_H%E1%BB%93",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 1,
+      "clusterGroup": "lai-chau"
+    },
+    {
+      "id": "nga-ba-dong-loc",
+      "name": "Ngã ba Đồng Lộc",
+      "kind": "chien-truong",
+      "provinceId": "ha-tinh",
+      "coords": [
+        18.4022035,
+        105.7395203
+      ],
+      "coordsFrom": "nominatim",
+      "coordsNote": "Toạ độ theo OpenStreetMap (Nominatim); Wikidata chưa có toạ độ cho ngã ba này.",
+      "era": "1968",
+      "summary": "Ngã ba giao thông trên đường Trường Sơn – Hồ Chí Minh tại huyện Can Lộc, Hà Tĩnh, trọng điểm đánh phá ác liệt thời chống Mỹ. Nơi đây gắn với sự hy sinh của 10 nữ thanh niên xung phong ngày 24-7-1968.",
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "qid": "Q8079962",
+      "sources": [
+        {
+          "title": "Wikidata Q8079962",
+          "url": "https://www.wikidata.org/wiki/Q8079962",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "OpenStreetMap (Nominatim, toạ độ)",
+          "url": "https://www.openstreetmap.org/",
+          "license": "ODbL 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Ngã ba Đồng Lộc (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ng%C3%A3_ba_%C4%90%E1%BB%93ng_L%E1%BB%99c",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 3,
+      "clusterGroup": "ha-tinh",
+      "lessonIds": [
+        "bai-18-viet-nam-1965-1975"
+      ]
+    },
+    {
+      "id": "van-thanh-mieu-vinh-long",
+      "name": "Văn Thánh Miếu Vĩnh Long",
+      "kind": "di-tich",
+      "provinceId": "vinh-long",
+      "coords": [
+        10.2428918,
+        105.9846095
+      ],
+      "coordsFrom": "nominatim",
+      "coordsNote": "Toạ độ theo OpenStreetMap (Nominatim); Wikidata chưa có toạ độ.",
+      "era": "Thế kỷ XIX",
+      "summary": "Một trong ba Văn Thánh miếu của vùng đất Nam Bộ có từ thế kỷ XIX, cùng Văn miếu Trấn Biên và Văn Thánh miếu Gia Định, xây dựng nhằm đề cao Nho giáo. Nay là di tích lịch sử văn hóa quốc gia.",
+      "heritageYear": "Di tích lịch sử văn hóa quốc gia",
+      "qid": "Q10833433",
+      "sources": [
+        {
+          "title": "Wikidata Q10833433",
+          "url": "https://www.wikidata.org/wiki/Q10833433",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "OpenStreetMap (Nominatim, toạ độ)",
+          "url": "https://www.openstreetmap.org/",
+          "license": "ODbL 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Văn Thánh Miếu Vĩnh Long (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C4%83n_Th%C3%A1nh_Mi%E1%BA%BFu_V%C4%A9nh_Long",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "vinh-long"
+    },
+    {
+      "id": "chua-huong-tich",
+      "name": "Chùa Hương Tích",
+      "kind": "di-tich",
+      "provinceId": "ha-tinh",
+      "coords": [
+        18.52833,
+        105.785
+      ],
+      "era": "Cổ đại",
+      "summary": "Ngôi chùa trên đỉnh Hương Tích thuộc dãy Hồng Lĩnh, huyện Can Lộc, Hà Tĩnh, ở độ cao 650 m so với mực nước biển, thờ Quan Âm Bồ Tát. Lễ chính của chùa diễn ra vào ngày 18 tháng 2 âm lịch.",
+      "qid": "Q10748432",
+      "sources": [
+        {
+          "title": "Wikidata Q10748432 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10748432",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Hương Tích (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_H%C6%B0%C6%A1ng_T%C3%ADch",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ha-tinh"
+    },
+    {
+      "id": "chua-bai-dinh",
+      "name": "Chùa Bái Đính",
+      "kind": "di-tich",
+      "provinceId": "ninh-binh",
+      "coords": [
+        20.27694,
+        105.86278
+      ],
+      "era": "Thời Lý – nay",
+      "summary": "Quần thể chùa lớn tại Ninh Bình, gồm chùa cổ từ thời Lý và chùa mới xây từ năm 2003. Nơi thờ Phật Thích Ca, có tượng Phật bằng đồng lớn, là trung tâm Phật giáo thu hút đông đảo du khách.",
+      "qid": "Q3360468",
+      "sources": [
+        {
+          "title": "Wikidata Q3360468 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3360468",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Bái Đính (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_B%C3%A1i_%C4%90%C3%ADnh",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ninh-binh"
+    },
+    {
+      "id": "lang-bac",
+      "name": "Lăng Chủ tịch Hồ Chí Minh",
+      "kind": "di-tich",
+      "provinceId": "ha-noi",
+      "coords": [
+        21.03667,
+        105.83472
+      ],
+      "era": "1975",
+      "summary": "Lăng Chủ tịch Hồ Chí Minh tại quảng trường Ba Đình, Hà Nội, khánh thành năm 1975, nơi lưu giữ thi hài Chủ tịch Hồ Chí Minh. Công trình kiến trúc trang nghiêm, biểu tượng lòng tôn kính của nhân dân.",
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "qid": "Q874234",
+      "sources": [
+        {
+          "title": "Wikidata Q874234 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q874234",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lăng Chủ tịch Hồ Chí Minh (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_Ch%E1%BB%A7_t%E1%BB%8Bch_H%E1%BB%93_Ch%C3%AD_Minh",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "lang-minh-mang",
+      "name": "Lăng Minh Mạng",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.38778,
+        107.56778
+      ],
+      "era": "1840 – 1843",
+      "summary": "Lăng vua Minh Mạng tại huyện Hương Thủy, Huế, xây từ 1840 đến 1843. Công trình kiến trúc lăng tẩm lớn và cân đối bậc nhất của triều Nguyễn, thuộc quần thể Di sản Cố đô Huế.",
+      "qid": "Q7481070",
+      "sources": [
+        {
+          "title": "Wikidata Q7481070 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7481070",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lăng Minh Mạng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_Minh_M%E1%BA%A1ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "lang-tu-duc",
+      "name": "Lăng Tự Đức",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.4325,
+        107.566
+      ],
+      "era": "1864 – 1867",
+      "summary": "Lăng vua Tự Đức tại huyện Hương Thủy, Huế, xây từ 1864 đến 1867. Khu lăng tẩm thơ mộng với hồ, đảo và rừng thông, thuộc quần thể Di sản Cố đô Huế.",
+      "qid": "Q7481171",
+      "sources": [
+        {
+          "title": "Wikidata Q7481171 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7481171",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lăng Tự Đức (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_T%E1%BB%B1_%C4%90%E1%BB%A9c",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "lang-gia-long",
+      "name": "Lăng Gia Long",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.375,
+        107.596
+      ],
+      "era": "1814 – 1820",
+      "summary": "Lăng vua Gia Long tại huyện Hương Trà, Huế, xây từ 1814 đến 1820. Khu lăng tẩm rộng lớn, hài hòa với thiên nhiên, thuộc quần thể Di sản Cố đô Huế.",
+      "qid": "Q7818615",
+      "sources": [
+        {
+          "title": "Wikidata Q7818615 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7818615",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lăng Gia Long (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_Gia_Long",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "lang-khai-dinh",
+      "name": "Lăng Khải Định",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.3986,
+        107.588
+      ],
+      "era": "1920 – 1931",
+      "summary": "Lăng vua Khải Định tại huyện Hương Thủy, Huế, xây từ 1920 đến 1931. Công trình kết hợp kiến trúc truyền thống và hiện đại, nổi tiếng với nghệ thuật khảm sành sứ.",
+      "qid": "Q7818621",
+      "sources": [
+        {
+          "title": "Wikidata Q7818621 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7818621",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lăng Khải Định (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "lang-dong-khanh",
+      "name": "Lăng Đồng Khánh",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.42944,
+        107.56833
+      ],
+      "era": "Thế kỷ XIX",
+      "summary": "Lăng vua Đồng Khánh tại huyện Hương Thủy, Huế, xây dựng cuối thế kỷ XIX. Khu lăng tẩm mang kiến trúc truyền thống triều Nguyễn, thuộc quần thể Di sản Cố đô Huế.",
+      "qid": "Q10788196",
+      "sources": [
+        {
+          "title": "Wikidata Q10788196 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10788196",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lăng Đồng Khánh (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_%C4%90%E1%BB%93ng_Kh%C3%A1nh",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "lang-duc-duc",
+      "name": "Lăng Dục Đức",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.4515,
+        107.5929
+      ],
+      "era": "Thế kỷ XIX",
+      "summary": "Lăng vua Dục Đức tại huyện Hương Thủy, Huế, xây dựng cuối thế kỷ XIX. Khu lăng tẩm đơn giản, thuộc quần thể Di sản Cố đô Huế.",
+      "qid": "Q10788178",
+      "sources": [
+        {
+          "title": "Wikidata Q10788178 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10788178",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lăng Dục Đức (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_D%E1%BB%A5c_%C4%90%E1%BB%A9c",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "lang-thieu-tri",
+      "name": "Lăng Thiệu Trị",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.418,
+        107.573
+      ],
+      "era": "Thế kỷ XIX",
+      "summary": "Lăng vua Thiệu Trị tại huyện Hương Thủy, Huế, xây dựng giữa thế kỷ XIX. Khu lăng tẩm cân đối, thuộc quần thể Di sản Cố đô Huế.",
+      "qid": "Q16511573",
+      "sources": [
+        {
+          "title": "Wikidata Q16511573 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q16511573",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lăng Thiệu Trị (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_Thi%E1%BB%87u_Tr%E1%BB%8B",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "cat-ba",
+      "name": "Đảo Cát Bà",
+      "kind": "danh-thang",
+      "provinceId": "hai-phong",
+      "coords": [
+        20.8,
+        106.99972
+      ],
+      "era": "Thời hiện đại",
+      "summary": "Đảo lớn nhất vịnh Bắc Bộ thuộc Hải Phòng, có vườn quốc gia Cát Bà với nhiều loài quý hiếm. Năm 2004 UNESCO công nhận quần đảo Cát Bà là khu dự trữ sinh quyển thế giới.",
+      "qid": "Q993402",
+      "sources": [
+        {
+          "title": "Wikidata Q993402 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q993402",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Cát Bà (đảo) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/C%C3%A1t_B%C3%A0_(%C4%91%E1%BA%A3o)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 1,
+      "clusterGroup": "hai-phong",
+      "lessonIds": [
+        "bai-23-cong-cuoc-doi-moi-1991-nay"
+      ]
+    },
+    {
+      "id": "vqg-xuan-thuy",
+      "name": "Vườn quốc gia Xuân Thủy",
+      "kind": "danh-thang",
+      "provinceId": "ninh-binh",
+      "coords": [
+        20.23,
+        106.517
+      ],
+      "era": "1989",
+      "summary": "Vườn quốc gia đầu tiên của Việt Nam (1989) tại cửa sông Hồng, Nam Định, là vùng đất ngập nước Ramsar quan trọng, nơi trú ngụ của nhiều loài chim nước.",
+      "qid": "Q1583627",
+      "sources": [
+        {
+          "title": "Wikidata Q1583627 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1583627",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Vườn quốc gia Xuân Thủy (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_Xu%C3%A2n_Th%E1%BB%A7y",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 1,
+      "clusterGroup": "ninh-binh"
+    },
+    {
+      "id": "ga-da-lat",
+      "name": "Ga Đà Lạt",
+      "kind": "di-tich",
+      "provinceId": "lam-dong",
+      "coords": [
+        11.942,
+        108.455
+      ],
+      "era": "1932 – 1938",
+      "summary": "Nhà ga đường sắt Phan Rang – Đà Lạt xây từ 1932 đến 1938, mang kiến trúc Art Deco với mái hình tam giác nhọn. Nay là điểm tham quan nổi tiếng của thành phố Đà Lạt.",
+      "qid": "Q3096348",
+      "sources": [
+        {
+          "title": "Wikidata Q3096348 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3096348",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Ga Đà Lạt (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "lam-dong"
+    },
+    {
+      "id": "bai-da-co-sapa",
+      "name": "Bãi đá cổ Sa Pa",
+      "kind": "di-tich",
+      "provinceId": "lao-cai",
+      "coords": [
+        22.30333,
+        103.8983
+      ],
+      "era": "Cổ đại",
+      "summary": "Bãi đá khắc hình cổ xưa tại thung lũng Mường Hoa, Sa Pa, Lào Cai, với hàng trăm phiến đá chạm khắc hình người, đường tròn, ký tự chưa giải mã. Dấu tích văn hóa cổ.",
+      "qid": "Q4361432",
+      "sources": [
+        {
+          "title": "Wikidata Q4361432 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q4361432",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Bãi đá cổ Sa Pa (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/B%C3%A3i_%C4%91%C3%A1_c%E1%BB%95_Sa_Pa",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "lao-cai"
+    },
+    {
+      "id": "hang-con-moong",
+      "name": "Hang Con Moong",
+      "kind": "di-tich",
+      "provinceId": "thanh-hoa",
+      "coords": [
+        20.2875,
+        105.605
+      ],
+      "era": "Thời tiền sử",
+      "summary": "Hang đá trong vườn quốc gia Cúc Phương, thuộc xã Thành Vinh, Thanh Hóa, có dấu tích cư trú của người tiền sử. Di chỉ khảo cổ quan trọng, được xếp hạng Di tích quốc gia đặc biệt năm 2016.",
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "qid": "Q5157981",
+      "sources": [
+        {
+          "title": "Wikidata Q5157981 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q5157981",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Hang Con Moong (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Hang_Con_Moong",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "thanh-hoa"
+    },
+    {
+      "id": "bia-vinh-lang",
+      "name": "Bia Vĩnh Lăng",
+      "kind": "di-tich",
+      "provinceId": "thanh-hoa",
+      "coords": [
+        19.92985,
+        105.40709
+      ],
+      "era": "Thời Lê sơ",
+      "summary": "Bia đá cổ thời Lê sơ đặt ở lăng vua Lê Thái Tổ tại xã Xuân Lam, huyện Thọ Xuân, Thanh Hóa. Bia vừa có giá trị sử liệu, vừa là tác phẩm nghệ thuật trong kho tàng di sản văn hóa Việt Nam.",
+      "qid": "Q10739843",
+      "sources": [
+        {
+          "title": "Wikidata Q10739843 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10739843",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Bia Vĩnh Lăng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Bia_V%C4%A9nh_L%C4%83ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "thanh-hoa"
+    },
+    {
+      "id": "chua-doi-son",
+      "name": "Chùa Đọi Sơn",
+      "kind": "di-tich",
+      "provinceId": "ninh-binh",
+      "coords": [
+        20.58568,
+        105.97516
+      ],
+      "era": "Thời Lý",
+      "summary": "Chùa cổ từ thời Lý trên đỉnh núi Đọi, phường Tiên Sơn, Ninh Bình. Nơi lưu giữ Bia Sùng Thiện Diên Linh và bộ tượng Kim Cương, đều được công nhận là Bảo vật quốc gia.",
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "qid": "Q10748470",
+      "sources": [
+        {
+          "title": "Wikidata Q10748470 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10748470",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Đọi Sơn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_%C4%90%E1%BB%8Di_S%C6%A1n",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ninh-binh"
+    },
+    {
+      "id": "chua-tay-phuong",
+      "name": "Chùa Tây Phương",
+      "kind": "di-tich",
+      "provinceId": "ha-noi",
+      "coords": [
+        21.02901,
+        105.58304
+      ],
+      "era": "Thời Tây Sơn",
+      "summary": "Chùa cổ trên đỉnh đồi Câu Lâu, xã Tây Phương, Hà Nội. Nổi tiếng với bộ tượng Phật bằng gỗ và nghệ thuật điêu khắc độc đáo, là di tích quốc gia đặc biệt.",
+      "qid": "Q10748567",
+      "sources": [
+        {
+          "title": "Wikidata Q10748567 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10748567",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Tây Phương (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_T%C3%A2y_Ph%C6%B0%C6%A1ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "thanh-dien-hai",
+      "name": "Thành Điện Hải",
+      "kind": "di-tich",
+      "provinceId": "da-nang",
+      "coords": [
+        16.07635,
+        108.22178
+      ],
+      "era": "1813",
+      "summary": "Pháo đài ven biển do vua Gia Long xây năm 1813 tại Đà Nẵng, từng là nơi chống Pháp năm 1858. Nay là Di tích lịch sử quốc gia đặc biệt.",
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "qid": "Q3917231",
+      "sources": [
+        {
+          "title": "Wikidata Q3917231 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3917231",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Thành Điện Hải (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A0nh_%C4%90i%E1%BB%87n_H%E1%BA%A3i",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "da-nang",
+      "lessonIds": [
+        "bai-24-cach-mang-khkt-toan-cau-hoa"
+      ]
+    },
+    {
+      "id": "thap-phu-dien",
+      "name": "Tháp Phú Diên",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.49578,
+        107.7461
+      ],
+      "era": "Thế kỷ VIII",
+      "summary": "Tháp Chăm cổ tại xã Phú Vinh, thành phố Huế, có niên đại thế kỷ VIII. Được coi là công trình cổ nhất trong số các tháp Chăm còn tồn tại dọc miền Trung Việt Nam.",
+      "qid": "Q10825849",
+      "sources": [
+        {
+          "title": "Wikidata Q10825849 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10825849",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Tháp Phú Diên (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A1p_Ph%C3%BA_Di%C3%AAn",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "dan-nam-giao",
+      "name": "Đàn Nam Giao",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.4377,
+        107.5826
+      ],
+      "era": "Triều Nguyễn",
+      "summary": "Nơi các vua nhà Nguyễn tổ chức lễ tế trời đất vào mùa xuân hằng năm, tại phường Thuận Hóa, thành phố Huế. Là đàn Nam Giao duy nhất còn hiện hữu ở Việt Nam.",
+      "qid": "Q10840433",
+      "sources": [
+        {
+          "title": "Wikidata Q10840433 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10840433",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Đàn Nam Giao (triều Nguyễn) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0n_Nam_Giao_(tri%E1%BB%81u_Nguy%E1%BB%85n)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "van-mieu-hue",
+      "name": "Văn miếu Huế",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.4529,
+        107.539
+      ],
+      "era": "1808",
+      "summary": "Văn miếu triều Nguyễn tại Huế, xây năm 1808 dưới triều vua Gia Long, bên bờ sông Hương. Nơi thờ Khổng Tử và dựng bia tiến sĩ ghi danh các nhà khoa bảng triều Nguyễn.",
+      "qid": "Q10833485",
+      "sources": [
+        {
+          "title": "Wikidata Q10833485 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10833485",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Văn miếu (Huế) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/V%C4%83n_mi%E1%BA%BFu_(Hu%E1%BA%BF)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue"
+    },
+    {
+      "id": "thap-vinh-hung",
+      "name": "Tháp Vĩnh Hưng",
+      "kind": "di-tich",
+      "provinceId": "ca-mau",
+      "coords": [
+        9.39308,
+        105.57818
+      ],
+      "era": "Văn hóa Óc Eo",
+      "summary": "Di tích tháp tại xã Châu Thới, tỉnh Cà Mau, thuộc nền văn hóa Óc Eo còn sót lại tại Nam Bộ Việt Nam. Dấu tích kiến trúc tôn giáo cổ của vùng đất phương Nam.",
+      "qid": "Q109438230",
+      "sources": [
+        {
+          "title": "Wikidata Q109438230 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q109438230",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Tháp Vĩnh Hưng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A1p_V%C4%A9nh_H%C6%B0ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ca-mau"
+    },
+    {
+      "id": "thanh-dia-cat-tien",
+      "name": "Thánh địa Cát Tiên",
+      "kind": "di-tich",
+      "provinceId": "lam-dong",
+      "coords": [
+        11.52833,
+        107.39889
+      ],
+      "era": "Thế kỷ VII – IX",
+      "summary": "Quần thể di chỉ khảo cổ phát hiện năm 1985 tại huyện Cát Tiên, Lâm Đồng, trải dọc hệ thống sông Đạ Đường và sông Đồng Nai. Dấu tích văn hóa Chăm cổ với đền tháp, mộ táng và tượng linga-yoni.",
+      "qid": "Q3485391",
+      "sources": [
+        {
+          "title": "Wikidata Q3485391 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3485391",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Thánh địa Cát Tiên (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%C3%A1nh_%C4%91%E1%BB%8Ba_C%C3%A1t_Ti%C3%AAn",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "lam-dong"
+    },
+    {
+      "id": "indrapura",
+      "name": "Indrapura",
+      "kind": "di-tich",
+      "provinceId": "da-nang",
+      "coords": [
+        15.66694,
+        108.38306
+      ],
+      "era": "875 – 982",
+      "summary": "Kinh đô của vương quốc Chăm Pa trong giai đoạn 875–982, nay thuộc xã Đồng Dương, thành phố Đà Nẵng. Trung tâm chính trị và tôn giáo quan trọng của người Chăm.",
+      "qid": "Q3798365",
+      "sources": [
+        {
+          "title": "Wikidata Q3798365 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3798365",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Indrapura (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Indrapura",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "da-nang"
+    },
+    {
+      "id": "den-noi-binh-da",
+      "name": "Đền Nội Bình Đà",
+      "kind": "di-tich",
+      "provinceId": "ha-noi",
+      "coords": [
+        20.89546,
+        105.76628
+      ],
+      "era": "Thời Hùng Vương",
+      "summary": "Đền thờ Lạc Long Quân, vị Quốc tổ trong truyền thuyết của người Việt, nằm trong quần thể di tích làng cổ Bình Đà, huyện Thanh Oai, Hà Nội. Nơi lưu giữ nhiều hiện vật cổ quý giá.",
+      "qid": "Q49054330",
+      "sources": [
+        {
+          "title": "Wikidata Q49054330 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q49054330",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Đền Nội Bình Đà (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_N%E1%BB%99i_B%C3%ACnh_%C4%90%C3%A0",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "dinh-hiep-ninh",
+      "name": "Đình Hiệp Ninh",
+      "kind": "di-tich",
+      "provinceId": "tay-ninh",
+      "coords": [
+        11.30642,
+        106.09823
+      ],
+      "era": "Thế kỷ XIX",
+      "summary": "Đình làng cổ tại thành phố Tây Ninh, xây dựng cách nay trên 100 năm với nhiều công trình điêu khắc tinh xảo. Được xếp hạng di tích lịch sử cấp quốc gia năm 1990.",
+      "qid": "Q137452374",
+      "sources": [
+        {
+          "title": "Wikidata Q137452374 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q137452374",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Đình Hiệp Ninh (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%ACnh_Hi%E1%BB%87p_Ninh",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "tay-ninh"
+    },
+    {
+      "id": "cuu-dinh",
+      "name": "Cửu Đỉnh nhà Nguyễn",
+      "kind": "di-tich",
+      "provinceId": "hue",
+      "coords": [
+        16.467,
+        107.576
+      ],
+      "era": "1835 – 1837",
+      "summary": "Chín đỉnh đồng lớn đặt trước sân Thế miếu trong Hoàng thành Huế, đúc từ mùa đông năm 1835 và khánh thành ngày 1-3-1837 thời vua Minh Mạng. Mỗi đỉnh khắc hình ảnh đất nước, là bảo vật quốc gia.",
+      "heritageYear": "Bảo vật quốc gia",
+      "qid": "Q10752805",
+      "sources": [
+        {
+          "title": "Wikidata Q10752805 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10752805",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Cửu Đỉnh (nhà Nguyễn) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%ADu_%C4%90%E1%BB%89nh_(nh%C3%A0_Nguy%E1%BB%85n)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hue",
+      "lessonIds": [
+        "chu-de-3-chu-quyen-bien-dong"
+      ]
+    },
+    {
+      "id": "dien-kinh-thien",
+      "name": "Điện Kính Thiên",
+      "kind": "di-tich",
+      "provinceId": "ha-noi",
+      "coords": [
+        21.0374,
+        105.84034
+      ],
+      "era": "Thời Lê",
+      "summary": "Chính điện trên trục trung tâm của Hoàng thành Thăng Long thời Lê, dựng dưới thời Lê Thái Tổ cuối năm 1428. Nay còn nền móng và đôi rồng đá quý giá.",
+      "qid": "Q18415661",
+      "sources": [
+        {
+          "title": "Wikidata Q18415661 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q18415661",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Điện Kính Thiên (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_K%C3%ADnh_Thi%C3%AAn",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "chua-dau",
+      "name": "Chùa Dâu",
+      "kind": "di-tich",
+      "provinceId": "bac-ninh",
+      "coords": [
+        21.03719,
+        106.04162
+      ],
+      "era": "Cổ đại",
+      "summary": "Ngôi chùa được coi là có lịch sử hình thành sớm nhất Việt Nam, tại phường Trí Quả, thành phố Bắc Ninh. Trung tâm Phật giáo cổ xưa nhất, thờ Pháp Vân – nữ thần mây mưa.",
+      "qid": "Q2857598",
+      "sources": [
+        {
+          "title": "Wikidata Q2857598 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q2857598",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Dâu (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_D%C3%A2u",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "bac-ninh"
+    },
+    {
+      "id": "chua-but-thap",
+      "name": "Chùa Bút Tháp",
+      "kind": "di-tich",
+      "provinceId": "bac-ninh",
+      "coords": [
+        21.06083,
+        106.0222
+      ],
+      "era": "Cổ đại",
+      "summary": "Chùa cổ bên đê hữu ngạn sông Đuống, phường Trí Quả, thành phố Bắc Ninh. Nổi tiếng với tượng Quan Âm thiên thủ thiên nhãn bằng gỗ lớn nhất Việt Nam, là di tích quốc gia đặc biệt.",
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "qid": "Q1091048",
+      "sources": [
+        {
+          "title": "Wikidata Q1091048 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1091048",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Bút Tháp (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_B%C3%BAt_Th%C3%A1p",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "bac-ninh"
+    },
+    {
+      "id": "chua-bo-da",
+      "name": "Chùa Bổ Đà",
+      "kind": "di-tich",
+      "provinceId": "bac-ninh",
+      "coords": [
+        21.2425,
+        106.05222
+      ],
+      "era": "Cổ đại",
+      "summary": "Chùa cổ trên ngọn núi Phượng Hoàng, phường Vân Hà, thành phố Bắc Ninh, bờ tả dòng sông Cầu. Một trong những ngôi chùa độc đáo nhất vùng đất Kinh Bắc, trung tâm Phật giáo lớn.",
+      "qid": "Q10748387",
+      "sources": [
+        {
+          "title": "Wikidata Q10748387 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10748387",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Bổ Đà (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_B%E1%BB%95_%C4%90%C3%A0",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "bac-ninh"
+    },
+    {
+      "id": "chua-vinh-nghiem-bn",
+      "name": "Chùa Vĩnh Nghiêm (Bắc Ninh)",
+      "kind": "di-tich",
+      "provinceId": "bac-ninh",
+      "coords": [
+        21.2143,
+        106.32447
+      ],
+      "era": "Thời Trần",
+      "summary": "Chùa cổ còn gọi chùa Đức La, tại phường Tân An, thành phố Bắc Ninh, thuộc Quần thể di tích và danh thắng Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc (UNESCO 2025). Nơi phát tích Tam Tổ phái Thiền Trúc Lâm.",
+      "heritageYear": "Di sản UNESCO 2025",
+      "qid": "Q10748589",
+      "sources": [
+        {
+          "title": "Wikidata Q10748589 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10748589",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Vĩnh Nghiêm (Bắc Ninh) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_V%C4%A9nh_Nghi%C3%AAm_(B%E1%BA%AFc_Ninh)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "bac-ninh"
+    },
+    {
+      "id": "dia-dao-phu-tho-hoa",
+      "name": "Địa đạo Phú Thọ Hòa",
+      "kind": "di-tich",
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.7839,
+        106.6309
+      ],
+      "era": "Thập niên 1960",
+      "summary": "Địa đạo dài khoảng 10 km tại quận Tân Phú, TP. Hồ Chí Minh, đào trong kháng chiến chống Mỹ. Công trình quân sự ngầm phục vụ chiến đấu và sinh hoạt của nhân dân.",
+      "qid": "Q125344713",
+      "sources": [
+        {
+          "title": "Wikidata Q125344713 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q125344713",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Địa đạo Phú Thọ Hòa (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Ba_%C4%91%E1%BA%A1o_Ph%C3%BA_Th%E1%BB%8D_H%C3%B2a",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "chua-vinh-nghiem-hcm",
+      "name": "Chùa Vĩnh Nghiêm (TP. Hồ Chí Minh)",
+      "kind": "di-tich",
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.7904,
+        106.682
+      ],
+      "era": "1964 – 1971",
+      "summary": "Ngôi chùa lớn tại quận 3, TP. Hồ Chí Minh, xây từ 1964 đến 1971, mang kiến trúc Phật giáo truyền thống kết hợp hiện đại. Nơi thờ Phật và tổ chức các lễ lớn.",
+      "qid": "Q7932538",
+      "sources": [
+        {
+          "title": "Wikidata Q7932538 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7932538",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Vĩnh Nghiêm (Thành phố Hồ Chí Minh) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_V%C4%A9nh_Nghi%C3%AAm_(Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "ho-tay",
+      "name": "Hồ Tây",
+      "kind": "danh-thang",
+      "provinceId": "ha-noi",
+      "coords": [
+        21.055,
+        105.82
+      ],
+      "era": "Cổ đại",
+      "summary": "Hồ tự nhiên lớn nhất Hà Nội, diện tích khoảng 500 ha, gắn với nhiều truyền thuyết và di tích ven hồ như chùa Trấn Quốc, đền Quán Thánh. Không gian văn hóa của thủ đô.",
+      "qid": "Q1187394",
+      "sources": [
+        {
+          "title": "Wikidata Q1187394 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1187394",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Hồ Tây (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/H%E1%BB%93_T%C3%A2y",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 1,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "ho-truc-bach",
+      "name": "Hồ Trúc Bạch",
+      "kind": "danh-thang",
+      "provinceId": "ha-noi",
+      "coords": [
+        21.04556,
+        105.83806
+      ],
+      "era": "Cổ đại",
+      "summary": "Hồ nhỏ tại quận Ba Đình, Hà Nội, nguyên là một phần của Hồ Tây. Ven hồ có đền Quán Thánh và nhiều di tích lịch sử, văn hóa.",
+      "qid": "Q1320141",
+      "sources": [
+        {
+          "title": "Wikidata Q1320141 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1320141",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Hồ Trúc Bạch (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Tr%C3%BAc_B%E1%BA%A1ch",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 1,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "den-ngoc-son",
+      "name": "Đền Ngọc Sơn",
+      "kind": "di-tich",
+      "provinceId": "ha-noi",
+      "coords": [
+        21.03069,
+        105.85239
+      ],
+      "era": "Triều Nguyễn",
+      "summary": "Đền thờ trên đảo Ngọc giữa hồ Hoàn Kiếm, Hà Nội, là di tích quốc gia đặc biệt. Gắn với truyền thuyết vua Lê trả gươm thần cho Rùa Vàng.",
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "qid": "Q3517494",
+      "sources": [
+        {
+          "title": "Wikidata Q3517494 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3517494",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Đền Ngọc Sơn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_Ng%E1%BB%8Dc_S%C6%A1n",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "chua-tran-quoc",
+      "name": "Chùa Trấn Quốc",
+      "kind": "di-tich",
+      "provinceId": "ha-noi",
+      "coords": [
+        21.0479,
+        105.837
+      ],
+      "era": "Thế kỷ VI",
+      "summary": "Chùa trên một hòn đảo phía Đông Hồ Tây, có lịch sử gần 1500 năm, được coi là lâu đời nhất ở Thăng Long – Hà Nội. Trung tâm Phật giáo của kinh thành dưới thời Lý và Trần.",
+      "qid": "Q864770",
+      "sources": [
+        {
+          "title": "Wikidata Q864770 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q864770",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Trấn Quốc (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Tr%E1%BA%A5n_Qu%E1%BB%91c",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ha-noi"
+    },
+    {
+      "id": "cot-co-ha-noi",
+      "name": "Cột cờ Hà Nội",
+      "kind": "di-tich",
+      "provinceId": "ha-noi",
+      "coords": [
+        21.03256,
+        105.83977
+      ],
+      "era": "1805 – 1812",
+      "summary": "Kỳ đài xây dựng cùng thời với thành Hà Nội dưới triều Nguyễn, bắt đầu năm 1805 và hoàn thành năm 1812. Gồm ba tầng đế và một thân cột, là một trong những biểu tượng của thủ đô.",
+      "qid": "Q864752",
+      "sources": [
+        {
+          "title": "Wikidata Q864752 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q864752",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Cột cờ Hà Nội (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%99t_c%E1%BB%9D_H%C3%A0_N%E1%BB%99i",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ha-noi",
+      "lessonIds": [
+        "bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946"
+      ]
+    },
+    {
+      "id": "chua-cau",
+      "name": "Chùa Cầu",
+      "kind": "di-tich",
+      "provinceId": "da-nang",
+      "coords": [
+        15.87719,
+        108.32597
+      ],
+      "era": "Thế kỷ XVII",
+      "summary": "Cầu cổ có mái che tại phố cổ Hội An, do thương nhân Nhật Bản xây từ thế kỷ XVII. Biểu tượng giao lưu văn hóa Việt – Nhật, thuộc Di sản Văn hóa Thế giới Hội An.",
+      "qid": "Q1091054",
+      "sources": [
+        {
+          "title": "Wikidata Q1091054 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q1091054",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Cầu (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_C%E1%BA%A7u",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "da-nang"
+    },
+    {
+      "id": "buu-dien-sai-gon",
+      "name": "Bưu điện Sài Gòn",
+      "kind": "di-tich",
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.78,
+        106.7
+      ],
+      "era": "1886 – 1891",
+      "summary": "Công trình kiến trúc tiêu biểu tại TP. Hồ Chí Minh, người Pháp xây dựng khoảng 1886–1891 theo đồ án của kiến trúc sư Marie-Alfred Foulhoux, phong cách chiết trung. Nay là điểm tham quan nổi tiếng.",
+      "qid": "Q2227270",
+      "sources": [
+        {
+          "title": "Wikidata Q2227270 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q2227270",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Bưu điện Sài Gòn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/B%C6%B0u_%C4%91i%E1%BB%87n_S%C3%A0i_G%C3%B2n",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "cho-ben-thanh",
+      "name": "Chợ Bến Thành",
+      "kind": "di-tich",
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.77252,
+        106.69802
+      ],
+      "era": "1912",
+      "summary": "Ngôi chợ tại phường Bến Thành, TP. Hồ Chí Minh, khởi công xây dựng từ năm 1912. Hình ảnh đồng hồ ở cửa nam được xem là biểu tượng không chính thức của thành phố.",
+      "qid": "Q3232879",
+      "sources": [
+        {
+          "title": "Wikidata Q3232879 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3232879",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chợ Bến Thành (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_B%E1%BA%BFn_Th%C3%A0nh",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "nha-tho-duc-ba-sai-gon",
+      "name": "Nhà thờ Đức Bà Sài Gòn",
+      "kind": "di-tich",
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.77972,
+        106.69917
+      ],
+      "era": "1877 – 1880",
+      "summary": "Nhà thờ chính tòa của Tổng giáo phận Sài Gòn tại trung tâm TP. Hồ Chí Minh, xây dựng cuối thế kỷ XIX. Kiến trúc đặc sắc với hai tháp chuông cao, là biểu tượng của thành phố.",
+      "qid": "Q428129",
+      "sources": [
+        {
+          "title": "Wikidata Q428129 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q428129",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Nhà thờ chính tòa Đức Bà Sài Gòn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%E1%BB%A9c_B%C3%A0_S%C3%A0i_G%C3%B2n",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "chua-giac-lam",
+      "name": "Chùa Giác Lâm",
+      "kind": "di-tich",
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.77944,
+        106.64917
+      ],
+      "era": "Thế kỷ XVIII",
+      "summary": "Một trong những ngôi chùa cổ nhất TP. Hồ Chí Minh, tổ đình của phái Thiền Lâm Tế tông ở Nam Bộ. Nay là di tích lịch sử – văn hóa quốc gia.",
+      "qid": "Q3360457",
+      "sources": [
+        {
+          "title": "Wikidata Q3360457 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3360457",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Giác Lâm (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Gi%C3%A1c_L%C3%A2m",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "chua-ngoc-hoang",
+      "name": "Chùa Ngọc Hoàng",
+      "kind": "di-tich",
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.79167,
+        106.69778
+      ],
+      "era": "Đầu thế kỷ XX",
+      "summary": "Chùa thờ Ngọc Hoàng (tên chữ Phước Hải Tự) tại phường Tân Định, TP. Hồ Chí Minh, xây từ đầu thế kỷ XX. Kiến trúc đặc sắc với nhiều tượng thần và phù điêu trang trí.",
+      "qid": "Q6121304",
+      "sources": [
+        {
+          "title": "Wikidata Q6121304 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q6121304",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Ngọc Hoàng (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Ng%E1%BB%8Dc_Ho%C3%A0ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "lang-ong-ba-chieu",
+      "name": "Lăng Ông Bà Chiểu",
+      "kind": "di-tich",
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.8019,
+        106.697
+      ],
+      "era": "Thế kỷ XIX",
+      "summary": "Quần thể lăng mộ và miếu thờ Tả quân Lê Văn Duyệt (1764–1832) tại phường Gia Định, TP. Hồ Chí Minh. Di tích lịch sử văn hóa quốc gia, gắn với lịch sử Gia Định.",
+      "qid": "Q7818628",
+      "sources": [
+        {
+          "title": "Wikidata Q7818628 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q7818628",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Lăng Ông (Bà Chiểu) (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_%C3%94ng_(B%C3%A0_Chi%E1%BB%83u)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "thao-cam-vien",
+      "name": "Thảo Cầm Viên Sài Gòn",
+      "kind": "danh-thang",
+      "provinceId": "ho-chi-minh",
+      "coords": [
+        10.78806,
+        106.70472
+      ],
+      "era": "1864",
+      "summary": "Công viên bảo tồn động vật – thực vật rộng hơn 20 ha ở TP. Hồ Chí Minh, được xem là vườn thú lâu đời nhất Việt Nam. Nơi bảo tồn nhiều loài động thực vật quý hiếm.",
+      "qid": "Q3162430",
+      "sources": [
+        {
+          "title": "Wikidata Q3162430 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3162430",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Thảo Cầm Viên Sài Gòn (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Th%E1%BA%A3o_C%E1%BA%A7m_Vi%C3%AAn_S%C3%A0i_G%C3%B2n",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 1,
+      "clusterGroup": "ho-chi-minh"
+    },
+    {
+      "id": "chua-keo",
+      "name": "Chùa Keo",
+      "kind": "di-tich",
+      "provinceId": "hung-yen",
+      "coords": [
+        20.36056,
+        106.29722
+      ],
+      "era": "Cổ đại",
+      "summary": "Chùa cổ (tên chữ Thần Quang tự) tại xã Vũ Tiên, tỉnh Hưng Yên, trước đây thuộc huyện Vũ Thư, tỉnh Thái Bình cũ. Công trình kiến trúc nghệ thuật có giá trị, là Di tích quốc gia đặc biệt.",
+      "heritageYear": "Di tích Quốc gia đặc biệt",
+      "qid": "Q10748440",
+      "sources": [
+        {
+          "title": "Wikidata Q10748440 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10748440",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Keo Thái Bình (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Keo_Th%C3%A1i_B%C3%ACnh",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hung-yen"
+    },
+    {
+      "id": "chua-chuong",
+      "name": "Chùa Chuông",
+      "kind": "di-tich",
+      "provinceId": "hung-yen",
+      "coords": [
+        20.6558,
+        106.05
+      ],
+      "era": "Cổ đại",
+      "summary": "Chùa cổ (tên chữ Kim Chung Tự) tại phường Hiến Nam, thành phố Hưng Yên, nằm trong quần thể di tích Phố Hiến. Được mệnh danh là “Phố Hiến đệ nhất danh thắng”.",
+      "qid": "Q3360470",
+      "sources": [
+        {
+          "title": "Wikidata Q3360470 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q3360470",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Chùa Chuông (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Chu%C3%B4ng",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "hung-yen"
+    },
+    {
+      "id": "deo-pha-din",
+      "name": "Đèo Pha Đin",
+      "kind": "danh-thang",
+      "provinceId": "son-la",
+      "coords": [
+        21.5475,
+        103.55444
+      ],
+      "era": "1954",
+      "summary": "Con đèo dài 32 km trên quốc lộ 6 ở vùng giáp ranh Sơn La và Điện Biên. Được xếp vào một trong tứ đại đỉnh đèo vùng miền núi phía Bắc, gắn với chiến dịch Điện Biên Phủ năm 1954.",
+      "qid": "Q10840547",
+      "sources": [
+        {
+          "title": "Wikidata Q10840547 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10840547",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Đèo Pha Đin (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_Pha_%C4%90in",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 1,
+      "clusterGroup": "son-la",
+      "lessonIds": [
+        "bai-16-khang-chien-chong-phap-1951-1954"
+      ]
+    },
+    {
+      "id": "sa-huynh",
+      "name": "Sa Huỳnh",
+      "kind": "di-tich",
+      "provinceId": "quang-ngai",
+      "coords": [
+        14.66803,
+        109.06978
+      ],
+      "era": "Thời đại đồ sắt",
+      "summary": "Cửa biển và di chỉ khảo cổ tại huyện Đức Phổ, Quảng Ngãi, nơi phát hiện văn hóa Sa Huỳnh thời đại đồ sắt. Nghĩa trang cổ với hàng nghìn mộ chum đặc trưng.",
+      "qid": "Q10812144",
+      "sources": [
+        {
+          "title": "Wikidata Q10812144 (toạ độ)",
+          "url": "https://www.wikidata.org/wiki/Q10812144",
+          "license": "CC0 1.0"
+        },
+        {
+          "title": "Wikipedia tiếng Việt: Cửa biển Sa Huỳnh (đối chiếu, không chép)",
+          "url": "https://vi.wikipedia.org/wiki/C%E1%BB%ADa_bi%E1%BB%83n_Sa_Hu%E1%BB%B3nh",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "illustrative": true,
+      "verifiedImage": false,
+      "priority": 2,
+      "clusterGroup": "quang-ngai",
+      "lessonIds": [
+        "chu-de-3-chu-quyen-bien-dong"
+      ]
+    }
+  ],
+  "geoLayers": [
+    {
+      "id": "vn-provinces-2025",
+      "name": "Ranh giới 34 đơn vị hành chính cấp tỉnh & 2 quần đảo chủ quyền",
+      "sourcePath": "frontend/src/content/atlas/provinces.topo.json",
+      "format": "topojson",
+      "attribution": "© OpenStreetMap contributors, Natural Earth"
+    },
+    {
+      "id": "vn-illustration-v2",
+      "name": "Tranh minh hoạ Atlas Việt Nam v2 và toạ độ điểm nóng",
+      "sourcePath": "frontend/src/content/atlas/illustration-v2.json",
+      "format": "illustration_manifest",
+      "attribution": "Ảnh minh hoạ do AI tạo, chưa kiểm duyệt"
+    }
+  ],
+  "metricsTables": [
+    {
+      "id": "atlas-region-distribution",
+      "title": "Phân bố đơn vị hành chính và địa danh theo vùng miền (dữ liệu Atlas)",
+      "columns": [
+        "region",
+        "provinceCount",
+        "landmarkCount"
+      ],
+      "rows": [
+        {
+          "region": "Bắc Bộ",
+          "provinceCount": 15,
+          "landmarkCount": 56
+        },
+        {
+          "region": "Trung Bộ",
+          "provinceCount": 11,
+          "landmarkCount": 44
+        },
+        {
+          "region": "Nam Bộ",
+          "provinceCount": 8,
+          "landmarkCount": 27
+        }
+      ],
+      "source": "frontend/src/content/atlas/provinces.topo.json & landmarks.json",
+      "status": "verified"
+    },
+    {
+      "id": "atlas-kind-distribution",
+      "title": "Phân loại 127 địa danh lịch sử – văn hoá trong Atlas",
+      "columns": [
+        "kind",
+        "count"
+      ],
+      "rows": [
+        {
+          "kind": "chien-truong",
+          "count": 12
+        },
+        {
+          "kind": "danh-thang",
+          "count": 31
+        },
+        {
+          "kind": "di-tich",
+          "count": 73
+        },
+        {
+          "kind": "kinh-do",
+          "count": 5
+        },
+        {
+          "kind": "unesco",
+          "count": 6
+        }
+      ],
+      "source": "frontend/src/content/atlas/landmarks.json",
+      "status": "verified"
+    }
+  ],
+  "sovereigntyLock": {
+    "enforced": true,
+    "hoangSa": {
+      "id": "hoang-sa",
+      "name": "Quần đảo Hoàng Sa",
+      "provinceId": "da-nang",
+      "coords": [
+        16.575,
+        111.731
+      ],
+      "islands": [
+        {
+          "qid": "Q6750981",
+          "name": "Hoàng Sa",
+          "coords": [
+            16.53389,
+            111.60833
+          ]
+        },
+        {
+          "qid": "Q393044",
+          "name": "Phú Lâm",
+          "coords": [
+            16.83417,
+            112.3375
+          ]
+        },
+        {
+          "qid": "Q974329",
+          "name": "Hữu Nhật",
+          "coords": [
+            16.5,
+            111.583
+          ]
+        },
+        {
+          "qid": "Q1098039",
+          "name": "Quang Ảnh",
+          "coords": [
+            16.44639,
+            111.50694
+          ]
+        },
+        {
+          "qid": "Q6788625",
+          "name": "Duy Mộng",
+          "coords": [
+            16.46389,
+            111.74194
+          ]
+        },
+        {
+          "qid": "Q3235143",
+          "name": "Tri Tôn",
+          "coords": [
+            15.78333,
+            111.2
+          ]
+        },
+        {
+          "qid": "Q6856844",
+          "name": "Đảo Trung",
+          "coords": [
+            16.95528,
+            112.32417
+          ]
+        },
+        {
+          "qid": "Q814618",
+          "name": "Đá Bắc (Hoàng Sa)",
+          "coords": [
+            17.08229,
+            111.54977
+          ]
+        }
+      ],
+      "details": {
+        "summary": "Quần đảo tiền tiêu trên Biển Đông, trực thuộc thành phố Đà Nẵng. Từ thế kỷ XVII, các chúa Nguyễn đã lập Đội Hoàng Sa ra khai thác, dựng bia và xác lập chủ quyền liên tục của Việt Nam.",
+        "heritageYear": "Chủ quyền biển đảo thiêng liêng",
+        "realPhotos": [
+          "https://commons.wikimedia.org/wiki/Special:FilePath/Crescent_Group,_Paracel_Islands,_2007-08-11_retouched.jpg?width=1280",
+          "https://commons.wikimedia.org/wiki/Special:FilePath/Paracel_Islands_banner_Triton_Island.jpg?width=1280",
+          "https://commons.wikimedia.org/wiki/Special:FilePath/ISS006-E-49554_-_View_of_the_Paracel_Islands.jpg?width=1280",
+          "https://commons.wikimedia.org/wiki/Special:FilePath/Money_Island_(Paracel_Islands)_2023-04-04.jpg?width=1280"
+        ],
+        "battles": [
+          {
+            "period": "Thế kỷ XVII – XVIII",
+            "name": "Hoạt động của Đội Hoàng Sa – Bắc Hải",
+            "detail": "Chúa Nguyễn cử dân binh ra đo đạc hải trình, cắm mốc, dựng bia chủ quyền và cứu hộ tàu thuyền."
+          },
+          {
+            "period": "1816",
+            "name": "Vua Gia Long chính thức cắm cờ xác lập chủ quyền",
+            "detail": "Triều Nguyễn cử thủy quân ra Hoàng Sa đo vẽ bản đồ, dựng miếu và khẳng định chủ quyền nhà nước."
+          },
+          {
+            "period": "19/01/1974",
+            "name": "Hải chiến Hoàng Sa",
+            "detail": "Hải quân Việt Nam Cộng hòa chiến đấu bảo vệ các đảo phía Tây trước cuộc tấn công đánh chiếm trái phép."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Đại Nam thực lục & Châu bản triều Nguyễn (Cục Văn thư và Lưu trữ Nhà nước)",
+            "url": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A7n_%C4%91%E1%BA%A3o_Ho%C3%A0ng_Sa",
+            "license": "CC BY-SA 4.0"
+          }
+        ]
+      }
+    },
+    "truongSa": {
+      "id": "truong-sa",
+      "name": "Quần đảo Trường Sa",
+      "provinceId": "khanh-hoa",
+      "coords": [
+        10.167,
+        114.038
+      ],
+      "islands": [
+        {
+          "qid": "Q3273381",
+          "name": "Trường Sa Lớn",
+          "coords": [
+            8.64472,
+            111.92
+          ]
+        },
+        {
+          "qid": "Q3137837",
+          "name": "Đảo Song Tử Tây",
+          "coords": [
+            11.43333,
+            114.33333
+          ]
+        },
+        {
+          "qid": "Q1005307",
+          "name": "Đảo Song Tử Đông",
+          "coords": [
+            11.45,
+            114.35
+          ]
+        },
+        {
+          "qid": "Q1005341",
+          "name": "Đảo Nam Yết",
+          "coords": [
+            10.18167,
+            114.36
+          ]
+        },
+        {
+          "qid": "Q701264",
+          "name": "Đảo Ba Bình",
+          "coords": [
+            10.375,
+            114.36667
+          ]
+        },
+        {
+          "qid": "Q7521519",
+          "name": "Đảo Sinh Tồn",
+          "coords": [
+            9.88333,
+            114.31667
+          ]
+        },
+        {
+          "qid": "Q987764",
+          "name": "Đảo Sơn Ca",
+          "coords": [
+            10.3783,
+            114.476
+          ]
+        },
+        {
+          "qid": "Q1006110",
+          "name": "Đảo Loại Ta",
+          "coords": [
+            10.6687,
+            114.4239
+          ]
+        },
+        {
+          "qid": "Q2232625",
+          "name": "Đảo Thị Tứ",
+          "coords": [
+            11.05222,
+            114.28333
+          ]
+        },
+        {
+          "qid": "Q1932207",
+          "name": "Đảo Bến Lạc",
+          "coords": [
+            11.08333,
+            115
+          ]
+        },
+        {
+          "qid": "Q6769005",
+          "name": "Phan Vinh (đảo)",
+          "coords": [
+            8.96833,
+            113.69833
+          ]
+        },
+        {
+          "qid": "Q1089447",
+          "name": "An Bang",
+          "coords": [
+            7.88333,
+            112.93333
+          ]
+        }
+      ],
+      "details": {
+        "summary": "Quần đảo chiến lược ở phía Nam Biển Đông, trực thuộc tỉnh Khánh Hòa. Nhà nước Việt Nam đã quản lý, thực thi chủ quyền liên tục qua các thời kỳ lịch sử từ triều Nguyễn đến nay.",
+        "heritageYear": "Chủ quyền biển đảo thiêng liêng",
+        "realPhotos": [
+          "https://commons.wikimedia.org/wiki/Special:FilePath/Truong_Sa_lon.JPG?width=1280",
+          "https://commons.wikimedia.org/wiki/Special:FilePath/Spratly_island_buddhist_pagoda.png?width=1280",
+          "https://commons.wikimedia.org/wiki/Special:FilePath/Spraty_island_the_town_of_Tr%C6%B0%E1%BB%9Dng_Sa.png?width=1280",
+          "https://commons.wikimedia.org/wiki/Special:FilePath/Sand_Cay_island.png?width=1280"
+        ],
+        "battles": [
+          {
+            "period": "Thế kỷ XIX",
+            "name": "Triều Nguyễn vẽ bản đồ Đại Nam nhất thống toàn đồ",
+            "detail": "Ghi nhận Vạn Lý Trường Sa thuộc lãnh hải Việt Nam cùng hoạt động tuần tra của thủy quân."
+          },
+          {
+            "period": "4/1975",
+            "name": "Chiến dịch giải phóng quần đảo Trường Sa",
+            "detail": "Hải quân nhân dân Việt Nam tiếp quản các đảo trọng yếu Song Tử Tây, Sơn Ca, Nam Yết, Sinh Tồn, Trường Sa."
+          },
+          {
+            "period": "14/03/1988",
+            "name": "Sự kiện Gạc Ma – Cô Lin – Len Đao",
+            "detail": "64 chiến sĩ Hải quân nhân dân Việt Nam anh dũng hy sinh để bảo vệ chủ quyền tại cụm đảo Sinh Tồn."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia tiếng Việt: Quần đảo Trường Sa",
+            "url": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A7n_%C4%91%E1%BA%A3o_Tr%C6%B0%E1%BB%9Dng_Sa",
+            "license": "CC BY-SA 4.0"
+          }
+        ]
+      }
+    }
+  }
+}
