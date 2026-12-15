@@ -1,5 +1,6 @@
-// v2 authoring form ("Biến số & hệ số"): a lesson created from scratch reaches all 6 stages,
-// its coefficients drive the comparison, and undo/redo works in the editor.
+// v2 authoring form ("Biến số & hệ số"): a blank lesson created via the unified create flow
+// reaches all 6 stages, its coefficients drive the comparison, undo/redo works, and the
+// Verification Gate blocks publishing until source + question requirements are satisfied.
 const { test, expect } = require('@playwright/test');
 const { login, goToStage } = require('./helpers');
 
@@ -8,6 +9,8 @@ test('a blank lesson gets a variable in the form and runs all 6 stages with its 
   page.on('pageerror', (e) => errors.push(e.message));
   await login(page, 'teacher');
   await page.click('#btn-create-lesson');
+  await expect(page.locator('#view-auto-draft-intake')).toHaveClass(/active/);
+  await page.click('#btn-create-blank-manual');
   await expect(page.locator('#view-teacher-editor')).toHaveClass(/active/);
   const id = page.url().match(/#\/lesson\/([^/]+)\/edit/)[1];
 
@@ -20,12 +23,21 @@ test('a blank lesson gets a variable in the form and runs all 6 stages with its 
   await page.click('#btn-editor-redo');
   await expect(title).toHaveValue('Bài thử biến số');
 
+  // Satisfy Verification Gate: add source citation to Stage 1 & 1 valid question.
+  await page.locator('details summary', { hasText: 'Nguồn tư liệu' }).first().click();
+  await page.getByLabel('Tài liệu').first().fill('SGK Lịch sử 9 · Chân trời sáng tạo');
+  await page.click('[data-editor-tab="questions"]');
+  await page.click('#btn-add-question');
+  await page.getByLabel('Đáp án 1').fill('Phương án đúng');
+  await page.getByLabel('Đáp án 2').fill('Phương án nhiễu');
+
   await page.click('[data-editor-tab="variables"]');
   await page.click('#btn-add-variable');
   await expect(page.locator('[data-variable-index]')).toHaveCount(1);
   // The original option's coefficients are locked at 0; give the first alternative +12 h.
   await expect(page.getByLabel('Hệ số thời gian').first()).toBeDisabled();
   await page.getByLabel('Hệ số thời gian').nth(1).fill('12');
+  await expect(page.locator('#btn-editor-publish')).toBeEnabled();
   await page.click('#btn-editor-publish');
   await page.click('#btn-confirm-publish-submit');
   await expect(page.locator('#view-teacher-editor [role="status"]').first()).toContainText('Đã lưu');

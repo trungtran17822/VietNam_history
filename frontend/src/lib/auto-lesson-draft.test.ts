@@ -1,4 +1,11 @@
 import { beforeAll, describe, expect, it } from 'vitest';
+import teacherRouteSrc from '../routes/teacher.tsx?raw';
+import editRouteSrc from '../routes/lesson/$id/edit.tsx?raw';
+import editorSrc from '../components/Editor.tsx?raw';
+import intakeStepSrc from '../components/teacher-draft/AutoDraftIntakeStep.tsx?raw';
+import processingSrc from '../components/teacher-draft/DraftProcessingView.tsx?raw';
+import reviewWorkspaceSrc from '../components/teacher-draft/DraftReviewWorkspace.tsx?raw';
+import gatePanelSrc from '../components/teacher-draft/VerificationGatePanel.tsx?raw';
 import {
   MISSING_SOURCE_PLACEHOLDER,
   generateAdditionalSgkQuestion,
@@ -287,5 +294,53 @@ Nguyễn Huệ chọn khúc sông từ Rạch Gầm đến Xoài Mút để bố
 
     const added = generateAdditionalSgkQuestion(regenQuestions, sources);
     expect(added.text.trim().length).toBeGreaterThan(5);
+  });
+
+  it('unifies teacher dashboard to a single create button, locks Publish on blockers, lazy-loads 3-step HITL UI and enforces zero backdrop-blur & zero emojis', () => {
+    // 1. Teacher dashboard has ONLY 1 create button (#btn-create-lesson) and NO duplicate dropdown/buttons
+    expect(teacherRouteSrc).toContain('id="btn-create-lesson"');
+    expect(teacherRouteSrc).toContain('Tạo bài giảng mới');
+    expect(teacherRouteSrc).not.toMatch(/Tạo từ tư liệu|Tạo bài nháp từ tư liệu|Bài giảng trống|btn-open-content-intake/);
+    expect(teacherRouteSrc).toContain('overflow-x-clip');
+
+    // 2. /lesson/$id/edit lazy-loads AutoDraftIntakeStep & DraftProcessingView for id === 'new'
+    expect(editRouteSrc).toContain('lazy(');
+    expect(editRouteSrc).toContain('AutoDraftIntakeStep');
+    expect(editRouteSrc).toContain('DraftProcessingView');
+    expect(editRouteSrc).toContain("id === 'new'");
+
+    // 3. Editor.tsx lazy-loads DraftReviewWorkspace, locks #btn-editor-publish on !publishAllowed,
+    //    and provides 2-way synced toggle "Chỉnh sửa nâng cao (5 tab)" sharing single useHistory state
+    expect(editorSrc).toContain('lazy(');
+    expect(editorSrc).toContain('DraftReviewWorkspace');
+    expect(editorSrc).toContain('disabled={!publishAllowed}');
+    expect(editorSrc).toContain('id="btn-toggle-advanced-editor"');
+    expect(editorSrc).toContain('Chỉnh sửa nâng cao (5 tab)');
+    expect(editorSrc).toContain('overflow-x-clip');
+
+    // 4. Intake step has all 3 modes + discreet blank manual link + 44px touch targets
+    expect(intakeStepSrc).toContain('Từ bài SGK lớp 9 có sẵn');
+    expect(intakeStepSrc).toContain('Từ tư liệu / giáo án có sẵn');
+    expect(intakeStepSrc).toContain('Nhập nhanh 3 dòng');
+    expect(intakeStepSrc).toContain('Hoặc tạo từ bản nháp trống (nhập thủ công 5 tab)');
+    expect(intakeStepSrc).toContain('Tự động tạo bản nháp');
+
+    // 5. HITL Review workspace & Verification Gate panel have Quick Fix, 5 cards, Regenerate, and 3D deep-link
+    expect(gatePanelSrc).toContain('Sửa nhanh');
+    expect(reviewWorkspaceSrc).toContain('Tạo lại mục này');
+    expect(reviewWorkspaceSrc).toContain('+ Sinh thêm câu hỏi chuẩn SGK');
+    expect(reviewWorkspaceSrc).toContain('Mở tùy chỉnh Sa bàn 3D chi tiết');
+
+    // 6. Zero backdrop-blur / backdrop-filter & zero emoji icons across all new teacher-draft UI
+    const stripComments = (src: string) => src.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '');
+    const emojiRx = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u;
+    for (const src of [intakeStepSrc, processingSrc, reviewWorkspaceSrc, gatePanelSrc]) {
+      expect(stripComments(src)).not.toMatch(/backdrop-blur|backdrop-filter/i);
+      expect(src).not.toMatch(emojiRx);
+    }
+    for (const src of [intakeStepSrc, reviewWorkspaceSrc, gatePanelSrc]) {
+      expect(src).toContain('min-h-[44px]');
+    }
+    expect(processingSrc).toContain('prefers-reduced-motion');
   });
 });
