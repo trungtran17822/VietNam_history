@@ -79,22 +79,26 @@ function StudentDashboard() {
   }, [lessons, modeFilter, chapterFilter, query]);
 
   return (
-    <main id="view-student-dashboard" className="app-view active mx-auto max-w-6xl px-4 pb-12 pt-8">
+    <main id="view-student-dashboard" className="app-view active mx-auto max-w-6xl overflow-x-clip px-4 pb-12 pt-8">
       <div className="classroom-heading">
         <div>
           <h1>Bài đã học</h1>
           <p className="muted">Xem lại diễn biến, đọc nguồn tư liệu và thử cách làm của em.</p>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          {isFeatureEnabled('enablePracticeHub') && (
-            <Link to="/practice" className="btn btn-secondary no-underline">
-              <Icon name="book" /> Tổng hợp &amp; Luyện đề
+        {(isFeatureEnabled('enableAdaptiveReview') || isFeatureEnabled('enablePracticeHub')) && (
+          <div className="flex max-w-full flex-wrap items-center gap-2">
+            <Link
+              to="/review"
+              className="btn btn-primary min-h-[44px] max-w-full flex-wrap justify-center gap-2 no-underline"
+            >
+              <Icon name="book" />
+              <span>Tổng hợp &amp; Luyện đề</span>
+              <span className="inline-flex items-center rounded-full border border-[#E6C77A]/55 bg-white/15 px-2 py-0.5 font-mono text-[11px] font-bold text-[#E6C77A] tabular-nums">
+                5p • {hubSnapshot.usedExams}/{MAX_STUDENT_EXAMS} đề
+              </span>
             </Link>
-          )}
-          <Link to="/review" className="btn btn-primary no-underline">
-            <Icon name="play" /> Ôn tập nhanh 5 phút
-          </Link>
-        </div>
+          </div>
+        )}
       </div>
 
       {featured && (

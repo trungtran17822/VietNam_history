@@ -93,8 +93,8 @@ export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: st
           <p className="text-ink/85">
             Chưa có lượt làm bài Ôn tập nhanh 5 phút nào được ghi nhận. Khi học sinh làm bài trên lớp hoặc qua LAN Relay, Top 3 nút kiến thức cần củng cố sẽ hiện tự động tại đây.
           </p>
-          <Link to="/review" className="btn btn-primary btn-sm shrink-0 no-underline">
-            <Icon name="play" /> Mở thử Ôn tập 5 phút
+          <Link to="/review" search={{ tab: 'quick' }} className="btn btn-primary btn-sm shrink-0 no-underline">
+            <Icon name="play" /> Mở thử Ôn tập nhanh 5 phút
           </Link>
         </div>
       ) : (

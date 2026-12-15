@@ -1,8 +1,14 @@
-import { createFileRoute } from '@tanstack/react-router';
-import { lazy, Suspense, useCallback } from 'react';
+import { Link, createFileRoute } from '@tanstack/react-router';
+import { lazy, Suspense, useCallback, useMemo } from 'react';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { requireUser } from '../lib/guards';
 import { decodeAtlasState, encodeAtlasState, type AtlasSearch } from '../features/atlas/search';
+import {
+  STUDY_HUB_TABS,
+  clearRemediationReturnTab,
+  readRemediationReturnTab
+} from '../lib/studyHubNav';
+import { Icon } from '../components/ui';
 
 const LazyAtlasWorkspace = lazy(() => import('../features/atlas/AtlasWorkspace'));
 const LazyIllustrationAtlas = lazy(() =>
@@ -32,12 +38,36 @@ export const Route = createFileRoute('/atlas')({
 function AtlasRoute() {
   const View = isFeatureEnabled('enableAtlasRelief') ? LazyAtlasWorkspace : LazyIllustrationAtlas;
   const navigate = Route.useNavigate();
-  const onSearch = useCallback((search: AtlasSearch, replace?: boolean) => {
-    void navigate({ search, replace, resetScroll: false, viewTransition: false });
+  const search = Route.useSearch();
+  const returnTab = useMemo(() => readRemediationReturnTab(), [search.place]);
+  const returnLabel = returnTab
+    ? STUDY_HUB_TABS.find((t) => t.id === returnTab)?.label ?? 'Tổng hợp & Luyện đề'
+    : null;
+  const onSearch = useCallback((nextSearch: AtlasSearch, replace?: boolean) => {
+    void navigate({ search: nextSearch, replace, resetScroll: false, viewTransition: false });
   }, [navigate]);
   return (
-    <Suspense fallback={<AtlasSkeleton />}>
-      <View search={Route.useSearch()} onSearch={onSearch} />
-    </Suspense>
+    <>
+      {returnTab && returnLabel && (
+        <div className="no-print border-b border-[#C8A96A]/50 bg-[#0A2920] px-4 py-2 text-[#F7F3EA]">
+          <div className="mx-auto flex max-w-[90rem] flex-wrap items-center justify-between gap-2">
+            <span className="text-xs text-[#F7F3EA]/85">
+              Đang xem địa danh chữa lỗi từ <strong>{returnLabel}</strong>
+            </span>
+            <Link
+              to="/review"
+              search={{ tab: returnTab }}
+              onClick={() => clearRemediationReturnTab()}
+              className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#C8A96A]/75 bg-white/10 px-3 py-1.5 text-xs font-semibold text-[#E6C77A] no-underline hover:bg-white/20"
+            >
+              <Icon name="back" /> Quay lại {returnLabel}
+            </Link>
+          </div>
+        </div>
+      )}
+      <Suspense fallback={<AtlasSkeleton />}>
+        <View search={search} onSearch={onSearch} />
+      </Suspense>
+    </>
   );
 }

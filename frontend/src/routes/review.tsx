@@ -49,6 +49,15 @@ import {
 } from '@packages/adaptive-engine/index';
 import { workerClient } from '@packages/edge-ai/workerClient';
 import type { SemanticHit } from '@packages/edge-ai/hybridScorer';
+import {
+  STUDY_HUB_TABS,
+  clearRemediationReturnTab,
+  countDueReviewCards,
+  normalizeStudyHubTab,
+  saveRemediationReturnTab,
+  validateStudyHubSearch,
+  type StudyHubTab
+} from '../lib/studyHubNav';
 import { Icon } from '../components/ui';
 
 const LazyKnowledgeSummaryPanel = lazy(() =>
@@ -61,7 +70,10 @@ const LazyExamRunnerModal = lazy(() =>
   import('../components/study-hub/ExamRunnerModal').then((m) => ({ default: m.ExamRunnerModal }))
 );
 
-export const Route = createFileRoute('/review')({ component: QuickReviewPage });
+export const Route = createFileRoute('/review')({
+  validateSearch: validateStudyHubSearch,
+  component: QuickReviewPage
+});
 
 const SESSION_HASH_KEY = 'cham_su_anon_session_hash_v1';
 
@@ -81,11 +93,14 @@ function getAnonymousSessionHash(): string {
 
 function QuickReviewPage() {
   const navigate = useNavigate();
+  const { tab: searchTab } = Route.useSearch();
   const adaptiveEnabled = isFeatureEnabled('enableAdaptiveReview');
+  const practiceHubEnabled = isFeatureEnabled('enablePracticeHub');
+  const studyHubEnabled = adaptiveEnabled || practiceHubEnabled;
   const edgeAiEnabled = isFeatureEnabled('enableEdgeAiWorker');
 
   const [loading, setLoading] = useState(true);
-  const [hubTab, setHubTab] = useState<'quick' | 'summary' | 'exams'>('quick');
+  const [hubTab, setHubTab] = useState<StudyHubTab>(() => normalizeStudyHubTab(searchTab));
   const [subject, setSubject] = useState<SubjectFilter>('all');
   const [lessons, setLessons] = useState<CompiledLesson[]>([]);
   const [atlas, setAtlas] = useState<CompiledAtlas | null>(null);
@@ -159,10 +174,26 @@ function QuickReviewPage() {
   };
 
   useEffect(() => {
-    if (!adaptiveEnabled) return;
+    setHubTab(normalizeStudyHubTab(searchTab));
+    clearRemediationReturnTab();
+  }, [searchTab]);
+
+  useEffect(() => {
+    if (!studyHubEnabled) return;
     workerClient.configure({ indexUrl: `${import.meta.env.BASE_URL}compiled/semantic-index.json` });
     void loadSession();
-  }, [adaptiveEnabled]);
+  }, [studyHubEnabled]);
+
+  const handleSelectTab = (nextTab: StudyHubTab) => {
+    setHubTab(nextTab);
+    setRunningExam(null);
+    void navigate({
+      to: '/review',
+      search: { tab: nextTab },
+      replace: true,
+      resetScroll: false
+    });
+  };
 
   const currentQuestion = questions[qIndex] ?? null;
   const finished = !loading && questions.length > 0 && qIndex >= questions.length;
@@ -223,6 +254,12 @@ function QuickReviewPage() {
     await saveFsrsCard(storedCard);
     setFsrsCards((prevMap) => ({ ...prevMap, [storedCard.nodeId]: storedCard }));
     setResults((prevRes) => [...prevRes, { nodeId: currentQuestion.nodeId, isCorrect }]);
+    try {
+      const { state: updatedHub } = await recordStudyHubActivity();
+      setHubState(updatedHub);
+    } catch {
+      // Offline / private storage safe fallback
+    }
 
     // Enqueue strict Zero-PII telemetry attempt & best-effort flush to LAN Relay
     try {
@@ -251,6 +288,7 @@ function QuickReviewPage() {
   };
 
   const openGraphDeepLink = (link: GraphDeepLink) => {
+    saveRemediationReturnTab(hubTab);
     if (link.targetType === 'atlas') {
       void navigate({ to: '/atlas', search: { place: link.id } });
       return;
@@ -266,6 +304,7 @@ function QuickReviewPage() {
   };
 
   const heatmap = useMemo(() => buildMasteryHeatmap(lessons, fsrsCards), [lessons, fsrsCards]);
+  const dueCount = useMemo(() => countDueReviewCards(fsrsCards), [fsrsCards]);
   const dueFlashcardCount = useMemo(
     () => buildStudyFlashcards(lessons, graph, atlas, fsrsCards).filter((c) => c.isDue).length,
     [lessons, graph, atlas, fsrsCards]
@@ -274,6 +313,25 @@ function QuickReviewPage() {
     () => buildDailyFiveMinMission(hubState.examGoal, heatmap, dueFlashcardCount, hubState.savedExams.length),
     [hubState.examGoal, heatmap, dueFlashcardCount, hubState.savedExams.length]
   );
+  const topStripMissions = useMemo(() => {
+    const summaryTask =
+      dailyMission.tasks.find((t) => t.id === 'mission-refresh-lesson') ??
+      dailyMission.tasks.find((t) => t.actionTab === 'summary');
+    const examTask = dailyMission.tasks.find((t) => t.actionTab === 'exams');
+    return [
+      {
+        id: 'mission-quick-5m',
+        label: 'Ôn nhanh 5 phút hôm nay',
+        detail:
+          dueCount > 0
+            ? `${dueCount} câu FSRS đến hạn ôn — luyện ngay 5 câu kèm chữa lỗi Sa bàn & Atlas`
+            : '5 câu FSRS đánh trúng kiến thức sắp quên kèm chữa lỗi Sa bàn & Atlas',
+        actionTab: 'quick' as StudyHubTab
+      },
+      ...(summaryTask ? [summaryTask] : []),
+      ...(examTask ? [examTask] : [])
+    ];
+  }, [dailyMission.tasks, dueCount]);
 
   const handleRateFlashcard = async (nodeId: string, remembered: boolean) => {
     const rating = remembered ? 3 : 1;
@@ -328,18 +386,20 @@ function QuickReviewPage() {
     }
   };
 
-  if (!adaptiveEnabled) {
+  if (!studyHubEnabled) {
     return (
       <main className="mx-auto max-w-4xl px-4 py-10">
         <p className="rounded-xl border border-rule bg-card p-6 text-center muted">
-          Tính năng Ôn tập nhanh 5 phút đang tắt qua Feature Flag (`enableAdaptiveReview=0`).
+          Tính năng Tổng hợp &amp; Luyện đề đang tắt qua Feature Flag (`enableAdaptiveReview=0`).
         </p>
       </main>
     );
   }
 
+  const usedExamsCount = Math.max(hubState.savedExams.length, hubState.totalExamsCreatedCount);
+
   return (
-    <main id="view-quick-review" className="app-view active mx-auto max-w-5xl px-4 pb-14 pt-8">
+    <main id="view-quick-review" className="app-view active mx-auto max-w-5xl overflow-x-clip px-4 pb-14 pt-8">
       {/* Retention Top Strip (Heritage #0A2920 + #C8A96A, Zero backdrop-blur) */}
       <section
         aria-label="Thanh đỉnh Trạm Ôn Thi Di Sản"
@@ -352,7 +412,7 @@ function QuickReviewPage() {
               Trạm Ôn Thi Di Sản · 100% Ngoại tuyến · 0đ API · Zero-PII
             </p>
             <h1 className="mt-1 font-serif text-2xl font-bold text-white sm:text-3xl">
-              Ôn tập nhanh 5 phút &amp; 5 Đề Mẫu
+              Tổng hợp &amp; Luyện đề
             </h1>
           </div>
 
@@ -366,7 +426,7 @@ function QuickReviewPage() {
               {hubState.retention.freezeShieldAvailable ? 'Khiên bảo lưu sẵn sàng' : 'Đã dùng Khiên tuần này'}
             </span>
             <span className="inline-flex min-h-[38px] items-center rounded-full border border-[#C8A96A]/60 bg-[#C8A96A]/20 px-3 py-1 font-mono font-bold text-white">
-              Đã mở {Math.max(hubState.savedExams.length, hubState.totalExamsCreatedCount)}/{MAX_STUDENT_EXAMS} đề mẫu
+              Đã mở {usedExamsCount}/{MAX_STUDENT_EXAMS} đề mẫu
             </span>
           </div>
         </div>
@@ -381,7 +441,7 @@ function QuickReviewPage() {
             <button
               type="button"
               onClick={() => setEditingGoal((v) => !v)}
-              className="min-h-[36px] rounded-lg border border-[#C8A96A]/55 bg-white/10 px-3 py-1 text-xs font-semibold text-white hover:bg-white/20"
+              className="min-h-[44px] rounded-lg border border-[#C8A96A]/55 bg-white/10 px-3 py-1 text-xs font-semibold text-white hover:bg-white/20"
             >
               {editingGoal ? 'Đóng' : 'Đặt ngày kiểm tra'}
             </button>
@@ -415,11 +475,11 @@ function QuickReviewPage() {
           )}
 
           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
-            {dailyMission.tasks.map((task) => (
+            {topStripMissions.map((task) => (
               <button
                 key={task.id}
                 type="button"
-                onClick={() => setHubTab(task.actionTab)}
+                onClick={() => handleSelectTab(task.actionTab)}
                 className="flex min-h-[44px] flex-col items-start rounded-xl border border-white/15 bg-white/8 px-3 py-2 text-left transition-colors hover:border-[#C8A96A]"
               >
                 <span className="text-xs font-bold text-white">{task.label}</span>
@@ -430,33 +490,52 @@ function QuickReviewPage() {
         </div>
       </section>
 
-      {/* Study Hub Mode Switcher Tabs (44px touch targets) */}
-      <div className="no-print mb-5 flex flex-wrap items-center gap-2 border-b border-[#C8A96A]/55 pb-3" role="tablist" aria-label="Khu vực Trạm Ôn Thi Di Sản">
-        {(
-          [
-            ['quick', 'Ôn nhanh 5 phút (FSRS)'],
-            ['summary', 'Sổ tay Kiến thức 3 phút'],
-            ['exams', `Đấu trường 5 Đề mẫu (${Math.max(hubState.savedExams.length, hubState.totalExamsCreatedCount)}/${MAX_STUDENT_EXAMS})`]
-          ] as const
-        ).map(([id, label]) => (
-          <button
-            key={id}
-            type="button"
-            role="tab"
-            aria-selected={hubTab === id}
-            onClick={() => {
-              setHubTab(id);
-              setRunningExam(null);
-            }}
-            className={`min-h-[44px] rounded-xl border px-4 py-2 text-xs font-bold transition-colors sm:text-sm ${
-              hubTab === id
-                ? 'border-[#0A2920] bg-[#0A2920] text-[#E6C77A]'
-                : 'border-[#C8A96A]/65 bg-[#F7F3EA] text-[#0A2920] hover:border-[#0A2920]'
-            }`}
-          >
-            {label}
-          </button>
-        ))}
+      {/* Study Hub Mode Switcher Tabs (3 horizontal peer tabs, >= 44px touch targets, 360px safe) */}
+      <div
+        className="no-print mb-5 flex max-w-full items-center gap-2 overflow-x-auto border-b border-[#C8A96A]/55 pb-3"
+        role="tablist"
+        aria-label="Khu vực Tổng hợp và Luyện đề"
+      >
+        {STUDY_HUB_TABS.map((tab) => {
+          const active = hubTab === tab.id;
+          return (
+            <button
+              key={tab.id}
+              type="button"
+              role="tab"
+              id={`study-hub-tab-${tab.id}`}
+              aria-selected={active}
+              data-hub-tab={tab.id}
+              onClick={() => handleSelectTab(tab.id)}
+              className={`inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border px-4 py-2 text-xs font-bold transition-colors sm:text-sm ${
+                active
+                  ? 'border-[#0A2920] bg-[#0A2920] text-[#E6C77A] shadow-sm'
+                  : 'border-[#C8A96A]/65 bg-[#F7F3EA] text-[#0A2920] hover:border-[#0A2920]'
+              }`}
+            >
+              <span>{tab.label}</span>
+              {tab.id === 'quick' && dueCount > 0 && (
+                <span
+                  aria-label={`${dueCount} câu đến hạn ôn`}
+                  className={`inline-flex min-w-[22px] items-center justify-center rounded-full px-1.5 py-0.5 font-mono text-[11px] font-bold tabular-nums ${
+                    active ? 'bg-[#C8A96A] text-[#0A2920]' : 'bg-[#0A2920] text-[#E6C77A]'
+                  }`}
+                >
+                  {dueCount}
+                </span>
+              )}
+              {tab.id === 'exams' && (
+                <span
+                  className={`inline-flex items-center rounded-full px-2 py-0.5 font-mono text-[11px] font-bold tabular-nums ${
+                    active ? 'bg-white/15 text-[#E6C77A]' : 'bg-[#0A2920]/10 text-[#0A2920]'
+                  }`}
+                >
+                  {usedExamsCount}/{MAX_STUDENT_EXAMS}
+                </span>
+              )}
+            </button>
+          );
+        })}
       </div>
 
       {/* Active Exam Runner View (Lazy) */}
@@ -511,6 +590,10 @@ function QuickReviewPage() {
             }
           />
         </Suspense>
+      ) : !adaptiveEnabled ? (
+        <div className="rounded-2xl border border-[#C8A96A]/65 bg-[#F7F3EA] p-6 text-center text-sm text-[#0A2920]">
+          Tính năng Ôn tập nhanh 5 phút đang tắt qua Feature Flag (<code>enableAdaptiveReview=0</code>).
+        </div>
       ) : (
         <>
           <div className="flex flex-wrap items-start justify-between gap-4">
@@ -590,11 +673,21 @@ function QuickReviewPage() {
                   <p className="mt-0.5 line-clamp-2 text-xs muted">{hit.snippet}</p>
                   <div className="mt-2">
                     {hit.deepLink.targetType === 'atlas' ? (
-                      <Link to="/atlas" search={{ place: hit.deepLink.id }} className="text-xs font-semibold text-[#0A2920] underline">
+                      <Link
+                        to="/atlas"
+                        search={{ place: hit.deepLink.id }}
+                        onClick={() => saveRemediationReturnTab(hubTab)}
+                        className="text-xs font-semibold text-[#0A2920] underline"
+                      >
                         Mở trên Atlas Việt Nam →
                       </Link>
                     ) : (
-                      <Link to="/lesson/$id" params={{ id: hit.deepLink.id }} className="text-xs font-semibold text-[#0A2920] underline">
+                      <Link
+                        to="/lesson/$id"
+                        params={{ id: hit.deepLink.id }}
+                        onClick={() => saveRemediationReturnTab(hubTab)}
+                        className="text-xs font-semibold text-[#0A2920] underline"
+                      >
                         Mở bài giảng liên quan →
                       </Link>
                     )}
@@ -711,6 +804,7 @@ function QuickReviewPage() {
                       <Link
                         to="/atlas"
                         search={{ place: currentQuestion.atlasLink.id }}
+                        onClick={() => saveRemediationReturnTab(hubTab)}
                         className="inline-flex min-h-[44px] items-center rounded-lg border border-[#0A2920] bg-white px-4 py-2 text-xs font-semibold text-[#0A2920] no-underline hover:bg-[#0A2920] hover:text-white"
                       >
                         Xem lại trên Atlas Việt Nam →
