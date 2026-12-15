@@ -112,7 +112,7 @@ function readQueryFlags(searchOverride?: string): Partial<FeatureFlags> {
 }
 
 /**
- * Resolve all 9 feature flags using: default -> localStorage -> URL query `?ff_<key>=1|0`.
+ * Resolve every feature flag using: default -> localStorage -> URL query `?ff_<key>=1|0`.
  */
 export function resolveFeatureFlags(searchOverride?: string): FeatureFlags {
   return {
