@@ -26,7 +26,15 @@ export interface HardwareProfile {
 
 export const HARDWARE_TIER_OVERRIDE_KEY = 'cham_su_hardware_tier_override_v1';
 const TIER_CHANGE_EVENT = 'cham-su:hardware-tier-override';
-const SOFTWARE_RENDERER_RE = /swiftshader|llvmpipe|mesa|software|microsoft basic render|vmware/i;
+// Software rasterisers only. Not "mesa": Mesa is also the driver stack of every hardware GPU on Linux
+// ("ANGLE (Intel, Mesa Intel(R) UHD Graphics 620 (KBL GT2), OpenGL 4.6)", radeonsi, nouveau), and
+// matching it sent those machines to Tier 2. Mesa's software paths are named llvmpipe / softpipe.
+const SOFTWARE_RENDERER_RE = /swiftshader|llvmpipe|softpipe|lavapipe|software|microsoft basic render|vmware svga|offscreen/i;
+
+/** True when the WebGL renderer string names a software rasteriser (no GPU acceleration). */
+export function isSoftwareRenderer(renderer: string): boolean {
+  return SOFTWARE_RENDERER_RE.test(renderer);
+}
 
 type NavigatorExt = Navigator & {
   gpu?: unknown;
@@ -111,7 +119,7 @@ function probeWebGL2(): { webgl2: boolean; maxTextureSize: number; renderer: str
     if (!renderer) {
       renderer = String(gl.getParameter(gl.RENDERER) || '');
     }
-    const softwareRenderer = SOFTWARE_RENDERER_RE.test(renderer);
+    const softwareRenderer = isSoftwareRenderer(renderer);
     // Immediately release the probe WebGL context so it never consumes a GPU slot.
     gl.getExtension('WEBGL_lose_context')?.loseContext();
     return { webgl2: true, maxTextureSize, renderer, softwareRenderer };

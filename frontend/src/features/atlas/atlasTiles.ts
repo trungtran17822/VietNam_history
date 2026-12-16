@@ -10,6 +10,8 @@ export interface AtlasTilesManifest {
   version: number;
   tileSize: number;
   sourceSize: [number, number];
+  /** Pixel size of the relief master the pyramid was cut from (absent in v1 manifests). */
+  masterSize?: [number, number];
   basePath: string;
   levels: Record<string, AtlasTileLevelManifest>;
 }
@@ -44,6 +46,12 @@ export const ATLAS_TILE_MIN_SCALE = 1.8;
 /** Resolution-aware zoom ceilings: 4.0x with Z4 WebP tiles + vector SVG, 3.0x in fallback mode. */
 export const ATLAS_MAX_SCALE_TILED = 4.0;
 export const ATLAS_MAX_SCALE_FALLBACK = 3.0;
+
+/**
+ * Seam overlap in source-grid units (1024 x 1129 relief grid): each tile grows by this much and shifts
+ * back by half, so two neighbours always overlap and no sub-pixel crack opens between them.
+ */
+export const TILE_SEAM_OVERLAP = 0.6;
 
 /** Default debounce delay (ms) after pan/zoom ends before releasing `will-change: transform`. */
 export const GPU_RASTER_SETTLE_MS = 120;
@@ -139,6 +147,9 @@ export function computeVisibleTiles(
   const presentSet = new Set(level.tiles);
   const widthPct = 100 / level.cols;
   const heightPct = 100 / level.rows;
+  const [sourceW, sourceH] = manifest.sourceSize ?? [1024, 1129];
+  const overlapX = (TILE_SEAM_OVERLAP / Math.max(1, sourceW)) * 100;
+  const overlapY = (TILE_SEAM_OVERLAP / Math.max(1, sourceH)) * 100;
   const basePath = manifest.basePath.replace(/\/+$/, '');
   const visible: VisibleAtlasTile[] = [];
 
@@ -151,10 +162,10 @@ export function computeVisibleTiles(
         z,
         x,
         y,
-        leftPct: x * widthPct,
-        topPct: y * heightPct,
-        widthPct,
-        heightPct,
+        leftPct: x * widthPct - overlapX / 2,
+        topPct: y * heightPct - overlapY / 2,
+        widthPct: widthPct + overlapX,
+        heightPct: heightPct + overlapY,
         relativePath: `${basePath}/${z}/${x}/${y}.webp`
       });
     }

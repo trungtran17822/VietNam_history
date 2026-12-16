@@ -182,10 +182,30 @@
   opacity: 0.21;
 }
 .aw-land { position: absolute; pointer-events: none; }
-.aw-land img { width: 100%; height: 100%; position: absolute; inset: 0; }
-.aw-land img:first-child { filter: drop-shadow(0 4px 1px #032b21) drop-shadow(0 6px 8px #021d19a1); }
+/* Every terrain raster is clipped by the vector land outline (#atlas-vietnam-full-clip, ReliefMap.tsx):
+   the coast stays a crisp vector edge at any zoom and DPR. No CSS filter on this huge layer: Chrome may
+   rasterise a filtered layer of that size at reduced resolution. The shadow is vector (LandUnderfill). */
+.aw-land { --aw-shadow-near: #032b21; --aw-shadow-far: #021d19; --aw-shadow-far-alpha: 0.32; }
+.aw-shadow-near { fill: var(--aw-shadow-near); stroke: var(--aw-shadow-near); }
+.aw-shadow-far { fill: var(--aw-shadow-far); stroke: var(--aw-shadow-far); opacity: var(--aw-shadow-far-alpha); }
+.aw-land img, .aw-underfill { width: 100%; height: 100%; position: absolute; inset: 0; }
+.aw-land img, .aw-tiles { clip-path: url(#atlas-vietnam-full-clip); }
+/* Low graphics (ReliefMap `lite`): no clip mask, the rasters keep their own alpha edge. */
+.aw-map[data-quality='low'] .aw-land img, .aw-map[data-quality='low'] .aw-tiles { clip-path: none; }
 .aw-land img + img { opacity: 0.65; }
+.aw-clipdefs { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
 .aw-tiles { position: absolute; pointer-events: none; overflow: hidden; }
+.aw-country {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  pointer-events: none;
+  font: 600 12px/1 var(--font-serif);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #f7f3eaa8;
+  text-shadow: 0 0 4px #031d17, 0 1px 3px #031d17;
+}
 .aw-tile { position: absolute; display: block; pointer-events: none; transition: opacity 160ms ease-out; }
 .aw-vectors { position: absolute; pointer-events: none; overflow: visible; }
 .aw-compass { position: absolute; right: 25px; top: 85px; width: 62px; color: var(--gold); font-size: 12px; text-align: center; pointer-events: none; }
@@ -294,6 +314,7 @@
   .aw-pin:not(.aw-arch) i { width: 12px; height: 12px; }
   .aw-pin[aria-current] i { width: 17px; height: 17px; }
   .aw-pin[aria-current] span, .aw-pin:hover span { padding: 6px 8px; }
+  .aw-country { font-size: 10px; letter-spacing: 0.16em; }
 }
 .aw-map { container-type: inline-size; }
 
@@ -331,7 +352,8 @@
   mask-composite: intersect;
 }
 [data-mode='detail'] .aw-surface::after { background: radial-gradient(ellipse, transparent 42%, #f4e8c694); }
-[data-mode='detail'] .aw-land img:first-child { filter: drop-shadow(0 3px 1px #477962) drop-shadow(0 6px 7px #2d4b3e55); }
+[data-mode='detail'] .aw-land { --aw-shadow-near: #477962; --aw-shadow-far: #2d4b3e; --aw-shadow-far-alpha: 0.2; }
+[data-mode='detail'] .aw-country { color: #103c32a6; text-shadow: 0 0 3px #fff7df, 0 0 6px #fff7df; }
 [data-mode='detail'] .aw-drum { color: #866837; opacity: .13; }
 [data-mode='detail'] .aw-compass { left: 20px; color: var(--pine); }
 [data-mode='detail'] .aw-pin span {

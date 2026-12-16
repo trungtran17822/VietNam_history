@@ -10,6 +10,7 @@ import {
 } from "react";
 import { Check, Layers, LocateFixed, Minus, Plus } from "lucide-react";
 import tilesManifestJson from "../../content/atlas/tiles-manifest.json";
+import { useQuality } from "../../lib/prefs";
 import vectorPathsJson from "../../content/atlas/vector-paths.json";
 import {
   ATLAS_TILE_MIN_SCALE,
@@ -37,6 +38,10 @@ interface AtlasVectorPaths {
   height: number;
   coastline: string;
   borders: string;
+  /** Islets a few quanta across: [x, y, r] discs drawn instead of their quantized square rings. */
+  islets?: Array<[number, number, number]>;
+  /** Clip buffer radius around every Hoàng Sa / Trường Sa island point. */
+  archipelagoBufferR?: number;
   archipelagoVectors: Array<{
     id: string;
     name: string;
@@ -51,6 +56,97 @@ const TILES_MANIFEST = tilesManifestJson as unknown as AtlasTilesManifest;
 const VECTOR_PATHS = vectorPathsJson as unknown as AtlasVectorPaths;
 const HAS_HIGH_RES_TILES = Boolean(TILES_MANIFEST?.levels?.["4"]?.tiles?.length);
 const MAX_RELIEF_SCALE = resolveMaxScale(HAS_HIGH_RES_TILES);
+const ISLETS = VECTOR_PATHS.islets ?? [];
+/** Everything the clip must keep besides the land polygons: islet discs and every archipelago island. */
+const LAND_BUFFERS: Array<[number, number, number]> = [
+  ...ISLETS,
+  ...VECTOR_PATHS.archipelagoVectors.flatMap((arch) =>
+    arch.islands.map(({ xy }) => [xy[0], xy[1], VECTOR_PATHS.archipelagoBufferR ?? 0.75] as [number, number, number]),
+  ),
+];
+
+/** Shared by every terrain raster (relief.webp, borders.webp, all WebP tiles) through CSS `clip-path`. */
+export const TERRAIN_CLIP_ID = "atlas-vietnam-full-clip";
+/** Land colour of the lowland palette stop: fills any sub-pixel gap between raster and vector coast. */
+const UNDERFILL = "#2c6a62";
+/** Gold shoreline drawn *under* the clipped terrain, so only its outer half shows (as the old baked glow). */
+const SHORE_GLOW = "#ffd88c";
+const SHORE_GLOW_WIDTH = 2.2;
+
+// Neighbouring countries, anchored on their own territory in the regional context raster and clear of
+// Viet Nam's outline at every zoom ([lat, lng]).
+export const NEIGHBOURS: ReadonlyArray<{ id: string; name: string; coords: [number, number] }> = [
+  { id: "trung-quoc", name: "Trung Quốc", coords: [23.65, 108.2] },
+  { id: "lao", name: "Lào", coords: [19.35, 102.95] },
+  { id: "thai-lan", name: "Thái Lan", coords: [15.9, 102.45] },
+  { id: "campuchia", name: "Campuchia", coords: [12.85, 104.65] },
+];
+
+/**
+ * Vector land mask in objectBoundingBox units: every raster layer box equals the relief rect, so one
+ * clip path scaled by 1/width, 1/height fits all of them. Mainland, coastal islands, Hoàng Sa and the
+ * islet buffers are all included; `clipPath` allows no <g>, so each child carries the transform.
+ */
+const TerrainClipDefs = memo(function TerrainClipDefs() {
+  const scale = `scale(${1 / VECTOR_PATHS.width} ${1 / VECTOR_PATHS.height})`;
+  return (
+    <svg className="aw-clipdefs" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <clipPath id={TERRAIN_CLIP_ID} clipPathUnits="objectBoundingBox">
+          <path d={VECTOR_PATHS.coastline} clipRule="evenodd" transform={scale} />
+          {LAND_BUFFERS.map(([cx, cy, r]) => (
+            <circle key={`${cx},${cy}`} cx={cx} cy={cy} r={r} transform={scale} />
+          ))}
+        </clipPath>
+      </defs>
+    </svg>
+  );
+});
+
+/**
+ * Vector shadow + underfill + gold shoreline under the terrain rasters (inside `.aw-land`, below its
+ * images). The shadow used to be a CSS `drop-shadow` on the whole land layer; on a layer this large
+ * (≈ 4.7k × 5.2k device px at 4× zoom on a 2× screen) Chrome may render filters at reduced resolution,
+ * which pixelated the clipped terrain. Two offset copies of the outline give the same look with no filter.
+ * `unitPx` = CSS px per grid unit, so the offsets stay 4 px / 6 px on screen at every zoom.
+ */
+const LandUnderfill = memo(function LandUnderfill({ unitPx, lite }: { unitPx: number; lite: boolean }) {
+  const px = (n: number) => n / Math.max(0.01, unitPx);
+  return (
+    <svg
+      className="aw-underfill"
+      viewBox={`0 0 ${VECTOR_PATHS.width} ${VECTOR_PATHS.height}`}
+      preserveAspectRatio="none"
+      aria-hidden="true"
+      focusable="false"
+    >
+      {!lite && (
+        <>
+          <g className="aw-shadow-far" transform={`translate(0 ${px(6)})`}>
+            <path d={VECTOR_PATHS.coastline} fillRule="evenodd" strokeWidth={px(9)} strokeLinejoin="round" />
+          </g>
+          <g className="aw-shadow-near" transform={`translate(0 ${px(4)})`}>
+            <path d={VECTOR_PATHS.coastline} fillRule="evenodd" strokeWidth={px(1.5)} strokeLinejoin="round" />
+          </g>
+        </>
+      )}
+      <path
+        d={VECTOR_PATHS.coastline}
+        fill={UNDERFILL}
+        fillRule="evenodd"
+        stroke={SHORE_GLOW}
+        strokeWidth={SHORE_GLOW_WIDTH}
+        strokeLinejoin="round"
+        strokeLinecap="round"
+      />
+      <g fill={UNDERFILL} stroke={SHORE_GLOW} strokeWidth={SHORE_GLOW_WIDTH}>
+        {ISLETS.map(([cx, cy, r]) => (
+          <circle key={`${cx},${cy}`} cx={cx} cy={cy} r={r} />
+        ))}
+      </g>
+    </svg>
+  );
+});
 
 const Drum = memo(function Drum() {
   return (
@@ -188,8 +284,21 @@ const VectorOverlay = memo(function VectorOverlay({
         strokeWidth={zoom >= 1.8 ? 1.45 : 1.1}
         strokeOpacity={zoom >= 1.25 ? 0.82 : 0.42}
         strokeLinejoin="round"
+        strokeLinecap="round"
         vectorEffect="non-scaling-stroke"
       />
+
+      {/* Islets as round discs: their quantized rings would read as pixel squares */}
+      <g
+        fill="none"
+        stroke="#ffd88c"
+        strokeOpacity={zoom >= 1.25 ? 0.82 : 0.42}
+        strokeWidth={zoom >= 1.8 ? 1.45 : 1.1}
+      >
+        {ISLETS.map(([cx, cy, r]) => (
+          <circle key={`${cx},${cy}`} cx={cx} cy={cy} r={r} vectorEffect="non-scaling-stroke" />
+        ))}
+      </g>
 
       {/* Crisp non-scaling vector contours for Sovereignty-Locked Hoàng Sa & Trường Sa islands */}
       <g fill="#ffda89" fillOpacity={0.28} stroke="#ffd88c" strokeOpacity={0.8}>
@@ -216,6 +325,7 @@ const VectorOverlay = memo(function VectorOverlay({
           strokeWidth={1.15}
           strokeOpacity={0.7}
           strokeLinejoin="round"
+          strokeLinecap="round"
           vectorEffect="non-scaling-stroke"
         />
       )}
@@ -238,6 +348,10 @@ export function ReliefMap({
   const [camera, setCamera] = useState(home);
   const [borders, setBorders] = useState(true);
   const [failed, setFailed] = useState(false);
+  // Low graphics (software rasteriser, weak GPU, or the user's "thấp" pick): the 18k-point coast as a
+  // clip mask on every raster plus two shadow copies took seconds per frame without GPU raster. Lite
+  // drops the clip (the rasters keep their own alpha edge) and the shadows; the coast stroke stays.
+  const lite = useQuality() === "low";
   const drag = useRef<{ id: number; x: number; y: number } | null>(null);
   const { willChange, beginInteraction, pulseInteraction, endInteraction } =
     useDynamicRasterHint(120);
@@ -326,7 +440,7 @@ export function ReliefMap({
   }
 
   return (
-    <section className="aw-map" aria-label="Bản đồ địa hình Việt Nam">
+    <section className="aw-map" data-quality={lite ? "low" : "high"} aria-label="Bản đồ địa hình Việt Nam">
       <div
         className="aw-viewport"
         ref={host}
@@ -350,7 +464,9 @@ export function ReliefMap({
             <div className="aw-context" style={rect} />
           </div>
           <Drum />
+          {!lite && <TerrainClipDefs />}
           <div className="aw-land" style={{ ...rect, willChange }}>
+            <LandUnderfill unitPx={rect.height / VECTOR_PATHS.height} lite={lite} />
             <img
               src={import.meta.env.BASE_URL + "atlas/relief.webp"}
               draggable={false}
@@ -374,6 +490,19 @@ export function ReliefMap({
             </div>
           )}
           <VectorOverlay rect={rect} borders={borders} zoom={camera.zoom} />
+          {NEIGHBOURS.map((country) => {
+            const { x, y } = project(country.coords, rect);
+            return (
+              <span
+                key={country.id}
+                className="aw-country"
+                data-country={country.id}
+                style={{ left: x, top: y }}
+              >
+                {country.name}
+              </span>
+            );
+          })}
           {archipelagos.flatMap((a) =>
             a.islands.map((island) => {
               const { x, y } = project(island.coords, rect);
