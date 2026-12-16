@@ -116,6 +116,17 @@ describe('Atlas full-territory vector clip', () => {
     expect(reliefMapSrc).toContain('aw-shadow-near');
   });
 
+  it('drops the clip mask and the shadow copies on low graphics, keeping the coast stroke', () => {
+    // Without GPU raster the clip and shadows cost seconds per frame (CI runs 49725268952, 49763151877).
+    expect(reliefMapSrc).toContain('const lite = useQuality() === "low"');
+    expect(reliefMapSrc).toContain('data-quality={lite ? "low" : "high"}');
+    expect(reliefMapSrc).toContain('{!lite && <TerrainClipDefs />}');
+    expect(reliefMapSrc).toMatch(/\{!lite && \(\s*<>\s*<g className="aw-shadow-far"/);
+    expect(workspaceCssSrc).toMatch(
+      /\.aw-map\[data-quality='low'\] \.aw-land img,\s*\.aw-map\[data-quality='low'\] \.aw-tiles\s*\{\s*clip-path:\s*none;/,
+    );
+  });
+
   it('draws coast and borders as non-scaling vector lines with round joins and caps', () => {
     const strokes = reliefMapSrc.match(/vectorEffect="non-scaling-stroke"/g) ?? [];
     expect(strokes.length).toBeGreaterThanOrEqual(3);

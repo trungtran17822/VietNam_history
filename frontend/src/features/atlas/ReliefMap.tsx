@@ -10,6 +10,7 @@ import {
 } from "react";
 import { Check, Layers, LocateFixed, Minus, Plus } from "lucide-react";
 import tilesManifestJson from "../../content/atlas/tiles-manifest.json";
+import { useQuality } from "../../lib/prefs";
 import vectorPathsJson from "../../content/atlas/vector-paths.json";
 import {
   ATLAS_TILE_MIN_SCALE,
@@ -109,7 +110,7 @@ const TerrainClipDefs = memo(function TerrainClipDefs() {
  * which pixelated the clipped terrain. Two offset copies of the outline give the same look with no filter.
  * `unitPx` = CSS px per grid unit, so the offsets stay 4 px / 6 px on screen at every zoom.
  */
-const LandUnderfill = memo(function LandUnderfill({ unitPx }: { unitPx: number }) {
+const LandUnderfill = memo(function LandUnderfill({ unitPx, lite }: { unitPx: number; lite: boolean }) {
   const px = (n: number) => n / Math.max(0.01, unitPx);
   return (
     <svg
@@ -119,12 +120,16 @@ const LandUnderfill = memo(function LandUnderfill({ unitPx }: { unitPx: number }
       aria-hidden="true"
       focusable="false"
     >
-      <g className="aw-shadow-far" transform={`translate(0 ${px(6)})`}>
-        <path d={VECTOR_PATHS.coastline} fillRule="evenodd" strokeWidth={px(9)} strokeLinejoin="round" />
-      </g>
-      <g className="aw-shadow-near" transform={`translate(0 ${px(4)})`}>
-        <path d={VECTOR_PATHS.coastline} fillRule="evenodd" strokeWidth={px(1.5)} strokeLinejoin="round" />
-      </g>
+      {!lite && (
+        <>
+          <g className="aw-shadow-far" transform={`translate(0 ${px(6)})`}>
+            <path d={VECTOR_PATHS.coastline} fillRule="evenodd" strokeWidth={px(9)} strokeLinejoin="round" />
+          </g>
+          <g className="aw-shadow-near" transform={`translate(0 ${px(4)})`}>
+            <path d={VECTOR_PATHS.coastline} fillRule="evenodd" strokeWidth={px(1.5)} strokeLinejoin="round" />
+          </g>
+        </>
+      )}
       <path
         d={VECTOR_PATHS.coastline}
         fill={UNDERFILL}
@@ -343,6 +348,10 @@ export function ReliefMap({
   const [camera, setCamera] = useState(home);
   const [borders, setBorders] = useState(true);
   const [failed, setFailed] = useState(false);
+  // Low graphics (software rasteriser, weak GPU, or the user's "thấp" pick): the 18k-point coast as a
+  // clip mask on every raster plus two shadow copies took seconds per frame without GPU raster. Lite
+  // drops the clip (the rasters keep their own alpha edge) and the shadows; the coast stroke stays.
+  const lite = useQuality() === "low";
   const drag = useRef<{ id: number; x: number; y: number } | null>(null);
   const { willChange, beginInteraction, pulseInteraction, endInteraction } =
     useDynamicRasterHint(120);
@@ -431,7 +440,7 @@ export function ReliefMap({
   }
 
   return (
-    <section className="aw-map" aria-label="Bản đồ địa hình Việt Nam">
+    <section className="aw-map" data-quality={lite ? "low" : "high"} aria-label="Bản đồ địa hình Việt Nam">
       <div
         className="aw-viewport"
         ref={host}
@@ -455,9 +464,9 @@ export function ReliefMap({
             <div className="aw-context" style={rect} />
           </div>
           <Drum />
-          <TerrainClipDefs />
+          {!lite && <TerrainClipDefs />}
           <div className="aw-land" style={{ ...rect, willChange }}>
-            <LandUnderfill unitPx={rect.height / VECTOR_PATHS.height} />
+            <LandUnderfill unitPx={rect.height / VECTOR_PATHS.height} lite={lite} />
             <img
               src={import.meta.env.BASE_URL + "atlas/relief.webp"}
               draggable={false}
