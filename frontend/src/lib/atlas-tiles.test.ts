@@ -3,8 +3,7 @@ import tilesManifestJson from '../content/atlas/tiles-manifest.json';
 import vectorPathsJson from '../content/atlas/vector-paths.json';
 import reliefMapSrc from '../features/atlas/ReliefMap.tsx?raw';
 import illustrationAtlasSrc from '../features/atlas/IllustrationAtlas.tsx?raw';
-import stylesCssSrc from '../styles.css?raw';
-import workspaceCssSrc from '../features/atlas/workspace.css?raw';
+import { readFileSync } from 'node:fs';
 import {
   ATLAS_MAX_SCALE_FALLBACK,
   ATLAS_MAX_SCALE_TILED,
@@ -17,6 +16,11 @@ import {
   selectTileZoomLevel,
   type AtlasTilesManifest
 } from '../features/atlas/atlasTiles';
+
+// Vitest's CSS pipeline turns `?raw` CSS imports into '', so read the stylesheets from disk.
+const readCss = (rel: string) => readFileSync(new URL(rel, import.meta.url), 'utf8');
+const stylesCssSrc = readCss('../styles.css');
+const workspaceCssSrc = readCss('../features/atlas/workspace.css');
 
 const MANIFEST = tilesManifestJson as unknown as AtlasTilesManifest;
 
@@ -68,8 +72,9 @@ describe('Atlas Anti-Pixelation: Offline WebP Tiles, Viewport Culling, Non-Scali
       expect(tile.z).toBe(4);
       expect(z4Set.has(`${tile.x}/${tile.y}`)).toBe(true);
       expect(tile.relativePath).toMatch(/^atlas\/tiles\/4\/\d+\/\d+\.webp$/);
-      expect(tile.leftPct).toBeGreaterThanOrEqual(0);
-      expect(tile.topPct).toBeGreaterThanOrEqual(0);
+      // Seam overlap: each tile starts half an overlap before its grid cell.
+      expect(tile.leftPct).toBeGreaterThanOrEqual(-0.1);
+      expect(tile.topPct).toBeGreaterThanOrEqual(-0.1);
     }
 
     // Completely off-screen map returns 0 tiles
