@@ -39,6 +39,18 @@ export function QaFunnelBox({ lessonId }: { lessonId: string }) {
       workerClient.configure({ indexUrl: `${import.meta.env.BASE_URL}compiled/semantic-index.json` });
       const res = await askQaFunnel(question.trim(), { lessonId, remoteEndpoint: '/api/qa-rag' });
       setResponse(res);
+    } catch {
+      // Never leave the reader with a stopped spinner and no answer.
+      setResponse({
+        tier: 'guardrail',
+        source: 'guardrail',
+        badge: 'Guardrail',
+        refused: true,
+        answer: 'Chưa tra cứu được lúc này. Em kiểm tra kết nối mạng rồi bấm hỏi lại nhé.',
+        citations: [],
+        latencyMs: 0,
+        llmCalls: 0
+      });
     } finally {
       setBusy(false);
     }

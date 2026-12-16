@@ -190,6 +190,8 @@
 .aw-shadow-far { fill: var(--aw-shadow-far); stroke: var(--aw-shadow-far); opacity: var(--aw-shadow-far-alpha); }
 .aw-land img, .aw-underfill { width: 100%; height: 100%; position: absolute; inset: 0; }
 .aw-land img, .aw-tiles { clip-path: url(#atlas-vietnam-full-clip); }
+/* Low graphics (ReliefMap `lite`): no clip mask, the rasters keep their own alpha edge. */
+.aw-map[data-quality='low'] .aw-land img, .aw-map[data-quality='low'] .aw-tiles { clip-path: none; }
 .aw-land img + img { opacity: 0.65; }
 .aw-clipdefs { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
 .aw-tiles { position: absolute; pointer-events: none; overflow: hidden; }
