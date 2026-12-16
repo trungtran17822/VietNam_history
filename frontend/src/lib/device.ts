@@ -20,7 +20,10 @@ export type DeviceProfile = {
 };
 
 // GPUs that are technically accelerated but too slow for the full table (old integrated chips, low-end mobile).
-const WEAK = /mali-[4-9]|mali-t|adreno [2-6]|powervr sgx|intel\(r\) hd graphics [2-5]|intel hd graphics [2-5]|gma 9|vivante|videocore|\b[23]08\b/i;
+// Android reports "Adreno (TM) 506": the old `adreno [2-6]` never matched that form (so weak Adrenos got
+// the full table) and would have flagged the strong 640-690 series. Low-end = Adreno 2xx-5xx and 60x-61x,
+// Mali-4xx/T-series and the entry Bifrost/Valhall G31/G51/G52/G57.
+const WEAK = /mali-[4-9]\d\d|mali-t|mali-g(?:31|51|52|57)\b|adreno (?:\(tm\) )?(?:[2-5]\d\d|6[01]\d)\b|powervr sgx|powervr rogue ge8|intel\(r\) hd graphics [2-5]|intel hd graphics [2-5]|gma 9|vivante|videocore|\b[23]08\b/i;
 const SOFTWARE = /swiftshader|llvmpipe|softpipe|software|basic render|offscreen/i;
 
 /** Classifies a WebGL renderer string (WEBGL_debug_renderer_info). */
