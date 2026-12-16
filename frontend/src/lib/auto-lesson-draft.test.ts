@@ -82,7 +82,7 @@ describe('Auto Lesson Draft Engine, Material Reader & Verification Gate', () => 
     sources = await loadAutoDraftKnowledgeSources();
   });
 
-  it('reads .txt, .md and real OOXML .docx material files client-side with zero external libs', async () => {
+  it('reads real OOXML .docx material files client-side and rejects .txt/.md or corrupt files', async () => {
     const docxBuf = buildMinimalDocxBuffer([
       'Chiến thắng Rạch Gầm – Xoài Mút (1785)',
       '1. Bối cảnh: Quân Xiêm kéo vào Gia Định cuối năm 1784.',
@@ -101,14 +101,14 @@ describe('Auto Lesson Draft Engine, Material Reader & Verification Gate', () => 
     expect(docxRes.text).toContain('sông Tiền');
 
     const mdText = '# Bài 16: Điện Biên Phủ (1954)\nMục tiêu: Hiểu diễn biến 3 đợt tiến công.';
-    const mdRes = await readMaterialFile({
-      name: 'bai-16.md',
-      size: mdText.length,
-      text: async () => mdText,
-      arrayBuffer: async () => new TextEncoder().encode(mdText).buffer
-    });
-    expect(mdRes.kind).toBe('md');
-    expect(mdRes.text).toContain('Điện Biên Phủ');
+    await expect(
+      readMaterialFile({
+        name: 'bai-16.md',
+        size: mdText.length,
+        text: async () => mdText,
+        arrayBuffer: async () => new TextEncoder().encode(mdText).buffer
+      })
+    ).rejects.toThrow(/Không chấp nhận \.txt hoặc \.md/i);
 
     await expect(
       readMaterialFile({
@@ -318,12 +318,13 @@ Nguyễn Huệ chọn khúc sông từ Rạch Gầm đến Xoài Mút để bố
     expect(editorSrc).toContain('Chỉnh sửa nâng cao (5 tab)');
     expect(editorSrc).toContain('overflow-x-clip');
 
-    // 4. Intake step has all 3 modes + discreet blank manual link + 44px touch targets
+    // 4. Intake step has all 3 modes + pre-creation gate + discreet blank manual link + 44px touch targets
     expect(intakeStepSrc).toContain('Từ bài SGK lớp 9 có sẵn');
     expect(intakeStepSrc).toContain('Từ tư liệu / giáo án có sẵn');
     expect(intakeStepSrc).toContain('Nhập nhanh 3 dòng');
     expect(intakeStepSrc).toContain('Hoặc tạo từ bản nháp trống (nhập thủ công 5 tab)');
-    expect(intakeStepSrc).toContain('Tự động tạo bản nháp');
+    expect(intakeStepSrc).toContain('Kiểm tra &amp; Xác thực nội dung');
+    expect(intakeStepSrc).toContain('Tạo bài giảng');
 
     // 5. HITL Review workspace & Verification Gate panel have Quick Fix, 5 cards, Regenerate, and 3D deep-link
     expect(gatePanelSrc).toContain('Sửa nhanh');

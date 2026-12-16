@@ -1,5 +1,5 @@
 /**
- * Offline-First Teacher Auto-Draft Engine, Client-Side Material Reader (.txt / .md / .docx)
+ * Offline-First Teacher Auto-Draft Engine, Client-Side Material Reader (.pdf / .docx / .doc)
  * & Deterministic Zero-Hallucination / Sovereignty Verification Gate.
  *
  * - 100% Offline-First / $0 API LLM default: pulls authentic curriculum facts strictly from
@@ -139,7 +139,7 @@ export interface DraftVerificationReport {
 
 export interface ParsedMaterialFile {
   fileName: string;
-  kind: 'txt' | 'md' | 'docx';
+  kind: 'pdf' | 'docx' | 'doc';
   text: string;
 }
 
@@ -180,7 +180,7 @@ export async function loadAutoDraftKnowledgeSources(): Promise<AutoDraftKnowledg
 }
 
 // ============================================================================
-// 1. CLIENT-SIDE MATERIAL READER (.txt / .md / .docx — Zero Heavy Libraries)
+// 1. CLIENT-SIDE MATERIAL READER (.pdf / .docx / .doc — Zero Heavy Libraries)
 // ============================================================================
 
 function decodeXmlEntities(xml: string): string {
@@ -212,7 +212,7 @@ function extractTextFromWordXml(xml: string): string {
 
 async function inflateRawBytes(compressed: Uint8Array): Promise<Uint8Array> {
   if (typeof DecompressionStream === 'undefined') {
-    throw new Error('Trình duyệt hiện tại chưa hỗ trợ giải nén tệp .docx trực tiếp. Hãy lưu tài liệu sang .txt hoặc dán nội dung.');
+    throw new Error('Trình duyệt hiện tại chưa hỗ trợ giải nén tệp .docx trực tiếp.');
   }
   const stream = new DecompressionStream('deflate-raw');
   const writer = stream.writable.getWriter();
@@ -282,7 +282,7 @@ export async function parseDocxArrayBuffer(buffer: ArrayBuffer): Promise<string>
     const rawSlice = bytes.subarray(dataStart, dataEnd);
     if (method === 0) return rawSlice;
     if (method === 8) return inflateRawBytes(rawSlice);
-    throw new Error(`Tệp .docx dùng chuẩn nén chưa hỗ trợ (method=${method}). Hãy dán văn bản trực tiếp.`);
+    throw new Error(`Tệp .docx dùng chuẩn nén chưa hỗ trợ (method=${method}). Hãy xuất lại tệp .pdf hoặc .docx chuẩn.`);
   };
 
   if (eocdOffset >= 0) {
@@ -330,32 +330,30 @@ export async function parseDocxArrayBuffer(buffer: ArrayBuffer): Promise<string>
   throw new Error('Không tìm thấy nội dung word/document.xml trong tệp .docx.');
 }
 
-/** Read a teacher material file (.txt, .md, .docx) directly in the browser. */
+/** Read a teacher material file (.pdf, .docx, .doc ONLY) directly in the browser. */
 export async function readMaterialFile(file: ReadableFileLike): Promise<ParsedMaterialFile> {
-  const fileName = file.name || 'tai-lieu.txt';
+  const fileName = file.name || '';
   const ext = fileName.split('.').pop()?.toLowerCase() ?? '';
-  if (ext !== 'txt' && ext !== 'md' && ext !== 'docx') {
-    throw new Error('Chỉ hỗ trợ tệp giáo án định dạng .txt, .md hoặc .docx.');
+  if (ext !== 'pdf' && ext !== 'docx' && ext !== 'doc') {
+    throw new Error('Chỉ hỗ trợ tệp tài liệu định dạng PDF (.pdf) hoặc Word (.docx, .doc). Không chấp nhận .txt hoặc .md.');
   }
   if (typeof file.size === 'number' && file.size > MAX_MATERIAL_FILE_BYTES) {
-    throw new Error('Tệp quá lớn (> 5 MB). Hãy rút gọn hoặc dán trực tiếp phần nội dung cần soạn.');
+    throw new Error('Tệp quá lớn (> 5 MB). Hãy rút gọn tệp PDF/Word dưới 5 MB.');
   }
 
+  const buf = await file.arrayBuffer();
   if (ext === 'docx') {
-    const buf = await file.arrayBuffer();
     const text = await parseDocxArrayBuffer(buf);
     return { fileName, kind: 'docx', text };
   }
 
-  const raw =
-    typeof file.text === 'function'
-      ? await file.text()
-      : new TextDecoder('utf-8').decode(await file.arrayBuffer());
-  const cleaned = raw.replace(/\r\n?/g, '\n').trim().normalize('NFC');
-  if (!cleaned) {
-    throw new Error('Tệp giáo án đang trống. Hãy chọn tệp khác hoặc dán nội dung trực tiếp.');
+  const verifierMod = await import('./preCreationVerifier');
+  if (ext === 'pdf') {
+    const text = await verifierMod.parsePdfArrayBuffer(buf);
+    return { fileName, kind: 'pdf', text };
   }
-  return { fileName, kind: ext, text: cleaned };
+  const text = verifierMod.parseLegacyDocArrayBuffer(buf);
+  return { fileName, kind: 'doc', text };
 }
 
 // ============================================================================
@@ -1019,7 +1017,7 @@ export function generateAutoLessonDraft(
   } else if (input.mode === 'from_material') {
     const raw = input.rawText.trim().normalize('NFC');
     if (!raw) {
-      throw new Error('Hãy dán nội dung giáo án hoặc tải tệp .txt / .md / .docx trước khi tạo bản nháp.');
+      throw new Error('Hãy tải tệp PDF/Word (.pdf, .docx, .doc) hoặc dán link tài liệu đã kiểm chứng trước khi tạo bản nháp.');
     }
     const match = findBestMatchingCompiledLesson(
       `${input.titleHint ?? ''} ${raw.slice(0, 800)}`,
@@ -1089,7 +1087,11 @@ export function generateAutoLessonDraft(
       question,
       keyNotes: parsed.keyNotes,
       privateNotes: [
-        input.fileName ? `Tệp nguồn: ${input.fileName}` : 'Tạo từ nội dung văn bản giáo viên dán trực tiếp.',
+        input.fileName
+          ? `Tệp nguồn: ${input.fileName}`
+          : input.sourceUrl
+            ? `Liên kết nguồn: ${input.sourceUrl}`
+            : 'Tạo từ tư liệu đã qua kiểm duyệt.',
         matched ? `Bài SGK lớp 9 khớp gần nhất: ${matched.title} (${sgkCitation}).` : 'Chưa khớp bài SGK lớp 9 nào — hãy kiểm tra kỹ nguồn tư liệu trước khi phát hành.'
       ].join('\n')
     });

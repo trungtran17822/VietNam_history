@@ -72,6 +72,11 @@ function NewLessonAutoFlow({ teacher }: { teacher: string }) {
     [teacher, navigate]
   );
 
+  const handleExitOnReject = useCallback(() => {
+    setPending(null);
+    void navigate({ to: '/teacher', replace: true });
+  }, [navigate]);
+
   if (pending) {
     return (
       <main id="view-auto-draft-processing" className="app-view active mx-auto max-w-4xl overflow-x-clip px-4 pb-16 pt-6">
@@ -100,6 +105,7 @@ function NewLessonAutoFlow({ teacher }: { teacher: string }) {
         teacher={teacher}
         onGenerated={(result, sourceLabel) => setPending({ result, sourceLabel })}
         onCreateBlankManual={handleCreateBlankManual}
+        onExitOnReject={handleExitOnReject}
       />
     </Suspense>
   );
