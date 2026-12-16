@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import semanticIndexJson from '@content/compiled/semantic-index.json';
 import { classifyHardware, isSoftwareRenderer } from '@packages/hardware-probe/index';
 import { resourceArbiter } from '@packages/motion-engine/resourceArbiter';
-import { EdgeAiWorkerClient, REQUEST_TIMEOUT_MS } from '@packages/edge-ai/workerClient';
+import { EdgeAiWorkerClient, REQUEST_TIMEOUT_MS, WORKER_RETRY_COOLDOWN_MS } from '@packages/edge-ai/workerClient';
 import type { SemanticIndexData } from '@packages/edge-ai/hybridScorer';
 import { classifyRenderer } from './device';
 
@@ -146,5 +146,73 @@ describe('Edge-AI Worker client fallbacks', () => {
     expect(spawned).toHaveLength(2);
     expect(spawned[1].received).toEqual(['INIT', 'QUERY_SEMANTIC']);
     client.suspendAndTerminate();
+  });
+  it('shares one INIT between queries typed before the Worker is ready', async () => {
+    const spawned = installFakeWorker((req) =>
+      req.type === 'INIT'
+        ? { id: req.id, ok: true, type: 'INIT', docCount: 1, webgpuReady: false }
+        : { id: req.id, ok: true, type: 'QUERY_SEMANTIC', result: { query: '', mode: 'hybrid-int8', latencyMs: 1, hits: [] } }
+    );
+    const client = new EdgeAiWorkerClient();
+    await Promise.all(['Ng', 'Ngọ', 'Ngọc', 'Ngọc Hồi'].map((q) => client.querySemantic(q, 3, INDEX)));
+    expect(spawned).toHaveLength(1);
+    expect(spawned[0].received.filter((t) => t === 'INIT')).toHaveLength(1);
+    expect(spawned[0].received.filter((t) => t === 'QUERY_SEMANTIC')).toHaveLength(4);
+    client.suspendAndTerminate();
+  });
+
+  it('answers inline during the cooldown after a silent Worker, then tries a new Worker', async () => {
+    vi.useFakeTimers();
+    const spawned = installFakeWorker((req) =>
+      req.type === 'INIT' ? { id: req.id, ok: true, type: 'INIT', docCount: 1, webgpuReady: false } : undefined
+    );
+    const client = new EdgeAiWorkerClient();
+    const first = client.querySemantic(QUERY, 3, INDEX);
+    await vi.advanceTimersByTimeAsync(REQUEST_TIMEOUT_MS + 10);
+    await first;
+    // The next keystroke does not wait another REQUEST_TIMEOUT_MS on a fresh Worker.
+    const second = await client.querySemantic(QUERY, 3, INDEX);
+    expect(second.hits[0].deepLink.id).toBe('bai-1-lien-xo');
+    expect(spawned).toHaveLength(1);
+
+    await vi.advanceTimersByTimeAsync(WORKER_RETRY_COOLDOWN_MS);
+    const third = client.querySemantic(QUERY, 3, INDEX);
+    await vi.advanceTimersByTimeAsync(REQUEST_TIMEOUT_MS + 10);
+    await third;
+    expect(spawned).toHaveLength(2);
+  });
+
+  it('a 3D/POV suspend is not a failure: the next query may spawn a Worker at once', async () => {
+    const spawned = installFakeWorker((req) => {
+      if (req.type === 'INIT') {
+        resourceArbiter.acquireMediaSlot('test-media');
+        return undefined;
+      }
+      return undefined;
+    });
+    const client = new EdgeAiWorkerClient();
+    await client.querySemantic(QUERY, 3, INDEX);
+    resourceArbiter.releaseMediaSlot('test-media');
+    const respawned = installFakeWorker((req) =>
+      req.type === 'INIT'
+        ? { id: req.id, ok: true, type: 'INIT', docCount: 1, webgpuReady: false }
+        : { id: req.id, ok: true, type: 'QUERY_SEMANTIC', result: { query: '', mode: 'hybrid-int8', latencyMs: 1, hits: [] } }
+    );
+    await client.querySemantic(QUERY, 3, INDEX);
+    expect(spawned).toHaveLength(1);
+    expect(spawned[0].terminated).toBe(true);
+    expect(respawned).toHaveLength(1);
+    expect(respawned[0].received).toEqual(['INIT', 'QUERY_SEMANTIC']);
+    client.suspendAndTerminate();
+  });
+
+  it('returns no hits instead of throwing when the index cannot be loaded', async () => {
+    vi.stubGlobal('Worker', undefined);
+    vi.stubGlobal('fetch', vi.fn(async () => { throw new TypeError('Failed to fetch'); }));
+    const client = new EdgeAiWorkerClient();
+    const res = await client.querySemantic(QUERY, 3);
+    expect(res.hits).toEqual([]);
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('', { status: 404 })));
+    expect((await client.querySemantic(QUERY, 3)).hits).toEqual([]);
   });
 });

@@ -128,6 +128,9 @@ function QuickReviewPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [semanticHits, setSemanticHits] = useState<SemanticHit[]>([]);
   const [searchLatency, setSearchLatency] = useState<number | null>(null);
+  // Search runs on every keystroke and answers can arrive out of order (Worker start-up): only the
+  // latest query may write the results.
+  const searchSeq = useRef(0);
   const questionStartRef = useRef<number>(Date.now());
 
   const loadSession = async (nextSubject: SubjectFilter = subject) => {
@@ -372,6 +375,7 @@ function QuickReviewPage() {
 
   const handleSemanticSearch = async (value: string) => {
     setSearchQuery(value);
+    const seq = ++searchSeq.current;
     if (!edgeAiEnabled || value.trim().length < 2) {
       setSemanticHits([]);
       setSearchLatency(null);
@@ -379,10 +383,13 @@ function QuickReviewPage() {
     }
     try {
       const res = await workerClient.querySemantic(value.trim(), 4);
+      if (seq !== searchSeq.current) return;
       setSemanticHits(res.hits);
       setSearchLatency(res.latencyMs);
     } catch {
+      if (seq !== searchSeq.current) return;
       setSemanticHits([]);
+      setSearchLatency(null);
     }
   };
 
