@@ -1,4 +1,14 @@
 import { beforeEach, describe, expect, it } from 'vitest';
+import rootSrc from '../routes/__root.tsx?raw';
+import studentSrc from '../routes/student.tsx?raw';
+import reviewSrc from '../routes/review.tsx?raw';
+import {
+  STUDY_HUB_TABS,
+  buildPrimaryNavItems,
+  countDueReviewCards,
+  normalizeStudyHubTab,
+  validateStudyHubSearch
+} from './studyHubNav';
 import {
   STUDENT_EXAM_PRESETS,
   buildDailyFiveMinMission,
@@ -259,5 +269,97 @@ describe('Student Study Hub — 4-Milestone Exam Generator, 5-Exam Quota & Reten
     expect(sovTrap).toBeDefined();
     expect(sovTrap!.leftPoints.join(' ')).toContain('Đà Nẵng');
     expect(sovTrap!.rightPoints.join(' ')).toContain('Khánh Hòa');
+  });
+
+  it('consolidates student top navbar to 3 items without standalone Ôn tập 5 phút and provides 3 study hub tabs with URL sync', () => {
+    const studentNav = buildPrimaryNavItems('student', {
+      enableAdaptiveReview: true,
+      enablePracticeHub: true,
+      enableTeacherCopilot: true
+    });
+
+    expect(studentNav).toEqual([
+      { to: '/student', label: 'Bài đã học' },
+      { to: '/atlas', label: 'Atlas Việt Nam' },
+      { to: '/review', label: 'Tổng hợp & Luyện đề' }
+    ]);
+    expect(studentNav.some((item) => /Ôn tập( nhanh)? 5 phút/i.test(item.label))).toBe(false);
+
+    const teacherNav = buildPrimaryNavItems('teacher', {
+      enableAdaptiveReview: true,
+      enablePracticeHub: true,
+      enableTeacherCopilot: true
+    });
+    expect(teacherNav.map((item) => item.label)).toEqual([
+      'Quản lý bài giảng',
+      'Atlas Việt Nam',
+      'Tổng hợp & Luyện đề',
+      'Teacher Co-Pilot'
+    ]);
+
+    // 3 horizontal peer tabs inside /review
+    expect(STUDY_HUB_TABS.map((t) => ({ id: t.id, label: t.label }))).toEqual([
+      { id: 'summary', label: 'Sổ tay kiến thức' },
+      { id: 'quick', label: 'Ôn tập nhanh 5 phút' },
+      { id: 'exams', label: 'Đấu trường 5 đề mẫu' }
+    ]);
+
+    // URL `?tab=` normalization & validation for smooth tab switching & deep-link return
+    expect(normalizeStudyHubTab(undefined)).toBe('summary');
+    expect(normalizeStudyHubTab('invalid')).toBe('summary');
+    expect(normalizeStudyHubTab('summary')).toBe('summary');
+    expect(normalizeStudyHubTab('quick')).toBe('quick');
+    expect(normalizeStudyHubTab('exams')).toBe('exams');
+
+    expect(validateStudyHubSearch({})).toEqual({});
+    expect(validateStudyHubSearch({ tab: 'quick' })).toEqual({ tab: 'quick' });
+    expect(validateStudyHubSearch({ tab: 'exams' })).toEqual({ tab: 'exams' });
+    expect(validateStudyHubSearch({ tab: 'summary' })).toEqual({ tab: 'summary' });
+    expect(validateStudyHubSearch({ tab: 'unknown' })).toEqual({});
+
+    // Due badge count reflects FSRS due / decaying cards accurately
+    const now = new Date('2026-12-15T12:00:00Z');
+    expect(countDueReviewCards({}, now)).toBe(0);
+    expect(
+      countDueReviewCards(
+        {
+          fresh: {
+            reps: 2,
+            stability: 14,
+            lastReviewedAt: '2026-12-15T10:00:00Z',
+            dueAt: '2026-12-25T10:00:00Z'
+          },
+          overdue: {
+            reps: 1,
+            stability: 0.5,
+            lastReviewedAt: '2026-12-10T10:00:00Z',
+            dueAt: '2026-12-11T10:00:00Z'
+          },
+          decaying: {
+            reps: 2,
+            stability: 0.4,
+            lastReviewedAt: '2026-12-12T10:00:00Z',
+            dueAt: '2026-12-20T10:00:00Z'
+          }
+        },
+        now
+      )
+    ).toBe(2);
+
+    // Verify route sources keep navbar & student header deduplicated and zero backdrop-blur
+    expect(rootSrc).not.toMatch(/Ôn tập 5 phút/);
+    expect(rootSrc).toContain('buildPrimaryNavItems');
+    expect(rootSrc).toContain('includeSearch: false');
+
+    expect(studentSrc).not.toMatch(/Ôn tập nhanh 5 phút/);
+    expect(studentSrc).toContain('to="/review"');
+    expect(studentSrc).toContain('overflow-x-clip');
+
+    const reviewCodeOnly = reviewSrc.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '');
+    expect(reviewSrc).toContain('validateSearch: validateStudyHubSearch');
+    expect(reviewSrc).toContain('STUDY_HUB_TABS');
+    expect(reviewSrc).toContain('Ôn nhanh 5 phút hôm nay');
+    expect(reviewSrc).toContain('overflow-x-clip');
+    expect(reviewCodeOnly).not.toMatch(/backdrop-blur|backdrop-filter/i);
   });
 });

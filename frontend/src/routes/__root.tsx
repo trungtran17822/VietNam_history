@@ -3,6 +3,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { currentUser, logout } from '../lib/auth';
 import { isAudioOn, toggleAudio } from '../lib/audio';
 import { isFeatureEnabled } from '../config/featureFlags';
+import { buildPrimaryNavItems } from '../lib/studyHubNav';
 import { deviceSummary, setQuality, togglePresentation, useQuality } from '../lib/prefs';
 import { endTransition, useTransitionState } from '../lib/transition';
 import { Icon, PROTOTYPE_NOTICE } from '../components/ui';
@@ -102,15 +103,11 @@ function Header() {
   const toolsRef = useDismiss(menu === 'tools', close);
   const userRef = useDismiss(menu === 'user', close);
   const hub = user.role === 'teacher' ? '/teacher' : '/student';
-  const nav = [
-    { to: hub, label: user.role === 'teacher' ? 'Quản lý bài giảng' : 'Bài đã học' },
-    { to: '/atlas', label: 'Atlas Việt Nam' },
-    ...(isFeatureEnabled('enablePracticeHub') ? [{ to: '/practice' as const, label: 'Tổng hợp & Luyện đề' }] : []),
-    ...(isFeatureEnabled('enableAdaptiveReview') ? [{ to: '/review' as const, label: 'Ôn tập 5 phút' }] : []),
-    ...(user.role === 'teacher' && isFeatureEnabled('enableTeacherCopilot')
-      ? [{ to: '/copilot' as const, label: 'Teacher Co-Pilot' }]
-      : [])
-  ] as const;
+  const nav = buildPrimaryNavItems(user.role, {
+    enableAdaptiveReview: isFeatureEnabled('enableAdaptiveReview'),
+    enablePracticeHub: isFeatureEnabled('enablePracticeHub'),
+    enableTeacherCopilot: isFeatureEnabled('enableTeacherCopilot')
+  });
 
   return (
     <header id="main-header" className="app-header">
@@ -121,7 +118,12 @@ function Header() {
         </Link>
         <nav className="ml-4 hidden items-center gap-1 md:flex" aria-label="Điều hướng chính">
           {nav.map((item) => (
-            <Link key={item.to} to={item.to} className="nav-link" activeOptions={{ exact: false }}>
+            <Link
+              key={item.to}
+              to={item.to}
+              className="nav-link inline-flex min-h-[44px] items-center"
+              activeOptions={{ exact: false, includeSearch: false }}
+            >
               {item.label}
             </Link>
           ))}
@@ -135,7 +137,14 @@ function Header() {
               <div className="menu-popover" role="menu">
                 <div className="md:hidden">
                   {nav.map((item) => (
-                    <Link key={item.to} to={item.to} className="menu-item no-underline" role="menuitem" onClick={close}>
+                    <Link
+                      key={item.to}
+                      to={item.to}
+                      className="menu-item min-h-[44px] no-underline"
+                      activeOptions={{ exact: false, includeSearch: false }}
+                      role="menuitem"
+                      onClick={close}
+                    >
                       {item.label}
                     </Link>
                   ))}

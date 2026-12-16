@@ -8,6 +8,7 @@ import { isFeatureEnabled } from '../../config/featureFlags';
 import { clusterViewportMarkers } from '@packages/motion-engine/index';
 import illustration from '../../content/atlas/illustration-v2.json';
 import { AtlasDetailModal, Attribution, KindMark, NOTICE, preloadPhotos, ProvinceList, unitTitle } from './AtlasParts';
+import { applyDampedZoom, resolveMaxScale, useDynamicRasterHint } from './atlasTiles';
 import { coverStyle, spotCentre, zoomTransform, type IllustrationManifest } from './illustration';
 import { ARCHIPELAGOS, KIND_LABEL, LANDMARKS, PROVINCES, placeOf, provinceName } from './places';
 import { decodeAtlasState, encodeAtlasState, filterLandmarks, KINDS, searchProvinces, type AtlasSearch, type AtlasState, type Kind } from './search';
@@ -30,6 +31,7 @@ const IMAGE = `${import.meta.env.BASE_URL}atlas/illustration-v2.webp`;
 const CAPTION = 'Ảnh minh hoạ do AI tạo, chưa kiểm duyệt: hình dạng lãnh thổ và vị trí công trình không theo tỉ lệ địa lý.';
 const STRONG = 100;
 const CLUSTER_GAP = 34; // px between two 42 px markers below which they are drawn as one group
+const MAX_ILLUSTRATION_SCALE = resolveMaxScale(false);
 
 type Option = { id: string; name: string; detail: string; kind?: Kind; score: number };
 
@@ -111,6 +113,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   const [clusters, setClusters] = useState<{ id: string; left: string; top: string; ids: string[] }[]>([]);
 
   const [groupOpen, setGroupOpen] = useState<string | null>(null); // the group marker whose list is open
+  const { willChange, beginInteraction, pulseInteraction, endInteraction } = useDynamicRasterHint(120);
   const stageRef = useRef<HTMLDivElement>(null);
   const discRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{ startX: number; startY: number; origX: number; origY: number; moved: boolean } | null>(null);
@@ -202,9 +205,10 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
       const dx = e.clientX - cx;
       const dy = e.clientY - cy;
       const factor = e.deltaY > 0 ? 0.86 : 1.16;
+      pulseInteraction();
 
       setPan((prev) => {
-        const nextScale = Math.max(1, Math.min(4, Number((prev.scale * factor).toFixed(3))));
+        const nextScale = applyDampedZoom(prev.scale, factor, MAX_ILLUSTRATION_SCALE);
         if (nextScale <= 1.05) return { x: 0, y: 0, scale: 1 };
         const ratio = nextScale / prev.scale;
         const maxPanX = (rect.width * (nextScale - 1)) / 2 + 60;
@@ -216,7 +220,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
     };
     el.addEventListener('wheel', onWheel, { passive: false });
     return () => el.removeEventListener('wheel', onWheel);
-  }, [place]);
+  }, [place, pulseInteraction]);
 
   useEffect(() => {
     if (!place && pan.scale === 1 && pan.x === 0 && pan.y === 0) return;
@@ -305,6 +309,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
         className="relative flex h-full w-full items-center justify-center overflow-hidden [container-type:size] cursor-grab active:cursor-grabbing"
         onPointerDown={(e) => {
           if ((e.target as HTMLElement).closest('button, input, aside, [role="dialog"]')) return;
+          beginInteraction();
           dragRef.current = { startX: e.clientX, startY: e.clientY, origX: pan.x, origY: pan.y, moved: false };
           liveRef.current = { ...pan };
           (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
@@ -332,11 +337,13 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
           if (liveRef.current) setPan(liveRef.current);
           liveRef.current = null;
           dragRef.current = null;
+          endInteraction();
         }}
         onPointerCancel={() => {
           if (liveRef.current) setPan(liveRef.current);
           liveRef.current = null;
           dragRef.current = null;
+          endInteraction();
         }}
       >
         {/* Oversized Full-Viewport Bronze Drum Pedestal (115vh x 115vh) + 88% Bright Inner Sea & Crisp Map */}
@@ -346,6 +353,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
           style={{
             transform: discTransform,
             boxShadow: '0 36px 70px rgba(0,0,0,0.85)',
+            willChange,
           }}
         >
           {/* Layer 1: Bright Uniform Sea-Blue Basin (88% of drum diameter, thin 1.5px bronze border, zero dark edge shadow) */}
@@ -363,6 +371,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
                 width: `${((MANIFEST.size[0] / MANIFEST.size[1]) * 92).toFixed(2)}%`,
                 transform: mapZoom ?? 'scale(1) translate(0%, 0%)',
                 transition: 'transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
+                willChange,
               }}
             >
               <img
@@ -378,6 +387,20 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
                 fetchPriority="high"
                 draggable={false}
               />
+              {pan.scale >= 1.8 && (
+                <svg
+                  className="pointer-events-none absolute inset-0 h-full w-full"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <pattern id="atlas-illu-grain" width="12" height="12" patternUnits="userSpaceOnUse">
+                      <path d="M0 6 Q3 4 6 6 T12 6" fill="none" stroke="#fff7d6" strokeWidth="0.45" strokeOpacity="0.4" />
+                      <circle cx="4" cy="9" r="0.4" fill="#0B3B59" fillOpacity="0.28" />
+                    </pattern>
+                  </defs>
+                  <rect width="100%" height="100%" fill="url(#atlas-illu-grain)" opacity="0.08" />
+                </svg>
+              )}
               <div className="absolute inset-0 h-full w-full">
                 {MANIFEST.spots.map((s) => {
                   const c = spotCentre(MANIFEST, s),
