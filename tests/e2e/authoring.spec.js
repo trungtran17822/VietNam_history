@@ -28,8 +28,8 @@ test('a blank lesson gets a variable in the form and runs all 6 stages with its 
   await page.getByLabel('Tài liệu').first().fill('SGK Lịch sử 9 · Chân trời sáng tạo');
   await page.click('[data-editor-tab="questions"]');
   await page.click('#btn-add-question');
-  await page.getByLabel('Đáp án 1').fill('Phương án đúng');
-  await page.getByLabel('Đáp án 2').fill('Phương án nhiễu');
+  await page.getByLabel('Đáp án 1', { exact: true }).fill('Phương án đúng');
+  await page.getByLabel('Đáp án 2', { exact: true }).fill('Phương án nhiễu');
 
   await page.click('[data-editor-tab="variables"]');
   await page.click('#btn-add-variable');
