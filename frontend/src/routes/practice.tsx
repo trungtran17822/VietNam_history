@@ -290,6 +290,7 @@ function PracticeHubPage() {
           </div>
           <Link
             to="/review"
+            search={{ tab: 'quick' }}
             className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 rounded-xl border border-[#E6C77A]/50 bg-white/10 px-4 py-2 text-xs font-semibold text-[#E6C77A] no-underline transition-colors hover:bg-[#E6C77A] hover:text-[#0A2920]"
           >
             <BookOpen className="h-4 w-4" aria-hidden="true" />

@@ -1,9 +1,15 @@
-// Teacher lesson editor (#/lesson/<id>/edit): content, questions, the variables & coefficients
-// form, the 3D scene and private notes, with undo/redo and zod validation before every save.
+// Teacher lesson editor (#/lesson/<id>/edit): 2-column HITL Draft Review + Verification Gate
+// by default, with a 1-click toggle to Advanced 5-tab editing (content, questions, variables,
+// 3D scene/timeline, notes) sharing unified undo/redo history and zod validation.
 import { Link, useNavigate } from '@tanstack/react-router';
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { CAMERA_PRESETS, TERRAINS, isTimelineMode, modeLabel, playabilityIssues, validateLesson, type Section, type Status } from '../lib/lesson-schema';
 import { canPublish, verificationFindings } from '../lib/verification';
+import {
+  loadMasterGlossary,
+  runDraftVerificationGate,
+  type MasterGlossary
+} from '../lib/autoLessonDraftEngine';
 import { exportLessonDocx, exportLessonPdf } from '../lib/docx-export';
 import { saveLesson, type AppLesson } from '../lib/storage';
 import type { SilkMapScene } from '../scene/silk-map';
@@ -11,6 +17,10 @@ import { normalizeCounts } from '../scene/counts';
 import { CAMERA_LABELS, Player, ScenePlayer } from './Player';
 import { Field, Icon, Modal, StatusChip } from './ui';
 import { VariablesEditor, type Edit } from './VariablesEditor';
+
+const LazyDraftReviewWorkspace = lazy(() =>
+  import('./teacher-draft/DraftReviewWorkspace').then((m) => ({ default: m.DraftReviewWorkspace }))
+);
 
 const HISTORY_LIMIT = 25;
 const COALESCE_MS = 900;
@@ -36,23 +46,53 @@ function useHistory(initial: AppLesson) {
 }
 
 const TABS = [['content', 'Nội dung'], ['questions', 'Câu hỏi'], ['variables', 'Biến số & hệ số'], ['scene', 'Sa bàn 3D'], ['notes', 'Ghi chú']] as const;
-type Tab = (typeof TABS)[number][0];
+export type EditorTabId = (typeof TABS)[number][0];
+export type EditorFlowMode = 'review' | 'advanced';
+type Tab = EditorTabId;
 type SceneLesson = AppLesson & Required<Pick<AppLesson, 'simulation' | 'factions'>>;
 
-export function Editor({ initial, teacher }: { initial: AppLesson; teacher: string }) {
+export function Editor({
+  initial,
+  teacher,
+  initialFlow = 'review',
+  initialTab = 'content'
+}: {
+  initial: AppLesson;
+  teacher: string;
+  initialFlow?: EditorFlowMode;
+  initialTab?: EditorTabId;
+}) {
   const navigate = useNavigate();
   const { lesson, edit, undo, redo, reset, canUndo, canRedo } = useHistory(initial);
-  const [tab, setTab] = useState<Tab>('content');
+  const [workspaceMode, setWorkspaceMode] = useState<EditorFlowMode>(initialFlow);
+  const [tab, setTab] = useState<Tab>(initialTab);
+  const [glossary, setGlossary] = useState<MasterGlossary | null>(null);
   const [message, setMessage] = useState<{ text: string; tone: 'ok' | 'warn' } | null>(null);
   const [confirmPublish, setConfirmPublish] = useState(false);
   const [savedJson, setSavedJson] = useState(() => JSON.stringify(initial));
+
+  useEffect(() => {
+    let alive = true;
+    loadMasterGlossary()
+      .then((g) => {
+        if (alive) setGlossary(g);
+      })
+      .catch(() => {
+        // Fallback safely to canonical chronology rules if glossary unavailable
+      });
+    return () => {
+      alive = false;
+    };
+  }, []);
+
   const issues = useMemo(() => validateLesson(lesson), [lesson]);
   const hints = useMemo(() => playabilityIssues(lesson), [lesson]);
-  // CS-02: the Verification Gate. An intake draft is checked strictly (its supplied text is the whole corpus);
-  // a bundled lesson's ungrounded years are a warning the teacher reads and confirms.
+  // CS-02 + Unified Deterministic Verification Gate (sovereignty lock, chronology, stage sources, questions)
   const gate = useMemo(() => verificationFindings(lesson, { strictYears: Boolean(lesson.sourceReview) }), [lesson]);
   const gateErrors = gate.filter((f) => f.level === 'error');
   const gateWarnings = gate.filter((f) => f.level === 'warning');
+  const draftReport = useMemo(() => runDraftVerificationGate(lesson, glossary), [lesson, glossary]);
+  const publishAllowed = draftReport.canPublish && canPublish(gate);
   const dirty = JSON.stringify(lesson) !== savedJson;
   // Timeline-mode lessons have no table: their "scene" tab edits the timeline events instead.
   const timeline = isTimelineMode(lesson) || !lesson.simulation || !lesson.factions;
@@ -86,10 +126,16 @@ export function Editor({ initial, teacher }: { initial: AppLesson; teacher: stri
       window.alert('Bài nháp đang có thông tin chờ đối chiếu. Hãy mở nguồn tham khảo và xác nhận đã kiểm tra trước khi phát hành.');
       return;
     }
-    // CS-02: the Verification Gate blocks publishing while a finding is an error.
-    if (!canPublish(gate)) {
-      setMessage({ text: `Chưa phát hành được: ${gateErrors.length} mục cần sửa (xem “Kiểm duyệt nội dung” bên dưới).`, tone: 'warn' });
-      document.getElementById('verification-gate')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (!publishAllowed) {
+      const blockerCount = Math.max(draftReport.blockers.length, gateErrors.length);
+      setMessage({
+        text: `Chưa phát hành được: còn ${blockerCount} cờ đỏ cần xử lý trong Cổng kiểm duyệt.`,
+        tone: 'warn'
+      });
+      (document.getElementById('verification-gate-panel') ?? document.getElementById('verification-gate'))?.scrollIntoView({
+        behavior: 'smooth',
+        block: 'center'
+      });
       return;
     }
     setConfirmPublish(true);
@@ -103,13 +149,25 @@ export function Editor({ initial, teacher }: { initial: AppLesson; teacher: stri
     });
 
   return (
-    <main id="view-teacher-editor" className="app-view active mx-auto max-w-[90rem] px-4 pb-16 pt-4">
+    <main id="view-teacher-editor" className="app-view active mx-auto max-w-[90rem] overflow-x-clip px-4 pb-16 pt-4">
       <div className="classroom-editor-bar sticky top-16 z-20 -mx-4 border-b border-rule px-4 py-3">
         <div className="editor-identity">
           <Link to="/teacher" id="btn-editor-back" className="btn btn-quiet btn-sm -ml-2"><Icon name="back" /> Quản lý</Link>
           <div className="min-w-0 flex-1">
             <h1 className="classroom-editor-title">{lesson.title || 'Bài chưa đặt tên'}</h1>
-            <p className="flex items-center gap-2 t-xs muted"><StatusChip status={lesson.status} /> {dirty ? 'Có thay đổi chưa lưu' : 'Đã lưu'}</p>
+            <p className="flex flex-wrap items-center gap-2 t-xs muted">
+              <StatusChip status={lesson.status} />
+              <span>{dirty ? 'Có thay đổi chưa lưu' : 'Đã lưu'}</span>
+              <span
+                className={`rounded-full px-2 py-0.5 font-semibold ${
+                  publishAllowed
+                    ? 'bg-emerald-100 text-emerald-900'
+                    : 'bg-[#FBF0E8] text-[#9E2A22]'
+                }`}
+              >
+                {publishAllowed ? 'Sẵn sàng phát hành' : `${draftReport.blockers.length} cờ đỏ chặn phát hành`}
+              </span>
+            </p>
           </div>
         </div>
         <div className="editor-controls">
@@ -119,14 +177,65 @@ export function Editor({ initial, teacher }: { initial: AppLesson; teacher: stri
             <button type="button" id="btn-editor-preview-student" aria-label="Xem như học sinh" className="btn btn-secondary btn-sm" onClick={() => save() && navigate({ to: '/lesson/$id/preview', params: { id: lesson.id } })}><Icon name="eye" /> <span className="hidden md:inline">Xem như học sinh</span></button>
             <button type="button" id="btn-editor-export-docx" aria-label="Xuất Word" className="btn btn-quiet btn-sm" onClick={() => exportLessonDocx(lesson)} title="Tải bài học về dạng Word (.docx), gồm cả nội dung chưa lưu"><Icon name="download" /> <span className="hidden lg:inline">Word</span></button>
             <button type="button" id="btn-editor-export-pdf" aria-label="Xuất PDF" className="btn btn-quiet btn-sm" onClick={() => exportLessonPdf(lesson)} title="Mở hộp thoại in, chọn “Lưu thành PDF”"><Icon name="download" /> <span className="hidden lg:inline">PDF</span></button>
+            <button
+              type="button"
+              id="btn-toggle-advanced-editor"
+              aria-pressed={workspaceMode === 'advanced'}
+              className={`btn btn-sm min-h-[44px] ${workspaceMode === 'advanced' ? 'btn-primary' : 'btn-secondary'}`}
+              onClick={() => setWorkspaceMode((m) => (m === 'advanced' ? 'review' : 'advanced'))}
+            >
+              <Icon name="sliders" />{' '}
+              <span>{workspaceMode === 'advanced' ? 'Về duyệt nhanh' : 'Chỉnh sửa nâng cao (5 tab)'}</span>
+            </button>
           </div>
           <div className="editor-publishing">
             <button type="button" id="btn-editor-save-draft" className="btn btn-secondary btn-sm" onClick={() => save('Nháp')}>Lưu nháp</button>
             <button type="button" id="btn-editor-schedule" className="btn btn-secondary btn-sm" onClick={() => save('Đã lên lịch')}>Lên lịch</button>
-            <button type="button" id="btn-editor-publish" className="btn btn-primary btn-sm" onClick={requestPublish}>Phát hành</button>
+            <button
+              type="button"
+              id="btn-editor-publish"
+              className="btn btn-primary btn-sm"
+              disabled={!publishAllowed}
+              title={
+                publishAllowed
+                  ? 'Phát hành bài giảng cho học sinh'
+                  : `Đang khóa phát hành: còn ${draftReport.blockers.length} cờ đỏ trong Cổng kiểm duyệt`
+              }
+              onClick={requestPublish}
+            >
+              Phát hành
+            </button>
           </div>
         </div>
         {message && <p className={`mt-2 t-sm ${message.tone === 'ok' ? 'text-ok' : 'text-warn'}`} role="status">{message.text}</p>}
+      </div>
+
+      {/* 3-Step Flow Progress Strip */}
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#C8A96A]/65 bg-[#F7F3EA] px-4 py-2.5 text-xs">
+        <ol className="flex flex-wrap items-center gap-2 font-semibold" aria-label="Tiến trình soạn bài 3 bước">
+          <li className="inline-flex items-center gap-1 rounded-full border border-emerald-700/30 bg-emerald-50 px-2.5 py-1 text-emerald-900">
+            <span className="font-mono font-bold">1.</span> Đưa ý tưởng / Giáo án
+          </li>
+          <li className="inline-flex items-center gap-1 rounded-full bg-[#0A2920] px-2.5 py-1 text-[#E6C77A]">
+            <span className="font-mono font-bold">2.</span> Duyệt bản nháp
+          </li>
+          <li
+            className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 ${
+              lesson.status === 'Đã dạy'
+                ? 'bg-emerald-700 text-white'
+                : publishAllowed
+                  ? 'border border-[#0A2920]/30 bg-white text-[#0A2920]'
+                  : 'border border-[#C8A96A]/60 bg-white/60 text-[#6B6256]'
+            }`}
+          >
+            <span className="font-mono font-bold">3.</span> Xuất bản
+          </li>
+        </ol>
+        {!publishAllowed && (
+          <p className="font-semibold text-[#9E2A22]">
+            Nút Phát hành đang khóa: xử lý {draftReport.blockers.length} cờ đỏ để mở khóa.
+          </p>
+        )}
       </div>
 
       {lesson.sourceReview && (
@@ -163,41 +272,63 @@ export function Editor({ initial, teacher }: { initial: AppLesson; teacher: stri
 
       <ReviewFlags lesson={lesson} />
 
-      {/* CS-02: the Verification Gate's findings, shown before publishing. */}
-      {(gateErrors.length > 0 || gateWarnings.length > 0) && (
-        <section id="verification-gate" className={`card mt-4 p-4 ${gateErrors.length ? 'bg-warn-tint' : ''}`} aria-label="Kiểm duyệt nội dung" aria-live="polite">
-          <h2 className="font-sans t-base font-semibold">
-            {gateErrors.length ? `Kiểm duyệt nội dung: ${gateErrors.length} mục chặn phát hành` : `Kiểm duyệt nội dung: ${gateWarnings.length} mục cần lưu ý`}
-          </h2>
-          <p className="mt-1 t-sm muted">Đối chiếu nguồn, niên đại và tên địa danh chủ quyền trước khi phát hành cho học sinh.</p>
-          <ul className="mt-2 flex flex-col gap-1.5 t-sm">
-            {[...gateErrors, ...gateWarnings].map((f, i) => (
-              <li key={i} className="flex gap-2">
-                <span className={`mt-0.5 inline-block h-2 w-2 flex-none rounded-full ${f.level === 'error' ? 'bg-[var(--color-action)]' : 'bg-[var(--color-warn)]'}`} aria-hidden="true" />
-                <span><strong>{f.where}:</strong> {f.message}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      {workspaceMode === 'review' ? (
+        <Suspense
+          fallback={
+            <div className="mt-5 rounded-2xl border border-[#C8A96A] bg-[#F7F3EA] p-8 text-center text-sm text-[#0A2920]">
+              Đang tải không gian duyệt bản nháp…
+            </div>
+          }
+        >
+          <LazyDraftReviewWorkspace
+            lesson={lesson}
+            edit={edit}
+            report={draftReport}
+            onOpenAdvancedTab={(nextTab) => {
+              setTab(nextTab);
+              setWorkspaceMode('advanced');
+            }}
+          />
+        </Suspense>
+      ) : (
+        <>
+          {/* CS-02: the Verification Gate's findings, shown before publishing in Advanced mode. */}
+          {(gateErrors.length > 0 || gateWarnings.length > 0) && (
+            <section id="verification-gate" className={`card mt-4 p-4 ${gateErrors.length ? 'bg-warn-tint' : ''}`} aria-label="Kiểm duyệt nội dung" aria-live="polite">
+              <h2 className="font-sans t-base font-semibold">
+                {gateErrors.length ? `Kiểm duyệt nội dung: ${gateErrors.length} mục chặn phát hành` : `Kiểm duyệt nội dung: ${gateWarnings.length} mục cần lưu ý`}
+              </h2>
+              <p className="mt-1 t-sm muted">Đối chiếu nguồn, niên đại và tên địa danh chủ quyền trước khi phát hành cho học sinh.</p>
+              <ul className="mt-2 flex flex-col gap-1.5 t-sm">
+                {[...gateErrors, ...gateWarnings].map((f, i) => (
+                  <li key={i} className="flex gap-2">
+                    <span className={`mt-0.5 inline-block h-2 w-2 flex-none rounded-full ${f.level === 'error' ? 'bg-[var(--color-action)]' : 'bg-[var(--color-warn)]'}`} aria-hidden="true" />
+                    <span><strong>{f.where}:</strong> {f.message}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
-      <div className="tabs mt-5" role="tablist">
-        {TABS.map(([id, label]) => (
-          <button key={id} type="button" role="tab" className="tab" aria-selected={tab === id} data-editor-tab={id} onClick={() => setTab(id)}>{id === 'scene' && timeline ? 'Trục thời gian' : label}</button>
-        ))}
-      </div>
-      <div className="pt-5" role="tabpanel">
-        {tab === 'content' && <ContentTab lesson={lesson} edit={edit} />}
-        {tab === 'questions' && <QuestionsTab lesson={lesson} edit={edit} />}
-        {tab === 'variables' && <VariablesEditor lesson={lesson} edit={edit} />}
-        {tab === 'scene' && (timeline ? <TimelineTab lesson={lesson} edit={edit} /> : <SceneTab lesson={lesson as SceneLesson} edit={edit} />)}
-        {tab === 'notes' && (
-          <div className="grid max-w-4xl gap-6">
-            <Field label="Ghi chú giảng dạy (chỉ giáo viên thấy)"><textarea className="field" rows={8} value={lesson.privateNotes} onChange={(e) => edit('notes', (d) => void (d.privateNotes = e.target.value))} /></Field>
-            <ListEditor label="Ghi chú chính cho học sinh" items={lesson.keyNotes} onChange={(items, key) => edit(key, (d) => void (d.keyNotes = items))} addLabel="Thêm ghi chú" />
+          <div className="tabs mt-5" role="tablist">
+            {TABS.map(([id, label]) => (
+              <button key={id} type="button" role="tab" className="tab" aria-selected={tab === id} data-editor-tab={id} onClick={() => setTab(id)}>{id === 'scene' && timeline ? 'Trục thời gian' : label}</button>
+            ))}
           </div>
-        )}
-      </div>
+          <div className="pt-5" role="tabpanel">
+            {tab === 'content' && <ContentTab lesson={lesson} edit={edit} />}
+            {tab === 'questions' && <QuestionsTab lesson={lesson} edit={edit} />}
+            {tab === 'variables' && <VariablesEditor lesson={lesson} edit={edit} />}
+            {tab === 'scene' && (timeline ? <TimelineTab lesson={lesson} edit={edit} /> : <SceneTab lesson={lesson as SceneLesson} edit={edit} />)}
+            {tab === 'notes' && (
+              <div className="grid max-w-4xl gap-6">
+                <Field label="Ghi chú giảng dạy (chỉ giáo viên thấy)"><textarea className="field" rows={8} value={lesson.privateNotes} onChange={(e) => edit('notes', (d) => void (d.privateNotes = e.target.value))} /></Field>
+                <ListEditor label="Ghi chú chính cho học sinh" items={lesson.keyNotes} onChange={(items, key) => edit(key, (d) => void (d.keyNotes = items))} addLabel="Thêm ghi chú" />
+              </div>
+            )}
+          </div>
+        </>
+      )}
 
       <Modal
         id="modal-confirm-publish"
@@ -207,7 +338,7 @@ export function Editor({ initial, teacher }: { initial: AppLesson; teacher: stri
         footer={
           <>
             <button type="button" className="btn btn-secondary" onClick={() => setConfirmPublish(false)}>Chưa phát hành</button>
-            <button type="button" id="btn-confirm-publish-submit" className="btn btn-primary" onClick={() => (canPublish(gate) ? save('Đã dạy') && setConfirmPublish(false) : (setConfirmPublish(false), requestPublish()))}>Đồng ý phát hành</button>
+            <button type="button" id="btn-confirm-publish-submit" className="btn btn-primary" onClick={() => (publishAllowed ? save('Đã dạy') && setConfirmPublish(false) : (setConfirmPublish(false), requestPublish()))}>Đồng ý phát hành</button>
           </>
         }
       >

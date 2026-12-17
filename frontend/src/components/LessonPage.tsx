@@ -18,6 +18,11 @@ import {
 import { QuizQuestions } from './QuizQuestions';
 import { Player, type SceneHandle } from './Player';
 import { DongSonWatermark, Icon, Modal, StatusChip } from './ui';
+import {
+  STUDY_HUB_TABS,
+  clearRemediationReturnTab,
+  readRemediationReturnTab
+} from '../lib/studyHubNav';
 
 const LazyOfflinePackControl = lazy(() =>
   import('./OfflinePackControl').then((m) => ({ default: m.OfflinePackControl }))
@@ -200,6 +205,13 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
 
   const hasAtlasLinks = Boolean(lesson.atlasPlaceIds?.length);
   const showingFullBleedPov = timeline || visualMode === 'pov';
+  const remediationReturnTab = useMemo(
+    () => (mode === 'student' ? readRemediationReturnTab() : null),
+    [mode, lesson.id]
+  );
+  const remediationReturnLabel = remediationReturnTab
+    ? STUDY_HUB_TABS.find((t) => t.id === remediationReturnTab)?.label ?? 'Tổng hợp & Luyện đề'
+    : null;
 
   const handleJumpTo3DPhase = (phaseIndex: number) => {
     const clamped = Math.max(0, Math.min(Math.max(0, sections.length - 1), phaseIndex));
@@ -246,6 +258,16 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
             <span>{chapterMeta.shortLabel}</span>
             <span aria-hidden="true" className="text-[#C8A96A]/70">→</span>
             <span className="font-mono font-semibold text-[#E6C77A]">{badgeCode}</span>
+            {remediationReturnTab && remediationReturnLabel && (
+              <Link
+                to="/review"
+                search={{ tab: remediationReturnTab }}
+                onClick={() => clearRemediationReturnTab()}
+                className="ml-auto inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#C8A96A]/75 bg-[#0A2920] px-3 py-1.5 text-xs font-semibold text-[#E6C77A] no-underline hover:bg-[#133b2e]"
+              >
+                <Icon name="back" /> Quay lại {remediationReturnLabel}
+              </Link>
+            )}
           </nav>
 
           {/* Era & Mode Pill Strip */}

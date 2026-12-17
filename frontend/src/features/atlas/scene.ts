@@ -1,4 +1,4 @@
-// ON HOLD ("tạm thời"): the atlas page now shows the AI illustration (IllustrationAtlas.tsx) and no route imports this file or
+// ON HOLD: the Atlas route uses the 2D map. No route imports this file or
 // three.js. Kept, with AtlasView.tsx and public/atlas/terrain.png, for when the 3D map returns.
 // VietnamAtlasScene: the 3D atlas of Viet Nam (34 province-level units, relief, Hoàng Sa and
 // Trường Sa, landmarks). Framework-agnostic: give it a container element, it owns a canvas and an
@@ -12,6 +12,7 @@ import {
 } from 'three';
 import { MapControls } from 'three/examples/jsm/controls/MapControls.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import BBOX from '../../content/atlas/viewport.json';
 import topoJson from '../../content/atlas/provinces.topo.json';
 import landmarkJson from '../../content/atlas/landmarks.json';
 import { KIND_COLORS } from './places';
@@ -26,8 +27,6 @@ export interface AtlasSceneOptions {
   assetBase?: string;
 }
 
-// Must match scripts/atlas/build-terrain.mjs.
-const BBOX = { west: 101.5, east: 117.5, south: 7, north: 24 };
 const MAX_H = 3200;
 const LAT0 = (BBOX.north + BBOX.south) / 2;
 const KX = Math.cos((LAT0 * Math.PI) / 180);

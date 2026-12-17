@@ -3,6 +3,7 @@ import { RouterProvider, createHashHistory, createRouter } from '@tanstack/react
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { isFeatureEnabled } from './config/featureFlags';
+import { pageTransitionTypes } from './lib/route-transition';
 import { initStorage } from './lib/storage';
 import { routeTree } from './routeTree.gen';
 import './styles.css';
@@ -34,13 +35,15 @@ function tolerateSkippedViewTransitions() {
 tolerateSkippedViewTransitions();
 
 // Page changes run inside document.startViewTransition (styles.css "Route transitions"); search-only
-// changes such as the atlas query do not, so the map never freezes behind a snapshot.
+// changes such as the atlas query do not, so the map never freezes behind a snapshot. Changes into or
+// out of the atlas skip it too: capturing the relief map takes seconds without GPU raster
+// (lib/route-transition.ts).
 const router = createRouter({
   routeTree,
   history: createHashHistory(),
   defaultPreload: 'intent',
   scrollRestoration: true,
-  defaultViewTransition: { types: ({ pathChanged }) => (pathChanged ? ['page'] : false) }
+  defaultViewTransition: { types: pageTransitionTypes }
 });
 declare module '@tanstack/react-router' {
   interface Register {

@@ -6,7 +6,7 @@ import { KINDS, type BattleEvent, type Kind, type Landmark, type Province, type 
 
 export const LANDMARKS = COMPILED_ATLAS.landmarks as unknown as Landmark[];
 export const PROVINCES = [...COMPILED_ATLAS.provinces].sort((a, b) => a.name.localeCompare(b.name, 'vi')) as unknown as Province[];
-export const REGIONS = ['Bắc Bộ', 'Trung Bộ', 'Nam Bộ'];
+export const REGIONS: string[] = [...new Set(COMPILED_ATLAS.provinces.map(p => p.region))];
 
 export interface Archipelago {
   id: string;

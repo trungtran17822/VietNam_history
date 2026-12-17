@@ -29,6 +29,7 @@ async function ensureDrawerExpanded(page) {
 }
 
 test('atlas: the illustration, hotspots, labels and no 3D', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('ff_enableAtlasRelief', '0'));
   const errors = [], requests = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('request', (r) => requests.push(r.url()));
@@ -76,6 +77,7 @@ test('atlas: the illustration, hotspots, labels and no 3D', async ({ page }) => 
 });
 
 test('atlas: a hotspot opens its detail modal, and Toàn đồ opens the full-map lightbox', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('ff_enableAtlasRelief', '0'));
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await login(page, 'teacher');
@@ -107,14 +109,14 @@ test('atlas: any id opens a modal; unknown id does not crash', async ({ page }) 
   await login(page, 'teacher');
   await page.goto('/#/atlas?place=ha-noi');
   await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Hà Nội');
-  await expect(page.locator('.atlas-hot[aria-current="true"]')).toHaveCount(0);
+  await expect(page.locator('.aw-pin[data-id="ha-noi"]')).toHaveAttribute('aria-current', 'location');
 
   await page.goto('/#/atlas?place=ngoc-hoi');
   await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Đồn Ngọc Hồi');
 
   await page.goto('/#/atlas?place=truong-sa');
   await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Quần đảo Trường Sa');
-  await expect(hot(page, 'truong-sa')).toHaveAttribute('aria-current', 'true');
+  await expect(page.locator('.aw-arch[data-id="truong-sa"]')).toHaveAttribute('aria-current', 'location');
 
   await page.goto('/#/atlas?place=khong-co-id');
   await expect(page.locator('#view-atlas')).toBeVisible();
@@ -125,12 +127,14 @@ test('atlas: a shared link opens its place after signing in', async ({ page }) =
   await page.goto('/#/atlas?place=truong-sa');
   await page.getByRole('button', { name: 'Điền tài khoản mẫu' }).click();
   await page.locator('#btn-submit-login').click();
-  await page.locator('#btn-skip-transition').click();
+  // A fast device can finish the transition before Playwright clicks Skip.
+  await page.locator('#btn-skip-transition').click({ timeout: 2500 }).catch(() => {});
   await expect(page).toHaveURL(/#\/atlas\?place=truong-sa$/);
   await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Quần đảo Trường Sa');
 });
 
 test('atlas: search and chips filter the list and light the hotspots; URL state round-trips', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('ff_enableAtlasRelief', '0'));
   await login(page, 'teacher');
   await page.goto('/#/atlas');
   await ensureDrawerExpanded(page);
@@ -208,6 +212,7 @@ test('atlas: a student only sees lessons that are published to students', async 
 });
 
 test('atlas: the picture stays in view and no page scrolls sideways', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('ff_enableAtlasRelief', '0'));
   await login(page, 'teacher');
   await page.goto('/#/atlas');
   await expect(page.locator('.atlas-picture')).toBeVisible();
@@ -234,4 +239,70 @@ test('atlas: a place photo is local, credited, and shows with the network blocke
   // The credit (author and licence) is part of the licence.
   await expect(dialog.getByText(/Ảnh: .+ · .+ ·/)).toBeVisible();
   expect(errors).toEqual([]);
+});
+
+test('atlas relief: full map and both archipelagos fit the viewport, including on phones', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await login(page, 'teacher');
+  await page.goto('/#/atlas');
+  const map = page.locator('.aw-land');
+  await expect(map).toBeVisible();
+  await expect(map.locator('img')).toHaveCount(2);
+  await expect(page.locator('.aw-credit')).toBeInViewport();
+  await expect.poll(() => map.locator('img').evaluateAll(imgs => imgs.every(img => img.naturalWidth > 0))).toBe(true);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  const labels = [];
+  for (const name of ['Quần đảo Hoàng Sa', 'Quần đảo Trường Sa']) {
+    const button = page.getByRole('button', { name, exact: true }).first();
+    await expect(button).toBeInViewport();
+    await expect(button.locator('span')).toHaveText(name);
+    labels.push(await button.locator('span').boundingBox());
+  }
+  expect(labels[0].y + labels[0].height).toBeLessThan(labels[1].y);
+  const box = await map.boundingBox();
+  await page.getByRole('button', { name: 'Phóng to bản đồ' }).click();
+  expect((await map.boundingBox()).width).toBeGreaterThan(box.width);
+  await page.getByRole('button', { name: 'Về toàn cảnh' }).click();
+  await expect.poll(async () => (await map.boundingBox()).width).toBeCloseTo(box.width, 0);
+  await page.getByRole('button', { name: 'Ranh giới tỉnh' }).click();
+  await expect(map.locator('img')).toHaveCount(1);
+  await page.locator('.aw-arch[data-id="truong-sa"]').click();
+  await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Quần đảo Trường Sa');
+  await expect(page.locator('.aw-arch[data-id="truong-sa"]')).toHaveAttribute('aria-current', 'location');
+  await page.keyboard.press('Escape');
+  await expect(modal(page)).toHaveCount(0);
+  await page.getByRole('button', { name: 'Toàn đồ' }).click();
+  await expect(modal(page)).toContainText(CAPTION);
+  await page.keyboard.press('Escape');
+  expect(errors).toEqual([]);
+});
+
+test('atlas relief: search, keyboard, filters, links and inline details', async ({ page }) => {
+  await login(page, 'teacher');
+  await page.goto('/#/atlas');
+  const input = page.locator('#atlas-q');
+  await input.fill('ngoc hoi');
+  await expect(results(page).first()).toContainText('Đồn Ngọc Hồi');
+  await input.press('Enter');
+  await expect(page).toHaveURL(/place=ngoc-hoi/);
+  await expect(modal(page).locator('.atlas-lessons a').first()).toBeVisible();
+  await expect(page.locator('.aw-pin[data-id="ngoc-hoi"]')).toBeInViewport();
+  await page.getByRole('button', { name: 'Danh sách', exact:true }).click();
+  await input.fill('');
+  await page.getByRole('button', { name:'Mọi loại hình' }).click();
+  await page.getByRole('button', { name:'Di sản UNESCO', exact:true }).click();
+  await page.getByRole('button', {name:'Xong'}).click();
+  await expect(page).toHaveURL(/kind=unesco/);
+  await expect(results(page).first()).toContainText('Di sản UNESCO');
+  await page.getByRole('combobox', { name:'Lọc theo vùng địa lý' }).selectOption('islands');
+  await expect(results(page)).toHaveCount(2);
+  await results(page).first().click();
+  await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Quần đảo Hoàng Sa');
+  await page.getByRole('button', { name:'Địa danh tiếp theo' }).click();
+  await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Quần đảo Trường Sa');
+  await page.reload();
+  await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Quần đảo Trường Sa');
+  await page.getByRole('button', { name: 'Danh sách', exact: true }).click();
+  await expect(results(page)).toHaveCount(2);
 });

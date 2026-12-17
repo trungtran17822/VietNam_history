@@ -1,5 +1,6 @@
 // Pieces the atlas views share: kind marks, the credit, the lesson links and the place card. No map code (no scene.ts, no three.js), so the
 // illustration atlas can use them without loading the 3D map; the 3D AtlasView (on hold) uses them too.
+import { MountainSnow } from 'lucide-react';
 import { Link } from '@tanstack/react-router';
 import { useEffect, useMemo, useState, type ReactNode, type RefObject } from 'react';
 import type { KnowledgeGraphNode } from '@schemas/index';
@@ -203,10 +204,12 @@ export function PlaceCard({ id, headingRef, onBack, onChoose, picture }: { id: s
 
 /** Contained, scrollable Giấy Dó Heritage Modal for Atlas landmarks, provinces & archipelagos. */
 export function AtlasDetailModal({
+  inline = false,
   id,
   onClose,
   onChoose,
 }: {
+  inline?: boolean;
   id: string;
   onClose: () => void;
   onChoose: (id: string) => void;
@@ -216,15 +219,28 @@ export function AtlasDetailModal({
   const arch = ARCHIPELAGOS.find((a) => a.id === id);
   const archInfo = arch ? ARCHIPELAGO_DETAILS[arch.id] : undefined;
 
-  const [selectedIdx, setSelectedIdx] = useState(0);
+  const start = inline ? Math.floor(localPhotos(id).length / 2) : 0;
+  const [selectedIdx, setSelectedIdx] = useState(start);
   const [failedUrls, setFailedUrls] = useState<Record<string, boolean>>({});
   const [zoomedUrl, setZoomedUrl] = useState<string | null>(null);
 
   useEffect(() => {
-    setSelectedIdx(0);
+    setSelectedIdx(start);
     setFailedUrls({});
     setZoomedUrl(null);
-  }, [id]);
+  }, [id, start]);
+
+  useEffect(() => {
+    if (!zoomedUrl) return;
+    const dismiss = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        setZoomedUrl(null);
+      }
+    };
+    document.addEventListener('keydown', dismiss, true);
+    return () => document.removeEventListener('keydown', dismiss, true);
+  }, [zoomedUrl]);
 
   const title = landmark?.name ?? arch?.name ?? unit?.name ?? '';
   // Local photos only (CS-06A): the place's own set, else the landmarks of its province, else none.
@@ -236,13 +252,11 @@ export function AtlasDetailModal({
   // A photo that fails to load is dropped from the list (a broken file never leaves a blank frame).
   const validPhotos = photos.filter((p) => !failedUrls[p.src]);
 
-  if (!landmark && !unit && !arch) return null;
-
   const subtitle = landmark
     ? unitTitle(landmark.provinceId)
     : arch
       ? `Quần đảo · thuộc ${unitTitle(arch.provinceId)}`
-      : `${unit!.type === 'thanh-pho' ? 'Thành phố' : 'Tỉnh'} · ${unit!.region}`;
+      : `${unit?.type === 'thanh-pho' ? 'Thành phố' : 'Tỉnh'} · ${unit?.region}`;
 
   const battles: BattleEvent[] = landmark?.battles ?? archInfo?.battles ?? [];
   const sources: Source[] = landmark?.sources ?? archInfo?.sources ?? [];
@@ -255,8 +269,9 @@ export function AtlasDetailModal({
     : arch
       ? lessonsFor([arch.id])
       : (() => {
-          const inside = LANDMARKS.filter((l) => l.provinceId === unit!.id);
-          return lessonsFor([unit!.id, ...inside.map((l) => l.id)], inside.flatMap((l) => l.lessonIds ?? []));
+          if (!unit) return [];
+          const inside = LANDMARKS.filter((l) => l.provinceId === unit.id);
+          return lessonsFor([unit.id, ...inside.map((l) => l.id)], inside.flatMap((l) => l.lessonIds ?? []));
         })();
 
   const [linkedKgEvents, setLinkedKgEvents] = useState<KnowledgeGraphNode[]>([]);
@@ -302,19 +317,86 @@ export function AtlasDetailModal({
     };
   }, [id, landmark, arch]);
 
+  if (!landmark && !unit && !arch) return null;
+
+  const gallery = (
+    <section className="atlas-gallery" aria-label="Thư viện ảnh chụp thực tế">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h3 className="text-xs font-bold uppercase tracking-wider text-[#7A5C3E]">Ảnh tư liệu ({validPhotos.length})</h3>
+        {/* CS-06B: a place whose photo set a person has checked says so; the rest are fetched from Wikidata/Commons. */}
+        {validPhotos.length > 0 && (
+          <span className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${landmark?.verifiedImage ? 'bg-[#4F6355]/15 text-[#3d4f43]' : 'bg-[#C59B47]/15 text-[#6E4F1D]'}`}>
+            {landmark?.verifiedImage ? 'Ảnh đã kiểm duyệt' : 'Ảnh chưa kiểm duyệt'}
+          </span>
+        )}
+      </div>
+      <div className="atlas-photo mt-2.5 overflow-hidden rounded-lg border border-[#C59B47]/65 bg-[#EFE6D5] p-2">
+        {activeUrl ? (
+          <div className="relative">
+            {inline && <span className="aw-seal" aria-hidden="true"><MountainSnow /></span>}
+            <img
+              src={activeUrl}
+              alt={`${title} — ảnh thực tế ${selectedIdx + 1}`}
+              referrerPolicy="no-referrer"
+              className="aspect-video w-full rounded object-cover"
+              onError={() => setFailedUrls((prev) => ({ ...prev, [activeUrl]: true }))}
+            />
+            <button
+              type="button"
+              className="absolute top-2 right-2 rounded-full border border-[#C59B47]/80 bg-[#1b130e]/80 px-3 py-1 text-xs font-semibold text-[#F7F2E7] shadow-md hover:bg-[#1b130e]"
+              onClick={() => setZoomedUrl(activeUrl)}
+            >
+              Phóng to toàn màn hình
+            </button>
+            {/* Credit is part of the licence: author and licence of the photo on show. */}
+            <p className="mt-1.5 text-xs muted">
+              Ảnh: {activePhoto.author} · {activePhoto.license} ·{' '}
+              <a href={activePhoto.source} target="_blank" rel="noreferrer" className="underline underline-offset-2">nguồn</a>
+            </p>
+          </div>
+        ) : (
+          <div className="flex flex-col items-center justify-center gap-2 py-8 text-center">
+            <p className="text-sm font-medium text-ink/85">Địa danh này chưa có ảnh chụp thực tế trong bộ ảnh đã duyệt.</p>
+          </div>
+        )}
+      </div>
+
+      {validPhotos.length > 1 && (
+        <div className="mt-2.5 grid grid-cols-4 gap-2">
+          {validPhotos.map((p, idx) => (
+            <button
+              key={p.src}
+              type="button"
+              className={`overflow-hidden rounded-lg border-2 p-0.5 transition-all ${selectedIdx === idx ? 'border-[#9E2A22] bg-card shadow-sm' : 'border-[#C59B47]/45 bg-card/60 hover:border-[#C59B47]'}`}
+              onClick={() => setSelectedIdx(idx)}
+            >
+              <img
+                src={p.src}
+                alt={`${title} góc chụp ${idx + 1}`}
+                className="aspect-video w-full rounded object-cover"
+                loading="lazy"
+                onError={() => setFailedUrls((prev) => ({ ...prev, [p.src]: true }))}
+              />
+            </button>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+
   return (
     <div
-      className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center bg-[#0A2920]/85 p-3"
+      className={inline ? "aw-detail" : "fixed inset-0 z-[var(--z-modal)] flex items-center justify-center bg-[#0A2920]/85 p-3"}
       role="dialog"
-      aria-modal="true"
+      aria-modal={!inline}
       aria-labelledby="atlas-modal-title"
-      onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}
+      onClick={(e) => { if (!inline && e.target === e.currentTarget) onClose(); }}
     >
-      <div className="flex max-h-[85vh] w-[92vw] max-w-2xl flex-col overflow-hidden rounded-xl border-2 border-[#C59B47] bg-[#F7F2E7] text-ink shadow-[0_24px_60px_rgba(0,0,0,0.65)] ring-1 ring-[#C59B47]/40">
-        {/* Fixed Header */}
+      <div className={inline ? "aw-sheet" : "flex max-h-[85vh] w-[92vw] max-w-2xl flex-col overflow-hidden rounded-xl border-2 border-[#C59B47] bg-[#F7F2E7] text-ink shadow-[0_24px_60px_rgba(0,0,0,0.65)] ring-1 ring-[#C59B47]/40"}>
+        {inline && gallery}
         <header className="flex shrink-0 items-start justify-between gap-3 border-b border-[#C59B47]/45 bg-[#EFE6D5]/75 px-5 py-4">
           <div className="min-w-0">
-            <div className="flex flex-wrap items-center gap-1.5 text-xs">
+            <div className="atlas-badges flex flex-wrap items-center gap-1.5 text-xs">
               {landmark && (
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-[#C59B47]/70 bg-[#F7F2E7] px-2.5 py-0.5 font-semibold text-ink">
                   <KindMark kind={landmark.kind} /> {KIND_LABEL[landmark.kind]}
@@ -326,7 +408,7 @@ export function AtlasDetailModal({
                 </span>
               ))}
               {(landmark?.heritageYear || archInfo?.heritageYear) && (
-                <span className="rounded-full bg-[#C59B47]/15 px-2.5 py-0.5 font-semibold text-[#6E4F1D]">
+                <span className="atlas-heritage rounded-full bg-[#C59B47]/15 px-2.5 py-0.5 font-semibold text-[#6E4F1D]">
                   {landmark?.heritageYear ?? archInfo?.heritageYear}
                 </span>
               )}
@@ -356,7 +438,7 @@ export function AtlasDetailModal({
         </header>
 
         {/* Scrollable Body */}
-        <div className="flex-1 space-y-5 overflow-y-auto p-5">
+        <div className={inline ? "aw-info" : "flex-1 space-y-5 overflow-y-auto p-5"}>
           {/* 1. Overview */}
           {summary && (
             <section aria-label="Tổng quan địa danh">
@@ -407,7 +489,7 @@ export function AtlasDetailModal({
               </h3>
               <div className="mt-2.5 space-y-2.5">
                 {battles.map((b, idx) => (
-                  <div key={idx} className="rounded-lg border border-[#C59B47]/45 bg-card/85 px-3.5 py-2.5 shadow-xs">
+                  <div key={idx} className="atlas-event rounded-lg border border-[#C59B47]/45 bg-card/85 px-3.5 py-2.5 shadow-xs">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <h4 className="font-semibold text-ink text-sm">{b.name}</h4>
                       <span className="rounded bg-[#9E2A22]/10 px-2 py-0.5 text-xs font-bold text-[#9E2A22]">{b.period}</span>
@@ -419,68 +501,7 @@ export function AtlasDetailModal({
             </section>
           )}
 
-          {/* 3. High-Res Real-World Photo Gallery (strictly real photos, zero blurred map crops) */}
-          <section aria-label="Thư viện ảnh chụp thực tế">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h3 className="text-xs font-bold uppercase tracking-wider text-[#7A5C3E]">Ảnh chụp thực tế &amp; Tư liệu ({validPhotos.length})</h3>
-              {/* CS-06B: a place whose photo set a person has checked says so; the rest are fetched from Wikidata/Commons. */}
-              {validPhotos.length > 0 && (
-                <span className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${landmark?.verifiedImage ? 'bg-[#4F6355]/15 text-[#3d4f43]' : 'bg-[#C59B47]/15 text-[#6E4F1D]'}`}>
-                  {landmark?.verifiedImage ? 'Ảnh đã kiểm duyệt' : 'Ảnh chưa kiểm duyệt'}
-                </span>
-              )}
-            </div>
-            <div className="mt-2.5 overflow-hidden rounded-lg border border-[#C59B47]/65 bg-[#EFE6D5] p-2">
-              {activeUrl ? (
-                <div className="relative">
-                  <img
-                    src={activeUrl}
-                    alt={`${title} — ảnh thực tế ${selectedIdx + 1}`}
-                    referrerPolicy="no-referrer"
-                    className="aspect-video w-full rounded object-cover"
-                    onError={() => setFailedUrls((prev) => ({ ...prev, [activeUrl]: true }))}
-                  />
-                  <button
-                    type="button"
-                    className="absolute bottom-2 right-2 rounded-full border border-[#C59B47]/80 bg-[#1b130e]/80 px-3 py-1 text-xs font-semibold text-[#F7F2E7] shadow-md hover:bg-[#1b130e]"
-                    onClick={() => setZoomedUrl(activeUrl)}
-                  >
-                    Phóng to toàn màn hình
-                  </button>
-                  {/* Credit is part of the licence: author and licence of the photo on show. */}
-                  <p className="mt-1.5 text-xs muted">
-                    Ảnh: {activePhoto.author} · {activePhoto.license} ·{' '}
-                    <a href={activePhoto.source} target="_blank" rel="noreferrer" className="underline underline-offset-2">nguồn</a>
-                  </p>
-                </div>
-              ) : (
-                <div className="flex flex-col items-center justify-center gap-2 py-8 text-center">
-                  <p className="text-sm font-medium text-ink/85">Địa danh này chưa có ảnh chụp thực tế trong bộ ảnh đã duyệt.</p>
-                </div>
-              )}
-            </div>
-
-            {validPhotos.length > 1 && (
-              <div className="mt-2.5 grid grid-cols-4 gap-2">
-                {validPhotos.map((p, idx) => (
-                  <button
-                    key={p.src}
-                    type="button"
-                    className={`overflow-hidden rounded-lg border-2 p-0.5 transition-all ${selectedIdx === idx ? 'border-[#9E2A22] bg-card shadow-sm' : 'border-[#C59B47]/45 bg-card/60 hover:border-[#C59B47]'}`}
-                    onClick={() => setSelectedIdx(idx)}
-                  >
-                    <img
-                      src={p.src}
-                      alt={`${title} góc chụp ${idx + 1}`}
-                      className="aspect-video w-full rounded object-cover"
-                      loading="lazy"
-                      onError={() => setFailedUrls((prev) => ({ ...prev, [p.src]: true }))}
-                    />
-                  </button>
-                ))}
-              </div>
-            )}
-          </section>
+          {!inline && gallery}
 
           {/* Cross-linked Historical Events from Knowledge Graph */}
           {linkedKgEvents.length > 0 && (
@@ -558,9 +579,7 @@ export function AtlasDetailModal({
               </Link>
             ))}
           </div>
-          <button type="button" className="btn btn-secondary btn-sm" onClick={onClose}>
-            Thu nhỏ toàn cảnh
-          </button>
+          {!inline && <button type="button" className="btn btn-secondary btn-sm" onClick={onClose}>Thu nhỏ toàn cảnh</button>}
         </footer>
       </div>
     </div>
