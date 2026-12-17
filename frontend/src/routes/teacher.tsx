@@ -1,9 +1,8 @@
 import { Link, createFileRoute, useNavigate } from '@tanstack/react-router';
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
+import { useMemo, useState } from 'react';
 import { requireUser } from '../lib/guards';
-import { assessReferenceUrl, assessmentMessage, blankLesson, intakeLesson, type IntakeForm } from '../lib/intake';
 import { exportLessonDocx, exportLessonPdf } from '../lib/docx-export';
-import { deleteLesson, duplicateLesson, getAllLessons, saveLesson, type AppLesson } from '../lib/storage';
+import { deleteLesson, duplicateLesson, getAllLessons, type AppLesson } from '../lib/storage';
 import { fold, today } from '../lib/text';
 import {
   CURRICULUM_CHAPTERS,
@@ -14,7 +13,7 @@ import {
 import { Thumbnail } from '../components/Thumbnail';
 import { TeacherWeaknessCard } from '../components/TeacherWeaknessCard';
 import { isFeatureEnabled } from '../config/featureFlags';
-import { AtlasCard, Field, Icon, Modal, StatusChip } from '../components/ui';
+import { AtlasCard, Icon, Modal, StatusChip } from '../components/ui';
 
 export const Route = createFileRoute('/teacher')({ beforeLoad: requireUser('teacher'), component: TeacherDashboard });
 
@@ -28,14 +27,12 @@ function featuredOf(lessons: AppLesson[]) {
 }
 
 function TeacherDashboard() {
-  const { user } = Route.useRouteContext();
   const navigate = useNavigate();
   const [lessons, setLessons] = useState(getAllLessons);
   const [filter, setFilter] = useState<string>('all');
   const [modeFilter, setModeFilter] = useState<ModeFilter>('all');
   const [chapterFilter, setChapterFilter] = useState<string>('all');
   const [query, setQuery] = useState('');
-  const [intakeOpen, setIntakeOpen] = useState(false);
   const [pendingDelete, setPendingDelete] = useState<AppLesson | null>(null);
   const refresh = () => setLessons(getAllLessons());
 
@@ -67,13 +64,12 @@ function TeacherDashboard() {
     });
   }, [lessons, filter, modeFilter, chapterFilter, query]);
 
-  const createBlank = () => {
-    const lesson = saveLesson(blankLesson(user.displayName));
-    navigate({ to: '/lesson/$id/edit', params: { id: lesson.id } });
+  const openNewLessonFlow = () => {
+    void navigate({ to: '/lesson/$id/edit', params: { id: 'new' } });
   };
 
   return (
-    <main id="view-teacher-dashboard" className="app-view active mx-auto max-w-[90rem] px-4 pb-12 pt-8">
+    <main id="view-teacher-dashboard" className="app-view active mx-auto max-w-[90rem] overflow-x-clip px-4 pb-12 pt-8">
       <div className="classroom-heading">
         <div>
           <h1>Quản lý bài giảng</h1>
@@ -81,14 +77,18 @@ function TeacherDashboard() {
         </div>
         <div className="flex flex-wrap items-center gap-2">
           {isFeatureEnabled('enableTeacherCopilot') && (
-            <Link to="/copilot" className="btn btn-secondary no-underline">
+            <Link to="/copilot" className="btn btn-secondary min-h-[44px] no-underline">
               <Icon name="screen" /> Teacher Co-Pilot (Deck &amp; Sinh đề)
             </Link>
           )}
-          <button id="btn-create-lesson" type="button" className="btn btn-primary" onClick={createBlank}>
+          <button
+            id="btn-create-lesson"
+            type="button"
+            className="btn btn-primary min-h-[44px] bg-[#0A2920] text-white"
+            onClick={openNewLessonFlow}
+          >
             <Icon name="plus" /> Tạo bài giảng mới
           </button>
-          <CreateMenu onBlank={createBlank} onIntake={() => setIntakeOpen(true)} />
         </div>
       </div>
 
@@ -235,7 +235,7 @@ function TeacherDashboard() {
             {lessons.length ? 'Không có bài giảng nào khớp bộ lọc.' : 'Chưa có bài giảng nào.'}
             {!lessons.length ? (
               <div className="mt-4">
-                <button type="button" className="btn btn-primary" onClick={createBlank}>
+                <button type="button" className="btn btn-primary min-h-[44px]" onClick={openNewLessonFlow}>
                   <Icon name="plus" /> Tạo bài giảng đầu tiên
                 </button>
               </div>
@@ -273,101 +273,6 @@ function TeacherDashboard() {
       >
         <p>Bài “{pendingDelete?.title}” sẽ bị xoá khỏi máy này. Thao tác này không thể hoàn tác.</p>
       </Modal>
-
-      <IntakeModal open={intakeOpen} onClose={() => setIntakeOpen(false)} teacher={user.displayName} onCreated={(id) => navigate({ to: '/lesson/$id/edit', params: { id } })} />
     </main>
-  );
-}
-
-const EMPTY: IntakeForm = { title: '', content: '', sourceTitle: '', publisher: '', url: '', year: '', claim: '', aiInstruction: '' };
-const REQUIRED: (keyof IntakeForm)[] = ['title', 'content', 'sourceTitle', 'publisher', 'url', 'claim'];
-
-/** CS-10: the secondary ways to start a lesson, behind one button. */
-function CreateMenu({ onBlank, onIntake }: { onBlank: () => void; onIntake: () => void }) {
-  const [open, setOpen] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    if (!open) return;
-    const close = (e: MouseEvent | KeyboardEvent) => {
-      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !ref.current?.contains(e.target as Node)) setOpen(false);
-    };
-    document.addEventListener('mousedown', close);
-    document.addEventListener('keydown', close);
-    return () => {
-      document.removeEventListener('mousedown', close);
-      document.removeEventListener('keydown', close);
-    };
-  }, [open]);
-  return (
-    <div ref={ref} className="relative">
-      <button
-        type="button"
-        id="btn-open-content-intake"
-        className="btn btn-secondary"
-        aria-haspopup="menu"
-        aria-expanded={open}
-        onClick={() => setOpen((v) => !v)}
-      >
-        <Icon name="book" /> Tạo từ tư liệu <Icon name="chevron" className="icon ml-1" />
-      </button>
-      {open && (
-        <div className="menu-popover absolute right-0 top-full z-30 mt-1 w-64" role="menu">
-          <button type="button" className="menu-item" role="menuitem" onClick={() => { setOpen(false); onIntake(); }}>
-            <span className="flex items-center gap-2"><Icon name="book" /> Tạo bài nháp từ tư liệu</span>
-          </button>
-          <button type="button" className="menu-item" role="menuitem" onClick={() => { setOpen(false); onBlank(); }}>
-            <span className="flex items-center gap-2"><Icon name="plus" /> Bài giảng trống</span>
-          </button>
-        </div>
-      )}
-    </div>
-  );
-}
-
-function IntakeModal({ open, onClose, teacher, onCreated }: { open: boolean; onClose: () => void; teacher: string; onCreated: (id: string) => void }) {
-  const [form, setForm] = useState(EMPTY);
-  const [error, setError] = useState('');
-  const assessment = assessReferenceUrl(form.url);
-  const status = assessmentMessage(assessment);
-  const set = (key: keyof IntakeForm) => (e: { target: { value: string } }) => setForm({ ...form, [key]: e.target.value });
-
-  const submit = (event: FormEvent) => {
-    event.preventDefault();
-    if (REQUIRED.some((k) => !form[k].trim())) return setError('Hãy điền đủ các mục bắt buộc (có dấu *).');
-    if (assessment.status === 'invalid' || assessment.status === 'https-required' || assessment.status === 'empty') {
-      setError('Hãy nhập một đường dẫn HTTPS hợp lệ để lưu nguồn tham khảo.');
-      return document.getElementById('intake-source-url')?.focus();
-    }
-    const trimmed = Object.fromEntries(Object.entries(form).map(([k, v]) => [k, v.trim()])) as IntakeForm;
-    const lesson = saveLesson(intakeLesson(trimmed, assessment, teacher));
-    setForm(EMPTY);
-    setError('');
-    onClose();
-    onCreated(lesson.id);
-  };
-  const toneClass = { neutral: 'muted', warning: 'text-warn', recognized: 'text-ok', review: 'text-ink' }[status.tone];
-
-  return (
-    <Modal id="modal-content-intake" open={open} title="Tạo bài nháp từ tư liệu" onClose={onClose}>
-      <p className="t-sm muted">Dán ghi chú hoặc đoạn tư liệu và nguồn của nó. Hệ thống chỉ nhận diện đường dẫn; bạn sẽ tự đối chiếu nội dung trước khi phát hành.</p>
-      <form id="form-content-intake" className="mt-4 flex flex-col gap-4" noValidate onSubmit={submit}>
-        <Field label="Tên bài học *"><input id="intake-lesson-title" className="field" maxLength={140} placeholder="Ví dụ: Chiến thắng Ngọc Hồi – Đống Đa" value={form.title} onChange={set('title')} /></Field>
-        <Field label="Nội dung cần biên tập *"><textarea id="intake-lesson-content" className="field" maxLength={12000} value={form.content} onChange={set('content')} /></Field>
-        <div className="grid gap-4 sm:grid-cols-2">
-          <Field label="Tên tài liệu / nguồn *"><input id="intake-source-title" className="field" maxLength={180} value={form.sourceTitle} onChange={set('sourceTitle')} /></Field>
-          <Field label="Cơ quan / tác giả *"><input id="intake-source-publisher" className="field" maxLength={180} placeholder="Ví dụ: Bộ Giáo dục và Đào tạo" value={form.publisher} onChange={set('publisher')} /></Field>
-          <Field label="Liên kết nguồn (HTTPS) *"><input id="intake-source-url" className="field" type="url" inputMode="url" placeholder="https://…" value={form.url} onChange={set('url')} aria-describedby="source-intake-status" /></Field>
-          <Field label="Năm xuất bản"><input id="intake-source-year" className="field" inputMode="numeric" maxLength={5} placeholder="2024" value={form.year} onChange={set('year')} /></Field>
-        </div>
-        <p id="source-intake-status" className={`t-sm ${toneClass}`} aria-live="polite">{status.text}</p>
-        <Field label="Thông tin cụ thể cần đối chiếu *"><textarea id="intake-source-claim" className="field" maxLength={2000} placeholder="Sự kiện, mốc thời gian, nhân vật hoặc nhận định được nguồn hỗ trợ…" value={form.claim} onChange={set('claim')} /></Field>
-        <Field label="Yêu cầu biên tập cho AI (tuỳ chọn)" hint="Được lưu lại; dịch vụ AI chưa được kết nối."><input id="intake-ai-instruction" className="field" maxLength={500} value={form.aiInstruction} onChange={set('aiInstruction')} /></Field>
-        <p id="content-intake-error" className="t-sm font-semibold text-action" role="alert" hidden={!error}>{error}</p>
-        <div className="flex flex-wrap justify-end gap-2">
-          <button type="button" className="btn btn-secondary" onClick={onClose}>Huỷ</button>
-          <button type="submit" className="btn btn-primary">Tạo bài nháp và mở biên tập <Icon name="next" /></button>
-        </div>
-      </form>
-    </Modal>
   );
 }

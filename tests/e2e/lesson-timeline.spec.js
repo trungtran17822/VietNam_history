@@ -62,6 +62,7 @@ test('the teacher editor shows the timeline events and the review flags verbatim
   await login(page, 'teacher');
   await page.goto(`/#/lesson/${BAI1}/edit`);
   await expect(page.locator('#editor-review-flags-list')).toContainText('Bộ sách: xác nhận từ bìa');
+  await page.click('#btn-toggle-advanced-editor');
   await page.click('[data-editor-tab="scene"]');
   await expect(page.locator('[data-editor-tab="scene"]')).toHaveText('Trục thời gian');
   await expect(page.locator('#editor-non-3d-notice')).toContainText('Biểu đồ tăng trưởng kinh tế');

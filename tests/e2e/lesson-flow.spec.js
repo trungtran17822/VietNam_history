@@ -135,6 +135,8 @@ test('lesson without variables explains it, blocks stages 4 and 6 and offers the
   await login(page, 'teacher');
   // Every bundled lesson now has variables; a blank lesson is the one without.
   await page.click('#btn-create-lesson');
+  await expect(page.locator('#view-auto-draft-intake')).toHaveClass(/active/);
+  await page.click('#btn-create-blank-manual');
   await expect(page.locator('#view-teacher-editor')).toHaveClass(/active/);
   await openLoop(page, page.url().match(/#\/lesson\/([^/]+)\/edit/)[1]);
   await goToStage(page, 3);
