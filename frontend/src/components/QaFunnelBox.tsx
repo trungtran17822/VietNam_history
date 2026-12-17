@@ -68,7 +68,7 @@ export function QaFunnelBox({ lessonId }: { lessonId: string }) {
       <div className="mt-3 rounded-lg border border-[#0A2920]/20 bg-[#F7F2E7]/70 p-3.5 text-sm">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${badgeStyle}`}>
-            {response.badge}
+            {response.badge === 'Verified Cache' ? 'Câu trả lời đã kiểm tra' : response.badge === 'Guardrail' ? 'Cần kiểm tra thêm' : 'Tra cứu trên thiết bị'}
           </span>
           <span className="text-[11px] muted">{response.latencyMs} ms</span>
         </div>
@@ -107,13 +107,13 @@ export function QaFunnelBox({ lessonId }: { lessonId: string }) {
     <>
       {/* Mobile compact trigger (< 768px) -> opens clean Bottom Drawer */}
       <section
-        aria-label="Hỏi đáp nhanh 3 tầng chuẩn SGK"
+        aria-label="Hỏi đáp nhanh SGK và Atlas"
         className="qa-funnel-box no-print mt-6 rounded-xl border border-[#0A2920]/25 bg-white p-4 shadow-sm md:hidden"
       >
         <div className="flex items-center justify-between gap-3">
           <div className="min-w-0">
             <p className="text-xs font-bold text-[#0A2920]">Hỏi đáp nhanh SGK &amp; Atlas</p>
-            <p className="mt-0.5 text-xs muted">Phễu 3 tầng 0đ · Edge-AI · Verified Cache · Guardrail</p>
+            <p className="mt-0.5 text-xs muted">Nhập câu hỏi để tra cứu tư liệu.</p>
           </div>
           <button
             type="button"
@@ -125,7 +125,7 @@ export function QaFunnelBox({ lessonId }: { lessonId: string }) {
         </div>
         {response && (
           <p className="mt-2 line-clamp-2 rounded-lg bg-[#F7F2E7]/70 px-3 py-2 text-xs text-ink">
-            <strong>{response.badge}:</strong> {response.answer}
+            <strong>{response.badge === 'Verified Cache' ? 'Câu trả lời đã kiểm tra' : response.badge === 'Guardrail' ? 'Cần kiểm tra thêm' : 'Tra cứu trên thiết bị'}:</strong> {response.answer}
           </p>
         )}
       </section>
@@ -145,7 +145,7 @@ export function QaFunnelBox({ lessonId }: { lessonId: string }) {
             <header className="flex shrink-0 items-center justify-between gap-2 border-b border-[#0A2920]/15 bg-[#0A2920] px-4 py-3 text-white">
               <div className="min-w-0">
                 <p className="text-sm font-bold">Hỏi đáp nhanh SGK &amp; Atlas</p>
-                <p className="text-[11px] text-white/80">Edge-AI Tier 1 · Verified Cache · Guardrail</p>
+                <p className="text-[11px] text-white/80">Tra cứu theo bài học và địa danh</p>
               </div>
               <button
                 type="button"
@@ -193,13 +193,13 @@ export function QaFunnelBox({ lessonId }: { lessonId: string }) {
 
       {/* Desktop & iPad inline card (>= 768px) */}
       <section
-        aria-label="Hỏi đáp nhanh 3 tầng chuẩn SGK"
+        aria-label="Hỏi đáp nhanh SGK và Atlas"
         className="qa-funnel-box no-print mt-6 hidden rounded-xl border border-[#0A2920]/25 bg-white p-4 shadow-sm md:block"
       >
         <form onSubmit={(e) => void handleSubmit(e)} className="flex flex-col gap-2.5 sm:flex-row sm:items-end">
           <label className="flex-1">
             <span className="text-xs font-semibold text-[#0A2920]">
-              Hỏi đáp nhanh SGK &amp; Atlas (Phễu 3 tầng: Edge-AI Tier 1 · Verified Cache · Guardrail)
+              Hỏi đáp nhanh SGK &amp; Atlas
             </span>
             <div className="relative mt-1.5">
               <Icon name="search" className="icon pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 muted" />
@@ -217,7 +217,7 @@ export function QaFunnelBox({ lessonId }: { lessonId: string }) {
             disabled={busy || !question.trim()}
             className="min-h-[44px] rounded-lg bg-[#0A2920] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#144234] disabled:opacity-45"
           >
-            {busy ? 'Đang tra cứu…' : 'Tra cứu 0đ'}
+            {busy ? 'Đang tra cứu…' : 'Tra cứu'}
           </button>
         </form>
         {renderResult()}

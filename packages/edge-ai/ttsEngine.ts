@@ -1,9 +1,10 @@
 /**
  * 3-Tier On-Device Vietnamese TTS Engine (`$0` marginal cost at 10,000+ students).
  * Priority chain:
- *   1. Pre-compressed OPUS / WebM scene audio (`content/compiled/tts-manifest.json`) if available
+ *   1. Pre-compressed OPUS scene audio in the NamMinh voice (Edge TTS `vi-VN-NamMinhNeural`, built offline by
+ *      `tools/content-compiler/generate-tts-audio.mjs`, listed in `content/compiled/tts-manifest.json`) if available
  *   2. Piper WASM Adapter (lazy-loaded neural offline voice when configured)
- *   3. Native browser Web Speech API (`vi-VN`, selecting the most natural Vietnamese voice)
+ *   3. Native browser Web Speech API (`vi-VN`; prefers the "NamMinh" voice when the browser has it, e.g. Microsoft Edge)
  */
 
 export type TtsPlaybackState = 'idle' | 'speaking' | 'paused' | 'unsupported';
@@ -43,10 +44,17 @@ export interface TtsManifest {
   schemaVersion: string;
   format: 'opus' | 'webm';
   bitrateKbps: number;
+  /** Narrator voice the tracks were built with. */
+  voice?: string;
+  /** Built tracks found by the first 16 hex chars of the SHA-256 of the exact spoken text (see `textKey`). */
+  texts?: Record<string, string>;
   entries: TtsManifestEntry[];
 }
 
-function scoreVietnameseVoice(voice: SpeechSynthesisVoice): number {
+/** The narrator voice every lesson uses (Edge TTS neural, male, Vietnamese). */
+export const NARRATOR_VOICE = 'vi-VN-NamMinhNeural';
+
+export function scoreVietnameseVoice(voice: SpeechSynthesisVoice): number {
   const lang = (voice.lang || '').toLowerCase();
   const name = (voice.name || '').toLowerCase();
   let score = 0;
@@ -54,9 +62,20 @@ function scoreVietnameseVoice(voice: SpeechSynthesisVoice): number {
   else if (lang.startsWith('vi')) score += 70;
   else return -1;
 
-  if (/natural|neural|online|hoaimy|namminh|linh|google/i.test(name)) score += 30;
+  if (/namminh/i.test(name)) score += 80; // the lesson narrator: always wins over other Vietnamese voices
+  else if (/natural|neural|online|google/i.test(name)) score += 30;
+  else if (/hoaimy|linh/i.test(name)) score += 20;
   if (voice.localService) score += 15;
   return score;
+}
+
+/** First 16 hex chars of SHA-256 over the NFC-normalised, trimmed text. Mirrors `tools/content-compiler/tts-texts.mjs`. */
+export async function textKey(text: string): Promise<string | null> {
+  const subtle = typeof crypto !== 'undefined' ? crypto.subtle : undefined;
+  if (!subtle) return null; // insecure context: fall back to the browser voice
+  const bytes = new TextEncoder().encode(text.normalize('NFC').trim());
+  const digest = new Uint8Array(await subtle.digest('SHA-256', bytes));
+  return Array.from(digest.slice(0, 8), (b) => b.toString(16).padStart(2, '0')).join('');
 }
 
 /** Tier 1: Pre-compressed OPUS/WebM audio playback per Procedural POV scene. */
@@ -295,6 +314,11 @@ export class OnDeviceTtsEngine {
         (e) => e.lessonId === options.lessonId && e.sceneId === options.sceneId && e.available
       );
       if (entry) audioUrl = `./${entry.audioPath.replace(/^\/+/, '')}`;
+    }
+    if (!audioUrl && this.manifest?.texts) { // the timeline player's lines: found by their text
+      const key = await textKey(text).catch(() => null);
+      const path = key ? this.manifest.texts[key] : undefined;
+      if (path) audioUrl = `./${path.replace(/^\/+/, '')}`;
     }
 
     if (audioUrl && this.opusAdapter.isAvailable()) {

@@ -143,7 +143,7 @@ function TeacherCopilotPage() {
         targetType: 'lesson',
         targetId: l.id,
         title: l.title,
-        subtitle: l.scenes3D.length > 0 ? `Sa bàn 3D · ${l.era}` : `Trục thời gian / POV · ${l.era}`,
+        subtitle: l.scenes3D.length > 0 ? `Sa bàn 3D · ${l.era}` : `Trục thời gian và lời kể · ${l.era}`,
         teacherNote: l.fallback2D.summary
       });
     }
@@ -227,7 +227,7 @@ function TeacherCopilotPage() {
     return (
       <main className="mx-auto max-w-4xl px-4 py-10">
         <p className="rounded-xl border border-rule bg-card p-6 text-center muted">
-          Teacher Co-Pilot đang tắt qua Feature Flag (`enableTeacherCopilot=0`).
+          Trợ lý soạn bài đang tạm tắt.
         </p>
       </main>
     );
@@ -243,9 +243,9 @@ function TeacherCopilotPage() {
           <Link to="/teacher" className="btn btn-quiet btn-sm -ml-2 no-underline">
             <Icon name="back" /> Quay lại Quản lý bài giảng
           </Link>
-          <h1 className="mt-1 font-serif text-3xl font-bold text-[#0A2920]">Teacher Co-Pilot</h1>
+          <h1 className="mt-1 font-heading text-3xl font-bold text-[#0A2920]">Trợ lý soạn bài &amp; ra đề</h1>
           <p className="mt-1 text-sm muted">
-            Trình lắp ghép bài giảng tương tác (Lesson Deck) & Sinh đề kiểm tra 5–15 phút chuẩn dữ liệu biên dịch.
+            Thầy cô có thể ghép bài học và địa danh để trình chiếu, tạo đề kiểm tra ngắn hoặc đối chiếu học liệu với sách giáo khoa.
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -256,9 +256,10 @@ function TeacherCopilotPage() {
                 ? 'bg-[#0A2920] text-white'
                 : 'border border-[#0A2920]/30 bg-white text-[#0A2920] hover:bg-[#0A2920]/10'
             }`}
+            aria-pressed={activeTab === 'deck'}
             onClick={() => setActiveTab('deck')}
           >
-            1. Trình lắp ghép bài giảng (Deck)
+            Tạo bài trình chiếu
           </button>
           <button
             type="button"
@@ -267,9 +268,10 @@ function TeacherCopilotPage() {
                 ? 'bg-[#0A2920] text-white'
                 : 'border border-[#0A2920]/30 bg-white text-[#0A2920] hover:bg-[#0A2920]/10'
             }`}
+            aria-pressed={activeTab === 'exam'}
             onClick={() => setActiveTab('exam')}
           >
-            2. Sinh đề 5–15 phút
+            Tạo đề kiểm tra
           </button>
           <button
             type="button"
@@ -278,28 +280,29 @@ function TeacherCopilotPage() {
                 ? 'bg-[#0A2920] text-white'
                 : 'border border-[#0A2920]/30 bg-white text-[#0A2920] hover:bg-[#0A2920]/10'
             }`}
+            aria-pressed={activeTab === 'hitl'}
             onClick={() => setActiveTab('hitl')}
           >
-            3. Kiểm duyệt học liệu (HITL)
+            Kiểm duyệt học liệu
           </button>
         </div>
       </div>
 
       {loading ? (
-        <p className="mt-8 text-center text-sm muted">Đang tải dữ liệu bài học và Atlas từ `content/compiled/`…</p>
+        <p className="mt-8 text-center text-sm muted">Đang tải bài học và Atlas…</p>
       ) : activeTab === 'hitl' ? (
-        <Suspense fallback={<p className="mt-8 text-center text-sm muted">Đang tải bảng kiểm duyệt HITL…</p>}>
+        <Suspense fallback={<p className="mt-8 text-center text-sm muted">Đang tải bảng kiểm duyệt…</p>}>
           <LazyHitlReviewPanel lessons={lessons} />
         </Suspense>
       ) : activeTab === 'deck' ? (
-        <section className="no-print mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+        <section className="no-print mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
           {/* Catalog picker */}
           <div className="rounded-xl border border-[#0A2920]/20 bg-white p-5 shadow-sm">
-            <h2 className="font-serif text-lg font-bold text-[#0A2920]">
-              Chọn 2–4 mốc Sa bàn 3D / Địa danh Atlas
+            <h2 className="font-heading text-lg font-bold text-[#0A2920]">
+              1. Chọn từ 2 đến 4 mốc
             </h2>
             <p className="mt-1 text-xs muted">
-              Bấm chọn các mốc dưới đây để thêm vào Deck trình chiếu (tối đa 4 mốc cho 1 tiết học).
+              Bấm “+ Thêm” cạnh từng bài học hoặc địa danh. Mỗi mốc sẽ thành một trang trình chiếu.
             </p>
             <ul className="mt-3 max-h-[28rem] space-y-2 overflow-y-auto pr-1">
               {deckCatalog.map((item) => {
@@ -331,17 +334,17 @@ function TeacherCopilotPage() {
           <div className="flex flex-col gap-5">
             <div className="rounded-xl border border-[#0A2920]/20 bg-white p-5 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="font-serif text-lg font-bold text-[#0A2920]">
-                  Deck trình chiếu ({stops.length}/4 mốc)
+                <h2 className="font-heading text-lg font-bold text-[#0A2920]">
+                  2. Sắp xếp và trình chiếu ({stops.length}/4 mốc)
                 </h2>
-                <div className="flex gap-2">
+                <div className="flex flex-wrap gap-2">
                   <button
                     type="button"
                     disabled={stops.length < 2}
                     onClick={handleSaveDeck}
                     className="rounded-lg border border-[#0A2920] bg-white px-3 py-1.5 text-xs font-semibold text-[#0A2920] hover:bg-[#0A2920]/10 disabled:opacity-40"
                   >
-                    Lưu Deck cục bộ
+                    Lưu trên máy này
                   </button>
                   <button
                     type="button"
@@ -354,8 +357,9 @@ function TeacherCopilotPage() {
                 </div>
               </div>
 
+              <p className="mt-3 text-sm muted">Đặt tên, dùng mũi tên để đổi thứ tự rồi lưu hoặc trình chiếu ngay.</p>
               <label className="mt-3 block">
-                <span className="text-xs font-semibold text-[#0A2920]">Tên bộ trình chiếu</span>
+                <span className="text-xs font-semibold text-[#0A2920]">Tên bài trình chiếu</span>
                 <input
                   type="text"
                   className="field mt-1"
@@ -366,15 +370,15 @@ function TeacherCopilotPage() {
 
               {stops.length === 0 ? (
                 <p className="mt-4 rounded-lg border border-dashed border-[#0A2920]/25 p-6 text-center text-xs muted">
-                  Chọn ít nhất 2 mốc bên trái để tạo Deck trình chiếu trực tiếp trên lớp.
+                  Thêm ít nhất 2 mốc để lưu hoặc trình chiếu.
                 </p>
               ) : (
                 <ol className="mt-4 space-y-2.5">
                   {stops.map((stop, idx) => (
                     <li key={stop.id} className="rounded-lg border border-[#0A2920]/20 bg-[#F7F2E7]/60 p-3">
-                      <div className="flex items-center justify-between gap-2">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
                         <span className="text-xs font-bold text-[#0A2920]">
-                          Slide {idx + 1}: {stop.title}
+                          Mốc {idx + 1}: {stop.title}
                         </span>
                         <div className="flex items-center gap-1">
                           <button
@@ -413,7 +417,7 @@ function TeacherCopilotPage() {
 
             {savedDecks.length > 0 && (
               <div className="rounded-xl border border-[#0A2920]/20 bg-white p-5 shadow-sm">
-                <h3 className="font-serif text-base font-bold text-[#0A2920]">Deck đã lưu cục bộ</h3>
+                <h3 className="font-heading text-base font-bold text-[#0A2920]">Bài trình chiếu đã lưu</h3>
                 <ul className="mt-2 space-y-2">
                   {savedDecks.map((d) => (
                     <li key={d.id} className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-rule px-3 py-2 text-xs">
@@ -455,13 +459,13 @@ function TeacherCopilotPage() {
         /* Constraint-Based Exam Generator */
         <section className="mt-6">
           <div className="no-print rounded-xl border border-[#0A2920]/20 bg-white p-5 shadow-sm">
-            <h2 className="font-serif text-lg font-bold text-[#0A2920]">
-              Cấu hình ma trận đề kiểm tra (5–15 phút)
+            <h2 className="font-heading text-lg font-bold text-[#0A2920]">
+              1. Chọn môn và nội dung kiểm tra
             </h2>
 
             <div className="mt-3">
-              <p className="text-xs font-semibold text-[#0A2920]">Bộ lọc môn học:</p>
-              <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label="Lọc môn sinh đề">
+              <p className="text-xs font-semibold text-[#0A2920]">Môn học</p>
+              <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label="Chọn môn ra đề">
                 {(
                   [
                     ['all', 'Tất cả (Lịch sử & Địa lí)'],
@@ -488,7 +492,7 @@ function TeacherCopilotPage() {
 
             {examSubject !== 'geography' && (
               <div className="mt-4">
-                <p className="text-xs font-semibold text-[#0A2920]">Chọn chuyên đề Lịch sử từ gói bài học chuẩn:</p>
+                <p className="text-xs font-semibold text-[#0A2920]">Chọn các bài Lịch sử muốn đưa vào đề</p>
                 <div className="mt-2 flex flex-wrap gap-2">
                   {lessons
                     .filter((l) => l.checkpoints.some((c) => c.type === 'multiple_choice'))
@@ -517,7 +521,9 @@ function TeacherCopilotPage() {
               </div>
             )}
 
-            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            <h2 className="mt-5 text-lg font-bold text-[#0A2920]">2. Chọn thời lượng và số câu</h2>
+            <p className="mt-1 text-sm muted">Đặt tỉ lệ cho ba mức độ, chọn số mã đề rồi bấm “Tạo đề”. Xem lại từng mã trước khi in.</p>
+            <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
               <label className="text-xs">
                 <span className="font-semibold text-[#0A2920]">Thời lượng (phút)</span>
                 <select
@@ -579,7 +585,7 @@ function TeacherCopilotPage() {
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-4">
               <div className="flex flex-wrap items-center gap-4 text-xs">
                 <label className="inline-flex items-center gap-1.5">
-                  <span className="font-semibold text-[#0A2920]">Số mã đề trộn:</span>
+                  <span className="font-semibold text-[#0A2920]">Số mã đề</span>
                   <select
                     className="rounded border border-rule bg-white px-2 py-1"
                     value={variantCount}
@@ -597,7 +603,7 @@ function TeacherCopilotPage() {
                     checked={includeAtlasChart}
                     onChange={(e) => setIncludeAtlasChart(e.target.checked)}
                   />
-                  <span>Kèm biểu đồ SVG số liệu Atlas</span>
+                  <span>Kèm biểu đồ số liệu Atlas</span>
                 </label>
                 <label className="inline-flex items-center gap-1.5">
                   <input
@@ -615,7 +621,7 @@ function TeacherCopilotPage() {
                   onClick={handleGenerateExam}
                   className="min-h-[44px] rounded-lg bg-[#0A2920] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#144234] disabled:opacity-40"
                 >
-                  Sinh đề chuẩn SGK
+                  Tạo đề
                 </button>
                 {activeVariant && (
                   <button
@@ -623,7 +629,7 @@ function TeacherCopilotPage() {
                     onClick={() => window.print()}
                     className="min-h-[44px] rounded-lg border border-[#0A2920] bg-white px-4 py-2.5 text-sm font-semibold text-[#0A2920] hover:bg-[#0A2920]/10"
                   >
-                    In đề & Đáp án
+                    In đề
                   </button>
                 )}
               </div>
@@ -633,7 +639,7 @@ function TeacherCopilotPage() {
           {activeVariant && (
             <article className="exam-print-sheet mt-6 rounded-xl border border-[#0A2920]/25 bg-white p-6 shadow-sm">
               <div className="no-print mb-4 flex flex-wrap items-center gap-2 border-b border-rule pb-3">
-                <span className="text-xs font-semibold text-[#0A2920]">Chọn mã đề hiển thị:</span>
+                <span className="text-xs font-semibold text-[#0A2920]">3. Chọn mã đề để xem và in</span>
                 {examVariants.map((v, idx) => (
                   <button
                     key={v.code}
@@ -654,7 +660,7 @@ function TeacherCopilotPage() {
                 <p className="text-xs font-bold uppercase tracking-wider text-[#0A2920]">
                   KIỂM TRA NHANH LỊCH SỬ & ĐỊA LÍ LỚP 9 · BỘ CHÂN TRỜI SÁNG TẠO
                 </p>
-                <h3 className="mt-1 font-serif text-xl font-bold text-ink">
+                <h3 className="mt-1 font-heading text-xl font-bold text-ink">
                   ĐỀ KIỂM TRA {durationMin} PHÚT — MÃ ĐỀ {activeVariant.code}
                 </h3>
                 <p className="mt-1 text-xs muted">
@@ -744,7 +750,7 @@ function TeacherCopilotPage() {
           className="no-print fixed inset-0 z-[var(--z-presentation)] flex flex-col bg-[#0A2920] text-white"
           role="dialog"
           aria-modal="true"
-          aria-label="Chế độ trình chiếu Lesson Deck"
+          aria-label="Trình chiếu trên lớp"
         >
           <header className="flex items-center justify-between border-b border-white/15 px-6 py-4">
             <div>
@@ -762,11 +768,11 @@ function TeacherCopilotPage() {
             </button>
           </header>
 
-          <div className="mx-auto flex max-w-4xl flex-1 flex-col items-center justify-center px-6 text-center">
+          <div className="mx-auto flex min-h-0 max-w-4xl flex-1 overflow-y-auto flex-col items-center justify-center px-6 text-center">
             <span className="rounded-full border border-[#E6C77A]/60 bg-white/10 px-4 py-1 text-xs font-semibold text-[#E6C77A]">
               {stops[presentingIdx].subtitle}
             </span>
-            <h2 className="mt-4 font-serif text-4xl font-bold leading-tight text-white">
+            <h2 className="mt-4 font-heading text-2xl sm:text-4xl font-bold leading-tight text-white">
               {stops[presentingIdx].title}
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/90">
@@ -780,7 +786,7 @@ function TeacherCopilotPage() {
                   onClick={() => setPresentingIdx(null)}
                   className="rounded-lg bg-[#C59B47] px-5 py-2.5 text-sm font-bold text-[#0A2920] no-underline hover:bg-[#d8b162]"
                 >
-                  Mở trực tiếp trên Atlas Việt Nam →
+                  Mở trên Atlas Việt Nam →
                 </Link>
               ) : (
                 <Link
@@ -789,13 +795,13 @@ function TeacherCopilotPage() {
                   onClick={() => setPresentingIdx(null)}
                   className="rounded-lg bg-[#C59B47] px-5 py-2.5 text-sm font-bold text-[#0A2920] no-underline hover:bg-[#d8b162]"
                 >
-                  Mở trực tiếp Sa bàn / Bài giảng →
+                  Mở bài giảng →
                 </Link>
               )}
             </div>
           </div>
 
-          <footer className="flex items-center justify-between border-t border-white/15 px-6 py-4 text-xs">
+          <footer className="flex flex-wrap items-center justify-between gap-2 border-t border-white/15 px-3 py-4 text-xs">
             <button
               type="button"
               disabled={presentingIdx <= 0}

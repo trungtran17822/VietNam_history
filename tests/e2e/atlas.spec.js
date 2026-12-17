@@ -76,7 +76,7 @@ test('atlas: the illustration, hotspots, labels and no 3D', async ({ page }) => 
   expect(errors).toEqual([]);
 });
 
-test('atlas: a hotspot opens its detail modal, and Toàn đồ opens the full-map lightbox', async ({ page }) => {
+test('atlas: a hotspot opens its detail modal', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('ff_enableAtlasRelief', '0'));
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -95,13 +95,6 @@ test('atlas: a hotspot opens its detail modal, and Toàn đồ opens the full-ma
   await modal(page).getByRole('button', { name: 'Đóng' }).click();
   await expect(modal(page)).toHaveCount(0);
 
-  // "Toàn đồ" opens the full picture in a lightbox.
-  await page.getByRole('button', { name: 'Toàn đồ' }).click();
-  const box = page.locator('#atlas-lightbox.active');
-  await expect(box).toBeVisible();
-  await expect(box).toContainText(CAPTION);
-  await page.keyboard.press('Escape');
-  await expect(page.locator('#atlas-lightbox.active')).toHaveCount(0);
   expect(errors).toEqual([]);
 });
 
@@ -272,8 +265,8 @@ test('atlas relief: full map and both archipelagos fit the viewport, including o
   await expect(page.locator('.aw-arch[data-id="truong-sa"]')).toHaveAttribute('aria-current', 'location');
   await page.keyboard.press('Escape');
   await expect(modal(page)).toHaveCount(0);
-  await page.getByRole('button', { name: 'Toàn đồ' }).click();
-  await expect(modal(page)).toContainText(CAPTION);
+  await page.getByRole('button', { name: 'Thông tin bản đồ và bản quyền' }).click();
+  await expect(modal(page)).toContainText('© OpenStreetMap contributors');
   await page.keyboard.press('Escape');
   expect(errors).toEqual([]);
 });

@@ -176,10 +176,10 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
 
         {/* Top-Left Minimal Context Tag */}
         <div className="absolute left-3 top-6 z-10 flex items-center gap-1.5 text-xs drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]">
-          <span className="rounded border border-[#C8A96A]/75 bg-[#0A2920]/90 px-2 py-0.5 font-mono text-[11px] font-bold text-[#E5B869]">
+          <span className="rounded border border-[#C8A96A]/75 bg-[#0A2920]/90 px-2 py-0.5 font-body text-[11px] font-bold text-[#E5B869]">
             {activeScene.timeLabel}
           </span>
-          <span className="font-mono text-[11px] font-semibold text-[#F7F3EA]">
+          <span className="font-body text-[11px] font-semibold text-[#F7F3EA]">
             • Cảnh {sceneIdx + 1}/{scenes.length}
           </span>
         </div>
@@ -224,7 +224,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
             aria-pressed={pacingMode === 'class40m'}
             aria-label={pacingMode === 'class40m' ? 'Đang ở chế độ Tiết học 40p' : 'Đang ở chế độ Xem nhanh'}
             onClick={() => setPacingMode((m) => (m === 'class40m' ? 'quick' : 'class40m'))}
-            className={`inline-flex h-10 min-w-[44px] items-center justify-center rounded-full px-2 font-mono text-[11px] font-bold ${
+            className={`inline-flex h-10 min-w-[44px] items-center justify-center rounded-full px-2 font-body text-[11px] font-bold ${
               pacingMode === 'class40m' ? 'bg-[#C8A96A]/25 text-[#E5B869]' : 'text-[#F7F3EA]'
             }`}
           >
@@ -235,7 +235,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
             type="button"
             aria-label="Đổi tốc độ phát"
             onClick={() => setRateIdx((i) => (i + 1) % RATES.length)}
-            className="inline-flex h-10 min-w-[44px] items-center justify-center rounded-full px-2 font-mono text-[11px] font-bold text-[#F7F3EA]"
+            className="inline-flex h-10 min-w-[44px] items-center justify-center rounded-full px-2 font-body text-[11px] font-bold text-[#F7F3EA]"
           >
             {String(ttsRate).replace('.', ',')}×
           </button>
@@ -262,7 +262,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
             className="absolute inset-x-3 top-14 z-30 mx-auto max-w-md rounded-2xl border-2 border-[#C8A96A] bg-[#0A2920] p-4 text-[#F7F3EA] shadow-2xl"
           >
             <div className="flex items-start justify-between gap-2">
-              <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
+              <p className="font-body text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
                 Điểm dừng thảo luận · ~{activeCheckpoint.estimatedMinutes}p
               </p>
               <button
@@ -274,7 +274,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
-            <p className="mt-2 font-serif text-sm leading-relaxed">{activeCheckpoint.prompt}</p>
+            <p className="mt-2 font-content text-sm leading-relaxed">{activeCheckpoint.prompt}</p>
             <button
               type="button"
               onClick={() => setShowHint((v) => !v)}
@@ -315,7 +315,7 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
           <p className="text-[11px] font-bold uppercase tracking-wider text-[#E5B869] drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]">
             {activeScene.title}
           </p>
-          <p className="mt-0.5 line-clamp-2 font-serif text-sm leading-relaxed text-[#F7F3EA] drop-shadow-[0_1px_3px_rgba(0,0,0,0.95)]">
+          <p className="mt-0.5 line-clamp-2 font-content text-sm leading-relaxed text-[#F7F3EA] drop-shadow-[0_1px_3px_rgba(0,0,0,0.95)]">
             {subtitleText}
           </p>
         </figcaption>

@@ -115,7 +115,7 @@
 .aw-copy strong { display: block; font-size: 15px; font-weight: 600; }
 .aw-copy small { display: block; margin-top: 5px; color: var(--muted-atlas); font-size: 12px; font-weight: 400; }
 .aw-copy small svg { display: none; }
-.aw-hero .aw-copy strong { font: 700 25px/1.24 var(--font-serif); text-shadow: 0 1px 3px #092a21; }
+.aw-hero .aw-copy strong { font: 700 25px/1.24 var(--font-heading); text-shadow: 0 1px 3px #092a21; }
 .aw-hero .aw-copy small { display: flex; gap: 6px; color: white; }
 .aw-hero .aw-copy small svg { display: block; width: 15px; }
 .aw-hero > .lucide {
@@ -200,7 +200,7 @@
   transform: translate(-50%, -50%);
   white-space: nowrap;
   pointer-events: none;
-  font: 600 12px/1 var(--font-serif);
+  font: 600 12px/1 var(--font-body);
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: #f7f3eaa8;
@@ -245,7 +245,7 @@
 .aw-sheet > header .atlas-badges > span { color: #233d31; background: #f9eed3; }
 .aw-sheet > header .atlas-badges > .atlas-heritage { background: none; color: var(--gold); padding: 0; border-radius: 0; order: 2; flex-basis: 100%; }
 .aw-sheet > header .atlas-badges { row-gap: 8px; }
-.aw-sheet .atlas-gallery h3 { color: var(--gold); font-family: var(--font-sans); }
+.aw-sheet .atlas-gallery h3 { color: var(--gold); font-family: var(--font-heading); }
 .aw-info .atlas-event { background: #f7f2e7; }
 .aw-info .atlas-event p { color: var(--pine); }
 .aw-failure { position: absolute; top: 25%; padding: 16px; background: var(--pine); color: white; }
@@ -254,7 +254,7 @@
 .aw-info > section:not(.bg-white) > :is(h3, p), .aw-info > section:not(.bg-white) > .muted, .aw-info > section > ul > li > a, .aw-info > section > ul > li > .muted {
   color: inherit;
 }
-.aw-info > section:not(.bg-white) > h3 { color: var(--gold); font-family: var(--font-sans); }
+.aw-info > section:not(.bg-white) > h3 { color: var(--gold); font-family: var(--font-heading); }
 .aw-info > section > p button { color: var(--gold); }
 .aw-info > section > ul > li > button { background: #f7f2e7; color: var(--pine); }
 .aw-info > section > ul.grid { grid-template-columns: 1fr; }
@@ -388,7 +388,7 @@
 }
 .aw-bar { padding-right: 62px; }
 .aw-sheet > header > button { position: absolute; right: 5px; top: 5px; }
-.aw-sheet > header h2 { font: 800 clamp(30px, 3vw, 52px)/1.16 var(--font-serif); color: var(--pine); }
+.aw-sheet > header h2 { font: 800 clamp(30px, 3vw, 52px)/1.16 var(--font-heading); color: var(--pine); }
 .aw-sheet .atlas-gallery { padding: 18px 7% 0; display: flex; flex-direction: column; gap: 10px; }
 .aw-sheet .atlas-gallery > div:first-child { font-size: 12px; margin-top: 6px; }
 .aw-sheet .atlas-photo {

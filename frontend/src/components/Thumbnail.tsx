@@ -78,7 +78,7 @@ export function Thumbnail({
 
           {/* Top-left monospace lesson & era badge */}
           <span
-            className="pointer-events-none absolute left-2.5 top-2.5 z-10 inline-flex max-w-[62%] items-center truncate rounded border border-[#C8A96A]/75 bg-[#0A2920]/90 px-2.5 py-0.5 font-mono text-[11px] font-semibold tracking-wide text-[#F7F3EA] shadow-sm tabular-nums"
+            className="pointer-events-none absolute left-2.5 top-2.5 z-10 inline-flex max-w-[62%] items-center truncate rounded border border-[#C8A96A]/75 bg-[#0A2920]/90 px-2.5 py-0.5 font-body text-[11px] font-semibold tracking-wide text-[#F7F3EA] shadow-sm tabular-nums"
           >
             {topLeftLabel}
           </span>

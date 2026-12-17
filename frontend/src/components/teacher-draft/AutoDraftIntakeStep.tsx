@@ -476,24 +476,24 @@ export function AutoDraftIntakeStep({
           className="flex flex-wrap items-center gap-2 text-xs font-semibold"
         >
           <li className="inline-flex items-center gap-1.5 rounded-full bg-[#0A2920] px-3 py-1.5 text-[#E6C77A]">
-            <span className="font-mono font-bold">1.</span> Chọn nguồn &amp; Kiểm duyệt
+            <span className="font-body font-bold">1.</span> Chọn nguồn &amp; Kiểm duyệt
           </li>
           <li className="inline-flex items-center gap-1.5 rounded-full border border-[#C8A96A]/65 bg-[#F7F3EA] px-3 py-1.5 text-[#0A2920]/70">
-            <span className="font-mono font-bold">2.</span> Duyệt bản nháp
+            <span className="font-body font-bold">2.</span> Duyệt bản nháp
           </li>
           <li className="inline-flex items-center gap-1.5 rounded-full border border-[#C8A96A]/65 bg-[#F7F3EA] px-3 py-1.5 text-[#0A2920]/70">
-            <span className="font-mono font-bold">3.</span> Xuất bản
+            <span className="font-body font-bold">3.</span> Xuất bản
           </li>
         </ol>
       </div>
 
       {/* Heritage Header Banner */}
       <section className="rounded-3xl border border-[#C8A96A]/70 bg-[#0A2920] p-5 text-[#F7F3EA] shadow-sm sm:p-7">
-        <p className="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-[#E6C77A]">
+        <p className="inline-flex items-center gap-1.5 font-body text-[11px] font-bold uppercase tracking-wider text-[#E6C77A]">
           <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
           Tiền kiểm duyệt kho sử liệu được Nhà nước phê duyệt · Khóa chủ quyền
         </p>
-        <h1 className="mt-1.5 font-serif text-2xl font-bold text-white sm:text-3xl">
+        <h1 className="mt-1.5 font-heading text-2xl font-bold text-white sm:text-3xl">
           Tạo bài giảng mới trong 3 bước
         </h1>
         <p className="mt-1.5 max-w-3xl text-sm text-white/80">
@@ -504,7 +504,7 @@ export function AutoDraftIntakeStep({
       <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-6">
         {/* 3 Source Selection Cards */}
         <fieldset disabled={isVerifying}>
-          <legend className="mb-3 font-serif text-lg font-bold text-[#0A2920]">
+          <legend className="mb-3 font-heading text-lg font-bold text-[#0A2920]">
             Chọn nguồn khởi tạo bài giảng
           </legend>
           <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
@@ -535,7 +535,7 @@ export function AutoDraftIntakeStep({
                   >
                     <IconComp className="h-4 w-4" aria-hidden="true" />
                   </span>
-                  <span className="mt-3 font-serif text-base font-bold leading-snug">{card.title}</span>
+                  <span className="mt-3 font-heading text-base font-bold leading-snug">{card.title}</span>
                   <span className={`mt-1 text-xs leading-relaxed ${active ? 'text-white/80' : 'text-[#524B41]'}`}>
                     {card.desc}
                   </span>
@@ -550,7 +550,7 @@ export function AutoDraftIntakeStep({
           {mode === 'from_sgk' && (
             <div className="space-y-4">
               <div>
-                <h2 className="font-serif text-lg font-bold text-[#0A2920]">
+                <h2 className="font-heading text-lg font-bold text-[#0A2920]">
                   Chọn bài học từ kho SGK Lịch sử &amp; Địa lí 9 ({sources?.compiledLessons.length ?? 31} bài)
                 </h2>
                 <p className="mt-0.5 text-xs text-[#524B41]">
@@ -637,7 +637,7 @@ export function AutoDraftIntakeStep({
           {mode === 'from_material' && (
             <div className="space-y-4">
               <div>
-                <h2 className="font-serif text-lg font-bold text-[#0A2920]">
+                <h2 className="font-heading text-lg font-bold text-[#0A2920]">
                   Chọn tệp PDF / Word hoặc Link tài liệu để kiểm chứng
                 </h2>
                 <p className="mt-0.5 text-xs text-[#524B41]">
@@ -740,7 +740,7 @@ export function AutoDraftIntakeStep({
                       className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#0A2920]/25 bg-[#F7F3EA] px-4 py-3"
                     >
                       <div className="flex min-w-0 items-center gap-3">
-                        <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#0A2920] font-mono text-[11px] font-bold uppercase text-[#E6C77A]">
+                        <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#0A2920] font-body text-[11px] font-bold uppercase text-[#E6C77A]">
                           {materialFileExt ?? 'DOC'}
                         </span>
                         <div className="min-w-0">
@@ -869,7 +869,7 @@ export function AutoDraftIntakeStep({
           {mode === 'from_brief' && (
             <div className="space-y-4">
               <div>
-                <h2 className="font-serif text-lg font-bold text-[#0A2920]">
+                <h2 className="font-heading text-lg font-bold text-[#0A2920]">
                   Mô tả nhanh trong 3 dòng
                 </h2>
                 <p className="mt-0.5 text-xs text-[#524B41]">
@@ -1033,7 +1033,7 @@ export function AutoDraftIntakeStep({
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-700" aria-hidden="true" />
                   Nội dung đã đạt chuẩn tiền kiểm duyệt — Nút Tạo bài giảng đã được mở khóa
                 </p>
-                <span className="rounded-full border border-emerald-700/35 bg-white px-2.5 py-0.5 font-mono text-[11px] font-bold text-emerald-900">
+                <span className="rounded-full border border-emerald-700/35 bg-white px-2.5 py-0.5 font-body text-[11px] font-bold text-emerald-900">
                   {verifiedResult.checks.length}/{verifiedResult.checks.length} tiêu chí đạt
                 </span>
               </div>
@@ -1141,12 +1141,12 @@ export function AutoDraftIntakeStep({
                 <ShieldAlert className="h-6 w-6" aria-hidden="true" />
               </span>
               <div className="min-w-0">
-                <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#9E2A22]">
+                <p className="font-body text-[11px] font-bold uppercase tracking-wider text-[#9E2A22]">
                   Cảnh báo Tiền Kiểm Duyệt Sử Liệu
                 </p>
                 <h2
                   id="pre-creation-reject-title"
-                  className="mt-1 font-serif text-xl font-bold leading-snug text-[#0A2920]"
+                  className="mt-1 font-heading text-xl font-bold leading-snug text-[#0A2920]"
                 >
                   {rejectedResult.popupMessage}
                 </h2>

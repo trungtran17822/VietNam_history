@@ -235,7 +235,7 @@ export function ExamRunnerModal({
               <span>Thoát</span>
             </button>
             <div className="min-w-0">
-              <h2 className="truncate font-serif text-base font-bold text-[#0A2920] sm:text-lg">
+              <h2 className="truncate font-heading text-base font-bold text-[#0A2920] sm:text-lg">
                 {mode === 'wrong_only' ? `${envelope.title} · Chữa câu sai` : envelope.title}
               </h2>
               <p className="text-[11px] text-[#6B6256] tabular-nums">
@@ -246,7 +246,7 @@ export function ExamRunnerModal({
 
           <div className="flex items-center gap-2">
             <span
-              className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border px-3 py-2 font-mono text-sm font-bold tabular-nums ${
+              className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border px-3 py-2 font-body text-sm font-bold tabular-nums ${
                 remainingSec <= 120
                   ? 'border-[#9E2A22]/50 bg-[#FFF6F2] text-[#9E2A22]'
                   : 'border-[#C8A96A] bg-[#F7F3EA] text-[#0A2920]'
@@ -280,7 +280,7 @@ export function ExamRunnerModal({
 
       {paused ? (
         <div className="rounded-2xl border border-[#C8A96A] bg-[#F7F3EA] p-10 text-center">
-          <p className="font-serif text-xl font-bold text-[#0A2920]">Đồng hồ đang tạm dừng</p>
+          <p className="font-heading text-xl font-bold text-[#0A2920]">Đồng hồ đang tạm dừng</p>
           <button
             type="button"
             onClick={() => setPaused(false)}
@@ -296,7 +296,7 @@ export function ExamRunnerModal({
             <div className="rounded-2xl border border-[#C8A96A]/70 bg-white p-4 shadow-sm sm:p-6">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EFE5CD] pb-3 text-xs">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-full bg-[#0A2920] px-3 py-1 font-mono font-bold text-[#E6C77A]">
+                  <span className="rounded-full bg-[#0A2920] px-3 py-1 font-body font-bold text-[#E6C77A]">
                     Câu {idx + 1} / {activeQuestions.length}
                   </span>
                   <span className="rounded-full bg-[#F7F3EA] px-2.5 py-1 font-semibold text-[#0A2920]">
@@ -323,7 +323,7 @@ export function ExamRunnerModal({
                 </button>
               </div>
 
-              <h3 className="mt-4 font-serif text-lg font-bold leading-snug text-[#2A2622] sm:text-xl">
+              <h3 className="mt-4 font-heading text-lg font-bold leading-snug text-[#2A2622] sm:text-xl">
                 {current.prompt}
               </h3>
 
@@ -344,7 +344,7 @@ export function ExamRunnerModal({
                         }`}
                       >
                         <span
-                          className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded font-mono text-xs font-bold ${
+                          className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded font-body text-xs font-bold ${
                             selected ? 'bg-[#E6C77A] text-[#0A2920]' : 'bg-white text-[#0A2920]'
                           }`}
                         >
@@ -427,7 +427,7 @@ export function ExamRunnerModal({
                     key={q.id}
                     type="button"
                     onClick={() => setIdx(qIdx)}
-                    className={`flex min-h-[44px] items-center justify-center rounded-lg border font-mono text-xs font-bold ${cls}`}
+                    className={`flex min-h-[44px] items-center justify-center rounded-lg border font-body text-xs font-bold ${cls}`}
                   >
                     {qIdx + 1}
                   </button>

@@ -178,12 +178,12 @@ export function ExamArenaPanel({
             <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2920]">
               Đấu trường 5 Đề Mẫu · Thuật toán 40/60 FSRS · 0đ API
             </p>
-            <h2 className="mt-0.5 font-serif text-xl font-bold text-[#0A2920]">
+            <h2 className="mt-0.5 font-heading text-xl font-bold text-[#0A2920]">
               Mở Phong Bì Đề Ôn Luyện Mới
             </h2>
           </div>
           <span
-            className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 font-mono text-xs font-bold tabular-nums ${
+            className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 font-body text-xs font-bold tabular-nums ${
               quotaReached ? 'bg-[#FBF0E8] text-[#9E2A22]' : 'bg-[#F7F3EA] text-[#0A2920]'
             }`}
           >
@@ -218,11 +218,11 @@ export function ExamArenaPanel({
                   }`}
                 >
                   <div className="flex w-full items-center justify-between gap-2">
-                    <span className={`font-serif text-base font-bold ${active ? 'text-[#E6C77A]' : 'text-[#0A2920]'}`}>
+                    <span className={`font-heading text-base font-bold ${active ? 'text-[#E6C77A]' : 'text-[#0A2920]'}`}>
                       {p.shortLabel}
                     </span>
                     <span
-                      className={`rounded-full px-2 py-0.5 font-mono text-[11px] font-bold ${
+                      className={`rounded-full px-2 py-0.5 font-body text-[11px] font-bold ${
                         active ? 'bg-white/15 text-white' : 'bg-white text-[#0A2920]'
                       }`}
                     >
@@ -366,7 +366,7 @@ export function ExamArenaPanel({
       <section className="no-print rounded-2xl border border-[#C8A96A]/70 bg-white p-4 shadow-sm sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 className="font-serif text-xl font-bold text-[#0A2920]">
+            <h2 className="font-heading text-xl font-bold text-[#0A2920]">
               Kệ 5 Phong Bì Đề Cá Nhân (Thi lại không giới hạn)
             </h2>
             <p className="mt-0.5 text-xs text-[#6B6256]">
@@ -377,7 +377,7 @@ export function ExamArenaPanel({
 
         {hubState.savedExams.length === 0 ? (
           <div className="mt-4 rounded-2xl border border-dashed border-[#C8A96A] bg-[#F7F3EA] p-8 text-center">
-            <p className="font-serif text-base font-bold text-[#0A2920]">Chưa có phong bì đề nào trên kệ</p>
+            <p className="font-heading text-base font-bold text-[#0A2920]">Chưa có phong bì đề nào trên kệ</p>
             <p className="mt-1 text-xs text-[#6B6256]">
               Chọn mốc 15 phút, 1 tiết, Giữa kỳ hoặc Cuối kỳ ở trên rồi bấm “Mở phong bì đề (#1/5)”.
             </p>
@@ -398,16 +398,16 @@ export function ExamArenaPanel({
                 >
                   <div>
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                      <span className="rounded-md bg-[#0A2920] px-2.5 py-0.5 font-mono text-[11px] font-bold text-[#E6C77A]">
+                      <span className="rounded-md bg-[#0A2920] px-2.5 py-0.5 font-body text-[11px] font-bold text-[#E6C77A]">
                         Phong bì #{hubState.savedExams.length - idx} · {p.shortLabel}
                       </span>
-                      <span className="inline-flex items-center gap-1 font-mono text-[11px] text-[#6B6256]">
+                      <span className="inline-flex items-center gap-1 font-body text-[11px] text-[#6B6256]">
                         <Clock className="h-3.5 w-3.5" aria-hidden="true" />
                         {env.questions.length} câu · {env.durationMinutes}p
                       </span>
                     </div>
 
-                    <h3 className="mt-2 font-serif text-base font-bold leading-snug text-[#0A2920]">
+                    <h3 className="mt-2 font-heading text-base font-bold leading-snug text-[#0A2920]">
                       {env.title}
                     </h3>
 
@@ -416,7 +416,7 @@ export function ExamArenaPanel({
                         <p className="flex items-center gap-1 text-[#6B6256]">
                           <Trophy className="h-3.5 w-3.5 text-[#C8A96A]" aria-hidden="true" />
                           Điểm cao nhất:{' '}
-                          <strong className="font-mono text-[#0A2920]">
+                          <strong className="font-body text-[#0A2920]">
                             {bestScore !== null ? `${bestScore.toFixed(1)}/10` : 'Chưa làm'}
                           </strong>
                         </p>

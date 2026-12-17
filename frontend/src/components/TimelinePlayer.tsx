@@ -114,7 +114,7 @@ function HighlightedSubtitle({ text }: { text: string }) {
         }
         if (/^\d/.test(part)) {
           return (
-            <span key={i} className="font-mono text-[0.95em] font-bold text-[#E5B869]">
+            <span key={i} className="font-body text-[0.95em] font-bold text-[#E5B869]">
               {part}
             </span>
           );
@@ -528,17 +528,17 @@ export function TimelinePlayer({
               <div className="flex flex-wrap items-center gap-1.5 text-xs drop-shadow-[0_1px_3px_rgba(0,0,0,0.95)]">
                 <span
                   id={`time-readout-${prefix}`}
-                  className="timeline-year rounded border border-[#C8A96A]/80 bg-[#0A2920]/90 px-2 py-0.5 font-mono text-[11px] font-bold tabular-nums text-[#E5B869]"
+                  className="timeline-year rounded border border-[#C8A96A]/80 bg-[#0A2920]/90 px-2 py-0.5 font-body text-[11px] font-bold tabular-nums text-[#E5B869]"
                 >
                   {step.label || '—'}
                 </span>
-                <span className="font-mono text-[11px] font-semibold tabular-nums text-[#F7F3EA]">
+                <span className="font-body text-[11px] font-semibold tabular-nums text-[#F7F3EA]">
                   • Cảnh {index + 1} / {count}
                 </span>
                 {using40m && (
                   <span
                     data-testid="pov-pacing-readout"
-                    className="inline-flex items-center gap-1 rounded border border-[#C8A96A]/55 bg-[#0A2920]/85 px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums text-[#E5B869]"
+                    className="inline-flex items-center gap-1 rounded border border-[#C8A96A]/55 bg-[#0A2920]/85 px-1.5 py-0.5 font-body text-[10px] font-bold tabular-nums text-[#E5B869]"
                   >
                     <Clock className="h-3 w-3" aria-hidden="true" />~{estimatedClassroomMin}/{povScript.classPacingSummary.totalMin}p
                   </span>
@@ -592,7 +592,7 @@ export function TimelinePlayer({
                       : 'Đang ở chế độ Xem nhanh — bấm chuyển Tiết học 40 phút'
                   }
                   onClick={togglePacingMode}
-                  className={`inline-flex h-10 min-w-[44px] items-center justify-center gap-1 rounded-full px-2.5 font-mono text-[11px] font-bold transition-colors ${
+                  className={`inline-flex h-10 min-w-[44px] items-center justify-center gap-1 rounded-full px-2.5 font-body text-[11px] font-bold transition-colors ${
                     using40m
                       ? 'bg-[#C8A96A]/25 text-[#E5B869] hover:bg-[#C8A96A]/35'
                       : 'text-[#F7F3EA] hover:bg-white/15'
@@ -643,7 +643,7 @@ export function TimelinePlayer({
                     setRateIdx(nextIdx);
                     if (videoRef.current) videoRef.current.playbackRate = SPEED_CYCLE[nextIdx];
                   }}
-                  className="hidden h-10 min-w-[44px] items-center justify-center rounded-full px-2 font-mono text-[11px] font-bold text-[#F7F3EA] hover:bg-white/15 sm:inline-flex"
+                  className="hidden h-10 min-w-[44px] items-center justify-center rounded-full px-2 font-body text-[11px] font-bold text-[#F7F3EA] hover:bg-white/15 sm:inline-flex"
                   title="Bấm để xoay vòng tốc độ phát"
                 >
                   {String(rate).replace('.', ',')}×
@@ -680,7 +680,7 @@ export function TimelinePlayer({
                 <button
                   type="button"
                   onClick={() => setVideoMode('mp4')}
-                  className="inline-flex h-10 items-center justify-center rounded-full px-2.5 font-mono text-[11px] font-bold text-[#E5B869] hover:bg-white/15"
+                  className="inline-flex h-10 items-center justify-center rounded-full px-2.5 font-body text-[11px] font-bold text-[#E5B869] hover:bg-white/15"
                   title="Chuyển sang phát file video MP4"
                 >
                   MP4
@@ -710,7 +710,7 @@ export function TimelinePlayer({
                 className="absolute right-3 top-18 z-40 max-h-[65%] w-76 max-w-[calc(100%-1.5rem)] overflow-y-auto rounded-2xl border border-[#C8A96A]/75 bg-[#0A2920] p-3 text-[#F7F3EA] shadow-2xl"
               >
                 <div className="mb-2 flex items-center justify-between border-b border-white/15 pb-2">
-                  <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#E5B869]">
+                  <span className="font-body text-[11px] font-bold uppercase tracking-wider text-[#E5B869]">
                     {using40m ? `Tiết học 40p (${count} cảnh)` : `Mục lục cảnh (${count})`}
                   </span>
                   <button
@@ -737,11 +737,11 @@ export function TimelinePlayer({
                             : 'text-[#F7F3EA] hover:bg-white/10'
                         }`}
                       >
-                        <span className="shrink-0 font-mono text-[11px] font-bold">{sc.year || i + 1}</span>
+                        <span className="shrink-0 font-body text-[11px] font-bold">{sc.year || i + 1}</span>
                         <span className="min-w-0 flex-1">
                           {sc.beatType && (
                             <span
-                              className={`mr-1.5 inline-block rounded px-1 py-0.5 font-mono text-[9px] uppercase ${
+                              className={`mr-1.5 inline-block rounded px-1 py-0.5 font-body text-[9px] uppercase ${
                                 i === index ? 'bg-[#0A2920]/20 text-[#0A2920]' : 'bg-white/10 text-[#E5B869]'
                               }`}
                             >
@@ -766,7 +766,7 @@ export function TimelinePlayer({
               >
                 <div className="flex items-start justify-between gap-2 border-b border-white/15 pb-2">
                   <div>
-                    <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
+                    <p className="font-body text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
                       Tư liệu đối chiếu SGK
                     </p>
                     <p className="text-xs font-bold text-white">{scene?.title || section?.title || lesson.title}</p>
@@ -799,10 +799,10 @@ export function TimelinePlayer({
                 key={`info-${index}`}
                 className="doc-subtitle-fade pointer-events-none absolute right-3 top-18 z-10 hidden max-w-[220px] rounded-xl border border-[#C8A96A]/65 bg-[#0A2920]/88 px-3 py-2 text-right shadow-lg md:block md:right-4"
               >
-                <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
+                <p className="font-body text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
                   {scene.infographic.eyebrow}
                 </p>
-                <p className="mt-0.5 font-serif text-sm font-bold leading-snug text-white">
+                <p className="mt-0.5 font-heading text-sm font-bold leading-snug text-white">
                   {scene.infographic.metric}
                 </p>
                 {scene.infographic.subtext && (
@@ -863,10 +863,10 @@ export function TimelinePlayer({
               <div className="absolute inset-x-3 top-16 z-40 mx-auto max-w-md rounded-2xl border-2 border-[#C8A96A] bg-[#0A2920] p-4 text-[#F7F3EA] shadow-2xl">
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
+                    <p className="font-body text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
                       Hiện vật tư liệu · {activeLore.pageRef}
                     </p>
-                    <h4 className="mt-0.5 font-serif text-base font-bold text-white">{activeLore.label}</h4>
+                    <h4 className="mt-0.5 font-heading text-base font-bold text-white">{activeLore.label}</h4>
                   </div>
                   <button
                     type="button"
@@ -891,10 +891,10 @@ export function TimelinePlayer({
               >
                 <div className="flex items-start justify-between gap-2 border-b border-white/15 pb-2.5">
                   <div>
-                    <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
+                    <p className="font-body text-[10px] font-bold uppercase tracking-wider text-[#E5B869]">
                       Điểm dừng thảo luận 40 phút · ~{activeCheckpoint.estimatedMinutes} phút
                     </p>
-                    <h4 className="mt-0.5 font-serif text-sm font-bold text-white sm:text-base">
+                    <h4 className="mt-0.5 font-heading text-sm font-bold text-white sm:text-base">
                       {scene?.chapterTitle || `Tổng kết Chương ${(scene?.chapterIndex ?? 0) + 1}`}
                     </h4>
                   </div>
@@ -911,7 +911,7 @@ export function TimelinePlayer({
                   </button>
                 </div>
 
-                <p className="mt-3 font-serif text-sm leading-relaxed text-[#F7F3EA] sm:text-[0.95rem]">
+                <p className="mt-3 font-content text-sm leading-relaxed text-[#F7F3EA] sm:text-[0.95rem]">
                   {activeCheckpoint.prompt}
                 </p>
 
@@ -927,7 +927,7 @@ export function TimelinePlayer({
                   {showCheckpointHint && (
                     <div className="mt-2.5 rounded-xl border border-[#C8A96A]/45 bg-[#071C16] p-3 text-xs leading-relaxed text-[#E8DEC9]">
                       <p>{activeCheckpoint.discussionHint}</p>
-                      <p className="mt-1.5 font-mono text-[10px] text-[#C8A96A]">
+                      <p className="mt-1.5 font-body text-[10px] text-[#C8A96A]">
                         Nguồn: {activeCheckpoint.sgkCitation}
                       </p>
                     </div>
@@ -1006,7 +1006,7 @@ export function TimelinePlayer({
                 >
                   <Play className="ml-1 h-8 w-8 fill-current" aria-hidden="true" />
                 </button>
-                <p className="max-w-md font-serif text-sm font-bold text-[#F7F3EA] drop-shadow-[0_2px_6px_rgba(0,0,0,0.95)] sm:text-base">
+                <p className="max-w-md font-heading text-sm font-bold text-[#F7F3EA] drop-shadow-[0_2px_6px_rgba(0,0,0,0.95)] sm:text-base">
                   {povScript.filmTitle}
                 </p>
               </div>
@@ -1022,10 +1022,10 @@ export function TimelinePlayer({
 
               <figcaption key={`sub-${index}`} className="doc-subtitle-fade min-w-0 flex-1 pb-0.5">
                 <div className="mb-0.5 flex items-center gap-2 sm:hidden">
-                  <span className="font-serif text-xs font-bold text-[#E5B869]">{povScript.narrator.name}</span>
+                  <span className="font-heading text-xs font-bold text-[#E5B869]">{povScript.narrator.name}</span>
                   <span className="truncate text-[10px] text-[#D8CCB4]">{povScript.narrator.role}</span>
                 </div>
-                <p className="timeline-event line-clamp-3 font-serif text-[clamp(0.82rem,1.65vw,1.02rem)] leading-relaxed text-[#F7F3EA] drop-shadow-[0_1px_3px_rgba(0,0,0,0.98)]">
+                <p className="timeline-event line-clamp-3 font-content text-[clamp(0.82rem,1.65vw,1.02rem)] leading-relaxed text-[#F7F3EA] drop-shadow-[0_1px_3px_rgba(0,0,0,0.98)]">
                   <HighlightedSubtitle text={scene?.firstPersonLine || step.text} />
                 </p>
               </figcaption>

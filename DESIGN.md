@@ -39,47 +39,52 @@ colors:
   scrollbar: "#b9aa86"
 typography:
   display:
-    fontFamily: "Noto Serif, Times New Roman, serif"
+    fontFamily: "Noto Serif, serif"
     fontSize: "clamp(1.728rem, 1.2rem + 1.6vw, 2.074rem)"
     fontWeight: 700
     lineHeight: 1.25
   headline:
-    fontFamily: "Noto Serif, Times New Roman, serif"
+    fontFamily: "Noto Serif, serif"
     fontSize: "1.44rem"
     fontWeight: 600
     lineHeight: 1.25
   title:
-    fontFamily: "Noto Serif, Times New Roman, serif"
+    fontFamily: "Noto Serif, serif"
     fontSize: "1.2rem"
     fontWeight: 600
     lineHeight: 1.3
   body:
-    fontFamily: "Noto Sans, Arial, sans-serif"
+    fontFamily: "Noto Sans, sans-serif"
+    fontSize: "1rem"
+    fontWeight: 400
+    lineHeight: 1.6
+  content:
+    fontFamily: "Noto Serif, serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.6
   control:
-    fontFamily: "Noto Sans, Arial, sans-serif"
+    fontFamily: "Noto Sans, sans-serif"
     fontSize: "0.9375rem"
     fontWeight: 600
     lineHeight: 1.2
   label:
-    fontFamily: "Noto Sans, Arial, sans-serif"
+    fontFamily: "Noto Sans, sans-serif"
     fontSize: "0.875rem"
     fontWeight: 600
     lineHeight: 1.4
   caption:
-    fontFamily: "Noto Sans, Arial, sans-serif"
+    fontFamily: "Noto Sans, sans-serif"
     fontSize: "0.8125rem"
     fontWeight: 600
     lineHeight: 1.4
   metric:
-    fontFamily: "Noto Serif, Times New Roman, serif"
+    fontFamily: "Noto Sans, sans-serif"
     fontSize: "1.44rem"
     fontWeight: 700
     fontFeature: "tnum"
   class-code:
-    fontFamily: "Noto Serif, Times New Roman, serif"
+    fontFamily: "Noto Sans, sans-serif"
     fontSize: "clamp(2rem, 1.4rem + 2vw, 2.75rem)"
     fontWeight: 400
     fontFeature: "tnum"
@@ -156,7 +161,7 @@ The primary user is a teacher driving a projector, so the system favours large h
 **Key Characteristics:**
 - Lacquer-green header, ivory paper page, cards one tone lighter, straw rules.
 - One action colour (vermilion lacquer) for the primary action per area.
-- Serif (Noto Serif) for headings, the class code and result numbers; sans (Noto Sans) for everything else. Both are local files.
+- Noto Serif for headings and long reading passages. Noto Sans for controls, labels, class codes and results. Both are local files.
 - Mandatory labels are part of the layout, never hidden: the prototype strip at the top, the footer line, and the simulation notice first on the comparison screen.
 
 ## Colors
@@ -185,18 +190,22 @@ A warm, low-chroma silk palette with one lacquer green and one vermilion; factio
 
 ## Typography
 
-**Display Font:** Noto Serif (with Times New Roman)
-**Body Font:** Noto Sans (with Arial)
+Ba vai trò dùng chung cho trang giới thiệu và lớp học, khai báo trong `frontend/src/typography.css`.
 
-**Character:** A scholarly serif for what a teacher would write on the board (titles, the character's speech, results), a plain humanist sans for controls. Both cover every Vietnamese diacritic; `#/fonttest` checks them.
+- **Heading** dùng Noto Serif (`--font-heading`, `font-heading`) cho tiêu đề trang, mục, thẻ và hộp thoại.
+- **Body/UI** dùng Noto Sans (`--font-body`, `font-body`) cho điều hướng, nút, nhãn, số liệu và biểu mẫu.
+- **Content** dùng Noto Serif (`--font-content`, `font-content`) cho lời dẫn, trích dẫn và đoạn đọc dài trong bài học.
+
+Chỉ tải các tệp Latin và tiếng Việt từ `frontend/public/fonts`. Kiểm tra dấu tiếng Việt ở `#/fonttest` với các độ đậm 400, 600 và 700.
 
 ### Hierarchy
 - **Display** (700, clamp 1.73–2.07 rem, 1.25): page titles.
 - **Headline** (600, 1.44 rem): stage titles, section heads, modal titles.
 - **Title** (600, 1.2 rem): card titles, variable names.
-- **Body** (400, 1 rem, 1.6): narration and copy; keep lines under ~75ch.
+- **Body** (400, 1 rem, 1.6): interface text and short copy.
+- **Content** (400, 1 rem, 1.6) for narration and long reading passages up to about 75ch wide.
 - **Label** (600, 0.875 rem): field labels, chips, stepper names.
-- **Metric** (700 serif, 1.44 rem, tabular numbers): comparison numbers, class counts.
+- **Metric** (700 sans-serif, 1.44 rem, tabular numbers): comparison numbers, class counts.
 
 ### Named Rules
 **The No Kicker Rule.** No small uppercase eyebrow above a heading. Context goes in a muted meta line after the title.
@@ -226,7 +235,7 @@ Soft rectangles: 8 px for controls, 10–12 px for cards and panels, pills only 
 - **Choice tiles** (`.variable-option`): the whole tile is the hit area; the checked tile gets a vermilion border and a faint warm fill. The original option carries a moss "original" badge whose text comes from the lesson.
 - **Stepper** (`.lesson-stepper`): numbered circles, a check mark for completed steps, the active one filled vermilion; steps 4–6 are disabled for lessons without variables.
 - **Player**: map, camera pills over the map (top right), a paper control bar below (timeline, readout, rewind, play, speed).
-- **Class panel**: paper card; the class code in large spaced serif on an ivory well; live bars in faction indigo (moss for the original option).
+- **Class panel**: paper card; the class code in large spaced sans-serif on an ivory well; live bars in faction indigo (moss for the original option).
 - **Decor** (`frontend/public/assets/decor/`): the Đông Sơn drum is debossed into the page on every screen (`body::before`, a grey relief blended with `soft-light`, fixed at the right edge, hidden in print); opaque cards, the sand table and the atlas cover it, so it lives in the margins. The national flag appears once, as the login hero: `multiply` melts its pale sky into the page and a radial mask fades its edges.
 - **Notices**: the prototype strip (straw band), the simulation notice (warm sand panel with a warning glyph), the scene caveat (small label in the map corner).
 

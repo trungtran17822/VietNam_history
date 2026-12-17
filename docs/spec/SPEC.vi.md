@@ -410,3 +410,10 @@ chưa có (`van-don`, `him-lam`, `doi-a1`, `buon-ma-thuot`, `phuoc-long`; xem `n
 ### Trang chủ và lối vào lớp học
 
 Triển lãm lịch sử công khai ở `/` dẫn đến màn đăng nhập theo vai trò tại `/classroom.html`. Màn này hiển thị quyền của từng vai trò và có nút điền tài khoản mẫu. Các liên kết đã chia sẻ tới bài học và atlas giữ nguyên đường dẫn hash và tham số khi chuyển sang lớp học.
+
+### Cập nhật 2026-12-17 (trải nghiệm giáo viên, xoay sa bàn, giọng NamMinh)
+- Một hệ phông duy nhất: `--font-heading` và `--font-content` (Noto Serif), `--font-body` (Noto Sans); xem DESIGN.md mục Typography.
+- Thanh chính bám mép trên, không còn tràn ngang khi cuộn; atlas bỏ lightbox "Toàn đồ" (vẫn giữ ghi công OSM).
+- Sa bàn: kéo chuột trái để xoay 360° và nghiêng, cuộn/chụm để thu phóng, chuột phải hoặc Shift+kéo để di chuyển; có nút xoay trái/phải, tự xoay, phóng to, thu nhỏ và "Về góc nhìn gốc".
+- Trợ lý giáo viên: popup dạng agent (`TeacherAssistant`, tất định, chạy ngoại tuyến) trả lời "nút này làm gì", mở bài, atlas và công cụ ra đề; `#/guide` là sổ tay giáo viên (mỗi nút/khu vực một mục, dùng chung với agent).
+- Giọng đọc: Edge TTS `vi-VN-NamMinhNeural`, dựng sẵn cho các bài đóng gói (lý do ngân sách xem CLAUDE.md, mục Gotchas); bài khác dùng giọng của trình duyệt.

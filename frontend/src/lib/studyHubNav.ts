@@ -12,7 +12,7 @@ export const STUDY_HUB_TABS: readonly StudyHubTabMeta[] = [
 ] as const;
 
 export interface PrimaryNavItem {
-  to: '/student' | '/teacher' | '/atlas' | '/review' | '/copilot';
+  to: '/student' | '/teacher' | '/atlas' | '/review' | '/copilot' | '/guide';
   label: string;
 }
 
@@ -42,7 +42,8 @@ export function buildPrimaryNavItems(
   }
 
   if (role === 'teacher' && flags.enableTeacherCopilot) {
-    items.push({ to: '/copilot', label: 'Teacher Co-Pilot' });
+    items.push({ to: '/copilot', label: 'Trợ lý soạn bài' });
+    items.push({ to: '/guide', label: 'Hướng dẫn' });
   }
 
   return items;

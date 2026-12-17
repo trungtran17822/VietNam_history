@@ -281,7 +281,7 @@ function PracticeHubPage() {
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               Lịch sử 9 · Chân trời sáng tạo · Lưu cục bộ
             </p>
-            <h1 className="mt-1.5 font-serif text-2xl font-bold leading-tight text-white sm:text-3xl">
+            <h1 className="mt-1.5 font-heading text-2xl font-bold leading-tight text-white sm:text-3xl">
               Tổng hợp Kiến thức &amp; Luyện Đề
             </h1>
             <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-white/80">
@@ -304,7 +304,7 @@ function PracticeHubPage() {
           <div className="rounded-2xl border border-white/15 bg-white/8 p-4">
             <div className="flex items-center justify-between text-xs text-white/80">
               <span>Tiến độ thông thạo</span>
-              <span className="font-mono text-base font-bold tabular-nums text-[#E6C77A]">
+              <span className="font-body text-base font-bold tabular-nums text-[#E6C77A]">
                 {overallStats.averageMasteryPercent}%
               </span>
             </div>
@@ -339,7 +339,7 @@ function PracticeHubPage() {
                 }`}
                 aria-hidden="true"
               />
-              <span className="font-serif text-2xl font-bold tabular-nums text-white">
+              <span className="font-body text-2xl font-bold tabular-nums text-white">
                 {practiceState.engagement.streak.current} ngày
               </span>
             </div>
@@ -355,11 +355,11 @@ function PracticeHubPage() {
                 <Award className="h-4 w-4 shrink-0 text-[#E6C77A]" aria-hidden="true" />
                 <span>Quân hàm hiện tại</span>
               </span>
-              <span className="shrink-0 font-mono font-bold tabular-nums text-[#E6C77A]">
+              <span className="shrink-0 font-body font-bold tabular-nums text-[#E6C77A]">
                 {practiceState.engagement.xp} XP
               </span>
             </div>
-            <p className="mt-1.5 truncate font-serif text-lg font-bold text-white">{rankInfo.current.label}</p>
+            <p className="mt-1.5 truncate font-heading text-lg font-bold text-white">{rankInfo.current.label}</p>
             <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-white/15">
               <div
                 className="h-full rounded-full bg-[#E6C77A] transition-all duration-300"

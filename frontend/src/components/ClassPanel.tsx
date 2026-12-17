@@ -150,7 +150,7 @@ function TeacherPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
         <span className="block t-xs muted">Học sinh mở bài này, đến bước 3 và nhập mã.</span>
       </div>
       <p className="mt-3">
-        <strong className="t-xl font-serif" data-class-count>{count}</strong> học sinh đã gửi lựa chọn
+        <strong className="t-xl font-body" data-class-count>{count}</strong> học sinh đã gửi lựa chọn
       </p>
       <div className="mt-2 flex flex-col gap-3">
         {variables.map((variable) => {
@@ -222,7 +222,7 @@ function StudentPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
     return (
       <>
         <p>
-          Đã vào lớp <strong className="font-serif t-lg tracking-widest" data-class-joined>{api.formatCode(joined.code)}</strong>
+          Đã vào lớp <strong className="font-body t-lg tracking-widest" data-class-joined>{api.formatCode(joined.code)}</strong>
         </p>
         <p className="mt-1 t-sm muted">{quiz ? 'Khi em bấm "Xem tổng kết ý kiến", các đáp án em đã chọn sẽ được gửi ẩn danh cho thầy cô. Em có thể đổi đáp án và gửi lại.' : 'Khi em bấm "Chạy mô phỏng", lựa chọn sẽ được gửi ẩn danh để cả lớp cùng xem. Em có thể đổi ý và chạy lại.'}</p>
         <button

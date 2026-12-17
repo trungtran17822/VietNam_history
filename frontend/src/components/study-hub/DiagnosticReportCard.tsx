@@ -133,7 +133,7 @@ export function DiagnosticReportCard({
             <p className="text-[11px] font-bold uppercase tracking-widest text-[#C8A96A]">
               Chẩn đoán Năng lực &amp; Chữa lỗi Chạm Sử
             </p>
-            <h2 className="mt-1 font-serif text-xl font-bold leading-snug text-white sm:text-2xl">{title}</h2>
+            <h2 className="mt-1 font-heading text-xl font-bold leading-snug text-white sm:text-2xl">{title}</h2>
           </div>
           <button
             type="button"
@@ -150,21 +150,21 @@ export function DiagnosticReportCard({
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
               <div className="rounded-2xl border border-white/15 bg-white/8 p-3.5">
                 <p className="text-xs text-white/75">Điểm tổng kết</p>
-                <p className="mt-1 font-serif text-3xl font-bold tabular-nums text-[#E6C77A]">
+                <p className="mt-1 font-body text-3xl font-bold tabular-nums text-[#E6C77A]">
                   {score.toFixed(1)}
                   <span className="text-sm font-normal text-white/70"> / 10</span>
                 </p>
               </div>
               <div className="rounded-2xl border border-white/15 bg-white/8 p-3.5">
                 <p className="text-xs text-white/75">Đạt yêu cầu</p>
-                <p className="mt-1 font-serif text-3xl font-bold tabular-nums text-white">
+                <p className="mt-1 font-body text-3xl font-bold tabular-nums text-white">
                   {correctCount}
                   <span className="text-sm font-normal text-white/70"> / {totalCount}</span>
                 </p>
               </div>
               <div className="rounded-2xl border border-white/15 bg-white/8 p-3.5">
                 <p className="text-xs text-white/75">Thời gian làm</p>
-                <p className="mt-1 font-mono text-2xl font-bold tabular-nums text-white">
+                <p className="mt-1 font-body text-2xl font-bold tabular-nums text-white">
                   {formatClock(durationSec)}
                 </p>
               </div>
@@ -216,7 +216,7 @@ export function DiagnosticReportCard({
 
       {/* Filter Bar */}
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#C8A96A]/60 bg-[#F7F3EA] p-3.5">
-        <h3 className="font-serif text-lg font-bold text-[#0A2920]">
+        <h3 className="font-heading text-lg font-bold text-[#0A2920]">
           Chi tiết bài làm &amp; Nút chữa lỗi trực quan ({shown.length})
         </h3>
         <div className="flex flex-wrap items-center gap-2">
@@ -257,7 +257,7 @@ export function DiagnosticReportCard({
             >
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-md bg-[#0A2920] px-2.5 py-0.5 font-mono text-[11px] font-bold text-[#C8A96A]">
+                  <span className="rounded-md bg-[#0A2920] px-2.5 py-0.5 font-body text-[11px] font-bold text-[#C8A96A]">
                     Câu {idx + 1}
                   </span>
                   <span className="rounded-md bg-[#F7F3EA] px-2.5 py-0.5 font-semibold text-[#0A2920]">
@@ -284,7 +284,7 @@ export function DiagnosticReportCard({
                 </span>
               </div>
 
-              <h4 className="mt-2.5 font-serif text-base font-bold leading-snug text-[#2A2622]">{q.prompt}</h4>
+              <h4 className="mt-2.5 font-heading text-base font-bold leading-snug text-[#2A2622]">{q.prompt}</h4>
 
               {q.kind === 'multiple_choice' && q.options && (
                 <div className="mt-3 space-y-2">
@@ -296,7 +296,7 @@ export function DiagnosticReportCard({
                     else if (isPicked && !isRight) cls = 'border-[#9E2A22] bg-[#FFF6F2] text-[#83211B]';
                     return (
                       <div key={opt.id} className={`flex items-start gap-2 rounded-xl border px-3 py-2 text-sm ${cls}`}>
-                        <span className="font-mono text-xs font-bold">{OPTION_LETTERS[oi] ?? oi + 1}.</span>
+                        <span className="font-body text-xs font-bold">{OPTION_LETTERS[oi] ?? oi + 1}.</span>
                         <span className="flex-1">{opt.text}</span>
                         {isRight && <span className="shrink-0 text-[11px] font-bold text-[#1A4B35]">Đáp án đúng</span>}
                         {isPicked && !isRight && <span className="shrink-0 text-[11px] font-bold text-[#9E2A22]">Bạn chọn</span>}

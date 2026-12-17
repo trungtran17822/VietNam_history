@@ -418,13 +418,13 @@ function QuickReviewPage() {
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               Trạm Ôn Thi Di Sản · 100% Ngoại tuyến · 0đ API · Zero-PII
             </p>
-            <h1 className="mt-1 font-serif text-2xl font-bold text-white sm:text-3xl">
+            <h1 className="mt-1 font-heading text-2xl font-bold text-white sm:text-3xl">
               Tổng hợp &amp; Luyện đề
             </h1>
           </div>
 
           <div className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-[#C8A96A]/60 bg-white/10 px-3 py-1 font-mono font-bold text-[#E6C77A]">
+            <span className="inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-[#C8A96A]/60 bg-white/10 px-3 py-1 font-body font-bold text-[#E6C77A]">
               <Flame className="h-3.5 w-3.5" aria-hidden="true" />
               Streak {hubState.retention.streakDays} ngày
             </span>
@@ -432,7 +432,7 @@ function QuickReviewPage() {
               <Shield className="h-3.5 w-3.5 text-[#C8A96A]" aria-hidden="true" />
               {hubState.retention.freezeShieldAvailable ? 'Khiên bảo lưu sẵn sàng' : 'Đã dùng Khiên tuần này'}
             </span>
-            <span className="inline-flex min-h-[38px] items-center rounded-full border border-[#C8A96A]/60 bg-[#C8A96A]/20 px-3 py-1 font-mono font-bold text-white">
+            <span className="inline-flex min-h-[38px] items-center rounded-full border border-[#C8A96A]/60 bg-[#C8A96A]/20 px-3 py-1 font-body font-bold text-white">
               Đã mở {usedExamsCount}/{MAX_STUDENT_EXAMS} đề mẫu
             </span>
           </div>
@@ -524,7 +524,7 @@ function QuickReviewPage() {
               {tab.id === 'quick' && dueCount > 0 && (
                 <span
                   aria-label={`${dueCount} câu đến hạn ôn`}
-                  className={`inline-flex min-w-[22px] items-center justify-center rounded-full px-1.5 py-0.5 font-mono text-[11px] font-bold tabular-nums ${
+                  className={`inline-flex min-w-[22px] items-center justify-center rounded-full px-1.5 py-0.5 font-body text-[11px] font-bold tabular-nums ${
                     active ? 'bg-[#C8A96A] text-[#0A2920]' : 'bg-[#0A2920] text-[#E6C77A]'
                   }`}
                 >
@@ -533,7 +533,7 @@ function QuickReviewPage() {
               )}
               {tab.id === 'exams' && (
                 <span
-                  className={`inline-flex items-center rounded-full px-2 py-0.5 font-mono text-[11px] font-bold tabular-nums ${
+                  className={`inline-flex items-center rounded-full px-2 py-0.5 font-body text-[11px] font-bold tabular-nums ${
                     active ? 'bg-white/15 text-[#E6C77A]' : 'bg-[#0A2920]/10 text-[#0A2920]'
                   }`}
                 >
@@ -608,7 +608,7 @@ function QuickReviewPage() {
               <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">
                 Lặp lại giãn cách FSRS · 100% Client-Side Offline
               </p>
-              <h2 className="mt-1 font-serif text-2xl font-bold text-[#0A2920]">Phiên ôn nhanh 5 câu</h2>
+              <h2 className="mt-1 font-heading text-2xl font-bold text-[#0A2920]">Phiên ôn nhanh 5 câu</h2>
               <p className="mt-1 text-sm muted">
                 Hệ thống tự chọn 5 câu hỏi đánh trúng nút kiến thức sắp quên hoặc từng làm sai, kèm liên kết chữa lỗi trực tiếp về Sa bàn &amp; Atlas.
               </p>
@@ -713,7 +713,7 @@ function QuickReviewPage() {
         ) : finished ? (
           <div className="py-4 text-center">
             <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">Hoàn thành phiên 5 phút</p>
-            <h2 className="mt-1 font-serif text-2xl font-bold text-[#0A2920]">
+            <h2 className="mt-1 font-heading text-2xl font-bold text-[#0A2920]">
               Đúng {results.filter((r) => r.isCorrect).length} / {results.length} câu hỏi
             </h2>
             <p className="mt-2 text-sm muted">
@@ -752,7 +752,7 @@ function QuickReviewPage() {
               </span>
             </div>
 
-            <h2 className="mt-4 font-serif text-xl font-bold leading-snug text-ink">
+            <h2 className="mt-4 font-heading text-xl font-bold leading-snug text-ink">
               {currentQuestion.prompt}
             </h2>
 
@@ -840,7 +840,7 @@ function QuickReviewPage() {
       {/* Mastery by Topic */}
       <section className="mt-6 rounded-xl border border-[#0A2920]/20 bg-white p-5 shadow-sm" aria-label="Độ thành thạo theo chuyên đề">
         <div className="flex items-center justify-between gap-2">
-          <h2 className="font-serif text-lg font-bold text-[#0A2920]">Độ thành thạo theo chuyên đề</h2>
+          <h2 className="font-heading text-lg font-bold text-[#0A2920]">Độ thành thạo theo chuyên đề</h2>
           <span className="text-xs muted">{graph ? `${graph.nodes.length} nút tri thức · ${graph.edges.length} liên kết` : ''}</span>
         </div>
         <div className="mt-3 grid gap-3 sm:grid-cols-2">

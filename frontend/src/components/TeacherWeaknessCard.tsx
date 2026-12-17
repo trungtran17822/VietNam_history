@@ -1,5 +1,5 @@
 /**
- * Teacher Dashboard Card: Top 3 điểm kiến thức lớp đang hổng.
+ * Teacher Dashboard Card: Ba nội dung lớp cần củng cố.
  * Fetches realtime from LAN Relay / API (`GET /api/teacher/weakness-summary`)
  * and seamlessly falls back to local Zero-PII `deltaSyncQueue` aggregation when standalone.
  */
@@ -21,7 +21,7 @@ function parseNodeDeepLink(nodeId: string): { lessonId: string; label: string } 
 export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: string }) {
   const enabled = isFeatureEnabled('enableAdaptiveReview');
   const [summary, setSummary] = useState<ClassWeaknessSummary | null>(null);
-  const [sourceLabel, setSourceLabel] = useState<'LAN Relay Realtime' | 'Dữ liệu cục bộ (Standalone)'>('Dữ liệu cục bộ (Standalone)');
+  const [sourceLabel, setSourceLabel] = useState<'Dữ liệu từ mạng lớp học' | 'Dữ liệu trên máy này'>('Dữ liệu trên máy này');
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -38,7 +38,7 @@ export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: st
           const data = (await res.json()) as ClassWeaknessSummary;
           if (!cancelled && data && Array.isArray(data.topWeaknesses)) {
             setSummary(data);
-            setSourceLabel('LAN Relay Realtime');
+            setSourceLabel('Dữ liệu từ mạng lớp học');
             setLoading(false);
             return;
           }
@@ -52,7 +52,7 @@ export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: st
         const localSummary = getClassWeaknessSummary(queued.map((q) => q.payload));
         if (!cancelled) {
           setSummary(localSummary);
-          setSourceLabel('Dữ liệu cục bộ (Standalone)');
+          setSourceLabel('Dữ liệu trên máy này');
         }
       } finally {
         if (!cancelled) setLoading(false);
@@ -69,16 +69,16 @@ export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: st
 
   return (
     <section
-      aria-label="Top 3 điểm kiến thức lớp đang hổng"
+      aria-label="Ba nội dung lớp cần củng cố"
       className="mt-6 rounded-xl border border-[#0A2920]/25 bg-white p-5 shadow-sm"
     >
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">
-            Phân tích lớp học ẩn danh (Zero-PII)
+            Kết quả ẩn danh của lớp
           </p>
-          <h2 className="mt-0.5 font-serif text-xl font-bold text-[#0A2920]">
-            Top 3 điểm kiến thức lớp đang hổng
+          <h2 className="mt-0.5 font-heading text-xl font-bold text-[#0A2920]">
+            Ba nội dung lớp cần củng cố
           </h2>
         </div>
         <span className="rounded-full border border-[#0A2920]/25 bg-[#0A2920]/8 px-3 py-1 text-xs font-semibold text-[#0A2920]">
@@ -91,7 +91,7 @@ export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: st
       ) : !summary || summary.topWeaknesses.length === 0 ? (
         <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-dashed border-[#0A2920]/25 bg-[#F7F2E7]/60 px-4 py-3 text-sm">
           <p className="text-ink/85">
-            Chưa có lượt làm bài Ôn tập nhanh 5 phút nào được ghi nhận. Khi học sinh làm bài trên lớp hoặc qua LAN Relay, Top 3 nút kiến thức cần củng cố sẽ hiện tự động tại đây.
+            Chưa có lượt làm bài Ôn tập nhanh 5 phút nào được ghi nhận. Khi có kết quả, các nội dung cần ôn lại sẽ xuất hiện ở đây.
           </p>
           <Link to="/review" search={{ tab: 'quick' }} className="btn btn-primary btn-sm shrink-0 no-underline">
             <Icon name="play" /> Mở thử Ôn tập nhanh 5 phút
