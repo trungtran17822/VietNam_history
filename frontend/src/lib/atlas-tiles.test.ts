@@ -3,6 +3,7 @@ import tilesManifestJson from '../content/atlas/tiles-manifest.json';
 import vectorPathsJson from '../content/atlas/vector-paths.json';
 import reliefMapSrc from '../features/atlas/ReliefMap.tsx?raw';
 import illustrationAtlasSrc from '../features/atlas/IllustrationAtlas.tsx?raw';
+import atlasWorkspaceSrc from '../features/atlas/AtlasWorkspace.tsx?raw';
 import { readFileSync } from 'node:fs';
 import {
   ATLAS_MAX_SCALE_FALLBACK,
@@ -165,5 +166,14 @@ describe('Atlas Anti-Pixelation: Offline WebP Tiles, Viewport Culling, Non-Scali
     ]) {
       expect(illustrationAtlasSrc).toContain(token);
     }
+
+    // Zero "Toàn đồ" / "Toàn đồ Việt Nam" button or modal across Atlas UI while preserving offline geo-search
+    for (const src of [atlasWorkspaceSrc, illustrationAtlasSrc, reliefMapSrc]) {
+      expect(src).not.toMatch(/Toàn đồ/i);
+    }
+    expect(atlasWorkspaceSrc).toContain('id="atlas-q"');
+    expect(atlasWorkspaceSrc).toContain('Số liệu Địa lí 9');
+    expect(atlasWorkspaceSrc).toContain('<ReliefMap');
+    expect(atlasWorkspaceSrc).toContain('<Attribution');
   });
 });
