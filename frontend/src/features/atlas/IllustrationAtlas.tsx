@@ -3,7 +3,7 @@
 // with zero rectangular edges, native wheel-to-cursor zoom, floating Giấy Dó search drawer,
 // and a contained real-photo heritage modal.
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
-import { Icon, Modal } from '../../components/ui';
+import { Icon } from '../../components/ui';
 import { isFeatureEnabled } from '../../config/featureFlags';
 import { clusterViewportMarkers } from '@packages/motion-engine/index';
 import illustration from '../../content/atlas/illustration-v2.json';
@@ -105,7 +105,6 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   const [regionFilter, setRegionFilter] = useState<RegionFilter>('ALL');
   const [metricsOpen, setMetricsOpen] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
-  const [lightboxOpen, setLightboxOpen] = useState(false);
   const [pan, setPan] = useState({ x: 0, y: 0, scale: 1 });
   // CS-06C: hotspots closer than CLUSTER_GAP px on screen are drawn as one group marker (a count), so a small
   // screen does not turn into a pile of overlapping pins. The group opens its list; every place keeps its own
@@ -225,11 +224,11 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
   useEffect(() => {
     if (!place && pan.scale === 1 && pan.x === 0 && pan.y === 0) return;
     const onEsc = (e: globalThis.KeyboardEvent) => {
-      if (e.key === 'Escape' && !lightboxOpen) resetZoom();
+      if (e.key === 'Escape') resetZoom();
     };
     window.addEventListener('keydown', onEsc);
     return () => window.removeEventListener('keydown', onEsc);
-  }, [place, pan, lightboxOpen, resetZoom]);
+  }, [place, pan, resetZoom]);
 
   const changeQuery = (value: string) => {
     setDraft({ url: state.q, value });
@@ -488,7 +487,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
         >
           <div className="flex-none px-3.5 pb-3 pt-3">
             <div className="flex items-center justify-between gap-2">
-              <h1 className="font-display text-lg font-bold text-ink">Atlas Việt Nam</h1>
+              <h1 className="font-heading text-lg font-bold text-ink">Atlas Việt Nam</h1>
               <button
                 type="button"
                 className="inline-flex min-h-[44px] items-center gap-1 rounded-lg border border-[#C59B47]/60 bg-card/80 px-3 py-1.5 text-xs font-semibold text-ink hover:bg-card"
@@ -577,7 +576,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
         </aside>
       )}
 
-      {/* Top-Right Camera Reset, Grade 9 Geography SVG Metrics & Fullscreen Map Lightbox */}
+      {/* Top-Right Camera Reset, Grade 9 Geography SVG Metrics */}
       <div className="absolute right-3 top-3 z-[var(--z-atlas-popover)] flex flex-wrap items-center justify-end gap-2 sm:right-4 sm:top-4">
         {(place || pan.scale > 1 || pan.x !== 0 || pan.y !== 0) && (
           <button type="button" className="btn-cam-pill active inline-flex min-h-[44px] items-center gap-1.5 shadow-lg" onClick={resetZoom}>
@@ -593,9 +592,6 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
           onClick={() => setMetricsOpen((v) => !v)}
         >
           Số liệu Địa lí 9
-        </button>
-        <button type="button" className="btn-cam-pill inline-flex min-h-[44px] items-center gap-1.5 bg-[#F7F2E7]/90 shadow-md" onClick={() => setLightboxOpen(true)}>
-          <Icon name="map" /> Toàn đồ
         </button>
       </div>
 
@@ -642,12 +638,6 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
 
       {/* Contained Scrollable Real-Photo Heritage Modal */}
       {place && <AtlasDetailModal id={place} onClose={resetZoom} onChoose={choose} />}
-
-      <Modal id="atlas-lightbox" open={lightboxOpen} title="Bản đồ Atlas Việt Nam" onClose={() => setLightboxOpen(false)}>
-        <img src={IMAGE} alt="Ảnh minh hoạ Việt Nam" className="mx-auto max-h-[calc(100dvh-14rem)] w-auto rounded-lg" />
-        <p className="mt-3 t-sm">{CAPTION}</p>
-        <p className="mt-1 t-xs muted">{NOTICE}</p>
-      </Modal>
     </main>
   );
 }

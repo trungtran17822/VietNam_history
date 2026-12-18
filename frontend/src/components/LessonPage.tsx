@@ -52,7 +52,7 @@ function SectionSkeleton({ label }: { label: string }) {
 /** Highlight historical dates/years and quoted key terms cleanly for long-form editorial legibility. */
 function EditorialText({ text }: { text: string }): ReactNode {
   const tokens = text.split(/(“[^”]+”|"[^"]+"|\b\d{1,2}\s*[–-]\s*\d{1,2}\s*[–-]\s*\d{4}\b|\b(?:1[0-9]{3}|20[0-2][0-9])(?:\s*[–-]\s*(?:1[0-9]{3}|20[0-2][0-9]))?\b)/g);
-  return tokens.map((part, i) => {
+  return <span className="font-content">{tokens.map((part, i) => {
     if (!part) return null;
     if (/^[“"]/.test(part)) {
       return (
@@ -65,14 +65,14 @@ function EditorialText({ text }: { text: string }): ReactNode {
       return (
         <mark
           key={i}
-          className="rounded bg-[#EFE5CD] px-1 py-0.5 font-mono text-[0.86em] font-semibold text-[#0A2920] tabular-nums"
+          className="rounded bg-[#EFE5CD] px-1 py-0.5 text-[0.86em] font-semibold text-[#0A2920] tabular-nums"
         >
           {part}
         </mark>
       );
     }
     return <span key={i}>{part}</span>;
-  });
+  })}</span>;
 }
 
 // Stage 2 explores the table, or the timeline for timeline-mode lessons.
@@ -102,7 +102,7 @@ export function SourceModal({ source, onClose }: { source: Source | null; onClos
           <div><dt className="t-sm muted">Tài liệu</dt><dd className="font-semibold">{source.book}</dd></div>
           {source.publisher && <div><dt className="t-sm muted">Cơ quan / tác giả</dt><dd>{source.publisher}</dd></div>}
           {source.chapter && <div><dt className="t-sm muted">Thiên / Quyển / Năm</dt><dd>{source.chapter}</dd></div>}
-          {source.quote && <blockquote className="rounded-lg border-l-3 border-[#C8A96A] bg-page px-4 py-3 font-serif italic">“{source.quote}”</blockquote>}
+          {source.quote && <blockquote className="rounded-lg border-l-3 border-[#C8A96A] bg-page px-4 py-3 font-content italic">“{source.quote}”</blockquote>}
           {source.note && <p className="t-sm muted">{source.note}</p>}
           {url && <a href={url} target="_blank" rel="noopener noreferrer" className="font-semibold">Mở tài liệu nguồn <span aria-hidden>↗</span></a>}
         </dl>
@@ -196,7 +196,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
 
   const jumpToSection = (key: string, elementId: string) => {
     setActiveAnchor(key);
-    document.getElementById(elementId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    document.getElementById(elementId)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   };
 
   const tabs: [string, string][] = teacher
@@ -257,7 +257,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
             <span aria-hidden="true" className="text-[#C8A96A]/70">→</span>
             <span>{chapterMeta.shortLabel}</span>
             <span aria-hidden="true" className="text-[#C8A96A]/70">→</span>
-            <span className="font-mono font-semibold text-[#E6C77A]">{badgeCode}</span>
+            <span className="font-body font-semibold text-[#E6C77A]">{badgeCode}</span>
             {remediationReturnTab && remediationReturnLabel && (
               <Link
                 to="/review"
@@ -273,7 +273,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           {/* Era & Mode Pill Strip */}
           <div className="mt-3 flex flex-wrap items-center gap-2">
             {lesson.era && (
-              <span className="inline-flex items-center gap-1.5 rounded border border-[#C8A96A]/75 bg-[#0C0E12]/65 px-2.5 py-1 font-mono text-xs font-semibold tracking-wider text-[#F7F3EA] tabular-nums">
+              <span className="inline-flex items-center gap-1.5 rounded border border-[#C8A96A]/75 bg-[#0C0E12]/65 px-2.5 py-1 font-body text-xs font-semibold tracking-wider text-[#F7F3EA] tabular-nums">
                 <Icon name="clock" className="h-3.5 w-3.5 text-[#C8A96A]" />
                 {lesson.era}
               </span>
@@ -286,7 +286,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
               }`}
             >
               <Icon name={modeKind === 'diorama_3d' ? 'cube' : 'film'} className="h-3.5 w-3.5" />
-              {modeKind === 'diorama_3d' ? 'Sa bàn 3D tương tác' : 'Storytime POV & Tư liệu'}
+              {modeKind === 'diorama_3d' ? 'Sa bàn 3D tương tác' : 'Video kể chuyện & Tư liệu'}
             </span>
             {teacher && <StatusChip status={lesson.status} />}
           </div>
@@ -338,7 +338,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
             </>
           )}
           <Link to="/lesson/$id/interactive" params={{ id: lesson.id }} search={{}} className="btn btn-primary" data-start-interactive>
-            <Icon name="play" /> {modeKind === 'diorama_3d' ? 'Vào Sa bàn 3D (6 bước)' : 'Xem Storytime POV (6 bước)'}
+            <Icon name="play" /> {modeKind === 'diorama_3d' ? 'Vào Sa bàn 3D (6 bước)' : 'Xem video kể chuyện (6 bước)'}
           </Link>
         </div>
       </header>
@@ -406,7 +406,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       {!timeline && (
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#C8A96A]/65 bg-[#0A2920] px-3.5 py-2.5 text-[#F7F3EA] shadow-sm">
           <div className="min-w-0">
-            <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-[#E5B869]">
+            <p className="font-body text-[10px] font-bold uppercase tracking-widest text-[#E5B869]">
               Chế độ trải nghiệm sân khấu
             </p>
             <p className="text-xs text-[#E8DEC9]">
@@ -455,7 +455,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       {/* Section 1: Visual Interactive Stage (Full-bleed 16:9 Cinema POV or 2-col for 3D) */}
       <div
         id="section-visual-stage"
-        className={`classroom-media-grid ${!timeline ? 'mt-4' : 'mt-6'} grid scroll-mt-20 gap-5 ${
+        className={`classroom-media-grid ${!timeline ? 'mt-4' : 'mt-6'} grid scroll-mt-[calc(var(--header-height)+5rem)] gap-5 ${
           showingFullBleedPov ? 'grid-cols-1' : 'lg:grid-cols-[minmax(0,1fr)_23rem]'
         }`}
       >
@@ -519,7 +519,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
               {timeline ? `Mục lục cảnh & Tư liệu SGK · ${sections.length} giai đoạn` : `Diễn biến · ${sections.length} giai đoạn`}
             </h2>
             <div className="flex items-center gap-2">
-              <span className="font-mono text-xs font-semibold tabular-nums text-[#7A5C3E]">
+              <span className="font-body text-xs font-semibold tabular-nums text-[#7A5C3E]">
                 {sections.length ? `${chapter + 1}/${sections.length}` : '0/0'}
               </span>
               {timeline && (
@@ -564,14 +564,14 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
               <DongSonWatermark className="absolute -bottom-6 -right-6 h-32 w-32 text-[var(--color-lacquer)] opacity-[0.045]" />
               {current ? (
                 <>
-                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-[#7A5C3E]">
+                  <h3 className="font-heading text-xs font-semibold uppercase tracking-wider text-[#7A5C3E]">
                     Giai đoạn {chapter + 1} · Lời dẫn SGK
                   </h3>
                   <p className="mt-1.5 text-[0.95rem] leading-relaxed text-[#2A2622]">
                     {current.narration ? <EditorialText text={current.narration} /> : 'Chưa có lời dẫn cho giai đoạn này.'}
                   </p>
                   {current.caption && (
-                    <blockquote className="mt-3 rounded-lg border-l-3 border-[#C8A96A] bg-[#F7F3EA] px-3 py-2 t-sm italic text-[#524B41]">
+                    <blockquote className="mt-3 font-content rounded-lg border-l-3 border-[#C8A96A] bg-[#F7F3EA] px-3 py-2 t-sm italic text-[#524B41]">
                       {current.caption}
                     </blockquote>
                   )}
@@ -590,13 +590,13 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       </div>
 
       {/* Section 2: Editorial Knowledge Flow & Textbook Timeline */}
-      <section id="section-knowledge-flow" className="mt-10 scroll-mt-20">
+      <section id="section-knowledge-flow" className="mt-10 scroll-mt-[calc(var(--header-height)+5rem)]">
         <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#CDBF9F] pb-3">
           <div>
-            <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#7A5C3E]">
+            <p className="font-body text-xs font-semibold uppercase tracking-widest text-[#7A5C3E]">
               Mạch tri thức trọng tâm · SGK Lịch sử 9
             </p>
-            <h2 className="mt-1 font-serif text-2xl font-bold text-[#0A2920]">
+            <h2 className="mt-1 font-heading text-2xl font-bold text-[#0A2920]">
               Niên biểu &amp; Các chặng diễn biến chính
             </h2>
           </div>
@@ -617,7 +617,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
                   key={`${item.year}-${idx}`}
                   className="w-64 flex-none rounded-xl border border-[#CDBF9F] bg-[#FBF7EC] p-3.5 shadow-[0_2px_8px_rgba(10,41,32,0.04)]"
                 >
-                  <span className="inline-block rounded bg-[#0A2920] px-2 py-0.5 font-mono text-xs font-bold text-[#E6C77A] tabular-nums">
+                  <span className="inline-block rounded bg-[#0A2920] px-2 py-0.5 font-body text-xs font-bold text-[#E6C77A] tabular-nums">
                     {item.year}
                   </span>
                   <p className="mt-2 text-sm leading-relaxed text-[#2A2622]">
@@ -644,7 +644,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
                   }`}
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 font-mono text-xs font-bold uppercase tracking-wider text-[#0A2920]">
+                    <span className="inline-flex items-center gap-1.5 font-body text-xs font-bold uppercase tracking-wider text-[#0A2920]">
                       <span className="inline-grid h-6 w-6 place-items-center rounded-full bg-[#0A2920] text-[#E6C77A] tabular-nums">
                         {String(i + 1).padStart(2, '0')}
                       </span>
@@ -662,12 +662,12 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
                       <Icon name="play" className="h-3.5 w-3.5" /> Xem trên sân khấu
                     </button>
                   </div>
-                  <h3 className="mt-2.5 font-serif text-lg font-bold leading-snug text-[#0A2920]">{s.title}</h3>
+                  <h3 className="mt-2.5 font-heading text-lg font-bold leading-snug text-[#0A2920]">{s.title}</h3>
                   <p className="mt-2 text-[0.95rem] leading-[1.7] text-[#2A2622]">
                     <EditorialText text={s.narration} />
                   </p>
                   {s.caption && (
-                    <blockquote className="mt-3 rounded-lg border-l-3 border-[#C8A96A] bg-[#F7F3EA] px-3.5 py-2.5 text-sm italic leading-relaxed text-[#524B41]">
+                    <blockquote className="mt-3 font-content rounded-lg border-l-3 border-[#C8A96A] bg-[#F7F3EA] px-3.5 py-2.5 text-sm italic leading-relaxed text-[#524B41]">
                       {s.caption}
                     </blockquote>
                   )}
@@ -693,7 +693,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       {hasAtlasLinks && (
         <section
           id="section-atlas-links"
-          className="lesson-atlas-places mt-8 scroll-mt-20 rounded-xl border border-[#C8A96A]/55 bg-[#FBF7EC] p-5"
+          className="lesson-atlas-places mt-8 scroll-mt-[calc(var(--header-height)+5rem)] rounded-xl border border-[#C8A96A]/55 bg-[#FBF7EC] p-5"
           aria-label="Địa danh liên quan trên Atlas Việt Nam"
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -702,7 +702,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
                 <Icon name="map" className="h-4 w-4" />
               </span>
               <div>
-                <h2 className="font-serif text-lg font-bold text-[#0A2920]">Địa danh liên quan trên Atlas Việt Nam</h2>
+                <h2 className="font-heading text-lg font-bold text-[#0A2920]">Địa danh liên quan trên Atlas Việt Nam</h2>
                 <p className="t-xs muted">Chạm vào địa danh để định vị trực tiếp trên bản đồ địa lí – lịch sử (gồm Hoàng Sa, Trường Sa).</p>
               </div>
             </div>
@@ -727,7 +727,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       )}
 
       {/* Section 4: Practice, Keynotes, Micro-Rubric & Q&A Funnel */}
-      <section id="section-practice-tabs" className="mt-10 scroll-mt-20">
+      <section id="section-practice-tabs" className="mt-10 scroll-mt-[calc(var(--header-height)+5rem)]">
         <div className="tabs" role="tablist" id="lesson-tabs">
           {tabs.map(([id, label]) => (
             <button key={id} type="button" role="tab" className="tab lesson-tab" aria-selected={tab === id} data-workspace-tab={id} onClick={() => setTab(id)}>
@@ -750,7 +750,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           {tab === 'questions' && (
             <>
               <QuizQuestions lesson={lesson} interactive={studentView} record={mode === 'student'} />
-              <Suspense fallback={<SectionSkeleton label="Đang tải khung chấm tự luận Micro-Rubric…" />}>
+              <Suspense fallback={<SectionSkeleton label="Đang tải khung chấm tự luận…" />}>
                 <LazyMicroRubricBox lessonId={lesson.id} citation={lesson.sourceCitation} />
               </Suspense>
             </>
@@ -780,7 +780,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           </div>
         )}
       </section>
-      <Suspense fallback={<SectionSkeleton label="Đang tải trợ lý hỏi đáp SGK (Phễu 3 tầng)…" />}>
+      <Suspense fallback={<SectionSkeleton label="Đang tải phần hỏi đáp sách giáo khoa…" />}>
         <LazyQaFunnelBox lessonId={lesson.id} />
       </Suspense>
       <SourceModal source={source} onClose={() => setSource(null)} />

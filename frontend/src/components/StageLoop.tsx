@@ -67,7 +67,7 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
     heading.current?.focus({ preventScroll: true });
     const anchor = step === 5 && hasVariables ? document.querySelector('#screen-comparison .prominent-simulation-banner') : document.querySelector('.lesson-stepper');
     anchor?.scrollIntoView({ block: 'start' });
-    activeNode?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    activeNode?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }, [step]);
 
   useEffect(() => {
@@ -137,7 +137,7 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
             {lesson.focusQuestion && (
               <p className="stage-focus-question">
                 <span className="block t-sm font-semibold muted">Câu hỏi trọng tâm</span>
-                <span className="font-serif t-lg">{lesson.focusQuestion}</span>
+                <span className="font-content t-lg">{lesson.focusQuestion}</span>
               </p>
             )}
             <button id="btn-start-6stages" type="button" className="btn btn-primary mt-6" onClick={() => goTo(2)}>
@@ -160,10 +160,10 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
             <div className="flex min-w-0 flex-col gap-4 lg:col-start-1 lg:row-start-1">
               {character && (
                 <figure className="card flex gap-4 p-5">
-                  <span className="grid h-14 w-14 flex-none place-items-center rounded-full bg-lacquer font-serif t-xl font-bold text-page" aria-hidden>{character.name.split(' ').pop()?.[0]}</span>
+                  <span className="grid h-14 w-14 flex-none place-items-center rounded-full bg-lacquer font-heading t-xl font-bold text-page" aria-hidden>{character.name.split(' ').pop()?.[0]}</span>
                   <div>
-                    <figcaption className="font-serif t-lg font-semibold">{character.name}</figcaption>
-                    <blockquote id="emperor-speech" className="mt-1 font-serif italic leading-relaxed">“{character.speech || character.greeting || 'Nếu là các em đứng trước tình thế năm ấy, các em sẽ làm khác ở điểm nào?'}”</blockquote>
+                    <figcaption className="font-heading t-lg font-semibold">{character.name}</figcaption>
+                    <blockquote id="emperor-speech" className="mt-1 font-content italic leading-relaxed">“{character.speech || character.greeting || 'Nếu là các em đứng trước tình thế năm ấy, các em sẽ làm khác ở điểm nào?'}”</blockquote>
                   </div>
                 </figure>
               )}
@@ -350,7 +350,7 @@ function OriginalStage({ lesson, timeline, onNext }: { lesson: AppLesson; timeli
             >
               <span className="seal-stamp mb-1">{s.timeLabel}</span>
               <strong className="block leading-snug">{s.title}</strong>
-              <span className="mt-1 line-clamp-3 block t-sm muted">{s.narration}</span>
+              <span className="mt-1 line-clamp-3 block font-content t-sm muted">{s.narration}</span>
             </button>
           ))}
         </div>
@@ -393,10 +393,10 @@ function Explanation({ lesson, choices, role, startedAt, onRetry, onFinish }: { 
     <section id="screen-explanation" className="screen-view active relative mx-auto max-w-3xl overflow-hidden card p-6 sm:p-8">
       <DongSonWatermark className="absolute -bottom-8 -right-8 h-44 w-44 text-[var(--color-lacquer)] opacity-[0.045]" />
       <h2 className="t-2xl font-bold">{name ? `Lời nhận xét của ${name}` : 'Nhận xét và củng cố'}</h2>
-      <p id="explanation-intro-quote" className="mt-3 font-serif t-lg italic leading-relaxed">“{explanation.intro}”</p>
+      <p id="explanation-intro-quote" className="mt-3 font-content t-lg italic leading-relaxed">“{explanation.intro}”</p>
       <ul id="explanation-points-list" className="mt-5 flex flex-col gap-3">
         {points.map((p) => (
-          <li key={p.key} className="rounded-lg bg-page px-4 py-3 leading-relaxed">{p.text}</li>
+          <li key={p.key} className="rounded-lg bg-page px-4 py-3 font-content leading-relaxed">{p.text}</li>
         ))}
       </ul>
       <p id="explanation-closing-text" className="mt-5 rounded-lg bg-ok-tint px-4 py-3 font-semibold text-ok">{explanation.encouragement}</p>

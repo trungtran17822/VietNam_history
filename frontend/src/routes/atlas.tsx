@@ -22,7 +22,7 @@ function AtlasSkeleton() {
       className="mx-auto flex min-h-[70vh] max-w-4xl flex-col items-center justify-center gap-4 px-4 py-16 text-center"
     >
       <div className="h-12 w-12 animate-pulse rounded-full border-4 border-[#0A2920]/20 border-t-[#0A2920]" />
-      <p className="font-serif text-lg font-semibold text-[#0A2920]">Đang tải Atlas Lịch sử & Địa lí Việt Nam…</p>
+      <p className="font-heading text-lg font-semibold text-[#0A2920]">Đang tải Atlas Lịch sử & Địa lí Việt Nam…</p>
       <p className="text-xs text-[#0A2920]/70">Đang chuẩn bị bản đồ và danh sách địa danh.</p>
     </main>
   );

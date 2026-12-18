@@ -227,7 +227,7 @@ export function buildDocxBytes(lesson: ExportLesson): Uint8Array<ArrayBuffer> {
 // --- Print page (PDF) ----------------------------------------------------------------------
 
 const PRINT_CSS =
-  'body{font-family:"Noto Serif","Times New Roman",serif;color:#1a1a1a;line-height:1.6;margin:24px;}' +
+  'body{font-family:var(--font-content,"Noto Serif",serif);color:#1a1a1a;line-height:1.6;margin:24px;}' +
   'h1{font-size:24pt;text-align:center;color:#8b181c;margin:0 0 6px;}' +
   'h2.sub{font-size:13pt;font-style:italic;font-weight:normal;text-align:center;margin:0 0 12px;}' +
   'h2{font-size:15pt;color:#8b181c;margin:22px 0 6px;border-bottom:1px solid #c9b79c;}' +

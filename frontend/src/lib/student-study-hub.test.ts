@@ -294,7 +294,8 @@ describe('Student Study Hub — 4-Milestone Exam Generator, 5-Exam Quota & Reten
       'Quản lý bài giảng',
       'Atlas Việt Nam',
       'Tổng hợp & Luyện đề',
-      'Teacher Co-Pilot'
+      'Trợ lý soạn bài',
+      'Hướng dẫn'
     ]);
 
     // 3 horizontal peer tabs inside /review

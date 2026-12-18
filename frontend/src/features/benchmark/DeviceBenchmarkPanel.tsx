@@ -347,7 +347,7 @@ export function DeviceBenchmarkPanel() {
             <p className="text-[11px] font-bold uppercase tracking-wider text-[#E6C77A]">
               Chạm Sử · Real-Device Telemetry Collector (?bench=1)
             </p>
-            <h2 className="mt-0.5 font-serif text-lg font-bold">Đo hiệu năng thiết bị thật (Zero-PII)</h2>
+            <h2 className="mt-0.5 font-heading text-lg font-bold">Đo hiệu năng thiết bị thật (Zero-PII)</h2>
           </div>
           <button
             type="button"

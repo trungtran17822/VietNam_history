@@ -7,7 +7,6 @@ import {
   ChevronRight,
   Info,
   List,
-  Map,
   MapPin,
   PanelLeftClose,
   Search,
@@ -21,7 +20,6 @@ import { KIND_LABEL, LANDMARKS, placeOf, REGIONS } from './places';
 import { ISLANDS, lookup, type Result } from './relief';
 import { ReliefMap } from './ReliefMap';
 import { decodeAtlasState, encodeAtlasState, KINDS, type AtlasSearch, type AtlasState, type Kind } from './search';
-import '@fontsource-variable/playfair-display';
 import './workspace.css';
 
 const Metrics = lazy(() => import('./GeographyMetricsPanel').then((m) => ({ default: m.GeographyMetricsPanel })));
@@ -81,7 +79,7 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
   }, []);
   const [active, setActive] = useState(0);
   const [expanded, setExpanded] = useState(Boolean(state.q || state.kinds.length || region));
-  const [menu, setMenu] = useState<'kind' | 'metrics' | 'info' | 'picture' | null>(null);
+  const [menu, setMenu] = useState<'kind' | 'metrics' | 'info' | null>(null);
   const input = useRef<HTMLInputElement>(null);
   const panel = useRef<HTMLElement>(null);
   const list = useRef<HTMLUListElement>(null);
@@ -367,9 +365,6 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
           <button type="button" onClick={() => setMenu('metrics')}>
             <ChartNoAxesColumn /> Số liệu Địa lí 9
           </button>
-          <button type="button" onClick={() => setMenu('picture')}>
-            <Map /> Toàn đồ
-          </button>
           <button type="button" aria-label="Thông tin bản đồ và bản quyền" onClick={() => setMenu('info')}>
             <Info />
           </button>
@@ -402,35 +397,15 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
           />
         </Suspense>
       )}
-      <Modal
-        id="atlas-lightbox"
-        open={menu === 'picture' || menu === 'info'}
-        title={menu === 'picture' ? 'Toàn đồ Việt Nam' : 'Thông tin bản đồ và bản quyền'}
-        onClose={() => setMenu(null)}
-      >
-        {menu === 'picture' ? (
-          <>
-            <img
-              className="mx-auto max-h-[58dvh]"
-              src={import.meta.env.BASE_URL + 'atlas/illustration-v2.webp'}
-              alt="Tranh minh hoạ Việt Nam"
-            />
-            <p className="mt-3 text-sm">
-              Ảnh minh hoạ do AI tạo, chưa kiểm duyệt: hình dạng lãnh thổ và vị trí công trình không theo tỉ lệ địa lý.
-            </p>
-          </>
-        ) : (
-          <>
-            <p>
-              Địa hình từ AWS Terrain Tiles. Ranh giới theo OpenStreetMap và Natural Earth. Chọn điểm trên bản đồ hoặc
-              tìm trong danh sách để xem chi tiết.
-            </p>
-            <p className="my-3">
-              Ảnh tư liệu từ Wikimedia Commons. Tác giả, giấy phép và nguồn được ghi trong thư viện ảnh của mỗi địa
-              danh.
-            </p>
-          </>
-        )}
+      <Modal id="atlas-info" open={menu === 'info'} title="Thông tin bản đồ và bản quyền" onClose={() => setMenu(null)}>
+        <p>
+          Địa hình từ AWS Terrain Tiles. Ranh giới theo OpenStreetMap và Natural Earth. Chọn điểm trên bản đồ hoặc
+          tìm trong danh sách để xem chi tiết.
+        </p>
+        <p className="my-3">
+          Ảnh tư liệu từ Wikimedia Commons. Tác giả, giấy phép và nguồn được ghi trong thư viện ảnh của mỗi địa danh.
+        </p>
+        <Attribution className="my-3" />
         <p className="mt-2 text-sm">{NOTICE}</p>
       </Modal>
     </main>

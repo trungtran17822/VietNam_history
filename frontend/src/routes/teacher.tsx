@@ -78,7 +78,7 @@ function TeacherDashboard() {
         <div className="flex flex-wrap items-center gap-2">
           {isFeatureEnabled('enableTeacherCopilot') && (
             <Link to="/copilot" className="btn btn-secondary min-h-[44px] no-underline">
-              <Icon name="screen" /> Teacher Co-Pilot (Deck &amp; Sinh đề)
+              <Icon name="screen" /> Trợ lý soạn bài &amp; ra đề
             </Link>
           )}
           <button
@@ -110,7 +110,7 @@ function TeacherDashboard() {
           </div>
           <div className="feature-art group">
             <Thumbnail lesson={featured} showOverlays={false} priority />
-            <span>{getLessonModeKind(featured) === 'diorama_3d' ? 'Sa bàn 3D lịch sử' : 'Storytime POV'}</span>
+            <span>{getLessonModeKind(featured) === 'diorama_3d' ? 'Sa bàn 3D lịch sử' : 'Video kể chuyện'}</span>
           </div>
         </section>
       )}
@@ -148,7 +148,7 @@ function TeacherDashboard() {
               <Icon name="cube" className="h-4 w-4" /> Sa bàn 3D <span className="muted tabular-nums">{modeCounts.diorama_3d}</span>
             </button>
             <button type="button" className="chip" aria-pressed={modeFilter === 'storytime_pov'} onClick={() => setModeFilter('storytime_pov')}>
-              <Icon name="film" className="h-4 w-4" /> Storytime POV <span className="muted tabular-nums">{modeCounts.storytime_pov}</span>
+              <Icon name="film" className="h-4 w-4" /> Video kể chuyện <span className="muted tabular-nums">{modeCounts.storytime_pov}</span>
             </button>
           </div>
         </div>
@@ -193,7 +193,7 @@ function TeacherDashboard() {
                   </span>
                   <StatusChip status={lesson.status} />
                 </div>
-                <h3 className="line-clamp-2 font-serif text-[1.12rem] font-bold leading-snug text-[#0A2920]">
+                <h3 className="line-clamp-2 font-heading text-[1.12rem] font-bold leading-snug text-[#0A2920]">
                   <Link to="/lesson/$id" params={{ id: lesson.id }} className="text-inherit no-underline hover:underline">
                     {lesson.title}
                   </Link>

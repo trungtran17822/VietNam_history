@@ -222,7 +222,7 @@ export function ExamBuilderTab({
       >
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 className="font-serif text-xl font-bold text-[#0A2920]">
+            <h2 className="font-heading text-xl font-bold text-[#0A2920]">
               Bộ đề mẫu đã lưu trên máy
             </h2>
             <p className="mt-0.5 text-xs text-[#6B6256]">
@@ -241,7 +241,7 @@ export function ExamBuilderTab({
               ))}
             </div>
             <span
-              className={`rounded-full px-3 py-1 font-mono text-xs font-bold tabular-nums ${
+              className={`rounded-full px-3 py-1 font-body text-xs font-bold tabular-nums ${
                 isFull ? 'bg-[#FBF0E8] text-[#9E2A22]' : 'bg-[#F7F2E7] text-[#0A2920]'
               }`}
             >
@@ -277,7 +277,7 @@ export function ExamBuilderTab({
                       </span>
                     </div>
 
-                    <h3 className="mt-2 font-serif text-base font-bold leading-snug text-[#0A2920]">
+                    <h3 className="mt-2 font-heading text-base font-bold leading-snug text-[#0A2920]">
                       {slot.name}
                     </h3>
 
@@ -288,7 +288,7 @@ export function ExamBuilderTab({
                           <Trophy className="h-3.5 w-3.5 text-[#C59B47]" aria-hidden="true" />
                           Điểm cao nhất
                         </span>
-                        <p className="mt-0.5 font-mono text-sm font-bold tabular-nums text-[#0A2920]">
+                        <p className="mt-0.5 font-body text-sm font-bold tabular-nums text-[#0A2920]">
                           {slot.bestScore !== null
                             ? `${slot.bestScore.toFixed(1)}/10 (${slot.bestCorrect}/${slot.questionIds.length})`
                             : 'Chưa nộp bài'}
@@ -299,7 +299,7 @@ export function ExamBuilderTab({
                           <Clock className="h-3.5 w-3.5 text-[#0A2920]" aria-hidden="true" />
                           Thời gian làm
                         </span>
-                        <p className="mt-0.5 font-mono text-sm font-bold tabular-nums text-[#0A2920]">
+                        <p className="mt-0.5 font-body text-sm font-bold tabular-nums text-[#0A2920]">
                           {slot.lastAttempt
                             ? `${formatSecondsClock(slot.lastAttempt.durationUsedSec)} · ${slot.attemptsCount} lượt`
                             : `Quy định ${formatSecondsClock(slot.durationSec)}`}
@@ -389,7 +389,7 @@ export function ExamBuilderTab({
             <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2920]">
               Sinh đề ngẫu nhiên không trùng lặp · 100% câu hỏi SGK
             </p>
-            <h2 className="mt-0.5 font-serif text-xl font-bold text-[#0A2920]">
+            <h2 className="mt-0.5 font-heading text-xl font-bold text-[#0A2920]">
               Tạo bộ đề luyện tập mới
             </h2>
           </div>
@@ -420,11 +420,11 @@ export function ExamBuilderTab({
                   }`}
                 >
                   <div className="flex w-full items-center justify-between gap-2">
-                    <span className={`font-serif text-base font-bold ${active ? 'text-[#E6C77A]' : 'text-[#0A2920]'}`}>
+                    <span className={`font-heading text-base font-bold ${active ? 'text-[#E6C77A]' : 'text-[#0A2920]'}`}>
                       {m.shortLabel}
                     </span>
                     <span
-                      className={`rounded-full px-2 py-0.5 font-mono text-[11px] font-bold ${
+                      className={`rounded-full px-2 py-0.5 font-body text-[11px] font-bold ${
                         active ? 'bg-white/15 text-white' : 'bg-white text-[#0A2920]'
                       }`}
                     >
@@ -522,10 +522,10 @@ export function ExamBuilderTab({
                       {checked && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
                     </span>
                     <span className="truncate">
-                      <strong className="font-mono text-[11px]">{lesson.badgeCode}</strong> · {lesson.title.replace(/^Bài \d+\.\s*/, '')}
+                      <strong className="font-body text-[11px]">{lesson.badgeCode}</strong> · {lesson.title.replace(/^Bài \d+\.\s*/, '')}
                     </span>
                   </span>
-                  <span className="shrink-0 rounded-full bg-[#F7F2E7] px-2 py-0.5 font-mono text-[10px] font-bold tabular-nums text-[#0A2920]">
+                  <span className="shrink-0 rounded-full bg-[#F7F2E7] px-2 py-0.5 font-body text-[10px] font-bold tabular-nums text-[#0A2920]">
                     {lesson.questionCount} câu
                   </span>
                 </button>

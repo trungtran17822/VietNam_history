@@ -214,10 +214,10 @@ export function Editor({
       <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#C8A96A]/65 bg-[#F7F3EA] px-4 py-2.5 text-xs">
         <ol className="flex flex-wrap items-center gap-2 font-semibold" aria-label="Tiến trình soạn bài 3 bước">
           <li className="inline-flex items-center gap-1 rounded-full border border-emerald-700/30 bg-emerald-50 px-2.5 py-1 text-emerald-900">
-            <span className="font-mono font-bold">1.</span> Đưa ý tưởng / Giáo án
+            <span className="font-body font-bold">1.</span> Đưa ý tưởng / Giáo án
           </li>
           <li className="inline-flex items-center gap-1 rounded-full bg-[#0A2920] px-2.5 py-1 text-[#E6C77A]">
-            <span className="font-mono font-bold">2.</span> Duyệt bản nháp
+            <span className="font-body font-bold">2.</span> Duyệt bản nháp
           </li>
           <li
             className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 ${
@@ -228,7 +228,7 @@ export function Editor({
                   : 'border border-[#C8A96A]/60 bg-white/60 text-[#6B6256]'
             }`}
           >
-            <span className="font-mono font-bold">3.</span> Xuất bản
+            <span className="font-body font-bold">3.</span> Xuất bản
           </li>
         </ol>
         {!publishAllowed && (
@@ -241,7 +241,7 @@ export function Editor({
       {lesson.sourceReview && (
         <section id="source-review-notice" className={`card mt-4 flex flex-wrap items-center gap-4 p-4 ${lesson.sourceReview.claimStatus === 'pending' ? 'bg-warn-tint' : 'bg-ok-tint'}`}>
           <div className="min-w-0 flex-1">
-            <h2 className="font-sans t-base font-semibold">{lesson.sourceReview.claimStatus === 'pending' ? 'Nguồn và thông tin đang chờ đối chiếu' : 'Đã xác nhận đối chiếu trực tiếp'}</h2>
+            <h2 className="font-heading t-base font-semibold">{lesson.sourceReview.claimStatus === 'pending' ? 'Nguồn và thông tin đang chờ đối chiếu' : 'Đã xác nhận đối chiếu trực tiếp'}</h2>
             <p className="t-sm">
               {lesson.sourceReview.claimStatus === 'pending'
                 ? `${lesson.sourceReview.sourceRecognition === 'catalog-match' ? 'URL khớp một mục trong danh mục tham khảo chính thống. ' : 'URL chưa khớp mục tham khảo chính thống. '}Hãy mở nguồn, đối chiếu thông tin cụ thể, rồi xác nhận trước khi phát hành. Dịch vụ AI và kho tri thức chính phủ chưa được kết nối.`
@@ -257,13 +257,13 @@ export function Editor({
         <section className="card mt-4 p-4" aria-label="Kiểm tra bài học" aria-live="polite">
           {issues.length > 0 && (
             <>
-              <h2 className="font-sans t-sm font-semibold text-action">Cần sửa trước khi lưu ({issues.length})</h2>
+              <h2 className="font-heading t-sm font-semibold text-action">Cần sửa trước khi lưu ({issues.length})</h2>
               <ul className="mt-1 list-disc pl-5 t-sm">{issues.slice(0, 8).map((i) => <li key={i}>{i}</li>)}</ul>
             </>
           )}
           {hints.length > 0 && (
             <>
-              <h2 className={`font-sans t-sm font-semibold ${issues.length ? 'mt-3' : ''}`}>Để học sinh đi đủ 6 bước</h2>
+              <h2 className={`font-heading t-sm font-semibold ${issues.length ? 'mt-3' : ''}`}>Để học sinh đi đủ 6 bước</h2>
               <ul className="mt-1 list-disc pl-5 t-sm muted">{hints.map((i) => <li key={i}>{i}</li>)}</ul>
             </>
           )}
@@ -295,7 +295,7 @@ export function Editor({
           {/* CS-02: the Verification Gate's findings, shown before publishing in Advanced mode. */}
           {(gateErrors.length > 0 || gateWarnings.length > 0) && (
             <section id="verification-gate" className={`card mt-4 p-4 ${gateErrors.length ? 'bg-warn-tint' : ''}`} aria-label="Kiểm duyệt nội dung" aria-live="polite">
-              <h2 className="font-sans t-base font-semibold">
+              <h2 className="font-heading t-base font-semibold">
                 {gateErrors.length ? `Kiểm duyệt nội dung: ${gateErrors.length} mục chặn phát hành` : `Kiểm duyệt nội dung: ${gateWarnings.length} mục cần lưu ý`}
               </h2>
               <p className="mt-1 t-sm muted">Đối chiếu nguồn, niên đại và tên địa danh chủ quyền trước khi phát hành cho học sinh.</p>
@@ -505,7 +505,7 @@ function ReviewFlags({ lesson }: { lesson: AppLesson }) {
   if (!flags.length) return null;
   return (
     <section id="review-flags-panel" className="card mt-4 bg-warn-tint p-4" aria-label="Cờ rà soát nội dung">
-      <h2 className="font-sans t-base font-semibold">Cờ rà soát ({flags.length}): cần thầy cô đối chiếu trước khi phát hành</h2>
+      <h2 className="font-heading t-base font-semibold">Cờ rà soát ({flags.length}): cần thầy cô đối chiếu trước khi phát hành</h2>
       {lesson.sourceCitation && <p className="mt-1 t-sm">Nguồn tham chiếu: {lesson.sourceCitation}</p>}
       <ul id="editor-review-flags-list" className="mt-2 list-disc pl-5 t-sm">
         {flags.map((flag, i) => <li key={i}>{flag}</li>)}

@@ -51,10 +51,10 @@ export function VerificationGatePanel({
       <section className="rounded-2xl border-2 border-[#C8A96A] bg-[#F7F3EA] p-4 shadow-sm">
         <div className="flex items-start justify-between gap-2">
           <div className="min-w-0">
-            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#0A2920]/75">
+            <p className="font-body text-[11px] font-bold uppercase tracking-wider text-[#0A2920]/75">
               Cổng Kiểm Duyệt SGK &amp; Chủ Quyền
             </p>
-            <h2 className="mt-0.5 font-serif text-lg font-bold text-[#0A2920]">
+            <h2 className="mt-0.5 font-heading text-lg font-bold text-[#0A2920]">
               {report.score}/{report.totalChecks} tiêu chí đạt chuẩn
             </h2>
           </div>
@@ -135,7 +135,7 @@ export function VerificationGatePanel({
 
       {/* Quick Class / Grade / Teach Date Strip */}
       <section className="rounded-2xl border border-[#C8A96A]/70 bg-white p-4 shadow-sm">
-        <h3 className="flex items-center gap-1.5 font-serif text-base font-bold text-[#0A2920]">
+        <h3 className="flex items-center gap-1.5 font-heading text-base font-bold text-[#0A2920]">
           <BookOpen className="h-4 w-4 text-[#8C6A2E]" aria-hidden="true" />
           Thông tin tiết dạy
         </h3>
@@ -175,7 +175,7 @@ export function VerificationGatePanel({
         aria-label="Mục lục bản nháp"
         className="hidden rounded-2xl border border-[#C8A96A]/70 bg-white p-4 shadow-sm lg:block"
       >
-        <h3 className="flex items-center gap-1.5 font-serif text-base font-bold text-[#0A2920]">
+        <h3 className="flex items-center gap-1.5 font-heading text-base font-bold text-[#0A2920]">
           <Layers className="h-4 w-4 text-[#8C6A2E]" aria-hidden="true" />
           Mục lục 5 khối bản nháp
         </h3>

@@ -101,7 +101,7 @@ export function VariablesEditor({ lesson, edit }: { lesson: AppLesson; edit: Edi
             <div className="mt-3 grid gap-4 sm:grid-cols-[minmax(0,1fr)_12rem]">
               <Field label="Tên biến số (học sinh thấy)"><input className="field" value={variable.title} onChange={(e) => editVar(vi, 'title', (v) => void (v.title = e.target.value))} /></Field>
               <Field label="Mã biến" hint="Chữ không dấu, số, - và _. Dùng trong dữ liệu phiên lớp.">
-                <input className="field font-mono t-sm" value={variable.id} onChange={(e) => editVar(vi, 'id', (v, d) => {
+                <input className="field font-body t-sm" value={variable.id} onChange={(e) => editVar(vi, 'id', (v, d) => {
                   const old = v.id;
                   v.id = e.target.value.trim();
                   const fb = d.explanations?.variableFeedbacks;
@@ -140,7 +140,7 @@ export function VariablesEditor({ lesson, edit }: { lesson: AppLesson; edit: Edi
                     <div className="mt-2 grid gap-3 sm:grid-cols-[minmax(0,1fr)_10rem_9rem]">
                       <Field label="Tên phương án"><input className="field" value={option.name} onChange={(e) => editVar(vi, `o${oi}.name`, (v) => void (v.options[oi].name = e.target.value))} /></Field>
                       <Field label="Tên ngắn" hint="Cho biểu đồ phiên lớp"><input className="field" value={option.shortName ?? ''} onChange={(e) => editVar(vi, `o${oi}.short`, (v) => void (v.options[oi].shortName = e.target.value))} /></Field>
-                      <Field label="Mã"><input className="field font-mono t-sm" value={option.id} onChange={(e) => editVar(vi, `o${oi}.id`, (v) => void (v.options[oi].id = e.target.value.trim()))} /></Field>
+                      <Field label="Mã"><input className="field font-body t-sm" value={option.id} onChange={(e) => editVar(vi, `o${oi}.id`, (v) => void (v.options[oi].id = e.target.value.trim()))} /></Field>
                       <Field label="Mô tả cho học sinh" className="sm:col-span-3"><input className="field" value={option.desc ?? ''} onChange={(e) => editVar(vi, `o${oi}.desc`, (v) => void (v.options[oi].desc = e.target.value))} /></Field>
                     </div>
                     <div className="mt-3 grid grid-cols-3 gap-3">

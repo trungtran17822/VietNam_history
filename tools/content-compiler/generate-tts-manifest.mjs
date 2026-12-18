@@ -5,15 +5,17 @@
  * OPUS 24kbps tracks exist in `frontend/public/audio/tts/<lessonId>/<sceneId>.opus`, and outputs
  * `content/compiled/tts-manifest.json` + exact ffmpeg PowerShell compression instructions.
  */
-import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { BITRATE_KBPS, collectNarration, normText, sha } from './tts-texts.mjs';
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const lessonsDir = path.join(rootDir, 'content', 'compiled', 'lessons');
 const publicAudioDir = path.join(rootDir, 'frontend', 'public', 'audio', 'tts');
 const outPath = path.join(rootDir, 'content', 'compiled', 'tts-manifest.json');
+const indexPath = path.join(publicAudioDir, 'index.json'); // written by generate-tts-audio.mjs: text hash of each built track
+const builtIndex = fs.existsSync(indexPath) ? JSON.parse(fs.readFileSync(indexPath, 'utf8')) : { voice: '', tracks: {} };
 
 const files = fs
   .readdirSync(lessonsDir)
@@ -30,11 +32,11 @@ for (const file of files) {
   for (let i = 0; i < pov.scenes.length; i++) {
     const scene = pov.scenes[i];
     const sub = pov.subtitles?.find((s) => s.sceneId === scene.id) ?? pov.subtitles?.[i];
-    const spokenText = `${scene.timeLabel}. ${sub?.text ?? scene.title}`.normalize('NFC');
-    const textSha256 = crypto.createHash('sha256').update(spokenText, 'utf8').digest('hex');
+    const spokenText = normText(`${scene.timeLabel}. ${sub?.text ?? scene.title}`);
+    const textSha256 = sha(spokenText);
     const relAudioPath = `audio/tts/${lesson.id}/${scene.id}.opus`;
     const fullAudioPath = path.join(publicAudioDir, lesson.id, `${scene.id}.opus`);
-    const available = fs.existsSync(fullAudioPath);
+    const available = fs.existsSync(fullAudioPath) && builtIndex.tracks?.[`${lesson.id}/${scene.id}.opus`] === textSha256; // a stale track (text changed) is not offered
 
     entries.push({
       lessonId: lesson.id,
@@ -43,19 +45,28 @@ for (const file of files) {
       available,
       durationSec: scene.durationSec,
       textSha256,
-      ffmpegCommand: `ffmpeg -y -i "raw_${lesson.id}_${scene.id}.wav" -c:a libopus -b:a 24k -vbr on -application voip "frontend\\public\\audio\\tts\\${lesson.id}\\${scene.id}.opus"`
+      ffmpegCommand: `ffmpeg -y -i "raw_${lesson.id}_${scene.id}.wav" -c:a libopus -b:a ${BITRATE_KBPS}k -vbr on -application voip "frontend\\public\\audio\\tts\\${lesson.id}\\${scene.id}.opus"`
     });
   }
+}
+
+// Timeline-player lines are found by the hash of their exact text (the player's scene ids differ from the POV ones).
+const { quick } = await collectNarration();
+const texts = {};
+for (const q of quick) {
+  if (builtIndex.tracks?.[q.rel] === q.sha && fs.existsSync(path.join(publicAudioDir, q.rel))) texts[q.sha.slice(0, 16)] = `audio/tts/${q.rel}`;
 }
 
 const manifest = {
   schemaVersion: '1.0.0',
   format: 'opus',
-  bitrateKbps: 24,
+  bitrateKbps: BITRATE_KBPS,
   totalScenes: entries.length,
   availableOpusTracks: entries.filter((e) => e.available).length,
+  voice: builtIndex.voice || 'vi-VN-NamMinhNeural',
   fallbackEngine: 'web-speech-vi',
-  compressionNote: 'Nén audio giọng đọc sang OPUS 24kbps (mono, voip) để giảm dung lượng ~180 KB/phút; trình duyệt tự fallback sang Web Speech vi-VN nếu tệp chưa có.',
+  compressionNote: 'Giọng đọc NamMinh (Edge TTS vi-VN-NamMinhNeural) dựng sẵn cho các bài đóng gói trong ứng dụng, nén OPUS 16kbps mono (voip); bài khác và tệp chưa có tự fallback sang Web Speech vi-VN (ưu tiên giọng NamMinh nếu trình duyệt có).',
+  texts,
   entries
 };
 

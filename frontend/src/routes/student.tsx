@@ -93,7 +93,7 @@ function StudentDashboard() {
             >
               <Icon name="book" />
               <span>Tổng hợp &amp; Luyện đề</span>
-              <span className="inline-flex items-center rounded-full border border-[#E6C77A]/55 bg-white/15 px-2 py-0.5 font-mono text-[11px] font-bold text-[#E6C77A] tabular-nums">
+              <span className="inline-flex items-center rounded-full border border-[#E6C77A]/55 bg-white/15 px-2 py-0.5 font-body text-[11px] font-bold text-[#E6C77A] tabular-nums">
                 5p • {hubSnapshot.usedExams}/{MAX_STUDENT_EXAMS} đề
               </span>
             </Link>
@@ -104,7 +104,7 @@ function StudentDashboard() {
       {featured && (
         <section className="classroom-feature" aria-label="Bài học nổi bật">
           <div className="feature-copy">
-            <p className="inline-flex items-center gap-2 font-mono text-xs font-semibold tracking-wider text-[#E6C77A]">
+            <p className="inline-flex items-center gap-2 font-body text-xs font-semibold tracking-wider text-[#E6C77A]">
               <span>{getLessonChapter(featured).shortLabel}</span>
               <span aria-hidden="true">•</span>
               <span>{featured.era}</span>
@@ -137,10 +137,10 @@ function StudentDashboard() {
           className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-[#C8A96A] bg-[#0A2920] p-4 text-[#F7F3EA] no-underline shadow-sm transition-colors hover:bg-[#10382C]"
         >
           <div className="min-w-0">
-            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#E6C77A]">
+            <p className="font-body text-[11px] font-bold uppercase tracking-wider text-[#E6C77A]">
               Trạm Ôn Thi Di Sản · 100% Ngoại tuyến · 0đ API
             </p>
-            <p className="mt-0.5 font-serif text-lg font-bold text-white">
+            <p className="mt-0.5 font-heading text-lg font-bold text-white">
               Trạm Ôn Thi Di Sản &amp; 5 Đề Mẫu
             </p>
             <p className="mt-0.5 text-xs text-white/80">
@@ -148,13 +148,13 @@ function StudentDashboard() {
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="rounded-full border border-[#C8A96A]/60 bg-white/10 px-3 py-1 font-mono font-bold text-[#E6C77A]">
+            <span className="rounded-full border border-[#C8A96A]/60 bg-white/10 px-3 py-1 font-body font-bold text-[#E6C77A]">
               Streak {hubSnapshot.streak} ngày
             </span>
             <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1 font-semibold text-white">
               {hubSnapshot.decaying > 0 ? `${hubSnapshot.decaying} mục cần làm mới` : 'Trí nhớ ổn định'}
             </span>
-            <span className="rounded-full bg-[#C8A96A] px-3 py-1 font-mono font-bold text-[#0A2920]">
+            <span className="rounded-full bg-[#C8A96A] px-3 py-1 font-body font-bold text-[#0A2920]">
               {hubSnapshot.usedExams}/{MAX_STUDENT_EXAMS} đề
             </span>
           </div>
@@ -273,7 +273,7 @@ function StudentDashboard() {
                   </span>
                 </div>
 
-                <h2 className="line-clamp-2 font-serif text-[1.12rem] font-bold leading-snug text-[#0A2920]">
+                <h2 className="line-clamp-2 font-heading text-[1.12rem] font-bold leading-snug text-[#0A2920]">
                   <Link
                     to="/lesson/$id"
                     params={{ id: lesson.id }}
@@ -303,7 +303,7 @@ function StudentDashboard() {
                         style={{ width: `${pct}%` }}
                       />
                     </div>
-                    <span className="font-mono text-[11px] font-semibold tabular-nums text-[#0A2920]">{pct}%</span>
+                    <span className="font-body text-[11px] font-semibold tabular-nums text-[#0A2920]">{pct}%</span>
                   </div>
                 ) : null}
 

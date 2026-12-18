@@ -56,7 +56,7 @@ export function DraftReviewWorkspace({
   const timeline = isTimelineMode(lesson) || !lesson.simulation || !lesson.factions;
 
   const scrollToCard = (card: VerificationTargetCard) => {
-    document.getElementById(`review-card-${card}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    document.getElementById(`review-card-${card}`)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   };
 
   const handleQuickFix = (check: VerificationCheck) => {
@@ -149,7 +149,7 @@ export function DraftReviewWorkspace({
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0A2920] text-[#E6C77A]">
                 <BookOpen className="h-4 w-4" aria-hidden="true" />
               </span>
-              <h2 className="font-serif text-lg font-bold text-[#0A2920]">
+              <h2 className="font-heading text-lg font-bold text-[#0A2920]">
                 1. Tổng quan &amp; Mục tiêu
               </h2>
             </div>
@@ -233,7 +233,7 @@ export function DraftReviewWorkspace({
             <dl className="mt-4 grid grid-cols-1 gap-3 text-sm sm:grid-cols-2">
               <div className="sm:col-span-2">
                 <dt className="text-xs font-semibold uppercase tracking-wide text-[#6B6256]">Đề bài</dt>
-                <dd className="mt-0.5 font-serif text-lg font-bold text-[#0A2920]">{lesson.title || 'Chưa đặt tên'}</dd>
+                <dd className="mt-0.5 font-heading text-lg font-bold text-[#0A2920]">{lesson.title || 'Chưa đặt tên'}</dd>
               </div>
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wide text-[#6B6256]">Phụ đề</dt>
@@ -241,7 +241,7 @@ export function DraftReviewWorkspace({
               </div>
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wide text-[#6B6256]">Thời kỳ / năm</dt>
-                <dd className="mt-0.5 font-mono font-semibold text-[#0A2920]">{lesson.era || 'Chưa gắn niên đại'}</dd>
+                <dd className="mt-0.5 font-body font-semibold text-[#0A2920]">{lesson.era || 'Chưa gắn niên đại'}</dd>
               </div>
               <div className="sm:col-span-2">
                 <dt className="text-xs font-semibold uppercase tracking-wide text-[#6B6256]">Mục tiêu bài học</dt>
@@ -271,7 +271,7 @@ export function DraftReviewWorkspace({
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0A2920] text-[#E6C77A]">
                 <Clock className="h-4 w-4" aria-hidden="true" />
               </span>
-              <h2 className="font-serif text-lg font-bold text-[#0A2920]">
+              <h2 className="font-heading text-lg font-bold text-[#0A2920]">
                 2. Mạch diễn biến các giai đoạn ({lesson.sections.length})
               </h2>
             </div>
@@ -325,12 +325,12 @@ export function DraftReviewWorkspace({
                 >
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div className="min-w-0">
-                      <span className="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold text-[#0A2920]/80">
+                      <span className="inline-flex items-center gap-1.5 font-body text-[11px] font-bold text-[#0A2920]/80">
                         <span>Giai đoạn {idx + 1}</span>
                         {sec.timeLabel && <span>· {sec.timeLabel}</span>}
                         <span>· Sa bàn {Math.round(sec.timelineRange * 100)}%</span>
                       </span>
-                      <h3 className="mt-0.5 font-serif text-base font-bold text-[#0A2920]">
+                      <h3 className="mt-0.5 font-heading text-base font-bold text-[#0A2920]">
                         {sec.title || `Giai đoạn ${idx + 1}`}
                       </h3>
                     </div>
@@ -447,7 +447,7 @@ export function DraftReviewWorkspace({
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0A2920] text-[#E6C77A]">
                 <HelpCircle className="h-4 w-4" aria-hidden="true" />
               </span>
-              <h2 className="font-serif text-lg font-bold text-[#0A2920]">
+              <h2 className="font-heading text-lg font-bold text-[#0A2920]">
                 3. Bộ câu hỏi học sinh ({lesson.questions.length})
               </h2>
             </div>
@@ -486,7 +486,7 @@ export function DraftReviewWorkspace({
                   <li key={q.id} className="rounded-xl border border-[#E6DAC2] bg-[#F7F3EA]/55 p-4">
                     <div className="flex flex-wrap items-start justify-between gap-2">
                       <div className="min-w-0 flex-1">
-                        <span className="font-mono text-[11px] font-bold text-[#0A2920]/75">
+                        <span className="font-body text-[11px] font-bold text-[#0A2920]/75">
                           Câu {qi + 1} · {q.type === 'multiple_choice' ? 'Trắc nghiệm' : 'Thảo luận mở'}
                         </span>
                         <p className="mt-0.5 text-sm font-bold text-[#0A2920]">{q.text || 'Chưa nhập câu hỏi'}</p>
@@ -609,7 +609,7 @@ export function DraftReviewWorkspace({
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0A2920] text-[#E6C77A]">
                 <Box className="h-4 w-4" aria-hidden="true" />
               </span>
-              <h2 className="font-serif text-lg font-bold text-[#0A2920]">
+              <h2 className="font-heading text-lg font-bold text-[#0A2920]">
                 4. Sa bàn 3D &amp; Biến số mô phỏng
               </h2>
             </div>
@@ -729,7 +729,7 @@ export function DraftReviewWorkspace({
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0A2920] text-[#E6C77A]">
                 <FileText className="h-4 w-4" aria-hidden="true" />
               </span>
-              <h2 className="font-serif text-lg font-bold text-[#0A2920]">
+              <h2 className="font-heading text-lg font-bold text-[#0A2920]">
                 5. Ghi chú giảng dạy &amp; Ghi chú học sinh
               </h2>
             </div>
