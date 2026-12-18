@@ -412,7 +412,7 @@ export function Fallback2DScene({
           <p className="t-xs font-semibold uppercase tracking-wide text-[#0A2920]">
             {currentSection.timeLabel || `Giai đoạn ${activeStage + 1}`}
           </p>
-          <h3 className="mt-0.5 font-serif t-lg font-bold text-ink">{currentSection.title}</h3>
+          <h3 className="mt-0.5 font-heading t-lg font-bold text-ink">{currentSection.title}</h3>
           {currentSection.narration && (
             <p className="mt-1 t-sm leading-relaxed text-ink/90">{currentSection.narration}</p>
           )}

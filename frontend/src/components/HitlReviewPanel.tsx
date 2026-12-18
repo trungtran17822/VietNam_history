@@ -1,7 +1,7 @@
 /**
  * Teacher HITL (Human-in-the-Loop) Curriculum Review Panel (`enableTeacherCopilot`).
  * - Lists every item currently flagged `verifiedByHitl === false` or `status === 'draft_needs_hitl'`
- *   across compiled Micro-Rubrics (19 rubrics) and compiled Lessons.
+ *   across compiled Tiêu chí chấms (19 rubrics) and compiled Lessons.
  * - NEVER mutates compiled data directly; lets subject teachers inspect core nodes, keywords,
  *   synonyms, contradiction triggers & textbook citations, mark "Đạt chuẩn SGK" / "Cần chỉnh sửa",
  *   and export a signed `hitl-approval-patch.json` for `tools/content-compiler/apply-hitl-approval.mjs`.
@@ -93,7 +93,7 @@ export function HitlReviewPanel({ lessons }: { lessons: CompiledLesson[] }) {
           targetType: 'rubric',
           id: r.id,
           lessonId: r.lessonId,
-          title: parent ? `Micro-Rubric · ${parent.title}` : `Micro-Rubric · ${r.lessonId}`,
+          title: parent ? `Tiêu chí chấm · ${parent.title}` : `Tiêu chí chấm · ${r.lessonId}`,
           prompt: r.prompt,
           citation: parent?.textbookSource?.citation || 'SGK Lịch sử & Địa lí 9 (Chân trời sáng tạo)',
           rubricNodes: r.rubricNodes
@@ -107,7 +107,7 @@ export function HitlReviewPanel({ lessons }: { lessons: CompiledLesson[] }) {
           targetType: 'lesson',
           id: l.id,
           lessonId: l.id,
-          title: `Bài học biên dịch · ${l.title}`,
+          title: `Bài học · ${l.title}`,
           prompt: l.fallback2D.summary,
           citation: l.textbookSource?.citation || l.textbook
         });
@@ -200,28 +200,23 @@ export function HitlReviewPanel({ lessons }: { lessons: CompiledLesson[] }) {
     URL.revokeObjectURL(url);
 
     setExportNotice(
-      `Đã xuất hitl-approval-patch.json (${patch.summary.approved} đạt chuẩn SGK, ${patch.summary.needsRevision} cần sửa). Chạy "node tools/content-compiler/apply-hitl-approval.mjs --patch=hitl-approval-patch.json" để áp dụng chính thức.`
+      `Đã xuất kết quả duyệt (${patch.summary.approved} đạt chuẩn SGK, ${patch.summary.needsRevision} cần sửa). Chuyển tệp cho người phụ trách cập nhật học liệu.`
     );
   };
 
   if (loading) {
-    return <p className="mt-6 text-center text-sm muted">Đang tải danh sách học liệu chờ duyệt HITL…</p>;
+    return <p className="mt-6 text-center text-sm muted">Đang tải danh sách học liệu chờ duyệt…</p>;
   }
 
   return (
-    <section className="no-print mt-6 space-y-5" aria-label="Kiểm duyệt học liệu HITL cho Giáo viên">
+    <section className="no-print mt-6 space-y-5" aria-label="Kiểm duyệt học liệu">
       <div className="rounded-xl border border-[#0A2920]/25 bg-white p-5 shadow-sm">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-0 flex-1">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#0A2920]">
-              Human-in-the-Loop (HITL) · Cam kết Zero-Hallucination
-            </p>
-            <h2 className="mt-1 font-serif text-xl font-bold text-[#0A2920]">
-              Kiểm duyệt {pendingItems.length} mục học liệu nháp (`draft_needs_hitl`)
-            </h2>
-            <p className="mt-1 text-xs leading-relaxed muted">
-              Hệ thống không bao giờ tự đổi trạng thái kiểm duyệt. Giáo viên đối chiếu trực tiếp từng ý cốt lõi với nguồn SGK,
-              đánh dấu xác nhận và xuất tệp <code>hitl-approval-patch.json</code> để áp dụng chính thức qua CLI.
+            <h2 className="font-heading text-xl font-bold text-[#0A2920]">Kiểm duyệt {pendingItems.length} mục học liệu nháp</h2>
+            <p className="mt-1 text-sm leading-relaxed muted">
+              Đối chiếu từng ý với sách giáo khoa, đánh dấu kết quả và điền tên người duyệt.
+              Xuất kết quả để chuyển cho người phụ trách cập nhật học liệu.
             </p>
           </div>
           <div className="flex flex-wrap gap-2 text-xs">
@@ -237,7 +232,7 @@ export function HitlReviewPanel({ lessons }: { lessons: CompiledLesson[] }) {
           </div>
         </div>
 
-        <div className="mt-4 grid gap-3 md:grid-cols-[minmax(0,1fr)_minmax(0,14rem)_auto] md:items-end">
+        <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-[minmax(0,1fr)_minmax(0,14rem)_auto] md:items-end">
           <label className="block">
             <span className="text-xs font-semibold text-[#0A2920]">Họ tên Giáo viên / Chuyên gia thẩm định *</span>
             <input
@@ -268,7 +263,7 @@ export function HitlReviewPanel({ lessons }: { lessons: CompiledLesson[] }) {
             onClick={handleExportPatch}
             className="min-h-[44px] rounded-lg bg-[#0A2920] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#144234]"
           >
-            Xuất gói duyệt HITL (.json)
+            Xuất kết quả duyệt
           </button>
         </div>
 
@@ -290,9 +285,9 @@ export function HitlReviewPanel({ lessons }: { lessons: CompiledLesson[] }) {
               <div className="flex flex-wrap items-start justify-between gap-3 border-b border-rule pb-3">
                 <div className="min-w-0 flex-1">
                   <span className="inline-block rounded-full bg-[#F7F2E7] px-2.5 py-0.5 text-[11px] font-bold text-[#0A2920]">
-                    #{idx + 1} · {item.targetType === 'rubric' ? 'Micro-Rubric' : 'Bài học'} · {item.id}
+                    #{idx + 1} · {item.targetType === 'rubric' ? 'Tiêu chí chấm' : 'Bài học'}
                   </span>
-                  <h3 className="mt-1.5 font-serif text-base font-bold text-ink">{item.prompt}</h3>
+                  <h3 className="mt-1.5 font-heading text-base font-bold text-ink">{item.prompt}</h3>
                   <p className="mt-1 text-xs muted">
                     {item.title} · <strong>Nguồn SGK:</strong> {item.citation}
                   </p>
@@ -335,9 +330,8 @@ export function HitlReviewPanel({ lessons }: { lessons: CompiledLesson[] }) {
                       key={node.id}
                       className="rounded-lg border border-[#0A2920]/15 bg-[#F7F2E7]/55 p-3 text-xs"
                     >
-                      <div className="flex items-center justify-between gap-2">
+                      <div>
                         <span className="font-bold text-[#0A2920]">Ý cốt lõi ({Math.round(node.weight * 100)}%)</span>
-                        <span className="font-mono text-[10px] muted">{node.id}</span>
                       </div>
                       <p className="mt-1 font-medium text-ink">{node.concept}</p>
                       <p className="mt-2 text-[11px]">
@@ -349,7 +343,7 @@ export function HitlReviewPanel({ lessons }: { lessons: CompiledLesson[] }) {
                         {node.synonyms.length > 0 ? node.synonyms.join(' · ') : 'Chưa bổ sung'}
                       </p>
                       <p className="mt-1 text-[11px] text-[#9E2A22]">
-                        <strong>Cảnh báo sai lệch (`contradictionTriggers`):</strong>{' '}
+                        <strong>Cảnh báo sai lệch:</strong>{' '}
                         {node.contradictionTriggers && node.contradictionTriggers.length > 0
                           ? node.contradictionTriggers.join(' · ')
                           : 'Không có'}

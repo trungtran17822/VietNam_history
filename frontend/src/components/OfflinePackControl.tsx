@@ -90,12 +90,12 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
         className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#C8A96A]/70 bg-[#0C0E12]/70 px-3.5 py-2 text-xs font-semibold text-[#F7F3EA] shadow-sm"
         title={
           isLanIndexedDb
-            ? 'Chế độ LAN HTTP: bài học, Atlas và semantic-index đã được kiểm định SHA-256 và lưu trực tiếp vào IndexedDB'
-            : 'Gói bài học đã được kiểm định toàn vẹn SHA-256 và lưu sẵn ngoại tuyến'
+            ? 'Đã kiểm tra và lưu bài học, Atlas và mục tìm kiếm trên máy này'
+            : 'Đã kiểm tra và lưu bài học để dùng ngoại tuyến'
         }
       >
         <span className="h-2 w-2 rounded-full bg-emerald-300" aria-hidden="true" />
-        {isLanIndexedDb ? 'LAN Offline (IndexedDB)' : 'Sẵn sàng offline'}
+        {isLanIndexedDb ? 'Đã lưu qua mạng nội bộ' : 'Sẵn sàng ngoại tuyến'}
       </span>
     );
   }
@@ -104,7 +104,7 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
     return (
       <div className="inline-flex flex-wrap items-center gap-2">
         <span className="rounded-md border border-[#9E2A22]/40 bg-[#fbf0e8] px-2.5 py-1 text-xs font-medium text-[#9E2A22]">
-          {record.message || 'Gói tải lỗi SHA-256'}
+          {record.message || 'Không xác minh được gói bài học'}
         </span>
         <button
           type="button"
@@ -112,7 +112,7 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
           onClick={handleDownload}
           className="btn btn-secondary btn-sm border-[#0A2920] text-[#0A2920]"
         >
-          {busy ? 'Đang tải lại…' : 'Tải lại gói offline'}
+          {busy ? 'Đang tải lại…' : 'Tải lại gói ngoại tuyến'}
         </button>
       </div>
     );
@@ -125,12 +125,12 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
       onClick={handleDownload}
       title={
         isLanIndexedDb
-          ? 'Tải bài học, Atlas và chỉ mục tìm kiếm vào IndexedDB (tương thích HTTP LAN không cần Service Worker)'
-          : 'Tải gói bài học kiểm định SHA-256 để học ngoại tuyến'
+          ? 'Tải bài học, Atlas và mục tìm kiếm qua mạng nội bộ'
+          : 'Tải bài học để dùng ngoại tuyến'
       }
       className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#C8A96A]/75 bg-[#F7F3EA] px-3.5 py-2 text-xs font-semibold text-[#0A2920] transition-colors hover:bg-[#E6C77A] disabled:opacity-60"
     >
-      {busy ? 'Đang kiểm SHA-256…' : isLanIndexedDb ? 'Lưu LAN Offline' : 'Lưu học ngoại tuyến'}
+      {busy ? 'Đang kiểm tra…' : isLanIndexedDb ? 'Lưu qua mạng nội bộ' : 'Lưu học ngoại tuyến'}
     </button>
   );
 }

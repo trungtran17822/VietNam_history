@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../../typography.css";
 
 :root {
   --ink: #11100e;
@@ -14,8 +15,6 @@
   --paper-muted: #645341;
   --rule: #baaa91;
   --dark-rule: #65533b;
-  --display: "Playfair Display Variable", Georgia, serif;
-  --body: "Be Vietnam Pro", Arial, sans-serif;
   --header: 97px;
   --page-x: clamp(24px, 6vw, 100px);
   --section-y: clamp(66px, 7.2vw, 116px);
@@ -31,10 +30,10 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: var(--header); }
-body { margin: 0; background: var(--ink); color: var(--paper); font: 400 1rem/1.65 var(--body); }
+body { margin: 0; background: var(--ink); color: var(--paper); font: 400 1rem/1.65 var(--font-body); }
 main:focus { outline: none; }
 h1, h2, h3, p, figure { margin: 0; }
-h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.12; text-wrap: balance; }
+h1, h2, h3 { font-family: var(--font-heading); font-weight: 500; line-height: 1.12; text-wrap: balance; }
 p { text-wrap: pretty; }
 a { text-decoration: none; color: inherit; }
 button { color: inherit; cursor: pointer; }
@@ -63,7 +62,7 @@ img { display: block; max-width: 100%; }
 .nav-inner { height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: inline-flex; color: var(--paper); align-items: center; gap: 11px; white-space: nowrap; width: fit-content; }
 .brand img { width: 40px; height: 40px; object-fit: contain; }
-.brand span { font: 600 1.5rem/1 var(--display); letter-spacing: -.02em; }
+.brand span { font: 600 1.5rem/1 var(--font-heading); letter-spacing: -.02em; }
 .navigation { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 37px); font-size: .875rem; }
 .navigation a { color: #e3dac8; display: inline-flex; gap: 7px; align-items: center; min-height: 44px; position: relative; }
 .navigation a:hover, .navigation a[aria-current] { color: var(--gold-light); }
@@ -130,7 +129,7 @@ img { display: block; max-width: 100%; }
 .era-rail button { display: flex; flex-direction: column; align-items: flex-start; min-height: 82px; min-width: 152px; padding: 15px 13px 16px; text-align: left; border-left: 1px solid #d6c8ad; border-top: 1px solid #d6c8ad; scroll-snap-align: start; flex: 1 0 12%; line-height: 1.25; position: relative; }
 .era-rail button:last-child { border-right: 1px solid #d6c8ad; }
 .era-rail button:focus-visible { outline-offset: -4px; }
-.era-rail button b { display: block; font: 600 1.22rem/1.2 var(--display); letter-spacing: -.01em; }
+.era-rail button b { display: block; font: 600 1.22rem/1.2 var(--font-heading); letter-spacing: -.01em; }
 .era-rail button span { display: block; margin-top: 6px; color: var(--paper-muted); font-size: var(--type-meta); text-wrap: pretty; }
 .era-rail button:hover { background: #eaddc4; }
 .era-rail button[aria-selected="true"] { background: var(--red); color: var(--paper-light); }
@@ -162,7 +161,7 @@ img { display: block; max-width: 100%; }
 .chapter-index { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 4px; border-bottom: 1px solid var(--dark-rule); }
 .chapter-index a {
   position: relative; display: grid; place-items: center; min-height: 53px;
-  font: 500 clamp(1.15rem, 2.1vw, 1.65rem)/1.2 var(--display); font-variant-numeric: lining-nums tabular-nums;
+  font: 500 clamp(1.15rem, 2.1vw, 1.65rem)/1.2 var(--font-heading); font-variant-numeric: lining-nums tabular-nums;
   color: #d6c9b5; text-align: center; transition: background .24s, color .24s;
 }
 .chapter-index a:hover, .chapter-index a[aria-current="location"] { color: var(--gold-light); background: #2c2118; }
@@ -174,7 +173,7 @@ img { display: block; max-width: 100%; }
 .story-copy { max-width: 58ch; }
 .chapter-date { display: flex; align-items: end; flex-wrap: wrap; gap: 8px 21px; margin-bottom: 14px; }
 .chapter-date time {
-  font: 500 clamp(2.6rem,5vw,4.8rem)/.92 var(--display);
+  font: 500 clamp(2.6rem,5vw,4.8rem)/.92 var(--font-heading);
   color: var(--gold-light); letter-spacing: -.03em; font-variant-numeric: lining-nums tabular-nums;
 }
 .chapter-date span { padding-bottom: .13rem; color: #dfccb2; font-size: var(--type-meta); font-weight: 600; }
@@ -223,7 +222,7 @@ img { display: block; max-width: 100%; }
 .portrait-type { font-size: var(--type-meta); position: absolute; top: 14px; left: 14px; padding: 1px 8px; background: #1b1511dc; color: #f0dfc4; }
 .portrait-copy { display: grid; position: absolute; inset: auto 23px 20px; padding-right: 20px; }
 .portrait-era { color: var(--gold-light); font-size: var(--type-meta); font-weight: 600; }
-.portrait-name { font: 500 clamp(1.56rem, 2.8vw, 2.8rem)/1.15 var(--display); letter-spacing: -.035em; }
+.portrait-name { font: 500 clamp(1.56rem, 2.8vw, 2.8rem)/1.15 var(--font-heading); letter-spacing: -.035em; }
 .portrait-bio { max-height: 0; overflow: hidden; opacity: 0; color: #ecddca; font-size: var(--type-small); transition: max-height .3s, opacity .24s, margin .2s; }
 @media (hover: hover) {
   .portrait:hover .portrait-bio, .portrait:focus-visible .portrait-bio { max-height: 117px; opacity: 1; margin-top: 8px; }

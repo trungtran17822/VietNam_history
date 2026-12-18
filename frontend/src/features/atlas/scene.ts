@@ -97,7 +97,7 @@ function palette() {
     select: c('--vermilion', '#A8412F'),
     island: c('--scene-wash-earth', '#B9A47A'),
     kinds: Object.fromEntries(Object.entries(KIND_COLORS).map(([k, [v, f]]) => [k, c(v, f)])) as Record<Kind, Color>,
-    font: css.getPropertyValue('--font-serif').trim() || '"Noto Serif", serif',
+    font: css.getPropertyValue('--font-body').trim() || '"Noto Sans", sans-serif',
   };
 }
 

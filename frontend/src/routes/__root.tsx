@@ -8,6 +8,7 @@ import { deviceSummary, setQuality, togglePresentation, useQuality } from '../li
 import { endTransition, useTransitionState } from '../lib/transition';
 import { Icon, PROTOTYPE_NOTICE } from '../components/ui';
 
+const TeacherAssistant = lazy(() => import('../components/TeacherAssistant'));
 const LazyDevDebugHud = lazy(() =>
   import('../components/DevDebugHud').then((m) => ({ default: m.DevDebugHud }))
 );
@@ -38,6 +39,9 @@ function RootLayout() {
       <div className="global-notice-strip" role="note">{PROTOTYPE_NOTICE}</div>
       {showHeader && <Header />}
       <Outlet />
+      {showHeader && currentUser()?.role === 'teacher' && isFeatureEnabled('enableTeacherCopilot') && (
+        <Suspense fallback={null}><TeacherAssistant /></Suspense>
+      )}
       <footer className="app-footer">
         <p>{PROTOTYPE_NOTICE}. Số liệu mô phỏng là giá trị minh họa từ các giả định của bài học, không phải sự thật lịch sử.</p>
         <p className="mt-1">Chạm Sử · bản thử nghiệm dành cho lớp học</p>
@@ -102,6 +106,15 @@ function Header() {
   const close = () => setMenu(null);
   const toolsRef = useDismiss(menu === 'tools', close);
   const userRef = useDismiss(menu === 'user', close);
+  useEffect(() => {
+    const leavePresentation = () => document.documentElement.classList.remove('presentation-mode');
+    const onChange = () => { if (!document.fullscreenElement) leavePresentation(); };
+    document.addEventListener('fullscreenchange', onChange);
+    return () => {
+      document.removeEventListener('fullscreenchange', onChange);
+      leavePresentation();
+    };
+  }, []);
   const hub = user.role === 'teacher' ? '/teacher' : '/student';
   const nav = buildPrimaryNavItems(user.role, {
     enableAdaptiveReview: isFeatureEnabled('enableAdaptiveReview'),
@@ -114,9 +127,9 @@ function Header() {
       <div className="mx-auto flex h-16 max-w-[90rem] items-center gap-3 px-4">
         <Link to={hub} className="flex shrink-0 items-center gap-3 no-underline" aria-label="Chạm Sử, về trang chính">
           <img src={LOGO} alt="" width={40} height={40} className="h-10 w-10 shrink-0 object-contain" />
-          <span className="font-serif text-xl font-bold whitespace-nowrap text-[#e8c26b]">Chạm Sử</span>
+          <span className="font-heading text-xl font-bold whitespace-nowrap text-[#e8c26b]">Chạm Sử</span>
         </Link>
-        <nav className="ml-4 hidden items-center gap-1 md:flex" aria-label="Điều hướng chính">
+        <nav className="ml-2 hidden items-center gap-1 min-[78rem]:flex" aria-label="Điều hướng chính">
           {nav.map((item) => (
             <Link
               key={item.to}
@@ -128,14 +141,14 @@ function Header() {
             </Link>
           ))}
         </nav>
-        <div className="ml-auto flex items-center gap-1">
-          <div ref={toolsRef} className="relative">
+        <div className="relative ml-auto flex shrink-0 items-center gap-1">
+          <div ref={toolsRef}>
             <button type="button" className="header-tool" aria-label="Tuỳ chọn" aria-expanded={menu === 'tools'} aria-haspopup="true" onClick={() => setMenu(menu === 'tools' ? null : 'tools')}>
               <Icon name="sliders" /> <span className="hidden sm:inline">Tuỳ chọn</span>
             </button>
             {menu === 'tools' && (
               <div className="menu-popover" role="menu">
-                <div className="md:hidden">
+                <div className="min-[78rem]:hidden">
                   {nav.map((item) => (
                     <Link
                       key={item.to}
@@ -166,9 +179,9 @@ function Header() {
               </div>
             )}
           </div>
-          <div ref={userRef} className="relative">
+          <div ref={userRef}>
             <button type="button" className="header-tool classroom-user" aria-label={`Tài khoản ${user.roleLabel.toLowerCase()}`} aria-expanded={menu === 'user'} aria-haspopup="true" onClick={() => setMenu(menu === 'user' ? null : 'user')}>
-              <Icon name="user" /> <span>{user.roleLabel}</span>
+              <Icon name="user" /> <span className="hidden sm:inline">{user.roleLabel}</span>
             </button>
             {menu === 'user' && (
               <div className="menu-popover" role="menu">

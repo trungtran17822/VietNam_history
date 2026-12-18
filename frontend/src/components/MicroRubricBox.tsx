@@ -72,7 +72,7 @@ export function MicroRubricBox({ lessonId, citation }: { lessonId: string; citat
           <span className="text-sm font-bold text-[#0A2920]">
             Độ phủ ý cốt lõi: {evaluation.score}% · {evaluation.verdict}
           </span>
-          <span className="text-xs muted">Thời gian xử lý Worker: {evaluation.latencyMs} ms</span>
+          <span className="text-xs muted">Thời gian xử lý: {evaluation.latencyMs} ms</span>
         </div>
 
         {evaluation.contradictions.length > 0 && (
@@ -108,7 +108,7 @@ export function MicroRubricBox({ lessonId, citation }: { lessonId: string; citat
                 ))}
               </ul>
             ) : (
-              <p className="mt-1 text-emerald-900">Đã bao phủ toàn bộ ý cốt lõi của Rubric!</p>
+              <p className="mt-1 text-emerald-900">Đã bao phủ toàn bộ ý cốt lõi của bài!</p>
             )}
           </div>
         </div>
@@ -123,11 +123,11 @@ export function MicroRubricBox({ lessonId, citation }: { lessonId: string; citat
     <>
       {/* Mobile compact card -> Bottom Drawer (< 768px) */}
       <section
-        aria-label="Luyện tập tự luận ngắn Micro-Rubric"
+        aria-label="Luyện tập tự luận ngắn"
         className="mt-6 rounded-xl border border-[#0A2920]/25 bg-white p-4 shadow-sm md:hidden"
       >
         <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">
-          Micro-Rubric · Chấm ý cốt lõi 0đ API
+          Kiểm tra các ý chính trong bài viết
         </p>
         <p className="mt-1 text-sm font-semibold text-ink">{activeRubric.prompt}</p>
         <div className="mt-3 flex items-center justify-between gap-2">
@@ -147,7 +147,7 @@ export function MicroRubricBox({ lessonId, citation }: { lessonId: string; citat
           className="fixed inset-0 z-[var(--z-drawer)] flex flex-col justify-end bg-black/50 md:hidden"
           role="dialog"
           aria-modal="true"
-          aria-label="Ngăn kéo Chấm tự luận Micro-Rubric"
+          aria-label="Ngăn kéo Chấm tự luận"
           onClick={(e) => {
             if (e.target === e.currentTarget) setMobileOpen(false);
           }}
@@ -155,8 +155,8 @@ export function MicroRubricBox({ lessonId, citation }: { lessonId: string; citat
           <div className="flex max-h-[88dvh] w-full flex-col overflow-hidden rounded-t-2xl border-t-2 border-[#0A2920] bg-white shadow-2xl">
             <header className="flex shrink-0 items-center justify-between gap-2 border-b border-[#0A2920]/15 bg-[#0A2920] px-4 py-3 text-white">
               <div className="min-w-0">
-                <p className="text-sm font-bold">Luyện viết tự luận ngắn (Micro-Rubric)</p>
-                <p className="text-[11px] text-white/80">Chấm trong Web Worker · 0đ API</p>
+                <p className="text-sm font-bold">Luyện viết tự luận ngắn</p>
+                <p className="text-[11px] text-white/80">Chấm ngay trên thiết bị</p>
               </div>
               <button
                 type="button"
@@ -225,16 +225,16 @@ export function MicroRubricBox({ lessonId, citation }: { lessonId: string; citat
 
       {/* Desktop & iPad inline card (>= 768px) */}
       <section
-        aria-label="Luyện tập tự luận ngắn Micro-Rubric"
+        aria-label="Luyện tập tự luận ngắn"
         className="mt-6 hidden rounded-xl border border-[#0A2920]/25 bg-white p-5 shadow-sm md:block"
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">
-              Chấm ý cốt lõi tại thiết bị · Web Worker 0đ API
+              Kiểm tra các ý chính ngay trên thiết bị
             </p>
-            <h3 className="mt-0.5 font-serif text-lg font-bold text-[#0A2920]">
-              Luyện viết tự luận ngắn (Micro-Rubric)
+            <h3 className="mt-0.5 font-heading text-lg font-bold text-[#0A2920]">
+              Luyện viết tự luận ngắn
             </h3>
           </div>
           {rubrics.length > 1 && (
@@ -285,7 +285,7 @@ export function MicroRubricBox({ lessonId, citation }: { lessonId: string; citat
             onClick={() => void handleGrade()}
             className="min-h-[44px] rounded-lg bg-[#0A2920] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#144234] disabled:opacity-45"
           >
-            {busy ? 'Đang chấm trong Worker…' : 'Chấm độ phủ ý cốt lõi'}
+            {busy ? 'Đang chấm…' : 'Chấm độ phủ ý cốt lõi'}
           </button>
         </div>
 

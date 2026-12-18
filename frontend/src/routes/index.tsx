@@ -39,7 +39,7 @@ function Login() {
       return;
     }
     playTransition(role === 'teacher' ? 'Quản lý bài giảng' : 'Bài đã học');
-    if (requested && /^(?:\/lesson\/|\/atlas(?:\?|$))/.test(requested)) router.history.push(requested);
+    if (requested && /^(?:\/lesson\/|\/(?:atlas|guide|copilot)(?:[?#]|$))/.test(requested)) router.history.push(requested);
     else navigate({ to: hubOf(role) });
   };
 

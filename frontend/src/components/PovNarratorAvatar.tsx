@@ -92,11 +92,11 @@ export function PovNarratorAvatar({ narrator, mood, speaking }: NarratorAvatarPr
       {/* Compact Nameplate & Mood Badge (stacked cleanly on mobile) */}
       <div className="hidden pb-1 sm:block">
         <div className="flex items-center gap-1.5">
-          <span className="font-serif text-sm font-bold text-[#F7F3EA] drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]">
+          <span className="font-heading text-sm font-bold text-[#F7F3EA] drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]">
             {narrator.name}
           </span>
           <span
-            className="rounded px-1.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wide text-white"
+            className="rounded px-1.5 py-0.5 font-body text-[10px] font-bold uppercase tracking-wide text-white"
             style={{ backgroundColor: '#0A2920', border: `1px solid ${accent.ring}` }}
           >
             {accent.label}

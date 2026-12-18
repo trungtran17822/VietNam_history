@@ -57,7 +57,7 @@ export function MistakeVaultTab({
             <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2920]">
               Mistake Review · Tự động lưu sau mỗi lượt nộp đề
             </p>
-            <h2 className="mt-0.5 font-serif text-xl font-bold text-[#0A2920]">
+            <h2 className="mt-0.5 font-heading text-xl font-bold text-[#0A2920]">
               Ôn lại câu từng làm sai
             </h2>
             <p className="mt-1 text-sm text-[#6B6256]">
@@ -87,7 +87,7 @@ export function MistakeVaultTab({
       {unresolved.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-[#CDBF9F] bg-[#FBF7EC] px-6 py-12 text-center">
           <CheckCircle2 className="mx-auto h-10 w-10 text-[#1A4B35]" aria-hidden="true" />
-          <h3 className="mt-3 font-serif text-lg font-bold text-[#0A2920]">
+          <h3 className="mt-3 font-heading text-lg font-bold text-[#0A2920]">
             Kho câu sai đang sạch bóng!
           </h3>
           <p className="mx-auto mt-1 max-w-md text-sm text-[#6B6256]">
@@ -108,7 +108,7 @@ export function MistakeVaultTab({
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-md bg-[#0A2920] px-2 py-0.5 font-mono text-[11px] font-bold text-[#E6C77A]">
+                    <span className="rounded-md bg-[#0A2920] px-2 py-0.5 font-body text-[11px] font-bold text-[#E6C77A]">
                       {lesson?.badgeCode ?? question.lessonId}
                     </span>
                     <span className="rounded-full bg-[#F7F2E7] px-2.5 py-0.5 font-semibold text-[#0A2920]">
@@ -120,12 +120,12 @@ export function MistakeVaultTab({
                     </span>
                   </div>
 
-                  <span className="font-mono text-[11px] font-semibold text-[#6B6256]">
+                  <span className="font-body text-[11px] font-semibold text-[#6B6256]">
                     Tiến độ gỡ: {entry.consecutiveCorrect}/2 lần đúng
                   </span>
                 </div>
 
-                <h3 className="mt-2.5 font-serif text-base font-bold leading-snug text-[#2A2622]">
+                <h3 className="mt-2.5 font-heading text-base font-bold leading-snug text-[#2A2622]">
                   {question.prompt}
                 </h3>
 
@@ -169,7 +169,7 @@ export function MistakeVaultTab({
       {/* Resolved Mistakes Archive */}
       {resolved.length > 0 && (
         <div className="rounded-2xl border border-[#CDBF9F] bg-[#FBF7EC] p-4 sm:p-5">
-          <h3 className="font-serif text-base font-bold text-[#0A2920]">
+          <h3 className="font-heading text-base font-bold text-[#0A2920]">
             Đã khắc phục ({resolved.length} câu)
           </h3>
           <div className="mt-3 space-y-2">
@@ -182,7 +182,7 @@ export function MistakeVaultTab({
                 >
                   <div className="flex min-w-0 items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 shrink-0 text-[#1A4B35]" aria-hidden="true" />
-                    <span className="shrink-0 font-mono text-[11px] font-bold text-[#0A2920]">
+                    <span className="shrink-0 font-body text-[11px] font-bold text-[#0A2920]">
                       {lesson?.badgeCode ?? question.lessonId}
                     </span>
                     <span className="truncate text-[#2A2622]">{question.prompt}</span>

@@ -169,7 +169,7 @@ export function ExamRunnerView({
                     ? 'Xem lại lần nộp gần nhất'
                     : `Kết quả · ${preset.label}`}
               </p>
-              <h2 className="mt-1 font-serif text-2xl font-bold leading-snug text-white">
+              <h2 className="mt-1 font-heading text-2xl font-bold leading-snug text-white">
                 {session.title}
               </h2>
             </div>
@@ -188,7 +188,7 @@ export function ExamRunnerView({
           <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
             <div className="rounded-2xl border border-white/15 bg-white/8 p-4">
               <span className="text-xs text-white/75">Điểm số (thang 10)</span>
-              <p className={`mt-1 font-serif text-3xl font-bold tabular-nums ${scoreTone}`}>
+              <p className={`mt-1 font-body text-3xl font-bold tabular-nums ${scoreTone}`}>
                 {graded.score.toFixed(1)} <span className="text-base font-normal text-white/65">/ 10</span>
               </p>
               {submitOutcome?.isNewRecord && (
@@ -201,7 +201,7 @@ export function ExamRunnerView({
 
             <div className="rounded-2xl border border-white/15 bg-white/8 p-4">
               <span className="text-xs text-white/75">Số câu đúng</span>
-              <p className="mt-1 font-serif text-3xl font-bold tabular-nums text-white">
+              <p className="mt-1 font-body text-3xl font-bold tabular-nums text-white">
                 {graded.correctCount}{' '}
                 <span className="text-base font-normal text-white/65">/ {graded.totalCount}</span>
               </p>
@@ -210,7 +210,7 @@ export function ExamRunnerView({
 
             <div className="rounded-2xl border border-white/15 bg-white/8 p-4">
               <span className="text-xs text-white/75">Thời gian hoàn thành</span>
-              <p className="mt-1 font-mono text-3xl font-bold tabular-nums text-white">
+              <p className="mt-1 font-body text-3xl font-bold tabular-nums text-white">
                 {formatSecondsClock(elapsedSec)}
               </p>
               {submitOutcome && (
@@ -266,7 +266,7 @@ export function ExamRunnerView({
 
         {/* Review Filter Bar */}
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#CDBF9F] bg-white p-4 shadow-sm">
-          <h3 className="font-serif text-lg font-bold text-[#0A2920]">
+          <h3 className="font-heading text-lg font-bold text-[#0A2920]">
             Giải thích chi tiết từng câu ({filteredResults.length})
           </h3>
           <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Lọc câu hỏi đã chấm">
@@ -309,7 +309,7 @@ export function ExamRunnerView({
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-md bg-[#0A2920] px-2 py-0.5 font-mono text-[11px] font-bold text-[#E6C77A]">
+                    <span className="rounded-md bg-[#0A2920] px-2 py-0.5 font-body text-[11px] font-bold text-[#E6C77A]">
                       Câu {qIndex + 1}
                     </span>
                     <span className="rounded-md bg-[#F7F2E7] px-2 py-0.5 font-semibold text-[#0A2920]">
@@ -341,7 +341,7 @@ export function ExamRunnerView({
                   </span>
                 </div>
 
-                <h4 className="mt-2.5 font-serif text-base font-bold leading-snug text-[#2A2622]">
+                <h4 className="mt-2.5 font-heading text-base font-bold leading-snug text-[#2A2622]">
                   {item.question.prompt}
                 </h4>
 
@@ -357,7 +357,7 @@ export function ExamRunnerView({
                     }
                     return (
                       <div key={opt.id} className={`flex items-start gap-2.5 rounded-xl border px-3.5 py-2.5 text-sm ${cls}`}>
-                        <span className="mt-0.5 font-mono text-xs font-bold">
+                        <span className="mt-0.5 font-body text-xs font-bold">
                           {OPTION_LETTERS[oIdx] ?? oIdx + 1}.
                         </span>
                         <span className="flex-1">{opt.text}</span>
@@ -425,7 +425,7 @@ export function ExamRunnerView({
               <span className="hidden sm:inline">Thoát</span>
             </button>
             <div className="min-w-0">
-              <h2 className="truncate font-serif text-base font-bold text-[#0A2920] sm:text-lg">
+              <h2 className="truncate font-heading text-base font-bold text-[#0A2920] sm:text-lg">
                 {session.title}
               </h2>
               <p className="text-[11px] text-[#6B6256] tabular-nums">
@@ -437,7 +437,7 @@ export function ExamRunnerView({
           <div className="flex items-center gap-2">
             {/* Gentle Timer Pill */}
             <div
-              className={`inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border px-3 py-1.5 font-mono text-sm font-bold tabular-nums transition-colors ${
+              className={`inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border px-3 py-1.5 font-body text-sm font-bold tabular-nums transition-colors ${
                 lowTimeWarning
                   ? 'border-[#C99A63] bg-[#F3E1C9] text-[#5B3410]'
                   : 'border-[#0A2920]/20 bg-[#FBF7EC] text-[#0A2920]'
@@ -512,7 +512,7 @@ export function ExamRunnerView({
       {/* Paused Veil */}
       {paused ? (
         <div className="rounded-2xl border border-[#CDBF9F] bg-[#FBF7EC] px-6 py-14 text-center">
-          <p className="font-serif text-xl font-bold text-[#0A2920]">Đang tạm dừng đồng hồ</p>
+          <p className="font-heading text-xl font-bold text-[#0A2920]">Đang tạm dừng đồng hồ</p>
           <p className="mt-1 text-sm text-[#6B6256]">Hít thở nhẹ và bấm Tiếp tục khi bạn sẵn sàng làm bài.</p>
           <button
             type="button"
@@ -530,7 +530,7 @@ export function ExamRunnerView({
             <div className="rounded-2xl border border-[#CDBF9F] bg-white p-4 shadow-sm sm:p-6">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EFE5CD] pb-3 text-xs">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-full bg-[#0A2920] px-3 py-1 font-mono font-bold text-[#E6C77A]">
+                  <span className="rounded-full bg-[#0A2920] px-3 py-1 font-body font-bold text-[#E6C77A]">
                     Câu {currentIdx + 1} / {session.questions.length}
                   </span>
                   <span className="rounded-full bg-[#F7F2E7] px-2.5 py-1 font-semibold text-[#0A2920]">
@@ -561,7 +561,7 @@ export function ExamRunnerView({
                 </button>
               </div>
 
-              <h3 className="mt-4 font-serif text-lg font-bold leading-snug text-[#2A2622] sm:text-xl">
+              <h3 className="mt-4 font-heading text-lg font-bold leading-snug text-[#2A2622] sm:text-xl">
                 {currentQuestion.prompt}
               </h3>
 
@@ -584,7 +584,7 @@ export function ExamRunnerView({
                       }`}
                     >
                       <span
-                        className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md font-mono text-xs font-bold ${
+                        className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md font-body text-xs font-bold ${
                           selected
                             ? 'bg-[#E6C77A] text-[#0A2920]'
                             : 'bg-white text-[#0A2920] ring-1 ring-[#CDBF9F]'
@@ -669,7 +669,7 @@ export function ExamRunnerView({
                     onClick={() => setCurrentIdx(idx)}
                     aria-label={`Chuyển đến câu ${idx + 1}`}
                     aria-current={isCurrent ? 'step' : undefined}
-                    className={`flex min-h-[40px] items-center justify-center rounded-lg border font-mono text-xs font-bold transition-colors ${cls}`}
+                    className={`flex min-h-[40px] items-center justify-center rounded-lg border font-body text-xs font-bold transition-colors ${cls}`}
                   >
                     {idx + 1}
                   </button>

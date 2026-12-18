@@ -55,10 +55,10 @@ export function DraftProcessingView({
           <Sparkles className="h-5 w-5" aria-hidden="true" />
         </span>
         <div className="min-w-0">
-          <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#0A2920]/75">
+          <p className="font-body text-xs font-bold uppercase tracking-wider text-[#0A2920]/75">
             Đang biên soạn ngoại tuyến · 0đ API
           </p>
-          <h2 className="font-serif text-xl font-bold text-[#0A2920]">
+          <h2 className="font-heading text-xl font-bold text-[#0A2920]">
             Tự động dựng bản nháp bài giảng
           </h2>
         </div>

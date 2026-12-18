@@ -30,6 +30,7 @@ type Side = 'a' | 'b';
 type Batch = { group: string; meshes: InstancedMesh[]; model: ModelKind; units?: UnitSlot[]; slots?: PropSlot[]; s0: number }; // s0: first contact-shadow index (-1: none)
 type Node = ReturnType<typeof sampleLine>[number];
 
+const TILT_MIN = -0.9, TILT_MAX = 0.6; // user tilt range (radians) added to a preset's elevation
 const FOV: Record<PresetName, number> = { overview: 32, first_person: 52, follow_troops: 32, close_up: 30, top_down: 30 };
 const OVERVIEW_DIR = new Vector3(0, Math.sin(0.94), Math.cos(0.94)); // 54 degrees above the table: it fills the frame
 const FOLLOW_OFFSET = new Vector3(0, 40, 42); // 58 away: a whole column and its arrow head fit
@@ -115,6 +116,9 @@ export class SilkMapScene {
   private lookAt = new Vector3();
   private baseLen = 60;
   private orbit = { on: false, angle: 0 };
+  // Free orbit by mouse/touch: yaw is unlimited (a full 360°), tilt (elevation offset, radians) is clamped; `spinGoal` eases button turns and the reset
+  private spin = { yaw: 0, tilt: 0 };
+  private spinGoal: { yaw: number; tilt: number } | null = null;
   private tr: { t0: number; pos: Vector3; target: Vector3; fov: number } | null = null;
   private manual = false; // the user picked a preset: keyframes stop overriding until a restart or seek(0)
   private kfIndex = -1;
@@ -458,7 +462,7 @@ export class SilkMapScene {
   private inputEvents(): [string, EventListener, AddEventListenerOptions?][] {
     const up = this.onUp as EventListener;
     return [['pointerdown', this.onDown as EventListener], ['pointermove', this.onMove as EventListener], ['pointerup', up], ['pointercancel', up],
-      ['lostpointercapture', up], ['wheel', this.onWheel as EventListener, { passive: false }]];
+      ['lostpointercapture', up], ['wheel', this.onWheel as EventListener, { passive: false }], ['contextmenu', ((e: Event) => e.preventDefault()) as EventListener]];
   }
 
   private span() {
@@ -481,22 +485,34 @@ export class SilkMapScene {
       const s = this.span();
       if (this.pinch > 0 && s > 0) this.zoomBy(this.pinch / s); // fingers apart: closer
       this.pinch = s;
+      // two fingers also drag the map (a touch screen has no right button or Shift): the pair's centre moves by half of this finger's step
+      if (this.activePreset !== 'first_person') this.panBy(dx / 2, dy / 2);
     } else if (this.activePreset === 'first_person') {
       this.look.yaw = clamp(this.look.yaw - dx * 0.0035, -0.65, 0.65);
       this.look.pitch = clamp(this.look.pitch - dy * 0.0025, -0.3, 0.35);
+    } else if (!(e.buttons & 2) && !e.shiftKey && !e.ctrlKey && !e.metaKey) {
+      // left button / one finger: orbit around the table (horizontal drag: 360° yaw; vertical drag: tilt)
+      this.spinGoal = null;
+      this.spin.yaw -= dx * 0.0065;
+      if (this.activePreset !== 'top_down') this.spin.tilt = clamp(this.spin.tilt + dy * 0.004, TILT_MIN, TILT_MAX);
     } else {
-      const h = this.container.clientHeight || 1;
-      const k = this.camera instanceof OrthographicCamera ? (this.camera.top - this.camera.bottom) / this.camera.zoom / h
-        : (2 * this.camera.position.distanceTo(this.lookAt) * Math.tan((this.persp.fov * Math.PI) / 360)) / h;
-      const fwd = this.camera.getWorldDirection(new Vector3());
-      fwd.y = 0;
-      if (fwd.length() < 0.2) fwd.set(0, 0, -1);
-      fwd.normalize();
-      this.pan.x = clamp(this.pan.x + (fwd.z * dx + fwd.x * dy) * k, -130, 130); // grab the map: it follows the finger
-      this.pan.z = clamp(this.pan.z + (-fwd.x * dx + fwd.z * dy) * k, -100, 100);
+      this.panBy(dx, dy);
     }
     this.needsRender = this.labelsDirty = true;
   };
+
+  /** Moves the map under the finger/cursor by (dx, dy) screen pixels. */
+  private panBy(dx: number, dy: number) {
+    const h = this.container.clientHeight || 1;
+    const k = this.camera instanceof OrthographicCamera ? (this.camera.top - this.camera.bottom) / this.camera.zoom / h
+      : (2 * this.camera.position.distanceTo(this.lookAt) * Math.tan((this.persp.fov * Math.PI) / 360)) / h;
+    const fwd = this.camera.getWorldDirection(new Vector3());
+    fwd.y = 0;
+    if (fwd.length() < 0.2) fwd.set(-Math.sin(this.spin.yaw), 0, -Math.cos(this.spin.yaw)); // straight down: the screen's up is set by the yaw
+    fwd.normalize();
+    this.pan.x = clamp(this.pan.x + (fwd.z * dx + fwd.x * dy) * k, -130, 130); // grab the map: it follows the finger
+    this.pan.z = clamp(this.pan.z + (-fwd.x * dx + fwd.z * dy) * k, -100, 100);
+  }
 
   private onUp = (e: PointerEvent) => {
     this.pointers.delete(e.pointerId);
@@ -622,7 +638,7 @@ export class SilkMapScene {
       } else if (preset === 'top_down') {
         const half = Math.max(97, 124 / this.aspect) * 1.025; // the rim fills the limiting side; spare height goes to the bottom
         target = new Vector3(0, -0.5, half * 0.975 - 97);
-        offset = new Vector3(0, 210, 0.001);
+        offset = new Vector3(0, 210, 0.01);
       } else {
         const fit = this.fitTable(fov);
         target = new Vector3(0, -0.5, fit.z);
@@ -632,7 +648,12 @@ export class SilkMapScene {
       target.z = clamp(target.z + this.pan.z, -97, 97);
       this.baseLen = offset.length();
       if (preset !== 'top_down') offset.multiplyScalar(this.zoom);
-      if (this.orbit.on) offset.applyAxisAngle(new Vector3(0, 1, 0), this.orbit.angle);
+      if (preset !== 'top_down' && this.spin.tilt !== 0) { // raise or lower the eye on its sphere, keeping the distance
+        const len = offset.length(), flat = Math.hypot(offset.x, offset.z) || 1, elev = clamp(Math.atan2(offset.y, flat) + this.spin.tilt, 0.2, 1.5);
+        offset.set((offset.x / flat) * Math.cos(elev) * len, Math.sin(elev) * len, (offset.z / flat) * Math.cos(elev) * len);
+      }
+      const yaw = this.spin.yaw + (this.orbit.on ? this.orbit.angle : 0);
+      if (yaw !== 0) offset.applyAxisAngle(new Vector3(0, 1, 0), yaw);
       pos = target.clone().add(offset);
     }
     if (this.tr) {
@@ -671,6 +692,8 @@ export class SilkMapScene {
     this.activePreset = key;
     this.zoom = 1;
     this.pan.set(0, 0, 0);
+    this.spin = { yaw: 0, tilt: 0 };
+    this.spinGoal = null;
     this.orbit.on = false;
     this.look = { yaw: 0, pitch: 0 };
     if (key === 'follow_troops' || key === 'close_up') this.follow.copy(this.followGoal);
@@ -684,6 +707,43 @@ export class SilkMapScene {
   setCameraPreset(name: string) {
     this.manual = true;
     this.switchPreset(PRESET_ALIASES[name] ?? (name in FOV ? (name as PresetName) : 'overview'));
+  }
+
+  /** Turns the table by `yaw` radians (any angle, a full 360° and beyond) and the eye by `tilt`; eased unless motion is reduced. */
+  rotateBy(yaw: number, tilt = 0) {
+    if (this.activePreset === 'first_person') return;
+    const goal = this.spinGoal ?? { ...this.spin };
+    const next = { yaw: goal.yaw + (Number(yaw) || 0), tilt: clamp(goal.tilt + (Number(tilt) || 0), TILT_MIN, TILT_MAX) };
+    if (this.activePreset === 'top_down') next.tilt = 0;
+    if (reducedMotion()) { this.spin = next; this.spinGoal = null; } else this.spinGoal = next;
+    this.needsRender = this.labelsDirty = true;
+  }
+
+  /** Mouse-wheel zoom for the buttons: factor < 1 moves closer. */
+  zoomStep(factor: number) {
+    this.zoomBy(factor);
+  }
+
+  /** Back to the original view of the active preset: no pan, no zoom, no turn, no tilt, no auto-orbit. */
+  resetView() {
+    this.zoom = 1;
+    this.pan.set(0, 0, 0);
+    this.orbit.on = false;
+    this.orbit.angle = 0;
+    this.spin.yaw -= Math.round(this.spin.yaw / (2 * Math.PI)) * 2 * Math.PI; // whole turns look the same: take the short way round
+    if (reducedMotion()) { this.spin = { yaw: 0, tilt: 0 }; this.spinGoal = null; } else this.spinGoal = { yaw: 0, tilt: 0 };
+    this.needsRender = this.labelsDirty = true;
+  }
+
+  /** True when the user (or the auto-orbit) has moved the camera away from the preset's own view. Judged by where the view is heading, so a reset reads as "original" at once. */
+  isViewChanged() {
+    const g = this.spinGoal ?? this.spin;
+    return this.zoom !== 1 || this.pan.lengthSq() > 0 || Math.abs(g.yaw) > 1e-3 || Math.abs(g.tilt) > 1e-3 || this.orbit.on;
+  }
+
+  /** True while a button turn, a reset or a preset change is still easing: callers that mirror the view state keep asking. */
+  isViewSettling() {
+    return this.spinGoal !== null || this.tr !== null;
   }
 
   toggleCinematicOrbit() {
@@ -825,8 +885,15 @@ export class SilkMapScene {
       if (this.currentTime >= 1) this.pause();
     }
     if (this.orbit.on) this.orbit.angle += dt * 0.15;
+    if (this.spinGoal) { // ease toward the goal; frame-rate independent
+      const k = 1 - Math.exp(-dt * 9), g = this.spinGoal;
+      this.spin.yaw += (g.yaw - this.spin.yaw) * k;
+      this.spin.tilt += (g.tilt - this.spin.tilt) * k;
+      if (Math.abs(g.yaw - this.spin.yaw) < 0.002 && Math.abs(g.tilt - this.spin.tilt) < 0.002) { this.spin = { ...g }; this.spinGoal = null; }
+      this.labelsDirty = true;
+    }
     const settling = (this.activePreset === 'follow_troops' || this.activePreset === 'close_up') && this.follow.distanceTo(this.followGoal) > 0.05;
-    const moving = Boolean(this.isPlaying || this.tr || this.orbit.on || this.pointers.size > 0 || settling);
+    const moving = Boolean(this.isPlaying || this.tr || this.orbit.on || this.spinGoal || this.pointers.size > 0 || settling);
     if (moving || this._needsRender) {
       this.updateCamera(now, dt);
       this.render();

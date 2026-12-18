@@ -138,7 +138,7 @@ export function PlaceCard({ id, headingRef, onBack, onChoose, picture }: { id: s
         <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-[#C59B47]/60 bg-[#F7F2E7] px-2.5 py-0.5 text-xs font-semibold text-[#6E4F1D]">
           <Icon name="map" className="h-3 w-3" /> Chủ quyền biển đảo
         </p>
-        <h2 ref={headingRef} tabIndex={-1} className="mt-1.5 font-display t-xl font-bold text-ink">{arch.name}</h2>
+        <h2 ref={headingRef} tabIndex={-1} className="mt-1.5 font-heading t-xl font-bold text-ink">{arch.name}</h2>
         <p className="t-sm muted">Quần đảo · thuộc {unitTitle(arch.provinceId)}</p>
         <h3 className="mt-3 t-sm font-semibold">Một số đảo</h3>
         <p className="t-sm">{arch.islands.map((i) => i.name).join(', ')}</p>
@@ -153,7 +153,7 @@ export function PlaceCard({ id, headingRef, onBack, onChoose, picture }: { id: s
       <article>
         {back}
         {picture}
-        <h2 ref={headingRef} tabIndex={-1} className="mt-1.5 font-display t-xl font-bold text-ink">{unit.name}</h2>
+        <h2 ref={headingRef} tabIndex={-1} className="mt-1.5 font-heading t-xl font-bold text-ink">{unit.name}</h2>
         <p className="t-sm muted">{unit.type === 'thanh-pho' ? 'Thành phố' : 'Tỉnh'} · {unit.region}</p>
         {ARCHIPELAGOS.filter((a) => a.provinceId === unit.id).map((a) => (
           <p key={a.id} className="mt-2 t-sm">Bao gồm <button type="button" className="font-semibold text-action underline underline-offset-3" onClick={() => onChoose(a.id)}>{a.name}</button>.</p>
@@ -183,11 +183,11 @@ export function PlaceCard({ id, headingRef, onBack, onChoose, picture }: { id: s
         {l.tags?.map((t) => <span key={t} className="rounded-full bg-silk px-2 py-0.5 muted">{KIND_LABEL[t]}</span>)}
         {l.era && <span className="rounded-full bg-silk px-2 py-0.5 font-medium text-ink/80">{l.era}</span>}
       </p>
-      <h2 ref={headingRef} tabIndex={-1} className="mt-1.5 font-display t-xl font-bold text-ink">{l.name}</h2>
+      <h2 ref={headingRef} tabIndex={-1} className="mt-1.5 font-heading t-xl font-bold text-ink">{l.name}</h2>
       <p className="t-sm muted">
         <button type="button" className="underline underline-offset-3 hover:text-ink" onClick={() => onChoose(l.provinceId)}>{unitTitle(l.provinceId)}</button>
       </p>
-      <p className="mt-3 leading-relaxed">{l.summary}</p>
+      <p className="mt-3 font-content leading-relaxed">{l.summary}</p>
       {l.coordsNote && <p className="mt-2 t-xs muted">Vị trí: {l.coordsNote}</p>}
       <LessonLinks lessons={lessonsFor([l.id], l.lessonIds)} />
       <h3 className="mt-4 t-sm font-semibold">Nguồn</h3>
@@ -414,7 +414,7 @@ export function AtlasDetailModal({
               )}
               {landmark?.era && <span className="rounded-full bg-card px-2 py-0.5 font-medium muted">{landmark.era}</span>}
             </div>
-            <h2 id="atlas-modal-title" className="mt-1.5 font-display text-xl font-bold leading-snug text-ink sm:text-2xl">
+            <h2 id="atlas-modal-title" className="mt-1.5 font-heading text-xl font-bold leading-snug text-ink sm:text-2xl">
               {title}
             </h2>
             <p className="mt-0.5 text-sm font-medium muted">
@@ -443,7 +443,7 @@ export function AtlasDetailModal({
           {summary && (
             <section aria-label="Tổng quan địa danh">
               <h3 className="text-xs font-bold uppercase tracking-wider text-[#7A5C3E]">Tổng quan &amp; Giá trị Lịch sử – Văn hóa</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-ink/95 sm:text-[15px]">{summary}</p>
+              <p className="mt-1.5 font-content text-sm leading-relaxed text-ink/95 sm:text-[15px]">{summary}</p>
               {landmark?.coordsNote && <p className="mt-1.5 text-xs muted">Vị trí: {landmark.coordsNote}</p>}
             </section>
           )}
@@ -510,7 +510,7 @@ export function AtlasDetailModal({
               className="rounded-xl border border-[#0A2920]/25 bg-white p-4"
             >
               <h3 className="text-xs font-bold uppercase tracking-wider text-[#0A2920]">
-                Liên hệ sự kiện lịch sử tại địa danh này (Knowledge Graph)
+                Liên hệ sự kiện lịch sử tại địa danh này
               </h3>
               <ul className="mt-2.5 space-y-2">
                 {linkedKgEvents.map((ev) => (
@@ -519,7 +519,7 @@ export function AtlasDetailModal({
                       <span className="font-bold text-[#0A2920]">{ev.label}</span>
                       {ev.year && <span className="rounded bg-[#0A2920]/10 px-2 py-0.5 font-semibold text-[#0A2920]">{ev.year}</span>}
                     </div>
-                    <p className="mt-1 leading-relaxed text-ink/90">{ev.summary}</p>
+                    <p className="mt-1 font-content leading-relaxed text-ink/90">{ev.summary}</p>
                     {ev.deepLink.targetType === 'lesson' && (
                       <Link
                         to="/lesson/$id"

@@ -185,7 +185,7 @@ export function KnowledgeSummaryPanel({
       <section className="rounded-2xl border border-[#C8A96A]/60 bg-white p-4 shadow-sm sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 className="font-serif text-xl font-bold text-[#0A2920]">
+            <h2 className="font-heading text-xl font-bold text-[#0A2920]">
               Bản đồ Độ thành thạo &amp; Cảnh báo Suy giảm Trí nhớ
             </h2>
             <p className="mt-0.5 text-xs text-[#6B6256]">
@@ -225,7 +225,7 @@ export function KnowledgeSummaryPanel({
                   <span className="line-clamp-2 text-xs font-bold leading-snug text-[#0A2920]">
                     {cell.title}
                   </span>
-                  <span className="shrink-0 font-mono text-xs font-bold tabular-nums text-[#0A2920]">
+                  <span className="shrink-0 font-body text-xs font-bold tabular-nums text-[#0A2920]">
                     {cell.masteryPercent}%
                   </span>
                 </div>
@@ -262,7 +262,7 @@ export function KnowledgeSummaryPanel({
               <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2920]">
                 Trục thời gian rút gọn 3 phút · Trích nguyên văn SGK
               </p>
-              <h3 className="mt-0.5 font-serif text-lg font-bold text-[#0A2920] sm:text-xl">
+              <h3 className="mt-0.5 font-heading text-lg font-bold text-[#0A2920] sm:text-xl">
                 {activeLesson.title}
               </h3>
             </div>
@@ -310,7 +310,7 @@ export function KnowledgeSummaryPanel({
                       onClick={() =>
                         setRevealedYears((prev) => ({ ...prev, [idx]: !prev[idx] }))
                       }
-                      className={`inline-flex min-h-[36px] w-full items-center justify-center rounded-lg px-2.5 py-1.5 font-mono text-xs font-bold transition-colors ${
+                      className={`inline-flex min-h-[36px] w-full items-center justify-center rounded-lg px-2.5 py-1.5 font-body text-xs font-bold transition-colors ${
                         yearHidden
                           ? 'bg-[#0A2920] text-[#E6C77A] hover:bg-[#144234]'
                           : 'bg-[#F7F3EA] text-[#0A2920]'
@@ -351,12 +351,12 @@ export function KnowledgeSummaryPanel({
                 <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2920]">
                   Thẻ lật FSRS · Cập nhật trí nhớ tức thì
                 </p>
-                <h3 className="font-serif text-lg font-bold text-[#0A2920]">
+                <h3 className="font-heading text-lg font-bold text-[#0A2920]">
                   Gợi nhớ chủ động ({flashcards.length} thẻ)
                 </h3>
               </div>
               {currentFlashcard && (
-                <span className="rounded-full bg-[#F7F3EA] px-2.5 py-1 font-mono text-[11px] font-bold text-[#0A2920]">
+                <span className="rounded-full bg-[#F7F3EA] px-2.5 py-1 font-body text-[11px] font-bold text-[#0A2920]">
                   {(flashIdx % Math.max(1, flashcards.length)) + 1} / {flashcards.length}
                 </span>
               )}
@@ -379,7 +379,7 @@ export function KnowledgeSummaryPanel({
 
                   {!flashFlipped ? (
                     <div className="my-4">
-                      <p className="font-serif text-xl font-bold leading-snug text-[#0A2920]">
+                      <p className="font-heading text-xl font-bold leading-snug text-[#0A2920]">
                         {currentFlashcard.frontTitle}
                       </p>
                       <p className="mt-2 text-xs text-[#6B6256]">{currentFlashcard.frontCue}</p>
@@ -449,7 +449,7 @@ export function KnowledgeSummaryPanel({
               <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2920]">
                 Trap Radar · Tránh bẫy đề thi SGK
               </p>
-              <h3 className="font-serif text-lg font-bold text-[#0A2920]">
+              <h3 className="font-heading text-lg font-bold text-[#0A2920]">
                 So sánh điểm dễ nhầm ({trapCards.length} cặp)
               </h3>
             </div>
@@ -460,7 +460,7 @@ export function KnowledgeSummaryPanel({
             {trapCards.map((trap) => (
               <article key={trap.id} className="rounded-xl border border-[#C8A96A]/55 bg-[#F7F3EA] p-3.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <h4 className="font-serif text-sm font-bold text-[#0A2920]">{trap.title}</h4>
+                  <h4 className="font-heading text-sm font-bold text-[#0A2920]">{trap.title}</h4>
                   <span className="rounded-full bg-[#0A2920] px-2 py-0.5 text-[10px] font-bold text-[#E6C77A]">
                     {trap.category}
                   </span>

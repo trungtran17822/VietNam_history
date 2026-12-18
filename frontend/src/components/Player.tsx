@@ -2,6 +2,7 @@
 // One component for every surface (lesson page, stages 2 and 4, editor preview); `prefix` keeps
 // the element ids the E2E suite and docs refer to (#btn-play-original, #timeline-slider-custom…).
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
+import { Orbit, RotateCcw, RotateCw, Scan, ZoomIn, ZoomOut } from 'lucide-react';
 import { isFeatureEnabled } from '../config/featureFlags';
 import {
   getTierOverride,
@@ -133,9 +134,69 @@ type ScenePlayerProps = {
   speed?: boolean;
 };
 
+function ViewControls({ scene, prefix, preset }: { scene: SilkMapScene; prefix: string; preset: PresetName }) {
+  const [changed, setChanged] = useState(() => scene.isViewChanged());
+  const [orbit, setOrbit] = useState(false);
+  const group = useRef<HTMLDivElement>(null);
+  const timer = useRef<number | undefined>(undefined);
+
+  // Read after the canvas handlers. Poll briefly while a button turn or reset eases to its target.
+  function sync(remaining = 0, waited = 0) {
+    window.clearTimeout(timer.current);
+    setChanged(scene.isViewChanged());
+    // keep asking while the view is still easing (capped at ~30 s so a stalled frame loop cannot poll forever)
+    if ((remaining || scene.isViewSettling()) && waited < 200) timer.current = window.setTimeout(() => sync(Math.max(0, remaining - 1), waited + 1), 150);
+  }
+
+  useEffect(() => {
+    const canvas = group.current?.closest('.player-frame')?.querySelector('canvas');
+    const update = () => sync(2);
+    canvas?.addEventListener('pointerup', update);
+    canvas?.addEventListener('pointercancel', update);
+    canvas?.addEventListener('wheel', update, { passive: true });
+    return () => {
+      window.clearTimeout(timer.current);
+      canvas?.removeEventListener('pointerup', update);
+      canvas?.removeEventListener('pointercancel', update);
+      canvas?.removeEventListener('wheel', update);
+    };
+  }, [scene]);
+
+  const firstPerson = preset === 'first_person';
+  const buttons = [
+    { id: 'rotate-left', label: 'Xoay trái 45°', Glyph: RotateCcw, run: () => scene.rotateBy(-Math.PI / 4) },
+    { id: 'rotate-right', label: 'Xoay phải 45°', Glyph: RotateCw, run: () => scene.rotateBy(Math.PI / 4) },
+    { id: 'orbit', label: 'Tự xoay', Glyph: Orbit, run: () => setOrbit(scene.toggleCinematicOrbit()) },
+    { id: 'zoom-in', label: 'Phóng to', Glyph: ZoomIn, run: () => scene.zoomStep(0.8) },
+    { id: 'zoom-out', label: 'Thu nhỏ', Glyph: ZoomOut, run: () => scene.zoomStep(1.25) },
+    { id: 'reset-view', label: 'Về góc nhìn gốc', Glyph: Scan, run: () => { scene.resetView(); setOrbit(false); } }
+  ];
+  return (
+    <div ref={group} className="scene-tools" role="group" aria-label="Điều chỉnh sa bàn">
+      <div className="flex flex-wrap justify-center gap-1">
+        {buttons.map(({ id, label, Glyph, run }) => (
+          <button type="button" key={id} id={`btn-${id}-${prefix}`} aria-label={label} title={label}
+            disabled={firstPerson || (id === 'reset-view' && !changed)}
+            aria-pressed={id === 'orbit' ? orbit : undefined}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-lg px-2 text-xs font-semibold enabled:hover:bg-silk disabled:opacity-50 aria-pressed:bg-lacquer aria-pressed:text-white"
+            onClick={() => { run(); sync(8); }}>
+            <Glyph size={18} aria-hidden="true" />
+            {(id === 'orbit' || id === 'reset-view') && label}
+          </button>
+        ))}
+      </div>
+      <p className="px-2 py-1 text-center text-xs text-ink">
+        {firstPerson ? 'Kéo để nhìn quanh. Chọn góc khác để xoay sa bàn.' : 'Kéo chuột: xoay · Cuộn: thu phóng · Chuột phải/Shift+kéo: di chuyển'}
+      </p>
+    </div>
+  );
+}
+
 /** The 3D table with camera segmented control, chapter-synced timeline and play controls. */
 export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress = 0, onProgress, onScene, extraControls, speed }: ScenePlayerProps) {
   const scene = useRef<SilkMapScene | null>(null);
+  const [viewVersion, setViewVersion] = useState(0);
+  const [activeScene, setActiveScene] = useState<SilkMapScene | null>(null);
   const [progress, setProgress] = useState(initialProgress);
   const [playing, setPlaying] = useState(false);
   const [preset, setPreset] = useState<PresetName>('overview');
@@ -182,7 +243,7 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
   const toggleFullscreen = () => {
     const el = frameRef.current;
     if (!el) return;
-    if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+    if (document.fullscreenElement === el) document.exitFullscreen?.().catch(() => {});
     else el.requestFullscreen?.().catch(() => {});
   };
   useEffect(() => {
@@ -193,7 +254,7 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
       e.preventDefault();
       toggleFullscreen();
     };
-    const onChange = () => setFullscreen(Boolean(document.fullscreenElement));
+    const onChange = () => setFullscreen(document.fullscreenElement === frameRef.current);
     document.addEventListener('keydown', onKey);
     document.addEventListener('fullscreenchange', onChange);
     return () => {
@@ -205,7 +266,7 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
   return (
     <div className="flex flex-col gap-3">
       <div ref={frameRef} className={`player-frame @container${fullscreen ? ' is-fullscreen' : ''}`}>
-        <div className="relative">
+        <div className="scene-stage relative">
           <SceneView
             lesson={lesson}
             id={`viewport-${prefix}-canvas`}
@@ -214,6 +275,9 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
             onReady={(s) => {
               scene.current = s;
               if (s && initialProgress) s.seek(initialProgress);
+              setActiveScene(s);
+              setViewVersion((v) => v + 1);
+              if (s) setPreset(s.activePreset);
               onScene?.(s);
             }}
           />
@@ -246,6 +310,10 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
           )}
         </div>
 
+        {activeScene && isFeatureEnabled('enableSceneControls') && (
+          <ViewControls key={`${preset}-${viewVersion}`} scene={activeScene} prefix={prefix} preset={preset} />
+        )}
+
         {/* 5 camera angles in 1 compact single-row segmented bar */}
         <div id={`cam-controls-${prefix}`} className="cam-segmented flex flex-nowrap overflow-x-auto [scrollbar-width:none]" role="group" aria-label="Góc nhìn">
           {CAMERA_LABELS.map(([key, label]) => (
@@ -256,6 +324,7 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
               data-preset={key}
               aria-pressed={preset === key}
               onClick={() => {
+                if (preset === key) setViewVersion((v) => v + 1);
                 scene.current?.setCameraPreset(key);
                 setPreset(key);
               }}
@@ -370,8 +439,8 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
           )}
           {currentSection && (
             <div className="relative z-10 mt-2">
-              <h3 className="font-serif t-lg font-bold text-ink">{currentSection.title}</h3>
-              {currentSection.narration && <p className="mt-1 t-sm leading-relaxed text-ink/90">{currentSection.narration}</p>}
+              <h3 className="font-heading t-lg font-bold text-ink">{currentSection.title}</h3>
+              {currentSection.narration && <p className="mt-1 font-content t-sm leading-relaxed text-ink/90">{currentSection.narration}</p>}
             </div>
           )}
         </article>
@@ -401,7 +470,7 @@ function InteractiveShowcaseFrame({ src, title, subtitle }: { src: string; title
     return (
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#c8a96a]/45 bg-[#0c0e12] px-4 py-3 text-[#f4f1ea]">
         <div className="min-w-0">
-          <p className="font-serif text-base font-semibold text-[#f4f1ea]">{title}</p>
+          <p className="font-heading text-base font-semibold text-[#f4f1ea]">{title}</p>
           <p className="mt-0.5 text-xs text-[#f4f1ea]/75">{subtitle}</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
@@ -484,27 +553,27 @@ export function Player({ lesson, ...rest }: PlayerProps) {
       <InteractiveShowcaseFrame
         src="./dioramas/ww2-diorama.html"
         title="Sa bàn 3D Chiến tranh thế giới thứ hai (1939–1945)"
-        subtitle="Sa bàn 3D Bảo tàng (Three.js PBR · U-47 & SS-212 · Lược đồ 4.4 Xta-lin-grát)"
+        subtitle="Sa bàn 3D bảo tàng · U-47 & SS-212 · Lược đồ 4.4 Xta-lin-grát"
       />
     ) : lesson.id === 'bai-1-lien-xo' && rest.prefix !== 'custom' ? (
       <InteractiveShowcaseFrame
         src="./storytime/bai-1-nuoc-nga-va-lien-xo/index.html"
-        title="Storytime POV — Bài 1: Nước Nga và Liên Xô (1918–1945)"
-        subtitle="Hoạt hình kể chuyện POV (Nhân vật A-lếch-xây · 5 Chương × 3 Nhịp · Giọng kể vi-VN)"
+        title="Video kể chuyện — Bài 1: Nước Nga và Liên Xô (1918–1945)"
+        subtitle="Hoạt hình kể chuyện POV (Nhân vật A-lếch-xây · 5 Chương × 3 Nhịp · Giọng kể tiếng Việt)"
       />
     ) : null;
 
   const povToggle = motionOpt && rest.prefix !== 'custom' ? (
     <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[#0A2920]/20 bg-white px-3.5 py-2 text-xs">
       <span className="font-medium text-[#0A2920]">
-        Trình kể chuyện Procedural POV siêu nhẹ (JSON-to-Media, không tải MP4)
+        Nghe kể chuyện theo từng cảnh
       </span>
       <button
         type="button"
         className="rounded-md bg-[#0A2920] px-3 py-1 font-semibold text-white hover:bg-[#144234]"
         onClick={() => setShowProceduralPov((v) => !v)}
       >
-        {showProceduralPov ? 'Ẩn Procedural POV' : 'Mở Procedural POV'}
+        {showProceduralPov ? 'Ẩn lời kể' : 'Mở lời kể'}
       </button>
     </div>
   ) : null;
@@ -515,7 +584,7 @@ export function Player({ lesson, ...rest }: PlayerProps) {
         {showcase}
         {povToggle}
         {showProceduralPov && (
-          <Suspense fallback={<PlayerModeSkeleton label="Đang tải trình kể chuyện Procedural POV…" />}>
+          <Suspense fallback={<PlayerModeSkeleton label="Đang tải lời kể…" />}>
             <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
           </Suspense>
         )}
@@ -532,7 +601,7 @@ export function Player({ lesson, ...rest }: PlayerProps) {
         {showcase}
         {povToggle}
         {showProceduralPov && (
-          <Suspense fallback={<PlayerModeSkeleton label="Đang tải trình kể chuyện Procedural POV…" />}>
+          <Suspense fallback={<PlayerModeSkeleton label="Đang tải lời kể…" />}>
             <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
           </Suspense>
         )}
@@ -559,7 +628,7 @@ export function Player({ lesson, ...rest }: PlayerProps) {
       {showcase}
       {povToggle}
       {showProceduralPov && (
-        <Suspense fallback={<PlayerModeSkeleton label="Đang tải trình kể chuyện Procedural POV…" />}>
+        <Suspense fallback={<PlayerModeSkeleton label="Đang tải lời kể…" />}>
           <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
         </Suspense>
       )}

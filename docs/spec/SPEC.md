@@ -410,3 +410,10 @@ the map. No analytics, no user geolocation, nothing taken from GeoGnos.
 ### Public homepage and classroom entry
 
 The public history exhibition is served at `/` and links to role-based demo sign-in at `/classroom.html`. The classroom shows the role permissions before sign-in and provides a button to fill the sample credentials. Existing lesson and atlas hash links keep their route and query when forwarded to the classroom.
+
+### Update 2026-12-17 (teacher UX, sa bàn orbit, NamMinh voice)
+- One font system: `--font-heading` and `--font-content` (Noto Serif), `--font-body` (Noto Sans); see DESIGN.md Typography.
+- The main bar is sticky and no longer overflows while scrolling; the atlas no longer has the "Toàn đồ" lightbox (the OSM credit stays).
+- Sa bàn: left-drag orbits 360° and tilts, wheel/pinch zooms, right-drag or Shift-drag pans; buttons for turn left/right, auto-orbit, zoom and "Về góc nhìn gốc" (original view).
+- Teacher assistant: a popup agent (`TeacherAssistant`, deterministic, offline) that answers "what does this button do", opens lessons, the atlas and the exam tool; `#/guide` is the teacher manual (one topic per button/area, shared with the agent).
+- Narration: Edge TTS `vi-VN-NamMinhNeural`, pre-recorded for the bundled lessons (see CLAUDE.md Gotchas for the budget reason); other lessons use the browser voice.

@@ -160,9 +160,7 @@ describe('Atlas Anti-Pixelation: Offline WebP Tiles, Viewport Culling, Non-Scali
       'atlas-hot',
       'id="atlas-q"',
       'id="atlas-results"',
-      'id="atlas-lightbox"',
       'Số liệu Địa lí 9',
-      'Toàn đồ',
       'Thông tin bản đồ và bản quyền'
     ]) {
       expect(illustrationAtlasSrc).toContain(token);

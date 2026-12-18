@@ -54,7 +54,7 @@ export function GeographyMetricsPanel({
           <p className="text-[11px] font-bold uppercase tracking-wider text-[#E6C77A]">
             Địa lí 9 · Số liệu kiểm chứng từ Atlas
           </p>
-          <h2 className="truncate font-serif text-base font-bold">So sánh Vùng miền &amp; Biển đảo</h2>
+          <h2 className="truncate font-heading text-base font-bold">So sánh Vùng miền &amp; Biển đảo</h2>
         </div>
         <button
           type="button"
@@ -91,7 +91,7 @@ export function GeographyMetricsPanel({
 
       <div className="min-h-0 flex-1 overflow-y-auto p-4 text-xs">
         {!atlas ? (
-          <p className="py-6 text-center muted">Đang nạp số liệu từ `atlas.json`…</p>
+          <p className="py-6 text-center muted">Đang tải số liệu Atlas…</p>
         ) : view === 'regions' && regionTable ? (
           <div>
             <p className="font-semibold text-[#0A2920]">{regionTable.title}</p>
