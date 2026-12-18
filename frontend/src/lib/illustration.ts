@@ -245,9 +245,9 @@ export function buildUniqueFallbackSvgDataUri(lesson: LessonCoverInput): string 
   <rect width="960" height="540" fill="url(#glow)"/>
   <rect x="20" y="20" width="920" height="500" rx="8" fill="none" stroke="${theme.accent}" stroke-opacity="0.4" stroke-width="1.5"/>
   ${motif}
-  <text x="54" y="96" fill="${theme.accent}" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="2">${badge} • ${era}</text>
+  <text x="54" y="96" fill="${theme.accent}" font-family="'Be Vietnam Pro', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="2">${badge} • ${era}</text>
   <line x1="54" y1="118" x2="210" y2="118" stroke="${theme.accent}" stroke-opacity="0.65" stroke-width="2"/>
-  <text x="54" y="458" fill="#F7F3EA" font-family="Noto Serif, serif" font-size="30" font-weight="700">${titleLine}</text>
+  <text x="54" y="458" fill="#F7F3EA" font-family="'Lora', Georgia, serif" font-size="30" font-weight="700">${titleLine}</text>
 </svg>`;
 
   return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;

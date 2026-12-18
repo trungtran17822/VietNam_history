@@ -4,15 +4,15 @@ const { login, PILOT } = require('./helpers');
 test('Ba vai trò chữ dùng phông cục bộ có dấu tiếng Việt', async ({ page }) => {
   await page.goto('/classroom.html#/fonttest');
   const samples = page.locator('#view-fonttest');
-  await expect(samples.getByRole('listitem')).toHaveCount(6);
+  await expect(samples.getByRole('listitem')).toHaveCount(7);
   await expect(samples).not.toContainText('chưa tải');
-  for (const [role, font] of [['heading', 'Noto Serif'], ['body', 'Noto Sans'], ['content', 'Noto Serif']]) {
+  for (const [role, font] of [['heading', 'Lora'], ['body', 'Be Vietnam Pro'], ['article', 'Source Serif 4']]) {
     await expect(samples.locator('p.font-' + role).first()).toHaveCSS('font-family', new RegExp(font));
   }
   const fonts = await page.evaluate(() => [...new Set(performance.getEntriesByType('resource')
     .filter(e => /\.woff/.test(e.name)).map(e => new URL(e.name).pathname))]);
-  expect(fonts).toHaveLength(4);
-  for (const path of fonts) expect(path).toMatch(/^\/fonts\/noto-(sans|serif)-(latin|vietnamese)\.woff2$/);
+  expect(fonts.length).toBeGreaterThanOrEqual(6);
+  for (const path of fonts) expect(path).toMatch(/^\/fonts\/(lora|be-vietnam-pro|source-serif-4)-(latin|vietnamese)-\d+-normal\.woff2$/);
 });
 
 test('Thanh chính bám mép trên khi cuộn, mục lục bài học ở ngay bên dưới', async ({ page }) => {
