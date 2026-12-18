@@ -37,6 +37,7 @@ import {
   type PovVisualTheme
 } from '../lib/pov-script';
 import { chapterAt, stepAt, stepProgress, timelineSteps } from '../lib/timeline';
+import { resourceArbiter } from '@packages/motion-engine/resourceArbiter';
 import { ttsEngine } from '@packages/edge-ai/ttsEngine';
 import { PovNarratorAvatar } from './PovNarratorAvatar';
 
@@ -301,6 +302,19 @@ export function TimelinePlayer({
       ttsEngine.stop();
     };
   }, [playing, showingMp4, voiceOn, ttsEnabled, playbackPausedByOverlay, rate, lesson.id, index, scene, step.text]);
+
+  // RAM Time-Multiplexing: suspend & terminate Edge-AI Worker (0MB) while video / POV playback is active.
+  useEffect(() => {
+    const ownerId = `timeline-pov-${lesson.id}`;
+    if (playing || showingMp4) {
+      resourceArbiter.acquireMediaSlot(ownerId);
+    } else {
+      resourceArbiter.releaseMediaSlot(ownerId);
+    }
+    return () => {
+      resourceArbiter.releaseMediaSlot(ownerId);
+    };
+  }, [lesson.id, playing, showingMp4]);
 
   useEffect(() => () => ttsEngine.stop(), []);
 

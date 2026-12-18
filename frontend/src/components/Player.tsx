@@ -20,9 +20,6 @@ import { DongSonWatermark, Icon } from './ui';
 const LazyFallback2DScene = lazy(() =>
   import('./Fallback2DScene').then((m) => ({ default: m.Fallback2DScene }))
 );
-const LazyProceduralPovPlayer = lazy(() =>
-  import('./ProceduralPovPlayer').then((m) => ({ default: m.ProceduralPovPlayer }))
-);
 const LazyTimelinePlayer = lazy(() =>
   import('./TimelinePlayer').then((m) => ({ default: m.TimelinePlayer }))
 );
@@ -605,8 +602,6 @@ function useAdaptiveTier(): HardwareTier {
 
 export function Player({ lesson, ...rest }: PlayerProps) {
   const tier = useAdaptiveTier();
-  const motionOpt = isFeatureEnabled('enableMotionOptimization');
-  const [showProceduralPov, setShowProceduralPov] = useState(false);
 
   const showcase =
     lesson.id === 'bai-4-chien-tranh-the-gioi-2' && rest.prefix !== 'custom' ? (
@@ -615,39 +610,12 @@ export function Player({ lesson, ...rest }: PlayerProps) {
         title="Sa bàn 3D Chiến tranh thế giới thứ hai (1939–1945)"
         subtitle="Sa bàn 3D bảo tàng · U-47 & SS-212 · Lược đồ 4.4 Xta-lin-grát"
       />
-    ) : lesson.id === 'bai-1-lien-xo' && rest.prefix !== 'custom' ? (
-      <InteractiveShowcaseFrame
-        src="./storytime/bai-1-nuoc-nga-va-lien-xo/index.html"
-        title="Video kể chuyện — Bài 1: Nước Nga và Liên Xô (1918–1945)"
-        subtitle="Hoạt hình kể chuyện POV (Nhân vật A-lếch-xây · 5 Chương × 3 Nhịp · Giọng kể tiếng Việt)"
-      />
     ) : null;
-
-  const povToggle = motionOpt && rest.prefix !== 'custom' ? (
-    <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[#0A2920]/20 bg-white px-3.5 py-2 text-xs">
-      <span className="font-medium text-[#0A2920]">
-        Nghe kể chuyện theo từng cảnh
-      </span>
-      <button
-        type="button"
-        className="rounded-md bg-[#0A2920] px-3 py-1 font-semibold text-white hover:bg-[#144234]"
-        onClick={() => setShowProceduralPov((v) => !v)}
-      >
-        {showProceduralPov ? 'Ẩn lời kể' : 'Mở lời kể'}
-      </button>
-    </div>
-  ) : null;
 
   if (isTimelineMode(lesson) || !lesson.simulation || !lesson.factions) {
     return (
       <>
         {showcase}
-        {povToggle}
-        {showProceduralPov && (
-          <Suspense fallback={<PlayerModeSkeleton label="Đang tải lời kể…" />}>
-            <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
-          </Suspense>
-        )}
         <Suspense fallback={<PlayerModeSkeleton label="Đang tải trục thời gian tương tác…" />}>
           <LazyTimelinePlayer lesson={lesson} {...rest} />
         </Suspense>
@@ -659,12 +627,6 @@ export function Player({ lesson, ...rest }: PlayerProps) {
     return (
       <>
         {showcase}
-        {povToggle}
-        {showProceduralPov && (
-          <Suspense fallback={<PlayerModeSkeleton label="Đang tải lời kể…" />}>
-            <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
-          </Suspense>
-        )}
         <Suspense fallback={<PlayerModeSkeleton label="Đang tải sa bàn 2D nhẹ cho máy cấu hình thấp…" />}>
           <LazyFallback2DScene
             lesson={{
@@ -686,12 +648,6 @@ export function Player({ lesson, ...rest }: PlayerProps) {
   return (
     <>
       {showcase}
-      {povToggle}
-      {showProceduralPov && (
-        <Suspense fallback={<PlayerModeSkeleton label="Đang tải lời kể…" />}>
-          <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
-        </Suspense>
-      )}
       <ScenePlayer
         tier={tier === 2 ? 2 : 1}
         lesson={{
