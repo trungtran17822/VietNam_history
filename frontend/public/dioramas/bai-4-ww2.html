@@ -102,10 +102,7 @@
       position: absolute;
       transform: translate(-50%, -100%);
       padding: 4px 10px;
-      background: rgba(12, 14, 18, 0.78);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border: 1px solid var(--brass-soft);
+      background: rgba(12, 14, 18, 0.78);      border: 1px solid var(--brass-soft);
       border-radius: 4px;
       font-family: var(--font-mono);
       font-size: 11px;
@@ -156,9 +153,7 @@
       transform: translateX(-50%);
       z-index: 15;
       padding: 6px 14px;
-      background: var(--bg-obsidian);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--brass-soft);
+      background: var(--bg-obsidian);      border: 1px solid var(--brass-soft);
       border-radius: 999px;
       font-family: var(--font-mono);
       font-size: 11px;
@@ -217,10 +212,7 @@
       align-items: center;
       gap: 4px;
       padding: 5px 8px;
-      background: var(--bg-obsidian);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--brass-soft);
+      background: var(--bg-obsidian);      border: 1px solid var(--brass-soft);
       border-radius: 999px;
       pointer-events: auto;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
@@ -283,10 +275,7 @@
       max-height: calc(100vh - 235px);
       display: flex;
       flex-direction: column;
-      background: var(--bg-obsidian);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--brass-soft);
+      background: var(--bg-obsidian);      border: 1px solid var(--brass-soft);
       border-radius: 10px;
       pointer-events: auto;
       box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
@@ -442,10 +431,7 @@
       transform: translateX(-50%);
       width: min(860px, calc(100vw - 56px));
       padding: 10px 16px 12px;
-      background: var(--bg-obsidian);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--brass-soft);
+      background: var(--bg-obsidian);      border: 1px solid var(--brass-soft);
       border-radius: 12px;
       pointer-events: auto;
       box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
@@ -562,10 +548,7 @@
       bottom: 0;
       width: min(440px, 92vw);
       z-index: 20;
-      background: var(--bg-obsidian-deep);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-left: 1px solid var(--brass-soft);
+      background: var(--bg-obsidian-deep);      border-left: 1px solid var(--brass-soft);
       transform: translateX(100%);
       transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
       display: flex;
@@ -863,6 +846,15 @@
       <button id="btn-closeup" class="cmd-btn" title="Cận cảnh khí tài / điểm nhấn">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
         <span>Cận cảnh</span>
+      </button>
+      <div class="cmd-divider"></div>
+      <button id="btn-sandtable-rotate" class="cmd-btn" data-sandtable-action="toggle-rotate" aria-label="Xoay sa bàn" title="Xoay sa bàn" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"></path><polyline points="21 3 21 9 15 9"></polyline></svg>
+        <span>Xoay sa bàn</span>
+      </button>
+      <button id="btn-sandtable-reset" class="cmd-btn" data-sandtable-action="reset-view" aria-label="Về góc nhìn ban đầu" title="Góc nhìn ban đầu">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><line x1="12" y1="2" x2="12" y2="6"></line><line x1="12" y1="18" x2="12" y2="22"></line><line x1="2" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="22" y2="12"></line><circle cx="12" cy="12" r="2"></circle></svg>
+        <span>Góc nhìn ban đầu</span>
       </button>
       <div class="cmd-divider"></div>
       <button id="btn-drawer" class="cmd-btn" title="Hậu quả &amp; Trắc nghiệm SGK">
@@ -1735,6 +1727,12 @@
       controls.minDistance = 4.5;
       controls.maxDistance = 38;
       controls.target.copy(CHAPTERS[0].cameraTarget);
+      controls.autoRotate = false;
+      controls.autoRotateSpeed = 1.0;
+
+      const initialCameraPosition = CHAPTERS[0].cameraPos.clone();
+      const initialControlsTarget = CHAPTERS[0].cameraTarget.clone();
+      const reduceMotion = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
       // Lights
       const hemiLight = new THREE.HemisphereLight(0x6c7c96, 0x2a241d, 0.72);
@@ -2268,6 +2266,55 @@
         }
       });
 
+      const btnRotate = document.getElementById('btn-sandtable-rotate');
+      const btnResetView = document.getElementById('btn-sandtable-reset');
+      let camTweenDurationMs = 950;
+      let camTweenStartMs = 0;
+
+      function setSandtableAutoRotate(on) {
+        controls.autoRotate = Boolean(on) && !reduceMotion;
+        if (btnRotate) {
+          btnRotate.classList.toggle('active', Boolean(on));
+          btnRotate.setAttribute('aria-pressed', String(Boolean(on)));
+          btnRotate.style.background = on ? '#C8A96A' : '';
+          btnRotate.style.color = on ? '#0A2920' : '';
+        }
+      }
+
+      controls.addEventListener('start', () => {
+        if (controls.autoRotate || btnRotate?.getAttribute('aria-pressed') === 'true') {
+          setSandtableAutoRotate(false);
+        }
+        isUserCameraTransition = false;
+      });
+
+      btnRotate?.addEventListener('click', () => {
+        const next = btnRotate.getAttribute('aria-pressed') !== 'true';
+        setSandtableAutoRotate(next);
+      });
+
+      btnResetView?.addEventListener('click', () => {
+        setSandtableAutoRotate(false);
+        isCloseup = false;
+        document.getElementById('btn-closeup')?.classList.remove('active');
+        camStartPos.copy(camera.position);
+        camStartTarget.copy(controls.target);
+        camGoalPos.copy(initialCameraPosition);
+        camGoalTarget.copy(initialControlsTarget);
+        if (reduceMotion) {
+          camera.position.copy(initialCameraPosition);
+          controls.target.copy(initialControlsTarget);
+          controls.update();
+          isUserCameraTransition = false;
+          camTransitionAlpha = 1;
+        } else {
+          camTransitionAlpha = 0;
+          camTweenDurationMs = 450;
+          camTweenStartMs = performance.now();
+          isUserCameraTransition = true;
+        }
+      });
+
       // Keyboard Shortcuts
       window.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowRight') {
@@ -2326,11 +2373,18 @@
 
         // 2. Smooth Camera Transition
         if (isUserCameraTransition && camTransitionAlpha < 1) {
-          camTransitionAlpha = Math.min(camTransitionAlpha + dt * 0.9, 1);
+          camTransitionAlpha = reduceMotion
+            ? 1
+            : camTweenStartMs > 0
+              ? Math.min((performance.now() - camTweenStartMs) / Math.max(1, camTweenDurationMs), 1)
+              : Math.min(camTransitionAlpha + dt * 0.9, 1);
           const ease = 1 - Math.pow(1 - camTransitionAlpha, 3);
           camera.position.lerpVectors(camStartPos, camGoalPos, ease);
           controls.target.lerpVectors(camStartTarget, camGoalTarget, ease);
-          if (camTransitionAlpha >= 1) isUserCameraTransition = false;
+          if (camTransitionAlpha >= 1) {
+            isUserCameraTransition = false;
+            camTweenStartMs = 0;
+          }
         }
         controls.update();
 

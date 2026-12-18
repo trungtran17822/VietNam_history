@@ -19,6 +19,7 @@ import { Overlay } from './labels';
 import { buildModel, MODEL_SIZE, type Part, type Tone } from './kit';
 import { buildArrows, buildAtmosphere, buildBackdrop, buildBridges, buildContactShadows, buildEnvironment, buildLights, buildSky, buildTable, buildTerrain, buildWater, type Disposables } from './look';
 import { buildPlan, BRIDGE_DECK, PROP_SWITCHES, SEGMENT_LEN, type Bridge, type ModelKind, type PropSlot, type UnitSlot } from './plan';
+import { DEFAULT_RESET_DURATION_MS, easeOutCubic } from './sandtable-controls';
 import { makeTerrain, polyDist, type Pt } from './terrain';
 
 export type Quality = 'high' | 'low';
@@ -119,6 +120,7 @@ export class SilkMapScene {
   // Free orbit by mouse/touch: yaw is unlimited (a full 360°), tilt (elevation offset, radians) is clamped; `spinGoal` eases button turns and the reset
   private spin = { yaw: 0, tilt: 0 };
   private spinGoal: { yaw: number; tilt: number } | null = null;
+  private resetAnim: { t0: number; duration: number; zoom: number; pan: Vector3; yaw: number; tilt: number } | null = null;
   private tr: { t0: number; pos: Vector3; target: Vector3; fov: number } | null = null;
   private manual = false; // the user picked a preset: keyframes stop overriding until a restart or seek(0)
   private kfIndex = -1;
@@ -470,10 +472,30 @@ export class SilkMapScene {
     return a && b ? Math.hypot(a.x - b.x, a.y - b.y) : 0;
   }
 
+  private emitViewChange() {
+    this.renderer?.domElement?.dispatchEvent(new CustomEvent('sandtable:viewchange'));
+  }
+
   private onDown = (e: PointerEvent) => {
     this.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     try { this.renderer.domElement.setPointerCapture(e.pointerId); } catch { /* synthetic pointers cannot be captured */ }
     this.pinch = this.span();
+    // Manual drag/touch immediately stops auto-rotate and any pending reset animation without jumping the camera.
+    let changed = false;
+    if (this.orbit.on) {
+      this.spin.yaw += this.orbit.angle;
+      this.orbit.on = false;
+      this.orbit.angle = 0;
+      changed = true;
+    }
+    if (this.resetAnim) {
+      this.resetAnim = null;
+      changed = true;
+    }
+    if (changed) {
+      this.needsRender = this.labelsDirty = true;
+      this.emitViewChange();
+    }
   };
 
   private onMove = (e: PointerEvent) => {
@@ -694,13 +716,16 @@ export class SilkMapScene {
     this.pan.set(0, 0, 0);
     this.spin = { yaw: 0, tilt: 0 };
     this.spinGoal = null;
+    this.resetAnim = null;
     this.orbit.on = false;
+    this.orbit.angle = 0;
     this.look = { yaw: 0, pitch: 0 };
     if (key === 'follow_troops' || key === 'close_up') this.follow.copy(this.followGoal);
     this.camera = ortho ? this.ortho : this.persp;
     this.setBackdrop();
     this.tr = reducedMotion() || ortho !== wasOrtho ? null : from; // reduced motion and ortho swaps are instant
     this.needsRender = this.labelsDirty = true;
+    this.emitViewChange();
   }
 
   /** Picks a camera. It sticks: keyframes stop overriding it until play() restarts from the end or seek(0). */
@@ -724,31 +749,55 @@ export class SilkMapScene {
     this.zoomBy(factor);
   }
 
-  /** Back to the original view of the active preset: no pan, no zoom, no turn, no tilt, no auto-orbit. */
+  /** Back to the original view of the active preset: no pan, no zoom, no turn, no tilt, no auto-orbit (~450ms ease-out). */
   resetView() {
-    this.zoom = 1;
-    this.pan.set(0, 0, 0);
+    const startYaw = this.spin.yaw + (this.orbit.on ? this.orbit.angle : 0);
+    const shortYaw = startYaw - Math.round(startYaw / (2 * Math.PI)) * 2 * Math.PI;
     this.orbit.on = false;
     this.orbit.angle = 0;
-    this.spin.yaw -= Math.round(this.spin.yaw / (2 * Math.PI)) * 2 * Math.PI; // whole turns look the same: take the short way round
-    if (reducedMotion()) { this.spin = { yaw: 0, tilt: 0 }; this.spinGoal = null; } else this.spinGoal = { yaw: 0, tilt: 0 };
+    this.spinGoal = null;
+    if (reducedMotion()) {
+      this.zoom = 1;
+      this.pan.set(0, 0, 0);
+      this.spin = { yaw: 0, tilt: 0 };
+      this.resetAnim = null;
+    } else {
+      this.spin.yaw = shortYaw;
+      this.resetAnim = {
+        t0: performance.now(),
+        duration: DEFAULT_RESET_DURATION_MS,
+        zoom: this.zoom,
+        pan: this.pan.clone(),
+        yaw: shortYaw,
+        tilt: this.spin.tilt
+      };
+    }
     this.needsRender = this.labelsDirty = true;
+    this.emitViewChange();
   }
 
   /** True when the user (or the auto-orbit) has moved the camera away from the preset's own view. Judged by where the view is heading, so a reset reads as "original" at once. */
   isViewChanged() {
+    if (this.resetAnim) return false;
     const g = this.spinGoal ?? this.spin;
     return this.zoom !== 1 || this.pan.lengthSq() > 0 || Math.abs(g.yaw) > 1e-3 || Math.abs(g.tilt) > 1e-3 || this.orbit.on;
   }
 
   /** True while a button turn, a reset or a preset change is still easing: callers that mirror the view state keep asking. */
   isViewSettling() {
-    return this.spinGoal !== null || this.tr !== null;
+    return this.spinGoal !== null || this.resetAnim !== null || this.tr !== null;
+  }
+
+  /** True when 360° auto-rotation around the sand table is active. */
+  isOrbiting() {
+    return this.orbit.on;
   }
 
   toggleCinematicOrbit() {
     this.orbit.on = !this.orbit.on;
+    if (this.orbit.on) this.resetAnim = null;
     this.needsRender = true;
+    this.emitViewChange();
     return this.orbit.on;
   }
 
@@ -884,8 +933,24 @@ export class SilkMapScene {
       this.air.tick(this.currentTime, now, dt);
       if (this.currentTime >= 1) this.pause();
     }
-    if (this.orbit.on) this.orbit.angle += dt * 0.15;
-    if (this.spinGoal) { // ease toward the goal; frame-rate independent
+    const activelyOrbiting = this.orbit.on && !reducedMotion();
+    if (activelyOrbiting) this.orbit.angle += dt * 0.22;
+    if (this.resetAnim) {
+      const raw = clamp((now - this.resetAnim.t0) / Math.max(1, this.resetAnim.duration), 0, 1);
+      const k = easeOutCubic(raw);
+      const a = this.resetAnim;
+      this.zoom = a.zoom + (1 - a.zoom) * k;
+      this.pan.set(a.pan.x * (1 - k), a.pan.y * (1 - k), a.pan.z * (1 - k));
+      this.spin.yaw = a.yaw * (1 - k);
+      this.spin.tilt = a.tilt * (1 - k);
+      if (raw >= 1) {
+        this.zoom = 1;
+        this.pan.set(0, 0, 0);
+        this.spin = { yaw: 0, tilt: 0 };
+        this.resetAnim = null;
+      }
+      this.labelsDirty = true;
+    } else if (this.spinGoal) { // ease toward the goal; frame-rate independent
       const k = 1 - Math.exp(-dt * 9), g = this.spinGoal;
       this.spin.yaw += (g.yaw - this.spin.yaw) * k;
       this.spin.tilt += (g.tilt - this.spin.tilt) * k;
@@ -893,7 +958,7 @@ export class SilkMapScene {
       this.labelsDirty = true;
     }
     const settling = (this.activePreset === 'follow_troops' || this.activePreset === 'close_up') && this.follow.distanceTo(this.followGoal) > 0.05;
-    const moving = Boolean(this.isPlaying || this.tr || this.orbit.on || this.spinGoal || this.pointers.size > 0 || settling);
+    const moving = Boolean(this.isPlaying || this.tr || activelyOrbiting || this.resetAnim || this.spinGoal || this.pointers.size > 0 || settling);
     if (moving || this._needsRender) {
       this.updateCamera(now, dt);
       this.render();
