@@ -39,52 +39,52 @@ colors:
   scrollbar: "#b9aa86"
 typography:
   display:
-    fontFamily: "Noto Serif, serif"
+    fontFamily: "Lora, Georgia, serif"
     fontSize: "clamp(1.728rem, 1.2rem + 1.6vw, 2.074rem)"
     fontWeight: 700
     lineHeight: 1.25
   headline:
-    fontFamily: "Noto Serif, serif"
+    fontFamily: "Lora, Georgia, serif"
     fontSize: "1.44rem"
     fontWeight: 600
     lineHeight: 1.25
   title:
-    fontFamily: "Noto Serif, serif"
+    fontFamily: "Lora, Georgia, serif"
     fontSize: "1.2rem"
     fontWeight: 600
     lineHeight: 1.3
   body:
-    fontFamily: "Noto Sans, sans-serif"
+    fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.6
   content:
-    fontFamily: "Noto Serif, serif"
+    fontFamily: "Source Serif 4, Lora, Georgia, serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.6
   control:
-    fontFamily: "Noto Sans, sans-serif"
+    fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
     fontSize: "0.9375rem"
     fontWeight: 600
     lineHeight: 1.2
   label:
-    fontFamily: "Noto Sans, sans-serif"
+    fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
     fontSize: "0.875rem"
     fontWeight: 600
     lineHeight: 1.4
   caption:
-    fontFamily: "Noto Sans, sans-serif"
+    fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
     fontSize: "0.8125rem"
     fontWeight: 600
     lineHeight: 1.4
   metric:
-    fontFamily: "Noto Sans, sans-serif"
+    fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
     fontSize: "1.44rem"
     fontWeight: 700
     fontFeature: "tnum"
   class-code:
-    fontFamily: "Noto Sans, sans-serif"
+    fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
     fontSize: "clamp(2rem, 1.4rem + 2vw, 2.75rem)"
     fontWeight: 400
     fontFeature: "tnum"
@@ -161,7 +161,7 @@ The primary user is a teacher driving a projector, so the system favours large h
 **Key Characteristics:**
 - Lacquer-green header, ivory paper page, cards one tone lighter, straw rules.
 - One action colour (vermilion lacquer) for the primary action per area.
-- Noto Serif for headings and long reading passages. Noto Sans for controls, labels, class codes and results. Both are local files.
+- Lora for headings, Source Serif 4 for long reading passages, Be Vietnam Pro for controls, labels, class codes and results. All three are local files.
 - Mandatory labels are part of the layout, never hidden: the prototype strip at the top, the footer line, and the simulation notice first on the comparison screen.
 
 ## Colors
@@ -190,11 +190,11 @@ A warm, low-chroma silk palette with one lacquer green and one vermilion; factio
 
 ## Typography
 
-Ba vai trò dùng chung cho trang giới thiệu và lớp học, khai báo trong `frontend/src/typography.css`.
+Ba vai trò (Lora, Be Vietnam Pro, Source Serif 4) dùng chung cho trang giới thiệu và lớp học, khai báo trong `frontend/src/typography.css`.
 
-- **Heading** dùng Noto Serif (`--font-heading`, `font-heading`) cho tiêu đề trang, mục, thẻ và hộp thoại.
-- **Body/UI** dùng Noto Sans (`--font-body`, `font-body`) cho điều hướng, nút, nhãn, số liệu và biểu mẫu.
-- **Content** dùng Noto Serif (`--font-content`, `font-content`) cho lời dẫn, trích dẫn và đoạn đọc dài trong bài học.
+- **Heading** dùng Lora 600/700 (`--font-heading`, `font-heading`) cho tiêu đề trang, mục, thẻ và hộp thoại.
+- **Body/UI** dùng Be Vietnam Pro 400/500/600 (`--font-body`, `font-body`) cho điều hướng, nút, nhãn, số liệu và biểu mẫu.
+- **Content** dùng Source Serif 4 400/600 (`--font-article` và bí danh `--font-content`, `font-article`/`font-content`) cho lời dẫn, trích dẫn và đoạn đọc dài trong bài học.
 
 Chỉ tải các tệp Latin và tiếng Việt từ `frontend/public/fonts`. Kiểm tra dấu tiếng Việt ở `#/fonttest` với các độ đậm 400, 600 và 700.
 

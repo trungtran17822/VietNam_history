@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import playerSrc from '../components/Player.tsx?raw';
 import timelinePlayerSrc from '../components/TimelinePlayer.tsx?raw';
 import proceduralPovSrc from '../components/ProceduralPovPlayer.tsx?raw';
 import narratorAvatarSrc from '../components/PovNarratorAvatar.tsx?raw';
@@ -83,5 +84,11 @@ describe('Full-Bleed Cinema POV Stage, Illustrated Assets & E2E Contract', () =>
     // Zero backdrop-blur / backdrop-filter / <canvas> across all POV components
     const combined = `${timelinePlayerSrc}\n${proceduralPovSrc}\n${narratorAvatarSrc}`;
     expect(combined).not.toMatch(/backdrop-blur|backdrop-filter|<canvas/i);
+
+    // Zero redundant Storytime POV / Procedural POV bars in Player.tsx while preserving TimelinePlayer TTS & ResourceArbiter
+    expect(playerSrc).not.toMatch(/Trình kể chuyện Procedural POV siêu nhẹ|JSON-to-Media, không tải MP4|Mở Procedural POV|Storytime POV —|Nghe kể chuyện theo từng cảnh|Mở lời kể|bai-1-nuoc-nga-va-lien-xo/i);
+    expect(timelinePlayerSrc).toContain('resourceArbiter.acquireMediaSlot');
+    expect(timelinePlayerSrc).toContain('resourceArbiter.releaseMediaSlot');
+    expect(timelinePlayerSrc).toContain('ttsEngine.speak');
   });
 });
