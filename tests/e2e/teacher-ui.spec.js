@@ -104,3 +104,131 @@ test('Điều chỉnh góc sa bàn bằng nút và chuột, đặt lại và t�
     expect((await page.locator('.scene-tools').boundingBox()).y).toBeGreaterThanOrEqual(bounds.y + bounds.height - 1);
   }
 });
+
+test('Trợ lý mở bằng Ctrl+/, chọn lệnh bằng bàn phím và lưu phản hồi trên máy', async ({ page }) => {
+  await login(page);
+  const launcher = page.getByRole('button', { name: 'Mở trợ lý giảng dạy' });
+  const dialog = page.getByRole('dialog', { name: 'Trợ lý giảng dạy' });
+  const input = dialog.getByRole('textbox');
+  const commands = dialog.getByRole('listbox', { name: 'Lệnh nhanh' });
+  const log = dialog.getByRole('log');
+  const helpful = dialog.getByRole('button', { name: 'Hữu ích' });
+
+  await launcher.focus();
+  await page.keyboard.press('Control+/');
+  await expect(input).toBeFocused();
+  await page.keyboard.type('/');
+  await expect(commands).toBeVisible();
+  await expect(dialog.getByRole('combobox')).toBeFocused();
+  await expect(commands.getByRole('option', { selected: true })).toContainText('/vitri');
+  await page.keyboard.press('Escape');
+  await expect(commands).toBeHidden();
+  await expect(input).toBeFocused();
+  await input.fill('');
+  await page.keyboard.type('/');
+  await page.keyboard.press('ArrowDown');
+  await expect(commands.getByRole('option', { selected: true })).toContainText('/de');
+  await page.keyboard.press('Enter');
+  await expect(commands).toBeHidden();
+  await expect(log.getByRole('button', { name: 'Mở công cụ tạo đề' })).toBeVisible();
+  await expect(log).toHaveAttribute('aria-busy', 'false');
+  await expect(log.getByRole('button', { name: 'Sao chép' })).toBeVisible();
+  await expect(log.getByRole('button', { name: 'Đọc to' })).toBeVisible();
+  await expect(log.getByRole('button', { name: 'Chưa đúng' })).toBeVisible();
+  await helpful.click();
+  await expect(helpful).toHaveAttribute('aria-pressed', 'true');
+
+  await page.keyboard.press('Control+/');
+  await expect(launcher).toBeFocused();
+  await launcher.click();
+  await expect(log).toContainText('Tạo đề kiểm tra');
+  await page.reload();
+  await launcher.click();
+  await expect(log).toContainText('Tạo đề kiểm tra');
+  await expect(helpful).toHaveAttribute('aria-pressed', 'true');
+
+  await input.fill('/xoa');
+  await expect(commands.getByRole('option', { selected: true })).toContainText('Xóa cuộc trò chuyện');
+  await page.keyboard.press('Enter');
+  await expect(log).toContainText('Chào thầy/cô');
+  await expect(log).not.toContainText('Tạo đề kiểm tra');
+  await page.reload();
+  await launcher.click();
+  await expect(log).toContainText('Chào thầy/cô');
+  await expect(helpful).toHaveCount(0);
+});
+
+test('Trợ lý vừa khung nhìn ở cả hai cỡ, kể cả khi có lệnh và câu hỏi dài', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await login(page);
+  await page.getByRole('button', { name: 'Mở trợ lý giảng dạy' }).click();
+  const dialog = page.getByRole('dialog', { name: 'Trợ lý giảng dạy' });
+  const input = dialog.getByRole('textbox');
+  const fits = async () => {
+    await expect(dialog).toBeInViewport({ ratio: 0.99 });
+    expect(await dialog.evaluate(el => {
+      const areas = [document.documentElement, el, el.querySelector('.assistant-history'), el.querySelector('form')];
+      return areas.every(area => area.scrollWidth <= area.clientWidth);
+    })).toBe(true);
+    if (page.viewportSize().width === 360) {
+      expect(await dialog.locator('button').evaluateAll(buttons => buttons.every(button => {
+        const rect = button.getBoundingClientRect();
+        return rect.width >= 44 && rect.height >= 44;
+      }))).toBe(true);
+    }
+  };
+  await fits();
+  await input.fill('/');
+  await expect(dialog.getByRole('listbox')).toBeVisible();
+  await fits();
+  await page.keyboard.press('Escape');
+  await input.fill('ư'.repeat(500));
+  await page.keyboard.press('Enter');
+  await expect(dialog.getByRole('button', { name: 'Sao chép' })).toBeVisible();
+  await expect(dialog.getByRole('button', { name: 'Bỏ qua' })).toHaveCount(0);
+  await fits();
+  await dialog.getByRole('button', { name: 'Mở rộng' }).click();
+  await expect(dialog.getByRole('button', { name: 'Thu nhỏ' })).toBeVisible();
+  await fits();
+});
+
+test('Micrô cần xác nhận mỗi lần bật và chỉ điền câu hỏi, không tự gửi', async ({ page }) => {
+  await page.addInitScript(() => {
+    // No hardware, permissions or speech service needed for this flow.
+    window.SpeechRecognition = class {
+      start() {
+        window.micStarts = (window.micStarts ?? 0) + 1;
+        window.micLanguage = this.lang;
+        this.onstart();
+      }
+      stop() {
+        this.onresult({ results: [[{ transcript: 'Mở Atlas' }]] });
+        this.onend();
+      }
+      abort() { this.onend(); }
+    };
+  });
+  await login(page);
+  await page.goto('/classroom.html#/guide');
+  await page.locator('#guide-search').focus();
+  await page.keyboard.press('Control+/');
+  const dialog = page.getByRole('dialog', { name: 'Trợ lý giảng dạy' });
+  await expect(dialog).toBeHidden();
+  await page.getByRole('button', { name: 'Mở trợ lý giảng dạy' }).click();
+  const warning = dialog.getByText('Trình duyệt có thể gửi âm thanh tới dịch vụ nhận giọng nói của nhà cung cấp');
+  const microphone = dialog.getByRole('button', { name: 'Nhập bằng giọng nói' });
+  await microphone.click();
+  await expect(warning).toBeVisible();
+  expect(await page.evaluate(() => window.micStarts ?? 0)).toBe(0);
+  await dialog.getByRole('button', { name: 'Bật micrô' }).click();
+  await expect(dialog.getByRole('status')).toContainText('Đang nghe');
+  await expect(warning).toBeVisible();
+  expect(await page.evaluate(() => window.micLanguage)).toBe('vi-VN');
+  await dialog.getByRole('button', { name: 'Dừng nghe' }).click();
+  await expect(dialog.getByRole('textbox')).toHaveValue('Mở Atlas');
+  await expect(dialog.getByRole('log')).toContainText('Chào thầy/cô');
+  await microphone.click();
+  await expect(warning).toBeVisible();
+  await dialog.getByRole('button', { name: 'Hủy nhập giọng nói' }).click();
+  expect(await page.evaluate(() => window.micStarts)).toBe(1);
+});

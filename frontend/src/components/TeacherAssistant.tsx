@@ -1,35 +1,144 @@
 import { useNavigate, useRouterState } from '@tanstack/react-router';
-import { MessageCircleQuestion, Send, X } from 'lucide-react';
-import { useEffect, useRef, useState } from 'react';
-import { askAgent, type AgentAction, type AgentReply } from '../lib/copilot-agent';
+import {
+  ArrowUpRight, BookOpenText, MapPin, Maximize2, MessageCircleMore, Minimize2,
+  ShieldCheck, Sparkle, Trash2, X,
+} from 'lucide-react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type RefObject } from 'react';
+import { isFeatureEnabled } from '../config/featureFlags';
+import { askAgent, STARTER_SUGGESTIONS, type AgentAction } from '../lib/copilot-agent';
+import {
+  clearChat, contextSuggestions, loadChat, MAX_TURNS, newTurn, saveChat, type ChatTurn, type SlashCommand,
+} from '../lib/assistant-chat';
 import { TEACHER_HELP_TOPICS } from '../lib/teacher-help';
 import { getAllLessons } from '../lib/storage';
-
-type Turn = { question: string; reply: AgentReply };
+import { Composer } from './assistant/Composer';
+import { Message, pageTitle } from './assistant/Message';
+import { useVoice } from './assistant/useVoice';
+import './assistant/assistant.css';
 
 export default function TeacherAssistant() {
+  const launcher = useRef<HTMLButtonElement>(null);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    try {
+      const key = 'cham_su_assistant_pulse';
+      if (!sessionStorage.getItem(key)) {
+        sessionStorage.setItem(key, '1');
+        launcher.current?.classList.add('assistant-pulse');
+      }
+    } catch { /* Skip the pulse when the session cannot be remembered. */ }
+
+    function shortcut(event: KeyboardEvent) {
+      if (event.key !== '/' || !(event.ctrlKey || event.metaKey) || event.altKey || event.isComposing) return;
+      const target = event.target;
+      if (target instanceof HTMLElement && !dialog.current?.contains(target) &&
+          (target.matches('input, textarea, select') || target.isContentEditable)) return;
+      event.preventDefault();
+      event.stopPropagation();
+      if (event.repeat) return;
+      if (dialog.current?.open) dialog.current.close();
+      else setOpen(true);
+    }
+    window.addEventListener('keydown', shortcut, true);
+    return () => window.removeEventListener('keydown', shortcut, true);
+  }, []);
+
+  return (
+    <>
+      <button type="button" ref={launcher} className="teacher-assistant no-print" aria-label="Mở trợ lý giảng dạy"
+        title="Trợ lý giảng dạy (Ctrl+/ hoặc Cmd+/)" aria-keyshortcuts="Control+/ Meta+/"
+        aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen(true)}>
+        <MessageCircleMore size={26} aria-hidden="true" />
+        <Sparkle className="assistant-spark" size={15} fill="currentColor" aria-hidden="true" />
+        <kbd aria-hidden="true">Ctrl+/</kbd>
+      </button>
+      {open && <ChatPanel dialog={dialog} onClose={() => {
+        setOpen(false);
+        launcher.current?.focus({ preventScroll: true });
+      }} />}
+    </>
+  );
+}
+
+function ChatPanel({ dialog, onClose }: {
+  dialog: RefObject<HTMLDialogElement | null>;
+  onClose: () => void;
+}) {
   const route = useRouterState({ select: (s) => s.location.pathname });
   const navigate = useNavigate();
-  const dialog = useRef<HTMLDialogElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const history = useRef<HTMLDivElement>(null);
-  const [open, setOpen] = useState(false);
+  const [expanded, setExpanded] = useState(false);
+  const [turns, setTurns] = useState(() => loadChat());
+  const [streaming, setStreaming] = useState<string>();
   const [question, setQuestion] = useState('');
-  const [turns, setTurns] = useState<Turn[]>(() => [
-    { question: '', reply: askAgent('', { route, lessons: [] }) }
-  ]);
-
-  useEffect(() => {
-    if (!open) return;
-    // Native modal dialogs keep Tab within the panel and restore the opener on close.
-    dialog.current?.showModal();
+  const [notice, setNotice] = useState('');
+  const ttsEnabled = isFeatureEnabled('enableOnDeviceTts');
+  const voice = useVoice(setNotice, (text) => {
+    setQuestion((value) => (value.trimEnd() + ' ' + text).trim().normalize('NFC').slice(0, 500));
     input.current?.focus();
-  }, [open]);
+  });
+  const last = turns.at(-1);
+  const greeting = useMemo(() => {
+    if (last) return null;
+    const reply = askAgent('', { route, lessons: [] });
+    const contextual = contextSuggestions(route, STARTER_SUGGESTIONS);
+    // Keep the dashboard's original shortcuts alongside the screen-specific questions.
+    reply.suggestions = route === '/teacher' ? [...new Set([...contextual, ...STARTER_SUGGESTIONS])] : contextual;
+    return reply;
+  }, [route, last]);
 
-  useEffect(() => {
-    const log = history.current;
-    if (open && log) log.scrollTop = log.scrollHeight;
-  }, [open, turns]);
+  useLayoutEffect(() => {
+    const panel = dialog.current!;
+    panel.showModal();
+    input.current?.focus();
+    // Some phone keyboards only resize the visual viewport, leaving 100dvh unchanged.
+    const view = window.visualViewport;
+    if (!view) return;
+    const fit = () => {
+      if (view.scale !== 1) return;
+      panel.style.setProperty('--visible-height', view.height + 'px');
+      panel.style.setProperty('--keyboard', Math.max(0, innerHeight - view.height - view.offsetTop) + 'px');
+    };
+    fit();
+    view.addEventListener('resize', fit);
+    view.addEventListener('scroll', fit);
+    return () => {
+      view.removeEventListener('resize', fit);
+      view.removeEventListener('scroll', fit);
+    };
+  }, [dialog]);
+
+  // Follow the newest answer until the teacher scrolls up to read an earlier one.
+  useLayoutEffect(() => {
+    const viewport = history.current!;
+    let follow = true;
+    const scroll = () => {
+      if (!follow) return;
+      const answer = viewport.querySelector('.assistant-turn:last-child .assistant-bubble');
+      if (!answer) return;
+      // Don't let a long list of action cards push the entire answer out of sight.
+      const top = answer.getBoundingClientRect().top - viewport.getBoundingClientRect().top;
+      viewport.scrollTop += top - 36;
+    };
+    const track = () => { follow = viewport.scrollHeight - viewport.clientHeight - viewport.scrollTop < 24; };
+    const observer = new ResizeObserver(scroll);
+    observer.observe(viewport.firstElementChild!);
+    observer.observe(viewport);
+    viewport.addEventListener('scroll', track);
+    scroll();
+    return () => {
+      observer.disconnect();
+      viewport.removeEventListener('scroll', track);
+    };
+  }, [last?.id]);
+
+  function persist(next: ChatTurn[]) {
+    setTurns(next);
+    saveChat(next);
+  }
 
   function submit(value: string) {
     const question = value.trim().normalize('NFC');
@@ -43,9 +152,34 @@ export default function TeacherAssistant() {
       ? [{ ...current, route }, ...TEACHER_HELP_TOPICS.filter((topic) => topic !== current)]
       : TEACHER_HELP_TOPICS;
     const reply = askAgent(question, { route, lessons: getAllLessons() }, topics);
-    setTurns((previous) => [...previous, { question, reply }]);
+    const turn = newTurn(question, reply);
+    voice.stop();
+    setNotice('');
+    persist([...turns, turn].slice(-MAX_TURNS));
+    setStreaming(matchMedia('(prefers-reduced-motion: reduce)').matches ? undefined : turn.id);
     setQuestion('');
     input.current?.focus();
+  }
+
+  function clear() {
+    voice.stop();
+    clearChat();
+    setTurns([]);
+    setStreaming(undefined);
+    setQuestion('');
+    setNotice('Đã xóa cuộc trò chuyện trên máy này.');
+    input.current?.focus();
+  }
+
+  function command({ run }: SlashCommand) {
+    if (run.kind === 'ask') return submit(run.question);
+    if (run.kind === 'clear') return clear();
+    setQuestion('');
+    input.current?.focus();
+    if (!ttsEnabled) return setNotice('Tính năng đọc to đang tắt.');
+    if (!last) return setNotice('Chưa có câu trả lời để đọc.');
+    setStreaming(undefined);
+    void voice.read(last);
   }
 
   function run(action: AgentAction) {
@@ -57,61 +191,74 @@ export default function TeacherAssistant() {
     }
   }
 
+  const sizeLabel = expanded ? 'Thu nhỏ' : 'Mở rộng';
+  const SizeIcon = expanded ? Minimize2 : Maximize2;
   return (
-    <>
-      <button type="button" className="teacher-assistant no-print fixed bottom-4 right-4 z-40 grid size-12 place-items-center rounded-full border border-[#E6C77A] bg-[#0A2920] text-white shadow-lg hover:bg-lacquer focus-visible:outline-action"
-        aria-label="Mở trợ lý giảng dạy" title="Trợ lý giảng dạy" aria-haspopup="dialog" aria-expanded={open}
-        onClick={() => setOpen(true)}>
-        <MessageCircleQuestion aria-hidden="true" />
-      </button>
-      {open && (
-        <dialog ref={dialog} aria-labelledby="assistant-title" onClose={() => setOpen(false)}
-          onKeyDown={(e) => {
-            e.stopPropagation();
-            if (e.key === 'Escape') {
-              e.preventDefault();
-              e.currentTarget.close();
-            } else if (e.key === 'Tab') {
-              const controls = e.currentTarget.querySelectorAll<HTMLElement>('button:enabled, input');
-              const first = controls[0], last = controls[controls.length - 1];
-              if (document.activeElement === (e.shiftKey ? first : last)) {
-                e.preventDefault();
-                (e.shiftKey ? last : first).focus();
-              }
-            }
-          }}
-          className="no-print fixed inset-auto right-3 bottom-3 m-0 flex h-[min(36rem,calc(100dvh-1.5rem))] max-h-none w-[min(24rem,calc(100vw-1.5rem))] max-w-none flex-col overflow-hidden rounded-xl border border-rule bg-card text-ink shadow-xl backdrop:bg-black/25">
-          <header className="flex items-center justify-between gap-2 bg-[#0A2920] px-4 py-2">
-            <h2 id="assistant-title" className="text-lg font-semibold text-white">Trợ lý giảng dạy</h2>
-            <button type="button" className="grid size-11 place-items-center rounded-lg text-white hover:bg-white/15 focus-visible:outline-white"
-              aria-label="Đóng trợ lý" onClick={() => dialog.current?.close()}><X aria-hidden="true" /></button>
-          </header>
-          <div ref={history} className="min-h-0 flex-1 space-y-4 overflow-y-auto overscroll-contain p-4 text-sm [overflow-wrap:anywhere]">
-            <div role="log" aria-live="polite" aria-label="Cuộc trò chuyện" className="space-y-4">
-              {turns.map(({ question, reply }, index) => (
-                <div key={index} className="space-y-2">
-                  {question && <p className="ml-auto w-fit max-w-[90%] rounded-xl bg-lacquer px-3 py-2 text-white">{question}</p>}
-                  <p className="whitespace-pre-line leading-relaxed">{reply.text.replace('mức Bloom', 'mức độ nhận thức')}</p>
-                  {reply.actions.map((action) => (
-                    <button type="button" key={action.kind === 'guide' ? action.topicId : action.to}
-                      className="btn btn-secondary w-full" onClick={() => run(action)}>{action.label}</button>
-                  ))}
-                </div>
-              ))}
-            </div>
-            <div className="flex flex-wrap gap-2" role="group" aria-label="Câu hỏi gợi ý">
-              {turns[turns.length - 1].reply.suggestions.map((suggestion) => (
-                <button key={suggestion} type="button" className="chip" onClick={() => submit(suggestion)}>{suggestion}</button>
-              ))}
-            </div>
+    <dialog ref={dialog} aria-labelledby="assistant-title" onClose={onClose}
+      className="assistant-panel no-print" data-expanded={expanded}
+      onKeyDown={(e) => {
+        e.stopPropagation();
+        if (e.defaultPrevented || e.nativeEvent.isComposing) return;
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          e.currentTarget.close();
+        } else if (e.key === 'Tab') {
+          const controls = e.currentTarget.querySelectorAll<HTMLElement>('button:enabled, input');
+          const first = controls[0], last = controls[controls.length - 1];
+          if (document.activeElement === (e.shiftKey ? first : last)) {
+            e.preventDefault();
+            (e.shiftKey ? last : first).focus();
+          }
+        }
+      }}>
+      <header className="assistant-header">
+        <div className="flex items-center">
+          <span className="assistant-emblem"><BookOpenText size={21} aria-hidden="true" /></span>
+          <h2 id="assistant-title">Trợ lý giảng dạy</h2>
+          <button type="button" aria-label={sizeLabel} title={sizeLabel} onClick={() => setExpanded(!expanded)}>
+            <SizeIcon size={18} aria-hidden="true" />
+          </button>
+          <button type="button" aria-label="Xóa cuộc trò chuyện" title="Xóa cuộc trò chuyện" disabled={!last} onClick={clear}>
+            <Trash2 size={18} aria-hidden="true" />
+          </button>
+          <button type="button" aria-label="Đóng trợ lý" title="Đóng trợ lý (Esc)" onClick={() => dialog.current?.close()}>
+            <X size={22} aria-hidden="true" />
+          </button>
+        </div>
+        <p><ShieldCheck size={16} aria-hidden="true" />Chạy ngay trên máy · không gửi câu hỏi ra ngoài</p>
+      </header>
+      <div className="assistant-location"><span><MapPin size={14} aria-hidden="true" />Đang ở: {pageTitle(route)}</span></div>
+      <div className="assistant-history" ref={history}>
+        <div className={greeting ? 'assistant-welcome' : undefined}>
+          <div role="log" aria-live="polite" aria-busy={!!streaming} aria-label="Cuộc trò chuyện">
+            {greeting && <div className="assistant-intro">
+              <span className="assistant-emblem"><BookOpenText size={30} aria-hidden="true" /></span>
+              <p>{greeting.text}</p>
+            </div>}
+            {turns.map((turn) => (
+              <Message key={turn.id} turn={turn} streaming={turn.id === streaming}
+                onFinish={(restoreFocus) => {
+                  setStreaming(undefined);
+                  if (restoreFocus) input.current?.focus();
+                }} onAction={run}
+                reading={voice.reading === turn.id} onRead={ttsEnabled ? () => void voice.read(turn) : undefined}
+                onFeedback={(feedback) => persist(turns.map((item) => item.id === turn.id ? { ...item, feedback } : item))} />
+            ))}
           </div>
-          <form className="flex gap-2 border-t border-rule p-3" onSubmit={(e) => { e.preventDefault(); submit(question); }}>
-            <input ref={input} className="field min-w-0" aria-label="Câu hỏi cho trợ lý" placeholder="Thầy cô muốn làm gì?"
-              value={question} maxLength={500} onChange={(e) => setQuestion(e.target.value)} />
-            <button type="submit" className="btn btn-primary !px-3" disabled={!question.trim()} aria-label="Gửi câu hỏi"><Send size={18} aria-hidden="true" /></button>
-          </form>
-        </dialog>
-      )}
-    </>
+          {!streaming && <div className="assistant-prompts" role="group" aria-label="Câu hỏi gợi ý" key={last?.id ?? route}>
+            <p>{greeting ? 'Gợi ý cho thầy/cô' : 'Hỏi tiếp'}</p>
+            <div>
+              {(last?.reply.suggestions ?? greeting?.suggestions)?.map((suggestion) => (
+                <button key={suggestion} type="button" aria-label={suggestion} onClick={() => submit(suggestion)}>
+                  {suggestion}<ArrowUpRight size={16} aria-hidden="true" />
+                </button>
+              ))}
+            </div>
+          </div>}
+        </div>
+      </div>
+      <Composer input={input} question={question} onChange={(value) => { setQuestion(value); setNotice(''); }}
+        onSubmit={submit} onCommand={command} voice={voice} notice={notice} />
+    </dialog>
   );
 }

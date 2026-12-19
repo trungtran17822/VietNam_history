@@ -22,7 +22,7 @@ export interface AgentReply {
   suggestions: string[];
 }
 
-const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+export const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
 
 export const STARTER_SUGGESTIONS = [
   'Tôi bắt đầu từ đâu?',
@@ -62,7 +62,7 @@ export function askAgent(question: string, ctx: AgentContext, topics: readonly H
   }
 
   if (/\b(ra de|tao de|soan de|lam de|tao bai kiem tra|ra bai kiem tra|de thi|de kiem tra)\b/.test(q)) {
-    return { intent: 'make-exam', text: 'Trang Trợ lý có công cụ tạo đề theo số câu và mức Bloom, xuất nhiều mã đề. Em mở trang đó giúp thầy/cô.', actions: [{ kind: 'navigate', to: '/copilot', label: 'Mở công cụ tạo đề' }], suggestions: STARTER_SUGGESTIONS };
+    return { intent: 'make-exam', text: 'Trang Trợ lý có công cụ tạo đề theo số câu và mức độ nhận thức, xuất nhiều mã đề. Em mở trang đó giúp thầy/cô.', actions: [{ kind: 'navigate', to: '/copilot', label: 'Mở công cụ tạo đề' }], suggestions: STARTER_SUGGESTIONS };
   }
 
   if (/(bai giang|deck|trinh chieu|trinh bay)/.test(q) && /(tao|ghep|soan|lam)/.test(q)) {
