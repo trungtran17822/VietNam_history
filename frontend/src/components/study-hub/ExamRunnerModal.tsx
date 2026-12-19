@@ -301,7 +301,7 @@ export function ExamRunnerModal({
                   </span>
                   <span className="rounded-full bg-[#F7F3EA] px-2.5 py-1 font-semibold text-[#0A2920]">
                     {current.kind === 'short_answer'
-                      ? 'Tự luận ngắn (Micro-Rubric)'
+                      ? 'Tự luận ngắn'
                       : current.subject === 'geography'
                         ? 'Địa lý & Atlat'
                         : 'Lịch sử'}
@@ -358,7 +358,7 @@ export function ExamRunnerModal({
               ) : (
                 <div className="mt-4">
                   <p className="text-xs font-semibold text-[#0A2920]">
-                    Trình bày ngắn gọn các ý cốt lõi chuẩn SGK (chấm bằng Micro-Rubric Worker tại máy, 0đ API):
+                    Trình bày ngắn gọn các ý cốt lõi chuẩn SGK (máy tự chấm theo các ý chính, chỉ để tham khảo):
                   </p>
                   <textarea
                     rows={5}

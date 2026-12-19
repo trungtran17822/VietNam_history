@@ -120,7 +120,7 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
             >
               <span className="step-num">{n < step ? <DongSonProgressIcon className="h-4 w-4" /> : n}</span>
               <span className="step-name flex flex-col leading-tight">
-                <span className="text-[0.7rem] opacity-80 whitespace-nowrap">Bước {n} ({mins}&apos;)</span>
+                <span className="text-[0.7rem] whitespace-nowrap">Bước {n} ({mins}&apos;)</span>
                 <span className="whitespace-nowrap">{name}</span>
               </span>
             </button>

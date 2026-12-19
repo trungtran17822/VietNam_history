@@ -98,6 +98,10 @@ describe('chat history', () => {
 describe('closeOpenMarkup', () => {
   it('hides an unclosed bold or code opener until it closes', () => {
     expect(closeOpenMarkup('Bấm **Về góc')).toBe('Bấm Về góc');
+    expect(closeOpenMarkup('Các bước:\n1. Mở Atlas\n2')).toBe('Các bước:\n1. Mở Atlas\n');
+    expect(closeOpenMarkup('Các bước:\n1. Mở Atlas\n2.')).toBe('Các bước:\n1. Mở Atlas\n');
+    expect(closeOpenMarkup('Năm 1789')).toBe('Năm 1789');
+    expect(closeOpenMarkup('Có 2')).toBe('Có 2');
     expect(closeOpenMarkup('Bấm **Về góc** rồi')).toBe('Bấm **Về góc** rồi');
     expect(closeOpenMarkup('Gõ `/de')).toBe('Gõ /de');
     expect(closeOpenMarkup('Chữ *')).toBe('Chữ ');

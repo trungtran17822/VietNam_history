@@ -276,6 +276,8 @@ body { background-color: var(--studio-ivory); }
   .feature-copy { padding-top: 7px; }
   .classroom-workspace-head { padding: 13px; }
   .classroom-workspace-head .workspace-actions { justify-content: start; }
+  /* Phones: one full-width button per row, all the same size, the main action last (nearest the thumb). */
+  .classroom-workspace-head .workspace-actions > * { flex: 1 1 100%; justify-content: center; }
   .classroom-plan .lesson-stage { padding-inline: 8px; }
   .lesson-chapters-panel { padding: 13px; }
   .lesson-stepper { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 3px; }

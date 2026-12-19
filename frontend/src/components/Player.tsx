@@ -108,7 +108,7 @@ export function SceneView({
   useEffect(() => scene.current?.setProfile(effectiveProfile), [effectiveProfile]);
 
   return (
-    <div id={id} ref={mount} className="player-canvas-mount" role="img" aria-label="Sa bàn minh họa diễn biến trận đánh">
+    <div id={id} ref={mount} className="player-canvas-mount" role="group" aria-roledescription="sa bàn 3D" aria-label="Sa bàn minh họa diễn biến trận đánh">
       {!ready && <div className="scene-loading">{failed ? 'Thiết bị này chưa hiển thị được sa bàn 3D. Nội dung bài học vẫn đầy đủ bên dưới.' : 'Đang trải sa bàn…'}</div>}
     </div>
   );
@@ -447,7 +447,8 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
           )}
           {currentSection && (
             <div className="relative z-10 mt-2">
-              <h3 className="font-heading t-lg font-bold text-ink">{currentSection.title}</h3>
+              {/* A live caption of the playing section, not a document heading (it sits above the page's h2s). */}
+              <p className="font-heading t-lg font-bold text-ink">{currentSection.title}</p>
               {currentSection.narration && <p className="mt-1 font-content t-sm leading-relaxed text-ink/90">{currentSection.narration}</p>}
             </div>
           )}

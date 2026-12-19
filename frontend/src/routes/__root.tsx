@@ -40,7 +40,7 @@ function RootLayout() {
   const showBenchmark = isQueryParamEnabled('bench');
   return (
     <>
-      <div className="global-notice-strip" role="note">{PROTOTYPE_NOTICE}</div>
+      <aside className="global-notice-strip" aria-label="Lưu ý về nội dung">{PROTOTYPE_NOTICE}</aside>
       {showHeader && <Header />}
       <Outlet />
       {showHeader && currentUser()?.role === 'teacher' && isFeatureEnabled('enableTeacherCopilot') && (
@@ -181,8 +181,12 @@ function Header() {
               </button>
             )}
             <div ref={toolsRef}>
-            <button type="button" className="header-tool" aria-label="Tuỳ chọn" aria-expanded={menu === 'tools'} aria-haspopup="true" onClick={() => setMenu(menu === 'tools' ? null : 'tools')}>
-              <Icon name="sliders" /> <span className="hidden sm:inline">Tuỳ chọn</span>
+            {/* Below 78rem the main nav lives in this menu, so it must look like a menu (☰ "Menu"), not like settings. */}
+            <button type="button" className="header-tool" aria-label="Menu và tuỳ chọn" title="Menu và tuỳ chọn" aria-expanded={menu === 'tools'} aria-haspopup="true" onClick={() => setMenu(menu === 'tools' ? null : 'tools')}>
+              <span className="inline-flex min-[78rem]:hidden"><Icon name="menu" /></span>
+              <span className="hidden min-[78rem]:inline-flex"><Icon name="sliders" /></span>
+              <span className="hidden sm:inline min-[78rem]:hidden">Menu</span>
+              <span className="hidden min-[78rem]:inline">Tuỳ chọn</span>
             </button>
             {menu === 'tools' && (
               <div className="menu-popover" role="menu">
