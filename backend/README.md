@@ -26,6 +26,8 @@ node backend/dev-server.js 8787
 
 Dữ liệu nằm trong bộ nhớ và mất khi tắt. Frontend trên `localhost` tự gọi `http://localhost:8787` (`frontend/src/lib/class-session.ts`).
 
+**Trợ lý giảng dạy (AI):** `POST /api/agent/chat` (streaming SSE) và `GET /api/agent/health` chuyển tiếp tới OpenAI. Cần khóa `OPENAI_API_KEY`: máy dev đặt trong `backend/.dev.vars` (git bỏ qua), Worker đặt bằng `wrangler secret put`. Không có khóa thì trả 503 và giao diện dùng bộ luật trên máy. Chi tiết: `docs/AGENT_HARNESS.md`; kiểm thử: `npm run agent:eval` (offline) và `npm run agent:eval:live`.
+
 ## Kiểm thử
 
 ```bash

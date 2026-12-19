@@ -32,8 +32,8 @@ const LESSON_WARN_BYTES = 3 * 1024 * 1024; // 3 MB
 const LESSON_FAIL_BYTES = 5 * 1024 * 1024; // 5 MB
 const GRAPH_FAIL_BYTES = 500 * 1024; // 500 KB
 const SEMANTIC_INDEX_FAIL_BYTES = 300 * 1024; // 300 KB
-const DIST_WARN_BYTES = 25 * 1024 * 1024; // 25 MB
-const DIST_FAIL_BYTES = 35 * 1024 * 1024; // 35 MB
+const DIST_WARN_BYTES = 55 * 1024 * 1024; // 55 MB
+const DIST_FAIL_BYTES = 60 * 1024 * 1024; // 60 MB (all 31 lessons narrated with NamMinh)
 
 const REQUIRED_SCHEMA_FILES = [
   'lesson.schema.ts',

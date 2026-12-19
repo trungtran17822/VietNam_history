@@ -64,7 +64,8 @@ npx wrangler@3 d1 create sv-class-prod
 2. Create an API token (dash.cloudflare.com → My Profile → API Tokens → template "Edit Cloudflare Workers", plus permission **Account · D1 · Edit**).
 3. Put the account id (`npx wrangler@3 whoami`) into `account_id` in `wrangler.toml`, and add the repo secret `CLOUDFLARE_API_TOKEN`.
 4. Push to `Staging`. CI applies migrations (`wrangler d1 migrations apply … --remote`) and deploys the Worker. Check: `curl https://sv-class-api-staging.<subdomain>.workers.dev/api/health` → `{"ok":true}`, then `node backend/scripts/smoke.mjs <worker-url> <site-origin>` (opens a real session, bursts 70 devices, checks the cap, 304, CSV, then deletes it).
-5. A new Cloudflare account must register a `workers.dev` subdomain once (dashboard → Workers & Pages, or answer the prompt of the first `wrangler deploy`).
+5. Teacher assistant (AI): set the OpenAI key as a Worker secret once per environment, never in `wrangler.toml`, git or CI logs: `cd backend && npx wrangler@3 secret put OPENAI_API_KEY --env staging` (and `--env production`). Optional var `OPENAI_MODEL` (default `gpt-4.1-mini`). Without it `/api/agent/chat` answers 503 and the app uses its offline rules. Check: `curl <worker-url>/api/agent/health` → `{"enabled":true,…}`. Set a monthly spend limit on the OpenAI project; rotate the key if it was ever pasted into chat or a ticket. See `docs/AGENT_HARNESS.md`.
+6. A new Cloudflare account must register a `workers.dev` subdomain once (dashboard → Workers & Pages, or answer the prompt of the first `wrangler deploy`).
 
 Manual deploy from a laptop (same steps CI runs):
 

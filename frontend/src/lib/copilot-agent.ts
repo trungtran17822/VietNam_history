@@ -15,7 +15,7 @@ export interface AgentContext {
 }
 
 export interface AgentReply {
-  intent: 'greet' | 'open-lesson' | 'open-atlas' | 'make-exam' | 'make-deck' | 'explain' | 'where-am-i' | 'fallback';
+  intent: 'ai' | 'greet' | 'open-lesson' | 'open-atlas' | 'make-exam' | 'make-deck' | 'explain' | 'where-am-i' | 'fallback';
   text: string;
   actions: AgentAction[];
   /** Quick replies the popup shows as chips. */
@@ -46,32 +46,32 @@ function lessonMatch(q: string, lessons: AgentContext['lessons']) {
 
 export function askAgent(question: string, ctx: AgentContext, topics: readonly HelpTopic[] = TEACHER_HELP_TOPICS): AgentReply {
   const q = fold(question);
-  if (!q) return { intent: 'greet', text: 'Chào thầy/cô! Em là trợ lý giảng dạy của Chạm Sử. Thầy/cô cần em chỉ cách dùng nút nào, hay mở giúp một trang?', actions: [], suggestions: STARTER_SUGGESTIONS };
+  if (!q) return { intent: 'greet', text: 'Chào thầy/cô! Em là trợ lý của Chạm Sử, rất vui được đồng hành cùng thầy/cô hôm nay. Thầy/cô muốn em chỉ cách dùng một nút nào, hay mở giúp một trang ạ?', actions: [], suggestions: STARTER_SUGGESTIONS };
 
-  if (/^(xin chao|chao|hello|hi)\b/.test(q)) return { intent: 'greet', text: 'Chào thầy/cô! Thầy/cô muốn làm gì hôm nay?', actions: [], suggestions: STARTER_SUGGESTIONS };
+  if (/^(xin chao|chao|hello|hi)\b/.test(q)) return { intent: 'greet', text: 'Chào thầy/cô! Hôm nay em có thể giúp gì cho thầy/cô ạ?', actions: [], suggestions: STARTER_SUGGESTIONS };
 
   if (/(dang o dau|o trang nao|dang o trang|dang o man hinh)/.test(q)) {
     const hit = topics.find((t) => t.route && ctx.route.startsWith(t.route));
     return hit
-      ? { intent: 'where-am-i', text: `Thầy/cô đang ở: ${hit.title}.\n${stepsText(hit)}`, actions: [{ kind: 'guide', topicId: hit.id, label: 'Xem hướng dẫn đầy đủ' }], suggestions: STARTER_SUGGESTIONS }
-      : { intent: 'where-am-i', text: `Thầy/cô đang ở trang ${ctx.route || '/'}. Hỏi em về một nút hoặc khu vực bất kỳ nhé.`, actions: [], suggestions: STARTER_SUGGESTIONS };
+      ? { intent: 'where-am-i', text: `Dạ, thầy/cô đang ở mục **${hit.title}** ạ.\n${stepsText(hit)}`, actions: [{ kind: 'guide', topicId: hit.id, label: 'Xem hướng dẫn đầy đủ' }], suggestions: STARTER_SUGGESTIONS }
+      : { intent: 'where-am-i', text: `Thầy/cô đang ở trang ${ctx.route || '/'} ạ. Thầy/cô cứ hỏi em về một nút hay khu vực bất kỳ nhé.`, actions: [], suggestions: STARTER_SUGGESTIONS };
   }
 
   if (/(atlas|ban do)/.test(q) && /(mo|vao|xem|di den|chuyen)/.test(q)) {
-    return { intent: 'open-atlas', text: 'Em mở Atlas Việt Nam giúp thầy/cô nhé.', actions: [{ kind: 'navigate', to: '/atlas', label: 'Mở Atlas' }], suggestions: STARTER_SUGGESTIONS };
+    return { intent: 'open-atlas', text: 'Dạ, em mở Atlas Việt Nam giúp thầy/cô ngay đây nhé.', actions: [{ kind: 'navigate', to: '/atlas', label: 'Mở Atlas' }], suggestions: STARTER_SUGGESTIONS };
   }
 
   if (/\b(ra de|tao de|soan de|lam de|tao bai kiem tra|ra bai kiem tra|de thi|de kiem tra)\b/.test(q)) {
-    return { intent: 'make-exam', text: 'Trang Trợ lý có công cụ tạo đề theo số câu và mức độ nhận thức, xuất nhiều mã đề. Em mở trang đó giúp thầy/cô.', actions: [{ kind: 'navigate', to: '/copilot', label: 'Mở công cụ tạo đề' }], suggestions: STARTER_SUGGESTIONS };
+    return { intent: 'make-exam', text: 'Trang Trợ lý có công cụ tạo đề theo số câu và mức độ nhận thức, lại xuất được nhiều mã đề nữa ạ. Em mở trang đó giúp thầy/cô nhé.', actions: [{ kind: 'navigate', to: '/copilot', label: 'Mở công cụ tạo đề' }], suggestions: STARTER_SUGGESTIONS };
   }
 
   if (/(bai giang|deck|trinh chieu|trinh bay)/.test(q) && /(tao|ghep|soan|lam)/.test(q)) {
-    return { intent: 'make-deck', text: 'Thầy/cô ghép 2–4 sa bàn hoặc địa danh Atlas thành một bài trình chiếu ở trang Trợ lý.', actions: [{ kind: 'navigate', to: '/copilot', label: 'Mở trang Trợ lý' }], suggestions: STARTER_SUGGESTIONS };
+    return { intent: 'make-deck', text: 'Thầy/cô có thể ghép 2–4 sa bàn hoặc địa danh Atlas thành một bài trình chiếu ở trang Trợ lý đó ạ.', actions: [{ kind: 'navigate', to: '/copilot', label: 'Mở trang Trợ lý' }], suggestions: STARTER_SUGGESTIONS };
   }
 
   if (/\b(mo|vao|xem|day)\b/.test(q)) {
     const l = lessonMatch(q, ctx.lessons);
-    if (l) return { intent: 'open-lesson', text: `Em mở bài "${l.title}" giúp thầy/cô.`, actions: [{ kind: 'navigate', to: `/lesson/${l.id}`, label: `Mở: ${l.title}` }], suggestions: STARTER_SUGGESTIONS };
+    if (l) return { intent: 'open-lesson', text: `Dạ, em mở bài "${l.title}" giúp thầy/cô ngay đây ạ.`, actions: [{ kind: 'navigate', to: `/lesson/${l.id}`, label: `Mở: ${l.title}` }], suggestions: STARTER_SUGGESTIONS };
   }
 
   const found = findTopics(question, topics, 3);
@@ -87,7 +87,7 @@ export function askAgent(question: string, ctx: AgentContext, topics: readonly H
 
   return {
     intent: 'fallback',
-    text: 'Em chưa hiểu rõ ý thầy/cô. Thầy/cô thử hỏi theo mẫu: "nút … dùng để làm gì", "mở bài …", "tạo đề kiểm tra", hoặc mở trang Hướng dẫn để xem từng nút.',
+    text: 'Em chưa nắm rõ ý thầy/cô lắm, thầy/cô nói lại giúp em nhé. Thầy/cô có thể hỏi kiểu "nút … dùng để làm gì", "mở bài …", "tạo đề kiểm tra", hoặc mở trang Hướng dẫn để xem từng nút ạ.',
     actions: [{ kind: 'navigate', to: '/guide', label: 'Mở Hướng dẫn sử dụng' }],
     suggestions: STARTER_SUGGESTIONS,
   };

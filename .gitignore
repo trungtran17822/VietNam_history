@@ -45,3 +45,7 @@ tools/lan-relay/.data/
 
 # Local POV MP4 render scratch directory
 tools/video-pipeline/.work/
+
+# Local secrets for the Worker (wrangler dev / backend dev-server). NEVER commit.
+.dev.vars
+backend/.dev.vars
