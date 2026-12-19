@@ -2,7 +2,7 @@
 // One component for every surface (lesson page, stages 2 and 4, editor preview); `prefix` keeps
 // the element ids the E2E suite and docs refer to (#btn-play-original, #timeline-slider-custom…).
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
-import { Crosshair, Orbit, RefreshCw, RotateCcw, RotateCw, Scan, ZoomIn, ZoomOut } from 'lucide-react';
+import { Orbit, RotateCcw, RotateCw, Scan, ZoomIn, ZoomOut } from 'lucide-react';
 import { isFeatureEnabled } from '../config/featureFlags';
 import {
   getTierOverride,
@@ -176,6 +176,7 @@ function ViewControls({ scene, prefix, preset }: { scene: SilkMapScene; prefix: 
       <div className="flex flex-wrap justify-center gap-1">
         {buttons.map(({ id, label, Glyph, run }) => (
           <button type="button" key={id} id={`btn-${id}-${prefix}`} aria-label={label} title={label}
+            data-sandtable-action={id === 'orbit' ? 'toggle-rotate' : id === 'reset-view' ? 'reset-view' : undefined}
             disabled={firstPerson || (id === 'reset-view' && !changed)}
             aria-pressed={id === 'orbit' ? orbit : undefined}
             className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-lg px-2 text-xs font-semibold enabled:hover:bg-silk disabled:opacity-50 aria-pressed:bg-[#C8A96A] aria-pressed:text-[#0A2920]"
@@ -200,22 +201,9 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
   const [progress, setProgress] = useState(initialProgress);
   const [playing, setPlaying] = useState(false);
   const [preset, setPreset] = useState<PresetName>('overview');
-  const [stageOrbit, setStageOrbit] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
   const [fullscreen, setFullscreen] = useState(false);
 
-  useEffect(() => {
-    const s = activeScene;
-    const canvas = frameRef.current?.querySelector('canvas');
-    if (!s || !canvas) {
-      setStageOrbit(false);
-      return;
-    }
-    const syncOrbit = () => setStageOrbit(s.isOrbiting());
-    syncOrbit();
-    canvas.addEventListener('sandtable:viewchange', syncOrbit);
-    return () => canvas.removeEventListener('sandtable:viewchange', syncOrbit);
-  }, [activeScene, preset]);
   const frameRef = useRef<HTMLDivElement>(null);
   const sections = lesson.sections ?? [];
   const totalSeconds = computeLessonDuration(sections);
@@ -300,43 +288,6 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
             role="toolbar"
             aria-label="Công cụ góc nhìn sa bàn 3D"
           >
-            {activeScene && preset !== 'first_person' && (
-              <>
-                <button
-                  type="button"
-                  data-sandtable-action="toggle-rotate"
-                  aria-label="Xoay sa bàn"
-                  title="Xoay sa bàn"
-                  aria-pressed={stageOrbit}
-                  className={`inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-full border px-2.5 text-xs font-semibold shadow-sm transition-colors ${
-                    stageOrbit
-                      ? 'border-[#C8A96A] bg-[#C8A96A] text-[#0A2920]'
-                      : 'border-[#C8A96A]/75 bg-[#0A2920]/92 text-[#F7F3EA] hover:bg-[#144234]'
-                  }`}
-                  onClick={() => {
-                    const next = activeScene.toggleCinematicOrbit();
-                    setStageOrbit(next);
-                  }}
-                >
-                  <RefreshCw size={16} aria-hidden="true" />
-                  <span className="hidden md:inline">Xoay sa bàn</span>
-                </button>
-                <button
-                  type="button"
-                  data-sandtable-action="reset-view"
-                  aria-label="Về góc nhìn ban đầu"
-                  title="Góc nhìn ban đầu"
-                  className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-full border border-[#C8A96A]/75 bg-[#0A2920]/92 px-2.5 text-xs font-semibold text-[#F7F3EA] shadow-sm transition-colors hover:bg-[#144234]"
-                  onClick={() => {
-                    activeScene.resetView();
-                    setStageOrbit(false);
-                  }}
-                >
-                  <Crosshair size={16} aria-hidden="true" />
-                  <span className="hidden md:inline">Góc nhìn ban đầu</span>
-                </button>
-              </>
-            )}
             <button
               type="button"
               id={`btn-fullscreen-${prefix}`}

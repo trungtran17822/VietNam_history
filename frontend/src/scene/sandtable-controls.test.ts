@@ -103,7 +103,15 @@ describe('3D Sand Table Controls — Rotate, Original View Reset & Demand Render
     const ww2Src = readFileSync(new URL('../../public/dioramas/ww2-diorama.html', import.meta.url), 'utf8');
     const bai4Src = readFileSync(new URL('../../public/dioramas/bai-4-ww2.html', import.meta.url), 'utf8');
 
-    for (const src of [playerSrc, ww2Src, bai4Src]) {
+    // The lesson player has ONE toolbar (ViewControls); a second overlay pair hid #btn-reset-view-* and broke E2E.
+    expect(playerSrc).toContain("'toggle-rotate'");
+    expect(playerSrc).toContain("'reset-view'");
+    expect(playerSrc).toContain("label: 'Xoay sa bàn'");
+    expect(playerSrc).toContain("label: 'Về góc nhìn ban đầu'");
+    expect(playerSrc.match(/data-sandtable-action=/g)).toHaveLength(1);
+    expect(playerSrc).not.toMatch(/backdrop-filter\s*:\s*blur\(/i);
+
+    for (const src of [ww2Src, bai4Src]) {
       expect(src).toContain('data-sandtable-action="toggle-rotate"');
       expect(src).toContain('data-sandtable-action="reset-view"');
       expect(src).toContain('aria-label="Xoay sa bàn"');
