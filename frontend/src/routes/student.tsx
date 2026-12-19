@@ -138,7 +138,7 @@ function StudentDashboard() {
         >
           <div className="min-w-0">
             <p className="font-body text-[11px] font-bold uppercase tracking-wider text-[#E6C77A]">
-              Trạm Ôn Thi Di Sản · 100% Ngoại tuyến · 0đ API
+              Trạm ôn thi Di sản · Dùng được cả khi không có mạng
             </p>
             <p className="mt-0.5 font-heading text-lg font-bold text-white">
               Trạm Ôn Thi Di Sản &amp; 5 Đề Mẫu
@@ -149,7 +149,7 @@ function StudentDashboard() {
           </div>
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="rounded-full border border-[#C8A96A]/60 bg-white/10 px-3 py-1 font-body font-bold text-[#E6C77A]">
-              Streak {hubSnapshot.streak} ngày
+              Chuỗi {hubSnapshot.streak} ngày học
             </span>
             <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1 font-semibold text-white">
               {hubSnapshot.decaying > 0 ? `${hubSnapshot.decaying} mục cần làm mới` : 'Trí nhớ ổn định'}

@@ -179,7 +179,9 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
   const close = () => update({ place: undefined });
   const mode = place ? 'detail' : expanded ? 'search' : 'map';
   return (
-    <main id="view-atlas" className="atlas-workspace" data-mode={mode} data-collapsed={collapsed}>
+    <main id="view-atlas" className="atlas-workspace" data-mode={mode} data-collapsed={collapsed} aria-labelledby="atlas-page-title">
+      {/* One page title for screen readers in every state (a place open, the pane folded, the phone layout). */}
+      <h1 id="atlas-page-title" className="sr-only">Atlas Việt Nam</h1>
       <aside className="aw-pane" ref={panel} aria-label="Tra cứu địa danh">
         {place ? (
           <>
@@ -218,7 +220,7 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
           <>
             <div className="aw-head">
               <div className="aw-heading">
-                <h1>Atlas Việt Nam</h1>
+                <h2 aria-hidden="true">Atlas Việt Nam</h2>
                 <button type="button" aria-label="Thu gọn bảng tra cứu" onClick={() => setCollapsed(true)}>
                   <PanelLeftClose />
                 </button>

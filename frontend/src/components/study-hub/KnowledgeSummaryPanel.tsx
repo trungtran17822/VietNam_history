@@ -186,7 +186,7 @@ export function KnowledgeSummaryPanel({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="font-heading text-xl font-bold text-[#0A2920]">
-              Bản đồ Độ thành thạo &amp; Cảnh báo Suy giảm Trí nhớ
+              Mức độ nắm bài &amp; nhắc ôn tập
             </h2>
             <p className="mt-0.5 text-xs text-[#6B6256]">
               Chạm vào bất kỳ bài học nào để mở ngay bảng tóm tắt 3 phút (Mốc năm – Sự kiện – Ý nghĩa).
