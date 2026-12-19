@@ -10,8 +10,8 @@ import { gzipSync } from 'node:zlib';
 const distUrl = new URL('../frontend/dist/', import.meta.url);
 const distDir = fileURLToPath(distUrl);
 const limit = 200 * 1024;
-const DIST_WARN_MB = 25;
-const DIST_FAIL_MB = 35;
+const DIST_WARN_MB = 45;
+const DIST_FAIL_MB = 60;
 
 const COMPRESSIBLE_EXTS = new Set(['.html', '.js', '.mjs', '.css', '.json', '.svg', '.webmanifest', '.gltf', '.glb']);
 

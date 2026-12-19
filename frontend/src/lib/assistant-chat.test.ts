@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { askAgent, STARTER_SUGGESTIONS } from './copilot-agent';
 import {
-  contextSuggestions, loadChat, matchCommands, MAX_TURNS, newTurn, parseBlocks, parseInline, plainText,
+  closeOpenMarkup, contextSuggestions, loadChat, matchCommands, MAX_TURNS, newTurn, parseBlocks, parseInline, plainText,
   resolveCommand, revealSteps, saveChat, SLASH_COMMANDS,
 } from './assistant-chat';
 
@@ -92,5 +92,15 @@ describe('chat history', () => {
     saveChat([newTurn('a', reply)], s);
     saveChat([], s);
     expect(s.getItem('history_sim_assistant_chat_v1')).toBeNull();
+  });
+});
+
+describe('closeOpenMarkup', () => {
+  it('hides an unclosed bold or code opener until it closes', () => {
+    expect(closeOpenMarkup('Bấm **Về góc')).toBe('Bấm Về góc');
+    expect(closeOpenMarkup('Bấm **Về góc** rồi')).toBe('Bấm **Về góc** rồi');
+    expect(closeOpenMarkup('Gõ `/de')).toBe('Gõ /de');
+    expect(closeOpenMarkup('Chữ *')).toBe('Chữ ');
+    expect(closeOpenMarkup('Không có gì')).toBe('Không có gì');
   });
 });
