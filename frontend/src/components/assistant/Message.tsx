@@ -1,10 +1,10 @@
 import {
-  ArrowUpRight, BookOpen, BookOpenText, Check, ChevronRight, Copy, Square,
-  ThumbsDown, ThumbsUp, UserRound, Volume2,
+  ArrowUpRight, BookOpen, Check, ChevronRight, Copy, Square, ThumbsDown, ThumbsUp, Volume2,
 } from 'lucide-react';
 import { memo, useEffect, useEffectEvent, useRef, useState } from 'react';
-import { parseBlocks, plainText, revealSteps, type ChatTurn, type Inline } from '../../lib/assistant-chat';
+import { closeOpenMarkup, parseBlocks, plainText, type ChatTurn, type Inline } from '../../lib/assistant-chat';
 import type { AgentAction } from '../../lib/copilot-agent';
+import { pacedLength, safeCut } from '../../lib/stream-pacer';
 import { TEACHER_HELP_TOPICS } from '../../lib/teacher-help';
 
 const pageLabels: Record<string, string> = {
@@ -18,6 +18,15 @@ export function pageTitle(route: string) {
   return pageLabels[route.replace(/^\/lesson\/[^/]+/, '/lesson/$id')] ?? 'Chạm Sử';
 }
 
+/** The assistant's picture is the app's own round seal, not a robot. */
+export function BotAvatar({ size = 'md' }: { size?: 'sm' | 'md' | 'lg' }) {
+  return (
+    <span className={`assistant-avatar assistant-avatar--${size}`} aria-hidden="true">
+      <img src="./logo-icon.png" alt="" draggable={false} />
+    </span>
+  );
+}
+
 function inline(runs: Inline[]) {
   return runs.map(({ kind, value }, index) => {
     if (kind === 'bold') return <strong key={index}>{value}</strong>;
@@ -26,8 +35,8 @@ function inline(runs: Inline[]) {
   });
 }
 
-const Answer = memo(function Answer({ text }: { text: string }) {
-  return <div className="assistant-answer">
+const Answer = memo(function Answer({ text, titled = false }: { text: string; titled?: boolean }) {
+  return <div className={titled ? 'assistant-answer assistant-answer--titled' : 'assistant-answer'}>
     {parseBlocks(text).map((block, i) => {
       if (block.kind === 'p') return <p key={i}>{inline(block.inline)}</p>;
       const List = block.kind;
@@ -35,35 +44,6 @@ const Answer = memo(function Answer({ text }: { text: string }) {
     })}
   </div>;
 });
-
-function Typing({ text, onFinish }: { text: string; onFinish: (restoreFocus: boolean) => void }) {
-  const [visible, setVisible] = useState('');
-  const button = useRef<HTMLButtonElement>(null);
-  const finish = useEffectEvent(() => onFinish(document.activeElement === button.current));
-  useEffect(() => {
-    const steps = revealSteps(text, 2);
-    const motion = matchMedia('(prefers-reduced-motion: reduce)');
-    let index = 0;
-    const timer = window.setInterval(() => {
-      if (++index >= steps.length) finish();
-      else setVisible(steps[index - 1]);
-    }, 35);
-    const skip = () => { if (motion.matches) finish(); };
-    motion.addEventListener('change', skip);
-    return () => {
-      clearInterval(timer);
-      motion.removeEventListener('change', skip);
-    };
-  }, [text]);
-
-  return <>
-    <div aria-hidden="true"><Answer text={visible} /></div>
-    <div className="assistant-typing">
-      <span aria-hidden="true"><i /><i /><i /></span>Đang trả lời
-      <button ref={button} type="button" aria-label="Bỏ qua" onClick={() => onFinish(true)}>Bỏ qua</button>
-    </div>
-  </>;
-}
 
 function ActionCard({ action, onAction }: { action: AgentAction; onAction: (action: AgentAction) => void }) {
   const guide = action.kind === 'guide';
@@ -80,19 +60,100 @@ function ActionCard({ action, onAction }: { action: AgentAction; onAction: (acti
   );
 }
 
+const clock = new Intl.DateTimeFormat('vi-VN', { hour: '2-digit', minute: '2-digit' });
+
+function UserBubble({ text, at }: { text: string; at?: number }) {
+  return (
+    <div className="assistant-row assistant-row--user">
+      <div className="assistant-question">
+        <p>{text}</p>
+        {at !== undefined && <time>{clock.format(at)}</time>}
+      </div>
+    </div>
+  );
+}
+
+// ---------- the answer that is being written right now ----------
+
+type LiveProps = {
+  question: string;
+  /** Everything received so far. The view reveals it at an even pace, so a burst never looks like a jump. */
+  text: string;
+  /** The stream has ended (or was stopped): once everything is revealed, the answer settles into the history. */
+  done: boolean;
+  onStop: () => void;
+  onSettled: (restoreFocus: boolean) => void;
+};
+
+export function LiveMessage({ question, text, done, onStop, onSettled }: LiveProps) {
+  const [shown, setShown] = useState(0);
+  const latest = useRef({ text, done });
+  latest.current = { text, done };
+  const stop = useRef<HTMLButtonElement>(null);
+  const settle = useEffectEvent(() => onSettled(document.activeElement === stop.current));
+
+  // Reveal the text frame by frame. Reduced motion: show it as it arrives, with no typing effect.
+  useEffect(() => {
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    let frame = 0;
+    let last = performance.now();
+    const tick = (now: number) => {
+      const dt = now - last;
+      last = now;
+      const { text: target, done: ended } = latest.current;
+      setShown((n) => (reduced.matches ? target.length : Math.min(target.length, safeCut(target, pacedLength(n, target.length, dt, ended)))));
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, []);
+
+  const finished = done && shown >= text.length;
+  useEffect(() => { if (finished) settle(); }, [finished]);
+
+  const visible = closeOpenMarkup(text.slice(0, shown));
+  const thinking = !text && !done;
+  return (
+    <article className="assistant-turn">
+      <UserBubble text={question} />
+      <div className="assistant-row assistant-row--bot">
+        <BotAvatar size="sm" />
+        <div className="assistant-botcol">
+          <div className="assistant-bubble" data-live="true">
+            <span className="sr-only" role="status">Trợ lý đang soạn câu trả lời</span>
+            {thinking
+              ? <div className="assistant-thinking" aria-hidden="true"><i /><i /><i /></div>
+              : <div aria-hidden="true"><Answer text={visible} />{!finished && <span className="assistant-caret" />}</div>}
+            {!done && (
+              <div className="assistant-live-tools">
+                <button ref={stop} type="button" aria-label="Dừng trả lời" title="Dừng trả lời" onClick={onStop}>
+                  <Square size={14} aria-hidden="true" />Dừng
+                </button>
+              </div>
+            )}
+            {done && !finished && (
+              <div className="assistant-live-tools">
+                <button ref={stop} type="button" aria-label="Bỏ qua" onClick={() => setShown(text.length)}>Hiện hết</button>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
+
+// ---------- a finished turn ----------
+
 type MessageProps = {
   turn: ChatTurn;
-  streaming: boolean;
-  onFinish: (restoreFocus: boolean) => void;
   onAction: (action: AgentAction) => void;
   reading: boolean;
   onRead?: () => void;
   onFeedback: (feedback: ChatTurn['feedback']) => void;
 };
 
-const clock = new Intl.DateTimeFormat('vi-VN', { hour: '2-digit', minute: '2-digit' });
-
-export function Message({ turn, streaming, onFinish, onAction, reading, onRead, onFeedback }: MessageProps) {
+export function Message({ turn, onAction, reading, onRead, onFeedback }: MessageProps) {
   const { at, question, reply, feedback } = turn;
   const [copyStatus, setCopyStatus] = useState('');
   useEffect(() => {
@@ -110,42 +171,41 @@ export function Message({ turn, streaming, onFinish, onAction, reading, onRead, 
     }
   }
 
-  const time = <time>{clock.format(at)}</time>;
   const copied = copyStatus === 'Đã chép';
   const ReadIcon = reading ? Square : Volume2;
   const readLabel = reading ? 'Dừng' : 'Đọc to';
   return (
     <article className="assistant-turn">
-      <div className="assistant-question">
-        <div className="assistant-meta">{time} Thầy/cô <UserRound size={16} aria-hidden="true" /></div>
-        <p>{question}</p>
-      </div>
-      <div className="assistant-meta"><BookOpenText size={17} aria-hidden="true" />Chạm Sử {time}</div>
-      <div className="assistant-bubble">
-        {streaming ? <Typing text={reply.text} onFinish={onFinish} /> : <>
-          <Answer text={reply.text} />
-          {reply.actions.map((action) => (
-            <ActionCard key={action.kind === 'guide' ? action.topicId : action.to} action={action} onAction={onAction} />
-          ))}
-          <div className="assistant-tools">
-            <button type="button" aria-label={copied ? copyStatus : 'Sao chép'} title="Sao chép" onClick={copy}>
-              {copied ? <Check size={17} aria-hidden="true" /> : <Copy size={17} aria-hidden="true" />}
-              {copied ? copyStatus : 'Sao chép'}
-            </button>
-            {onRead && <button type="button" aria-label={readLabel} title={readLabel} onClick={onRead}>
-              <ReadIcon size={17} aria-hidden="true" />{readLabel}
-            </button>}
-            <button type="button" className="ml-auto" aria-label="Hữu ích" title="Hữu ích" aria-pressed={feedback === 'up'}
-              onClick={() => onFeedback(feedback === 'up' ? undefined : 'up')}>
-              <ThumbsUp size={17} aria-hidden="true" />
-            </button>
-            <button type="button" aria-label="Chưa đúng" title="Chưa đúng" aria-pressed={feedback === 'down'}
-              onClick={() => onFeedback(feedback === 'down' ? undefined : 'down')}>
-              <ThumbsDown size={17} aria-hidden="true" />
-            </button>
+      {question && <UserBubble text={question} at={at} />}
+      <div className="assistant-row assistant-row--bot">
+        <BotAvatar size="sm" />
+        <div className="assistant-botcol">
+          <div className="assistant-bubble">
+            <Answer text={reply.text} titled={reply.intent !== 'ai'} />
+            {reply.actions.map((action) => (
+              <ActionCard key={action.kind === 'guide' ? action.topicId : action.to} action={action} onAction={onAction} />
+            ))}
+            <div className="assistant-tools">
+              <button type="button" aria-label={copied ? copyStatus : 'Sao chép'} title="Sao chép" onClick={copy}>
+                {copied ? <Check size={17} aria-hidden="true" /> : <Copy size={17} aria-hidden="true" />}
+                {copied ? copyStatus : 'Sao chép'}
+              </button>
+              {onRead && <button type="button" aria-label={readLabel} title={readLabel} onClick={onRead}>
+                <ReadIcon size={17} aria-hidden="true" />{readLabel}
+              </button>}
+              <button type="button" className="ml-auto" aria-label="Hữu ích" title="Hữu ích" aria-pressed={feedback === 'up'}
+                onClick={() => onFeedback(feedback === 'up' ? undefined : 'up')}>
+                <ThumbsUp size={17} aria-hidden="true" />
+              </button>
+              <button type="button" aria-label="Chưa đúng" title="Chưa đúng" aria-pressed={feedback === 'down'}
+                onClick={() => onFeedback(feedback === 'down' ? undefined : 'down')}>
+                <ThumbsDown size={17} aria-hidden="true" />
+              </button>
+            </div>
+            <span className={copied ? 'sr-only' : 'assistant-error'}>{copyStatus}</span>
           </div>
-          <span className={copied ? 'sr-only' : 'assistant-error'}>{copyStatus}</span>
-        </>}
+          <time>{clock.format(at)}</time>
+        </div>
       </div>
     </article>
   );

@@ -95,6 +95,19 @@ export function parseBlocks(text: string): Block[] {
 /** Plain text of an answer (copy to clipboard, read aloud): markdown marks removed. */
 export const plainText = (text: string) => text.replace(/\*\*([^*]+)\*\*/g, '$1').replace(/`([^`]+)`/g, '$1').trim();
 
+// ---------- partial answers ----------
+
+/**
+ * A half-streamed answer may end inside `**bold**` or `` `code` ``. The parser only recognises closed marks, so the
+ * unclosed opener (and anything after it on that line is kept as plain text) is hidden until its closer arrives.
+ */
+export function closeOpenMarkup(text: string): string {
+  let out = text;
+  if ((out.match(/\*\*/g) ?? []).length % 2) out = out.slice(0, out.lastIndexOf('**')) + out.slice(out.lastIndexOf('**') + 2);
+  if ((out.match(/`/g) ?? []).length % 2) out = out.slice(0, out.lastIndexOf('`')) + out.slice(out.lastIndexOf('`') + 1);
+  return out.endsWith('*') && !out.endsWith('**') ? out.slice(0, -1) : out;
+}
+
 // ---------- typing effect ----------
 
 /** Word-by-word chunks of `text` for a streaming reveal (whitespace kept). The UI shows all at once for reduced motion. */

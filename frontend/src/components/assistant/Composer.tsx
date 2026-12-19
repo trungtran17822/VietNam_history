@@ -66,7 +66,7 @@ export function Composer({ input, question, onChange, onSubmit, onCommand, voice
           voice.startMic();
         }}>Bật micrô</button>}
       <div className="assistant-field">
-        <input ref={input} aria-label="Câu hỏi cho trợ lý" placeholder="Hỏi hoặc gõ / để chọn lệnh" autoComplete="off"
+        <input ref={input} aria-label="Câu hỏi cho trợ lý" placeholder="Nhắn cho trợ lý hoặc gõ / để chọn lệnh" autoComplete="off"
           value={question} maxLength={500} enterKeyHint="send"
           role={active ? 'combobox' : undefined}
           aria-expanded={active ? true : undefined} aria-controls={active ? 'assistant-commands' : undefined}

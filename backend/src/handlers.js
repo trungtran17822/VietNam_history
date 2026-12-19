@@ -1,7 +1,9 @@
 // Class session API (contract: specs/001-classroom-sim-demo/contracts/api.md).
 // `handle(request, ctx)` takes a standard Request and returns a Response, so the same code runs
 // on Cloudflare Workers (index.js) and in Node (dev-server.js, tests).
-// ctx = { store, now?: () => number, allowedOrigins?: string }
+// ctx = { store, now?: () => number, allowedOrigins?: string, agent?: { apiKey, model?, fetchImpl? } }
+// `agent` switches on the teacher assistant (POST /api/agent/chat, streaming; see agent.js). Without a key it answers 503.
+import { agentChat, agentErrorResponse, agentOverBudget, AGENT } from './agent.js';
 
 export const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 export const SESSION_TTL_MS = 12 * 60 * 60 * 1000;
@@ -270,6 +272,18 @@ async function route(request, ctx) {
     if (method !== 'GET') throw new ApiError('method_not_allowed');
     return json(200, { ok: true });
   }
+  if (parts[1] === 'agent') {
+    if (parts.length === 3 && parts[2] === 'health') {
+      if (method !== 'GET') throw new ApiError('method_not_allowed');
+      return json(200, { enabled: Boolean(ctx.agent && ctx.agent.apiKey), model: (ctx.agent && ctx.agent.model) || AGENT.defaultModel });
+    }
+    if (parts.length === 3 && parts[2] === 'chat') {
+      if (method !== 'POST') throw new ApiError('method_not_allowed');
+      if (agentOverBudget(request, ctx.now())) return agentErrorResponse('rate_limited');
+      return agentChat(request, ctx.agent || {});
+    }
+    throw new ApiError('not_found');
+  }
   if (parts[1] !== 'sessions') throw new ApiError('not_found');
 
   if (parts.length === 2) {
@@ -356,7 +370,7 @@ export async function handle(request, ctx) {
   }
   const headers = new Headers(response.headers);
   for (const [k, v] of Object.entries(cors)) headers.set(k, v);
-  headers.set('Cache-Control', 'no-store');
+  if (!headers.has('Cache-Control')) headers.set('Cache-Control', 'no-store');
   headers.set('X-Content-Type-Options', 'nosniff');
   return new Response(response.body, { status: response.status, headers });
 }

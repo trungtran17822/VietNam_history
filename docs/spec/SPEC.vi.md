@@ -415,5 +415,5 @@ Triển lãm lịch sử công khai ở `/` dẫn đến màn đăng nhập theo
 - Một hệ phông duy nhất: `--font-heading` (Lora), `--font-body` (Be Vietnam Pro), `--font-article`/`--font-content` (Source Serif 4); xem DESIGN.md mục Typography.
 - Thanh chính bám mép trên, không còn tràn ngang khi cuộn; atlas bỏ lightbox "Toàn đồ" (vẫn giữ ghi công OSM).
 - Sa bàn: kéo chuột trái để xoay 360° và nghiêng, cuộn/chụm để thu phóng, chuột phải hoặc Shift+kéo để di chuyển; có nút xoay trái/phải, tự xoay, phóng to, thu nhỏ và "Về góc nhìn gốc".
-- Trợ lý giáo viên: popup dạng agent (`TeacherAssistant`, tất định, chạy ngoại tuyến) trả lời "nút này làm gì", mở bài, atlas và công cụ ra đề; `#/guide` là sổ tay giáo viên (mỗi nút/khu vực một mục, dùng chung với agent).
+- Trợ lý giáo viên: popup dạng chatbot (`TeacherAssistant`, mở từ thanh dọc mảnh ở mép phải) trả lời theo kiểu streaming từ dịch vụ AI qua Worker (`/api/agent/chat`, xem `docs/AGENT_HARNESS.md`), tự rơi về bộ luật tất định chạy ngoại tuyến khi dịch vụ tắt; trả lời "nút này làm gì", mở bài, atlas và công cụ ra đề; `#/guide` là sổ tay giáo viên (mỗi nút/khu vực một mục, dùng chung với agent).
 - Giọng đọc: Edge TTS `vi-VN-NamMinhNeural`, dựng sẵn cho các bài đóng gói (lý do ngân sách xem CLAUDE.md, mục Gotchas); bài khác dùng giọng của trình duyệt.

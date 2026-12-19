@@ -1,18 +1,19 @@
 import { useNavigate, useRouterState } from '@tanstack/react-router';
 import {
-  ArrowUpRight, BookOpenText, MapPin, Maximize2, MessageCircleMore, Minimize2,
-  ShieldCheck, Sparkle, Trash2, X,
+  ArrowUpRight, MapPin, Maximize2, Minimize2, ShieldCheck, Trash2, X,
 } from 'lucide-react';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import { isFeatureEnabled } from '../config/featureFlags';
-import { askAgent, STARTER_SUGGESTIONS, type AgentAction } from '../lib/copilot-agent';
+import { AgentStreamError, checkAgentHealth, failureMessage, leadInFor, streamAgent } from '../lib/agent-client';
+import { askAgent, STARTER_SUGGESTIONS, type AgentAction, type AgentReply } from '../lib/copilot-agent';
 import {
   clearChat, contextSuggestions, loadChat, MAX_TURNS, newTurn, saveChat, type ChatTurn, type SlashCommand,
 } from '../lib/assistant-chat';
 import { TEACHER_HELP_TOPICS } from '../lib/teacher-help';
 import { getAllLessons } from '../lib/storage';
 import { Composer } from './assistant/Composer';
-import { Message, pageTitle } from './assistant/Message';
+import { ChatGlyph } from './assistant/ChatGlyph';
+import { BotAvatar, LiveMessage, Message, pageTitle } from './assistant/Message';
 import { useVoice } from './assistant/useVoice';
 import './assistant/assistant.css';
 
@@ -20,6 +21,8 @@ export default function TeacherAssistant() {
   const launcher = useRef<HTMLButtonElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
+  // ChatPanel hands its animated "close" here so the Ctrl+/ shortcut closes the same way the X button does.
+  const dismissRef = useRef<() => void>(() => {});
 
   useEffect(() => {
     try {
@@ -38,7 +41,7 @@ export default function TeacherAssistant() {
       event.preventDefault();
       event.stopPropagation();
       if (event.repeat) return;
-      if (dialog.current?.open) dialog.current.close();
+      if (dialog.current?.open) dismissRef.current();
       else setOpen(true);
     }
     window.addEventListener('keydown', shortcut, true);
@@ -47,14 +50,16 @@ export default function TeacherAssistant() {
 
   return (
     <>
-      <button type="button" ref={launcher} className="teacher-assistant no-print" aria-label="Mở trợ lý giảng dạy"
-        title="Trợ lý giảng dạy (Ctrl+/ hoặc Cmd+/)" aria-keyshortcuts="Control+/ Meta+/"
-        aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen(true)}>
-        <MessageCircleMore size={26} aria-hidden="true" />
-        <Sparkle className="assistant-spark" size={15} fill="currentColor" aria-hidden="true" />
-        <kbd aria-hidden="true">Ctrl+/</kbd>
-      </button>
-      {open && <ChatPanel dialog={dialog} onClose={() => {
+      {/* A slim rail on the right edge, halfway down: the bot lives here; more quick tools can join it later. */}
+      <aside className="assistant-rail no-print" aria-label="Công cụ nhanh" data-open={open}>
+        <button type="button" ref={launcher} className="teacher-assistant" aria-label="Mở trợ lý giảng dạy"
+          title="Trợ lý giảng dạy (Ctrl+/ hoặc Cmd+/)" aria-keyshortcuts="Control+/ Meta+/"
+          aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen(true)}>
+          <ChatGlyph size={22} />
+          <span className="assistant-tip" aria-hidden="true">Hỏi trợ lý <kbd>Ctrl+/</kbd></span>
+        </button>
+      </aside>
+      {open && <ChatPanel dialog={dialog} dismissRef={dismissRef} onClose={() => {
         setOpen(false);
         launcher.current?.focus({ preventScroll: true });
       }} />}
@@ -62,8 +67,9 @@ export default function TeacherAssistant() {
   );
 }
 
-function ChatPanel({ dialog, onClose }: {
+function ChatPanel({ dialog, dismissRef, onClose }: {
   dialog: RefObject<HTMLDialogElement | null>;
+  dismissRef: RefObject<() => void>;
   onClose: () => void;
 }) {
   const route = useRouterState({ select: (s) => s.location.pathname });
@@ -72,8 +78,16 @@ function ChatPanel({ dialog, onClose }: {
   const history = useRef<HTMLDivElement>(null);
   const [expanded, setExpanded] = useState(false);
   const [turns, setTurns] = useState(() => loadChat());
-  const [streaming, setStreaming] = useState<string>();
+  // The answer being written right now: `text` is all that has arrived, the bubble reveals it at an even pace.
+  const [live, setLive] = useState<{ id: string; question: string; text: string; done: boolean; actions: AgentAction[]; intent: AgentReply['intent'] }>();
+  const [mode, setMode] = useState<'ai' | 'basic'>('basic');
   const [question, setQuestion] = useState('');
+  const turnsRef = useRef(turns);
+  const liveRef = useRef(live);
+  const stopRef = useRef<AbortController>(undefined);
+  turnsRef.current = turns;
+  liveRef.current = live;
+  const streaming = live?.id;
   const [notice, setNotice] = useState('');
   const ttsEnabled = isFeatureEnabled('enableOnDeviceTts');
   const voice = useVoice(setNotice, (text) => {
@@ -89,6 +103,30 @@ function ChatPanel({ dialog, onClose }: {
     reply.suggestions = route === '/teacher' ? [...new Set([...contextual, ...STARTER_SUGGESTIONS])] : contextual;
     return reply;
   }, [route, last]);
+
+  useEffect(() => {
+    let alive = true;
+    void checkAgentHealth().then((on) => { if (alive) setMode(on ? 'ai' : 'basic'); });
+    return () => {
+      alive = false;
+      // Closing the panel mid-answer: stop paying for tokens and keep what had arrived.
+      stopRef.current?.abort();
+      const pending = liveRef.current;
+      if (pending?.text.trim()) saveChat([...turnsRef.current, newTurn(pending.question, { intent: pending.intent, text: pending.text, actions: pending.actions, suggestions: [] })].slice(-MAX_TURNS));
+    };
+  }, []);
+
+  /** Plays the closing animation, then really closes the dialog (at once with reduced motion). */
+  function dismiss() {
+    const panel = dialog.current;
+    if (!panel?.open || panel.dataset.closing) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return panel.close();
+    panel.dataset.closing = 'true';
+    const finish = () => panel.close();
+    panel.addEventListener('animationend', (e) => { if (e.target === panel) finish(); });
+    setTimeout(finish, 320); // safety net when no animation event arrives
+  }
+  dismissRef.current = dismiss;
 
   useLayoutEffect(() => {
     const panel = dialog.current!;
@@ -120,8 +158,11 @@ function ChatPanel({ dialog, onClose }: {
       const answer = viewport.querySelector('.assistant-turn:last-child .assistant-bubble');
       if (!answer) return;
       // Don't let a long list of action cards push the entire answer out of sight.
-      const top = answer.getBoundingClientRect().top - viewport.getBoundingClientRect().top;
-      viewport.scrollTop += top - 36;
+      const box = answer.getBoundingClientRect();
+      const frame = viewport.getBoundingClientRect();
+      // A short answer sits at the top; one taller than the window keeps its newest line in view while it is written.
+      if (box.height + 52 <= frame.height) viewport.scrollTop += box.top - frame.top - 36;
+      else viewport.scrollTop += Math.max(0, box.bottom - frame.bottom + 20);
     };
     const track = () => { follow = viewport.scrollHeight - viewport.clientHeight - viewport.scrollTop < 24; };
     const observer = new ResizeObserver(scroll);
@@ -133,16 +174,17 @@ function ChatPanel({ dialog, onClose }: {
       observer.disconnect();
       viewport.removeEventListener('scroll', track);
     };
-  }, [last?.id]);
+  }, [last?.id, streaming]);
 
   function persist(next: ChatTurn[]) {
     setTurns(next);
     saveChat(next);
   }
 
-  function submit(value: string) {
-    const question = value.trim().normalize('NFC');
-    if (!question) return;
+  async function submit(value: string) {
+    const asked = value.trim().normalize('NFC');
+    if (!asked) return;
+    if (liveRef.current) return setNotice('Em đang trả lời dở, thầy/cô chờ một chút hoặc bấm “Dừng” nhé.');
     // Resolve lesson route templates before the agent matches the current screen by prefix.
     const lessonId = route.match(/^\/lesson\/([^/]+)/)?.[1];
     const current = lessonId && TEACHER_HELP_TOPICS.find((topic) =>
@@ -151,21 +193,62 @@ function ChatPanel({ dialog, onClose }: {
     const topics = current
       ? [{ ...current, route }, ...TEACHER_HELP_TOPICS.filter((topic) => topic !== current)]
       : TEACHER_HELP_TOPICS;
-    const reply = askAgent(question, { route, lessons: getAllLessons() }, topics);
-    const turn = newTurn(question, reply);
+    const lessons = getAllLessons();
     voice.stop();
     setNotice('');
-    persist([...turns, turn].slice(-MAX_TURNS));
-    setStreaming(matchMedia('(prefers-reduced-motion: reduce)').matches ? undefined : turn.id);
     setQuestion('');
     input.current?.focus();
+
+    const id = `live-${Date.now().toString(36)}`;
+    const controller = new AbortController();
+    stopRef.current = controller;
+    setLive({ id, question: asked, text: '', done: false, actions: [], intent: 'ai' });
+    const update = (change: (item: NonNullable<typeof live>) => NonNullable<typeof live>) =>
+      setLive((item) => (item && item.id === id ? change(item) : item));
+    try {
+      const result = await streamAgent(
+        { question: asked, history: turnsRef.current.slice(-4), route, lessons, topics },
+        { onText: (piece) => update((item) => ({ ...item, text: item.text + piece })), onAction: (action) => update((item) => ({ ...item, actions: [...item.actions, action] })) },
+        { signal: controller.signal },
+      );
+      setMode('ai');
+      // The model sometimes only points the way: give that answer a friendly lead-in.
+      update((item) => ({ ...item, text: item.text.trim() ? item.text : leadInFor(result.actions), done: true }));
+    } catch (error) {
+      const reason = error instanceof AgentStreamError ? error.reason : 'error';
+      if (reason === 'aborted') {
+        // The teacher pressed Stop: keep what has been written (drop the answer when nothing was).
+        update((item) => ({ ...item, text: item.text.trim() ? item.text : 'Dạ, em đã dừng lại rồi ạ. Thầy/cô cứ hỏi tiếp khi cần nhé.', done: true }));
+        return;
+      }
+      // The AI is off or unreachable: answer from the offline rules, and say so once, kindly.
+      setMode('basic');
+      const reply = askAgent(asked, { route, lessons }, topics);
+      update((item) => ({ ...item, text: item.text.trim() ? item.text : reply.text, actions: item.text.trim() ? item.actions : reply.actions, intent: reply.intent, done: true }));
+      setNotice(failureMessage(reason));
+    }
+  }
+
+  /** The answer is fully revealed: it becomes a normal turn in the history. */
+  function settle(restoreFocus: boolean) {
+    const item = liveRef.current;
+    if (!item) return;
+    setLive(undefined);
+    stopRef.current = undefined;
+    if (item.text.trim()) {
+      const reply: AgentReply = { intent: item.intent, text: item.text.trim(), actions: item.actions, suggestions: contextSuggestions(route, STARTER_SUGGESTIONS) };
+      persist([...turnsRef.current, newTurn(item.question, reply)].slice(-MAX_TURNS));
+    }
+    if (restoreFocus) input.current?.focus();
   }
 
   function clear() {
     voice.stop();
+    stopRef.current?.abort();
+    stopRef.current = undefined;
+    setLive(undefined);
     clearChat();
     setTurns([]);
-    setStreaming(undefined);
     setQuestion('');
     setNotice('Đã xóa cuộc trò chuyện trên máy này.');
     input.current?.focus();
@@ -178,12 +261,11 @@ function ChatPanel({ dialog, onClose }: {
     input.current?.focus();
     if (!ttsEnabled) return setNotice('Tính năng đọc to đang tắt.');
     if (!last) return setNotice('Chưa có câu trả lời để đọc.');
-    setStreaming(undefined);
     void voice.read(last);
   }
 
   function run(action: AgentAction) {
-    dialog.current?.close();
+    dismiss();
     if (action.kind === 'guide') {
       void navigate({ to: '/guide', hash: action.topicId });
     } else {
@@ -201,7 +283,7 @@ function ChatPanel({ dialog, onClose }: {
         if (e.defaultPrevented || e.nativeEvent.isComposing) return;
         if (e.key === 'Escape') {
           e.preventDefault();
-          e.currentTarget.close();
+          dismiss();
         } else if (e.key === 'Tab') {
           const controls = e.currentTarget.querySelectorAll<HTMLElement>('button:enabled, input');
           const first = controls[0], last = controls[controls.length - 1];
@@ -213,40 +295,43 @@ function ChatPanel({ dialog, onClose }: {
       }}>
       <header className="assistant-header">
         <div className="flex items-center">
-          <span className="assistant-emblem"><BookOpenText size={21} aria-hidden="true" /></span>
-          <h2 id="assistant-title">Trợ lý giảng dạy</h2>
+          <BotAvatar size="md" />
+          <div className="assistant-title">
+            <h2 id="assistant-title">Trợ lý giảng dạy</h2>
+            <span className="assistant-status-line">{mode === 'ai' ? 'Sẵn sàng trả lời thầy/cô' : 'Chế độ cơ bản · chạy trên máy'}</span>
+          </div>
           <button type="button" aria-label={sizeLabel} title={sizeLabel} onClick={() => setExpanded(!expanded)}>
             <SizeIcon size={18} aria-hidden="true" />
           </button>
           <button type="button" aria-label="Xóa cuộc trò chuyện" title="Xóa cuộc trò chuyện" disabled={!last} onClick={clear}>
             <Trash2 size={18} aria-hidden="true" />
           </button>
-          <button type="button" aria-label="Đóng trợ lý" title="Đóng trợ lý (Esc)" onClick={() => dialog.current?.close()}>
+          <button type="button" aria-label="Đóng trợ lý" title="Đóng trợ lý (Esc)" onClick={dismiss}>
             <X size={22} aria-hidden="true" />
           </button>
         </div>
-        <p><ShieldCheck size={16} aria-hidden="true" />Chạy ngay trên máy · không gửi câu hỏi ra ngoài</p>
+        <p><ShieldCheck size={16} aria-hidden="true" />{mode === 'ai'
+          ? 'Câu hỏi được gửi tới dịch vụ AI để trả lời. Thầy/cô đừng nhập thông tin cá nhân của học sinh nhé.'
+          : 'Đang chạy ngay trên máy, không gửi câu hỏi ra ngoài.'}</p>
       </header>
       <div className="assistant-location"><span><MapPin size={14} aria-hidden="true" />Đang ở: {pageTitle(route)}</span></div>
       <div className="assistant-history" ref={history}>
-        <div className={greeting ? 'assistant-welcome' : undefined}>
-          <div role="log" aria-live="polite" aria-busy={!!streaming} aria-label="Cuộc trò chuyện">
-            {greeting && <div className="assistant-intro">
-              <span className="assistant-emblem"><BookOpenText size={30} aria-hidden="true" /></span>
+        <div className={greeting && !live ? 'assistant-welcome' : undefined}>
+          <div role="log" aria-live="polite" aria-busy={!!live} aria-label="Cuộc trò chuyện">
+            {greeting && !live && <div className="assistant-intro">
+              <BotAvatar size="lg" />
               <p>{greeting.text}</p>
             </div>}
             {turns.map((turn) => (
-              <Message key={turn.id} turn={turn} streaming={turn.id === streaming}
-                onFinish={(restoreFocus) => {
-                  setStreaming(undefined);
-                  if (restoreFocus) input.current?.focus();
-                }} onAction={run}
+              <Message key={turn.id} turn={turn} onAction={run}
                 reading={voice.reading === turn.id} onRead={ttsEnabled ? () => void voice.read(turn) : undefined}
                 onFeedback={(feedback) => persist(turns.map((item) => item.id === turn.id ? { ...item, feedback } : item))} />
             ))}
+            {live && <LiveMessage key={live.id} question={live.question} text={live.text} done={live.done}
+              onStop={() => { stopRef.current?.abort(); }} onSettled={settle} />}
           </div>
           {!streaming && <div className="assistant-prompts" role="group" aria-label="Câu hỏi gợi ý" key={last?.id ?? route}>
-            <p>{greeting ? 'Gợi ý cho thầy/cô' : 'Hỏi tiếp'}</p>
+            <p>{greeting ? 'Thầy/cô có thể hỏi em' : 'Hỏi tiếp'}</p>
             <div>
               {(last?.reply.suggestions ?? greeting?.suggestions)?.map((suggestion) => (
                 <button key={suggestion} type="button" aria-label={suggestion} onClick={() => submit(suggestion)}>

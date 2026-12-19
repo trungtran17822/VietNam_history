@@ -40,6 +40,9 @@ module.exports = defineConfig({
     {
       command: `node backend/dev-server.js ${API_PORT}`,
       url: `http://localhost:${API_PORT}/api/health`,
+      // The tests must not reach a real AI (backend/.dev.vars may hold a key on a developer's machine): the assistant
+      // answers from its offline rules unless a test serves its own streaming reply.
+      env: { OPENAI_API_KEY: '' },
       reuseExistingServer: !process.env.CI
     }
   ]

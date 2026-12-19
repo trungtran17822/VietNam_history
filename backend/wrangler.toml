@@ -13,6 +13,11 @@ workers_dev = true
 [observability]
 enabled = false
 
+# Teacher assistant (POST /api/agent/chat, docs/AGENT_HARNESS.md). The OpenAI key is a Worker SECRET, never a var:
+#   npx wrangler@3 secret put OPENAI_API_KEY --env staging      (and --env production)
+# Optional var OPENAI_MODEL overrides the default model (gpt-4.1-mini). Without the secret the assistant answers
+# 503 and the app falls back to its offline rules.
+
 [triggers]
 crons = ["0 3 * * *"]
 

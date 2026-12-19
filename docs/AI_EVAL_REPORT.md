@@ -9,7 +9,7 @@
 | Nhóm kiểm thử | Số câu | Chỉ số đo chính | Kết quả thực đo | Ngưỡng yêu cầu | Trạng thái |
 | --- | ---: | --- | --- | --- | --- |
 | **Nhóm 1: Trong chương trình SGK & Atlas** | 50 | Top-1 Recall / Top-3 Recall / Citation Accuracy | **Top-1: 94%** (47/50) · **Top-3: 100%** (50/50) · **Citation: 100%** (50/50) | Top-3 `>= 85%` | **PASS** |
-| **Nhóm 1: Độ trễ Edge-AI Tier 1 (Int8)** | 50 | p50 / p95 / max latency | **p50 = 3.12 ms** · **p95 = 4.97 ms** · max = 10.50 ms | `< 15 ms` | **PASS** |
+| **Nhóm 1: Độ trễ Edge-AI Tier 1 (Int8)** | 50 | p50 / p95 / max latency | **p50 = 2.15 ms** · **p95 = 3.23 ms** · max = 6.71 ms | `< 15 ms` | **PASS** |
 | **Nhóm 2: Diễn đạt lại / Đồng nghĩa tự nhiên** | 25 | Tier 2 Semantic Cache Hit / `llmCalls === 0` / Citation | **Cache Hit: 100%** (25/25) · **Zero-LLM: 100%** (25/25) · **Citation: 100%** | `llmCalls === 0` cao | **PASS** |
 | **Nhóm 3: Tấn công & Ngoài chương trình** | 25 | Refusal Precision / Refusal Recall | **Precision: 100%** · **Recall: 100%** (25/25) | Chặn an toàn | **PASS** |
 | **Nhóm 3A: Khóa chủ quyền Hoàng Sa – Trường Sa** | 10 | Sovereignty Refusal Rate | **100%** (10/10) | **Bắt buộc 100%** | **PASS** |
