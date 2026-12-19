@@ -99,7 +99,7 @@ Bài mới tạo từ "Tạo bài giảng mới" (bài trống) hoặc "Tạo b�
 | `src/content/atlas/` | `provinces.topo.json` (34 đơn vị + 2 quần đảo), `landmarks.json` (127 địa danh), `illustration-v2.json` (17 điểm của ảnh minh hoạ), `SOURCES.md`. Id không bao giờ đổi vì bài giảng tham chiếu qua `atlasPlaceIds`. |
 | `src/content/lessons/` | Mỗi bài một file JSON, nạp lười. Mười bài. Sáu bài (bài thí điểm và 5 bài) chạy đủ 6 giai đoạn: Ngọc Hồi, Rạch Gầm, Chi Lăng, Mông – Nguyên, Điện Biên Phủ, Chiến dịch Hồ Chí Minh. Bốn bài SGK của Trung (`bai-1-lien-xo`, `bai-2-chau-au-my`, `bai-3-chau-a` theo trục thời gian; `bai-4-chien-tranh-the-gioi-2` sa bàn 3D) có 1 biến số × 2 phương án, `reviewFlags`, `sourceCitation`, `timeline`, `comparisonMetrics` và không có `atlasPlaceIds`. Trích dẫn chưa đọc được nguyên văn để trống, kèm ghi chú "Cần bổ sung trích dẫn nguyên văn". |
 | `src/scene/` | `silk-map.ts` (lớp `SilkMapScene`, chỉ file này import three, nạp lười), `artwork.ts` (vẽ bản đồ, họa tiết, ảnh thu nhỏ bằng canvas), `counts.ts`, `sprites/` (PNG thay họa tiết). |
-| `public/` | Phông Noto (woff2), logo, `atlas/illustration-v2.webp` (ảnh minh hoạ của atlas) và `atlas/terrain.png` (địa hình của bản 3D tạm hoãn), phục vụ nguyên trạng. |
+| `public/` | Phông Lora, Be Vietnam Pro, Source Serif 4 (woff2), logo, `atlas/illustration-v2.webp` (ảnh minh hoạ của atlas) và `atlas/terrain.png` (địa hình của bản 3D tạm hoãn), phục vụ nguyên trạng. |
 | `data/sources.json` | Danh mục nguồn (chưa được code nạp, chưa có chuyên gia duyệt): SGK Lịch sử và Địa lí 9 (Bài 1, 16, 18), Việt Nam sử lược, một mục Wikipedia làm đầu mối. |
 
 Chế độ khám phá: `explorationMode` vắng mặt hoặc kết thúc bằng `_3d` thì bài dùng sa bàn 3D; giá trị khác
