@@ -1,4 +1,5 @@
 import { Link, Outlet, createRootRoute, useNavigate, useRouterState } from '@tanstack/react-router';
+import { HelpCircle } from 'lucide-react';
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { currentUser, logout } from '../lib/auth';
 import { isAudioOn, toggleAudio } from '../lib/audio';
@@ -9,6 +10,9 @@ import { endTransition, useTransitionState } from '../lib/transition';
 import { Icon, PROTOTYPE_NOTICE } from '../components/ui';
 
 const TeacherAssistant = lazy(() => import('../components/TeacherAssistant'));
+const LazyTeacherUiWalkthrough = lazy(() =>
+  import('../components/teacher-guide/TeacherUiWalkthrough').then((m) => ({ default: m.TeacherUiWalkthrough }))
+);
 const LazyDevDebugHud = lazy(() =>
   import('../components/DevDebugHud').then((m) => ({ default: m.DevDebugHud }))
 );
@@ -103,6 +107,14 @@ function Header() {
   const quality = useQuality();
   const [menu, setMenu] = useState<'tools' | 'user' | null>(null);
   const [audio, setAudio] = useState(isAudioOn());
+  const [walkthroughOpen, setWalkthroughOpen] = useState(false);
+  const [walkthroughSeen, setWalkthroughSeen] = useState(() => {
+    try {
+      return typeof window !== 'undefined' && window.localStorage?.getItem('cham_su_teacher_walkthrough_seen_v1') === '1';
+    } catch {
+      return false;
+    }
+  });
   const close = () => setMenu(null);
   const toolsRef = useDismiss(menu === 'tools', close);
   const userRef = useDismiss(menu === 'user', close);
@@ -121,28 +133,54 @@ function Header() {
     enablePracticeHub: isFeatureEnabled('enablePracticeHub'),
     enableTeacherCopilot: isFeatureEnabled('enableTeacherCopilot')
   });
+  // Keep a single unified "Hướng dẫn" spotlight button in Teacher mode (never duplicate a /guide nav link beside it).
+  const desktopNav = user.role === 'teacher' ? nav.filter((item) => item.to !== '/guide') : nav;
 
   return (
-    <header id="main-header" className="app-header">
-      <div className="mx-auto flex h-16 max-w-[90rem] items-center gap-3 px-4">
-        <Link to={hub} className="flex shrink-0 items-center gap-3 no-underline" aria-label="Chạm Sử, về trang chính">
-          <img src={LOGO} alt="" width={40} height={40} className="h-10 w-10 shrink-0 object-contain" />
-          <span className="font-heading text-xl font-bold whitespace-nowrap text-[#e8c26b]">Chạm Sử</span>
-        </Link>
-        <nav className="ml-2 hidden items-center gap-1 min-[78rem]:flex" aria-label="Điều hướng chính">
-          {nav.map((item) => (
-            <Link
-              key={item.to}
-              to={item.to}
-              className="nav-link inline-flex min-h-[44px] items-center"
-              activeOptions={{ exact: false, includeSearch: false }}
-            >
-              {item.label}
-            </Link>
-          ))}
-        </nav>
-        <div className="relative ml-auto flex shrink-0 items-center gap-1">
-          <div ref={toolsRef}>
+    <>
+      <header id="main-header" className="app-header">
+        <div className="mx-auto flex h-16 max-w-[90rem] items-center gap-3 px-4">
+          <Link to={hub} className="flex shrink-0 items-center gap-3 no-underline" aria-label="Chạm Sử, về trang chính">
+            <img src={LOGO} alt="" width={40} height={40} className="h-10 w-10 shrink-0 object-contain" />
+            <span className="font-heading text-xl font-bold whitespace-nowrap text-[#e8c26b]">Chạm Sử</span>
+          </Link>
+          <nav className="ml-2 hidden items-center gap-1 min-[78rem]:flex" aria-label="Điều hướng chính">
+            {desktopNav.map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                className="nav-link inline-flex min-h-[44px] items-center"
+                activeOptions={{ exact: false, includeSearch: false }}
+              >
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+          <div className="relative ml-auto flex shrink-0 items-center gap-1">
+            {user.role === 'teacher' && (
+              <button
+                type="button"
+                id="btn-teacher-walkthrough"
+                className="header-tool relative"
+                aria-label="Hướng dẫn sử dụng giao diện giáo viên"
+                aria-expanded={walkthroughOpen}
+                title="Hướng dẫn sử dụng giao diện giáo viên"
+                onClick={() => {
+                  setMenu(null);
+                  setWalkthroughOpen(true);
+                }}
+              >
+                <HelpCircle size={18} aria-hidden="true" />
+                <span className="hidden sm:inline">Hướng dẫn</span>
+                {!walkthroughSeen && (
+                  <span
+                    className="absolute right-1.5 top-2 h-2 w-2 rounded-full bg-[#C8A96A]"
+                    aria-hidden="true"
+                  />
+                )}
+              </button>
+            )}
+            <div ref={toolsRef}>
             <button type="button" className="header-tool" aria-label="Tuỳ chọn" aria-expanded={menu === 'tools'} aria-haspopup="true" onClick={() => setMenu(menu === 'tools' ? null : 'tools')}>
               <Icon name="sliders" /> <span className="hidden sm:inline">Tuỳ chọn</span>
             </button>
@@ -207,6 +245,17 @@ function Header() {
         </div>
       </div>
     </header>
+      {user.role === 'teacher' && walkthroughOpen && (
+        <Suspense fallback={null}>
+          <LazyTeacherUiWalkthrough
+            onClose={() => {
+              setWalkthroughOpen(false);
+              setWalkthroughSeen(true);
+            }}
+          />
+        </Suspense>
+      )}
+    </>
   );
 }
 

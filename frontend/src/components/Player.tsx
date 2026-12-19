@@ -20,9 +20,6 @@ import { DongSonWatermark, Icon } from './ui';
 const LazyFallback2DScene = lazy(() =>
   import('./Fallback2DScene').then((m) => ({ default: m.Fallback2DScene }))
 );
-const LazyProceduralPovPlayer = lazy(() =>
-  import('./ProceduralPovPlayer').then((m) => ({ default: m.ProceduralPovPlayer }))
-);
 const LazyTimelinePlayer = lazy(() =>
   import('./TimelinePlayer').then((m) => ({ default: m.TimelinePlayer }))
 );
@@ -136,7 +133,7 @@ type ScenePlayerProps = {
 
 function ViewControls({ scene, prefix, preset }: { scene: SilkMapScene; prefix: string; preset: PresetName }) {
   const [changed, setChanged] = useState(() => scene.isViewChanged());
-  const [orbit, setOrbit] = useState(false);
+  const [orbit, setOrbit] = useState(() => scene.isOrbiting());
   const group = useRef<HTMLDivElement>(null);
   const timer = useRef<number | undefined>(undefined);
 
@@ -144,6 +141,7 @@ function ViewControls({ scene, prefix, preset }: { scene: SilkMapScene; prefix: 
   function sync(remaining = 0, waited = 0) {
     window.clearTimeout(timer.current);
     setChanged(scene.isViewChanged());
+    setOrbit(scene.isOrbiting());
     // keep asking while the view is still easing (capped at ~30 s so a stalled frame loop cannot poll forever)
     if ((remaining || scene.isViewSettling()) && waited < 200) timer.current = window.setTimeout(() => sync(Math.max(0, remaining - 1), waited + 1), 150);
   }
@@ -154,11 +152,13 @@ function ViewControls({ scene, prefix, preset }: { scene: SilkMapScene; prefix: 
     canvas?.addEventListener('pointerup', update);
     canvas?.addEventListener('pointercancel', update);
     canvas?.addEventListener('wheel', update, { passive: true });
+    canvas?.addEventListener('sandtable:viewchange', update);
     return () => {
       window.clearTimeout(timer.current);
       canvas?.removeEventListener('pointerup', update);
       canvas?.removeEventListener('pointercancel', update);
       canvas?.removeEventListener('wheel', update);
+      canvas?.removeEventListener('sandtable:viewchange', update);
     };
   }, [scene]);
 
@@ -166,19 +166,20 @@ function ViewControls({ scene, prefix, preset }: { scene: SilkMapScene; prefix: 
   const buttons = [
     { id: 'rotate-left', label: 'Xoay trái 45°', Glyph: RotateCcw, run: () => scene.rotateBy(-Math.PI / 4) },
     { id: 'rotate-right', label: 'Xoay phải 45°', Glyph: RotateCw, run: () => scene.rotateBy(Math.PI / 4) },
-    { id: 'orbit', label: 'Tự xoay', Glyph: Orbit, run: () => setOrbit(scene.toggleCinematicOrbit()) },
+    { id: 'orbit', label: 'Xoay sa bàn', Glyph: Orbit, run: () => setOrbit(scene.toggleCinematicOrbit()) },
     { id: 'zoom-in', label: 'Phóng to', Glyph: ZoomIn, run: () => scene.zoomStep(0.8) },
     { id: 'zoom-out', label: 'Thu nhỏ', Glyph: ZoomOut, run: () => scene.zoomStep(1.25) },
-    { id: 'reset-view', label: 'Về góc nhìn gốc', Glyph: Scan, run: () => { scene.resetView(); setOrbit(false); } }
+    { id: 'reset-view', label: 'Về góc nhìn ban đầu', Glyph: Scan, run: () => { scene.resetView(); setOrbit(false); } }
   ];
   return (
     <div ref={group} className="scene-tools" role="group" aria-label="Điều chỉnh sa bàn">
       <div className="flex flex-wrap justify-center gap-1">
         {buttons.map(({ id, label, Glyph, run }) => (
           <button type="button" key={id} id={`btn-${id}-${prefix}`} aria-label={label} title={label}
+            data-sandtable-action={id === 'orbit' ? 'toggle-rotate' : id === 'reset-view' ? 'reset-view' : undefined}
             disabled={firstPerson || (id === 'reset-view' && !changed)}
             aria-pressed={id === 'orbit' ? orbit : undefined}
-            className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-lg px-2 text-xs font-semibold enabled:hover:bg-silk disabled:opacity-50 aria-pressed:bg-lacquer aria-pressed:text-white"
+            className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-lg px-2 text-xs font-semibold enabled:hover:bg-silk disabled:opacity-50 aria-pressed:bg-[#C8A96A] aria-pressed:text-[#0A2920]"
             onClick={() => { run(); sync(8); }}>
             <Glyph size={18} aria-hidden="true" />
             {(id === 'orbit' || id === 'reset-view') && label}
@@ -202,6 +203,7 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
   const [preset, setPreset] = useState<PresetName>('overview');
   const [infoOpen, setInfoOpen] = useState(false);
   const [fullscreen, setFullscreen] = useState(false);
+
   const frameRef = useRef<HTMLDivElement>(null);
   const sections = lesson.sections ?? [];
   const totalSeconds = computeLessonDuration(sections);
@@ -281,26 +283,32 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
               onScene?.(s);
             }}
           />
-          <button
-            type="button"
-            className="absolute right-2.5 top-2.5 z-10 grid h-8 w-8 place-items-center rounded-full border border-[var(--bronze)] bg-card/90 text-ink shadow-sm transition-colors hover:bg-card"
-            aria-label="Lưu ý về sa bàn mô phỏng"
-            aria-expanded={infoOpen}
-            onClick={() => setInfoOpen((v) => !v)}
+          <div
+            className="absolute right-2.5 top-2.5 z-10 flex items-center gap-1.5"
+            role="toolbar"
+            aria-label="Công cụ góc nhìn sa bàn 3D"
           >
-            <Icon name="info" className="h-4 w-4" />
-          </button>
-          <button
-            type="button"
-            id={`btn-fullscreen-${prefix}`}
-            className="absolute right-12 top-2.5 z-10 grid h-8 w-8 place-items-center rounded-full border border-[var(--bronze)] bg-card/90 text-ink shadow-sm transition-colors hover:bg-card"
-            aria-label={fullscreen ? 'Thoát toàn màn hình' : 'Toàn màn hình sa bàn (phím F)'}
-            aria-pressed={fullscreen}
-            title="Toàn màn hình (F)"
-            onClick={toggleFullscreen}
-          >
-            <Icon name="screen" className="h-4 w-4" />
-          </button>
+            <button
+              type="button"
+              id={`btn-fullscreen-${prefix}`}
+              className="grid min-h-[44px] min-w-[44px] place-items-center rounded-full border border-[var(--bronze)] bg-card/95 text-ink shadow-sm transition-colors hover:bg-card"
+              aria-label={fullscreen ? 'Thoát toàn màn hình' : 'Toàn màn hình sa bàn (phím F)'}
+              aria-pressed={fullscreen}
+              title="Toàn màn hình (F)"
+              onClick={toggleFullscreen}
+            >
+              <Icon name="screen" className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
+              className="grid min-h-[44px] min-w-[44px] place-items-center rounded-full border border-[var(--bronze)] bg-card/95 text-ink shadow-sm transition-colors hover:bg-card"
+              aria-label="Lưu ý về sa bàn mô phỏng"
+              aria-expanded={infoOpen}
+              onClick={() => setInfoOpen((v) => !v)}
+            >
+              <Icon name="info" className="h-4 w-4" />
+            </button>
+          </div>
           {infoOpen && (
             <div className="lesson-scene-popover" role="dialog" aria-label="Lưu ý mô phỏng">
               <button type="button" className="lesson-scene-popover-close" aria-label="Đóng" onClick={() => setInfoOpen(false)}>×</button>
@@ -545,8 +553,6 @@ function useAdaptiveTier(): HardwareTier {
 
 export function Player({ lesson, ...rest }: PlayerProps) {
   const tier = useAdaptiveTier();
-  const motionOpt = isFeatureEnabled('enableMotionOptimization');
-  const [showProceduralPov, setShowProceduralPov] = useState(false);
 
   const showcase =
     lesson.id === 'bai-4-chien-tranh-the-gioi-2' && rest.prefix !== 'custom' ? (
@@ -555,39 +561,12 @@ export function Player({ lesson, ...rest }: PlayerProps) {
         title="Sa bàn 3D Chiến tranh thế giới thứ hai (1939–1945)"
         subtitle="Sa bàn 3D bảo tàng · U-47 & SS-212 · Lược đồ 4.4 Xta-lin-grát"
       />
-    ) : lesson.id === 'bai-1-lien-xo' && rest.prefix !== 'custom' ? (
-      <InteractiveShowcaseFrame
-        src="./storytime/bai-1-nuoc-nga-va-lien-xo/index.html"
-        title="Video kể chuyện — Bài 1: Nước Nga và Liên Xô (1918–1945)"
-        subtitle="Hoạt hình kể chuyện POV (Nhân vật A-lếch-xây · 5 Chương × 3 Nhịp · Giọng kể tiếng Việt)"
-      />
     ) : null;
-
-  const povToggle = motionOpt && rest.prefix !== 'custom' ? (
-    <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[#0A2920]/20 bg-white px-3.5 py-2 text-xs">
-      <span className="font-medium text-[#0A2920]">
-        Nghe kể chuyện theo từng cảnh
-      </span>
-      <button
-        type="button"
-        className="rounded-md bg-[#0A2920] px-3 py-1 font-semibold text-white hover:bg-[#144234]"
-        onClick={() => setShowProceduralPov((v) => !v)}
-      >
-        {showProceduralPov ? 'Ẩn lời kể' : 'Mở lời kể'}
-      </button>
-    </div>
-  ) : null;
 
   if (isTimelineMode(lesson) || !lesson.simulation || !lesson.factions) {
     return (
       <>
         {showcase}
-        {povToggle}
-        {showProceduralPov && (
-          <Suspense fallback={<PlayerModeSkeleton label="Đang tải lời kể…" />}>
-            <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
-          </Suspense>
-        )}
         <Suspense fallback={<PlayerModeSkeleton label="Đang tải trục thời gian tương tác…" />}>
           <LazyTimelinePlayer lesson={lesson} {...rest} />
         </Suspense>
@@ -599,12 +578,6 @@ export function Player({ lesson, ...rest }: PlayerProps) {
     return (
       <>
         {showcase}
-        {povToggle}
-        {showProceduralPov && (
-          <Suspense fallback={<PlayerModeSkeleton label="Đang tải lời kể…" />}>
-            <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
-          </Suspense>
-        )}
         <Suspense fallback={<PlayerModeSkeleton label="Đang tải sa bàn 2D nhẹ cho máy cấu hình thấp…" />}>
           <LazyFallback2DScene
             lesson={{
@@ -626,12 +599,6 @@ export function Player({ lesson, ...rest }: PlayerProps) {
   return (
     <>
       {showcase}
-      {povToggle}
-      {showProceduralPov && (
-        <Suspense fallback={<PlayerModeSkeleton label="Đang tải lời kể…" />}>
-          <LazyProceduralPovPlayer lessonId={lesson.id} title={lesson.title} />
-        </Suspense>
-      )}
       <ScenePlayer
         tier={tier === 2 ? 2 : 1}
         lesson={{

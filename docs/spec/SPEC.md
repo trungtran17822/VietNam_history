@@ -143,7 +143,7 @@ frontend/
   src/content/lessons one JSON per lesson, loaded lazily
   src/scene/          silk-map.ts (the only three.js import, lazy chunk), artwork.ts, sprites/
   src/styles.css      Tailwind theme tokens and component classes
-  public/             local Noto woff2, logo
+  public/             local woff2 fonts (Lora, Be Vietnam Pro, Source Serif 4), logo
   data/sources.json   source catalogue (not loaded by code)
 ```
 
@@ -412,7 +412,7 @@ the map. No analytics, no user geolocation, nothing taken from GeoGnos.
 The public history exhibition is served at `/` and links to role-based demo sign-in at `/classroom.html`. The classroom shows the role permissions before sign-in and provides a button to fill the sample credentials. Existing lesson and atlas hash links keep their route and query when forwarded to the classroom.
 
 ### Update 2026-12-17 (teacher UX, sa bàn orbit, NamMinh voice)
-- One font system: `--font-heading` and `--font-content` (Noto Serif), `--font-body` (Noto Sans); see DESIGN.md Typography.
+- One font system: `--font-heading` (Lora), `--font-body` (Be Vietnam Pro), `--font-article`/`--font-content` (Source Serif 4); see DESIGN.md Typography.
 - The main bar is sticky and no longer overflows while scrolling; the atlas no longer has the "Toàn đồ" lightbox (the OSM credit stays).
 - Sa bàn: left-drag orbits 360° and tilts, wheel/pinch zooms, right-drag or Shift-drag pans; buttons for turn left/right, auto-orbit, zoom and "Về góc nhìn gốc" (original view).
 - Teacher assistant: a popup agent (`TeacherAssistant`, deterministic, offline) that answers "what does this button do", opens lessons, the atlas and the exam tool; `#/guide` is the teacher manual (one topic per button/area, shared with the agent).
