@@ -212,7 +212,7 @@
 .assistant-thinking i { background: currentColor; width: 7px; height: 7px; border-radius: 50%; opacity: .6; }
 .assistant-caret { display: inline-block; width: 2px; height: 1.05em; margin-left: 2px; vertical-align: text-bottom; background: var(--color-ink); }
 .assistant-live-tools { display: flex; margin-top: 8px; }
-.assistant-live-tools button { min-height: 36px; padding-inline: 12px; font-size: .8125rem; color: var(--color-ink); border: 1px solid var(--color-rule); border-radius: 8px; background: var(--color-paper); }
+.assistant-live-tools button { min-height: 44px; padding-inline: 12px; font-size: .8125rem; color: var(--color-ink); border: 1px solid var(--color-rule); border-radius: 8px; background: var(--color-paper); }
 
 .assistant-panel .assistant-action {
   width: 100%;
@@ -251,7 +251,7 @@
 .assistant-prompts p { margin-bottom: 8px; color: var(--color-muted); font-size: .8125rem; font-weight: 600; }
 .assistant-prompts > div { display: flex; flex-wrap: wrap; gap: 8px; }
 .assistant-prompts button {
-  min-height: 40px;
+  min-height: 44px;
   padding: 6px 14px;
   text-align: left;
   color: var(--color-ink);
