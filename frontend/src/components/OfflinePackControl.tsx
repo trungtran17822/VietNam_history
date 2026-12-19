@@ -6,6 +6,7 @@
  *   and displays `LAN Offline (IndexedDB)`.
  * Styled in Chạm Sử `#0A2920` deep forest green & crisp white.
  */
+import { Icon } from './ui';
 import { useEffect, useState } from 'react';
 import { isFeatureEnabled } from '../config/featureFlags';
 import {
@@ -27,7 +28,7 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
   useEffect(() => {
     if (!enabled) return;
     let mounted = true;
-    const modeLabel = getOfflineStorageMode() === 'lan_indexeddb' ? 'LAN Offline (IndexedDB)' : 'PWA Cache';
+    const modeLabel = getOfflineStorageMode() === 'lan_indexeddb' ? 'Lưu qua mạng nội bộ' : 'Lưu trên trình duyệt';
     getOfflinePackStatus(lessonId)
       .then((existing) => {
         if (!mounted) return;
@@ -52,7 +53,7 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
 
   const handleDownload = async () => {
     setBusy(true);
-    const modeLabel = isLanIndexedDb ? 'LAN Offline (IndexedDB)' : 'PWA Cache';
+    const modeLabel = isLanIndexedDb ? 'Lưu qua mạng nội bộ' : 'Lưu trên trình duyệt';
     reportMotionMetrics({ offlineCacheStatus: `Đang tải & kiểm SHA-256 (${modeLabel})…` });
     try {
       const baseUrl = `${import.meta.env.BASE_URL}compiled`;
@@ -65,7 +66,7 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
       reportMotionMetrics({
         offlineCacheStatus:
           result.status === 'ready'
-            ? `${result.storageMode === 'lan_indexeddb' ? 'LAN Offline (IndexedDB)' : 'Sẵn sàng'} (${Math.round(result.totalBytes / 1024)} KB · SHA-256 OK)`
+            ? `${result.storageMode === 'lan_indexeddb' ? 'Đã lưu qua mạng nội bộ' : 'Sẵn sàng ngoại tuyến'} (${Math.round(result.totalBytes / 1024)} KB, đã kiểm tra đủ)`
             : result.status
       });
     } catch (err) {
@@ -128,8 +129,9 @@ export function OfflinePackControl({ lessonId }: { lessonId: string }) {
           ? 'Tải bài học, Atlas và mục tìm kiếm qua mạng nội bộ'
           : 'Tải bài học để dùng ngoại tuyến'
       }
-      className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#C8A96A]/75 bg-[#F7F3EA] px-3.5 py-2 text-xs font-semibold text-[#0A2920] transition-colors hover:bg-[#E6C77A] disabled:opacity-60"
+      className="btn btn-secondary disabled:opacity-60"
     >
+      <Icon name="download" />
       {busy ? 'Đang kiểm tra…' : isLanIndexedDb ? 'Lưu qua mạng nội bộ' : 'Lưu học ngoại tuyến'}
     </button>
   );

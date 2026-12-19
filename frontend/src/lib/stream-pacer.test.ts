@@ -1,40 +1,48 @@
 import { describe, expect, it } from 'vitest';
-import { BASE_CHARS_PER_SECOND, pacedLength, safeCut } from './stream-pacer';
+import { BASE_CHARS_PER_SECOND, MAX_LAG_SECONDS, pacedLength, safeCut } from './stream-pacer';
+
+/** Reveals `text` (all of it already arrived) frame by frame, like the view does; returns the time it took in ms. */
+function revealTime(text: string, frameMs = 16) {
+  let shown = 0;
+  let ms = 0;
+  while (shown < text.length && ms < 60000) {
+    shown = pacedLength(shown, text.length, frameMs, text[Math.floor(shown) - 1] ?? '');
+    ms += frameMs;
+  }
+  return ms;
+}
 
 describe('pacedLength', () => {
-  it('reveals at a steady pace when the stream is ahead', () => {
-    const next = pacedLength(0, 80, 100); // a small backlog: plain pace, 100 ms
-    expect(next).toBe(Math.round(BASE_CHARS_PER_SECOND * 0.1));
+  it('types at a calm, steady pace (fractional, not one character per frame)', () => {
+    const next = pacedLength(0, 80, 100);
+    expect(next).toBeCloseTo(BASE_CHARS_PER_SECOND * 0.1, 5);
+    expect(pacedLength(0, 80, 16)).toBeLessThan(1); // 60 fps must not mean 60 characters per second
   });
 
   it('never passes what has arrived and never goes backwards', () => {
     expect(pacedLength(5, 8, 5000)).toBe(8);
     expect(pacedLength(8, 8, 16)).toBe(8);
     expect(pacedLength(9, 8, 16)).toBe(8);
+    expect(pacedLength(3, 8, 0)).toBe(3);
   });
 
-  it('speeds up on a big backlog and clears it in about two seconds', () => {
-    let shown = 0;
-    let ms = 0;
-    while (shown < 600 && ms < 10000) {
-      shown = pacedLength(shown, 600, 16);
-      ms += 16;
-    }
-    expect(ms).toBeLessThan(2600);
+  it('a short answer reads like typing, not a pop-up', () => {
+    const answer = 'Dạ, thầy/cô bấm vào nút Atlas ở thanh trên cùng để mở bản đồ Việt Nam ạ. '.repeat(3); // ≈ 220 chars
+    const ms = revealTime(answer);
+    expect(ms).toBeGreaterThan(4000);
+    expect(ms).toBeLessThan(8000);
   });
 
-  it('hurries once the stream has ended', () => {
-    let shown = 0;
-    let ms = 0;
-    while (shown < 300 && ms < 10000) {
-      shown = pacedLength(shown, 300, 16, true);
-      ms += 16;
-    }
-    expect(ms).toBeLessThan(1200);
+  it('pauses briefly after punctuation', () => {
+    const plain = pacedLength(10, 100, 100, 'a');
+    expect(pacedLength(10, 100, 100, '.') - 10).toBeLessThan((plain - 10) / 3);
+    expect(pacedLength(10, 100, 100, ',') - 10).toBeLessThan(plain - 10);
   });
 
-  it('always makes progress, even for a tiny time step', () => {
-    expect(pacedLength(0, 10, 1)).toBe(1);
+  it('speeds up gently on a big backlog, so a long answer never trails for long', () => {
+    expect(pacedLength(0, 1000, 1000)).toBeCloseTo(1000 / MAX_LAG_SECONDS, 5);
+    const ms = revealTime('x'.repeat(900));
+    expect(ms).toBeLessThan(13000); // ≈ 4·ln(900/180) + 180/45 ≈ 10.4 s
   });
 });
 

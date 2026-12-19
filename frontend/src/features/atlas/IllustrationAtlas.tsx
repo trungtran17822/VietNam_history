@@ -470,6 +470,9 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
 
       {/* Top-Left Floating Collapsible Giấy Dó Search & Filter Drawer */}
       {!drawerOpen ? (
+        <>
+        {/* The page keeps its title for screen readers while the search panel is folded away. */}
+        <h1 className="sr-only">Atlas Việt Nam</h1>
         <button
           type="button"
           className="absolute left-3 top-3 z-[var(--z-atlas-popover)] inline-flex min-h-[44px] items-center gap-2 rounded-full border-2 border-[#C59B47] bg-[#F7F2E7] px-4 py-2.5 text-sm font-bold text-ink shadow-xl ring-1 ring-[#C59B47]/40 transition-transform hover:scale-[1.02] sm:left-4 sm:top-4"
@@ -480,6 +483,7 @@ export function IllustrationAtlas({ search, onSearch }: { search: AtlasSearch; o
           <Icon name="search" className="h-4 w-4 text-[#8C6A2E]" />
           <span>Tra cứu</span>
         </button>
+        </>
       ) : (
         <aside
           aria-label="Tra cứu và lọc địa danh"

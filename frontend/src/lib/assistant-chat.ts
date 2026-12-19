@@ -105,7 +105,9 @@ export function closeOpenMarkup(text: string): string {
   let out = text;
   if ((out.match(/\*\*/g) ?? []).length % 2) out = out.slice(0, out.lastIndexOf('**')) + out.slice(out.lastIndexOf('**') + 2);
   if ((out.match(/`/g) ?? []).length % 2) out = out.slice(0, out.lastIndexOf('`')) + out.slice(out.lastIndexOf('`') + 1);
-  return out.endsWith('*') && !out.endsWith('**') ? out.slice(0, -1) : out;
+  out = out.endsWith('*') && !out.endsWith('**') ? out.slice(0, -1) : out;
+  // A list marker still being typed ("2", "2.", "-") would show as a stray paragraph, then jump into the list.
+  return out.replace(/(^|\n)[ \t]*(\d{1,2}\.?|[-*•])[ \t]*$/, '$1');
 }
 
 // ---------- typing effect ----------

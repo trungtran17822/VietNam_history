@@ -391,7 +391,7 @@ function PracticeHubPage() {
                   className={`flex items-center gap-2.5 rounded-xl border px-3 py-2.5 transition-colors ${
                     unlocked
                       ? 'border-[#E6C77A]/60 bg-[#E6C77A]/15 text-white'
-                      : 'border-white/10 bg-white/5 text-white/55'
+                      : 'border-white/10 bg-white/5 text-white/80'
                   }`}
                 >
                   <span
@@ -405,7 +405,7 @@ function PracticeHubPage() {
                     <p className={`truncate text-xs font-bold ${unlocked ? 'text-white' : 'text-white/70'}`}>
                       {badge.title}
                     </p>
-                    <p className="line-clamp-1 text-[11px] opacity-80">{badge.description}</p>
+                    <p className="line-clamp-2 text-[11px]">{badge.description}</p>
                   </div>
                 </div>
               );
