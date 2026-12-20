@@ -93,6 +93,8 @@
   --scene-rock: #949f91;
   --scene-scorch: #897568;
   --scene-snow: #f3f1e6;
+  --scene-dawn-tint: #ffb98a;
+  --scene-night-tint: #7f98d4;
   --bronze: #C59B47;
   --bronze-line: rgb(197 155 71 / 0.4);
 
@@ -243,10 +245,22 @@
   .scene-tools { max-width: 100%; padding: 6px; color: var(--color-ink); background: var(--color-card); }
   .scene-tools button[aria-pressed="true"]:hover { background: var(--color-lacquer-deep); }
   @container (min-width: 42rem) {
+    /* Over the table the toolbar is a compact row of icons that sits back until it is pointed at; the hint and the
+       two long button names appear on hover or focus, so it never hides the places on the map. */
     .scene-tools {
       position: absolute; top: 12px; left: 12px; z-index: 5; max-width: calc(100% - 8rem);
-      border: 1px solid var(--bronze-line); border-radius: 10px;
-      background: color-mix(in srgb, var(--color-card) 96%, transparent);
+      border: 1px solid var(--bronze-line); border-radius: 10px; padding: 3px;
+      background: color-mix(in srgb, var(--color-card) 94%, transparent);
+      opacity: 0.78; transition: opacity var(--dur-state) var(--ease);
+    }
+    .scene-tools:hover, .scene-tools:focus-within { opacity: 1; }
+    .scene-tools .scene-tool-label { display: none; }
+    .scene-tools:hover .scene-tool-label, .scene-tools:focus-within .scene-tool-label { display: inline; }
+    .scene-tools .scene-tools-hint { display: none; }
+    .scene-tools:hover .scene-tools-hint, .scene-tools:focus-within .scene-tools-hint {
+      display: block; position: absolute; top: calc(100% + 6px); left: 0; width: max-content; max-width: 22rem; text-align: left;
+      padding: 6px 10px; border: 1px solid var(--bronze-line); border-radius: 8px; background: var(--color-card);
+      box-shadow: 0 4px 14px color-mix(in srgb, var(--color-ink) 22%, transparent);
     }
   }
   .player-frame.is-fullscreen .scene-stage { display: flex; flex: 1; min-height: 0; }
@@ -306,10 +320,34 @@
     left: 50%;
     top: 100%;
     width: 1px;
-    height: 12px;
+    height: var(--lead, 12px);
     background: #C59B47;
     transform: translateX(-50%);
   }
+  /* The point a label stands for: a small ringed dot, joined to the label by its leader line. */
+  .lesson-scene-anchor {
+    position: absolute; width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px; border-radius: 50%;
+    background: #C59B47; border: 1.5px solid rgba(247, 242, 231, 0.95); box-shadow: 0 0 0 1px rgba(30, 24, 18, 0.35);
+    pointer-events: none; display: none;
+  }
+  /* Legend keys (arrow and dashes) and the compass with its scale bar (scene/labels.ts). */
+  .lesson-scene-key { width: 1.7rem; height: 0.7rem; color: var(--color-action); flex: none; }
+  .lesson-scene-keys { gap: 2px 14px; }
+  .lesson-scene-legend.is-narrow .lesson-scene-keys { display: none; }
+  .lesson-scene-compass {
+    position: absolute; right: 10px; bottom: 8px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px;
+    pointer-events: none; color: var(--color-ink);
+  }
+  .lesson-scene-rose-wrap {
+    position: relative; width: 3.1rem; height: 3.1rem; border-radius: 50%;
+    background: color-mix(in srgb, var(--silk-light) 88%, transparent); box-shadow: 0 1px 4px rgba(30, 24, 18, 0.25);
+    transition: transform 160ms var(--ease);
+  }
+  .lesson-scene-rose { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .lesson-scene-north { position: absolute; left: 50%; top: -0.55rem; transform: translateX(-50%); font-size: 0.75rem; font-weight: 800; line-height: 1; color: var(--color-action); text-shadow: 0 0 3px var(--silk-light), 0 0 3px var(--silk-light); }
+  .lesson-scene-scale { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; font-size: 0.6875rem; font-weight: 600; background: color-mix(in srgb, var(--silk-light) 88%, transparent); padding: 3px 7px 4px; border-radius: 4px; }
+  .lesson-scene-scale-bar { display: block; height: 5px; border: 1.5px solid var(--color-ink); border-top: 0; min-width: 30px; }
+  @media (prefers-reduced-motion: reduce) { .lesson-scene-rose-wrap { transition: none; } }
   .lesson-scene-caveat { position: absolute; left: 10px; bottom: 8px; pointer-events: none; font-size: 0.8125rem; color: var(--color-notice-ink); background: color-mix(in srgb, var(--silk-light) 90%, transparent); padding: 2px 8px; border-radius: 4px; max-width: calc(100% - 20px); }
   /* Bottom-left key of the sand table (scene/silk-map.ts): faction swatches, then the caveat. Flat paper, no pointer events. */
   .lesson-scene-legend { position: absolute; left: 10px; bottom: 8px; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; max-width: calc(100% - 20px); pointer-events: none; }
