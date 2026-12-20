@@ -13,6 +13,7 @@ import {
 import { isTimelineMode, type Lesson } from '../lib/lesson-schema';
 import { useDeviceProfile } from '../lib/prefs';
 import { chapterAt, computeLessonDuration, sectionProgress, stageBoundaries } from '../lib/timeline';
+import { usePresence } from '../lib/use-motion';
 import type { PresetName, SilkMapScene } from '../scene/silk-map';
 import type { SceneHandle, TimelineLesson } from './TimelinePlayer';
 import { DongSonWatermark, Icon } from './ui';
@@ -202,6 +203,7 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
   const [playing, setPlaying] = useState(false);
   const [preset, setPreset] = useState<PresetName>('overview');
   const [infoOpen, setInfoOpen] = useState(false);
+  const info = usePresence(infoOpen);
   const [fullscreen, setFullscreen] = useState(false);
 
   const frameRef = useRef<HTMLDivElement>(null);
@@ -309,8 +311,8 @@ export function ScenePlayer({ lesson, prefix, tier = 1, badge, initialProgress =
               <Icon name="info" className="h-4 w-4" />
             </button>
           </div>
-          {infoOpen && (
-            <div className="lesson-scene-popover" role="dialog" aria-label="Lưu ý mô phỏng">
+          {info.present && (
+            <div className="lesson-scene-popover" role="dialog" aria-label="Lưu ý mô phỏng" data-state={info.closing ? 'closing' : 'open'}>
               <button type="button" className="lesson-scene-popover-close" aria-label="Đóng" onClick={() => setInfoOpen(false)}>×</button>
               <strong className="lesson-scene-popover-title">Lưu ý minh họa</strong>
               <p>{lesson.simulationDisclaimer || 'Trang phục và màu sắc chỉ là minh họa, chờ chuyên gia thẩm định. Sa bàn mô phỏng mang tính sư phạm, chưa phải kết luận lịch sử chính thức.'}</p>

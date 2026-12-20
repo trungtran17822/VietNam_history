@@ -242,7 +242,7 @@ function StudentDashboard() {
         )}
       </div>
 
-      <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="stagger mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((lesson) => {
           const run = getStudentRun(lesson.id);
           const progress = getLessonProgress(lesson.id);
@@ -253,7 +253,7 @@ function StudentDashboard() {
           return (
             <article
               key={lesson.id}
-              className="group card flex flex-col overflow-hidden border-[#CDBF9F] bg-[#FBF7EC] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#C8A96A] hover:shadow-[0_12px_28px_rgba(10,41,32,0.12)]"
+              className="group card flex flex-col overflow-hidden border-[#CDBF9F] bg-[#FBF7EC] card-lift"
             >
               <Link
                 to="/lesson/$id"

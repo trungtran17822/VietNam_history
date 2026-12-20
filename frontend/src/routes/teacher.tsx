@@ -168,14 +168,14 @@ function TeacherDashboard() {
         )}
       </div>
 
-      <div id="teacher-lessons-grid" className="mt-5 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+      <div id="teacher-lessons-grid" className="stagger mt-5 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
         {shown.map((lesson) => {
           const chapter = getLessonChapter(lesson);
           const summary = lesson.introSummary || lesson.objectives || lesson.subtitle || 'Chưa có mục tiêu bài học.';
           return (
             <article
               key={lesson.id}
-              className="lesson-manage-card group card flex flex-col overflow-hidden border-[#CDBF9F] bg-[#FBF7EC] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#C8A96A] hover:shadow-[0_12px_28px_rgba(10,41,32,0.12)]"
+              className="lesson-manage-card group card flex flex-col overflow-hidden border-[#CDBF9F] bg-[#FBF7EC] card-lift"
             >
               <Link
                 to="/lesson/$id"
