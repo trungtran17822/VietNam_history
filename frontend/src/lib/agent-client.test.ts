@@ -55,6 +55,35 @@ describe('buildAgentRequest', () => {
   });
 });
 
+describe('buildAgentRequest: grounding', () => {
+  const long = 'Tây Sơn đánh hạ đồn Ngọc Hồi. '.repeat(30);
+  const item = (i: number) => ({ kind: 'lesson' as const, id: `bai-${i}`, title: `Mục ${i}`, snippet: long });
+
+  it('sends at most four excerpts of at most 300 characters', () => {
+    const req = buildAgentRequest(input({ grounding: Array.from({ length: 7 }, (_, i) => item(i)) }));
+    expect(req.context.grounding).toHaveLength(4);
+    expect(req.context.grounding.every((g) => g.snippet.length <= 300)).toBe(true);
+    expect(req.context.grounding[0]).toMatchObject({ kind: 'lesson', id: 'bai-0', title: 'Mục 0' });
+  });
+
+  it('is an empty list by default, so an app question carries no lesson text', () => {
+    expect(buildAgentRequest(input()).context.grounding).toEqual([]);
+  });
+
+  it('stays well under the server body limit with a full context', () => {
+    const lessons = Array.from({ length: 40 }, (_, i) => ({ id: `l-${i}`, title: `Bài ${i} `.repeat(10) }));
+    const body = JSON.stringify(buildAgentRequest(input({ lessons, grounding: Array.from({ length: 4 }, (_, i) => item(i)) })));
+    expect(new TextEncoder().encode(body).length).toBeLessThan(16 * 1024);
+  });
+
+  it('streamAgent posts the grounding to the server', async () => {
+    const fetchImpl = ok([sse('delta', { t: 'Dạ' }), sse('done', {})]);
+    await streamAgent(input({ grounding: [item(1)] }), { onText: () => {}, onAction: () => {} }, { fetchImpl: fetchImpl as unknown as typeof fetch, base: 'http://api.test' });
+    const sent = JSON.parse((fetchImpl.mock.calls[0] as unknown as [string, { body: string }])[1].body);
+    expect(sent.context.grounding[0].id).toBe('bai-1');
+  });
+});
+
 describe('toUiAction', () => {
   it('maps server actions, turning a lesson into its route', () => {
     expect(toUiAction({ kind: 'navigate', to: '/atlas', label: 'Mở Atlas' })).toEqual({ kind: 'navigate', to: '/atlas', label: 'Mở Atlas' });

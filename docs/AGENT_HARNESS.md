@@ -17,6 +17,13 @@ trình duyệt ── POST /api/agent/chat ──► Worker (backend/src/agent.j
 - Chống chèn lệnh: ngữ cảnh nằm trong `<ngu_canh>…</ngu_canh>` như dữ liệu, thẻ giả bị loại; `store:false`; thân yêu cầu ≤ 16 KB, ≤ 10 tin × 600 ký tự, đầu ra ≤ 600 token; giới hạn 20 yêu cầu/phút và 400/ngày cho mỗi địa chỉ (trong bộ nhớ Worker, đặt lại khi deploy).
 - Trải nghiệm phía giao diện: `lib/sse.ts` (đọc SSE), `lib/stream-pacer.ts` (bong bóng "Em đang soạn câu trả lời…" hiện ít nhất 0,7 s, rồi chữ hiện như đang gõ ~45 ký tự/giây, ngừng nhẹ sau dấu câu; chỉ tăng tốc vừa phải khi chữ dồn quá ~4 s đọc; nút **Hiện hết** để xem ngay; giảm chuyển động thì hiện ngay), `lib/agent-client.ts` (gọi, hủy, thời gian chờ, nhớ trạng thái tắt 10 phút), nút **Dừng**, `GET /api/agent/health` để tiêu đề nói đúng chế độ đang chạy.
 
+## Trả lời câu hỏi lịch sử (có nguồn từ bài học)
+
+Có hai đường, và popup ghi nhãn nhỏ dưới mỗi câu trả lời cho biết đường nào đã trả lời (**AI**, **Tra cứu bài học (ngoại tuyến)** hoặc **Hướng dẫn trên máy (ngoại tuyến)**):
+
+- **AI bật**: trình duyệt tra chỉ mục ngữ nghĩa trên máy (`content/compiled/semantic-index.json`, qua `lib/assistant-lookup.ts`, nạp lười) và gửi kèm tối đa 4 đoạn trích (≤ 300 ký tự, có id bài/địa danh) trong `context.grounding`. Worker kiểm tra, cắt, loại thẻ giả (`defang`) và đặt chúng trong khối `<ngu_canh>` dưới mục "TƯ LIỆU TRONG BÀI HỌC". Lời nhắc buộc trả lời đúng câu hỏi, dựa vào tư liệu, nêu tên bài, và nói thật khi bài học không có.
+- **AI tắt hoặc lỗi**: `lib/assistant-router.ts` (`answerOffline`) phân loại câu hỏi. Câu hỏi dùng ứng dụng giữ bộ luật `copilot-agent.ts`; câu hỏi lịch sử đi qua rào chắn của `packages/qa-gateway` (chủ quyền, ngoài chương trình), bộ nhớ đệm FAQ đã duyệt rồi chỉ mục. Kết quả chỉ được dùng khi các từ khóa của câu hỏi (tên người, địa danh, năm) thật sự có trong đoạn trích; nếu không, trợ lý nói rõ là chưa thấy trong các bài học và gợi ý bài liên quan thay vì trả lời lạc đề.
+
 ## Cài đặt
 
 Máy phát triển: tạo `backend/.dev.vars` (đã nằm trong `.gitignore`):
@@ -47,7 +54,7 @@ Chi phí: nên đặt **giới hạn chi tiêu hằng tháng** cho project OpenA
 | `npm run agent:eval` | Offline, model giả (`tests/agent/fake-openai.mjs`). Kiểm tra lời nhắc, bộ lọc dấu hiệu, danh sách hành động, SSE. Nằm trong `npm run test:unit` nên chạy ở CI. |
 | `npm run agent:eval:live` | Gọi OpenAI thật bằng khóa trong `backend/.dev.vars`, in câu trả lời, đo thời gian tới chữ đầu tiên (ngưỡng 4 s) và token đã dùng. Chạy tay trước khi đổi model hoặc lời nhắc. |
 
-Thêm ca mới vào `cases.mjs` khi gặp một câu trả lời sai ngoài thực tế. Mỗi lần sửa lời nhắc (`buildSystemPrompt`) hãy tăng `AGENT.promptVersion` trong `backend/src/agent.js`; phiên bản đi kèm sự kiện `done`.
+Ca có `request.context.grounding` kiểm tra thêm phần tư liệu trong lời nhắc (`promptMustInclude`, `promptMustExclude`, `promptMaxContextTags`). Thêm ca mới vào `cases.mjs` khi gặp một câu trả lời sai ngoài thực tế. Mỗi lần sửa lời nhắc (`buildSystemPrompt`) hãy tăng `AGENT.promptVersion` trong `backend/src/agent.js`; phiên bản đi kèm sự kiện `done`.
 
 Kiểm thử đơn vị: `backend/test/agent.test.js` (proxy, lọc dấu hiệu, giới hạn, lỗi), `frontend/src/lib/{sse,stream-pacer,agent-client}.test.ts`; E2E `tests/e2e/teacher-ui.spec.js`, `tests/e2e/assistant-streaming.spec.js`.
 

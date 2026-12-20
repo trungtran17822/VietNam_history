@@ -71,7 +71,20 @@ test('Dịch vụ AI lỗi thì trợ lý trả lời bằng bộ luật trên m
   await page.keyboard.press('Enter');
   await expect(dialog.getByRole('log')).toContainText('360', { timeout: 15_000 });
   await expect(dialog.getByRole('button', { name: 'Xem trong Hướng dẫn' })).toBeVisible();
-  await expect(dialog.locator('.assistant-status-line')).toContainText('Chế độ cơ bản');
+  await expect(dialog.locator('.assistant-status-line')).toContainText('ngoại tuyến');
+});
+
+test('AI tắt: câu hỏi lịch sử được trả lời từ bài học, có nhãn "Tra cứu bài học (ngoại tuyến)" và liên kết', async ({ page }) => {
+  await serveAgent(page, { status: 503, headers: { ...CORS, 'Content-Type': 'application/json' }, body: '{"error":"agent_unavailable","message":"x"}' });
+  await login(page);
+  await page.getByRole('button', { name: 'Mở trợ lý giảng dạy' }).click();
+  const dialog = page.getByRole('dialog', { name: 'Trợ lý giảng dạy' });
+  await dialog.getByRole('textbox').fill('Quang Trung đánh đồn Ngọc Hồi năm nào?');
+  await page.keyboard.press('Enter');
+  await expect(dialog.getByRole('log')).toContainText('1789', { timeout: 20_000 });
+  await expect(dialog.getByRole('log')).toContainText('Đồn Ngọc Hồi');
+  await expect(dialog.locator('.assistant-mode[data-mode="lookup"]')).toContainText('Tra cứu bài học (ngoại tuyến)');
+  await expect(dialog.getByRole('button', { name: /Mở bài|Xem trên Atlas/ }).first()).toBeVisible();
 });
 
 test('Nút trợ lý nằm trong thanh dọc ở giữa mép phải và cửa sổ thu lại bằng hiệu ứng', async ({ page }) => {
