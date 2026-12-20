@@ -261,7 +261,7 @@ export function DiagnosticReportCard({
                     Câu {idx + 1}
                   </span>
                   <span className="rounded-md bg-[#F7F3EA] px-2.5 py-0.5 font-semibold text-[#0A2920]">
-                    {q.kind === 'short_answer' ? 'Tự luận ngắn (Micro-Rubric)' : q.subject === 'geography' ? 'Địa lý & Atlat' : 'Lịch sử'}
+                    {q.kind === 'short_answer' ? 'Tự luận ngắn' : q.subject === 'geography' ? 'Địa lý & Atlat' : 'Lịch sử'}
                   </span>
                   <span className="text-[#6B6256]">{q.lessonTitle}</span>
                 </div>

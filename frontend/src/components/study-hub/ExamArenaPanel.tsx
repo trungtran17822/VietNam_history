@@ -176,7 +176,7 @@ export function ExamArenaPanel({
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2920]">
-              Đấu trường 5 Đề Mẫu · Thuật toán 40/60 FSRS · 0đ API
+              Đấu trường 5 đề mẫu · Ưu tiên những phần còn yếu
             </p>
             <h2 className="mt-0.5 font-heading text-xl font-bold text-[#0A2920]">
               Mở Phong Bì Đề Ôn Luyện Mới
@@ -517,7 +517,7 @@ export function ExamArenaPanel({
                 return (
                   <li key={q.id}>
                     <strong>Câu {idx + 1}:</strong>{' '}
-                    {q.kind === 'multiple_choice' && okIdx >= 0 ? `Đáp án ${OPTION_LETTERS[okIdx]}` : 'Tự luận Micro-Rubric'} — {q.explanation} ({q.sourceCitation})
+                    {q.kind === 'multiple_choice' && okIdx >= 0 ? `Đáp án ${OPTION_LETTERS[okIdx]}` : 'Tự luận ngắn'} — {q.explanation} ({q.sourceCitation})
                   </li>
                 );
               })}

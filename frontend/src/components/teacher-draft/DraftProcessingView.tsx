@@ -56,7 +56,7 @@ export function DraftProcessingView({
         </span>
         <div className="min-w-0">
           <p className="font-body text-xs font-bold uppercase tracking-wider text-[#0A2920]/75">
-            Đang biên soạn ngoại tuyến · 0đ API
+            Đang biên soạn ngay trên máy
           </p>
           <h2 className="font-heading text-xl font-bold text-[#0A2920]">
             Tự động dựng bản nháp bài giảng

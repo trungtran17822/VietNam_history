@@ -55,7 +55,7 @@
 .aw-expand, .aw-head button, .aw-stage button, .aw-bar button { justify-content: center; gap: 8px; min-height: 44px; min-width: 44px; font-weight: 600; }
 .aw-head .aw-mobile { display: none; }
 .aw-heading, .aw-bar, .aw-count { justify-content: space-between; }
-.aw-heading h1 { color: var(--gold); font-size: clamp(27px, 2.2vw, 34px); letter-spacing: -0.035em; font-weight: 700; }
+.aw-heading h2 { color: var(--gold); font-size: clamp(27px, 2.2vw, 34px); letter-spacing: -0.035em; font-weight: 700; }
 .aw-heading button { margin-right: -10px; color: var(--muted-atlas); }
 .aw-expand { position: absolute; left: 18px; top: 16px; z-index: 2; padding: 0 14px; }
 .aw-head { padding: 16px 20px; border-bottom: 1px solid var(--line-atlas); }

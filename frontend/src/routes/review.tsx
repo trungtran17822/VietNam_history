@@ -328,7 +328,7 @@ function QuickReviewPage() {
         detail:
           dueCount > 0
             ? `${dueCount} câu FSRS đến hạn ôn — luyện ngay 5 câu kèm chữa lỗi Sa bàn & Atlas`
-            : '5 câu FSRS đánh trúng kiến thức sắp quên kèm chữa lỗi Sa bàn & Atlas',
+            : '5 câu ôn đúng phần kiến thức sắp quên, kèm chữa lỗi trên Sa bàn & Atlas',
         actionTab: 'quick' as StudyHubTab
       },
       ...(summaryTask ? [summaryTask] : []),
@@ -416,7 +416,7 @@ function QuickReviewPage() {
           <div className="min-w-0">
             <p className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-[#C8A96A]">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              Trạm Ôn Thi Di Sản · 100% Ngoại tuyến · 0đ API · Zero-PII
+              Trạm ôn thi Di sản · Dùng được cả khi không có mạng
             </p>
             <h1 className="mt-1 font-heading text-2xl font-bold text-white sm:text-3xl">
               Tổng hợp &amp; Luyện đề
@@ -426,11 +426,11 @@ function QuickReviewPage() {
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-[#C8A96A]/60 bg-white/10 px-3 py-1 font-body font-bold text-[#E6C77A]">
               <Flame className="h-3.5 w-3.5" aria-hidden="true" />
-              Streak {hubState.retention.streakDays} ngày
+              Chuỗi {hubState.retention.streakDays} ngày học
             </span>
             <span className="inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-white/20 bg-white/8 px-3 py-1 font-semibold text-white">
               <Shield className="h-3.5 w-3.5 text-[#C8A96A]" aria-hidden="true" />
-              {hubState.retention.freezeShieldAvailable ? 'Khiên bảo lưu sẵn sàng' : 'Đã dùng Khiên tuần này'}
+              {hubState.retention.freezeShieldAvailable ? 'Còn lượt nghỉ giữ chuỗi' : 'Đã dùng lượt nghỉ tuần này'}
             </span>
             <span className="inline-flex min-h-[38px] items-center rounded-full border border-[#C8A96A]/60 bg-[#C8A96A]/20 px-3 py-1 font-body font-bold text-white">
               Đã mở {usedExamsCount}/{MAX_STUDENT_EXAMS} đề mẫu
@@ -654,7 +654,7 @@ function QuickReviewPage() {
       {edgeAiEnabled && (
         <section className="mt-5 rounded-xl border border-[#0A2920]/20 bg-white p-4 shadow-sm" aria-label="Tra cứu tri thức nhanh bằng Edge-AI Worker">
           <label htmlFor="review-semantic-q" className="text-xs font-semibold text-[#0A2920]">
-            Tra cứu nhanh trên Knowledge Graph (Dedicated Web Worker · Int8 Index · 0đ API)
+            Tra cứu nhanh kiến thức (chạy ngay trên máy)
           </label>
           <div className="relative mt-2">
             <Icon name="search" className="icon pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 muted" />
@@ -709,7 +709,7 @@ function QuickReviewPage() {
       {/* Main 5-Question FSRS Review Card */}
       <section className="mt-6 rounded-2xl border-2 border-[#0A2920]/20 bg-white p-6 shadow-sm">
         {loading ? (
-          <p className="py-8 text-center text-sm muted">Đang tải phiên ôn tập FSRS từ dữ liệu biên dịch…</p>
+          <p className="py-8 text-center text-sm muted">Đang tải phiên ôn tập…</p>
         ) : finished ? (
           <div className="py-4 text-center">
             <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">Hoàn thành phiên 5 phút</p>
@@ -790,7 +790,7 @@ function QuickReviewPage() {
               >
                 <p className="text-sm font-bold">
                   {pickedOption.isCorrect
-                    ? 'Chính xác! Lịch ôn tập FSRS đã giãn khoảng cách nhớ cho nút kiến thức này.'
+                    ? 'Chính xác! Lần ôn tới của phần kiến thức này sẽ được giãn ra.'
                     : 'Chưa chính xác — Hệ thống đã đánh dấu ưu tiên ôn lại nút kiến thức này.'}
                 </p>
                 {pickedOption.explanation && <p className="mt-1 text-sm leading-relaxed">{pickedOption.explanation}</p>}

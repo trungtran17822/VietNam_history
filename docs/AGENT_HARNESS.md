@@ -15,7 +15,7 @@ trình duyệt ── POST /api/agent/chat ──► Worker (backend/src/agent.j
 - Trình duyệt chỉ thấy bốn loại sự kiện: `delta {t}`, `action {kind, to|lessonId|topicId, label}`, `done {model, promptVersion, usage}`, `error {message}`. Lỗi trước khi stream là JSON + mã HTTP (503 `agent_unavailable`, 429 `agent_busy`/`rate_limited`, 413, 400, 502). Lời lỗi của nhà cung cấp không bao giờ được chuyển tiếp.
 - **Hành động** (mở trang, mở bài, mở mục hướng dẫn) là dòng `[[trang|/atlas|Mở Atlas]]` ở cuối câu trả lời. Worker lọc chúng khỏi dòng chữ và chỉ chấp nhận đích có trong ngữ cảnh trình duyệt gửi lên (trang trong danh sách trắng, id bài và id mục hướng dẫn có thật), tối đa 2.
 - Chống chèn lệnh: ngữ cảnh nằm trong `<ngu_canh>…</ngu_canh>` như dữ liệu, thẻ giả bị loại; `store:false`; thân yêu cầu ≤ 16 KB, ≤ 10 tin × 600 ký tự, đầu ra ≤ 600 token; giới hạn 20 yêu cầu/phút và 400/ngày cho mỗi địa chỉ (trong bộ nhớ Worker, đặt lại khi deploy).
-- Trải nghiệm phía giao diện: `lib/sse.ts` (đọc SSE), `lib/stream-pacer.ts` (chữ hiện đều ~70 ký tự/giây, bắt kịp khi dồn), `lib/agent-client.ts` (gọi, hủy, thời gian chờ, nhớ trạng thái tắt 10 phút), nút **Dừng**, `GET /api/agent/health` để tiêu đề nói đúng chế độ đang chạy.
+- Trải nghiệm phía giao diện: `lib/sse.ts` (đọc SSE), `lib/stream-pacer.ts` (bong bóng "Em đang soạn câu trả lời…" hiện ít nhất 0,7 s, rồi chữ hiện như đang gõ ~45 ký tự/giây, ngừng nhẹ sau dấu câu; chỉ tăng tốc vừa phải khi chữ dồn quá ~4 s đọc; nút **Hiện hết** để xem ngay; giảm chuyển động thì hiện ngay), `lib/agent-client.ts` (gọi, hủy, thời gian chờ, nhớ trạng thái tắt 10 phút), nút **Dừng**, `GET /api/agent/health` để tiêu đề nói đúng chế độ đang chạy.
 
 ## Cài đặt
 
@@ -49,7 +49,7 @@ Chi phí: nên đặt **giới hạn chi tiêu hằng tháng** cho project OpenA
 
 Thêm ca mới vào `cases.mjs` khi gặp một câu trả lời sai ngoài thực tế. Mỗi lần sửa lời nhắc (`buildSystemPrompt`) hãy tăng `AGENT.promptVersion` trong `backend/src/agent.js`; phiên bản đi kèm sự kiện `done`.
 
-Kiểm thử đơn vị: `backend/test/agent.test.js` (proxy, lọc dấu hiệu, giới hạn, lỗi), `frontend/src/lib/{sse,stream-pacer,agent-client}.test.ts`; E2E `tests/e2e/teacher-ui.spec.js`.
+Kiểm thử đơn vị: `backend/test/agent.test.js` (proxy, lọc dấu hiệu, giới hạn, lỗi), `frontend/src/lib/{sse,stream-pacer,agent-client}.test.ts`; E2E `tests/e2e/teacher-ui.spec.js`, `tests/e2e/assistant-streaming.spec.js`.
 
 ## Quy tắc giữ nguyên
 

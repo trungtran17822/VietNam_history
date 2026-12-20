@@ -4,7 +4,7 @@ import {
 import { memo, useEffect, useEffectEvent, useRef, useState } from 'react';
 import { closeOpenMarkup, parseBlocks, plainText, type ChatTurn, type Inline } from '../../lib/assistant-chat';
 import type { AgentAction } from '../../lib/copilot-agent';
-import { pacedLength, safeCut } from '../../lib/stream-pacer';
+import { MIN_THINKING_MS, pacedLength, safeCut } from '../../lib/stream-pacer';
 import { TEACHER_HELP_TOPICS } from '../../lib/teacher-help';
 
 const pageLabels: Record<string, string> = {
@@ -86,33 +86,51 @@ type LiveProps = {
 };
 
 export function LiveMessage({ question, text, done, onStop, onSettled }: LiveProps) {
+  // Whole characters on screen; the frame loop keeps the exact (fractional) position in `progress`.
   const [shown, setShown] = useState(0);
+  const [warming, setWarming] = useState(true);
   const latest = useRef({ text, done });
   latest.current = { text, done };
+  const progress = useRef(0);
   const stop = useRef<HTMLButtonElement>(null);
   const settle = useEffectEvent(() => onSettled(document.activeElement === stop.current));
 
-  // Reveal the text frame by frame. Reduced motion: show it as it arrives, with no typing effect.
+  // Reveal the text frame by frame, after a short "thinking" beat so the reply is seen coming, never popping in.
+  // Reduced motion: show it as it arrives, with no typing effect and no wait.
   useEffect(() => {
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const start = performance.now();
     let frame = 0;
-    let last = performance.now();
+    let last = start;
     const tick = (now: number) => {
       const dt = now - last;
       last = now;
-      const { text: target, done: ended } = latest.current;
-      setShown((n) => (reduced.matches ? target.length : Math.min(target.length, safeCut(target, pacedLength(n, target.length, dt, ended)))));
+      const { text: target } = latest.current;
+      if (reduced) {
+        progress.current = target.length;
+      } else if (now - start >= MIN_THINKING_MS) {
+        const previous = target[Math.floor(progress.current) - 1] ?? '';
+        progress.current = pacedLength(progress.current, target.length, dt, previous);
+      }
+      if (progress.current > 0) setWarming(false);
+      const whole = Math.min(target.length, safeCut(target, Math.floor(progress.current)));
+      setShown((n) => (n === whole ? n : whole));
       frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
   }, []);
 
+  function showAll() {
+    progress.current = text.length;
+    setShown(text.length);
+  }
+
   const finished = done && shown >= text.length;
   useEffect(() => { if (finished) settle(); }, [finished]);
 
   const visible = closeOpenMarkup(text.slice(0, shown));
-  const thinking = !text && !done;
+  const thinking = (warming || !text) && !finished;
   return (
     <article className="assistant-turn">
       <UserBubble text={question} />
@@ -122,7 +140,7 @@ export function LiveMessage({ question, text, done, onStop, onSettled }: LivePro
           <div className="assistant-bubble" data-live="true">
             <span className="sr-only" role="status">Trợ lý đang soạn câu trả lời</span>
             {thinking
-              ? <div className="assistant-thinking" aria-hidden="true"><i /><i /><i /></div>
+              ? <div className="assistant-thinking" aria-hidden="true"><i /><i /><i /><span>Em đang soạn câu trả lời…</span></div>
               : <div aria-hidden="true"><Answer text={visible} />{!finished && <span className="assistant-caret" />}</div>}
             {!done && (
               <div className="assistant-live-tools">
@@ -131,9 +149,9 @@ export function LiveMessage({ question, text, done, onStop, onSettled }: LivePro
                 </button>
               </div>
             )}
-            {done && !finished && (
+            {done && !finished && !thinking && (
               <div className="assistant-live-tools">
-                <button ref={stop} type="button" aria-label="Bỏ qua" onClick={() => setShown(text.length)}>Hiện hết</button>
+                <button ref={stop} type="button" aria-label="Hiện hết" title="Hiện ngay cả câu trả lời" onClick={showAll}>Hiện hết</button>
               </div>
             )}
           </div>

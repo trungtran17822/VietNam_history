@@ -688,14 +688,14 @@ export function DraftReviewWorkspace({
                     type="button"
                     disabled={busySection === 'variables'}
                     onClick={() => void handleRegenerate('variables')}
-                    className="text-xs font-semibold text-[#0A2920] underline"
+                    className="inline-flex min-h-[44px] items-center px-2 text-xs font-semibold text-[#0A2920] underline disabled:opacity-60"
                   >
                     Tạo lại biến số
                   </button>
                   <button
                     type="button"
                     onClick={() => onOpenAdvancedTab('variables')}
-                    className="text-xs font-semibold text-[#0A2920] underline"
+                    className="inline-flex min-h-[44px] items-center px-2 text-xs font-semibold text-[#0A2920] underline disabled:opacity-60"
                   >
                     Sửa hệ số chi tiết →
                   </button>
