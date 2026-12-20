@@ -63,20 +63,20 @@ export function makeTerrain(scene: TerrainScene): (x: number, z: number) => numb
     const rad = Math.hypot(x / 118, z / 91);
     switch (preset) {
       case 'plain':
-        return n * 2;
+        return n * 2.9;
       case 'river':
-        return n * 1.1;
+        return n * 1.6;
       case 'coast-river':
-        return n * 1.1 - 0.9 * smooth(40, 120, x); // sinks a little towards the sea on the east
+        return n * 1.6 - 0.9 * smooth(40, 120, x); // sinks a little towards the sea on the east
       case 'urban':
         return n * 0.4;
       case 'basin': // ring of hills around a flat floor
-        return n * 0.8 + smooth(0.55, 1.0, rad) * (6 + 8 * ridge(x, z));
+        return n * 0.9 + smooth(0.5, 1.0, rad) * (8 + 13 * ridge(x, z));
       case 'mountain-pass': {
         // ridges on the table edges and on the ground away from every route
         const between = smooth(12, 34, lane) * smooth(0.2, 0.6, rad);
         const m = Math.max(smooth(0.62, 1.05, rad), 0.75 * between);
-        return n * 1.0 + (3 + 11 * ridge(x, z)) * m;
+        return n * 1.0 + (4 + 17 * ridge(x, z)) * m;
       }
       default:
         return n * 2;
@@ -92,7 +92,7 @@ export function makeTerrain(scene: TerrainScene): (x: number, z: number) => numb
     for (const hill of hills) {
       const d = Math.hypot(x - hill.c[0], z - hill.c[1]);
       const reach = hill.size * 1.5;
-      if (d < reach) h += clamp(hill.size * 0.7 + 3, 6, 14) * Math.pow((1 + Math.cos((Math.PI * d) / reach)) / 2, 1.6);
+      if (d < reach) h += clamp(hill.size * 0.95 + 4, 8, 19) * Math.pow((1 + Math.cos((Math.PI * d) / reach)) / 2, 1.6);
     }
     for (const river of rivers) {
       const channel = 1 - smooth(river.half * 0.8, river.half + 3.2, polyDist(x, z, river.pts));

@@ -182,11 +182,11 @@ function ViewControls({ scene, prefix, preset }: { scene: SilkMapScene; prefix: 
             className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-lg px-2 text-xs font-semibold enabled:hover:bg-silk disabled:opacity-50 aria-pressed:bg-[#C8A96A] aria-pressed:text-[#0A2920]"
             onClick={() => { run(); sync(8); }}>
             <Glyph size={18} aria-hidden="true" />
-            {(id === 'orbit' || id === 'reset-view') && label}
+            {(id === 'orbit' || id === 'reset-view') && <span className="scene-tool-label">{label}</span>}
           </button>
         ))}
       </div>
-      <p className="px-2 py-1 text-center text-xs text-ink">
+      <p className="scene-tools-hint px-2 py-1 text-center text-xs text-ink">
         {firstPerson ? 'Kéo để nhìn quanh. Chọn góc khác để xoay sa bàn.' : 'Kéo chuột: xoay · Cuộn: thu phóng · Chuột phải/Shift+kéo: di chuyển'}
       </p>
     </div>
