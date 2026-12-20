@@ -2,6 +2,7 @@
 // question with the class panel, the student's version, the comparison, and the wrap-up.
 import { Link, useNavigate } from '@tanstack/react-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useDirection, useIndicator } from '../lib/use-motion';
 import type { Role } from '../lib/auth';
 import { calculate, generateExplanation, originalChoices, type Choices } from '../lib/engine';
 import { isConfigured } from '../lib/class-session';
@@ -36,6 +37,8 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
     return !hasVariables && step === 4 ? 5 : step;
   };
   const [step, setStep] = useState(() => clampStep(initialStep ?? 1));
+  const stepDir = useDirection(step);
+  const stepperRef = useIndicator<HTMLElement>(step);
   const [choices, setChoices] = useState<Choices>(() => originalChoices(lesson));
   const [toast, setToast] = useState<{ text: string; tone: string } | null>(null);
   const [assumptionsOpen, setAssumptionsOpen] = useState(false);
@@ -102,7 +105,7 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
       </div>
       <h1 className="classroom-stage-title">{lesson.title}</h1>
 
-      <nav className="lesson-stepper mt-3 card" aria-label="Tiến trình 6 bước của bài học">
+      <nav ref={stepperRef} className="lesson-stepper ind-host ind-pill mt-3 card" aria-label="Tiến trình 6 bước của bài học">
         {STEPS.map((name, i) => {
           const n = i + 1;
           const mins = STEP_MINUTES[i] ?? 5;
@@ -129,7 +132,7 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
       </nav>
       <h2 ref={heading} tabIndex={-1} className="sr-only stage-current-label">Bước {step}: {title}</h2>
 
-      <div key={step} className="stage-enter mt-5">
+      <div key={step} className="stage-enter mt-5" data-dir={stepDir}>
         {step === 1 && (
           <section id="screen-intro" className="screen-view active classroom-stage-intro">
             <h2>Khởi động</h2>

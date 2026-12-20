@@ -2,6 +2,7 @@
 import { Link } from '@tanstack/react-router';
 import { useEffect, useId, useRef, type ReactNode } from 'react';
 import type { Status } from '../lib/lesson-schema';
+import { usePresence } from '../lib/use-motion';
 
 // 24px stroke icons drawn for this app (no icon font, no emoji).
 const PATHS = {
@@ -65,6 +66,11 @@ export function StatusChip({ status }: { status: Status | string }) {
 export function Modal({ id, open, title, onClose, children, footer }: { id: string; open: boolean; title: string; onClose: () => void; children: ReactNode; footer?: ReactNode }) {
   const titleId = useId();
   const panel = useRef<HTMLDivElement>(null);
+  const { present, closing } = usePresence(open, 160);
+  // While the exit animation runs the caller has usually cleared its state already; show what was there.
+  const last = useRef({ title, children, footer });
+  if (open) last.current = { title, children, footer };
+  const shown = open ? { title, children, footer } : last.current;
   useEffect(() => {
     if (!open) return;
     const opener = document.activeElement as HTMLElement | null;
@@ -78,17 +84,17 @@ export function Modal({ id, open, title, onClose, children, footer }: { id: stri
     };
   }, [open, onClose]);
   return (
-    <div id={id} className={`modal-backdrop${open ? ' active' : ''}`} aria-hidden={!open} onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
-      {open && (
+    <div id={id} className={`modal-backdrop${open ? ' active' : ''}${closing ? ' closing' : ''}`} aria-hidden={!open} onMouseDown={(e) => open && e.target === e.currentTarget && onClose()}>
+      {present && (
         <div ref={panel} className="modal-panel" role="dialog" aria-modal="true" aria-labelledby={titleId} tabIndex={-1}>
           <div className="flex items-start justify-between gap-4 border-b border-rule px-5 py-4">
-            <h2 id={titleId} className="t-xl font-semibold">{title}</h2>
+            <h2 id={titleId} className="t-xl font-semibold">{shown.title}</h2>
             <button type="button" className="btn btn-quiet btn-sm btn-close-modal" data-close onClick={onClose} aria-label="Đóng">
               <Icon name="close" />
             </button>
           </div>
-          <div className="px-5 py-4">{children}</div>
-          {footer && <div className="flex flex-wrap justify-end gap-3 border-t border-rule px-5 py-4">{footer}</div>}
+          <div className="px-5 py-4">{shown.children}</div>
+          {shown.footer && <div className="flex flex-wrap justify-end gap-3 border-t border-rule px-5 py-4">{shown.footer}</div>}
         </div>
       )}
     </div>
@@ -108,7 +114,7 @@ export function Field({ label, hint, children, className = '' }: { label: string
 /** Dashboard entry to the atlas (both roles). */
 export function AtlasCard() {
   return (
-    <Link to="/atlas" className="atlas-card card mt-6 flex items-center gap-4 p-4 text-ink no-underline hover:border-[var(--sepia)]">
+    <Link to="/atlas" className="atlas-card card card-lift mt-6 flex items-center gap-4 p-4 text-ink no-underline hover:border-[var(--sepia)]">
       <span className="grid h-11 w-11 flex-none place-items-center rounded-full bg-silk text-lacquer"><Icon name="map" /></span>
       <span className="min-w-0">
         <span className="block font-semibold">Atlas Việt Nam</span>

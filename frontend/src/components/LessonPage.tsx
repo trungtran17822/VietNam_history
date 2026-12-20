@@ -6,6 +6,7 @@ import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } 
 import { comparisonRows } from '../lib/comparison';
 import { isTimelineMode, usesOpinionSummary, type Section, type Source, type Status } from '../lib/lesson-schema';
 import { chapterAt, sectionProgress } from '../lib/timeline';
+import { useDirection, useIndicator } from '../lib/use-motion';
 import { getAllLessons, getLessonProgress, getStudentRun, getVisibleForStudent, saveLesson, saveLessonProgress, type AppLesson } from '../lib/storage';
 import { loadCompiledAtlas } from '../data/contentLoader';
 import {
@@ -128,6 +129,9 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
   const [activeAnchor, setActiveAnchor] = useState<string>('visual');
   const [showTextDrawer, setShowTextDrawer] = useState(false);
   const [visualMode, setVisualMode] = useState<'3d' | 'pov'>('3d');
+  const anchorNavRef = useIndicator<HTMLElement>(activeAnchor);
+  const modeSwitchRef = useIndicator<HTMLDivElement>(visualMode);
+  const tabsRef = useIndicator<HTMLDivElement>(tab);
   const pendingSeekRef = useRef<number | null>(null);
 
   // Keep local state in sync when navigating between lessons via Prev/Next links
@@ -203,6 +207,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
     ? [['content', 'Nội dung & Mục tiêu'], ['questions', 'Câu hỏi & Tự luận'], ['simulation', timeline ? 'Mô phỏng' : 'Mô phỏng 3D'], ['notes', 'Ghi chú giảng dạy']]
     : [['keynotes', 'Ghi chú chính'], ['questions', 'Luyện tập & Tự luận'], ['simulation', 'Mô phỏng của em']];
 
+  const tabDir = useDirection(tabs.findIndex(([id]) => id === tab));
   const hasAtlasLinks = Boolean(lesson.atlasPlaceIds?.length);
   const showingFullBleedPov = timeline || visualMode === 'pov';
   const remediationReturnTab = useMemo(
@@ -344,7 +349,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       </header>
 
       {/* Sticky Section Anchor Bar (Desktop & Mobile touch-friendly horizontal scroll) */}
-      <nav className="lesson-sticky-nav" aria-label="Mục lục nhanh trong bài">
+      <nav ref={anchorNavRef} className="lesson-sticky-nav ind-host ind-pill" aria-label="Mục lục nhanh trong bài">
         <button
           type="button"
           className={`lesson-anchor-pill${activeAnchor === 'visual' ? ' active' : ''}`}
@@ -416,7 +421,8 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           <div
             role="tablist"
             aria-label="Chuyển đổi giữa Sa bàn 3D và Video Kể chuyện POV"
-            className="inline-flex rounded-xl border border-[#C8A96A]/55 bg-[#071C16] p-1"
+            ref={modeSwitchRef}
+            className="seg-switch ind-host ind-pill inline-flex rounded-xl border border-[#C8A96A]/55 bg-[#071C16] p-1"
           >
             <button
               type="button"
@@ -424,7 +430,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
               aria-selected={visualMode === '3d'}
               data-stage-mode="3d"
               onClick={() => setVisualMode('3d')}
-              className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors ${
+              className={`seg-item inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors ${
                 visualMode === '3d'
                   ? 'bg-[#C8A96A] text-[#0A2920] shadow-sm'
                   : 'text-[#F7F3EA] hover:bg-white/10'
@@ -439,7 +445,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
               aria-selected={visualMode === 'pov'}
               data-stage-mode="pov"
               onClick={() => setVisualMode('pov')}
-              className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors ${
+              className={`seg-item inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors ${
                 visualMode === 'pov'
                   ? 'bg-[#C8A96A] text-[#0A2920] shadow-sm'
                   : 'text-[#F7F3EA] hover:bg-white/10'
@@ -459,7 +465,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           showingFullBleedPov ? 'grid-cols-1' : 'lg:grid-cols-[minmax(0,1fr)_23rem]'
         }`}
       >
-        <section aria-label={showingFullBleedPov ? 'Trục thời gian' : 'Sa bàn'}>
+        <section key={visualMode} className="panel-swap" aria-label={showingFullBleedPov ? 'Trục thời gian' : 'Sa bàn'}>
           {!timeline && visualMode === 'pov' ? (
             <Suspense fallback={<SectionSkeleton label="Đang tải Video Kể chuyện POV (40 phút)…" />}>
               <LazyTimelinePlayer
@@ -728,14 +734,14 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
 
       {/* Section 4: Practice, Keynotes, Micro-Rubric & Q&A Funnel */}
       <section id="section-practice-tabs" className="mt-10 scroll-mt-[calc(var(--header-height)+5rem)]">
-        <div className="tabs" role="tablist" id="lesson-tabs">
+        <div ref={tabsRef} className="tabs ind-host ind-underline" role="tablist" id="lesson-tabs">
           {tabs.map(([id, label]) => (
             <button key={id} type="button" role="tab" className="tab lesson-tab" aria-selected={tab === id} data-workspace-tab={id} onClick={() => setTab(id)}>
               {label}
             </button>
           ))}
         </div>
-        <div className="pt-5" role="tabpanel" id="lesson-tab-content">
+        <div key={tab} className="panel-swap pt-5" data-dir={tabDir} role="tabpanel" id="lesson-tab-content">
           {tab === 'content' && teacher && (
             <div className="grid gap-4 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)]">
               <div className="flex flex-col gap-3">

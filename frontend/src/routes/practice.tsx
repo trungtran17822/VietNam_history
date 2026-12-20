@@ -33,6 +33,7 @@ import {
   toLocalDateKey,
   type BadgeDefinition
 } from '../features/practice/gamification';
+import { useDirection, useIndicator } from '../lib/use-motion';
 import { KnowledgeSummaryTab } from '../features/practice/KnowledgeSummaryTab';
 import { MistakeVaultTab } from '../features/practice/MistakeVaultTab';
 import {
@@ -51,6 +52,7 @@ import {
 export const Route = createFileRoute('/practice')({ component: PracticeHubPage });
 
 type HubTab = 'summary' | 'exams' | 'mistakes';
+const HUB_TAB_ORDER: readonly HubTab[] = ['summary', 'exams', 'mistakes'];
 
 function BadgeIcon({ kind, className }: { kind: BadgeDefinition['icon']; className?: string }) {
   switch (kind) {
@@ -74,6 +76,8 @@ function BadgeIcon({ kind, className }: { kind: BadgeDefinition['icon']; classNa
 function PracticeHubPage() {
   const hubEnabled = isFeatureEnabled('enablePracticeHub');
   const [activeTab, setActiveTab] = useState<HubTab>('summary');
+  const hubTabsRef = useIndicator<HTMLDivElement>(activeTab);
+  const hubDir = useDirection(HUB_TAB_ORDER.indexOf(activeTab));
   const [bank, setBank] = useState<PracticeBank | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -435,7 +439,8 @@ function PracticeHubPage() {
 
       {/* Sub-navigation Tabs */}
       <div
-        className="mt-5 flex flex-wrap items-center gap-2 border-b border-[#CDBF9F] pb-3"
+        ref={hubTabsRef}
+        className="seg-tabs ind-host ind-pill mt-5 flex flex-wrap items-center gap-2 border-b border-[#CDBF9F] pb-3"
         role="tablist"
         aria-label="Chuyển khu vực ôn tập"
       >
@@ -444,10 +449,10 @@ function PracticeHubPage() {
           role="tab"
           aria-selected={activeTab === 'summary'}
           onClick={() => setActiveTab('summary')}
-          className={`inline-flex min-h-[44px] items-center gap-2 rounded-xl px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+          className={`seg-item inline-flex min-h-[44px] items-center gap-2 rounded-xl px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
             activeTab === 'summary'
               ? 'bg-[#0A2920] text-white shadow-sm'
-              : 'border border-[#CDBF9F] bg-white text-[#0A2920] hover:bg-[#FBF7EC]'
+              : 'border border-transparent bg-transparent text-[#0A2920] hover:bg-[#0A2920]/[0.07]'
           }`}
         >
           <BookOpen className="h-4 w-4" aria-hidden="true" />
@@ -466,10 +471,10 @@ function PracticeHubPage() {
           role="tab"
           aria-selected={activeTab === 'exams'}
           onClick={() => setActiveTab('exams')}
-          className={`inline-flex min-h-[44px] items-center gap-2 rounded-xl px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+          className={`seg-item inline-flex min-h-[44px] items-center gap-2 rounded-xl px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
             activeTab === 'exams'
               ? 'bg-[#0A2920] text-white shadow-sm'
-              : 'border border-[#CDBF9F] bg-white text-[#0A2920] hover:bg-[#FBF7EC]'
+              : 'border border-transparent bg-transparent text-[#0A2920] hover:bg-[#0A2920]/[0.07]'
           }`}
         >
           <ClipboardList className="h-4 w-4" aria-hidden="true" />
@@ -488,10 +493,10 @@ function PracticeHubPage() {
           role="tab"
           aria-selected={activeTab === 'mistakes'}
           onClick={() => setActiveTab('mistakes')}
-          className={`inline-flex min-h-[44px] items-center gap-2 rounded-xl px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+          className={`seg-item inline-flex min-h-[44px] items-center gap-2 rounded-xl px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
             activeTab === 'mistakes'
               ? 'bg-[#0A2920] text-white shadow-sm'
-              : 'border border-[#CDBF9F] bg-white text-[#0A2920] hover:bg-[#FBF7EC]'
+              : 'border border-transparent bg-transparent text-[#0A2920] hover:bg-[#0A2920]/[0.07]'
           }`}
         >
           <AlertCircle className="h-4 w-4" aria-hidden="true" />
@@ -511,7 +516,7 @@ function PracticeHubPage() {
       </div>
 
       {/* Main Content Area */}
-      <div className="mt-5">
+      <div key={activeTab} className="panel-swap mt-5" data-dir={hubDir}>
         {loading ? (
           <div className="rounded-2xl border border-[#CDBF9F] bg-white p-10 text-center text-sm text-[#6B6256]">
             Đang tải dữ liệu tổng hợp kiến thức &amp; ngân hàng câu hỏi…
