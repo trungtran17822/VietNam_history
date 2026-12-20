@@ -27,8 +27,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -47,7 +47,7 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: End-to-end tests (desktop + 360 px phone)
         run: npm run test:e2e
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: playwright-report
@@ -75,9 +75,9 @@ jobs:
             echo "ready=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
           echo "ready=true" >> "$GITHUB_OUTPUT"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: steps.secrets.outputs.ready == 'true'
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: steps.secrets.outputs.ready == 'true'
         with:
           node-version: 22  # deploy tools (vercel, wrangler@3) only; the app is tested on 24
@@ -103,7 +103,7 @@ jobs:
       DB_NAME: ${{ github.ref_name == 'main' && 'sv-class-prod' || 'sv-class-staging' }}
       API_URL: ${{ github.ref_name == 'main' && 'https://sv-class-api.suviet.workers.dev' || 'https://sv-class-api-staging.suviet.workers.dev' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check Cloudflare token and D1 id
         id: secrets
         run: |
@@ -116,7 +116,7 @@ jobs:
             echo "ready=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
           echo "ready=true" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: steps.secrets.outputs.ready == 'true'
         with:
           node-version: 22  # deploy tools (vercel, wrangler@3) only; the app is tested on 24
