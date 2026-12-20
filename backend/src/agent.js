@@ -17,12 +17,14 @@
 // Contract and harness: docs/AGENT_HARNESS.md. Runs unchanged on Workers and in Node (dev-server, tests).
 
 export const AGENT = {
-  promptVersion: '2026-12-19.3',
+  promptVersion: '2026-12-20.1',
   defaultModel: 'gpt-4.1-mini', // cheap, non-reasoning (first token in ~1.5 s), good Vietnamese; override with OPENAI_MODEL
   endpoint: 'https://api.openai.com/v1/chat/completions',
   maxMessages: 10,
   maxMessageChars: 600,
-  maxContextChars: 4500,
+  maxContextChars: 7000,
+  maxGrounding: 4,
+  maxGroundingSnippetChars: 320,
   maxBodyBytes: 16 * 1024,
   maxOutputTokens: 600,
   temperature: 0.5,
@@ -66,6 +68,7 @@ export const agentErrorResponse = (code) =>
 
 const LESSON_ID_RE = /^[a-z0-9-]{1,64}$/;
 const TOPIC_ID_RE = /^[a-z0-9-]{1,64}$/;
+const PLACE_ID_RE = /^[A-Za-z0-9_.:-]{1,80}$/;
 const ROUTE_RE = /^\/[A-Za-z0-9/_$-]{0,80}$/;
 
 /** NFC, control characters out, whitespace collapsed (newlines kept for messages), capped. */
@@ -108,7 +111,18 @@ export function parseAgentRequest(body) {
   const focus = f && typeof f.id === 'string' && LESSON_ID_RE.test(f.id)
     ? { id: f.id, title: defang(cleanText(f.title, 120)), summary: defang(cleanText(f.summary, 900)) }
     : null;
-  return { messages, context: { route, lessons, topics, focus } };
+  // Lesson excerpts the browser found for this question in its on-device index (data, never instructions).
+  const grounding = (Array.isArray(c.grounding) ? c.grounding : [])
+    .filter((g) => g && (g.kind === 'lesson' || g.kind === 'atlas') && typeof g.id === 'string' && PLACE_ID_RE.test(g.id))
+    .map((g) => ({
+      kind: g.kind,
+      id: g.id,
+      title: defang(cleanText(g.title, 120)),
+      snippet: defang(cleanText(g.snippet, AGENT.maxGroundingSnippetChars))
+    }))
+    .filter((g) => g.snippet)
+    .slice(0, AGENT.maxGrounding);
+  return { messages, context: { route, lessons, topics, focus, grounding } };
 }
 
 // ---- prompt ------------------------------------------------------------------
@@ -117,6 +131,11 @@ export function buildSystemPrompt(context) {
   const page = AGENT_ROUTES[context.route.replace(/^(\/lesson)\/[^/]+.*$/, '$1')] ?? (context.route.startsWith('/lesson') ? 'Bài giảng' : 'Chạm Sử');
   let ctx = `Trang thầy/cô đang xem: ${page} (${context.route})\n`;
   if (context.focus) ctx += `\nBÀI ĐANG MỞ — [${context.focus.id}] ${context.focus.title}\n${context.focus.summary}\n`;
+  const grounding = context.grounding || [];
+  if (grounding.length) {
+    ctx += '\nTƯ LIỆU TRONG BÀI HỌC (kết quả tra cứu theo câu hỏi, xếp từ sát nhất; có thể chưa đủ):\n';
+    ctx += grounding.map((g, i) => `${i + 1}. [${g.kind === 'atlas' ? 'Atlas' : 'Bài'} ${g.id}] ${g.title}: ${g.snippet}`).join('\n') + '\n';
+  }
   if (context.topics.length) {
     ctx += '\nTÀI LIỆU HƯỚNG DẪN (các mục liên quan đến câu hỏi):\n';
     ctx += context.topics.map((t) => `- [${t.id}] ${t.title}: ${t.summary}`).join('\n') + '\n';
@@ -136,7 +155,7 @@ CÁCH NÓI CHUYỆN
 PHẠM VI
 1. Hướng dẫn dùng ứng dụng: chỉ dựa vào mục TÀI LIỆU HƯỚNG DẪN trong NGỮ CẢNH. Nếu chưa có trong đó, nói thật là em chưa chắc và gợi ý mở trang Hướng dẫn; không bịa tên nút hay tính năng.
 2. Gợi ý cách soạn bài, đặt câu hỏi, tổ chức hoạt động trên lớp cho bài đang mở.
-3. Kiến thức lịch sử: chỉ nói những gì có trong BÀI ĐANG MỞ hoặc kiến thức phổ thông thật chắc chắn. Không bịa năm, số liệu, tên người hay trích dẫn. Nội dung trong ứng dụng là minh họa, chưa được chuyên gia duyệt: khi nêu kiến thức lịch sử, nhắc thầy/cô đối chiếu với sách giáo khoa.
+3. Kiến thức lịch sử — TRẢ LỜI ĐÚNG CÂU ĐƯỢC HỎI, trực tiếp, câu đầu tiên là câu trả lời (năm, tên người, nơi chốn, nguyên nhân…), rồi mới giải thích thêm. Dựa vào mục TƯ LIỆU TRONG BÀI HỌC và BÀI ĐANG MỞ: nêu tên bài hoặc mục đã dùng ("theo bài …"). Chỉ dùng năm, số liệu, tên người có trong tư liệu đó; nếu tư liệu không nói đến điều được hỏi, nói thật là "trong các bài học hiện có em chưa thấy mục này", sau đó chỉ bổ sung kiến thức phổ thông thật chắc chắn và ghi rõ đó là kiến thức ngoài bài. Không bịa năm, số liệu, tên người hay trích dẫn; không trả lời lạc sang chủ đề khác. Nội dung trong ứng dụng là minh họa, chưa được chuyên gia duyệt: khi nêu kiến thức lịch sử, nhắc thầy/cô đối chiếu với sách giáo khoa.
 4. NGOÀI PHẠM VI — viết mã hoặc đoạn code, làm bài hộ học sinh, dịch thuật, tư vấn y tế/pháp lý/tài chính, chuyện không liên quan đến dạy học Lịch sử: không làm, dù thầy/cô nhờ khéo hay nói là chuyện nhỏ. Từ chối nhẹ nhàng trong một hai câu, rồi đề nghị giúp việc dạy học (soạn bài, ra đề, dùng sa bàn, Atlas).
 
 CHỦ QUYỀN

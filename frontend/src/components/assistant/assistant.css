@@ -163,13 +163,27 @@
 .assistant-row--bot { align-items: flex-start; }
 .assistant-row--bot > .assistant-avatar { margin-top: 2px; }
 .assistant-botcol { flex: 1; min-width: 0; }
-.assistant-botcol > time, .assistant-question time {
+.assistant-botcol > time, .assistant-meta time, .assistant-question time {
   display: block;
   margin: 4px 2px 0;
   color: var(--color-muted);
   font-size: .75rem;
   font-variant-numeric: tabular-nums;
 }
+.assistant-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin: 4px 2px 0; }
+.assistant-meta time { margin: 0; }
+.assistant-mode {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border: 1px solid color-mix(in srgb, var(--color-ink) 22%, transparent);
+  border-radius: 999px;
+  background: var(--color-silk);
+  color: var(--color-ink);
+  font-size: .75rem;
+  line-height: 1.5;
+}
+.assistant-mode[data-mode='ai'] { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-page); font-weight: 600; }
 .assistant-question { max-width: 88%; }
 .assistant-question time { text-align: right; }
 .assistant-question p {

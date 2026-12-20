@@ -5,7 +5,8 @@ import {
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { AgentStreamError, checkAgentHealth, failureMessage, leadInFor, streamAgent } from '../lib/agent-client';
-import { askAgent, STARTER_SUGGESTIONS, type AgentAction, type AgentReply } from '../lib/copilot-agent';
+import { askAgent, STARTER_SUGGESTIONS, type AgentAction, type AgentReply, type AnswerMode } from '../lib/copilot-agent';
+import { answerOffline, groundingFor } from '../lib/assistant-router';
 import {
   clearChat, contextSuggestions, loadChat, MAX_TURNS, newTurn, saveChat, type ChatTurn, type SlashCommand,
 } from '../lib/assistant-chat';
@@ -79,7 +80,7 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
   const [expanded, setExpanded] = useState(false);
   const [turns, setTurns] = useState(() => loadChat());
   // The answer being written right now: `text` is all that has arrived, the bubble reveals it at an even pace.
-  const [live, setLive] = useState<{ id: string; question: string; text: string; done: boolean; actions: AgentAction[]; intent: AgentReply['intent'] }>();
+  const [live, setLive] = useState<{ id: string; question: string; text: string; done: boolean; actions: AgentAction[]; intent: AgentReply['intent']; answerMode: AnswerMode }>();
   const [mode, setMode] = useState<'ai' | 'basic'>('basic');
   const [question, setQuestion] = useState('');
   const turnsRef = useRef(turns);
@@ -112,7 +113,7 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
       // Closing the panel mid-answer: stop paying for tokens and keep what had arrived.
       stopRef.current?.abort();
       const pending = liveRef.current;
-      if (pending?.text.trim()) saveChat([...turnsRef.current, newTurn(pending.question, { intent: pending.intent, text: pending.text, actions: pending.actions, suggestions: [] })].slice(-MAX_TURNS));
+      if (pending?.text.trim()) saveChat([...turnsRef.current, newTurn(pending.question, { intent: pending.intent, mode: pending.answerMode, text: pending.text, actions: pending.actions, suggestions: [] })].slice(-MAX_TURNS));
     };
   }, []);
 
@@ -202,12 +203,15 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
     const id = `live-${Date.now().toString(36)}`;
     const controller = new AbortController();
     stopRef.current = controller;
-    setLive({ id, question: asked, text: '', done: false, actions: [], intent: 'ai' });
+    setLive({ id, question: asked, text: '', done: false, actions: [], intent: 'ai', answerMode: 'ai' });
     const update = (change: (item: NonNullable<typeof live>) => NonNullable<typeof live>) =>
       setLive((item) => (item && item.id === id ? change(item) : item));
     try {
+      // Lesson excerpts that match the question travel with it, so the AI answers from the lessons (local search, ≤ 1.5 s).
+      const grounding = await groundingFor(asked, async (q) => (await import('../lib/assistant-lookup')).searchLessons(q), lessons);
+      if (controller.signal.aborted) throw new AgentStreamError('aborted', failureMessage('aborted'));
       const result = await streamAgent(
-        { question: asked, history: turnsRef.current.slice(-4), route, lessons, topics },
+        { question: asked, history: turnsRef.current.slice(-4), route, lessons, topics, grounding },
         { onText: (piece) => update((item) => ({ ...item, text: item.text + piece })), onAction: (action) => update((item) => ({ ...item, actions: [...item.actions, action] })) },
         { signal: controller.signal },
       );
@@ -221,10 +225,14 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
         update((item) => ({ ...item, text: item.text.trim() ? item.text : 'Dạ, em đã dừng lại rồi ạ. Thầy/cô cứ hỏi tiếp khi cần nhé.', done: true }));
         return;
       }
-      // The AI is off or unreachable: answer from the offline rules, and say so once, kindly.
+      // The AI is off or unreachable: history questions are answered from the lessons on this device, app questions by
+      // the help rules; the answer says which one wrote it, and the teacher is told once, kindly.
       setMode('basic');
-      const reply = askAgent(asked, { route, lessons }, topics);
-      update((item) => ({ ...item, text: item.text.trim() ? item.text : reply.text, actions: item.text.trim() ? item.actions : reply.actions, intent: reply.intent, done: true }));
+      const context = { route, lessons };
+      const reply = await answerOffline(asked, context, topics, async (q) => (await import('../lib/assistant-lookup')).lookupLessons(q), lessons)
+        .catch(() => askAgent(asked, context, topics));
+      if (controller.signal.aborted) return update((item) => ({ ...item, text: item.text.trim() ? item.text : 'Dạ, em đã dừng lại rồi ạ. Thầy/cô cứ hỏi tiếp khi cần nhé.', done: true }));
+      update((item) => ({ ...item, text: item.text.trim() ? item.text : reply.text, actions: item.text.trim() ? item.actions : reply.actions, intent: reply.intent, answerMode: item.text.trim() ? 'ai' : reply.mode ?? 'basic', done: true }));
       setNotice(failureMessage(reason));
     }
   }
@@ -236,7 +244,7 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
     setLive(undefined);
     stopRef.current = undefined;
     if (item.text.trim()) {
-      const reply: AgentReply = { intent: item.intent, text: item.text.trim(), actions: item.actions, suggestions: contextSuggestions(route, STARTER_SUGGESTIONS) };
+      const reply: AgentReply = { intent: item.intent, mode: item.answerMode, text: item.text.trim(), actions: item.actions, suggestions: contextSuggestions(route, STARTER_SUGGESTIONS) };
       persist([...turnsRef.current, newTurn(item.question, reply)].slice(-MAX_TURNS));
     }
     if (restoreFocus) input.current?.focus();
@@ -269,7 +277,9 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
     if (action.kind === 'guide') {
       void navigate({ to: '/guide', hash: action.topicId });
     } else {
-      void navigate({ to: action.to });
+      // Some actions carry a query string (`/atlas?place=…`): hand it to the router as search params.
+      const [path, query] = action.to.split('?');
+      void navigate(query ? { to: path, search: Object.fromEntries(new URLSearchParams(query)) } : { to: action.to });
     }
   }
 
@@ -298,7 +308,7 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
           <BotAvatar size="md" />
           <div className="assistant-title">
             <h2 id="assistant-title">Trợ lý giảng dạy</h2>
-            <span className="assistant-status-line">{mode === 'ai' ? 'Sẵn sàng trả lời thầy/cô' : 'Chế độ cơ bản · chạy trên máy'}</span>
+            <span className="assistant-status-line">{mode === 'ai' ? 'Trợ lý AI · sẵn sàng trả lời' : 'Tra cứu bài học (ngoại tuyến) · chạy trên máy'}</span>
           </div>
           <button type="button" aria-label={sizeLabel} title={sizeLabel} onClick={() => setExpanded(!expanded)}>
             <SizeIcon size={18} aria-hidden="true" />
@@ -312,7 +322,7 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
         </div>
         <p><ShieldCheck size={16} aria-hidden="true" />{mode === 'ai'
           ? 'Câu hỏi được gửi tới dịch vụ AI để trả lời. Thầy/cô đừng nhập thông tin cá nhân của học sinh nhé.'
-          : 'Đang chạy ngay trên máy, không gửi câu hỏi ra ngoài.'}</p>
+          : 'Trợ lý AI đang tắt: em tra cứu trong các bài học ngay trên máy, không gửi câu hỏi ra ngoài.'}</p>
       </header>
       <div className="assistant-location"><span><MapPin size={14} aria-hidden="true" />Đang ở: {pageTitle(route)}</span></div>
       <div className="assistant-history" ref={history}>

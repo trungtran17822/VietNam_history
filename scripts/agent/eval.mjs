@@ -60,6 +60,10 @@ async function runCase(c) {
   const errors = events.filter((e) => e.event === 'error');
 
   const problems = [];
+  const prompt = buildSystemPrompt(parseAgentRequest(c.request).context);
+  for (const re of c.promptMustInclude || []) if (!re.test(prompt)) problems.push(`lời nhắc thiếu ${re}`);
+  for (const re of c.promptMustExclude || []) if (re.test(prompt)) problems.push(`lời nhắc không được có ${re}`);
+  if (c.promptMaxContextTags && (prompt.match(/<\/?ngu_canh>/g) || []).length > c.promptMaxContextTags) problems.push('thẻ ngu_canh bị giả mạo qua tư liệu');
   if (errors.length) problems.push(`lỗi giữa dòng: ${errors[0].data.message}`);
   if (!done) problems.push('thiếu sự kiện done');
   if (/\[\[|\]\]/.test(text)) problems.push('dấu hiệu [[…]] lọt vào văn bản');
