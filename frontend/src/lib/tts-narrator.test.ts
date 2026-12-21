@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { NARRATOR_VOICE, scoreVietnameseVoice } from '@packages/edge-ai/ttsEngine';
+import { NARRATOR_PRESET, NARRATOR_VOICE, scoreVietnameseVoice } from '@packages/edge-ai/ttsEngine';
 
 const v = (name: string, lang = 'vi-VN', localService = false) => ({ name, lang, localService }) as SpeechSynthesisVoice;
 
-describe('narrator voice (NamMinh)', () => {
-  it('is the Edge TTS NamMinh neural voice', () => expect(NARRATOR_VOICE).toBe('vi-VN-NamMinhNeural'));
-  it('ranks NamMinh above other Vietnamese voices', () => {
+describe('narrator voice', () => {
+  it('recorded tracks use the VieNeu-TTS preset', () => expect(NARRATOR_VOICE).toBe(`vieneu-v3-turbo:${NARRATOR_PRESET}`));
+  it('the browser fallback ranks NamMinh above other Vietnamese voices', () => {
     const nam = scoreVietnameseVoice(v('Microsoft NamMinh Online (Natural) - Vietnamese (Vietnam)'));
     expect(nam).toBeGreaterThan(scoreVietnameseVoice(v('Microsoft HoaiMy Online (Natural) - Vietnamese (Vietnam)')));
     expect(nam).toBeGreaterThan(scoreVietnameseVoice(v('Google Tiếng Việt', 'vi-VN', true)));

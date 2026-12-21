@@ -10,7 +10,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const VOICE = 'vi-VN-NamMinhNeural';
+/** VieNeu-TTS v3 Turbo preset of the narrator (Northern, male, storytelling). Mirrors `NARRATOR_PRESET` in ttsEngine.ts. */
+export const VIENEU_PRESET = 'Thanh Bình';
+/** Voice id written to `index.json` and the manifest; a change makes every track stale. */
+export const VOICE = `vieneu-v3-turbo:${VIENEU_PRESET}`;
 export const BITRATE_KBPS = 16; // speech at 16 kbps mono OPUS (voip) is clear and keeps `dist/` under its ceiling
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const lessonsDir = path.join(rootDir, 'content', 'compiled', 'lessons');

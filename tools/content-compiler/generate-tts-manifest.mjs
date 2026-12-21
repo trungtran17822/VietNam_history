@@ -8,14 +8,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { BITRATE_KBPS, collectNarration, normText, sha } from './tts-texts.mjs';
+import { BITRATE_KBPS, VOICE, collectNarration, normText, sha } from './tts-texts.mjs';
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const lessonsDir = path.join(rootDir, 'content', 'compiled', 'lessons');
 const publicAudioDir = path.join(rootDir, 'frontend', 'public', 'audio', 'tts');
 const outPath = path.join(rootDir, 'content', 'compiled', 'tts-manifest.json');
 const indexPath = path.join(publicAudioDir, 'index.json'); // written by generate-tts-audio.mjs: text hash of each built track
-const builtIndex = fs.existsSync(indexPath) ? JSON.parse(fs.readFileSync(indexPath, 'utf8')) : { voice: '', tracks: {} };
+const onDisk = fs.existsSync(indexPath) ? JSON.parse(fs.readFileSync(indexPath, 'utf8')) : { voice: '', tracks: {} };
+const builtIndex = onDisk.voice === VOICE ? onDisk : { voice: VOICE, tracks: {} }; // tracks of another voice are not offered
 
 const files = fs
   .readdirSync(lessonsDir)
@@ -51,7 +52,7 @@ for (const file of files) {
 }
 
 // Timeline-player lines are found by the hash of their exact text (the player's scene ids differ from the POV ones).
-const { quick } = await collectNarration();
+const { quick } = await collectNarration({ bundledOnly: false }); // every compiled lesson, as the audio builder records them (--all-lessons)
 const texts = {};
 for (const q of quick) {
   if (builtIndex.tracks?.[q.rel] === q.sha && fs.existsSync(path.join(publicAudioDir, q.rel))) texts[q.sha.slice(0, 16)] = `audio/tts/${q.rel}`;
@@ -63,9 +64,9 @@ const manifest = {
   bitrateKbps: BITRATE_KBPS,
   totalScenes: entries.length,
   availableOpusTracks: entries.filter((e) => e.available).length,
-  voice: builtIndex.voice || 'vi-VN-NamMinhNeural',
+  voice: VOICE,
   fallbackEngine: 'web-speech-vi',
-  compressionNote: 'Giọng đọc NamMinh (Edge TTS vi-VN-NamMinhNeural) dựng sẵn cho các bài đóng gói trong ứng dụng, nén OPUS 16kbps mono (voip); bài khác và tệp chưa có tự fallback sang Web Speech vi-VN (ưu tiên giọng NamMinh nếu trình duyệt có).',
+  compressionNote: 'Giọng kể POV dựng sẵn bằng VieNeu-TTS v3 Turbo (giọng mẫu Thanh Bình, Apache-2.0, tác giả Phạm Nguyễn Ngọc Bảo), nén OPUS 16kbps mono (voip); câu chưa có tệp tự fallback sang Web Speech vi-VN (ưu tiên giọng NamMinh nếu trình duyệt có).',
   texts,
   entries
 };

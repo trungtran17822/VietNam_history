@@ -417,3 +417,8 @@ Triển lãm lịch sử công khai ở `/` dẫn đến màn đăng nhập theo
 - Sa bàn: kéo chuột trái để xoay 360° và nghiêng, cuộn/chụm để thu phóng, chuột phải hoặc Shift+kéo để di chuyển; có nút xoay trái/phải, tự xoay, phóng to, thu nhỏ và "Về góc nhìn gốc".
 - Trợ lý giáo viên: popup dạng chatbot (`TeacherAssistant`, mở từ thanh dọc mảnh ở mép phải) trả lời theo kiểu streaming từ dịch vụ AI qua Worker (`/api/agent/chat`, xem `docs/AGENT_HARNESS.md`), tự rơi về bộ luật tất định chạy ngoại tuyến khi dịch vụ tắt; trả lời "nút này làm gì", mở bài, atlas và công cụ ra đề; `#/guide` là sổ tay giáo viên (mỗi nút/khu vực một mục, dùng chung với agent).
 - Giọng đọc: Edge TTS `vi-VN-NamMinhNeural`, dựng sẵn cho các bài đóng gói (lý do ngân sách xem CLAUDE.md, mục Gotchas); bài khác dùng giọng của trình duyệt.
+
+### Cập nhật 2026-12-21 (giọng kể VieNeu-TTS, timeline đồng bộ với giọng kể)
+- Giọng kể POV được dựng sẵn bằng VieNeu-TTS v3 Turbo (giọng mẫu `Thanh Bình`, Apache-2.0) cho mọi cảnh POV và mọi câu timeline chế độ nhanh của 31 bài đã biên dịch; giọng của trình duyệt vẫn là dự phòng.
+- Trình phát timeline và Cinema POV không còn cắt ngang người kể: cảnh chỉ chuyển khi giọng kể đã đọc xong (và đã đủ thời lượng tối thiểu); tạm dừng/tiếp tục giữ nguyên vị trí trong câu (`lib/narration-sync.ts`).
+- Sửa lỗi: manifest TTS chỉ khai báo câu timeline của các bài đóng gói nên 226 câu đã dựng không bao giờ được phát.

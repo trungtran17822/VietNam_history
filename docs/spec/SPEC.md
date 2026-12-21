@@ -417,3 +417,8 @@ The public history exhibition is served at `/` and links to role-based demo sign
 - Sa bàn: left-drag orbits 360° and tilts, wheel/pinch zooms, right-drag or Shift-drag pans; buttons for turn left/right, auto-orbit, zoom and "Về góc nhìn gốc" (original view).
 - Teacher assistant: a chatbot popup (`TeacherAssistant`, opened from a slim rail on the right edge) that streams its answers from an AI service through the Worker (`/api/agent/chat`, `docs/AGENT_HARNESS.md`) and falls back to deterministic offline rules when the service is off; it answers "what does this button do", opens lessons, the atlas and the exam tool; `#/guide` is the teacher manual (one topic per button/area, shared with the agent).
 - Narration: Edge TTS `vi-VN-NamMinhNeural`, pre-recorded for the bundled lessons (see CLAUDE.md Gotchas for the budget reason); other lessons use the browser voice.
+
+### Update 2026-12-21 (VieNeu-TTS narration, narration-synced timeline)
+- POV narration is recorded with VieNeu-TTS v3 Turbo (preset `Thanh Bình`, Apache-2.0) for every POV scene and quick-mode timeline line of the 31 compiled lessons; the browser voice stays the fallback.
+- The timeline and Cinema POV players no longer cut the narrator off: a scene moves on only once its narration has ended (and its minimum time has passed); pause/resume keeps the position in the line (`lib/narration-sync.ts`).
+- Fixed: the TTS manifest listed only the bundled lessons' timeline lines, so 226 recorded lines were never played.

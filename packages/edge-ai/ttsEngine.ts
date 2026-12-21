@@ -1,10 +1,14 @@
 /**
  * 3-Tier On-Device Vietnamese TTS Engine (`$0` marginal cost at 10,000+ students).
  * Priority chain:
- *   1. Pre-compressed OPUS scene audio in the NamMinh voice (Edge TTS `vi-VN-NamMinhNeural`, built offline by
- *      `tools/content-compiler/generate-tts-audio.mjs`, listed in `content/compiled/tts-manifest.json`) if available
+ *   1. Pre-compressed OPUS scene audio in the VieNeu-TTS voice (VieNeu-TTS v3 Turbo, preset `NARRATOR_PRESET`, built
+ *      offline by `tools/content-compiler/generate-tts-audio.mjs`, listed in `content/compiled/tts-manifest.json`)
  *   2. Piper WASM Adapter (lazy-loaded neural offline voice when configured)
  *   3. Native browser Web Speech API (`vi-VN`; prefers the "NamMinh" voice when the browser has it, e.g. Microsoft Edge)
+ *
+ * Every `speak` call gets a sequence number; `stop()` and a newer `speak` retire it, so a line that was still loading
+ * never starts over the next one and its late callbacks are ignored. `onEnd` or `onError` always fires for a live
+ * call, so a player can wait for the narrator before it moves to the next scene.
  */
 
 export type TtsPlaybackState = 'idle' | 'speaking' | 'paused' | 'unsupported';
@@ -51,8 +55,12 @@ export interface TtsManifest {
   entries: TtsManifestEntry[];
 }
 
-/** The narrator voice every lesson uses (Edge TTS neural, male, Vietnamese). */
-export const NARRATOR_VOICE = 'vi-VN-NamMinhNeural';
+/** The engine that records the narration offline (VieNeu-TTS v3 Turbo, Apache-2.0, by Phạm Nguyễn Ngọc Bảo). */
+export const NARRATOR_ENGINE = 'VieNeu-TTS v3 Turbo';
+/** VieNeu-TTS preset voice of the narrator (Northern, male, storytelling). Mirrors `tools/content-compiler/tts-texts.mjs`. */
+export const NARRATOR_PRESET = 'Thanh Bình';
+/** The narrator voice the recorded tracks were built with (`index.json` / manifest `voice`). */
+export const NARRATOR_VOICE = `vieneu-v3-turbo:${NARRATOR_PRESET}`;
 
 export function scoreVietnameseVoice(voice: SpeechSynthesisVoice): number {
   const lang = (voice.lang || '').toLowerCase();
@@ -81,8 +89,15 @@ export async function textKey(text: string): Promise<string | null> {
 /** Tier 1: Pre-compressed OPUS/WebM audio playback per Procedural POV scene. */
 class OpusSceneAudioAdapter implements OfflineVoiceAdapter {
   readonly id = 'opus-scene-audio';
-  readonly name = 'OPUS 24kbps Scene Audio (Tier 1)';
+  readonly name = 'VieNeu-TTS OPUS Scene Audio (Tier 1)';
   private audio: HTMLAudioElement | null = null;
+
+  /** 0..1 position in the current track, null when unknown. */
+  progress(): number | null {
+    const a = this.audio;
+    if (!a || !Number.isFinite(a.duration) || a.duration <= 0) return null;
+    return Math.min(1, a.currentTime / a.duration);
+  }
 
   isAvailable(): boolean {
     return typeof Audio !== 'undefined';
@@ -98,13 +113,24 @@ class OpusSceneAudioAdapter implements OfflineVoiceAdapter {
     this.audio = audio;
 
     await new Promise<void>((resolve, reject) => {
-      audio.onplay = () => options.onStart?.();
-      audio.onended = () => {
-        options.onEnd?.();
-        resolve();
+      let started = false;
+      audio.onplay = () => {
+        started = true;
+        options.onStart?.();
       };
-      audio.onerror = () => reject(new Error('opus_audio_load_failed'));
-      audio.play().then(() => resolve()).catch(reject);
+      audio.onended = () => options.onEnd?.();
+      audio.onerror = () => {
+        if (started) options.onError?.('opus_audio_failed'); // broke mid-line: the caller moves on
+        else reject(new Error('opus_audio_load_failed'));
+      };
+      audio
+        .play()
+        .then(() => resolve())
+        .catch((err: unknown) => {
+          // paused (or stopped) before playback began: not a failure, the caller resumes or replaces it
+          if (err instanceof DOMException && err.name === 'AbortError') resolve();
+          else reject(err);
+        });
     });
   }
 
@@ -195,7 +221,10 @@ class WebSpeechVietnameseAdapter implements OfflineVoiceAdapter {
       return;
     }
     const clean = text.trim();
-    if (!clean) return;
+    if (!clean) {
+      options?.onEnd?.(); // nothing to say: the line is "finished"
+      return;
+    }
     window.speechSynthesis.cancel();
 
     const utterance = new SpeechSynthesisUtterance(clean);
@@ -235,6 +264,7 @@ export class OnDeviceTtsEngine {
   private manifestLoaded = false;
   private state: TtsPlaybackState;
   private rate = 1.0;
+  private seq = 0;
   private listeners = new Set<(state: TtsPlaybackState) => void>();
 
   constructor(fallbackAdapter?: OfflineVoiceAdapter) {
@@ -275,6 +305,11 @@ export class OnDeviceTtsEngine {
     return this.state;
   }
 
+  /** 0..1 position in the narration being played when it is a recorded track, else null. */
+  getProgress(): number | null {
+    return this.activeAdapter === this.opusAdapter ? this.opusAdapter.progress() : null;
+  }
+
   getRate(): number {
     return this.rate;
   }
@@ -305,7 +340,24 @@ export class OnDeviceTtsEngine {
    */
   async speak(text: string, options?: TtsSpeakOptions): Promise<void> {
     this.stop();
+    const seq = this.seq;
+    const live = () => seq === this.seq;
     const rate = options?.rate ?? this.rate;
+    const onStart = () => {
+      if (!live()) return;
+      this.setState('speaking');
+      options?.onStart?.();
+    };
+    const onEnd = () => {
+      if (!live()) return;
+      this.setState('idle');
+      options?.onEnd?.();
+    };
+    const onError = (err: string) => {
+      if (!live()) return;
+      this.setState('idle');
+      options?.onError?.(err);
+    };
 
     // Tier 1: Pre-compressed OPUS scene audio
     let audioUrl = options?.audioUrl;
@@ -317,6 +369,7 @@ export class OnDeviceTtsEngine {
     }
     if (!audioUrl && this.manifest?.texts) { // the timeline player's lines: found by their text
       const key = await textKey(text).catch(() => null);
+      if (!live()) return; // stopped or replaced while hashing
       const path = key ? this.manifest.texts[key] : undefined;
       if (path) audioUrl = `./${path.replace(/^\/+/, '')}`;
     }
@@ -325,21 +378,10 @@ export class OnDeviceTtsEngine {
       try {
         this.activeAdapter = this.opusAdapter;
         this.setState('speaking');
-        await this.opusAdapter.speak(text, {
-          ...options,
-          rate,
-          audioUrl,
-          onStart: () => {
-            this.setState('speaking');
-            options?.onStart?.();
-          },
-          onEnd: () => {
-            this.setState('idle');
-            options?.onEnd?.();
-          }
-        });
+        await this.opusAdapter.speak(text, { ...options, rate, audioUrl, onStart, onEnd, onError });
         return;
       } catch {
+        if (!live()) return;
         // Silent fallback to Tier 2/3
       }
     }
@@ -349,9 +391,10 @@ export class OnDeviceTtsEngine {
       try {
         this.activeAdapter = this.piperAdapter;
         this.setState('speaking');
-        await this.piperAdapter.speak(text, { ...options, rate });
+        await this.piperAdapter.speak(text, { ...options, rate, onStart, onEnd, onError });
         return;
       } catch {
+        if (!live()) return;
         // Silent fallback to Tier 3 Web Speech API
       }
     }
@@ -359,26 +402,12 @@ export class OnDeviceTtsEngine {
     // Tier 3: Native Web Speech API (vi-VN)
     if (!this.webSpeechAdapter.isAvailable()) {
       this.setState('unsupported');
+      options?.onError?.('unsupported');
       return;
     }
     this.activeAdapter = this.webSpeechAdapter;
     this.setState('speaking');
-    this.webSpeechAdapter.speak(text, {
-      ...options,
-      rate,
-      onStart: () => {
-        this.setState('speaking');
-        options?.onStart?.();
-      },
-      onEnd: () => {
-        this.setState('idle');
-        options?.onEnd?.();
-      },
-      onError: (err) => {
-        this.setState('idle');
-        options?.onError?.(err);
-      }
-    });
+    this.webSpeechAdapter.speak(text, { ...options, rate, onStart, onEnd, onError });
   }
 
   pause(): void {
@@ -394,6 +423,7 @@ export class OnDeviceTtsEngine {
   }
 
   stop(): void {
+    this.seq++;
     this.opusAdapter.stop();
     this.piperAdapter.stop();
     this.webSpeechAdapter.stop();
