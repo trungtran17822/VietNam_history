@@ -1,5 +1,6 @@
 // Paints the battlefield map, routes and bump on canvas (no three.js, no text). Also used for thumbnails.
 import type { Point, Scene } from '../lib/lesson-schema';
+import { makeTerrain } from './terrain';
 
 export const TABLE = { width: 240, depth: 186, canvasWidth: 2048, canvasHeight: 2048 };
 export type SpriteKind = 'soldier' | 'elephant' | 'cannon' | 'boat' | 'tank' | 'banner';
@@ -46,6 +47,7 @@ export function palette() {
     skyTop: scene('sky-top', '#aac8cf'), skyLow: scene('sky-low', '#f4ead4'),
     waterDeep: scene('water-deep', '#538689'), scorch: scene('scorch', '#897568'),
     snow: scene('snow', '#f3f1e6'),
+    dawnTint: scene('dawn-tint', '#ffb98a'), nightTint: scene('night-tint', '#7f98d4'),
     washes: [silk, land, landDry, rice], mountains: [rock, tones.leaf, tones.leafDark, green],
     waterGlint: light, paddy: [rice, tones.leafLight], track: tones.earth,
     skin: tones.skin, headwear: [tones.thatch, tones.cloth],
@@ -72,6 +74,7 @@ const W = TABLE.width;
 const D = TABLE.depth;
 const clamp = (v: number) => Math.max(0, Math.min(1, v));
 const mix = (a: number, b: number, t: number) => a + (b - a) * t;
+const range = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
 
 export function sampleLine(points: readonly Point[], step = 1.4): Station[] {
   if (!points.length) return [];
@@ -223,73 +226,213 @@ function noiseLayer(rand: () => number, cols: number, rows: number) {
   };
 }
 
-function ground(scene: Scene, c: Palette, rand: () => number) {
-  const paper = surface(192, 149);
-  const g = paper.getContext('2d')!;
-  const pass = scene.terrain === 'mountain-pass', basin = scene.terrain === 'basin';
-  const urban = scene.terrain === 'urban';
-  const swatches = [urban ? c.silk : c.landDry, urban ? c.mist : c.land, c.tones.leafDark];
-  swatches.forEach((color, i) => {
+export type MapDetail = 'full' | 'low' | 'thumb';
+export type MapOptions = { detail?: MapDetail; height?: (x: number, z: number) => number };
+const GROUND_RES: Record<MapDetail, number> = { full: 1024, low: 640, thumb: 320 };
+const smoothstep = (a: number, b: number, x: number) => {
+  const t = clamp((x - a) / (b - a));
+  return t * t * (3 - 2 * t);
+};
+
+/** RGB triples of CSS colours, decoded once through a canvas. */
+function rgbOf(colors: readonly string[]): number[][] {
+  const strip = surface(colors.length, 1);
+  const g = strip.getContext('2d', { willReadFrequently: true })!;
+  colors.forEach((color, i) => {
     g.fillStyle = color;
     g.fillRect(i, 0, 1, 1);
   });
-  const rgb = g.getImageData(0, 0, 3, 1).data;
-  const image = g.createImageData(paper.width, paper.height);
-  const a = noiseLayer(rand, 4, 3), b = noiseLayer(rand, 11, 9), d = noiseLayer(rand, 33, 25);
-  for (let y = 0; y < paper.height; y++) {
-    const v = (y + 0.5) / paper.height;
-    for (let x = 0; x < paper.width; x++) {
-      const u = (x + 0.5) / paper.width;
-      const n = a(u, v) * 0.55 + b(u, v) * 0.31 + d(u, v) * 0.14;
-      const radius = Math.hypot((u - 0.5) * 2, (v - 0.5) * 2);
-      const rim = basin ? clamp((radius + n * 0.2 - 0.78) * 2.7) * 0.64 : 0;
-      const canopy = pass ? clamp((n - 0.21) * 1.18) : rim;
-      const k = (y * paper.width + x) * 4;
-      for (let ch = 0; ch < 3; ch++) {
-        image.data[k + ch] = mix(mix(rgb[ch], rgb[4 + ch], n), rgb[8 + ch], canopy);
-      }
-      image.data[k + 3] = 255;
-    }
-  }
-  g.putImageData(image, 0, 0);
-  return paper;
+  const data = g.getImageData(0, 0, colors.length, 1).data;
+  return colors.map((_, i) => [data[i * 4], data[i * 4 + 1], data[i * 4 + 2]]);
 }
 
-function parcels(g: Ctx, scene: Scene, kit: string, c: Palette, rand: () => number) {
-  const urban = scene.terrain === 'urban', basin = scene.terrain === 'basin';
-  if (!urban && !basin && !(scene.terrain === 'plain' && kit !== 'ww2')) return;
-  const fills = urban
-    ? [c.tones.plaster, c.tones.stone, c.tones.brick, c.landDry]
-    : [c.rice, c.tones.leafLight, c.landDry, c.tones.thatch];
-  g.save();
-  g.rotate(urban ? -0.19 : -0.09);
-  if (!urban) g.transform(1, 0, 0.11, 1, 0, 0);
-  if (urban) {
-    g.fillStyle = c.light;
-    g.globalAlpha = 0.72;
-    g.fillRect(-W, -D, W * 2, D * 2);
+/**
+ * The ground of the sand table, painted from the lesson's own height field: an elevation colour ramp (paddy green
+ * lowland -> olive foothills -> dark forested mountain -> brown/grey rock), a baked hillshade, a canopy mottle on the
+ * forested slopes and thin topographic contours (every fifth one darker), like a military relief model.
+ * The light comes from the north-west (x < 0, z < 0 on the table), tilted towards the 3D key light so both agree.
+ */
+function reliefGround(scene: Scene, kit: string, c: Palette, rand: () => number, detail: MapDetail, heightFn?: (x: number, z: number) => number) {
+  const res = GROUND_RES[detail];
+  const height = heightFn ?? makeTerrain(scene);
+  const urban = scene.terrain === 'urban', snowy = kit === 'ww2';
+  // height grid at half resolution, bilinear in the pixel loop
+  const gn = res / 2;
+  const grid = new Float32Array((gn + 1) * (gn + 1));
+  let peak = 0;
+  for (let j = 0; j <= gn; j++) {
+    const z = (j / gn - 0.5) * D;
+    for (let i = 0; i <= gn; i++) {
+      const h = height((i / gn - 0.5) * W, z);
+      grid[j * (gn + 1) + i] = h;
+      if (h > peak) peak = h;
+    }
   }
-  for (let z = -D * 0.72; z < D * 0.72;) {
-    const depth = urban ? 5 + rand() * 5 : 4 + rand() * 5;
-    for (let x = -W * 0.68 + rand() * 4; x < W * 0.68;) {
-      const width = 6 + rand() * (urban ? 8 : 12);
-      const radius = Math.hypot((x + width / 2) / (W * 0.46), (z + depth / 2) / (D * 0.45));
-      const mask = basin ? clamp((1 - radius) * 4) : 1;
-      const gap = urban ? 0.43 : 0.10;
-      g.globalAlpha = mask * (urban ? 0.42 + rand() * 0.16 : 0.51 + rand() * 0.22);
-      g.fillStyle = fills[Math.floor(rand() * fills.length)];
-      g.fillRect(x, z, width - gap, depth - gap);
-      if (!urban && mask > 0) {
-        g.globalAlpha = mask * 0.48;
-        g.strokeStyle = c.ochre;
-        g.lineWidth = 0.12;
-        g.strokeRect(x, z, width - gap, depth - gap);
+  const stride = gn + 1;
+  const at = (fx: number, fy: number) => {
+    const x = clamp(fx) * gn, y = clamp(fy) * gn;
+    const ix = Math.min(gn - 1, Math.floor(x)), iy = Math.min(gn - 1, Math.floor(y));
+    const tx = x - ix, ty = y - iy, k = iy * stride + ix;
+    return mix(mix(grid[k], grid[k + 1], tx), mix(grid[k + stride], grid[k + stride + 1], tx), ty);
+  };
+  const relief = Math.max(peak, 10);
+  // ramp stops (scalar s in 0..1): lowland paddy, land, olive, leaf, forest, brown, rock
+  const ramp = (urban
+    ? [c.silk, c.mist, c.tones.plaster, c.tones.stone, c.tones.stone, c.tones.earth, c.rock]
+    : snowy
+      ? [c.landDry, c.land, c.landDry, c.tones.earth, c.tones.leafDark, c.tones.earth, c.rock]
+      : [c.rice, c.land, mixHex(c.land, c.tones.leaf, 0.55), c.tones.leaf, c.tones.leafDark, mixHex(c.tones.leafDark, c.tones.earth, 0.55), c.rock]
+  );
+  const rgb = rgbOf([...ramp, c.landDry, c.tones.earth, c.tones.woodDark, c.rock]);
+  const stops = [0, 0.14, 0.3, 0.46, 0.64, 0.82, 1];
+  const dry = rgb[7], soil = rgb[8], ink = rgb[9], crag = rgb[10];
+  const image = new ImageData(res, res);
+  const broad = noiseLayer(rand, 5, 4), mid = noiseLayer(rand, 21, 17), fine = noiseLayer(rand, Math.round(res / 5), Math.round(res / 5));
+  const patch = noiseLayer(rand, 9, 7), grain = noiseLayer(rand, Math.round(res / 3), Math.round(res / 3));
+  // light from the west-north-west, high: unit vector towards the light
+  const lx = -0.62, lz = -0.38, ly = 0.68;
+  const exaggerate = range(16 / Math.max(peak, 3), 1.1, 3.0);
+  const unitX = W / res, unitZ = D / res;
+  const flatLight = ly;
+  const iv = range(peak / 9, 0.5, 2.4);
+  const contours = !urban && peak >= 1.4 && detail !== 'thumb';
+  const lineA = mixRgb(ink, soil, 0.35);
+  for (let py = 0; py < res; py++) {
+    const v = (py + 0.5) / res;
+    for (let px = 0; px < res; px++) {
+      const u = (px + 0.5) / res;
+      const h = at(u, v);
+      const hx0 = at(u - 1 / res, v), hx1 = at(u + 1 / res, v), hz0 = at(u, v - 1 / res), hz1 = at(u, v + 1 / res);
+      const gx = (hx1 - hx0) / (2 * unitX), gz = (hz1 - hz0) / (2 * unitZ); // world slope (rise per unit)
+      const slope = Math.hypot(gx, gz);
+      const n = broad(u, v) * 0.5 + mid(u, v) * 0.34 + fine(u, v) * 0.16;
+      // elevation scalar: absolute in the lowlands, relative to the table's peak above
+      const s = h < 5 ? (Math.max(h, 0) / 5) * 0.3 : 0.3 + 0.7 * clamp((h - 5) / Math.max(5, relief - 5));
+      let si = 0;
+      while (si < stops.length - 2 && s > stops[si + 1]) si++;
+      const t = clamp((s - stops[si]) / (stops[si + 1] - stops[si]));
+      const a = rgb[si], b = rgb[si + 1];
+      let r = mix(a[0], b[0], t), gr = mix(a[1], b[1], t), bl = mix(a[2], b[2], t);
+      // dry patches in the lowland, exposed rock on steep ground
+      const dryness = (1 - smoothstep(0.1, 0.34, s)) * smoothstep(0.5, 0.78, patch(u, v)) * 0.55;
+      r = mix(r, dry[0], dryness); gr = mix(gr, dry[1], dryness); bl = mix(bl, dry[2], dryness);
+      const cliff = smoothstep(0.45, 1.1, slope) * smoothstep(0.25, 0.5, s);
+      r = mix(r, crag[0], cliff * 0.6); gr = mix(gr, crag[1], cliff * 0.6); bl = mix(bl, crag[2], cliff * 0.6);
+      // canopy mottle on forested ground, soft grain elsewhere
+      const forested = smoothstep(0.34, 0.56, s) * (1 - smoothstep(0.74, 0.92, s));
+      const mottle = 1 + (grain(u, v) - 0.5) * (0.22 * forested + 0.07) + (n - 0.5) * 0.14;
+      // baked hillshade
+      const nl = Math.hypot(gx * exaggerate, 1, gz * exaggerate);
+      const lit = (-gx * exaggerate * lx + ly - gz * exaggerate * lz) / nl;
+      const shade = 0.98 + range((lit - flatLight) * 0.95, -0.34, 0.3);
+      let k = mottle * shade;
+      r *= k; gr *= k; bl *= k;
+      if (contours && h > 0.15) {
+        const val = h / iv, f = Math.abs(val - Math.round(val)) * iv; // height distance to the nearest line
+        const per = Math.max(0.0015, slope * Math.max(unitX, unitZ)); // height change per pixel
+        const idx = Math.round(val), major = idx % 5 === 0;
+        const w = major ? 1.15 : 0.75; // half width in pixels
+        const cover = (1 - smoothstep(w - 0.45, w + 0.55, f / per)) * smoothstep(0.003, 0.02, per) * smoothstep(0.15, 0.6, h);
+        const alpha = cover * (major ? 0.58 : 0.32);
+        r = mix(r, lineA[0], alpha); gr = mix(gr, lineA[1], alpha); bl = mix(bl, lineA[2], alpha);
       }
+      const o = (py * res + px) * 4;
+      image.data[o] = r; image.data[o + 1] = gr; image.data[o + 2] = bl; image.data[o + 3] = 255;
+    }
+  }
+  const out = surface(res, res);
+  out.getContext('2d')!.putImageData(image, 0, 0);
+  return { canvas: out, height, peak };
+}
+
+function mixRgb(a: number[], b: number[], t: number) {
+  return [mix(a[0], b[0], t), mix(a[1], b[1], t), mix(a[2], b[2], t)];
+}
+
+/** Mixes two CSS hex colours (the palette gives hex strings; anything else falls back to `a`). */
+function mixHex(a: string, b: string, t: number): string {
+  const parse = (hex: string) => {
+    const m = /^#?([0-9a-f]{6})$/i.exec(hex.trim());
+    return m ? [0, 2, 4].map((i) => parseInt(m[1].slice(i, i + 2), 16)) : null;
+  };
+  const x = parse(a), y = parse(b);
+  if (!x || !y) return a;
+  return `rgb(${Math.round(mix(x[0], y[0], t))},${Math.round(mix(x[1], y[1], t))},${Math.round(mix(x[2], y[2], t))})`;
+}
+
+function parcels(g: Ctx, scene: Scene, kit: string, c: Palette, rand: () => number, height: (x: number, z: number) => number) {
+  if (scene.terrain === 'urban') {
+    parcelsUrban(g, c, rand);
+    return;
+  }
+  if (kit === 'ww2' || scene.terrain === 'mountain-pass') return;
+  // paddy patchwork with dikes, only on flat lowland: off hills, forests, camps, forts and villages
+  const keepOut = scene.features.filter((f) => ['forest', 'hill', 'fort', 'camp', 'village', 'airfield', 'marsh'].includes(f.type));
+  const areas = keepOut.map((f) => ({ ...area(f), hill: f.type === 'hill' }));
+  const fills = [c.rice, c.tones.leafLight, c.landDry, c.tones.thatch, c.rice];
+  g.save();
+  g.rotate(-0.09);
+  g.transform(1, 0, 0.11, 1, 0, 0);
+  for (let z = -D * 0.82; z < D * 0.82;) {
+    const depth = 3.4 + rand() * 5.2;
+    for (let x = -W * 0.8 + rand() * 4; x < W * 0.8;) {
+      const width = 5 + rand() * 11;
+      // the rotated grid is mapped back to the table to read the ground under the parcel's centre
+      const cx = x + width / 2, cz = z + depth / 2;
+      const sx = cx + 0.11 * cz, wx = sx * Math.cos(-0.09) - cz * Math.sin(-0.09), wz = sx * Math.sin(-0.09) + cz * Math.cos(-0.09);
+      x += width;
+      if (Math.abs(wx) > W / 2 || Math.abs(wz) > D / 2) continue;
+      const h = height(wx, wz);
+      const slope = Math.hypot(height(wx + 1.5, wz) - height(wx - 1.5, wz), height(wx, wz + 1.5) - height(wx, wz - 1.5)) / 3;
+      let mask = (1 - smoothstep(2.2, 4.6, h)) * (1 - smoothstep(0.18, 0.5, slope)) * smoothstep(0.15, 0.6, h);
+      for (const f of areas) {
+        const d = Math.hypot((wx - f.x) / (f.rx * 1.25), (wz - f.z) / (f.rz * 1.25));
+        mask = Math.min(mask, smoothstep(0.7, 1.1, d));
+      }
+      if (mask < 0.05) continue;
+      const dw = width - 0.2, dd = depth - 0.2;
+      g.globalAlpha = mask * (0.5 + rand() * 0.28);
+      g.fillStyle = fills[Math.floor(rand() * fills.length)];
+      g.fillRect(cx - width / 2, cz - depth / 2, dw, dd);
+      // a thin lit dike on two sides, a dark one on the others, so each field reads as a raised bed
+      g.lineWidth = 0.16;
+      g.globalAlpha = mask * 0.5;
+      g.strokeStyle = c.bank;
+      g.beginPath();
+      g.moveTo(cx - width / 2, cz + depth / 2 - 0.1); g.lineTo(cx - width / 2, cz - depth / 2); g.lineTo(cx + width / 2 - 0.2, cz - depth / 2);
+      g.stroke();
+      g.strokeStyle = c.tones.leafDark;
+      g.globalAlpha = mask * 0.32;
+      g.beginPath();
+      g.moveTo(cx + width / 2 - 0.2, cz - depth / 2); g.lineTo(cx + width / 2 - 0.2, cz + depth / 2 - 0.1); g.lineTo(cx - width / 2, cz + depth / 2 - 0.1);
+      g.stroke();
+    }
+    z += depth;
+  }
+  g.restore();
+  g.globalAlpha = 1;
+}
+
+function parcelsUrban(g: Ctx, c: Palette, rand: () => number) {
+  const fills = [c.tones.plaster, c.tones.stone, c.tones.brick, c.landDry];
+  g.save();
+  g.rotate(-0.19);
+  g.fillStyle = c.light;
+  g.globalAlpha = 0.72;
+  g.fillRect(-W, -D, W * 2, D * 2);
+  for (let z = -D * 0.72; z < D * 0.72;) {
+    const depth = 5 + rand() * 5;
+    for (let x = -W * 0.68 + rand() * 4; x < W * 0.68;) {
+      const width = 6 + rand() * 8;
+      g.globalAlpha = 0.42 + rand() * 0.16;
+      g.fillStyle = fills[Math.floor(rand() * fills.length)];
+      g.fillRect(x, z, width - 0.43, depth - 0.43);
       x += width;
     }
     z += depth;
   }
   g.restore();
+  g.globalAlpha = 1;
 }
 
 function paintFeature(g: Ctx, f: Feature, c: Palette, kit: string, coast: boolean, camp: boolean, rand: () => number) {
@@ -299,6 +442,8 @@ function paintFeature(g: Ctx, f: Feature, c: Palette, kit: string, coast: boolea
     path(g, points);
     if (f.type === 'river') {
       const w = riverWidth(f);
+      stroke(g, c.bank, w + (coast ? 7.5 : 5.4), 0.28); // wide soft sand
+      stroke(g, c.bank, w + (coast ? 4.6 : 2.9), 0.55);
       stroke(g, c.bank, w + (coast ? 3.6 : 1.65));
       stroke(g, c.water, w);
       stroke(g, c.waterDeep, w * 0.54, 0.27);
@@ -330,8 +475,8 @@ function paintFeature(g: Ctx, f: Feature, c: Palette, kit: string, coast: boolea
     return [x + rx * r * Math.cos(a), z + rz * r * Math.sin(a)];
   };
   if (f.type === 'hill') {
-    wash(g, x, z, rx * 1.24, rz * 1.24, c.tones.leafDark, 0.40);
-    wash(g, x - rx * 0.16, z + rz * 0.09, rx * 0.88, rz * 0.72, c.tones.leaf, 0.33);
+    wash(g, x, z, rx * 1.24, rz * 1.24, c.tones.leafDark, 0.16);
+    wash(g, x - rx * 0.16, z + rz * 0.09, rx * 0.88, rz * 0.72, c.tones.leaf, 0.10);
     return;
   }
   if (f.type === 'forest' || f.type === 'marsh') {
@@ -381,17 +526,20 @@ function paintFeature(g: Ctx, f: Feature, c: Palette, kit: string, coast: boolea
   }
 }
 
-export function paintMap(canvas: HTMLCanvasElement, scene: Scene, colors: Palette = palette(), seed = 1789): HTMLCanvasElement {
+export function paintMap(canvas: HTMLCanvasElement, scene: Scene, colors: Palette = palette(), seed = 1789, options: MapOptions = {}): HTMLCanvasElement {
   canvas.width = TABLE.canvasWidth;
   canvas.height = TABLE.canvasHeight;
   const g = canvas.getContext('2d')!;
   const kit = (scene as Scene & { kit?: string }).kit ?? 'premodern';
   const rand = seededRandom(seed);
+  const detail = options.detail ?? 'full';
   g.imageSmoothingEnabled = true;
-  g.drawImage(ground(scene, colors, rand), 0, 0, canvas.width, canvas.height);
+  g.imageSmoothingQuality = 'high';
+  const base = reliefGround(scene, kit, colors, rand, detail, options.height);
+  g.drawImage(base.canvas, 0, 0, canvas.width, canvas.height);
   g.save();
   world(g, canvas.width, canvas.height);
-  parcels(g, scene, kit, colors, rand);
+  parcels(g, scene, kit, colors, rand, base.height);
   if (kit === 'ww2') {
     for (let i = 0; i < 10; i++) {
       wash(g, (rand() - 0.5) * W, (rand() - 0.5) * D, 5 + rand() * 9, 2 + rand() * 4, colors.snow, 0.15);

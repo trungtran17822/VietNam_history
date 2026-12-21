@@ -6,6 +6,8 @@
 // card appeared only after that capture (CI run 49725268952: more than 8 s). Changes into or out of
 // such a page skip the transition and swap at once; search-only changes never animate.
 
+import { routeDirection } from './motion';
+
 /** Route paths whose page is too heavy to snapshot for a transition. */
 const HEAVY_PATHS = ['/atlas'];
 
@@ -18,9 +20,13 @@ export interface LocationChange {
   pathChanged: boolean;
 }
 
-/** View-transition types for TanStack Router's `defaultViewTransition.types`; false = no transition. */
+/**
+ * View-transition types for TanStack Router's `defaultViewTransition.types`; false = no transition.
+ * ['page', <direction>]: `forward` when the new page is deeper in the app (dashboard -> lesson), `back` when it is
+ * shallower, `lateral` otherwise; motion.css reads them as :active-view-transition-type(...).
+ */
 export function pageTransitionTypes({ fromLocation, toLocation, pathChanged }: LocationChange): string[] | false {
   if (!pathChanged) return false;
   if (isHeavy(fromLocation?.pathname) || isHeavy(toLocation.pathname)) return false;
-  return ['page'];
+  return ['page', routeDirection(fromLocation?.pathname, toLocation.pathname)];
 }

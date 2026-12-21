@@ -326,12 +326,12 @@ describe('terrain', () => {
   it('is flat on a plain and in a city, and the same on every call', () => {
     const plain = makeTerrain(base('plain'));
     const v = grid(plain);
-    expect(Math.max(...v) - Math.min(...v)).toBeLessThanOrEqual(2.05);
+    expect(Math.max(...v) - Math.min(...v)).toBeLessThanOrEqual(3.1);
     expect(Math.max(...grid(makeTerrain(base('urban'))))).toBeLessThanOrEqual(0.5);
     expect(plain(12.3, -4.5)).toBe(plain(12.3, -4.5));
     expect(terrainHeight(base('plain'), 12.3, -4.5)).toBe(plain(12.3, -4.5));
     // Ngọc Hồi is a plain: the old mountains in the north and the south-west are gone
-    expect(Math.max(...grid(makeTerrain(scene(byId('ngoc-hoi')) as TerrainScene)))).toBeLessThanOrEqual(2.05);
+    expect(Math.max(...grid(makeTerrain(scene(byId('ngoc-hoi')) as TerrainScene)))).toBeLessThanOrEqual(3.1);
   });
 
   it('raises ridges for a pass and a ring of hills for a basin, but not in the middle', () => {

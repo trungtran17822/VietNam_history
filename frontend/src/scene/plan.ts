@@ -14,7 +14,7 @@
 import type { Scene } from '../lib/lesson-schema';
 import { normalizeCounts } from './counts';
 import { eraKit, lessonYear, type EraKit } from './era';
-import { polyDist, segDist, type Pt } from './terrain';
+import { makeTerrain, polyDist, segDist, type Pt } from './terrain';
 
 export type ModelKind =
   | 'infantry' | 'musketeer' | 'rifleman' | 'elephant' | 'boat' | 'cannon' | 'howitzer' | 'tank' | 'banner'
@@ -636,7 +636,7 @@ function planProps(id: string, scene: Scene, kit: EraKit): { props: PropSlot[]; 
       const b = f.points && f.points.length > 1 ? f.points[f.points.length - 1]! : undefined;
       if (!a) return;
       const len = b ? Math.hypot(b[0] - a[0], b[1] - a[1]) : 0;
-      const n = b ? clamp(Math.round(len / 4), 6, 50) : 14;
+      const n = b ? clamp(Math.round(len / 2.4), 10, 84) : 26;
       const list: PropSlot[] = [];
       for (let k = 0; k < n; k++) {
         const t = b ? rand() : 0;
@@ -644,7 +644,7 @@ function planProps(id: string, scene: Scene, kit: EraKit): { props: PropSlot[]; 
         const z = b ? a[1] + (b[1] - a[1]) * t : a[1] + (rand() - 0.5) * (f.size ?? 20);
         const nx = b ? -(b[1] - a[1]) / len : 0;
         const nz = b ? (b[0] - a[0]) / len : 0;
-        const side = (rand() - 0.5) * 14;
+        const side = (rand() - 0.5) * 16;
         const roll = rand();
         let model: ModelKind = TREES[0]!;
         let group = 'flora';
@@ -676,9 +676,9 @@ function planProps(id: string, scene: Scene, kit: EraKit): { props: PropSlot[]; 
     } else if (f.type === 'hill' && at) {
       const size = f.size ?? 18;
       const list: PropSlot[] = [];
-      for (let k = 0; k < clamp(Math.round(size / 4), 2, 5); k++) {
+      for (let k = 0; k < clamp(Math.round(size / 2), 4, 10); k++) {
         const ang = rand() * TAU;
-        const d = size * (0.35 + rand() * 0.65);
+        const d = size * (0.2 + rand() * 0.85);
         const model: ModelKind = k < 2 || (kit === 'ww2' && k < 3) ? 'rock' : TREES[0]!;
         list.push(slot(model, at[0] + Math.cos(ang) * d, at[1] + Math.sin(ang) * d, rand() * TAU, model === 'rock' ? 0.8 + rand() * 0.6 : 0.8 + rand() * 0.4, 'flora'));
       }
@@ -726,23 +726,51 @@ function planProps(id: string, scene: Scene, kit: EraKit): { props: PropSlot[]; 
     }
   }
 
-  // sparse flora filling the table, thicker near the edges
+  // Flora that makes sense: woods on slopes and high ground, in groves (not evenly), sparse on paddy, none inside
+  // forts, camps and villages (their own props are placed above), reeds and palms by the water.
   const rand = seeded(`${id}|flora`);
-  const budget = Math.min(scene.terrain === 'urban' ? 30 : 70, PROP_CAP - props.length);
-  const mix = (roll: number): [ModelKind, string] => {
-    if (kit === 'ww2') return roll < 0.65 ? ['pine', 'flora'] : ['rock', 'flora'];
-    if (roll < 0.45) return ['broadleaf', 'flora'];
-    if (roll < 0.7) return ['bamboo', 'bamboo'];
-    if (roll < 0.85) return [riverLand || scene.terrain === 'urban' ? 'palm' : 'broadleaf', 'flora'];
-    return ['rock', 'flora'];
+  const relief = makeTerrain(scene);
+  let peak = 6;
+  for (let x = -114; x <= 114; x += 6) for (let z = -87; z <= 87; z += 6) peak = Math.max(peak, relief(x, z));
+  const keepOut = scene.features.flatMap((f) => {
+    const c = f.at ?? (f.points?.length ? ([f.points.reduce((t, q) => t + q[0], 0) / f.points.length, f.points.reduce((t, q) => t + q[1], 0) / f.points.length] as Pt) : undefined);
+    return c && (f.type === 'fort' || f.type === 'camp' || f.type === 'village' || f.type === 'airfield') ? [{ c, r: (f.size ?? 14) * 0.62 }] : [];
+  });
+  const woods = scene.features.flatMap((f) => (f.type === 'forest' && f.points?.length ? [f.points as Pt[]] : []));
+  const smooth01 = (a: number, b: number, x: number) => {
+    const t = clamp((x - a) / (b - a), 0, 1);
+    return t * t * (3 - 2 * t);
+  };
+  const upland = (x: number, z: number) => smooth01(0.1, 0.5, relief(x, z) / peak);
+  const steepness = (x: number, z: number) => smooth01(0.08, 0.45, Math.hypot(relief(x + 1.5, z) - relief(x - 1.5, z), relief(x, z + 1.5) - relief(x, z - 1.5)) / 3);
+  const grove = (x: number, z: number) => 0.5 + 0.5 * Math.sin(x * 0.083 + 1.3) * Math.cos(z * 0.107 - 0.4) + 0.22 * Math.sin((x + z) * 0.19);
+  const woodland = (x: number, z: number) => {
+    if (keepOut.some((k) => Math.hypot(x - k.c[0], z - k.c[1]) < k.r)) return 0;
+    const high = upland(x, z), steep = steepness(x, z);
+    const paddy = scene.terrain === 'urban' ? 0.12 : 0.05;
+    const inWood = woods.some((w) => polyDist(x, z, w) < 9) ? 0.5 : 0;
+    const d = paddy + 0.78 * high + 0.25 * steep + inWood;
+    return clamp(d * (0.25 + 0.95 * clamp(grove(x, z), 0, 1)), 0, 1);
+  };
+  const wetLand = (x: number, z: number) => rivers.some((r) => polyDist(x, z, r.pts) < r.half + 14);
+  const budget = Math.min(scene.terrain === 'urban' ? 30 : 96, PROP_CAP - props.length);
+  const mix = (roll: number, x: number, z: number): [ModelKind, string] => {
+    const high = upland(x, z), steep = steepness(x, z);
+    if (kit === 'ww2') return roll < 0.65 - 0.25 * steep ? ['pine', 'flora'] : ['rock', 'flora'];
+    if (steep > 0.55 && roll < 0.3) return ['rock', 'flora'];
+    if (wetLand(x, z) && high < 0.2) return roll < 0.45 ? ['palm', 'flora'] : roll < 0.8 ? ['bamboo', 'bamboo'] : ['broadleaf', 'flora'];
+    if (high > 0.35) return roll < 0.7 ? ['broadleaf', 'flora'] : roll < 0.88 ? ['bamboo', 'bamboo'] : ['rock', 'flora'];
+    if (roll < 0.55) return ['broadleaf', 'flora'];
+    if (roll < 0.8) return ['bamboo', 'bamboo'];
+    return [riverLand || scene.terrain === 'urban' ? 'palm' : 'broadleaf', 'flora'];
   };
   let added = 0;
-  for (let tries = 0; tries < 4000 && added < budget; tries++) {
+  for (let tries = 0; tries < 9000 && added < budget; tries++) {
     const x = (rand() * 2 - 1) * X_MAX;
     const z = (rand() * 2 - 1) * Z_MAX;
     const edge = Math.max(Math.abs(x) / X_MAX, Math.abs(z) / Z_MAX);
-    if (rand() > 0.12 + 0.88 * Math.pow(edge, 3)) continue;
-    const [model, group] = mix(rand());
+    if (rand() > woodland(x, z) + 0.06 * Math.pow(edge, 3)) continue;
+    const [model, group] = mix(rand(), x, z);
     const p = slot(model, x, z, rand() * TAU, 0.8 + rand() * 0.5, group);
     if (valid(p) && spaced(p.x, p.z, p.model) && !props.some((q) => !isTree(q.model) && Math.hypot(q.x - p.x, q.z - p.z) < 3)) {
       props.push(p);

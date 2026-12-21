@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { askAgent, STARTER_SUGGESTIONS } from './copilot-agent';
+import { askAgent, relatedSuggestions, STARTER_SUGGESTIONS } from './copilot-agent';
 import { findTopics, TEACHER_HELP_TOPICS } from './teacher-help';
 
 const ctx = { route: '/teacher', lessons: [{ id: 'ngoc-hoi-ha-hoi-1789', title: 'Trận Ngọc Hồi – Hạ Hồi (1789)' }, { id: 'rach-gam-xoai-mut-1785', title: 'Rạch Gầm – Xoài Mút (1785)' }] };
@@ -46,6 +46,47 @@ describe('askAgent', () => {
     const r = askAgent('zzzz qqqq', ctx);
     expect(r.intent).toBe('fallback');
     expect(r.actions[0]).toMatchObject({ to: '/guide' });
+  });
+});
+
+describe('askAgent: no hijacking of questions that merely mention a trigger word', () => {
+  it.each([
+    'Bản đồ trận Ngọc Hồi mô phỏng thế nào',
+    'Vào năm 1789 quân Thanh có bao nhiêu người ở bản đồn Ngọc Hồi',
+    'Đề thi năm 2024 hỏi gì về trận Ngọc Hồi',
+    'Làm sao để xem bản đồ này rõ hơn',
+    'Em xem bài giảng này làm thế nào cho học sinh',
+    'Quang Trung đánh đồn Ngọc Hồi năm nào?',
+  ])('“%s” is not turned into an action', (q) => {
+    const r = askAgent(q, ctx);
+    expect(['open-atlas', 'make-exam', 'make-deck', 'open-lesson']).not.toContain(r.intent);
+  });
+
+  it('still opens things on a plain request', () => {
+    expect(askAgent('cho em xem Atlas', ctx).intent).toBe('open-atlas');
+    expect(askAgent('Xem bản đồ Atlas giúp thầy', ctx).intent).toBe('open-atlas');
+    expect(askAgent('giúp tôi ra đề thi 15 phút', ctx).intent).toBe('make-exam');
+    expect(askAgent('tạo bài giảng trình chiếu', ctx).intent).toBe('make-deck');
+    expect(askAgent('Dạy bài Rạch Gầm giúp em', ctx).intent).toBe('open-lesson');
+  });
+
+  it('a stray "là" or "ai" no longer explains an unrelated button', () => {
+    for (const q of ['Nguyễn Huệ là ai', 'Lê Lợi lên ngôi năm nào?', 'Bạch Đằng 1288']) expect(askAgent(q, ctx).intent, q).toBe('fallback');
+  });
+
+  it('the fallback offers related, not random, suggestions', () => {
+    const r = askAgent('Ngọc Hồi ở đâu zzz', ctx);
+    expect(r.intent).toBe('fallback');
+    expect(r.text).toMatch(/cách dùng ứng dụng/);
+    expect(r.text).toMatch(/kiến thức trong các bài học/);
+    expect(r.suggestions.length).toBeGreaterThanOrEqual(2);
+    expect(r.suggestions.length).toBeLessThanOrEqual(3);
+    expect(r.suggestions[0]).toContain('Ngọc Hồi');
+    expect(r.suggestions.filter((x, i, a) => a.indexOf(x) === i)).toEqual(r.suggestions);
+  });
+
+  it('relatedSuggestions falls back to the starters when nothing matches', () => {
+    expect(relatedSuggestions('zzzz', { lessons: [] })).toEqual(STARTER_SUGGESTIONS.slice(0, 3));
   });
 });
 
