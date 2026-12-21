@@ -3,7 +3,7 @@ import {
 } from 'lucide-react';
 import { memo, useEffect, useEffectEvent, useRef, useState } from 'react';
 import { closeOpenMarkup, parseBlocks, plainText, type ChatTurn, type Inline } from '../../lib/assistant-chat';
-import type { AgentAction } from '../../lib/copilot-agent';
+import type { AgentAction, AnswerMode } from '../../lib/copilot-agent';
 import { MIN_THINKING_MS, pacedLength, safeCut } from '../../lib/stream-pacer';
 import { TEACHER_HELP_TOPICS } from '../../lib/teacher-help';
 
@@ -58,6 +58,19 @@ function ActionCard({ action, onAction }: { action: AgentAction; onAction: (acti
       <ChevronRight size={17} aria-hidden="true" />
     </button>
   );
+}
+
+const MODE_LABEL: Record<AnswerMode, { short: string; hint: string }> = {
+  ai: { short: 'AI', hint: 'Trả lời bởi trợ lý AI, dựa trên các bài học' },
+  lookup: { short: 'Tra cứu bài học (ngoại tuyến)', hint: 'Em tra cứu trong các bài học trên máy, không dùng AI' },
+  basic: { short: 'Hướng dẫn trên máy (ngoại tuyến)', hint: 'Câu trả lời từ bộ hướng dẫn trên máy, không dùng AI' },
+};
+
+/** Which engine wrote the answer, so a teacher can tell why two answers differ. */
+export function ModeBadge({ mode }: { mode?: AnswerMode }) {
+  if (!mode) return null;
+  const { short, hint } = MODE_LABEL[mode];
+  return <span className="assistant-mode" data-mode={mode} title={hint}><span className="sr-only">Nguồn trả lời: </span>{short}</span>;
 }
 
 const clock = new Intl.DateTimeFormat('vi-VN', { hour: '2-digit', minute: '2-digit' });
@@ -222,7 +235,7 @@ export function Message({ turn, onAction, reading, onRead, onFeedback }: Message
             </div>
             <span className={copied ? 'sr-only' : 'assistant-error'}>{copyStatus}</span>
           </div>
-          <time>{clock.format(at)}</time>
+          <div className="assistant-meta"><ModeBadge mode={reply.mode} /><time>{clock.format(at)}</time></div>
         </div>
       </div>
     </article>

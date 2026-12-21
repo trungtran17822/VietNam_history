@@ -223,7 +223,7 @@ Flat paper with tonal layers: page → card (one step lighter) → field (lighte
 - **Map frame** (`box-shadow: 0 6px 20px rgb(43 41 38 / 0.12)`): the player frame, so the map reads as an object on the table.
 
 ### Named Rules
-**The Flat Paper Rule.** Cards never carry a shadow. If something needs to stand out, give it a tone or a rule, not a lift.
+**The Flat Paper Rule.** Cards at rest never carry a shadow. If something needs to stand out, give it a tone or a rule; the only lift is the small hover rise of a card you can open (`.card-lift`, Motion).
 
 ## Shapes
 
@@ -243,12 +243,16 @@ Soft rectangles: 8 px for controls, 10–12 px for cards and panels, pills only 
 
 Calm and quick: motion confirms what the teacher did, it never performs. Tokens live on `:root` in `styles.css` (`--dur-press` 120 ms, `--dur-state` 160 ms, `--dur-enter` 280 ms, `--dur-exit` 140 ms, `--ease`, `--ease-in`, `--press-scale` 0.97).
 
-- **Page changes**: TanStack Router wraps each path change in `document.startViewTransition` (`defaultViewTransition` in `main.tsx`). The header and the login curtain hold still; the old `main` fades out in 140 ms and the new one rises 10 px and fades in over 300 ms. The names (`app-header`, `page`, `curtain`) are set only under `html:active-view-transition`, so `main` is never a stacking context that would trap a modal under the sticky header. Search-only changes (the atlas query, place and kind chips) skip the transition so the map never freezes. Browsers without view transitions change pages instantly.
-- **Loading**: a 3 px vermilion bar at the top while a route chunk or loader is pending, shown only after 150 ms so local navigations never flash it.
-- **Stages**: each stage of the 6-stage loop rises in (300 ms) when the stepper changes; stepper nodes cross-fade their colours.
-- **Overlays**: menus and the label card pop in from their anchor corner (180 ms); modals fade the backdrop and lift the panel 12 px; the class toast rises from the bottom. Exits are instant (they unmount).
-- **Press**: buttons, chips, pills, header tools, stepper nodes and rating dots shrink to 0.97 on press via the `scale` property (composes with any transform they already have); choice tiles and chapter cards use 0.99.
-- **Hover**: a tone or a rule changes (sepia border, silk fill), never a lift or a shadow (the Flat Paper Rule).
+- **Page changes**: TanStack Router wraps each path change in `document.startViewTransition` (`defaultViewTransition` in `main.tsx`). The header and the login curtain hold still. The transition carries a direction type (`pageTransitionTypes` in `lib/route-transition.ts`): going deeper (dashboard → lesson → 6 stages) the new page slides in 26 px from the right while the old one fades out 14 px to the left; coming back mirrors it; same-level moves keep the plain 10 px rise. Names (`app-header`, `page`, `curtain`) are set only under `html:active-view-transition`, so `main` is never a stacking context that would trap a modal under the sticky header. Search-only changes and changes into or out of the atlas skip the transition so the map never freezes. Browsers without view transitions change pages instantly.
+- **Loading**: a 3 px vermilion bar with a soft glow at the top while a route chunk or loader is pending, shown only after 120 ms so local navigations never flash it. (While a view transition is capturing a heavy page the browser freezes the frame, so the bar cannot move then.)
+- **Sliding indicator**: rows of choices (lesson tabs, editor tabs, the 6-stage stepper, the lesson anchor pills, the 3D / POV switch, header nav, the study-hub tabs) carry `ind-host` + `ind-pill` (a pill behind the active item) or `ind-underline` (a rule under it) and the `useIndicator` ref (`lib/use-motion.ts`). The hook writes `--ind-x/y/w/h` and the indicator glides there in 260 ms; before it is placed the items keep their own active style.
+- **Panels and stages**: the content under a tab bar or stepper is remounted by a key and carries `data-dir` from `useDirection`: forward, the content comes from the right; back, from the left (16 px + fade, 260 ms). The 3D / POV switch only fades, so a canvas is never translated.
+- **Entrances**: `.stagger` lists (the dashboard lesson cards) rise in one after another, at most 100 ms of delay and 200 ms per item. The "Diễn biến" item that becomes current grows an accent bar and flashes once.
+- **Overlays**: menus, the scene popover and modals pop in from their anchor (180 ms) and leave with an exit (140–160 ms, `usePresence`, `data-state="closing"` / `.closing`; they ignore the pointer while leaving). With reduced motion they unmount at once. The class toast rises from the bottom.
+- **Press**: buttons, chips, pills, tabs, header tools, menu items, stepper nodes and rating dots shrink to 0.97 in 80 ms on press via the `scale` property (composes with any transform) and spring back with `--ease-spring` (a hair of overshoot, no bounce); choice tiles and chapter cards use 0.99. All of it is one rule in `motion.css`.
+- **Hover**: a tone or a rule changes (sepia border, silk fill). Cards you can open (`.card-lift`: dashboard lesson cards, the atlas card) also rise 2 px with a soft shadow on pointer devices. The focus ring grows in from the control instead of snapping on.
+
+`motion.css` holds the whole system (unlayered, imported after `classroom.css`); the pure rules (direction, depth, stagger, exit timing, indicator vars) are in `lib/motion.ts` with Vitest tests.
 
 ### Named Rules
 **The Explicit Transition Rule.** Never `transition: all`; list the properties. Enter animations use `animation-fill-mode: backwards`, so no transform lingers after they end (a lingering transform would make a containing block for a modal inside).
@@ -257,7 +261,7 @@ Calm and quick: motion confirms what the teacher did, it never performs. Tokens 
 
 - **Do** keep every mandatory label verbatim (`.claude/rules/content-labeling.md`).
 - **Do** keep 44 px targets and visible focus rings (3 px, vermilion on paper, ivory on lacquer).
-- **Do** honour reduced motion: transitions collapse, the camera jumps instead of gliding, the login curtain lasts 250 ms.
+- **Do** honour reduced motion: transitions collapse, the camera jumps instead of gliding, overlays leave at once, the indicator jumps, the login curtain lasts 250 ms.
 - **Don't** put text inside the 3D scene; labels are HTML overlays.
 - **Don't** grade students in copy: results are "differences from the original", never right or wrong.
 - **Don't** put text, controls or labels over the flag or the drum, or use the flag as a repeating pattern; it stays a single, whole image.

@@ -5,8 +5,15 @@ const at = (pathname: string) => ({ pathname });
 
 describe('pageTransitionTypes', () => {
   it('animates an ordinary page change', () => {
-    expect(pageTransitionTypes({ fromLocation: at('/teacher'), toLocation: at('/lesson/x'), pathChanged: true })).toEqual(['page']);
-    expect(pageTransitionTypes({ toLocation: at('/teacher'), pathChanged: true })).toEqual(['page']);
+    expect(pageTransitionTypes({ fromLocation: at('/teacher'), toLocation: at('/lesson/x'), pathChanged: true })).toEqual(['page', 'forward']);
+    expect(pageTransitionTypes({ toLocation: at('/teacher'), pathChanged: true })).toEqual(['page', 'lateral']);
+  });
+
+  it('tells the direction: deeper is forward, shallower is back, same level is lateral', () => {
+    expect(pageTransitionTypes({ fromLocation: at('/lesson/x'), toLocation: at('/lesson/x/interactive'), pathChanged: true })).toEqual(['page', 'forward']);
+    expect(pageTransitionTypes({ fromLocation: at('/lesson/x/interactive'), toLocation: at('/lesson/x'), pathChanged: true })).toEqual(['page', 'back']);
+    expect(pageTransitionTypes({ fromLocation: at('/lesson/x'), toLocation: at('/teacher'), pathChanged: true })).toEqual(['page', 'back']);
+    expect(pageTransitionTypes({ fromLocation: at('/teacher'), toLocation: at('/practice'), pathChanged: true })).toEqual(['page', 'lateral']);
   });
 
   it('never animates a search-only change', () => {
@@ -20,6 +27,6 @@ describe('pageTransitionTypes', () => {
   });
 
   it('matches the atlas path only, not a look-alike prefix', () => {
-    expect(pageTransitionTypes({ fromLocation: at('/atlas-old'), toLocation: at('/teacher'), pathChanged: true })).toEqual(['page']);
+    expect(pageTransitionTypes({ fromLocation: at('/atlas-old'), toLocation: at('/teacher'), pathChanged: true })).toEqual(['page', 'lateral']);
   });
 });

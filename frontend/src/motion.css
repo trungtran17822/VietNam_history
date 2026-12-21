@@ -1,0 +1,155 @@
+/* The motion system (DESIGN.md "Motion"). One file, unlayered on purpose: it must win over the component
+   layer of styles.css and over classroom.css for the few states it re-skins. Pure rules live in lib/motion.ts,
+   hooks in lib/use-motion.ts. Calm and quick: 120-300 ms, opacity plus a small translate, never a bounce.
+   Reduced motion: styles.css collapses every animation/transition to 1 ms and drops `scale`; the blocks
+   here only add what that rule cannot reach (translate lifts, indicator travel). */
+
+:root {
+  --ease-spring: cubic-bezier(0.3, 1.25, 0.5, 1); /* press release: a hair of overshoot, no bounce */
+  --dur-slide: 260ms;
+  --slide-dist: 16px;
+}
+
+/* ---------------------------------------------------------------- Sliding indicator
+   A row of items (tabs, stepper, anchor pills, nav) gets `ind-host` + `ind-pill` | `ind-underline` and the
+   `useIndicator` ref. The hook writes --ind-x/y/w/h; the indicator glides there. Until it is placed
+   (no [data-ind]) the items keep their own active style, so nothing depends on JS timing. */
+.ind-host { isolation: isolate; }
+.ind-pill::before, .ind-underline::after {
+  content: ""; position: absolute; left: 0; top: 0; pointer-events: none;
+  translate: var(--ind-x, 0px) var(--ind-y, 0px);
+  width: var(--ind-w, 0px);
+  opacity: 0;
+}
+.ind-pill::before {
+  z-index: 0; height: var(--ind-h, 0px);
+  border-radius: var(--ind-radius, 10px);
+  background: var(--ind-bg, var(--color-lacquer));
+  box-shadow: inset 0 0 0 1px var(--ind-ring, transparent);
+}
+.ind-underline::after {
+  z-index: 1; height: 3px; border-radius: 3px 3px 0 0;
+  translate: var(--ind-x, 0px) calc(var(--ind-y, 0px) + var(--ind-h, 0px) - 3px);
+  background: var(--ind-bg, var(--color-action));
+}
+.ind-pill > * { position: relative; z-index: 1; }
+.ind-pill[data-ind]::before, .ind-underline[data-ind]::after {
+  opacity: var(--ind-o, 1);
+  transition: translate var(--dur-slide) var(--ease), width var(--dur-slide) var(--ease), height var(--dur-slide) var(--ease), opacity 120ms ease-out;
+}
+.ind-pill[data-ind="snap"]::before, .ind-underline[data-ind="snap"]::after { transition: none; }
+
+/* Which item hands its "active" look to the indicator, per host. */
+.tabs[data-ind] .tab[aria-selected="true"], .tabs[data-ind] .tab.active { border-bottom-color: transparent; }
+.lesson-stepper { --ind-bg: var(--studio-green, var(--color-lacquer)); --ind-ring: #C59B47; }
+.lesson-stepper[data-ind] .step-node.active { background: transparent; border-color: transparent; }
+.lesson-sticky-nav { --ind-bg: #0a2920; --ind-ring: #c8a96a; --ind-radius: 999px; }
+.lesson-sticky-nav[data-ind] .lesson-anchor-pill.active { background: transparent; border-color: transparent; }
+.seg-switch { --ind-bg: #C8A96A; --ind-radius: 8px; }
+.seg-switch[data-ind] > [aria-selected="true"] { background: transparent; box-shadow: none; }
+.seg-tabs { --ind-bg: #0A2920; --ind-radius: 12px; }
+.seg-tabs[data-ind] > [aria-selected="true"] { background: transparent; border-color: transparent; box-shadow: none; }
+.hdr-nav { --ind-bg: color-mix(in srgb, var(--color-page) 14%, transparent); --ind-radius: 8px; }
+.hdr-nav[data-ind] .nav-link[data-status="active"] { background: transparent; }
+
+/* ---------------------------------------------------------------- Click feedback
+   One system for every control: a fast press (scale 0.97, the `scale` property so it composes with any
+   transform), a spring-like release, hover tones that cross-fade, a focus ring that eases in. */
+:is(.btn, .chip, .btn-cam-pill, .header-tool, .nav-link, .rating-pill, .timeline-dot, .step-node, .tab,
+    .lesson-anchor-pill, .menu-item, .variable-option, .chapter-item-card, .lesson-chapter-item, .lesson-stage, .seg-item) {
+  transition-property: background-color, border-color, color, box-shadow, opacity, scale;
+  transition-duration: var(--dur-state);
+  transition-timing-function: var(--ease), var(--ease), var(--ease), var(--ease), var(--ease), var(--ease-spring);
+  -webkit-tap-highlight-color: transparent;
+}
+:is(.btn, .chip, .btn-cam-pill, .header-tool, .nav-link, .rating-pill, .timeline-dot, .step-node, .tab,
+    .lesson-anchor-pill, .menu-item, .seg-item):active:not(:disabled):not([aria-disabled="true"]) {
+  scale: var(--press-scale);
+  transition-duration: 80ms;
+}
+:is(.variable-option, .chapter-item-card, .lesson-chapter-item, .lesson-stage):active:not(:disabled):not([aria-disabled="true"]) { scale: 0.99; transition-duration: 80ms; }
+
+/* Cards you can open: a small lift on hover (pointer devices only), a press, and no layout shift. */
+.card-lift {
+  transition-property: translate, box-shadow, border-color, scale;
+  transition-duration: 200ms, 200ms, var(--dur-state), var(--dur-press);
+  transition-timing-function: var(--ease);
+}
+@media (hover: hover) {
+  .card-lift:hover { translate: 0 -2px; box-shadow: 0 12px 28px rgb(10 41 32 / 0.12); border-color: #C8A96A; }
+}
+.card-lift:active { scale: 0.99; transition-duration: 200ms, 200ms, var(--dur-state), 80ms; }
+
+/* Focus ring: grows in from the control instead of snapping on. */
+@keyframes focus-ring-in { from { outline-offset: -2px; outline-color: transparent; } }
+:is(a[href], button, input, select, textarea, summary, [role="tab"], [tabindex]:not([tabindex="-1"])):focus-visible {
+  animation: focus-ring-in var(--dur-state) var(--ease) backwards;
+}
+
+/* ---------------------------------------------------------------- Content panels and stages
+   Remounted by a key (the tab or the step), so the animation runs once per change. Forward: the content comes
+   from the right; back: from the left. Opacity + translate only, fill-mode `backwards` leaves no transform. */
+@keyframes panel-in { from { opacity: 0; } }
+@keyframes panel-in-fwd { from { opacity: 0; transform: translateX(var(--slide-dist)); } }
+@keyframes panel-in-back { from { opacity: 0; transform: translateX(calc(var(--slide-dist) * -1)); } }
+.panel-swap { animation: panel-in 180ms var(--ease) backwards; }
+.panel-swap[data-dir="forward"], .stage-enter[data-dir="forward"] { animation: panel-in-fwd var(--dur-slide) var(--ease) backwards; }
+.panel-swap[data-dir="back"], .stage-enter[data-dir="back"] { animation: panel-in-back var(--dur-slide) var(--ease) backwards; }
+.stage-enter[data-dir] { animation-duration: var(--dur-slide); }
+
+/* ---------------------------------------------------------------- Entrances
+   `.stagger`: its children rise in one after another; the whole entrance stays within 300 ms
+   (each 200 ms, delays capped at 100 ms; see staggerDelay in lib/motion.ts). */
+@keyframes stagger-in { from { opacity: 0; transform: translateY(10px); } }
+.stagger > * { animation: stagger-in 200ms var(--ease) backwards; }
+.stagger > :nth-child(2) { animation-delay: 22ms; }
+.stagger > :nth-child(3) { animation-delay: 44ms; }
+.stagger > :nth-child(4) { animation-delay: 66ms; }
+.stagger > :nth-child(5) { animation-delay: 88ms; }
+.stagger > :nth-child(n+6) { animation-delay: 100ms; }
+
+/* The "Diễn biến" item that becomes current: an accent bar grows in and the row flashes once. */
+.chapter-item-card, .lesson-chapter-item { position: relative; }
+.chapter-item-card::before, .lesson-chapter-item::before {
+  content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px; border-radius: 3px;
+  background: var(--color-action); transform: scaleY(0); transform-origin: center;
+  transition: transform 240ms var(--ease);
+}
+.chapter-item-card.active::before, .lesson-chapter-item.active::before { transform: scaleY(1); }
+@keyframes chapter-flash { from { background-color: color-mix(in srgb, #C8A96A 32%, var(--color-card)); } }
+.chapter-item-card.active, .lesson-chapter-item.active { animation: chapter-flash 700ms var(--ease) backwards; }
+
+/* ---------------------------------------------------------------- Overlays: enter AND exit
+   Components keep an overlay mounted for its exit (usePresence) and mark it data-state="closing". */
+@keyframes pop-out { to { opacity: 0; transform: translateY(-4px) scale(0.97); } }
+@keyframes modal-out { to { opacity: 0; transform: translateY(8px) scale(0.98); } }
+@keyframes fade-out { to { opacity: 0; } }
+[data-state="closing"] { pointer-events: none; }
+.menu-popover[data-state="closing"], .lesson-scene-popover[data-state="closing"] { animation: pop-out var(--dur-exit) var(--ease-in) forwards; }
+.modal-backdrop.closing { display: grid; pointer-events: none; animation: fade-out 160ms ease-in forwards; }
+.modal-backdrop.closing .modal-panel { animation: modal-out 160ms var(--ease-in) forwards; }
+.modal-panel { transform-origin: 50% 40%; }
+
+/* ---------------------------------------------------------------- Page changes (route transitions)
+   Types come from pageTransitionTypes (lib/route-transition.ts): going deeper slides the new page in from the
+   right, coming back from the left, same-level moves keep the plain rise. The header never moves. */
+@keyframes vt-out-fwd { to { opacity: 0; transform: translateX(-14px); } }
+@keyframes vt-out-back { to { opacity: 0; transform: translateX(14px); } }
+@keyframes vt-in-fwd { from { opacity: 0; transform: translateX(26px); } }
+@keyframes vt-in-back { from { opacity: 0; transform: translateX(-26px); } }
+html:active-view-transition-type(forward)::view-transition-old(page) { animation: vt-out-fwd var(--dur-exit) var(--ease-in) both; }
+html:active-view-transition-type(forward)::view-transition-new(page) { animation: vt-in-fwd 320ms var(--ease) 40ms both; }
+html:active-view-transition-type(back)::view-transition-old(page) { animation: vt-out-back var(--dur-exit) var(--ease-in) both; }
+html:active-view-transition-type(back)::view-transition-new(page) { animation: vt-in-back 320ms var(--ease) 40ms both; }
+
+/* Loading bar: a soft glow at its head so it reads on the lacquer header too. */
+.route-progress { box-shadow: 0 0 8px color-mix(in srgb, var(--color-action) 55%, transparent); }
+
+/* ---------------------------------------------------------------- Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .card-lift:hover { translate: none; }
+  .ind-pill::before, .ind-underline::after { transition: none !important; }
+  .panel-swap, .stage-enter[data-dir], .stagger > * { animation: none !important; }
+  html:active-view-transition-type(forward)::view-transition-old(page), html:active-view-transition-type(forward)::view-transition-new(page),
+  html:active-view-transition-type(back)::view-transition-old(page), html:active-view-transition-type(back)::view-transition-new(page) { animation: none !important; }
+}

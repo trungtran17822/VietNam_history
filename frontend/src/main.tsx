@@ -8,6 +8,7 @@ import { initStorage } from './lib/storage';
 import { routeTree } from './routeTree.gen';
 import './styles.css';
 import './classroom.css';
+import './motion.css';
 
 // TanStack Router only awaits `updateCallbackDone` of the transition it starts. When the browser skips a
 // transition (the viewport was resized or the page hidden while it was captured, a newer navigation took

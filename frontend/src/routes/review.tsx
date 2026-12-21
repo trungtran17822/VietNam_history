@@ -59,6 +59,7 @@ import {
   type StudyHubTab
 } from '../lib/studyHubNav';
 import { Icon } from '../components/ui';
+import { useIndicator } from '../lib/use-motion';
 
 const LazyKnowledgeSummaryPanel = lazy(() =>
   import('../components/study-hub/KnowledgeSummaryPanel').then((m) => ({ default: m.KnowledgeSummaryPanel }))
@@ -101,6 +102,7 @@ function QuickReviewPage() {
 
   const [loading, setLoading] = useState(true);
   const [hubTab, setHubTab] = useState<StudyHubTab>(() => normalizeStudyHubTab(searchTab));
+  const hubTabsRef = useIndicator<HTMLDivElement>(hubTab);
   const [subject, setSubject] = useState<SubjectFilter>('all');
   const [lessons, setLessons] = useState<CompiledLesson[]>([]);
   const [atlas, setAtlas] = useState<CompiledAtlas | null>(null);
@@ -499,7 +501,8 @@ function QuickReviewPage() {
 
       {/* Study Hub Mode Switcher Tabs (3 horizontal peer tabs, >= 44px touch targets, 360px safe) */}
       <div
-        className="no-print mb-5 flex max-w-full items-center gap-2 overflow-x-auto border-b border-[#C8A96A]/55 pb-3"
+        ref={hubTabsRef}
+        className="seg-tabs ind-host ind-pill no-print mb-5 flex max-w-full items-center gap-2 overflow-x-auto border-b border-[#C8A96A]/55 pb-3"
         role="tablist"
         aria-label="Khu vực Tổng hợp và Luyện đề"
       >
@@ -514,10 +517,10 @@ function QuickReviewPage() {
               aria-selected={active}
               data-hub-tab={tab.id}
               onClick={() => handleSelectTab(tab.id)}
-              className={`inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border px-4 py-2 text-xs font-bold transition-colors sm:text-sm ${
+              className={`seg-item inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border px-4 py-2 text-xs font-bold transition-colors sm:text-sm ${
                 active
                   ? 'border-[#0A2920] bg-[#0A2920] text-[#E6C77A] shadow-sm'
-                  : 'border-[#C8A96A]/65 bg-[#F7F3EA] text-[#0A2920] hover:border-[#0A2920]'
+                  : 'border-transparent bg-transparent text-[#0A2920] hover:bg-[#0A2920]/[0.07]'
               }`}
             >
               <span>{tab.label}</span>

@@ -15,9 +15,10 @@ import { DemandRenderController, reportMotionMetrics } from '@packages/motion-en
 import { resourceArbiter } from '@packages/motion-engine/resourceArbiter';
 import { paintMap, paintTerrainBump, palette, riverWidth, routeReveal, sampleLine } from './artwork';
 import { normalizeCounts } from './counts';
+import { approachMood, MOODS, moodAt, type Mood, type MoodParams } from './mood';
 import { Overlay } from './labels';
 import { buildModel, MODEL_SIZE, type Part, type Tone } from './kit';
-import { buildArrows, buildAtmosphere, buildBackdrop, buildBridges, buildContactShadows, buildEnvironment, buildLights, buildSky, buildTable, buildTerrain, buildWater, type Disposables } from './look';
+import { buildArrows, buildAtmosphere, buildBackdrop, buildBridges, buildContactShadows, buildUnitHalos, buildEnvironment, applyMood, buildLights, buildObjectivePools, buildSky, buildTable, buildTerrain, buildWater, type Disposables, type LightRig } from './look';
 import { buildPlan, BRIDGE_DECK, PROP_SWITCHES, SEGMENT_LEN, type Bridge, type ModelKind, type PropSlot, type UnitSlot } from './plan';
 import { DEFAULT_RESET_DURATION_MS, easeOutCubic } from './sandtable-controls';
 import { makeTerrain, polyDist, type Pt } from './terrain';
@@ -48,7 +49,8 @@ const SHADOW: Partial<Record<ModelKind, number>> = {
   factory: 5, bunker: 2.4, watchtower: 2, bamboo: 1.4, broadleaf: 2.6, palm: 1.6, pine: 2, rock: 1.5, citadelGate: 3
 };
 const GROWS = new Set<ModelKind>(['tent', 'bamboo', 'broadleaf', 'palm', 'pine', 'rock', 'grass']); // props that grow a little with the camera distance
-const MAX_UNITS = 160; // contact-shadow slots kept for units
+const MAX_UNITS = 160;
+const MAX_HALOS = 360; // one faction pool per unit, more than the contact-shadow slots // contact-shadow slots kept for units
 const WALKERS = new Set<ModelKind>(['infantry', 'musketeer', 'rifleman', 'elephant']);
 const METAL: Partial<Record<Tone, number>> = { bronze: 0.4, steel: 0.45 };
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
@@ -82,6 +84,7 @@ export class SilkMapScene {
   private persp: PerspectiveCamera;
   private ortho: OrthographicCamera;
   private camera: PerspectiveCamera | OrthographicCamera;
+  private rig: LightRig;
   private key: DirectionalLight;
   private d: Disposables = { geometries: [], materials: [], textures: [] }; // everything to dispose in destroy()
   private models = new Map<ModelKind, Part[]>();
@@ -91,12 +94,14 @@ export class SilkMapScene {
   private hidden = new Set<string>(); // plan groups switched off
   private water: ReturnType<typeof buildWater>;
   private arrows: ReturnType<typeof buildArrows>;
+  private pools: ReturnType<typeof buildObjectivePools>;
   private air: ReturnType<typeof buildAtmosphere>;
   private plan: ReturnType<typeof buildPlan>;
   private bridges: Bridge[] = []; // CS-05: where a route crosses a river; units there walk on the deck
   private sky: ReturnType<typeof buildSky>;
   private backdrop: Texture;
   private shadows: ReturnType<typeof buildContactShadows>;
+  private halos: ReturnType<typeof buildUnitHalos>;
   private shadowProps = 0; // contact-shadow slots of the props; the units' come after
   private shadowEnd = 0;
   private scale = 1; // models grow with the camera distance (units up to 1.75, banners 2.2, props 1.15) so troops read in the overview
@@ -106,6 +111,9 @@ export class SilkMapScene {
   private farLabels = false;
   private unitXZ: number[] = [];
   private software = false;
+  private mood: MoodParams = MOODS.day; // the lights now; eases towards MOODS[moodKey] when a section changes
+  private moodKey: Mood | null = null;
+  private effects = true; // animated arrow flow, glow and ring pulses
   private slowFrames = 0; // CS-03: consecutive slow frames; a long slow stretch lowers the profile
   private fps = 0;
   private dummy = new Object3D();
@@ -204,23 +212,26 @@ export class SilkMapScene {
     this.sky = buildSky(this.d, this.theme);
     this.backdrop = buildBackdrop(this.d, this.theme);
     this.world.add(this.sky);
-    this.key = buildLights(this.world);
+    this.rig = buildLights(this.world);
+    this.key = this.rig.key;
     // CS-05: soft image-based fill on bronze, steel and lacquer. Skipped on a software rasteriser, where the
     // PMREM prefilter is pure cost and the low profile already drops the atmosphere.
     if (!this.software) buildEnvironment(this.d, this.renderer, this.world);
     this.world.add(buildTable(this.d, this.theme));
     const texture = (canvas: HTMLCanvasElement) => new CanvasTexture(canvas);
-    const map = texture(paintMap(document.createElement('canvas'), { ...scene, kit: this.plan.kit }, this.theme));
+    const map = texture(paintMap(document.createElement('canvas'), { ...scene, kit: this.plan.kit }, this.theme, 1789, { detail: this.software || this.profile.quality === 'low' ? 'low' : 'full', height: relief }));
     map.anisotropy = Math.min(8, this.renderer.capabilities.getMaxAnisotropy());
     this.world.add(buildTerrain(this.d, map, texture(paintTerrainBump(scene)), this.height, this.theme));
     this.water = buildWater(this.d, scene, this.height);
     this.world.add(buildBridges(this.d, this.bridges, BRIDGE_DECK, this.theme)); // CS-05: a deck where a route crosses a river
     this.arrows = buildArrows(this.d, scene.routes, this.ground, this.colors);
-    this.air = buildAtmosphere(this.d, scene, this.focus, this.plan.kit !== 'premodern');
-    this.world.add(this.water.group, this.arrows.group, this.air.group);
+    this.pools = buildObjectivePools(this.d, scene.routes, this.ground, this.colors);
+    this.air = buildAtmosphere(this.d, scene, this.focus, this.plan.kit !== 'premodern', this.attackedForts());
+    this.world.add(this.water.group, this.pools.group, this.arrows.group, this.air.group);
     this.shadowProps = this.plan.props.filter((p) => SHADOW[p.model]).length;
     this.shadows = buildContactShadows(this.d, this.shadowProps + MAX_UNITS);
-    this.world.add(this.shadows.mesh);
+    this.halos = buildUnitHalos(this.d, MAX_HALOS, this.colors);
+    this.world.add(this.halos.mesh, this.shadows.mesh);
     this.buildProps();
     this.buildUnits();
     this.applyDensity();
@@ -254,6 +265,22 @@ export class SilkMapScene {
     } else {
       this.frame = requestAnimationFrame(this.tick);
     }
+  }
+
+  /** Forts and camps that a route of the other side ends at (within reach): they smoke while that attack is narrated. */
+  private attackedForts() {
+    const out: { at: Pt; from: number; to: number }[] = [];
+    for (const route of this.sim.scene.routes) {
+      const end = route.points.at(-1);
+      if (!end) continue;
+      const fort = this.sim.scene.features
+        .filter((f) => (f.type === 'fort' || f.type === 'camp') && f.at && (!f.faction || f.faction !== route.faction))
+        .map((f) => ({ at: f.at as Pt, d: Math.hypot((f.at as Pt)[0] - end[0], (f.at as Pt)[1] - end[1]) }))
+        .sort((p, q) => p.d - q.d)[0];
+      if (!fort || fort.d > 18 || out.some((o) => Math.hypot(o.at[0] - fort.at[0], o.at[1] - fort.at[1]) < 6)) continue;
+      out.push({ at: fort.at, from: route.from + (route.to - route.from) * 0.65, to: route.to + 0.12 });
+    }
+    return out;
   }
 
   private ground = (x: number, z: number) => this.height(x, z) - 0.25; // the terrain mesh is built at height - 0.25
@@ -406,7 +433,7 @@ export class SilkMapScene {
       const m = mean.get(it.u.lane) ?? [0, 0, 0];
       mean.set(it.u.lane, [m[0] + it.x, m[1] + it.z, m[2] + 1]);
     }
-    let shadow = this.shadowProps;
+    let shadow = this.shadowProps, halo = 0;
     this.unitXZ.length = 0;
     for (const { b, i, u, x: rx, z: rz, dx, dz } of items) {
       const m = spread > 1 && u.lane !== undefined ? mean.get(u.lane) : undefined;
@@ -419,10 +446,12 @@ export class SilkMapScene {
       const sc = u.model === 'banner' ? this.bannerScale : u.model === 'boat' ? 1 + (this.scale - 1) * 0.4 : this.scale; // boats stay short of their neighbours
       this.put(b, i, x, y + bob, z, Math.atan2(-dx, -dz), sc); // models face -Z
       if (SHADOW[u.model] && shadow < this.shadowProps + MAX_UNITS) this.shadows.set(shadow++, x, g + 0.05, z, this.hidden.has(u.group) ? 0 : SHADOW[u.model]! * sc);
+      if (u.model !== 'banner' && u.model !== 'boat' && halo < MAX_HALOS && !this.hidden.has(u.group)) this.halos.set(halo++, x, g, z, (SHADOW[u.model] ?? 1.4) * sc * 1.55 + 0.3, u.side === 'a' ? 0 : 1);
       if (u.model !== 'banner') this.unitXZ.push(x, z);
     }
     for (const b of this.unitBatches) for (const m of b.meshes) m.instanceMatrix.needsUpdate = true;
     this.shadows.commit(this.shadowEnd = shadow);
+    this.halos.commit(halo);
     this.setFollowGoal(items.filter((it) => it.u.side === 'a' && it.u.model !== 'banner'), time);
     this.needsRender = true;
   }
@@ -819,10 +848,36 @@ export class SilkMapScene {
       const preset = keys[index]?.preset;
       if (preset && !this.manual && preset !== this.activePreset) this.switchPreset(preset);
     }
+    this.updateMood(time);
     this.reveal = this.aRoutes.length ? this.aRoutes.reduce((s, r) => s + routeReveal(r, time), 0) / this.aRoutes.length : 1;
     this.placeUnits(time);
     this.arrows.set(time);
+    this.pools.set(time);
     this.options.onProgressUpdate?.(time);
+  }
+
+  /** The time of day of the section on screen: the lights ease towards it (at once for reduced motion and on the first call). */
+  private updateMood(time: number) {
+    const key = moodAt(this.options.lesson.sections, time);
+    if (key === this.moodKey) return;
+    const first = this.moodKey === null;
+    this.moodKey = key;
+    this.renderer.domElement.dataset.mood = key; // for tests
+    if (first || reducedMotion()) {
+      this.mood = { ...MOODS[key] };
+      applyMood(this.rig, this.mood, this.theme, this.world, this.sky);
+    }
+    this.needsRender = true;
+  }
+
+  /** @returns true while the lights are still easing (the frame loop keeps running). */
+  private stepMood(dt: number): boolean {
+    const target = this.moodKey ? MOODS[this.moodKey] : MOODS.day;
+    if (this.mood === target) return false;
+    const step = approachMood(this.mood, target, dt);
+    this.mood = step.done ? target : step.mood;
+    applyMood(this.rig, this.mood, this.theme, this.world, this.sky);
+    return !step.done;
   }
 
   /** Removes or shows whole groups (PROP_SWITCHES) for props and units alike. */
@@ -848,6 +903,8 @@ export class SilkMapScene {
       this.overlay.setColor(side, c);
     }
     this.arrows.recolor(this.colors);
+    this.pools.recolor(this.colors);
+    this.halos.recolor(this.colors);
     this.needsRender = true;
   }
 
@@ -891,6 +948,10 @@ export class SilkMapScene {
     }
     this.key.castShadow = !low && this.profile.shadows;
     this.air.setVisible(!low);
+    // glow, flowing light and the pulsing ring: off on weak devices and for people who asked for less motion
+    this.effects = !low && !reducedMotion();
+    this.arrows.setEffects(this.effects);
+    this.pools.setEffects(this.effects);
     this.demandLoop?.setTier(low ? 2 : 1);
     this.renderer.setSize(this.container.clientWidth || 640, this.container.clientHeight || 360);
     this.needsRender = this.labelsDirty = true;
@@ -939,6 +1000,7 @@ export class SilkMapScene {
     if (this.isPlaying) {
       this.updateTimeline(this.currentTime + (dt / Math.max(1, this.durationSeconds)) * this.playbackSpeed);
       this.water.tick(dt);
+      if (this.effects) { this.arrows.tick(dt); this.pools.tick(dt); }
       this.air.tick(this.currentTime, now, dt);
       if (this.currentTime >= 1) this.pause();
     }
@@ -966,8 +1028,9 @@ export class SilkMapScene {
       if (Math.abs(g.yaw - this.spin.yaw) < 0.002 && Math.abs(g.tilt - this.spin.tilt) < 0.002) { this.spin = { ...g }; this.spinGoal = null; }
       this.labelsDirty = true;
     }
+    const fading = this.stepMood(dt);
     const settling = (this.activePreset === 'follow_troops' || this.activePreset === 'close_up') && this.follow.distanceTo(this.followGoal) > 0.05;
-    const moving = Boolean(this.isPlaying || this.tr || activelyOrbiting || this.resetAnim || this.spinGoal || this.pointers.size > 0 || settling);
+    const moving = Boolean(this.isPlaying || this.tr || activelyOrbiting || this.resetAnim || this.spinGoal || this.pointers.size > 0 || settling || fading);
     if (moving || this._needsRender) {
       this.updateCamera(now, dt);
       this.render();

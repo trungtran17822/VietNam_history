@@ -132,7 +132,7 @@ export interface ChatTurn {
   id: string;
   /** Empty for the greeting. */
   question: string;
-  reply: Pick<AgentReply, 'intent' | 'text' | 'actions' | 'suggestions'>;
+  reply: Pick<AgentReply, 'intent' | 'text' | 'actions' | 'suggestions' | 'mode'>;
   at: number;
   feedback?: 'up' | 'down';
 }
@@ -176,5 +176,5 @@ export function saveChat(turns: readonly ChatTurn[], storage: Pick<Storage, 'set
 export const clearChat = () => saveChat([]);
 
 export function newTurn(question: string, reply: AgentReply, now = Date.now()): ChatTurn {
-  return { id: `${now.toString(36)}-${Math.random().toString(36).slice(2, 7)}`, question, reply: { intent: reply.intent, text: reply.text, actions: reply.actions, suggestions: reply.suggestions }, at: now };
+  return { id: `${now.toString(36)}-${Math.random().toString(36).slice(2, 7)}`, question, reply: { intent: reply.intent, text: reply.text, actions: reply.actions, suggestions: reply.suggestions, ...(reply.mode ? { mode: reply.mode } : {}) }, at: now };
 }

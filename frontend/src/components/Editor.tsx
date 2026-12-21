@@ -12,6 +12,7 @@ import {
 } from '../lib/autoLessonDraftEngine';
 import { exportLessonDocx, exportLessonPdf } from '../lib/docx-export';
 import { saveLesson, type AppLesson } from '../lib/storage';
+import { useDirection, useIndicator } from '../lib/use-motion';
 import type { SilkMapScene } from '../scene/silk-map';
 import { normalizeCounts } from '../scene/counts';
 import { CAMERA_LABELS, Player, ScenePlayer } from './Player';
@@ -66,6 +67,8 @@ export function Editor({
   const { lesson, edit, undo, redo, reset, canUndo, canRedo } = useHistory(initial);
   const [workspaceMode, setWorkspaceMode] = useState<EditorFlowMode>(initialFlow);
   const [tab, setTab] = useState<Tab>(initialTab);
+  const tabsRef = useIndicator<HTMLDivElement>(`${tab}|${workspaceMode}`);
+  const tabDir = useDirection(TABS.findIndex(([id]) => id === tab));
   const [glossary, setGlossary] = useState<MasterGlossary | null>(null);
   const [message, setMessage] = useState<{ text: string; tone: 'ok' | 'warn' } | null>(null);
   const [confirmPublish, setConfirmPublish] = useState(false);
@@ -310,12 +313,12 @@ export function Editor({
             </section>
           )}
 
-          <div className="tabs mt-5" role="tablist">
+          <div ref={tabsRef} className="tabs ind-host ind-underline mt-5" role="tablist">
             {TABS.map(([id, label]) => (
               <button key={id} type="button" role="tab" className="tab" aria-selected={tab === id} data-editor-tab={id} onClick={() => setTab(id)}>{id === 'scene' && timeline ? 'Trục thời gian' : label}</button>
             ))}
           </div>
-          <div className="pt-5" role="tabpanel">
+          <div key={tab} className="panel-swap pt-5" data-dir={tabDir} role="tabpanel">
             {tab === 'content' && <ContentTab lesson={lesson} edit={edit} />}
             {tab === 'questions' && <QuestionsTab lesson={lesson} edit={edit} />}
             {tab === 'variables' && <VariablesEditor lesson={lesson} edit={edit} />}

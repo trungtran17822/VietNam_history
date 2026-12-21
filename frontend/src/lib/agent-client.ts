@@ -5,7 +5,9 @@ import { API_CONFIG } from './class-session';
 import { plainText, type ChatTurn } from './assistant-chat';
 import type { AgentAction } from './copilot-agent';
 import { SseParser } from './sse';
-import { findTopics, type HelpTopic } from './teacher-help';
+import type { GroundingItem } from './assistant-router';
+import { explainThreshold, ruleScore } from './copilot-agent';
+import type { HelpTopic } from './teacher-help';
 
 export type AgentFailure = 'off' | 'busy' | 'rate' | 'network' | 'aborted' | 'error';
 
@@ -21,7 +23,7 @@ export interface AgentLessonRef {
   subtitle?: string;
   era?: string;
   year?: string;
-  sections?: readonly { title: string; timeLabel?: string; narration?: string }[];
+  sections?: readonly { id?: string; title: string; timeLabel?: string; narration?: string }[];
 }
 
 export interface AgentRequestInput {
@@ -31,6 +33,8 @@ export interface AgentRequestInput {
   lessons: readonly AgentLessonRef[];
   /** Help topics, the one for the current screen first. */
   topics: readonly HelpTopic[];
+  /** Excerpts of the lessons that match the question (from the on-device index), so the AI answers from the lessons. */
+  grounding?: readonly GroundingItem[];
 }
 
 export interface AgentWireRequest {
@@ -40,6 +44,7 @@ export interface AgentWireRequest {
     lessons: { id: string; title: string }[];
     topics: { id: string; title: string; summary: string }[];
     focus: { id: string; title: string; summary: string } | null;
+    grounding: { kind: 'lesson' | 'atlas'; id: string; title: string; snippet: string }[];
   };
 }
 
@@ -52,7 +57,11 @@ export function lessonSummary(lesson: AgentLessonRef): string {
   return `${head}${head && stages ? '. ' : ''}${stages ? `Các giai đoạn: ${stages}.` : ''}`.slice(0, 900);
 }
 
-export function buildAgentRequest({ question, history, route, lessons, topics }: AgentRequestInput): AgentWireRequest {
+/** At most this many lesson excerpts, each cut to this length, go to the AI with a question. */
+export const GROUNDING_MAX = 4;
+export const GROUNDING_SNIPPET_CHARS = 300;
+
+export function buildAgentRequest({ question, history, route, lessons, topics, grounding = [] }: AgentRequestInput): AgentWireRequest {
   const messages: AgentWireRequest['messages'] = [];
   for (const turn of history.slice(-HISTORY_PAIRS)) {
     if (turn.question) messages.push({ role: 'user', content: turn.question });
@@ -61,7 +70,7 @@ export function buildAgentRequest({ question, history, route, lessons, topics }:
   messages.push({ role: 'user', content: question });
 
   const onScreen = topics.find((t) => t.route && t.route === route);
-  const picked = [...new Map([...(onScreen ? [onScreen] : []), ...findTopics(question, topics, 4)].map((t) => [t.id, t])).values()].slice(0, 5);
+  const picked = [...new Map([...(onScreen ? [onScreen] : []), ...topics.filter((t) => ruleScore(t, question) >= explainThreshold(question)).slice(0, 4)].map((t) => [t.id, t])).values()].slice(0, 5);
   const lessonId = route.match(/^\/lesson\/([^/]+)/)?.[1];
   const focus = lessonId ? lessons.find((l) => l.id === lessonId) : undefined;
   return {
@@ -70,7 +79,8 @@ export function buildAgentRequest({ question, history, route, lessons, topics }:
       route,
       lessons: lessons.slice(0, 40).map((l) => ({ id: l.id, title: l.title })),
       topics: picked.map((t) => ({ id: t.id, title: t.title, summary: `${t.purpose} ${t.steps.join(' ')}` })),
-      focus: focus ? { id: focus.id, title: focus.title, summary: lessonSummary(focus) } : null
+      focus: focus ? { id: focus.id, title: focus.title, summary: lessonSummary(focus) } : null,
+      grounding: grounding.slice(0, GROUNDING_MAX).map((g) => ({ kind: g.kind, id: g.id, title: g.title.slice(0, 120), snippet: g.snippet.slice(0, GROUNDING_SNIPPET_CHARS) }))
     }
   };
 }
@@ -108,12 +118,12 @@ let offUntil = 0;
 export const resetAgentAvailability = () => { offUntil = 0; };
 
 const FRIENDLY: Record<AgentFailure, string> = {
-  off: 'Trợ lý AI chưa sẵn sàng, em trả lời bằng chế độ cơ bản nhé.',
-  busy: 'Trợ lý AI đang hơi bận, em trả lời bằng chế độ cơ bản nhé.',
-  rate: 'Thầy/cô hỏi nhanh quá, em xin phép dùng chế độ cơ bản một lúc.',
-  network: 'Chưa kết nối được tới trợ lý AI, em trả lời bằng chế độ cơ bản nhé.',
+  off: 'Trợ lý AI chưa bật, em tra cứu trong các bài học trên máy nhé.',
+  busy: 'Trợ lý AI đang hơi bận, em tra cứu trong các bài học trên máy nhé.',
+  rate: 'Thầy/cô hỏi nhanh quá, em xin phép tra cứu trong bài học trên máy một lúc.',
+  network: 'Chưa kết nối được tới trợ lý AI, em tra cứu trong các bài học trên máy nhé.',
   aborted: 'Đã dừng.',
-  error: 'Trợ lý AI gặp trục trặc, em trả lời bằng chế độ cơ bản nhé.'
+  error: 'Trợ lý AI gặp trục trặc, em tra cứu trong các bài học trên máy nhé.'
 };
 
 export async function streamAgent(input: AgentRequestInput, handlers: AgentHandlers, options: StreamOptions = {}): Promise<AgentResult> {

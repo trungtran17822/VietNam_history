@@ -8,6 +8,7 @@ import { buildPrimaryNavItems } from '../lib/studyHubNav';
 import { deviceSummary, setQuality, togglePresentation, useQuality } from '../lib/prefs';
 import { endTransition, useTransitionState } from '../lib/transition';
 import { Icon, PROTOTYPE_NOTICE } from '../components/ui';
+import { useIndicator, usePresence } from '../lib/use-motion';
 
 const TeacherAssistant = lazy(() => import('../components/TeacherAssistant'));
 const LazyTeacherUiWalkthrough = lazy(() =>
@@ -66,13 +67,13 @@ function RootLayout() {
   );
 }
 
-/** A thin bar while a route chunk or loader is pending; quick navigations (< 150 ms) never show it. */
+/** A thin bar while a route chunk or loader is pending; quick navigations (< 120 ms) never show it. */
 function RouteProgress() {
   const pending = useRouterState({ select: (s) => s.status === 'pending' });
   const [phase, setPhase] = useState<'idle' | 'loading' | 'done'>('idle');
   useEffect(() => {
     if (pending) {
-      const timer = setTimeout(() => setPhase('loading'), 150);
+      const timer = setTimeout(() => setPhase('loading'), 120);
       return () => clearTimeout(timer);
     }
     setPhase((p) => (p === 'loading' ? 'done' : 'idle'));
@@ -116,6 +117,10 @@ function Header() {
     }
   });
   const close = () => setMenu(null);
+  const path = useRouterState({ select: (s) => s.location.pathname });
+  const navRef = useIndicator<HTMLElement>(path);
+  const toolsMenu = usePresence(menu === 'tools');
+  const userMenu = usePresence(menu === 'user');
   const toolsRef = useDismiss(menu === 'tools', close);
   const userRef = useDismiss(menu === 'user', close);
   useEffect(() => {
@@ -144,7 +149,7 @@ function Header() {
             <img src={LOGO} alt="" width={40} height={40} className="h-10 w-10 shrink-0 object-contain" />
             <span className="font-heading text-xl font-bold whitespace-nowrap text-[#e8c26b]">Chạm Sử</span>
           </Link>
-          <nav className="ml-2 hidden items-center gap-1 min-[78rem]:flex" aria-label="Điều hướng chính">
+          <nav ref={navRef} className="hdr-nav ind-host ind-pill ml-2 hidden items-center gap-1 min-[78rem]:flex" aria-label="Điều hướng chính">
             {desktopNav.map((item) => (
               <Link
                 key={item.to}
@@ -188,8 +193,8 @@ function Header() {
               <span className="hidden sm:inline min-[78rem]:hidden">Menu</span>
               <span className="hidden min-[78rem]:inline">Tuỳ chọn</span>
             </button>
-            {menu === 'tools' && (
-              <div className="menu-popover" role="menu">
+            {toolsMenu.present && (
+              <div className="menu-popover" role="menu" data-state={toolsMenu.closing ? 'closing' : 'open'}>
                 <div className="min-[78rem]:hidden">
                   {nav.map((item) => (
                     <Link
@@ -225,8 +230,8 @@ function Header() {
             <button type="button" className="header-tool classroom-user" aria-label={`Tài khoản ${user.roleLabel.toLowerCase()}`} aria-expanded={menu === 'user'} aria-haspopup="true" onClick={() => setMenu(menu === 'user' ? null : 'user')}>
               <Icon name="user" /> <span className="hidden sm:inline">{user.roleLabel}</span>
             </button>
-            {menu === 'user' && (
-              <div className="menu-popover" role="menu">
+            {userMenu.present && (
+              <div className="menu-popover" role="menu" data-state={userMenu.closing ? 'closing' : 'open'}>
                 <div className="px-3 py-2">
                   <p className="font-semibold">{user.displayName}</p>
                   <p className="t-sm muted">{user.roleLabel}</p>
