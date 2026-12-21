@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 37,
-  "totalBytes": 6973246,
+  "totalBytes": 6987056,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
@@ -149,8 +149,8 @@
       "bytes": 235924
     },
     "tts-manifest.json": {
-      "sha256": "2032f9a17cb4ec5e67fa8aaa7888009cade86047a4b056320c012b34896c3c3c",
-      "bytes": 174843
+      "sha256": "cce23e77866d677bdc1ea49c27a986b664668d517484469fa55a5eb03559825b",
+      "bytes": 188653
     }
   }
 }
