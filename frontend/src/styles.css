@@ -366,6 +366,12 @@
   .lesson-scene-popover p { margin: 0; }
   .lesson-scene-popover-close { position: absolute; top: 2px; right: 2px; width: 32px; height: 32px; border: 0; background: transparent; color: inherit; font-size: 1.4rem; line-height: 1; cursor: pointer; border-radius: 6px; }
   .lesson-scene-popover-close:hover { background: var(--color-action-tint); }
+  /* Brought into view below the sticky header. On a phone the assistant button (fixed, 10 px + 44 px from the right edge,
+     assistant.css) would cover the card's x button, so the card keeps out of that band. */
+  .lesson-scene-popover, .lesson-scene-popover-close { scroll-margin-top: 5rem; }
+  @media (max-width: 39.99rem) {
+    .lesson-scene-popover { right: 64px; width: min(15rem, calc(100% - 76px)); }
+  }
   .scene-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--color-muted); font-size: 0.875rem; }
   /* Full-bleed Cinema POV top 3.5px Stories progress bar (replaces legacy round milestone row). */
   .timeline-steps { list-style: none; margin: 0; }
