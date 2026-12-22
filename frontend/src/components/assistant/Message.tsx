@@ -1,5 +1,5 @@
 import {
-  ArrowUpRight, BookOpen, Check, ChevronRight, Copy, Square, ThumbsDown, ThumbsUp, Volume2,
+  ArrowUpRight, BookOpen, Check, ChevronRight, Copy, Square, ThumbsDown, ThumbsUp,
 } from 'lucide-react';
 import { memo, useEffect, useEffectEvent, useRef, useState } from 'react';
 import { closeOpenMarkup, parseBlocks, plainText, type ChatTurn, type Inline } from '../../lib/assistant-chat';
@@ -179,12 +179,10 @@ export function LiveMessage({ question, text, done, onStop, onSettled }: LivePro
 type MessageProps = {
   turn: ChatTurn;
   onAction: (action: AgentAction) => void;
-  reading: boolean;
-  onRead?: () => void;
   onFeedback: (feedback: ChatTurn['feedback']) => void;
 };
 
-export function Message({ turn, onAction, reading, onRead, onFeedback }: MessageProps) {
+export function Message({ turn, onAction, onFeedback }: MessageProps) {
   const { at, question, reply, feedback } = turn;
   const [copyStatus, setCopyStatus] = useState('');
   useEffect(() => {
@@ -203,8 +201,6 @@ export function Message({ turn, onAction, reading, onRead, onFeedback }: Message
   }
 
   const copied = copyStatus === 'Đã chép';
-  const ReadIcon = reading ? Square : Volume2;
-  const readLabel = reading ? 'Dừng' : 'Đọc to';
   return (
     <article className="assistant-turn">
       {question && <UserBubble text={question} at={at} />}
@@ -221,9 +217,6 @@ export function Message({ turn, onAction, reading, onRead, onFeedback }: Message
                 {copied ? <Check size={17} aria-hidden="true" /> : <Copy size={17} aria-hidden="true" />}
                 {copied ? copyStatus : 'Sao chép'}
               </button>
-              {onRead && <button type="button" aria-label={readLabel} title={readLabel} onClick={onRead}>
-                <ReadIcon size={17} aria-hidden="true" />{readLabel}
-              </button>}
               <button type="button" className="ml-auto" aria-label="Hữu ích" title="Hữu ích" aria-pressed={feedback === 'up'}
                 onClick={() => onFeedback(feedback === 'up' ? undefined : 'up')}>
                 <ThumbsUp size={17} aria-hidden="true" />

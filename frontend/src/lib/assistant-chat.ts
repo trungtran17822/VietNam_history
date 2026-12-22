@@ -10,8 +10,8 @@ export interface SlashCommand {
   cmd: string;
   label: string;
   hint: string;
-  /** `ask` sends `question` to the agent; `clear` empties the chat; `read-last` reads the last answer aloud. */
-  run: { kind: 'ask'; question: string } | { kind: 'clear' } | { kind: 'read-last' };
+  /** `ask` sends `question` to the agent; `clear` empties the chat. */
+  run: { kind: 'ask'; question: string } | { kind: 'clear' };
 }
 
 export const SLASH_COMMANDS: readonly SlashCommand[] = [
@@ -21,7 +21,6 @@ export const SLASH_COMMANDS: readonly SlashCommand[] = [
   { cmd: '/atlas', label: 'Mở Atlas', hint: 'Bản đồ Việt Nam và địa danh', run: { kind: 'ask', question: 'Mở Atlas' } },
   { cmd: '/saban', label: 'Xoay sa bàn', hint: 'Cách xoay, zoom và về góc nhìn gốc', run: { kind: 'ask', question: 'Xoay sa bàn thế nào?' } },
   { cmd: '/huongdan', label: 'Hướng dẫn từng nút', hint: 'Mở trang hướng dẫn đầy đủ', run: { kind: 'ask', question: 'Tôi bắt đầu từ đâu?' } },
-  { cmd: '/doc', label: 'Đọc câu trả lời', hint: 'Đọc to câu trả lời gần nhất', run: { kind: 'read-last' } },
   { cmd: '/xoa', label: 'Xóa cuộc trò chuyện', hint: 'Xóa lịch sử trên thiết bị này', run: { kind: 'clear' } },
 ];
 

@@ -133,7 +133,7 @@ test('Trợ lý mở bằng Ctrl+/, chọn lệnh bằng bàn phím và lưu ph�
   await expect(log.getByRole('button', { name: 'Mở công cụ tạo đề' })).toBeVisible();
   await expect(log).toHaveAttribute('aria-busy', 'false');
   await expect(log.getByRole('button', { name: 'Sao chép' })).toBeVisible();
-  await expect(log.getByRole('button', { name: 'Đọc to' })).toBeVisible();
+  await expect(log.getByRole('button', { name: 'Đọc to' })).toHaveCount(0); // the assistant has no voice
   await expect(log.getByRole('button', { name: 'Chưa đúng' })).toBeVisible();
   await helpful.click();
   await expect(helpful).toHaveAttribute('aria-pressed', 'true');

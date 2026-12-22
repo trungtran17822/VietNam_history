@@ -4,14 +4,14 @@
  *
  * Usage:
  *   node tools/video-pipeline/render-pov-video.mjs --lesson bai-1-lien-xo
- *   node tools/video-pipeline/render-pov-video.mjs --lesson bai-1-lien-xo --voice vi-VN-HoaiMyNeural --attach-url
+ *   node tools/video-pipeline/render-pov-video.mjs --lesson bai-1-lien-xo --voice "Thanh Bình" --attach-url
  *   node tools/video-pipeline/render-pov-video.mjs --lesson bai-1-lien-xo --dry-run
  *
  * Pipeline steps:
  *   1. Reads `content/compiled/lessons/<lesson-id>.json` (Zero-Hallucination source of truth).
- *   2. Exports per-scene first-person voiceover manifest (`voice-manifest.json`, ready for edge-tts/Vbee/FPT.AI)
- *      and timed `subtitles.srt`.
- *   3. Synthesizes Vietnamese narration via `edge-tts` if installed on PATH.
+ *   2. Exports per-scene first-person voiceover manifest (`voice-manifest.json`) and timed `subtitles.srt`.
+ *   3. Synthesizes the Vietnamese narration with VieNeu-TTS v3 Turbo (the lessons' narrator, preset `VIENEU_PRESET`)
+ *      through `tools/content-compiler/vieneu_synth.py` when `VIENEU_PYTHON` (or `python3`) has `vieneu` installed.
  *   4. Renders 1280x720 H.264 YUV420p MP4 with Ken Burns (`zoompan`), `xfade` crossfade, burned subtitles,
  *      and `-movflags +faststart` into `frontend/public/assets/videos/<lesson-id>.mp4`.
  *   5. Optionally attaches `videoUrl` to `runtimeV2.povConfig` when `--attach-url` is passed.
@@ -20,6 +20,7 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { VIENEU_PRESET } from '../content-compiler/tts-texts.mjs';
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const compiledLessonsDir = path.join(rootDir, 'content', 'compiled', 'lessons');
@@ -29,7 +30,7 @@ const videosOutDir = path.join(rootDir, 'frontend', 'public', 'assets', 'videos'
 function parseArgs(argv) {
   const out = {
     lesson: '',
-    voice: 'vi-VN-NamMinhNeural',
+    voice: VIENEU_PRESET,
     dryRun: false,
     attachUrl: false
   };
@@ -41,6 +42,13 @@ function parseArgs(argv) {
     else if (a === '--attach-url') out.attachUrl = true;
   }
   return out;
+}
+
+const python = process.env.VIENEU_PYTHON || 'python3';
+const vieneuSynth = path.join(rootDir, 'tools', 'content-compiler', 'vieneu_synth.py');
+
+function hasVieneu() {
+  return spawnSync(python, ['-I', '-c', 'import vieneu'], { stdio: 'ignore' }).status === 0;
 }
 
 function commandExists(bin) {
@@ -108,7 +116,7 @@ function resolveSceneImage(lessonId, sceneIndex, customImageUrl) {
 function main() {
   const args = parseArgs(process.argv.slice(2));
   if (!args.lesson) {
-    console.error('Usage: node tools/video-pipeline/render-pov-video.mjs --lesson <lesson-id> [--voice vi-VN-NamMinhNeural] [--dry-run] [--attach-url]');
+    console.error('Usage: node tools/video-pipeline/render-pov-video.mjs --lesson <lesson-id> [--voice "Thanh Bình"] [--dry-run] [--attach-url]');
     process.exit(1);
   }
 
@@ -148,7 +156,7 @@ function main() {
         ...s,
         startSec,
         endSec,
-        audioFile: path.join(workDir, `scene-${String(s.index).padStart(2, '0')}.mp3`),
+        audioFile: path.join(workDir, `scene-${String(s.index).padStart(2, '0')}.wav`),
         imageFile: resolveSceneImage(lesson.id, s.index, s.imageUrl)
       };
     })
@@ -163,32 +171,30 @@ function main() {
   console.log(`  - Voice manifest : ${path.relative(rootDir, manifestPath)}`);
   console.log(`  - Subtitles SRT  : ${path.relative(rootDir, srtPath)}`);
 
-  const hasEdgeTts = commandExists('edge-tts');
+  const hasTts = hasVieneu();
   const hasFfmpeg = commandExists('ffmpeg');
   const outputMp4 = path.join(videosOutDir, `${lesson.id}.mp4`);
 
   if (args.dryRun || !hasFfmpeg) {
-    console.log(`[POV Pipeline] Status: edge-tts=${hasEdgeTts ? 'OK' : 'not found'}, ffmpeg=${hasFfmpeg ? 'OK' : 'not found'}`);
+    console.log(`[POV Pipeline] Status: vieneu=${hasTts ? 'OK' : `not found in ${python}`}, ffmpeg=${hasFfmpeg ? 'OK' : 'not found'}`);
     console.log(`[POV Pipeline] Target MP4: ${path.relative(rootDir, outputMp4)}`);
     if (!hasFfmpeg && !args.dryRun) {
-      console.log('Install FFmpeg (and optionally `pip install edge-tts`) to render the final .mp4 automatically.');
+      console.log('Install FFmpeg (and VieNeu-TTS, see CLAUDE.md "Narration voice") to render the final .mp4 automatically.');
     }
     process.exit(0);
   }
 
-  // 2. Synthesize Vietnamese TTS audio per scene via edge-tts if available
+  // 2. Synthesize the Vietnamese narration of every scene with VieNeu-TTS (one process loads the model once)
   const audioPaths = [];
-  if (hasEdgeTts) {
-    for (const s of voiceManifest.scenes) {
-      const res = spawnSync(
-        'edge-tts',
-        ['--voice', args.voice, '--text', s.text, '--write-media', s.audioFile],
-        { stdio: 'inherit' }
-      );
-      if (res.status === 0 && fs.existsSync(s.audioFile)) {
-        audioPaths.push(s.audioFile);
-      }
-    }
+  if (hasTts) {
+    const jobsPath = path.join(workDir, 'tts-jobs.json');
+    const scenesToSay = voiceManifest.scenes.map((s) => ({ text: String(s.text).normalize('NFC').trim(), wav: s.audioFile }));
+    fs.writeFileSync(jobsPath, JSON.stringify(scenesToSay), 'utf8');
+    const res = spawnSync(python, [vieneuSynth, jobsPath, '--voice', args.voice], { stdio: ['ignore', 'inherit', 'inherit'] });
+    if (res.status !== 0) console.warn(`[POV Pipeline] VieNeu-TTS exited with ${res.status}; the video is rendered without narration.`);
+    for (const s of voiceManifest.scenes) if (fs.existsSync(s.audioFile)) audioPaths.push(s.audioFile);
+  } else {
+    console.warn(`[POV Pipeline] VieNeu-TTS not found in ${python} (set VIENEU_PYTHON); the video is rendered without narration.`);
   }
 
   // 3. Render each scene clip with Ken Burns zoompan (1280x720, 25fps, yuv420p)

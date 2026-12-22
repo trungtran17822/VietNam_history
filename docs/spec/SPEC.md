@@ -419,6 +419,9 @@ The public history exhibition is served at `/` and links to role-based demo sign
 - Narration: Edge TTS `vi-VN-NamMinhNeural`, pre-recorded for the bundled lessons (see CLAUDE.md Gotchas for the budget reason); other lessons use the browser voice.
 
 ### Update 2026-12-21 (VieNeu-TTS narration, narration-synced timeline)
-- POV narration is recorded with VieNeu-TTS v3 Turbo (preset `Thanh Bình`, Apache-2.0) for every POV scene and quick-mode timeline line of the 31 compiled lessons; the browser voice stays the fallback.
+- All lesson narration is recorded with VieNeu-TTS v3 Turbo (preset `Thanh Bình`, Apache-2.0), OPUS 12 kbps, for the 31 compiled lessons: Cinema POV in both its 40-minute and "Nhanh" pacing, the timeline in quick and 40-minute mode (1,418 tracks). The browser voice is only the fallback for a missing track.
+- A track plays only when it says exactly the line being narrated (text hash): the Cinema POV "Nhanh" mode used to play the full-length recording.
+- The teacher assistant no longer reads its answers aloud ("Đọc to" button and `/doc` command removed); voice input stays.
+- `dist/` budget: warn above 100 MB, fail above 110 MB.
 - The timeline and Cinema POV players no longer cut the narrator off: a scene moves on only once its narration has ended (and its minimum time has passed); pause/resume keeps the position in the line (`lib/narration-sync.ts`).
 - Fixed: the TTS manifest listed only the bundled lessons' timeline lines, so 226 recorded lines were never played.

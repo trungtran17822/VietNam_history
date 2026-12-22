@@ -1,8 +1,9 @@
 /**
  * 3-Tier On-Device Vietnamese TTS Engine (`$0` marginal cost at 10,000+ students).
  * Priority chain:
- *   1. Pre-compressed OPUS scene audio in the VieNeu-TTS voice (VieNeu-TTS v3 Turbo, preset `NARRATOR_PRESET`, built
- *      offline by `tools/content-compiler/generate-tts-audio.mjs`, listed in `content/compiled/tts-manifest.json`)
+ *   1. Pre-compressed OPUS audio in the VieNeu-TTS voice (VieNeu-TTS v3 Turbo, preset `NARRATOR_PRESET`, built offline
+ *      by `tools/content-compiler/generate-tts-audio.mjs`, listed in `content/compiled/tts-manifest.json`) for every
+ *      line a lesson narrates; a track is played only when it says exactly the text asked for (`recordedTrack`)
  *   2. Piper WASM Adapter (lazy-loaded neural offline voice when configured)
  *   3. Native browser Web Speech API (`vi-VN`; prefers the "NamMinh" voice when the browser has it, e.g. Microsoft Edge)
  *
@@ -75,6 +76,24 @@ export function scoreVietnameseVoice(voice: SpeechSynthesisVoice): number {
   else if (/hoaimy|linh/i.test(name)) score += 20;
   if (voice.localService) score += 15;
   return score;
+}
+
+/**
+ * The recorded track that says exactly `text` (whose `textKey` is `key`), or null.
+ * A POV scene entry (lesson + scene id) is used only when its text hash matches, so a scene narrated in another
+ * wording (the Cinema POV "Nhanh" summary) never plays the full-length recording; that wording is found by its own
+ * hash in `texts`. Without a key (insecure context, no `crypto.subtle`) the scene entry is trusted as before.
+ */
+export function recordedTrack(
+  manifest: TtsManifest,
+  key: string | null,
+  where?: { lessonId?: string; sceneId?: string }
+): string | null {
+  if (where?.lessonId && where.sceneId) {
+    const entry = manifest.entries.find((e) => e.lessonId === where.lessonId && e.sceneId === where.sceneId && e.available);
+    if (entry && (key === null || entry.textSha256.startsWith(key))) return entry.audioPath;
+  }
+  return (key && manifest.texts?.[key]) || null;
 }
 
 /** First 16 hex chars of SHA-256 over the NFC-normalised, trimmed text. Mirrors `tools/content-compiler/tts-texts.mjs`. */
@@ -361,16 +380,10 @@ export class OnDeviceTtsEngine {
 
     // Tier 1: Pre-compressed OPUS scene audio
     let audioUrl = options?.audioUrl;
-    if (!audioUrl && options?.lessonId && options?.sceneId) {
-      const entry = this.manifest?.entries.find(
-        (e) => e.lessonId === options.lessonId && e.sceneId === options.sceneId && e.available
-      );
-      if (entry) audioUrl = `./${entry.audioPath.replace(/^\/+/, '')}`;
-    }
-    if (!audioUrl && this.manifest?.texts) { // the timeline player's lines: found by their text
+    if (!audioUrl && this.manifest) {
       const key = await textKey(text).catch(() => null);
       if (!live()) return; // stopped or replaced while hashing
-      const path = key ? this.manifest.texts[key] : undefined;
+      const path = recordedTrack(this.manifest, key, options);
       if (path) audioUrl = `./${path.replace(/^\/+/, '')}`;
     }
 

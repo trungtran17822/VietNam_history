@@ -419,6 +419,9 @@ Triển lãm lịch sử công khai ở `/` dẫn đến màn đăng nhập theo
 - Giọng đọc: Edge TTS `vi-VN-NamMinhNeural`, dựng sẵn cho các bài đóng gói (lý do ngân sách xem CLAUDE.md, mục Gotchas); bài khác dùng giọng của trình duyệt.
 
 ### Cập nhật 2026-12-21 (giọng kể VieNeu-TTS, timeline đồng bộ với giọng kể)
-- Giọng kể POV được dựng sẵn bằng VieNeu-TTS v3 Turbo (giọng mẫu `Thanh Bình`, Apache-2.0) cho mọi cảnh POV và mọi câu timeline chế độ nhanh của 31 bài đã biên dịch; giọng của trình duyệt vẫn là dự phòng.
+- Mọi lời kể của bài học được dựng sẵn bằng VieNeu-TTS v3 Turbo (giọng mẫu `Thanh Bình`, Apache-2.0), OPUS 12 kbps, cho 31 bài đã biên dịch: Cinema POV ở cả nhịp 40 phút lẫn "Nhanh", trục thời gian ở chế độ nhanh lẫn tiết học 40 phút (1.418 track). Giọng của trình duyệt chỉ còn là dự phòng khi thiếu tệp.
+- Một track chỉ được phát khi nó đọc đúng câu đang kể (so băm nội dung): chế độ "Nhanh" của Cinema POV trước đây phát nhầm bản ghi của câu đầy đủ.
+- Trợ lý giáo viên không còn đọc to câu trả lời (bỏ nút "Đọc to" và lệnh `/doc`); micrô để hỏi bằng giọng nói vẫn giữ.
+- Ngân sách `dist/`: cảnh báo trên 100 MB, lỗi trên 110 MB.
 - Trình phát timeline và Cinema POV không còn cắt ngang người kể: cảnh chỉ chuyển khi giọng kể đã đọc xong (và đã đủ thời lượng tối thiểu); tạm dừng/tiếp tục giữ nguyên vị trí trong câu (`lib/narration-sync.ts`).
 - Sửa lỗi: manifest TTS chỉ khai báo câu timeline của các bài đóng gói nên 226 câu đã dựng không bao giờ được phát.

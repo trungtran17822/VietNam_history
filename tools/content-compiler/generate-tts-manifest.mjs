@@ -1,14 +1,16 @@
 #!/usr/bin/env node
 /**
- * Procedural POV Offline TTS Manifest Generator (`tools/content-compiler/generate-tts-manifest.mjs`).
- * Scans all `proceduralPov` scenes in `content/compiled/lessons/*.json`, checks whether pre-compressed
- * OPUS 24kbps tracks exist in `frontend/public/audio/tts/<lessonId>/<sceneId>.opus`, and outputs
- * `content/compiled/tts-manifest.json` + exact ffmpeg PowerShell compression instructions.
+ * Offline narration manifest (`content/compiled/tts-manifest.json`), read by `packages/edge-ai/ttsEngine.ts`.
+ *  - `entries`: one per Procedural POV scene (40-minute wording), found by lesson + scene id; `textSha256` lets the
+ *    browser check that the track says the line it is about to narrate.
+ *  - `texts`: every other recorded line (Cinema POV "Nhanh", timeline quick and 40-minute), found by the first
+ *    16 hex digits of the SHA-256 of its text.
+ * Only tracks built for the current voice and bitrate (`frontend/public/audio/tts/index.json`) are offered.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { BITRATE_KBPS, VOICE, collectNarration, normText, sha } from './tts-texts.mjs';
+import { BITRATE_KBPS, VOICE, collectNarration, povText, sha } from './tts-texts.mjs';
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const lessonsDir = path.join(rootDir, 'content', 'compiled', 'lessons');
@@ -16,7 +18,8 @@ const publicAudioDir = path.join(rootDir, 'frontend', 'public', 'audio', 'tts');
 const outPath = path.join(rootDir, 'content', 'compiled', 'tts-manifest.json');
 const indexPath = path.join(publicAudioDir, 'index.json'); // written by generate-tts-audio.mjs: text hash of each built track
 const onDisk = fs.existsSync(indexPath) ? JSON.parse(fs.readFileSync(indexPath, 'utf8')) : { voice: '', tracks: {} };
-const builtIndex = onDisk.voice === VOICE ? onDisk : { voice: VOICE, tracks: {} }; // tracks of another voice are not offered
+// tracks of another voice or bitrate are not offered
+const builtIndex = onDisk.voice === VOICE && onDisk.bitrateKbps === BITRATE_KBPS ? onDisk : { voice: VOICE, tracks: {} };
 
 const files = fs
   .readdirSync(lessonsDir)
@@ -32,8 +35,7 @@ for (const file of files) {
 
   for (let i = 0; i < pov.scenes.length; i++) {
     const scene = pov.scenes[i];
-    const sub = pov.subtitles?.find((s) => s.sceneId === scene.id) ?? pov.subtitles?.[i];
-    const spokenText = normText(`${scene.timeLabel}. ${sub?.text ?? scene.title}`);
+    const spokenText = povText(pov, scene, i);
     const textSha256 = sha(spokenText);
     const relAudioPath = `audio/tts/${lesson.id}/${scene.id}.opus`;
     const fullAudioPath = path.join(publicAudioDir, lesson.id, `${scene.id}.opus`);
@@ -51,10 +53,10 @@ for (const file of files) {
   }
 }
 
-// Timeline-player lines are found by the hash of their exact text (the player's scene ids differ from the POV ones).
-const { quick } = await collectNarration({ bundledOnly: false }); // every compiled lesson, as the audio builder records them (--all-lessons)
+// Every other line is found by the hash of its exact text (the timeline player's scene ids differ from the POV ones).
+const { lines } = await collectNarration(); // every compiled lesson, as the audio builder records them
 const texts = {};
-for (const q of quick) {
+for (const q of lines) {
   if (builtIndex.tracks?.[q.rel] === q.sha && fs.existsSync(path.join(publicAudioDir, q.rel))) texts[q.sha.slice(0, 16)] = `audio/tts/${q.rel}`;
 }
 
@@ -66,7 +68,7 @@ const manifest = {
   availableOpusTracks: entries.filter((e) => e.available).length,
   voice: VOICE,
   fallbackEngine: 'web-speech-vi',
-  compressionNote: 'Giọng kể POV dựng sẵn bằng VieNeu-TTS v3 Turbo (giọng mẫu Thanh Bình, Apache-2.0, tác giả Phạm Nguyễn Ngọc Bảo), nén OPUS 16kbps mono (voip); câu chưa có tệp tự fallback sang Web Speech vi-VN (ưu tiên giọng NamMinh nếu trình duyệt có).',
+  compressionNote: `Mọi lời kể của bài học (Cinema POV cả hai nhịp, trục thời gian chế độ nhanh và tiết học 40 phút) dựng sẵn bằng VieNeu-TTS v3 Turbo (giọng mẫu Thanh Bình, Apache-2.0, tác giả Phạm Nguyễn Ngọc Bảo), nén OPUS ${BITRATE_KBPS}kbps mono (voip); câu chưa có tệp mới dùng giọng tiếng Việt của trình duyệt.`,
   texts,
   entries
 };
