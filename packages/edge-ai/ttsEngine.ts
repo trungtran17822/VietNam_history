@@ -306,7 +306,9 @@ export class OnDeviceTtsEngine {
     if (this.manifestLoaded) return this.manifest;
     this.manifestLoaded = true;
     try {
-      const res = await fetch(manifestUrl);
+      // The query misses the copy kept by the service worker of an earlier deploy (cache-first, never refreshed), which
+      // still controls the first page load after an update.
+      const res = await fetch(`${manifestUrl}?v=4`);
       if (res.ok) {
         this.manifest = (await res.json()) as TtsManifest;
       }

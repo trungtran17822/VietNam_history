@@ -424,4 +424,5 @@ Triển lãm lịch sử công khai ở `/` dẫn đến màn đăng nhập theo
 - Trợ lý giáo viên không còn đọc to câu trả lời (bỏ nút "Đọc to" và lệnh `/doc`); micrô để hỏi bằng giọng nói vẫn giữ.
 - Ngân sách `dist/`: cảnh báo trên 100 MB, lỗi trên 110 MB.
 - Trình phát timeline và Cinema POV không còn cắt ngang người kể: cảnh chỉ chuyển khi giọng kể đã đọc xong (và đã đủ thời lượng tối thiểu); tạm dừng/tiếp tục giữ nguyên vị trí trong câu (`lib/narration-sync.ts`).
+- Sửa lỗi: service worker phục vụ `/compiled/*.json` theo kiểu cache-first và không bao giờ làm mới, nên trình duyệt từng vào trang vẫn giữ manifest giọng kể cũ (81 câu) và đọc các câu còn lại bằng giọng trình duyệt. Nay chuyển sang network-first; bản lưu chỉ dùng khi mất mạng, máy chủ báo lỗi hoặc mạng chậm quá 4 giây.
 - Sửa lỗi: manifest TTS chỉ khai báo câu timeline của các bài đóng gói nên 226 câu đã dựng không bao giờ được phát.
