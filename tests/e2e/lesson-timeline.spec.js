@@ -7,6 +7,7 @@ const { login, openLoop, goToStage } = require('./helpers');
 const BAI1 = 'bai-1-lien-xo';
 
 test('a teacher opens Bài 1 and steps the timeline player (no 3D table)', async ({ page }) => {
+  test.setTimeout(120_000);
   const errors = [];
   const requested = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -43,10 +44,12 @@ test('a teacher opens Bài 1 and steps the timeline player (no 3D table)', async
   await expect(page.locator('.lesson-chapter-item.active')).toContainText('Giai đoạn 2');
   await expect(player.locator('.timeline-year')).not.toHaveText('1918');
 
-  // Play advances on its own and stops at the end.
+  // Play advances on its own, but only after the narrator has finished the line (13-19 s per recorded line;
+  // a voice that never reports its end is given up on after narrationCapMs).
   await page.click('#btn-rewind-lesson');
   await page.click('#btn-play-lesson');
-  await expect(player).toContainText('Cảnh 2 / 8', { timeout: 16_000 });
+  await expect(player).toContainText('Cảnh 1 / 8');
+  await expect(player).toContainText('Cảnh 2 / 8', { timeout: 45_000 });
   await page.click('#btn-play-lesson'); // pause
 
   // The phone layout does not scroll sideways.

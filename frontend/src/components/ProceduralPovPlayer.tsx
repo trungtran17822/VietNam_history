@@ -5,13 +5,14 @@
  * - Acquires RAM Time-Multiplexing slot via `resourceArbiter` (suspends Edge-AI Worker to 0MB).
  */
 import { ChevronLeft, ChevronRight, MessageSquare, Pause, Play, Volume2, VolumeX, X } from 'lucide-react';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ChapterCheckpoint, ProceduralPov } from '@schemas/index';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { loadCompiledLesson } from '../data/contentLoader';
 import { buildUniqueFallbackSvgDataUri, getLessonCoverUrl } from '../lib/illustration';
 import { resourceArbiter } from '@packages/motion-engine/resourceArbiter';
 import { ttsEngine, type TtsPlaybackState } from '@packages/edge-ai/ttsEngine';
+import { sceneClock, type VoiceStatus } from '../lib/narration-sync';
 
 const RATES = [1.0, 1.15, 1.3, 0.85] as const;
 
@@ -28,6 +29,8 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
   const [rateIdx, setRateIdx] = useState(0);
   const ttsRate = RATES[rateIdx] ?? 1.0;
   const [ttsState, setTtsState] = useState<TtsPlaybackState>(() => ttsEngine.getState());
+  /** The scene whose narration is playing and whether the narrator has finished it. */
+  const narration = useRef<{ key: string; done: boolean } | null>(null);
 
   const reducedMotion =
     typeof window !== 'undefined' &&
@@ -89,24 +92,45 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
       ? activeScene?.quickSummaryNarration || activeSubtitle?.text || activeScene?.title || ''
       : activeSubtitle?.text || activeScene?.title || '';
 
+  const voiceActive = ttsEnabled && ttsOn && ttsState !== 'unsupported';
+  const narrationKey = activeScene ? `${lessonId}|${activeScene.id}|${pacingMode}|${ttsRate}` : '';
+
   useEffect(() => {
-    if (!ttsEnabled || !ttsOn || !activeScene || activeCheckpoint) return;
+    if (!voiceActive || !activeScene || activeCheckpoint) return;
     const textToSpeak = `${activeScene.timeLabel}. ${subtitleText}`;
+    const mine = { key: narrationKey, done: false };
+    narration.current = mine;
+    const finish = () => {
+      if (narration.current === mine) mine.done = true;
+    };
     ttsEngine.setRate(ttsRate);
     void ttsEngine
       .loadManifest(`${import.meta.env.BASE_URL}compiled/tts-manifest.json`)
-      .then(() => ttsEngine.speak(textToSpeak, { rate: ttsRate, lessonId, sceneId: activeScene.id }));
+      .then(() =>
+        narration.current === mine
+          ? ttsEngine.speak(textToSpeak, { rate: ttsRate, lessonId, sceneId: activeScene.id, onEnd: finish, onError: finish })
+          : undefined
+      )
+      .catch(finish);
     return () => {
+      narration.current = null;
       ttsEngine.stop();
     };
-  }, [ttsEnabled, ttsOn, ttsRate, lessonId, activeScene, subtitleText, activeCheckpoint]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [voiceActive, narrationKey, subtitleText, activeCheckpoint]);
 
+  // Auto-advance: a scene moves on only when its time is over AND the narrator has finished it (lib/narration-sync.ts).
   useEffect(() => {
     if (!playing || !activeScene || activeCheckpoint || scenes.length <= 1) return;
     const baseSec = pacingMode === 'quick' ? Math.min(12, activeScene.durationSec) : activeScene.durationSec;
-    const ms = Math.max(4000, Math.round((baseSec * 1000) / ttsRate));
-    const timer = window.setTimeout(() => {
+    const minMs = Math.max(4000, Math.round((baseSec * 1000) / ttsRate));
+    const startedAt = Date.now();
+    const timer = window.setInterval(() => {
       if (document.hidden) return;
+      const n = narration.current;
+      const voice: VoiceStatus = !voiceActive ? 'off' : n?.key === narrationKey && n.done ? 'done' : 'pending';
+      if (!sceneClock({ elapsedMs: Date.now() - startedAt, minMs, voice, voiceProgress: null }).done) return;
+      window.clearInterval(timer);
       if (pacingMode === 'class40m' && activeScene.chapterCheckpoint) {
         setPlaying(false);
         setActiveCheckpoint(activeScene.chapterCheckpoint);
@@ -115,9 +139,9 @@ export function ProceduralPovPlayer({ lessonId, title }: { lessonId: string; tit
       }
       if (sceneIdx >= scenes.length - 1) setPlaying(false);
       else setSceneIdx((i) => i + 1);
-    }, ms);
-    return () => window.clearTimeout(timer);
-  }, [playing, activeScene, activeCheckpoint, sceneIdx, scenes.length, ttsRate, pacingMode]);
+    }, 200);
+    return () => window.clearInterval(timer);
+  }, [playing, activeScene, activeCheckpoint, sceneIdx, scenes.length, ttsRate, pacingMode, voiceActive, narrationKey]);
 
   if (!pov || !activeScene) return null;
 

@@ -38,7 +38,8 @@ import {
 } from '../lib/pov-script';
 import { chapterAt, stepAt, stepProgress, timelineSteps } from '../lib/timeline';
 import { resourceArbiter } from '@packages/motion-engine/resourceArbiter';
-import { ttsEngine } from '@packages/edge-ai/ttsEngine';
+import { ttsEngine, type TtsPlaybackState } from '@packages/edge-ai/ttsEngine';
+import { sceneClock, type VoiceStatus } from '../lib/narration-sync';
 import { PovNarratorAvatar } from './PovNarratorAvatar';
 
 /** What the lesson page and the 6-stage loop need from either player (the 3D scene has more). */
@@ -167,6 +168,12 @@ export function TimelinePlayer({
   const [activeCheckpoint, setActiveCheckpoint] = useState<ChapterCheckpoint | null>(null);
   const [showCheckpointHint, setShowCheckpointHint] = useState(false);
   const [sceneElapsedPct, setSceneElapsedPct] = useState(0);
+  /** Bumped by every jump, so jumping to the scene already shown starts its narration again. */
+  const [take, setTake] = useState(0);
+  /** The narration of the current take and whether the narrator has finished it. */
+  const narration = useRef<{ key: string; done: boolean } | null>(null);
+  /** Time already spent on the current take (kept across pause and resume). */
+  const elapsed = useRef<{ key: string; ms: number }>({ key: '', ms: 0 });
   const [videoMode, setVideoMode] = useState<'mp4' | 'pov'>(() => (povScript.videoUrl ? 'mp4' : 'pov'));
   const [videoFailed, setVideoFailed] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
@@ -186,6 +193,7 @@ export function TimelinePlayer({
   const go = (next: number, focus = false) => {
     const i = Math.max(0, Math.min(count - 1, next));
     setIndex(i);
+    setTake((t) => t + 1);
     setSceneElapsedPct(0);
     setActiveLore(null);
     setActiveCheckpoint(null);
@@ -244,19 +252,69 @@ export function TimelinePlayer({
     return () => window.clearTimeout(timer);
   }, [playing, playbackPausedByOverlay, index]);
 
-  // Continuous intra-scene progress + auto-advance (with 40m chapter discussion stop)
+  // Narration ↔ timeline sync (lib/narration-sync.ts): a scene stays on screen until both its own time and its
+  // narration are over, so the narrator is never cut off by the next passage; pause and resume keep the position.
+  const running = playing && !showingMp4 && !playbackPausedByOverlay;
+  const [ttsState, setTtsState] = useState<TtsPlaybackState>(() => ttsEngine.getState());
+  useEffect(() => (ttsEnabled ? ttsEngine.subscribe(setTtsState) : undefined), [ttsEnabled]);
+  const voiceActive = voiceOn && ttsEnabled && !showingMp4 && ttsState !== 'unsupported';
+  const line = scene?.firstPersonLine || step.text;
+  const takeKey = `${lesson.id}|${pacingMode}|${index}|${take}`;
+
   useEffect(() => {
-    if (!playing || showingMp4 || playbackPausedByOverlay) return;
-    const effectiveMs = Math.max(3000, Math.round(currentDurationMs / rate));
+    if (!voiceActive || !scene) {
+      narration.current = null;
+      ttsEngine.stop();
+      return;
+    }
+    const cur = narration.current;
+    const same = cur?.key === takeKey;
+    if (!running) {
+      if (same && !cur.done) {
+        if (ttsEngine.getState() === 'speaking') ttsEngine.pause();
+        else {
+          ttsEngine.stop(); // still loading: say the line from the start on resume
+          narration.current = null;
+        }
+      }
+      return;
+    }
+    if (same && (cur.done || ttsEngine.getState() === 'speaking')) return;
+    if (same && ttsEngine.getState() === 'paused') {
+      ttsEngine.resume();
+      return;
+    }
+    const mine = { key: takeKey, done: false };
+    narration.current = mine;
+    const finish = () => {
+      if (narration.current === mine) mine.done = true;
+    };
+    ttsEngine.setRate(rate);
+    void ttsEngine
+      .loadManifest(`${import.meta.env.BASE_URL}compiled/tts-manifest.json`)
+      .then(() =>
+        narration.current === mine
+          ? ttsEngine.speak(line, { rate, lessonId: lesson.id, sceneId: `scene-${index + 1}`, onEnd: finish, onError: finish })
+          : undefined
+      )
+      .catch(finish); // no voice at all: the scene time alone moves the timeline
+  }, [voiceActive, running, takeKey, line, rate, lesson.id, index, scene]);
+
+  // Intra-scene progress + auto-advance (with the 40m chapter discussion stop)
+  useEffect(() => {
+    if (!running) return;
+    const minMs = Math.max(3000, Math.round(currentDurationMs / rate));
+    const base = elapsed.current.key === takeKey ? elapsed.current.ms : 0;
     const startedAt = Date.now();
-    setSceneElapsedPct(0);
-
-    const tick = window.setInterval(() => {
-      const pct = Math.min(100, ((Date.now() - startedAt) / effectiveMs) * 100);
-      setSceneElapsedPct(pct);
-    }, 100);
-
-    const advance = window.setTimeout(() => {
+    const timer = window.setInterval(() => {
+      const ms = base + (Date.now() - startedAt);
+      elapsed.current = { key: takeKey, ms };
+      const n = narration.current;
+      const voice: VoiceStatus = !voiceActive ? 'off' : n?.key === takeKey && n.done ? 'done' : 'pending';
+      const clock = sceneClock({ elapsedMs: ms, minMs, voice, voiceProgress: voice === 'pending' ? ttsEngine.getProgress() : null });
+      setSceneElapsedPct(clock.pct);
+      if (!clock.done) return;
+      window.clearInterval(timer);
       if (using40m && scene?.chapterCheckpoint) {
         setPlaying(false);
         setSceneElapsedPct(100);
@@ -270,38 +328,9 @@ export function TimelinePlayer({
       } else {
         api.current.go(index + 1);
       }
-    }, effectiveMs);
-
-    return () => {
-      window.clearInterval(tick);
-      window.clearTimeout(advance);
-    };
-  }, [playing, showingMp4, playbackPausedByOverlay, index, count, rate, currentDurationMs, using40m, scene]);
-
-  // Sync Vietnamese First-Person Narration
-  useEffect(() => {
-    if (!playing || showingMp4 || !voiceOn || !ttsEnabled || playbackPausedByOverlay || !scene) {
-      ttsEngine.stop();
-      return;
-    }
-    const line = scene.firstPersonLine || step.text;
-    ttsEngine.setRate(rate);
-    void ttsEngine
-      .loadManifest(`${import.meta.env.BASE_URL}compiled/tts-manifest.json`)
-      .then(() =>
-        ttsEngine.speak(line, {
-          rate,
-          lessonId: lesson.id,
-          sceneId: `scene-${index + 1}`
-        })
-      )
-      .catch(() => {
-        /* Timer keeps playback flowing even without system TTS voices */
-      });
-    return () => {
-      ttsEngine.stop();
-    };
-  }, [playing, showingMp4, voiceOn, ttsEnabled, playbackPausedByOverlay, rate, lesson.id, index, scene, step.text]);
+    }, 100);
+    return () => window.clearInterval(timer);
+  }, [running, takeKey, rate, currentDurationMs, voiceActive, using40m, scene, index, count]);
 
   // RAM Time-Multiplexing: suspend & terminate Edge-AI Worker (0MB) while video / POV playback is active.
   useEffect(() => {
@@ -432,7 +461,7 @@ export function TimelinePlayer({
           onKeyDown={onDotKeyDown}
         >
           {steps.map((s, i) => {
-            const fillPct = i < index ? 100 : i > index ? 0 : playing ? sceneElapsedPct : 35;
+            const fillPct = i < index ? 100 : i > index ? 0 : playing || sceneElapsedPct > 0 ? sceneElapsedPct : 35;
             return (
               <li key={i} className="flex-1">
                 <button

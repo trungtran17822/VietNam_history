@@ -3,7 +3,6 @@ import {
   ArrowUpRight, MapPin, Maximize2, Minimize2, ShieldCheck, Trash2, X,
 } from 'lucide-react';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type RefObject } from 'react';
-import { isFeatureEnabled } from '../config/featureFlags';
 import { AgentStreamError, checkAgentHealth, failureMessage, leadInFor, streamAgent } from '../lib/agent-client';
 import { askAgent, STARTER_SUGGESTIONS, type AgentAction, type AgentReply, type AnswerMode } from '../lib/copilot-agent';
 import { answerOffline, groundingFor } from '../lib/assistant-router';
@@ -90,7 +89,6 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
   liveRef.current = live;
   const streaming = live?.id;
   const [notice, setNotice] = useState('');
-  const ttsEnabled = isFeatureEnabled('enableOnDeviceTts');
   const voice = useVoice(setNotice, (text) => {
     setQuestion((value) => (value.trimEnd() + ' ' + text).trim().normalize('NFC').slice(0, 500));
     input.current?.focus();
@@ -264,12 +262,7 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
 
   function command({ run }: SlashCommand) {
     if (run.kind === 'ask') return submit(run.question);
-    if (run.kind === 'clear') return clear();
-    setQuestion('');
-    input.current?.focus();
-    if (!ttsEnabled) return setNotice('Tính năng đọc to đang tắt.');
-    if (!last) return setNotice('Chưa có câu trả lời để đọc.');
-    void voice.read(last);
+    return clear();
   }
 
   function run(action: AgentAction) {
@@ -334,7 +327,6 @@ function ChatPanel({ dialog, dismissRef, onClose }: {
             </div>}
             {turns.map((turn) => (
               <Message key={turn.id} turn={turn} onAction={run}
-                reading={voice.reading === turn.id} onRead={ttsEnabled ? () => void voice.read(turn) : undefined}
                 onFeedback={(feedback) => persist(turns.map((item) => item.id === turn.id ? { ...item, feedback } : item))} />
             ))}
             {live && <LiveMessage key={live.id} question={live.question} text={live.text} done={live.done}

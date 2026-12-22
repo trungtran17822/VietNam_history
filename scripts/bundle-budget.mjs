@@ -10,8 +10,9 @@ import { gzipSync } from 'node:zlib';
 const distUrl = new URL('../frontend/dist/', import.meta.url);
 const distDir = fileURLToPath(distUrl);
 const limit = 200 * 1024;
-const DIST_WARN_MB = 45;
-const DIST_FAIL_MB = 60;
+// Every lesson line is narrated with VieNeu-TTS (1,418 OPUS tracks at 12 kbps, ~65 MB); the rest of dist/ is ~29 MB.
+const DIST_WARN_MB = 100;
+const DIST_FAIL_MB = 110;
 
 const COMPRESSIBLE_EXTS = new Set(['.html', '.js', '.mjs', '.css', '.json', '.svg', '.webmanifest', '.gltf', '.glb']);
 
