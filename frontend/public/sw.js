@@ -1,10 +1,13 @@
-// Chạm Sử Offline-First Service Worker (v3).
+// Chạm Sử Offline-First Service Worker (v4).
 // - Pre-caches minimal app shell without trapping stale HTML across Vercel deployments.
 // - Cache-first for immutable hashed /assets/* and local media.
-// - Stale-while-revalidate / cache-first for verified /compiled/* content packs (stored in cham-su-compiled-v1).
+// - Network-first for /compiled/* content (lessons, narration manifest): their names carry no hash, so a cached copy
+//   would hide every later deploy. The copy in cham-su-compiled-v1 (also holds the downloaded offline packs) answers
+//   only when the network fails, returns an error or is slower than COMPILED_TIMEOUT_MS.
 // - Never intercepts /api/* or TanStack Router client navigations.
 const SHELL_CACHE = 'cham-su-shell-v3';
 const COMPILED_CACHE = 'cham-su-compiled-v1';
+const COMPILED_TIMEOUT_MS = 4000;
 const ACTIVE_CACHES = new Set([SHELL_CACHE, COMPILED_CACHE]);
 
 const SHELL = [
@@ -39,6 +42,15 @@ const isCompiled = (url) => /\/compiled\/.+\.json$/.test(url.pathname);
 const isHashedOrMedia = (url) =>
   /\/assets\/[^/]+-[A-Za-z0-9_-]{8}\.(js|css)$/.test(url.pathname) || /\.(woff2?|webp|png|jpg|svg)$/.test(url.pathname);
 
+async function compiledResponse(request, fresh) {
+  const stored = await caches.open(COMPILED_CACHE).then((cache) => cache.match(request)).catch(() => undefined);
+  if (!stored) return fresh;
+  let timer;
+  const slow = new Promise((resolve) => { timer = setTimeout(() => resolve(stored), COMPILED_TIMEOUT_MS); });
+  const online = fresh.then((res) => (res.ok ? res : stored), () => stored);
+  return Promise.race([online, slow]).finally(() => clearTimeout(timer));
+}
+
 self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET') return;
@@ -51,25 +63,21 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Compiled content packs: serve SHA-256 verified cache first when available, else network.
-  // Never cache manifest-checksums.json aggressively so integrity checks always see latest hashes when online.
   if (isCompiled(url)) {
+    // Never store manifest-checksums.json, so integrity checks always see the latest hashes when online.
     if (url.pathname.endsWith('manifest-checksums.json')) {
       event.respondWith(fetch(request).catch(() => caches.match(request)));
       return;
     }
-    event.respondWith(
-      caches.open(COMPILED_CACHE).then((cache) =>
-        cache.match(request).then(
-          (hit) =>
-            hit ||
-            fetch(request).then((res) => {
-              if (res.ok) cache.put(request, res.clone());
-              return res;
-            })
-        )
-      )
-    );
+    const fresh = fetch(request, { cache: 'no-cache' }).then(async (res) => {
+      if (res.ok) {
+        const copy = res.clone();
+        await caches.open(COMPILED_CACHE).then((cache) => cache.put(request, copy)).catch(() => {}); // storage full: still answer
+      }
+      return res;
+    });
+    event.waitUntil(fresh.catch(() => {})); // a slow answer still refreshes the copy
+    event.respondWith(compiledResponse(request, fresh));
     return;
   }
 
