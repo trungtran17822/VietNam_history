@@ -424,4 +424,5 @@ The public history exhibition is served at `/` and links to role-based demo sign
 - The teacher assistant no longer reads its answers aloud ("Đọc to" button and `/doc` command removed); voice input stays.
 - `dist/` budget: warn above 100 MB, fail above 110 MB.
 - The timeline and Cinema POV players no longer cut the narrator off: a scene moves on only once its narration has ended (and its minimum time has passed); pause/resume keeps the position in the line (`lib/narration-sync.ts`).
+- Fixed: the service worker served `/compiled/*.json` cache-first and never refreshed it, so a browser that had visited before kept the old narration manifest (81 lines) and read the other lines with the browser voice. It is now network-first; the stored copy answers only when the network fails, returns an error or takes over 4 s.
 - Fixed: the TTS manifest listed only the bundled lessons' timeline lines, so 226 recorded lines were never played.
