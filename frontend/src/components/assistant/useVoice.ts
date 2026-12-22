@@ -1,5 +1,6 @@
+// Voice input for the teacher assistant (the browser's speech recognition). The assistant does not read its answers
+// aloud: lesson narration is pre-recorded with VieNeu-TTS, and an answer cannot be recorded in advance.
 import { useEffect, useRef, useState } from 'react';
-import { plainText, type ChatTurn } from '../../lib/assistant-chat';
 
 interface Recognition {
   lang: string;
@@ -31,16 +32,11 @@ export function useVoice(notify: (message: string) => void, transcribe: (text: s
   const Recognizer = browser.SpeechRecognition ?? browser.webkitSpeechRecognition;
   const microphone = useRef<Recognition | null>(null);
   const [mic, setMic] = useState<'off' | 'confirm' | 'starting' | 'listening'>('off');
-  const [reading, setReading] = useState<string>();
-  const playback = useRef<{ cancel?: () => void } | null>(null);
 
-  // Invalidate callbacks before cancellation, including a pending dynamic import.
+  // Invalidate callbacks before cancellation.
   function cancel() {
-    const previous = playback.current;
     const recorder = microphone.current;
-    playback.current = null;
     microphone.current = null;
-    previous?.cancel?.();
     recorder?.abort();
   }
 
@@ -48,34 +44,7 @@ export function useVoice(notify: (message: string) => void, transcribe: (text: s
 
   function stop() {
     cancel();
-    setReading(undefined);
     setMic('off');
-  }
-
-  async function read(turn: ChatTurn) {
-    stop();
-    notify('');
-    if (reading === turn.id) return;
-    const request: { cancel?: () => void } = {};
-    playback.current = request;
-    setReading(turn.id);
-    function finish(failed = false) {
-      if (playback.current !== request) return;
-      playback.current = null;
-      setReading(undefined);
-      if (failed) notify('Không thể đọc to. Thầy/cô kiểm tra giọng đọc tiếng Việt trên thiết bị nhé.');
-    }
-    try {
-      const { ttsEngine } = await import('@packages/edge-ai/ttsEngine');
-      if (playback.current !== request) return;
-      if (ttsEngine.getState() === 'unsupported') return finish(true);
-      request.cancel = () => ttsEngine.stop();
-      await ttsEngine.speak(plainText(turn.reply.text), {
-        lang: 'vi-VN', onEnd: () => finish(), onError: () => finish(true),
-      });
-    } catch {
-      finish(true);
-    }
   }
 
   function toggleMic() {
@@ -122,5 +91,5 @@ export function useVoice(notify: (message: string) => void, transcribe: (text: s
     }
   }
 
-  return { reading, read, stop, supported: !!Recognizer, mic, toggleMic, startMic };
+  return { stop, supported: !!Recognizer, mic, toggleMic, startMic };
 }
