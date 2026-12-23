@@ -6,29 +6,37 @@ import {
   useMemo,
   useRef,
   useState,
+  type CSSProperties,
   type PointerEvent,
 } from "react";
+import { flushSync } from "react-dom";
 import { Check, Layers, LocateFixed, Minus, Plus } from "lucide-react";
 import tilesManifestJson from "../../content/atlas/tiles-manifest.json";
-import { useQuality } from "../../lib/prefs";
-import vectorPathsJson from "../../content/atlas/vector-paths.json";
+import { useDeviceProfile } from "../../lib/prefs";
+import liteVectorsJson from "../../content/atlas/vector-paths-lite.json";
 import {
   ATLAS_TILE_MIN_SCALE,
   applyDampedZoom,
   computeVisibleTiles,
   resolveMaxScale,
-  useDynamicRasterHint,
   type AtlasTilesManifest,
   type VisibleAtlasTile,
 } from "./atlasTiles";
 import {
+  IDENTITY,
   archipelagos,
+  cameraAfter,
   frame,
+  gestureBetween,
   home,
+  isIdentity,
   mapPoints,
   markers,
+  panGesture,
   project,
-  zoomAt,
+  zoomGesture,
+  type Camera,
+  type Gesture,
   type Size,
 } from "./relief";
 
@@ -53,7 +61,19 @@ interface AtlasVectorPaths {
 }
 
 const TILES_MANIFEST = tilesManifestJson as unknown as AtlasTilesManifest;
-const VECTOR_PATHS = vectorPathsJson as unknown as AtlasVectorPaths;
+/** Simplified lines (scripts/atlas/vector-lod.mjs): same size, islets and archipelagos as the full file. */
+const VECTOR_PATHS = liteVectorsJson as unknown as AtlasVectorPaths & { shadow: string };
+type Lines = Pick<AtlasVectorPaths, "coastline" | "borders">;
+let fullLines: Promise<Lines> | undefined;
+/** The full-detail lines are a chunk of their own, fetched once and only after the reader zooms in. */
+const loadFullLines = () =>
+  (fullLines ??= import("../../content/atlas/vector-paths.json").then(
+    (module) => module.default as unknown as Lines,
+    (error: unknown) => {
+      fullLines = undefined;
+      throw error;
+    },
+  ));
 const HAS_HIGH_RES_TILES = Boolean(TILES_MANIFEST?.levels?.["4"]?.tiles?.length);
 const MAX_RELIEF_SCALE = resolveMaxScale(HAS_HIGH_RES_TILES);
 const ISLETS = VECTOR_PATHS.islets ?? [];
@@ -87,13 +107,13 @@ export const NEIGHBOURS: ReadonlyArray<{ id: string; name: string; coords: [numb
  * clip path scaled by 1/width, 1/height fits all of them. Mainland, coastal islands, Hoàng Sa and the
  * islet buffers are all included; `clipPath` allows no <g>, so each child carries the transform.
  */
-const TerrainClipDefs = memo(function TerrainClipDefs() {
+const TerrainClipDefs = memo(function TerrainClipDefs({ coastline }: { coastline: string }) {
   const scale = `scale(${1 / VECTOR_PATHS.width} ${1 / VECTOR_PATHS.height})`;
   return (
     <svg className="aw-clipdefs" width="0" height="0" aria-hidden="true" focusable="false">
       <defs>
         <clipPath id={TERRAIN_CLIP_ID} clipPathUnits="objectBoundingBox">
-          <path d={VECTOR_PATHS.coastline} clipRule="evenodd" transform={scale} />
+          <path d={coastline} clipRule="evenodd" transform={scale} />
           {LAND_BUFFERS.map(([cx, cy, r]) => (
             <circle key={`${cx},${cy}`} cx={cx} cy={cy} r={r} transform={scale} />
           ))}
@@ -110,7 +130,15 @@ const TerrainClipDefs = memo(function TerrainClipDefs() {
  * which pixelated the clipped terrain. Two offset copies of the outline give the same look with no filter.
  * `unitPx` = CSS px per grid unit, so the offsets stay 4 px / 6 px on screen at every zoom.
  */
-const LandUnderfill = memo(function LandUnderfill({ unitPx, lite }: { unitPx: number; lite: boolean }) {
+const LandUnderfill = memo(function LandUnderfill({
+  unitPx,
+  lite,
+  coastline,
+}: {
+  unitPx: number;
+  lite: boolean;
+  coastline: string;
+}) {
   const px = (n: number) => n / Math.max(0.01, unitPx);
   return (
     <svg
@@ -123,15 +151,15 @@ const LandUnderfill = memo(function LandUnderfill({ unitPx, lite }: { unitPx: nu
       {!lite && (
         <>
           <g className="aw-shadow-far" transform={`translate(0 ${px(6)})`}>
-            <path d={VECTOR_PATHS.coastline} fillRule="evenodd" strokeWidth={px(9)} strokeLinejoin="round" />
+            <path d={VECTOR_PATHS.shadow} fillRule="evenodd" strokeWidth={px(9)} strokeLinejoin="round" />
           </g>
           <g className="aw-shadow-near" transform={`translate(0 ${px(4)})`}>
-            <path d={VECTOR_PATHS.coastline} fillRule="evenodd" strokeWidth={px(1.5)} strokeLinejoin="round" />
+            <path d={VECTOR_PATHS.shadow} fillRule="evenodd" strokeWidth={px(1.5)} strokeLinejoin="round" />
           </g>
         </>
       )}
       <path
-        d={VECTOR_PATHS.coastline}
+        d={coastline}
         fill={UNDERFILL}
         fillRule="evenodd"
         stroke={SHORE_GLOW}
@@ -229,10 +257,16 @@ const VectorOverlay = memo(function VectorOverlay({
   rect,
   borders,
   zoom,
+  lite,
+  coastline,
+  borderPath,
 }: {
   rect: ReturnType<typeof frame>;
   borders: boolean;
   zoom: number;
+  lite: boolean;
+  coastline: string;
+  borderPath: string;
 }) {
   const showMicroGrain = zoom >= 1.6;
   return (
@@ -245,7 +279,7 @@ const VectorOverlay = memo(function VectorOverlay({
     >
       <defs>
         <clipPath id="aw-land-clip">
-          <path d={VECTOR_PATHS.coastline} clipRule="evenodd" />
+          <path d={coastline} clipRule="evenodd" />
         </clipPath>
         {/* Ultra-lightweight procedural micro-relief grain (< 4 KB) eliminates flat color banding at high zoom */}
         <pattern
@@ -266,7 +300,7 @@ const VectorOverlay = memo(function VectorOverlay({
         </pattern>
       </defs>
 
-      {showMicroGrain && (
+      {showMicroGrain && !lite && (
         <rect
           width={VECTOR_PATHS.width}
           height={VECTOR_PATHS.height}
@@ -278,7 +312,7 @@ const VectorOverlay = memo(function VectorOverlay({
 
       {/* Infinite-sharpness Vietnam coastline & coastal islands */}
       <path
-        d={VECTOR_PATHS.coastline}
+        d={coastline}
         fill="none"
         stroke="#ffd88c"
         strokeWidth={zoom >= 1.8 ? 1.45 : 1.1}
@@ -319,7 +353,7 @@ const VectorOverlay = memo(function VectorOverlay({
       {/* Infinite-sharpness 34-province interior borders toggled by "Ranh giới tỉnh" */}
       {borders && (
         <path
-          d={VECTOR_PATHS.borders}
+          d={borderPath}
           fill="none"
           stroke="#ffe6a2"
           strokeWidth={1.15}
@@ -333,7 +367,16 @@ const VectorOverlay = memo(function VectorOverlay({
   );
 });
 
-export function ReliefMap({
+/** A mark's place on the committed map; `--x`/`--y` let the CSS move it with a running gesture. */
+const at = (x: number, y: number) =>
+  ({ left: x, top: y, "--x": `${x}px`, "--y": `${y}px` }) as CSSProperties;
+
+type Point = { x: number; y: number };
+type Start = { g: Gesture; mid: Point; distance: number };
+const midpoint = ([a, b = a]: Point[]) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
+const spread = ([a, b = a]: Point[]) => Math.max(1, Math.hypot(a.x - b.x, a.y - b.y));
+
+export const ReliefMap = memo(function ReliefMap({
   ids,
   active,
   onChoose,
@@ -343,71 +386,166 @@ export function ReliefMap({
   onChoose: (id: string) => void;
 }) {
   const host = useRef<HTMLDivElement>(null);
-  const layer = useRef<HTMLDivElement>(null);
+  const back = useRef<HTMLDivElement>(null);
+  const world = useRef<HTMLDivElement>(null);
+  const marks = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState<Size>({ width: 0, height: 0 });
-  const [camera, setCamera] = useState(home);
+  const [camera, setCamera] = useState<Camera>(home);
   const [borders, setBorders] = useState(true);
   const [failed, setFailed] = useState(false);
-  // Low graphics (software rasteriser, weak GPU, or the user's "thấp" pick): the 18k-point coast as a
-  // clip mask on every raster plus two shadow copies took seconds per frame without GPU raster. Lite
-  // drops the clip (the rasters keep their own alpha edge) and the shadows; the coast stroke stays.
-  const lite = useQuality() === "low";
-  const drag = useRef<{ id: number; x: number; y: number } | null>(null);
-  const { willChange, beginInteraction, pulseInteraction, endInteraction } =
-    useDynamicRasterHint(120);
+  const [full, setFull] = useState<Lines | null>(null);
+  // Low graphics (software rasteriser, weak GPU, or the user's "thấp" pick): the coast as a clip mask on
+  // every raster plus two shadow copies took seconds per frame without GPU raster. Lite drops the clip (the
+  // rasters keep their own alpha edge), the shadows and the grain; the coast stroke stays. Read from the
+  // device profile, so a software-rendered device stays on the light path even with a saved "Cao".
+  const lite = useDeviceProfile().quality === "low";
 
-  const applyZoomStep = useCallback(
-    (factor: number, x = 0, y = 0) => {
-      pulseInteraction();
-      setCamera((prev) => {
-        const targetZoom = applyDampedZoom(prev.zoom, factor, MAX_RELIEF_SCALE);
-        const dampedFactor = targetZoom / Math.max(1, prev.zoom);
-        return zoomAt(prev, dampedFactor, x, y, MAX_RELIEF_SCALE);
-      });
+  // A running gesture lives outside React: it is written straight to the DOM and committed once.
+  const sizeRef = useRef(size);
+  const cameraRef = useRef(camera);
+  const gesture = useRef<Gesture>(IDENTITY);
+  const timer = useRef(0);
+  const settling = useRef(false);
+  const pointers = useRef(new Map<number, Point>());
+  const start = useRef<Start>({ g: IDENTITY, mid: { x: 0, y: 0 }, distance: 1 });
+  const box = useRef({ left: 0, top: 0 });
+
+  useLayoutEffect(() => {
+    sizeRef.current = size;
+    cameraRef.current = camera;
+  }, [size, camera]);
+
+  const applyGesture = useCallback((g: Gesture, animate = false) => {
+    gesture.current = g;
+    const transform = isIdentity(g) ? "" : `translate3d(${g.tx}px,${g.ty}px,0) scale(${g.s})`;
+    for (const layer of [back.current, world.current]) {
+      if (!layer) continue;
+      layer.style.transform = transform;
+      layer.toggleAttribute("data-anim", animate);
+    }
+    const node = marks.current;
+    if (!node) return;
+    node.style.setProperty("--s", String(g.s));
+    node.style.setProperty("--tx", `${g.tx}px`);
+    node.style.setProperty("--ty", `${g.ty}px`);
+    node.toggleAttribute("data-anim", animate);
+  }, []);
+
+  const stopTimer = useCallback(() => {
+    window.clearTimeout(timer.current);
+    timer.current = 0;
+    settling.current = false;
+  }, []);
+
+  const commit = useCallback(() => {
+    const snapped = settling.current;
+    stopTimer();
+    const g = gesture.current;
+    if (isIdentity(g)) return;
+    const size = sizeRef.current;
+    const camera = cameraRef.current;
+    const next = cameraAfter(size, camera, g, MAX_RELIEF_SCALE);
+    const want = gestureBetween(size, camera, next);
+    const off =
+      Math.abs(want.s - g.s) > 1e-3 || Math.abs(want.tx - g.tx) > 0.5 || Math.abs(want.ty - g.ty) > 0.5;
+    if (off && !snapped) {
+      // Out of bounds: glide to the allowed view first, then commit it.
+      applyGesture(want, true);
+      settling.current = true;
+      timer.current = window.setTimeout(commit, 190);
+      return;
+    }
+    // flushSync: the new layout and the removed transform land in the same frame, and no input can slip
+    // in between and be composed onto the old camera.
+    if (next.x !== camera.x || next.y !== camera.y || next.zoom !== camera.zoom)
+      flushSync(() => setCamera(next));
+    applyGesture(IDENTITY);
+  }, [applyGesture, stopTimer]);
+
+  const schedule = useCallback(
+    (delay: number) => {
+      stopTimer();
+      timer.current = window.setTimeout(commit, delay);
     },
-    [pulseInteraction],
+    [commit, stopTimer],
+  );
+
+  const drop = useCallback(() => {
+    stopTimer();
+    pointers.current.clear();
+    applyGesture(IDENTITY);
+  }, [applyGesture, stopTimer]);
+
+  /** Zoom the live gesture about a viewport point; false when already at the limit. */
+  const zoomBy = useCallback(
+    (factor: number, x: number, y: number, animate: boolean) => {
+      const g = gesture.current;
+      const zoom = cameraRef.current.zoom * g.s;
+      const target = applyDampedZoom(zoom, factor, MAX_RELIEF_SCALE);
+      if (target === zoom) return false;
+      applyGesture(zoomGesture(g, target / zoom, x, y), animate);
+      return true;
+    },
+    [applyGesture],
   );
 
   useLayoutEffect(() => {
     const node = host.current!;
-    const resize = new ResizeObserver(([entry]) =>
+    const resize = new ResizeObserver(([entry]) => {
+      // ponytail: a gesture in flight during a window resize is discarded.
+      drop();
       setSize({
         width: entry.contentRect.width,
         height: entry.contentRect.height,
-      }),
-    );
+      });
+    });
     resize.observe(node);
     const wheel = (e: WheelEvent) => {
-      if (e.ctrlKey || drag.current) return;
       e.preventDefault();
-      const box = node.getBoundingClientRect();
-      applyZoomStep(
-        Math.exp(-e.deltaY * 0.0015),
-        e.clientX - box.left - box.width / 2,
-        e.clientY - box.top - box.height / 2,
-      );
+      if (pointers.current.size) return;
+      // One layout read per gesture.
+      if (!timer.current) box.current = node.getBoundingClientRect();
+      const delta = e.deltaY * (e.deltaMode === 1 ? 16 : 1);
+      // ctrlKey is a trackpad pinch: small deltas, so a stronger factor.
+      const factor = Math.exp(-delta * (e.ctrlKey ? 0.01 : 0.0015));
+      if (zoomBy(factor, e.clientX - box.current.left, e.clientY - box.current.top, false)) schedule(180);
     };
     node.addEventListener("wheel", wheel, { passive: false });
     return () => {
       resize.disconnect();
       node.removeEventListener("wheel", wheel);
+      stopTimer();
     };
-  }, [applyZoomStep]);
+  }, [drop, schedule, stopTimer, zoomBy]);
 
   // Preserve the camera when the result is still visible. A distant search
   // result should always be reachable without manually finding it at high zoom.
   useEffect(() => {
     const coords = active && mapPoints.get(active)?.coords;
     if (!coords || !size.width) return;
-    setCamera((prev) => {
-      const { x, y } = project(coords, frame(size, prev));
-      return x < 12 || y < 12 || x > size.width - 12 || y > size.height - 12
-        ? home
-        : prev;
-    });
-  }, [active, size]);
+    const { x, y } = project(coords, frame(size, cameraRef.current));
+    if (x < 12 || y < 12 || x > size.width - 12 || y > size.height - 12) {
+      drop();
+      setCamera(home);
+    }
+  }, [active, size, drop]);
 
-  const rect = frame(size, camera);
+  const wantFull = camera.zoom >= 1.5;
+  useEffect(() => {
+    if (!wantFull) return;
+    let live = true;
+    // A failed load keeps the simplified lines; the next zoom-in retries.
+    loadFullLines().then(
+      (lines) => live && setFull(lines),
+      () => {},
+    );
+    return () => {
+      live = false;
+    };
+  }, [wantFull]);
+  const lines: Lines = full && camera.zoom >= 2 ? full : VECTOR_PATHS;
+
+  const rect = useMemo(() => frame(size, camera), [size, camera]);
   const pins = markers(size, camera, ids, active);
   const visibleTiles = useMemo(
     () =>
@@ -417,134 +555,148 @@ export function ReliefMap({
     [size, rect, camera.zoom],
   );
 
-  function pan(e: PointerEvent<HTMLDivElement>, end = false) {
-    if (!drag.current || e.pointerId !== drag.current.id || !layer.current)
-      return;
-    const dx = e.clientX - drag.current.x,
-      dy = e.clientY - drag.current.y;
-    if (!end) {
-      layer.current.style.transform = `translate3d(${dx}px,${dy}px,0)`;
+  /** (Re)start from the pointers now down: one pans, two pinch. */
+  function rebase() {
+    const points = [...pointers.current.values()];
+    start.current = { g: gesture.current, mid: midpoint(points), distance: spread(points) };
+  }
+
+  function down(e: PointerEvent<HTMLDivElement>) {
+    // A first touch on a pin or tool stays a click; a second finger landing on a pin still joins the pinch.
+    if (e.button !== 0 || pointers.current.size >= 2) return;
+    if (!pointers.current.size && (e.target as Element).closest("button")) return;
+    stopTimer();
+    // Gestures compose: a drag right after a wheel step continues the same gesture.
+    applyGesture(gesture.current);
+    if (!pointers.current.size) box.current = e.currentTarget.getBoundingClientRect();
+    e.currentTarget.setPointerCapture(e.pointerId);
+    pointers.current.set(e.pointerId, { x: e.clientX - box.current.left, y: e.clientY - box.current.top });
+    rebase();
+  }
+
+  function move(e: PointerEvent<HTMLDivElement>) {
+    if (!pointers.current.has(e.pointerId)) return;
+    pointers.current.set(e.pointerId, { x: e.clientX - box.current.left, y: e.clientY - box.current.top });
+    const points = [...pointers.current.values()];
+    const { g, mid, distance } = start.current;
+    const now = midpoint(points);
+    if (points.length === 1) {
+      applyGesture(panGesture(g, now.x - mid.x, now.y - mid.y));
       return;
     }
-    drag.current = null;
-    layer.current.style.transform = "";
-    endInteraction();
-    if (e.type === "pointercancel") return;
-    const clamp = (v: number, limit: number) =>
-      Math.max(-limit, Math.min(limit, v));
-    setCamera({
-      ...camera,
-      x: clamp(camera.x + dx, rect.width * 0.48),
-      y: clamp(camera.y + dy, rect.height * 0.48),
-    });
+    const zoom = cameraRef.current.zoom * g.s;
+    const k = Math.max(0.85 / zoom, Math.min(MAX_RELIEF_SCALE / zoom, spread(points) / distance));
+    applyGesture(panGesture(zoomGesture(g, k, mid.x, mid.y), now.x - mid.x, now.y - mid.y));
   }
+
+  function up(e: PointerEvent<HTMLDivElement>) {
+    if (!pointers.current.delete(e.pointerId)) return;
+    if (pointers.current.size) rebase();
+    else commit();
+  }
+
+  const zoomButton = (factor: number) => {
+    if (zoomBy(factor, size.width / 2, size.height / 2, true)) schedule(200);
+  };
 
   return (
     <section className="aw-map" data-quality={lite ? "low" : "high"} aria-label="Bản đồ địa hình Việt Nam">
       <div
         className="aw-viewport"
         ref={host}
-        onPointerDown={(e) => {
-          if (
-            e.button !== 0 ||
-            !e.isPrimary ||
-            (e.target as Element).closest("button")
-          )
-            return;
-          beginInteraction();
-          drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY };
-          e.currentTarget.setPointerCapture(e.pointerId);
-        }}
-        onPointerMove={(e) => pan(e)}
-        onPointerUp={(e) => pan(e, true)}
-        onPointerCancel={(e) => pan(e, true)}
+        onPointerDown={down}
+        onPointerMove={move}
+        onPointerUp={up}
+        onPointerCancel={up}
       >
-        <div ref={layer} className="aw-surface" style={{ willChange }}>
-          <div className="aw-region" aria-hidden="true">
-            <div className="aw-context" style={rect} />
+        <div className="aw-surface">
+          <div className="aw-world" ref={back} aria-hidden="true">
+            <div className="aw-region">
+              <div className="aw-context" style={rect} />
+            </div>
           </div>
           <Drum />
-          {!lite && <TerrainClipDefs />}
-          <div className="aw-land" style={{ ...rect, willChange }}>
-            <LandUnderfill unitPx={rect.height / VECTOR_PATHS.height} lite={lite} />
-            <img
-              src={import.meta.env.BASE_URL + "atlas/relief.webp"}
-              draggable={false}
-              alt="Địa hình Việt Nam"
-              onError={() => setFailed(true)}
-            />
-            {borders && (
+          {!lite && <TerrainClipDefs coastline={lines.coastline} />}
+          <div className="aw-world" ref={world}>
+            <div className="aw-land" style={rect}>
+              <LandUnderfill unitPx={rect.height / VECTOR_PATHS.height} lite={lite} coastline={lines.coastline} />
               <img
-                alt=""
+                src={import.meta.env.BASE_URL + "atlas/relief.webp"}
                 draggable={false}
-                src={import.meta.env.BASE_URL + "atlas/borders.webp"}
-                style={{ opacity: camera.zoom > 1.1 ? 0 : 0.2 }}
+                alt="Địa hình Việt Nam"
+                onError={() => setFailed(true)}
               />
-            )}
-          </div>
-          {visibleTiles.length > 0 && (
-            <div className="aw-tiles" style={rect} aria-hidden="true">
-              {visibleTiles.map((tile) => (
-                <TileSprite key={tile.key} tile={tile} />
-              ))}
-            </div>
-          )}
-          <VectorOverlay rect={rect} borders={borders} zoom={camera.zoom} />
-          {NEIGHBOURS.map((country) => {
-            const { x, y } = project(country.coords, rect);
-            return (
-              <span
-                key={country.id}
-                className="aw-country"
-                data-country={country.id}
-                style={{ left: x, top: y }}
-              >
-                {country.name}
-              </span>
-            );
-          })}
-          {archipelagos.flatMap((a) =>
-            a.islands.map((island) => {
-              const { x, y } = project(island.coords, rect);
-              return (
-                <i
-                  key={a.id + island.name}
-                  className="aw-island"
-                  style={{ left: x, top: y }}
+              {borders && (
+                <img
+                  alt=""
+                  draggable={false}
+                  src={import.meta.env.BASE_URL + "atlas/borders.webp"}
+                  style={{ opacity: camera.zoom > 1.1 ? 0 : 0.2 }}
                 />
-              );
-            }),
-          )}
-          {pins.map((p) => (
-            <button
-              type="button"
-              key={p.id}
-              data-id={p.id}
-              aria-label={p.name}
-              aria-current={p.id === active ? "location" : undefined}
-              title={p.name}
-              onClick={() => onChoose(p.id)}
-              className={p.island ? "aw-pin aw-arch" : "aw-pin"}
-              style={{ left: p.x, top: p.y }}
-            >
-              <i />
-              {p.label && (
-                <>
-                  {!p.island && (
-                    <b
-                      style={{
-                        width: Math.hypot(p.dx, p.dy) * 0.55,
-                        transform: `rotate(${Math.atan2(p.dy, p.dx)}rad)`,
-                      }}
-                    />
-                  )}
-                  <span style={{ left: 22 + p.dx, top: 22 + p.dy }}>
-                    {p.name}
-                  </span>
-                </>
               )}
-            </button>
-          ))}
+            </div>
+            {visibleTiles.length > 0 && (
+              <div className="aw-tiles" style={rect} aria-hidden="true">
+                {visibleTiles.map((tile) => (
+                  <TileSprite key={tile.key} tile={tile} />
+                ))}
+              </div>
+            )}
+            <VectorOverlay
+              rect={rect}
+              borders={borders}
+              zoom={camera.zoom}
+              lite={lite}
+              coastline={lines.coastline}
+              borderPath={lines.borders}
+            />
+          </div>
+          <div className="aw-marks" ref={marks}>
+            {NEIGHBOURS.map((country) => {
+              const { x, y } = project(country.coords, rect);
+              return (
+                <span key={country.id} className="aw-country" data-country={country.id} style={at(x, y)}>
+                  {country.name}
+                </span>
+              );
+            })}
+            {archipelagos.flatMap((a) =>
+              a.islands.map((island) => {
+                const { x, y } = project(island.coords, rect);
+                return <i key={a.id + island.name} className="aw-island" style={at(x, y)} />;
+              }),
+            )}
+            {pins.map((p) => (
+              <button
+                type="button"
+                key={p.id}
+                data-id={p.id}
+                aria-label={p.name}
+                aria-current={p.id === active ? "location" : undefined}
+                title={p.name}
+                onClick={() => onChoose(p.id)}
+                className={p.island ? "aw-pin aw-arch" : "aw-pin"}
+                style={at(p.x, p.y)}
+              >
+                <i />
+                {p.label && (
+                  <>
+                    {!p.island && (
+                      <b
+                        style={{
+                          width: Math.hypot(p.dx, p.dy) * 0.55,
+                          transform: `rotate(${Math.atan2(p.dy, p.dx)}rad)`,
+                        }}
+                      />
+                    )}
+                    <span style={{ left: 22 + p.dx, top: 22 + p.dy }}>
+                      {p.name}
+                    </span>
+                  </>
+                )}
+              </button>
+            ))}
+          </div>
         </div>
       </div>
       <Compass />
@@ -565,26 +717,18 @@ export function ReliefMap({
           {borders && <Check />}
         </button>
         <div>
-          <button
-            type="button"
-            aria-label="Phóng to bản đồ"
-            onClick={() => applyZoomStep(1.4)}
-          >
+          <button type="button" aria-label="Phóng to bản đồ" onClick={() => zoomButton(1.4)}>
             <Plus />
           </button>
-          <button
-            type="button"
-            aria-label="Thu nhỏ bản đồ"
-            onClick={() => applyZoomStep(1 / 1.4)}
-          >
+          <button type="button" aria-label="Thu nhỏ bản đồ" onClick={() => zoomButton(1 / 1.4)}>
             <Minus />
           </button>
           <button
             type="button"
             aria-label="Về toàn cảnh"
             onClick={() => {
-              pulseInteraction();
-              setCamera(home);
+              applyGesture(gestureBetween(size, camera, home), true);
+              schedule(200);
             }}
           >
             <LocateFixed />
@@ -593,4 +737,4 @@ export function ReliefMap({
       </div>
     </section>
   );
-}
+});

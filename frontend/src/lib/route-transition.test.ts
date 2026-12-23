@@ -26,6 +26,11 @@ describe('pageTransitionTypes', () => {
     expect(pageTransitionTypes({ fromLocation: at('/lesson/x'), toLocation: at('/atlas'), pathChanged: true })).toBe(false);
   });
 
+  it('never animates on low graphics', () => {
+    expect(pageTransitionTypes({ fromLocation: at('/teacher'), toLocation: at('/lesson/x'), pathChanged: true }, true)).toBe(false);
+    expect(pageTransitionTypes({ fromLocation: at('/teacher'), toLocation: at('/lesson/x'), pathChanged: true }, false)).toEqual(['page', 'forward']);
+  });
+
   it('matches the atlas path only, not a look-alike prefix', () => {
     expect(pageTransitionTypes({ fromLocation: at('/atlas-old'), toLocation: at('/teacher'), pathChanged: true })).toEqual(['page', 'lateral']);
   });

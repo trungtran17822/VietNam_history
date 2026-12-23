@@ -255,7 +255,7 @@ test('atlas relief: full map and both archipelagos fit the viewport, including o
   expect(labels[0].y + labels[0].height).toBeLessThan(labels[1].y);
   const box = await map.boundingBox();
   await page.getByRole('button', { name: 'Phóng to bản đồ' }).click();
-  expect((await map.boundingBox()).width).toBeGreaterThan(box.width);
+  await expect.poll(async () => (await map.boundingBox()).width).toBeGreaterThan(box.width);
   await page.getByRole('button', { name: 'Về toàn cảnh' }).click();
   await expect.poll(async () => (await map.boundingBox()).width).toBeCloseTo(box.width, 0);
   await page.getByRole('button', { name: 'Ranh giới tỉnh' }).click();

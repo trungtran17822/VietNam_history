@@ -6,7 +6,7 @@ import {
   getBundledLessonRevision,
   loadRuntimeLesson
 } from '../data/contentLoader';
-import { nfc, today } from './text';
+import { nfc, parseJsonNfc, today } from './text';
 import type { Lesson, Scene, Status } from './lesson-schema';
 import type { SimulationResult } from './engine';
 import type { LessonPovConfig } from './pov-script';
@@ -46,7 +46,7 @@ async function loadBundled(id: string): Promise<AppLesson> {
 function read<T>(key: string, fallback: T): T {
   try {
     const raw = localStorage.getItem(key);
-    return raw ? (nfc(JSON.parse(raw)) as T) : fallback;
+    return raw ? parseJsonNfc<T>(raw) : fallback;
   } catch {
     return fallback;
   }
