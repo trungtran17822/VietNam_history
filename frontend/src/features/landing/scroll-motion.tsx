@@ -22,19 +22,6 @@ export function ScrollMotion() {
 
       gsap.registerPlugin(ScrollTrigger);
       const context = gsap.context(() => {
-        const hero = root.querySelector<HTMLElement>(".hero");
-        const picture = hero?.querySelector(".hero-picture");
-        const copy = hero?.querySelector(".hero-copy");
-
-        if (hero && picture && copy) {
-          const drift = gsap.timeline({
-            defaults: { ease: "none" },
-            scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: .45 },
-          });
-          drift.to(picture, { yPercent: 11, scale: 1.085 }, 0)
-            .to(copy, { y: -40 }, 0);
-        }
-
         const exhibition = root.querySelector<HTMLElement>(".story-exhibition");
         if (!exhibition) return;
 

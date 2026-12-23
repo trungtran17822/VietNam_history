@@ -1,3 +1,4 @@
+import { photos, photoUrl } from "./photos";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { ArrowRight, ArrowUpRight, BookOpen, Check, Compass, MapPin, Minus, Plus, RotateCcw, X } from "lucide-react";
@@ -14,13 +15,13 @@ export function Figures() {
 
   return <section className="section paper" id="nhan-vat" aria-labelledby="figures-title">
     <div className="shell">
-      <SectionHeading id="figures-title" title="Những người làm nên lịch sử" description="Mở từng chân dung để đọc về vai trò của nhân vật trong thời đại họ sống." />
+      <SectionHeading id="figures-title" index="03" kicker="Nhân vật" title="Những người làm nên lịch sử" description="Chọn một nhân vật để đọc về vai trò của nhân vật trong thời đại họ sống." />
       <div className="figure-grid">
         {figures.map(person => <button type="button" className="portrait" key={person.name}
           aria-label={`Đọc tiểu sử ${person.name}`} aria-haspopup="dialog" onClick={() => setFigure(person)}>
-          <img src={`./landing/media/${person.image}.webp`} alt="" loading="lazy" width="500" height="490" />
+          <img src={photoUrl(person.image)} alt="" loading="lazy" width="500" height="490" />
           <span className="portrait-shade" />
-          <span className="portrait-type">{person.archive ? "Ảnh tư liệu" : "Minh họa nghệ thuật"}</span>
+          <span className="portrait-type">{person.image === "ho-chi-minh" ? "Ảnh tư liệu" : "Ảnh chụp tượng"}</span>
           <span className="portrait-copy">
             <span className="portrait-era">{person.period}</span>
             <span className="portrait-name">{person.name}</span>
@@ -35,14 +36,14 @@ export function Figures() {
           <button type="button" className="icon-button profile-close" aria-label="Đóng tiểu sử"
             onClick={() => dialog.current?.close()}><X size={23} /></button>
           <figure>
-            <img src={`./landing/media/${figure.image}.webp`} alt={`Chân dung ${figure.name}`} width="500" height="490" />
-            <figcaption>{figure.archive ? "Khoảng năm 1946 · Wikimedia Commons" : "Chân dung tưởng tượng · Minh họa nghệ thuật"}</figcaption>
+            <img src={photoUrl(figure.image)} alt={photos[figure.image].caption} width="500" height="490" />
+            <figcaption>{photos[figure.image].caption}</figcaption>
           </figure>
           <div className="profile-copy">
             <p className="era-date">{figure.period}</p>
             <h3 id="profile-title">{figure.name}</h3>
             <p>{figure.bio}</p>
-            {figure.source && <Source href={figure.source}>{figure.archive ? "Nguồn ảnh tư liệu" : "Đọc tư liệu"}</Source>}
+            {figure.source && <Source href={figure.source}>{figure.image === "ho-chi-minh" ? "Nguồn ảnh tư liệu" : "Đọc tư liệu"}</Source>}
           </div>
         </div>}
       </dialog>
@@ -68,7 +69,7 @@ export function HeritageMap() {
 
   return <section className="section map-section" id="di-san" aria-labelledby="map-title">
     <div className="shell">
-      <SectionHeading id="map-title" title="Bản đồ di sản" description="Sáu địa danh để tìm hiểu lịch sử qua những dấu tích còn lại. Chọn một điểm trên bản đồ hoặc trong danh sách." />
+      <SectionHeading id="map-title" index="04" kicker="Di sản" title="Bản đồ di sản" description="Sáu địa danh để tìm hiểu lịch sử qua những dấu tích còn lại. Chọn một điểm trên bản đồ hoặc trong danh sách." />
       <div className="map-layout">
         <figure className="map-figure">
           <div className="map-window">
@@ -99,8 +100,8 @@ export function HeritageMap() {
           <motion.article key={place.id} initial={reduce ? false : { opacity: .65 }} animate={{ opacity: 1 }}
             transition={{ duration: .28 }} className="place-detail">
             <figure>
-              <img src={`./landing/media/${place.image}.webp`} alt={`Minh họa ${place.title}`} loading="lazy" width="700" height="390" />
-              <figcaption>Minh họa di tích</figcaption>
+              <img src={photoUrl(place.image)} alt={photos[place.image].caption} loading="lazy" width="700" height="390" />
+              <figcaption>{photos[place.image].caption}</figcaption>
             </figure>
             <div>
               <p className="era-date">{place.region}</p>
@@ -118,20 +119,21 @@ export function HeritageMap() {
 export function Artifacts() {
   const [index, setIndex] = useState(0);
   const item = artifacts[index];
+  const photo = photos[item.image];
   const reduce = useReducedMotion();
 
   return <section className="section paper artifact-section" id="hien-vat" aria-labelledby="artifacts-title">
     <div className="shell">
-      <SectionHeading id="artifacts-title" title="Phòng trưng bày" description="Từ mặt trống đồng đến ván in, mỗi hiện vật lưu lại một phần đời sống của người xưa." />
+      <SectionHeading id="artifacts-title" index="05" kicker="Hiện vật" title="Phòng trưng bày" description="Từ mặt trống đồng đến ván in, mỗi hiện vật lưu lại một phần đời sống của người xưa." />
       <div className="artifact-layout">
         <figure className="artifact-figure" key={item.image}>
-          <motion.img src={`./landing/media/${item.image}.webp`} alt={item.title} loading="lazy" width="1240" height="960"
+          <motion.img src={photoUrl(item.image)} alt={item.title} loading="lazy" width="1240" height="960"
             initial={reduce ? false : { opacity: .5, clipPath: "inset(5% 0 0)" }}
             animate={{ opacity: 1, clipPath: "inset(0% 0 0)" }}
             transition={{ duration: reduce ? 0 : .4, ease: [.16, 1, .3, 1] }} />
           <figcaption>
-            <a href={item.creditUrl} target="_blank" rel="noopener noreferrer">{item.credit}</a>
-            {"license" in item && <> <a href={item.license} target="_blank" rel="noopener noreferrer">Giấy phép ảnh</a></>}
+            <a href={photo.source} target="_blank" rel="noopener noreferrer">Ảnh {photo.author} · {photo.license}</a>
+            {"licenseUrl" in photo && <> <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer">Giấy phép ảnh</a></>}
           </figcaption>
         </figure>
         <div className="artifact-side">
