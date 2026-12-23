@@ -11,6 +11,18 @@ export function nfc<T>(value: T): T {
   return value;
 }
 
+/**
+ * `JSON.parse` with every string and key in NFC: the same result as `nfc(JSON.parse(raw))`, in one native pass.
+ * The JS walk of `nfc` cost ~100 ms per read of the 2.9 MB lesson store on a slow PC (CPU ×4), and the store is
+ * read on every lesson and atlas page. Normalising the JSON text first is equivalent because NFC never merges
+ * across a quote or a structural character; it can differ only right after a backslash escape (`\n` + U+0301
+ * would compose into an invalid `\ń`) or for a mark written as `\uXXXX`, so text with either takes the old path.
+ */
+export function parseJsonNfc<T>(raw: string): T {
+  if (/\\u|\\[^u]\p{M}/u.test(raw)) return nfc(JSON.parse(raw) as T);
+  return JSON.parse(raw.normalize('NFC')) as T;
+}
+
 /** Lowercase, accents removed, đ → d: for search that ignores diacritics. */
 export function fold(value: string): string {
   return value.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase();

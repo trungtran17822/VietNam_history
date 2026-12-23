@@ -264,15 +264,20 @@ export function AtlasDetailModal({
 
   const activePhoto = validPhotos[Math.min(selectedIdx, Math.max(0, validPhotos.length - 1))];
   const activeUrl = activePhoto?.src;
-  const lessons = landmark
-    ? lessonsFor([landmark.id], landmark.lessonIds)
-    : arch
-      ? lessonsFor([arch.id])
-      : (() => {
-          if (!unit) return [];
-          const inside = LANDMARKS.filter((l) => l.provinceId === unit.id);
-          return lessonsFor([unit.id, ...inside.map((l) => l.id)], inside.flatMap((l) => l.lessonIds ?? []));
-        })();
+  // lessonsFor reads the ~3 MB lesson store: once per place, not on every render (photo picks, graph load).
+  const lessons = useMemo(
+    () =>
+      landmark
+        ? lessonsFor([landmark.id], landmark.lessonIds)
+        : arch
+          ? lessonsFor([arch.id])
+          : (() => {
+              if (!unit) return [];
+              const inside = LANDMARKS.filter((l) => l.provinceId === unit.id);
+              return lessonsFor([unit.id, ...inside.map((l) => l.id)], inside.flatMap((l) => l.lessonIds ?? []));
+            })(),
+    [id], // landmark, arch and unit are looked up from `id`
+  );
 
   const [linkedKgEvents, setLinkedKgEvents] = useState<KnowledgeGraphNode[]>([]);
 

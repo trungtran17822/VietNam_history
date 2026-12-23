@@ -130,6 +130,9 @@
   padding: 7px;
 }
 .aw-result { gap: 13px; padding: 12px 4px; border-bottom: 1px solid var(--line-atlas); }
+/* ~130 rows with thumbnails: skip layout and paint of the off-screen ones. The size is the content box
+   (the 54 px thumbnail), so a skipped row keeps its 79 px height with padding and border. */
+.aw-result { content-visibility: auto; contain-intrinsic-size: auto 54px; }
 .aw-result > img, .aw-result > .aw-placeholder, .aw-mini img, .aw-mini .aw-placeholder {
   width: 70px;
   height: 54px;
@@ -170,6 +173,16 @@
 .aw-viewport { position: absolute; inset: 15px 0 0; touch-action: none; cursor: grab; overflow: hidden; }
 .aw-viewport:active { cursor: grabbing; }
 .aw-surface { position: absolute; inset: 0; }
+/* Gesture layers (ReliefMap applyGesture): composited for good, so a pan or zoom only moves a finished
+   picture and nothing is re-rasterised until the one commit at the end. */
+.aw-world { position: absolute; inset: 0; transform-origin: 0 0; will-change: transform; pointer-events: none; }
+.aw-world[data-anim] { transition: transform 180ms cubic-bezier(.2,.7,.3,1); }
+/* Marks keep their size: each one only moves, by t + (s - 1) * its own position. */
+.aw-marks { position: absolute; inset: 0; pointer-events: none; --s: 1; --tx: 0px; --ty: 0px; }
+.aw-marks > * { translate: calc(var(--tx) + (var(--s) - 1) * var(--x, 0px)) calc(var(--ty) + (var(--s) - 1) * var(--y, 0px)); }
+.aw-marks[data-anim] > * { transition: translate 180ms cubic-bezier(.2,.7,.3,1); }
+.aw-marks .aw-pin { pointer-events: auto; }
+@media (prefers-reduced-motion: reduce) { .aw-world[data-anim], .aw-marks[data-anim] > * { transition: none; } }
 .aw-drum {
   position: absolute;
   top: 50%;
@@ -207,6 +220,7 @@
   text-shadow: 0 0 4px #031d17, 0 1px 3px #031d17;
 }
 .aw-tile { position: absolute; display: block; pointer-events: none; transition: opacity 160ms ease-out; }
+.aw-map[data-quality='low'] .aw-tile { transition: none; }
 .aw-vectors { position: absolute; pointer-events: none; overflow: visible; }
 .aw-compass { position: absolute; right: 25px; top: 85px; width: 62px; color: var(--gold); font-size: 12px; text-align: center; pointer-events: none; }
 .aw-compass svg { margin-top: -3px; }

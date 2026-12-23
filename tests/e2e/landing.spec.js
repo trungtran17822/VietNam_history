@@ -20,7 +20,9 @@ test('public exhibition links to role-based classroom sign-in', async ({ page })
   await page.getByRole('button', { name: 'Điền tài khoản mẫu' }).click();
   await page.getByRole('button', { name: 'Đăng nhập với vai trò học sinh' }).click();
   await expect(page).toHaveURL(/\/classroom\.html#\/student$/);
-  await expect(page.getByRole('heading', { name: 'Bài đã học' })).toBeVisible();
+  // The page heading, not the login curtain's title: on low graphics (SwiftShader here) pages swap without a
+  // view transition, so the curtain is still up when the page heading appears.
+  await expect(page.getByRole('heading', { name: 'Bài đã học', level: 1 })).toBeVisible();
   await expect(page.locator('#cinematic-transition')).not.toHaveClass(/active/);
   await expect(page.getByRole('button', { name: 'Tài khoản học sinh' })).toBeVisible();
 });

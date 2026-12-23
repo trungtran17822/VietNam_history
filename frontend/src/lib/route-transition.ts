@@ -24,9 +24,15 @@ export interface LocationChange {
  * View-transition types for TanStack Router's `defaultViewTransition.types`; false = no transition.
  * ['page', <direction>]: `forward` when the new page is deeper in the app (dashboard -> lesson), `back` when it is
  * shallower, `lateral` otherwise; motion.css reads them as :active-view-transition-type(...).
+ * `lowGraphics` (the device profile is on low quality: no GPU, a weak GPU, or the reader picked "Thấp") turns
+ * every page transition off: each one rasterises two full-page snapshots and blends them for ~300 ms, which a
+ * software rasteriser pays in visible delay on every click.
  */
-export function pageTransitionTypes({ fromLocation, toLocation, pathChanged }: LocationChange): string[] | false {
-  if (!pathChanged) return false;
+export function pageTransitionTypes(
+  { fromLocation, toLocation, pathChanged }: LocationChange,
+  lowGraphics = false,
+): string[] | false {
+  if (!pathChanged || lowGraphics) return false;
   if (isHeavy(fromLocation?.pathname) || isHeavy(toLocation.pathname)) return false;
   return ['page', routeDirection(fromLocation?.pathname, toLocation.pathname)];
 }

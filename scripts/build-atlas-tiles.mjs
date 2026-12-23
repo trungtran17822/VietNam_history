@@ -18,6 +18,8 @@
  *     - `frontend/src/content/atlas/tiles-manifest.json` (lazy chunk sync manifest)
  *     - `frontend/src/content/atlas/vector-paths.json` (SVG coastline, province borders, islet buffers and
  *       the Sovereignty-Locked Hoàng Sa & Trường Sa archipelago vector points)
+ *     - `frontend/src/content/atlas/vector-paths-lite.json` (the same lines simplified for the overview
+ *       zooms, scripts/atlas/vector-lod.mjs)
  * Usage: node scripts/build-atlas-tiles.mjs   (first run downloads ~180 z=8 tiles into scripts/atlas/.raw)
  */
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
@@ -27,6 +29,7 @@ import { PNG } from 'pngjs';
 import sharp from 'sharp';
 import { merge, mesh } from 'topojson-client';
 import { cached } from './atlas/lib.mjs';
+import { writeLiteVectors } from './atlas/vector-lod.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -251,6 +254,8 @@ const vecKb = (Buffer.byteLength(JSON.stringify(vectorPathsPayload)) / 1024).toF
 console.log(
   `Generated frontend/src/content/atlas/vector-paths.json (${vecKb} KB, ${islets.length} islet discs).`
 );
+// The relief map's first chunk ships only the simplified lines (scripts/atlas/vector-lod.mjs).
+await writeLiteVectors(ATLAS_CONTENT);
 
 // 2. Relief master: palette + hillshade, identical formula to build-relief.mjs.
 const palette = [

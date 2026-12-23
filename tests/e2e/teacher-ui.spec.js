@@ -59,7 +59,9 @@ test('Trợ lý giữ tiêu điểm, mở đúng chủ đề, tìm không dấu 
   await dialog.getByRole('button', { name: 'Tạo đề kiểm tra' }).click();
   await dialog.getByRole('button', { name: 'Mở công cụ tạo đề' }).click();
   await expect(page.locator('#view-teacher-copilot h1')).toHaveText('Trợ lý soạn bài & ra đề');
-  await page.getByRole('button', { name: 'Tạo đề kiểm tra', exact: true }).click();
+  // The page's tab, not the assistant's quick action: without a view transition (low graphics) the closing
+  // assistant panel is still in the DOM for its exit animation.
+  await page.locator('#view-teacher-copilot').getByRole('button', { name: 'Tạo đề kiểm tra', exact: true }).click();
   await page.getByRole('button', { name: 'Tạo đề', exact: true }).click();
   await expect(page.locator('.exam-print-sheet')).toContainText('Mã đề 101');
 });
