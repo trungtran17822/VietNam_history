@@ -1,6 +1,8 @@
+import { photos, photoUrl } from "./photos";
 import { ArrowUp, ArrowUpRight } from "lucide-react";
 import { Artifacts, Figures, HeritageMap, Quiz } from "./exhibits";
-import { Brand, Header, Hero, Timeline } from "./journey";
+import { Brand, Header, Timeline } from "./journey";
+import { Hero } from "./hero";
 import { Stories } from "./stories";
 import { ScrollMotion } from "./scroll-motion";
 import { notice, sources } from "./content";
@@ -31,13 +33,13 @@ export default function Home() {
       <Artifacts />
       <Quiz />
       <section className="closing" aria-labelledby="closing-title">
-        <img className="closing-art" src="./landing/media/closing.webp" alt="" loading="lazy" width="1400" height="900" />
+        <img className="closing-art" src={photoUrl("closing")} alt="" loading="lazy" width="1440" height="1080" />
         <div className="closing-shade" />
         <div className="shell closing-content">
           <h2 id="closing-title">LỊCH SỬ KHÔNG CHỈ ĐỂ NHỚ.<br />LỊCH SỬ ĐỂ HIỂU.</h2>
           <a href="#nien-bieu" className="button gold">Khám phá lịch sử Việt Nam <ArrowUpRight size={18} aria-hidden="true" /></a>
         </div>
-        <p className="closing-caption">Tam Cốc, Ninh Bình · Minh họa nghệ thuật</p>
+        <p className="closing-caption">{photos.closing.caption}</p>
       </section>
     </main>
     <footer className="footer" id="nguon">
@@ -64,6 +66,19 @@ export default function Home() {
             <ul>{references.map(([title, url]) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{title} <ArrowUpRight size={13} aria-hidden="true" /></a></li>)}</ul>
           </div>
         </div>
+        <details className="photo-credits">
+          <summary>Nguồn ảnh và giấy phép</summary>
+          <ul>
+            {Object.entries(photos).map(([id, photo]) => <li key={id}>
+              <a href={photo.source} target="_blank" rel="noopener noreferrer">{photo.caption} · {photo.author}</a>
+              {" · "}
+              {"licenseUrl" in photo
+                ? <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer">{photo.license}</a>
+                : photo.license}
+            </li>)}
+          </ul>
+          <p>Ảnh đã được tối ưu sang WebP và có thể được cắt khung khi hiển thị.</p>
+        </details>
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} Chạm Sử <span>·</span> {notice}</p>
           <a href="#dau-trang" className="text-link">Về đầu trang <ArrowUp size={15} aria-hidden="true" /></a>

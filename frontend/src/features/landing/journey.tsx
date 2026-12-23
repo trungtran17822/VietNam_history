@@ -1,7 +1,8 @@
+import { photos, photoUrl } from "./photos";
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight, Menu, X } from "lucide-react";
-import { eras, notice } from "./content";
+import { ArrowUpRight, ChevronLeft, ChevronRight, Menu, X } from "lucide-react";
+import { ERA_EVENT, eras, notice } from "./content";
 
 export const navigation = [
   { id: "nien-bieu", label: "Dòng thời gian" },
@@ -69,45 +70,18 @@ export function Header() {
           aria-current={active === id ? "location" : undefined}>{label}</a>)}
         <a href="#thu-suc" className="nav-quiz" aria-current={active === "thu-suc" ? "location" : undefined}
           onClick={() => setOpen(false)}>Thử sức</a>
-        <a href="./classroom.html" className="nav-classroom">Vào lớp học <ArrowUpRight size={15} aria-hidden="true" /></a>
+        <a href="./classroom.html" className="nav-classroom"><i aria-hidden="true" />Vào lớp học</a>
       </nav>
     </div>
     <span ref={progress} className="reading-progress" aria-hidden="true" />
   </header>;
 }
 
-export function Hero() {
-  return <section className="hero" aria-labelledby="hero-title">
-    <picture className="hero-picture" aria-hidden="true">
-      <source media="(max-width: 680px)" srcSet="./landing/media/hero-portrait.webp" />
-      <img className="hero-image" src="./landing/media/hero.webp" alt="" fetchPriority="high" width="1704" height="1005" />
-    </picture>
-    <div className="hero-shade" />
-    <div className="hero-aperture" aria-hidden="true" />
-    <div className="shell hero-content">
-      <div className="hero-copy">
-        <h1 id="hero-title" className="hero-title" aria-label="Việt Nam. Ngàn năm sử Việt">
-          <span className="hero-main">VIỆT NAM</span>
-          <span className="hero-subtitle">NGÀN NĂM SỬ VIỆT</span>
-        </h1>
-        <p className="hero-lead">Mỗi trang sử là một câu chuyện.<br />{" "}Mỗi thời đại là một dấu ấn không thể phai mờ.</p>
-        <div className="actions">
-          <a className="button gold" href="#nien-bieu">Bắt đầu hành trình <ArrowDown size={17} aria-hidden="true" /></a>
-          <a className="button ghost" href="#cac-moc">Khám phá dòng thời gian</a>
-        </div>
-      </div>
-    </div>
-    <div className="shell hero-bottom">
-      <a href="#nien-bieu" className="scroll-indicator"><span><ArrowDown size={15} aria-hidden="true" /></span>Cuộn để khám phá</a>
-      <p>Ngọ Môn, Huế <span className="hero-separator">·</span> <span className="hero-meta">Tái hiện nghệ thuật</span></p>
-    </div>
-  </section>;
-}
-
-export function SectionHeading({ id, title, description, children }: {
-  id: string; title: string; description?: string; children?: ReactNode;
+export function SectionHeading({ id, index, kicker, title, description, children }: {
+  id: string; index?: string; kicker?: string; title: string; description?: string; children?: ReactNode;
 }) {
   return <div className="section-heading">
+    {index && <p className="eyebrow" aria-hidden="true"><span>{index}</span>{kicker}</p>}
     <h2 id={id}>{title}</h2>
     {description && <p>{description}</p>}
     {children}
@@ -127,6 +101,7 @@ export function Timeline() {
   const reduce = useReducedMotion();
   const rail = useRef<HTMLDivElement>(null);
   const period = eras[index];
+  const photo = photos[period.image];
 
   function select(next: number, focus = false) {
     if (next < 0 || next >= eras.length) return;
@@ -142,6 +117,17 @@ export function Timeline() {
     }
   }
 
+  const selectRef = useRef(select);
+  selectRef.current = select;
+  useEffect(() => {
+    const open = (event: Event) => {
+      const next = (event as CustomEvent<number>).detail;
+      if (Number.isInteger(next)) selectRef.current(next);
+    };
+    window.addEventListener(ERA_EVENT, open);
+    return () => window.removeEventListener(ERA_EVENT, open);
+  }, []);
+
   function onKey(event: KeyboardEvent<HTMLButtonElement>) {
     const targets: Record<string, number> = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: eras.length - 1 };
     const target = targets[event.key];
@@ -152,7 +138,7 @@ export function Timeline() {
 
   return <section className="section paper timeline" id="nien-bieu" aria-labelledby="timeline-title">
     <div className="shell">
-      <SectionHeading id="timeline-title" title="Dòng thời gian" description="Từ dấu tích dựng nước đến Việt Nam hôm nay. Chọn một mốc để mở trang sử của thời đại ấy." />
+      <SectionHeading id="timeline-title" index="01" kicker="Niên biểu" title="Dòng thời gian" description="Từ dấu tích dựng nước đến Việt Nam hôm nay. Chọn một mốc để mở trang sử của thời đại ấy." />
       <div className="timeline-controls" id="cac-moc">
         <span className="count" aria-live="polite">Thời đại {index + 1} / {eras.length}</span>
         <div className="paired-controls">
@@ -181,8 +167,8 @@ export function Timeline() {
               }),
               center: { clipPath: "inset(0 0 0 0)", transition: { duration: reduce ? 0 : .43, ease: [.16, 1, .3, 1] } },
             }}>
-              <img src={`./landing/media/${period.image}.webp`} alt={period.caption} loading="lazy" width="850" height="540" />
-              <figcaption>{period.caption}</figcaption>
+              <img src={photoUrl(period.image)} alt={photo.caption} data-photo={period.image} loading="lazy" width="850" height="540" />
+              <figcaption>{photo.caption}</figcaption>
             </motion.figure>
             <div className="era-copy">
               <div className="era-date">{period.years}</div>
