@@ -1,4 +1,15 @@
-import { lazy, Suspense, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import {
+  lazy,
+  Suspense,
+  useCallback,
+  useDeferredValue,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent,
+} from 'react';
 import {
   ArrowUpRight,
   ChartNoAxesColumn,
@@ -15,6 +26,7 @@ import {
   X,
 } from 'lucide-react';
 import { Modal } from '../../components/ui';
+import { loadCompiledKnowledgeGraph } from '../../data/contentLoader';
 import { AtlasDetailModal, Attribution, localPhotos, NOTICE, ProvinceList } from './AtlasParts';
 import { KIND_LABEL, LANDMARKS, placeOf, REGIONS } from './places';
 import { ISLANDS, lookup, type Result } from './relief';
@@ -85,11 +97,15 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
   const list = useRef<HTMLUListElement>(null);
   const listOffset = useRef(0);
   const focusTarget = useRef<HTMLElement | null>(null);
+  // The input stays at keystroke speed; the list and the map follow at lower priority (React can drop the
+  // stale render when the next key arrives), so a slow device never stalls the typing itself.
+  const deferredQuery = useDeferredValue(query);
   const results = useMemo(
-    () => lookup(query, decodeAtlasState({ kind: search.kind }).kinds, region, featured.id),
-    [query, search.kind, region],
+    () => lookup(deferredQuery, decodeAtlasState({ kind: search.kind }).kinds, region, featured.id),
+    [deferredQuery, search.kind, region],
   );
-  const filtered = !!(query.trim() || state.kinds.length || region);
+  const ids = useMemo(() => results.map((r) => r.id), [results]);
+  const filtered = !!(deferredQuery.trim() || state.kinds.length || region);
   const current = results[active] ?? results[0];
   const cursor = results.findIndex((r) => r.id === place?.id);
   const update = (patch: Partial<AtlasState>, replace = false) =>
@@ -102,10 +118,28 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
     const timer = setTimeout(() => onSearch(encodeAtlasState({ ...state, q: query.normalize('NFC') }), true), 200);
     return () => clearTimeout(timer);
   }, [query, state, onSearch]);
+  // Opening a place reads the knowledge graph (~370 KB of JSON): fetch and parse it while the reader is
+  // idle, so the first click does not pay for it.
+  useEffect(() => {
+    const warm = () => void loadCompiledKnowledgeGraph().catch(() => {});
+    if (typeof window.requestIdleCallback === 'function') {
+      const handle = window.requestIdleCallback(warm, { timeout: 5000 });
+      return () => window.cancelIdleCallback(handle);
+    }
+    const timer = window.setTimeout(warm, 2500);
+    return () => window.clearTimeout(timer);
+  }, []);
+  const index = useRef<HTMLDivElement>(null);
+  const filterKey = region + '|' + deferredQuery + '|' + state.kinds.join();
   useEffect(() => {
     setActive(0);
     listOffset.current = 0;
   }, [results]);
+  // A new filter starts the list at the top. (The list used to be keyed by the filter, which unmounted and
+  // remounted every row and thumbnail on each keystroke.)
+  useEffect(() => {
+    if (index.current) index.current.scrollTop = 0;
+  }, [filterKey]);
   useEffect(() => {
     if (place) {
       setCollapsed(false);
@@ -145,6 +179,12 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
     setCollapsed(false);
     update({ place: id });
   }
+  // ReliefMap is memoised: hand it a callback that never changes identity, so typing does not redraw the map.
+  const chooseRef = useRef(choose);
+  useLayoutEffect(() => {
+    chooseRef.current = choose;
+  });
+  const chooseOnMap = useCallback((id: string) => chooseRef.current(id), []);
   function keyDown(e: KeyboardEvent<HTMLInputElement>) {
     if (e.nativeEvent.isComposing) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
@@ -153,9 +193,15 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
       setActive(n);
       setExpanded(true);
       list.current?.children[n]?.scrollIntoView({ block: 'nearest' });
-    } else if (e.key === 'Enter' && current) {
+    } else if (e.key === 'Enter') {
+      // Enter right after a keystroke must not pick from the list of the previous query.
+      const pick =
+        deferredQuery === query
+          ? current
+          : lookup(query, decodeAtlasState({ kind: search.kind }).kinds, region, featured.id)[0];
+      if (!pick) return;
       e.preventDefault();
-      choose(current.id);
+      choose(pick.id);
     } else if (e.key === 'Escape' && query) {
       e.preventDefault();
       setQuery('');
@@ -326,7 +372,7 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
                 <span>Gợi ý khám phá</span>
               )}
             </div>
-            <div className="aw-index" key={region + '|' + query + '|' + state.kinds.join()}>
+            <div className="aw-index" ref={index}>
               <ul ref={list} id="atlas-results" role="listbox" aria-label="Kết quả">
                 {results.map((item, i) => (
                   <li
@@ -371,7 +417,7 @@ export default function AtlasWorkspace({ search, onSearch }: Props) {
             <Info />
           </button>
         </nav>
-        <ReliefMap ids={results.map((r) => r.id)} active={place?.id ?? current?.id} onChoose={choose} />
+        <ReliefMap ids={ids} active={place?.id ?? current?.id} onChoose={chooseOnMap} />
         {current && !place && (
           <div className="aw-mini aw-mobile">
             <button type="button" onClick={() => choose(current.id)}>

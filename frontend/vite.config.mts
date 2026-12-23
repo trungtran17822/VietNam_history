@@ -58,6 +58,8 @@ export default defineConfig({
           }
           if (normalized.includes('/node_modules/@tanstack/')) return 'vendor-router';
           if (normalized.includes('/node_modules/zod/')) return 'vendor-zod';
+          // The full-detail relief lines load only when the reader zooms in (ReliefMap.tsx): their own chunk.
+          if (normalized.endsWith('/frontend/src/content/atlas/vector-paths.json')) return 'atlas-vectors-full';
           if (normalized.includes('/frontend/src/content/atlas/')) return 'atlas-geo-data';
           return undefined;
         }

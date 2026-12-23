@@ -128,7 +128,10 @@ describe('Atlas Anti-Pixelation: Offline WebP Tiles, Viewport Culling, Non-Scali
     // Non-scaling vector strokes, micro-relief pattern & zero static will-change trap
     expect(reliefMapSrc).toContain('vectorEffect="non-scaling-stroke"');
     expect(reliefMapSrc).toContain('aw-micro-relief');
-    expect(reliefMapSrc).toContain('useDynamicRasterHint(120)');
+    // The relief map moves composited layers during a gesture and commits the camera once.
+    expect(reliefMapSrc).toContain('applyGesture');
+    expect(reliefMapSrc).toContain('cameraAfter');
+    expect(workspaceCssSrc).toMatch(/\.aw-world\s*\{[^}]*will-change:\s*transform/);
     expect(illustrationAtlasSrc).toContain('useDynamicRasterHint(120)');
     expect(illustrationAtlasSrc).toContain('atlas-illu-grain');
 

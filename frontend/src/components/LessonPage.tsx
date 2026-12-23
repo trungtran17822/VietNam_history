@@ -173,7 +173,8 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
 
   const placeName = (id: string) => placeNames[id] ?? id;
 
-  const list = mode === 'student' ? getVisibleForStudent() : getAllLessons();
+  // The lesson store is ~3 MB of JSON: read it once per lesson, not on every render of the player.
+  const list = useMemo(() => (mode === 'student' ? getVisibleForStudent() : getAllLessons()), [mode, lesson.id]);
   const index = list.findIndex((l) => l.id === lesson.id);
   const neighbors = [list[index - 1], list[index + 1]];
   const hub = mode === 'student' ? '/student' : '/teacher';

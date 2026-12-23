@@ -107,7 +107,7 @@ describe('Atlas full-territory vector clip', () => {
   it('clips every terrain raster (relief, borders, all tiles) with #atlas-vietnam-full-clip', () => {
     expect(TERRAIN_CLIP_ID).toBe('atlas-vietnam-full-clip');
     expect(reliefMapSrc).toContain('clipPathUnits="objectBoundingBox"');
-    expect(reliefMapSrc).toContain('<TerrainClipDefs />');
+    expect(reliefMapSrc).toContain('<TerrainClipDefs coastline=');
     // The underfill is the first child of .aw-land, under the raster images.
     expect(reliefMapSrc).toMatch(/className="aw-land"[^>]*>\s*<LandUnderfill [^>]*\/>\s*<img/);
     expect(workspaceCssSrc).toMatch(/\.aw-land img,\s*\.aw-tiles\s*\{\s*clip-path:\s*url\(#atlas-vietnam-full-clip\)/);
@@ -118,9 +118,9 @@ describe('Atlas full-territory vector clip', () => {
 
   it('drops the clip mask and the shadow copies on low graphics, keeping the coast stroke', () => {
     // Without GPU raster the clip and shadows cost seconds per frame (CI runs 49725268952, 49763151877).
-    expect(reliefMapSrc).toContain('const lite = useQuality() === "low"');
+    expect(reliefMapSrc).toContain('const lite = useDeviceProfile().quality === "low"');
     expect(reliefMapSrc).toContain('data-quality={lite ? "low" : "high"}');
-    expect(reliefMapSrc).toContain('{!lite && <TerrainClipDefs />}');
+    expect(reliefMapSrc).toContain('{!lite && <TerrainClipDefs coastline={lines.coastline} />}');
     expect(reliefMapSrc).toMatch(/\{!lite && \(\s*<>\s*<g className="aw-shadow-far"/);
     expect(workspaceCssSrc).toMatch(
       /\.aw-map\[data-quality='low'\] \.aw-land img,\s*\.aw-map\[data-quality='low'\] \.aw-tiles\s*\{\s*clip-path:\s*none;/,

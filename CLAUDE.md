@@ -103,5 +103,10 @@ Paths in this section are relative to `frontend/src/`.
   - Compare ETags weakly: Cloudflare adds `W/` when it compresses.
   - After a backend change, run `node backend/scripts/smoke.mjs <worker-url> <site-origin>` against the deployed Worker.
 - Class sessions store no names or IPs (Worker logs are off). Keep it that way: no identity fields in `backend/` or in the CSV.
+- Low-end performance rules (measured with Chrome `--disable-gpu` and CPU ×4: `node scripts/perf/atlas-jank.cjs <url> [label] [low|high]`):
+  - Atlas relief map (`features/atlas/ReliefMap.tsx`): a pan, zoom or pinch never sets React state per frame. It writes a transform on the two `.aw-world` layers and CSS variables on `.aw-marks` (`applyGesture`), and commits the camera once at the end (`commit`, `cameraAfter`). A state update per wheel step re-rasterised the whole map: seconds of CPU per zoom without GPU raster.
+  - The coast and borders below 2× come from `content/atlas/vector-paths-lite.json`, generated from `vector-paths.json` by `node scripts/atlas/vector-lod.mjs` (also run by `scripts/build-atlas-tiles.mjs`; `tests/atlas/vector-lod.test.mjs` fails when they drift). The full file is its own lazy chunk (`vite.config.mts`); never import it statically.
+  - `lib/storage.ts` `read` parses through `parseJsonNfc` (one native NFC pass). The lesson store is ~3 MB: read it once per page (`useMemo`), not in a render body.
+  - Low graphics (`deviceProfile().quality === 'low'`) turns page view transitions off (`main.tsx`).
 - The post-login curtain (`#cinematic-transition`) covers the dashboard for 2 s (250 ms with reduced motion); E2E `login()` clicks "Bỏ qua" and waits for the route.
 - `README.md` at the root is a short index; details are in `frontend/README.md` and `backend/README.md`.
