@@ -1,13 +1,16 @@
-// Chạm Sử Offline-First Service Worker (v4).
+// Chạm Sử Offline-First Service Worker (v5).
 // - Pre-caches minimal app shell without trapping stale HTML across Vercel deployments.
-// - Cache-first for immutable hashed /assets/* and local media.
-// - Network-first for /compiled/* content (lessons, narration manifest): their names carry no hash, so a cached copy
-//   would hide every later deploy. The copy in cham-su-compiled-v1 (also holds the downloaded offline packs) answers
-//   only when the network fails, returns an error or is slower than COMPILED_TIMEOUT_MS.
+// - Cache-first only for built files whose name carries a content hash (/assets/<name>-<hash>.<ext>): a new
+//   version always has a new name.
+// - Network-first for everything else it stores: /compiled/* content (lessons, narration manifest) and the images
+//   and fonts from public/. Their names carry no hash, so a cached copy would hide every later deploy (cache-first
+//   media kept showing the old AI landing pictures after real photos replaced them under the same file names).
+//   The stored copy answers only when the network fails, returns an error or is slower than NETWORK_TIMEOUT_MS.
+//   cham-su-compiled-v1 also holds the downloaded offline packs.
 // - Never intercepts /api/* or TanStack Router client navigations.
-const SHELL_CACHE = 'cham-su-shell-v3';
+const SHELL_CACHE = 'cham-su-shell-v4'; // v3 held cache-first copies of the old landing pictures
 const COMPILED_CACHE = 'cham-su-compiled-v1';
-const COMPILED_TIMEOUT_MS = 4000;
+const NETWORK_TIMEOUT_MS = 4000;
 const ACTIVE_CACHES = new Set([SHELL_CACHE, COMPILED_CACHE]);
 
 const SHELL = [
@@ -39,16 +42,29 @@ self.addEventListener('activate', (event) => {
 
 const isApi = (url) => /\/api\//.test(url.pathname) || /\/relay-status$/.test(url.pathname) || url.port === '8787';
 const isCompiled = (url) => /\/compiled\/.+\.json$/.test(url.pathname);
-const isHashedOrMedia = (url) =>
-  /\/assets\/[^/]+-[A-Za-z0-9_-]{8}\.(js|css)$/.test(url.pathname) || /\.(woff2?|webp|png|jpg|svg)$/.test(url.pathname);
+const isHashed = (url) => /\/assets\/[^/]+-[A-Za-z0-9_-]{8}\.[A-Za-z0-9]+$/.test(url.pathname);
+const isMedia = (url) => /\.(woff2?|webp|png|jpg|svg)$/.test(url.pathname);
 
-async function compiledResponse(request, fresh) {
-  const stored = await caches.open(COMPILED_CACHE).then((cache) => cache.match(request)).catch(() => undefined);
+async function storedOrFresh(request, cacheName, fresh) {
+  const stored = await caches.open(cacheName).then((cache) => cache.match(request)).catch(() => undefined);
   if (!stored) return fresh;
   let timer;
-  const slow = new Promise((resolve) => { timer = setTimeout(() => resolve(stored), COMPILED_TIMEOUT_MS); });
+  const slow = new Promise((resolve) => { timer = setTimeout(() => resolve(stored), NETWORK_TIMEOUT_MS); });
   const online = fresh.then((res) => (res.ok ? res : stored), () => stored);
   return Promise.race([online, slow]).finally(() => clearTimeout(timer));
+}
+
+function networkFirst(event, cacheName) {
+  const request = event.request;
+  const fresh = fetch(request, { cache: 'no-cache' }).then(async (res) => {
+    if (res.ok) {
+      const copy = res.clone();
+      await caches.open(cacheName).then((cache) => cache.put(request, copy)).catch(() => {}); // storage full: still answer
+    }
+    return res;
+  });
+  event.waitUntil(fresh.catch(() => {})); // a slow answer still refreshes the copy
+  event.respondWith(storedOrFresh(request, cacheName, fresh));
 }
 
 self.addEventListener('fetch', (event) => {
@@ -69,19 +85,14 @@ self.addEventListener('fetch', (event) => {
       event.respondWith(fetch(request).catch(() => caches.match(request)));
       return;
     }
-    const fresh = fetch(request, { cache: 'no-cache' }).then(async (res) => {
-      if (res.ok) {
-        const copy = res.clone();
-        await caches.open(COMPILED_CACHE).then((cache) => cache.put(request, copy)).catch(() => {}); // storage full: still answer
-      }
-      return res;
-    });
-    event.waitUntil(fresh.catch(() => {})); // a slow answer still refreshes the copy
-    event.respondWith(compiledResponse(request, fresh));
+    networkFirst(event, COMPILED_CACHE);
     return;
   }
 
-  if (!isHashedOrMedia(url)) return;
+  if (!isHashed(url)) {
+    if (isMedia(url)) networkFirst(event, SHELL_CACHE);
+    return;
+  }
 
   event.respondWith(
     caches.match(request).then(

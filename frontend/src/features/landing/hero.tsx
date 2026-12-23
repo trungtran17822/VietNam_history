@@ -4,16 +4,16 @@ import { ERA_EVENT, eras } from "./content";
 import { navigation } from "./journey";
 import { GRID_READY, clamp, ease, easeOut, gridShape, gridSlot, mix, slotRect, span, type View } from "./ribbon-math";
 
-/** The photo cards of the ribbon, oldest first; the first six land in the grid and open their era. */
+/** The photo cards of the ribbon: the generals (real photos), oldest first; the first six land in the grid and open their era. */
 const cards = [
-  { image: "co-loa", era: 0 },
-  { image: "hai-ba", era: 1 },
-  { image: "hoa-lu", era: 2 },
-  { image: "stakes", era: 4 },
-  { image: "tay-son", era: 7 },
-  { image: "gate", era: 8 },
-  { image: "hoa-lo", era: 9 },
-  { image: "dien-bien", era: 10 },
+  { image: "ribbon-trung", name: "Hai Bà Trưng", era: 1 },
+  { image: "ribbon-ngo", name: "Ngô Quyền", era: 2 },
+  { image: "ribbon-ly", name: "Lý Thường Kiệt", era: 3 },
+  { image: "ribbon-tran", name: "Trần Hưng Đạo", era: 4 },
+  { image: "ribbon-le", name: "Lê Lợi", era: 5 },
+  { image: "ribbon-quang", name: "Quang Trung", era: 7 },
+  { image: "ribbon-tham", name: "Hoàng Hoa Thám", era: 9 },
+  { image: "ribbon-giap", name: "Võ Nguyên Giáp", era: 10 },
 ] as const;
 
 function wantsMotion() {
@@ -147,12 +147,12 @@ export function Hero() {
         <div className="ribbon-rule" aria-hidden="true" />
         <canvas ref={canvas} className="ribbon-gl" aria-hidden="true" />
         <nav ref={grid} className="ribbon-grid" aria-label="Mở một thời đại" onFocus={revealGrid}>
-          {cards.map(({ image, era }, i) => {
+          {cards.map(({ image, name, era }, i) => {
             const period = eras[era];
-            return <a key={image} href="#nien-bieu" style={{ "--i": i } as CSSProperties}
+            return <a key={image} href="#nien-bieu" style={{ "--i": i } as CSSProperties} aria-label={`${name}, ${period.short}`}
               onClick={() => window.dispatchEvent(new CustomEvent(ERA_EVENT, { detail: era }))}>
-              <img src={photoUrl(image)} alt="" loading="lazy" width="600" height="380" />
-              <span className="ribbon-label"><b>{period.start}</b>{period.short}</span>
+              <img src={photoUrl(image)} alt="" loading="lazy" width="600" height="377" />
+              <span className="ribbon-label"><b>{name}</b><small>{period.short}</small></span>
             </a>;
           })}
         </nav>
