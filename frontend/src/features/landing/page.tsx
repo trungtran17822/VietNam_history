@@ -7,6 +7,9 @@ import { Stories } from "./stories";
 import { ScrollMotion } from "./scroll-motion";
 import { notice, sources } from "./content";
 
+/** One credit per source photo: the ribbon crops reuse statue photos already listed. */
+const credits = Object.entries(photos).filter(([, photo], i, all) => all.findIndex(([, other]) => other.source === photo.source) === i);
+
 const references = [
   ["Văn hóa Đông Sơn", sources.dongSon],
   ["Hai Bà Trưng", sources.trung],
@@ -69,7 +72,7 @@ export default function Home() {
         <details className="photo-credits">
           <summary>Nguồn ảnh và giấy phép</summary>
           <ul>
-            {Object.entries(photos).map(([id, photo]) => <li key={id}>
+            {credits.map(([id, photo]) => <li key={id}>
               <a href={photo.source} target="_blank" rel="noopener noreferrer">{photo.caption} · {photo.author}</a>
               {" · "}
               {"licenseUrl" in photo

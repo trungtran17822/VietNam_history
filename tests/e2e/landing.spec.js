@@ -53,6 +53,8 @@ test('reduced motion shows the hero as a still page', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('.ribbon-hero')).toHaveAttribute('data-mode', 'static');
   await expect(page.locator('.ribbon-gl')).toBeHidden();
-  await expect(page.getByRole('navigation', { name: 'Mở một thời đại' }).getByRole('link')).toHaveCount(6);
-  await expect(page.getByRole('link', { name: /Văn Lang/ })).toBeVisible();
+  const grid = page.getByRole('navigation', { name: 'Mở một thời đại' });
+  await expect(grid.getByRole('link')).toHaveCount(6);
+  // the cards are the generals, each with the era it opens
+  await expect(grid.getByRole('link', { name: 'Hai Bà Trưng, Bắc thuộc' })).toBeVisible();
 });
