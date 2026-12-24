@@ -1,8 +1,8 @@
 import { createFileRoute, useNavigate } from '@tanstack/react-router';
 import { lazy, Suspense, useCallback, useState } from 'react';
-import { requireUser } from '../../../lib/guards';
+import { lessonOr404, requireUser } from '../../../lib/guards';
 import { blankLesson } from '../../../lib/intake';
-import { getLesson, saveLesson } from '../../../lib/storage';
+import { saveLesson } from '../../../lib/storage';
 import type { AutoDraftResult } from '../../../lib/autoLessonDraftEngine';
 import { LessonHidden } from '../../../components/LessonPage';
 import { Editor, type EditorFlowMode, type EditorTabId } from '../../../components/Editor';
@@ -36,7 +36,7 @@ export const Route = createFileRoute('/lesson/$id/edit')({
     }
     return out;
   },
-  loader: ({ params }) => (params.id === 'new' ? null : getLesson(params.id)),
+  loader: ({ params }) => (params.id === 'new' ? null : lessonOr404(params.id)),
   component: EditRoute
 });
 

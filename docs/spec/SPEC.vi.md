@@ -134,7 +134,7 @@ Chú giải: **Đã có** = chạy được trong prototype; **Một phần**; *
 
 ## 8. Kiến trúc (đúng như đã xây)
 
-Hai thư mục. `frontend/`: ứng dụng một trang build bằng Vite (React 19, TypeScript strict, TanStack Router với hash history, TanStack Query chỉ cho API lớp, Tailwind v4, zod, three.js từ npm) ra `frontend/dist`, triển khai tệp tĩnh lên Vercel ([vercel.json](../../vercel.json)). `backend/`: API nhỏ trên Cloudflare Worker + D1 (SQLite), chỉ dùng cho phiên lớp học (F10/F11); bài học chạy đầy đủ khi không có nó. Thiết kế đầy đủ: [docs/architecture/SYSTEM_DESIGN.md](../architecture/SYSTEM_DESIGN.md); SRS: [docs/srs/SRS.md](../srs/SRS.md); hệ thiết kế: [DESIGN.md](../../DESIGN.md) (gồm phần trang trí: trống đồng Đông Sơn in chìm trên mọi trang và quốc kỳ làm ảnh mở đầu trang đăng nhập, cả hai trong `frontend/public/assets/decor/`).
+Hai thư mục. `frontend/`: ứng dụng một trang build bằng Vite (React 19, TypeScript strict, TanStack Router với hash history, TanStack Query chỉ cho API lớp, Tailwind v4, zod, three.js từ npm) ra `frontend/dist`, triển khai tệp tĩnh lên Vercel ([vercel.json](../../vercel.json)). `backend/`: API nhỏ trên Cloudflare Worker + D1 (SQLite), chỉ dùng cho phiên lớp học (F10/F11); bài học chạy đầy đủ khi không có nó. Thiết kế đầy đủ: [docs/architecture/SYSTEM_DESIGN.md](../architecture/SYSTEM_DESIGN.md); SRS: [docs/srs/SRS.md](../srs/SRS.md); hệ thiết kế: [DESIGN.md](../../DESIGN.md) (gồm phần trang trí: trống đồng Đông Sơn in chìm trên mọi trang, ở nửa sơn mài của trang đăng nhập và trong số 0 của trang 404, trong `frontend/public/assets/decor/`).
 
 ```
 frontend/
@@ -165,7 +165,7 @@ frontend/
 | `components/Editor.tsx`, `VariablesEditor.tsx` | Trình soạn bài có hoàn tác/làm lại; thẻ "Biến số & hệ số" sửa số liệu gốc, nhân vật, biến số và phương án (đúng một phương án gốc, 3 hệ số, giả định, nhận xét bước 6) kèm ô thử nhanh |
 | `components/ClassPanel.tsx` | Bảng giáo viên / thẻ tham gia của học sinh ở giai đoạn 3 và khảo sát ở giai đoạn 6 |
 
-**Các route** (hash history): `#/` (đăng nhập), `#/teacher`, `#/student`, `#/lesson/<id>`, `#/lesson/<id>/edit`, `#/lesson/<id>/preview`, `#/lesson/<id>/interactive` (vòng 6 giai đoạn, cả hai vai, `?step=n`), `#/atlas?place=&kind=&q=` (Atlas Việt Nam, mục 15; có liên kết trên thanh điều hướng và ở cả hai bảng điều khiển), `#/fonttest` (kiểm tra glyph tiếng Việt, không cần đăng nhập).
+**Các route** (hash history): `#/` (đăng nhập, `?role=student` chọn sẵn vai trò), `#/teacher`, `#/student`, `#/lesson/<id>`, `#/lesson/<id>/edit`, `#/lesson/<id>/preview`, `#/lesson/<id>/interactive` (vòng 6 giai đoạn, cả hai vai, `?step=n`), `#/atlas?place=&kind=&q=` (Atlas Việt Nam, mục 15; có liên kết trên thanh điều hướng và ở cả hai bảng điều khiển), `#/fonttest` (kiểm tra glyph tiếng Việt, không cần đăng nhập); mọi đường dẫn khác là trang 404.
 
 **Quy tắc vòng đời cảnh:** mỗi bề mặt (xem trước ở trình soạn, trang bài học, giai đoạn gốc/tùy chỉnh) gắn một `SilkMapScene` qua `SceneView`/`Player`; hai thành phần này gọi `destroy()` khi gỡ để trình dựng không dồn lại.
 
@@ -411,6 +411,10 @@ chưa có (`van-don`, `him-lam`, `doi-a1`, `buon-ma-thuot`, `phuoc-long`; xem `n
 ### Trang chủ và lối vào lớp học
 
 Triển lãm lịch sử công khai ở `/` dẫn đến màn đăng nhập theo vai trò tại `/classroom.html`. Màn này hiển thị quyền của từng vai trò và có nút điền tài khoản mẫu. Các liên kết đã chia sẻ tới bài học và atlas giữ nguyên đường dẫn hash và tham số khi chuyển sang lớp học.
+
+Từ 2026-12-23, trang đăng nhập là bố cục hai nửa chuyển thể từ template "Keylight" ([LoginScreen.tsx](../../frontend/src/components/login/LoginScreen.tsx)): nửa sơn mài có khẩu hiệu và dải ảnh cuộn chín anh hùng thời kháng chiến chống Pháp, chống Mỹ (Hồ Chí Minh, Trần Văn Ơn, La Văn Cầu, Võ Thị Sáu, Bế Văn Đàn, Võ Nguyên Giáp, Nguyễn Thị Định, Nguyễn Văn Trỗi, Đặng Thùy Trâm), nửa giấy là biểu mẫu (chọn vai trò, ô nhập báo lỗi bằng tiếng Việt, tài khoản mẫu). Mỗi thẻ có năm, tên, năm sinh – mất và một việc làm tiêu biểu; dữ liệu ở [login-heroes.json](../../frontend/src/content/heroes/login-heroes.json) (`draft_needs_hitl`: đối chiếu phần mở đầu bài Wikipedia tiếng Việt, nguồn bậc C), ảnh là tệp Wikimedia Commons (phạm vi công cộng hoặc CC, ghi công trong hộp thoại "Nguồn ảnh và tư liệu"; dựng lại bằng `scripts/login-heroes/photos.mjs`). Dải ảnh dừng khi rê chuột, khi có tiêu điểm hoặc bằng nút riêng, và thành hàng ảnh đứng yên, vuốt được khi người dùng chọn giảm chuyển động. TanStack Router: vai trò nằm trên URL (`#/?role=student`, chia sẻ được), và chunk bảng điều khiển của vai trò đang chọn được tải trước (`router.loadRouteChunk`) trong lúc điền biểu mẫu.
+
+Không tìm thấy trang: mọi route hash lạ hiện `notFoundComponent` của root ([NotFoundPage.tsx](../../frontend/src/components/not-found/NotFoundPage.tsx), chunk tải lười riêng), chuyển thể từ template "fun 404" (hai số 4 cao và trống đồng Đông Sơn xoay trong số 0). Các route bài học ném `notFound()` khi mã bài không khớp bài nào (`lessonOr404` trong [guards.ts](../../frontend/src/lib/guards.ts)); trang khi đó gợi ý các bài có tên gần giống (`suggestLessons` trong [not-found.ts](../../frontend/src/lib/not-found.ts), chỉ những bài người đọc được mở), có nút về trang chính và, khi có lịch sử, nút quay lại. Bài học sinh chưa được xem vẫn hiện "Bài học chưa mở". Đường dẫn ngoài ứng dụng nhận trang tĩnh [404.html](../../frontend/public/404.html) mà Vercel trả cho mọi tệp không có (URL tuyệt đối, không tải bundle JS).
 
 ### Cập nhật 2026-12-17 (trải nghiệm giáo viên, xoay sa bàn, giọng NamMinh)
 - Một hệ phông duy nhất: `--font-heading` (Lora), `--font-body` (Be Vietnam Pro), `--font-article`/`--font-content` (Source Serif 4); xem DESIGN.md mục Typography.
