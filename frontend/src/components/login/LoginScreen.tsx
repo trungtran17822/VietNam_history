@@ -1,32 +1,40 @@
-// The classroom sign-in: a lacquer brand panel (headline + the heroes' photo reel) beside a paper form. Below 740 px
-// the panels stack as headline → form → reel, so the form is reached first on a phone.
+// The classroom sign-in: a lacquer brand panel (headline + the heroes' photo reel) beside a paper panel whose one main
+// action is a tap per role (demo accounts), then the class code, then the account form folded away. Below 740 px the
+// panels stack as headline → sign-in → reel, so the buttons are reached first on a phone.
 import { useRouter, useRouterState } from '@tanstack/react-router';
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react';
-import { login, type Role } from '../../lib/auth';
+import { login, quickLogin, type Role } from '../../lib/auth';
+import { isConfigured } from '../../lib/class-session';
 import { hubOf } from '../../lib/guards';
 import { playTransition } from '../../lib/transition';
 import { useIndicator } from '../../lib/use-motion';
 import { Icon, Modal, type IconName } from '../ui';
+import { JoinClassForm } from '../JoinClassForm';
 import { HeroCredits, HeroReel } from './HeroReel';
 import './login.css';
 
-const ROLES: { role: Role; label: string; copy: string; icon: IconName }[] = [
-  { role: 'teacher', label: 'Giáo viên', icon: 'screen', copy: 'Soạn bài, điều khiển sa bàn và mở phiên cho lớp.' },
-  { role: 'student', label: 'Học sinh', icon: 'book', copy: 'Xem bài đã phát hành và thử phương án của em.' }
+const ROLES: { role: Role; label: string; short: string; copy: string; icon: IconName }[] = [
+  { role: 'teacher', label: 'Giáo viên', icon: 'screen', short: 'Soạn bài, dạy trên sa bàn', copy: 'Soạn bài, điều khiển sa bàn và mở phiên cho lớp.' },
+  { role: 'student', label: 'Học sinh', icon: 'book', short: 'Học bài, ôn luyện', copy: 'Xem bài đã phát hành và thử phương án của em.' }
 ];
+
+/** The curtain title: the dashboard's own heading. */
+const HUB_TITLE: Record<Role, string> = { teacher: 'Bài giảng', student: 'Bài học' };
 
 const stagger = (i: number) => ({ '--i': i }) as CSSProperties;
 
 export interface LoginScreenProps {
   /** The role in the URL (`#/?role=student`); the form starts on it and follows back/forward. */
   role: Role;
+  /** Start with the account form unfolded (the URL named a role, so the reader came for the form). */
+  formOpen?: boolean;
   /** Keeps the URL in step with the chosen role, without a history entry. */
   onRoleChange: (role: Role) => void;
   /** Called after a successful sign-in: go to the requested page or the role's dashboard. */
   onSignedIn: (role: Role) => void;
 }
 
-export function LoginScreen({ role: roleFromUrl, onRoleChange, onSignedIn }: LoginScreenProps) {
+export function LoginScreen({ role: roleFromUrl, formOpen: formOpenAtStart = false, onRoleChange, onSignedIn }: LoginScreenProps) {
   const router = useRouter();
   // The radios answer at once; the URL follows (a search-only navigation lands a moment later).
   const [role, setRole] = useState<Role>(roleFromUrl);
@@ -37,6 +45,7 @@ export function LoginScreen({ role: roleFromUrl, onRoleChange, onSignedIn }: Log
   const [error, setError] = useState<{ message: string; field?: 'username' | 'password' } | null>(null);
   const [submitted, setSubmitted] = useState(false);
   const [creditsOpen, setCreditsOpen] = useState(false);
+  const [formOpen, setFormOpen] = useState(formOpenAtStart);
   const navigating = useRouterState({ select: (s) => s.status === 'pending' });
   const usernameInput = useRef<HTMLInputElement>(null);
   const passwordInput = useRef<HTMLInputElement>(null);
@@ -78,9 +87,17 @@ export function LoginScreen({ role: roleFromUrl, onRoleChange, onSignedIn }: Log
       setError({ message: result.message });
       return;
     }
+    enter(role);
+  };
+
+  const enter = (as: Role) => {
     setSubmitted(true);
-    playTransition(role === 'teacher' ? 'Quản lý bài giảng' : 'Bài đã học');
-    onSignedIn(role);
+    playTransition(HUB_TITLE[as]);
+    onSignedIn(as);
+  };
+
+  const quick = (as: Role) => {
+    if (quickLogin(as).ok) enter(as);
   };
 
   const loadSample = () => {
@@ -118,98 +135,125 @@ export function LoginScreen({ role: roleFromUrl, onRoleChange, onSignedIn }: Log
       <section className="lg-auth" aria-labelledby="login-title">
         <div className="lg-panel">
           <h1 id="login-title" className="lg-title lg-rise" style={stagger(2)}>Vào lớp học</h1>
-          <p className="lg-sub lg-rise" style={stagger(3)}>Chọn vai trò để mở không gian học tập của bạn.</p>
+          <p className="lg-sub lg-rise" style={stagger(3)}>Chọn vai trò. Một chạm là vào.</p>
 
-          <form className="lg-form" onSubmit={submit} noValidate>
-            <fieldset className="lg-roles lg-rise" style={stagger(4)}>
-              <legend className="sr-only">Vai trò</legend>
-              <div ref={segmentRef} className="lg-segment ind-host ind-pill">
-                {ROLES.map((item) => (
-                  <label key={item.role} className={`lg-role${role === item.role ? ' active' : ''}`} data-selected={role === item.role}>
-                    <input
-                      type="radio"
-                      name="role"
-                      id={`tab-login-${item.role}`}
-                      value={item.role}
-                      checked={role === item.role}
-                      onChange={() => chooseRole(item.role)}
-                      aria-labelledby={`role-label-${item.role}`}
-                      aria-describedby="role-desc"
-                    />
-                    <Icon name={item.icon} className="icon lg-role-icon" />
-                    <span id={`role-label-${item.role}`}>{item.label}</span>
-                  </label>
-                ))}
-              </div>
-              <p id="role-desc" className="lg-role-desc" aria-live="polite">{activeRole.copy}</p>
-            </fieldset>
+          <div className="lg-quick lg-rise" style={stagger(4)} role="group" aria-label="Vào nhanh theo vai trò">
+            {ROLES.map((item) => (
+              <button key={item.role} type="button" id={`btn-quick-${item.role}`} className="lg-quick-role" onClick={() => quick(item.role)} disabled={busy}>
+                <span className="lg-quick-icon" aria-hidden="true"><Icon name={item.icon} /></span>
+                <span className="lg-quick-text">
+                  <strong>{item.label}</strong>
+                  <span>{item.short}</span>
+                </span>
+                <Icon name="next" className="icon lg-quick-go" />
+              </button>
+            ))}
+          </div>
 
-            <div className="lg-field lg-rise" style={stagger(5)}>
-              <label className="lg-label" htmlFor="login-username">Tên đăng nhập</label>
-              <div className="lg-control">
-                <Icon name="user" className="icon lg-control-icon" />
-                <input
-                  ref={usernameInput}
-                  id="login-username"
-                  className="lg-input"
-                  autoComplete="username"
-                  autoCapitalize="none"
-                  spellCheck={false}
-                  placeholder="Nhập tên đăng nhập"
-                  value={username}
-                  aria-invalid={error?.field === 'username' || undefined}
-                  aria-describedby={error ? 'login-error' : undefined}
-                  onChange={(e) => { setUsername(e.target.value); setError(null); }}
-                />
-              </div>
+          {isConfigured() && (
+            <div className="lg-join lg-rise" style={stagger(5)}>
+              <p className="lg-divider"><span>Học sinh đang trong lớp?</span></p>
+              <JoinClassForm beforeOpen={() => {
+                const ok = quickLogin('student').ok;
+                if (ok) playTransition('Vào lớp');
+                return ok;
+              }} />
             </div>
+          )}
 
-            <div className="lg-field lg-rise" style={stagger(6)}>
-              <label className="lg-label" htmlFor="login-password">Mật khẩu</label>
-              <div className="lg-control">
-                <Icon name="lock" className="icon lg-control-icon" />
-                <input
-                  ref={passwordInput}
-                  id="login-password"
-                  className="lg-input lg-input-password"
-                  type={visible ? 'text' : 'password'}
-                  autoComplete="current-password"
-                  placeholder="Nhập mật khẩu"
-                  value={password}
-                  aria-invalid={error?.field === 'password' || undefined}
-                  aria-describedby={error ? 'login-error' : undefined}
-                  onChange={(e) => { setPassword(e.target.value); setError(null); }}
-                />
-                <button
-                  type="button"
-                  className="lg-reveal"
-                  onClick={() => setVisible(!visible)}
-                  aria-label={visible ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'}
-                  aria-pressed={visible}
-                  aria-controls="login-password"
-                >
-                  {visible ? <EyeOff /> : <Icon name="eye" />}
+          <details className="lg-account lg-rise" style={stagger(6)} open={formOpen} onToggle={(e) => setFormOpen(e.currentTarget.open)}>
+            <summary>Đăng nhập bằng tài khoản</summary>
+            <form className="lg-form" onSubmit={submit} noValidate>
+              <fieldset className="lg-roles">
+                <legend className="sr-only">Vai trò</legend>
+                <div ref={segmentRef} className="lg-segment ind-host ind-pill">
+                  {ROLES.map((item) => (
+                    <label key={item.role} className={`lg-role${role === item.role ? ' active' : ''}`} data-selected={role === item.role}>
+                      <input
+                        type="radio"
+                        name="role"
+                        id={`tab-login-${item.role}`}
+                        value={item.role}
+                        checked={role === item.role}
+                        onChange={() => chooseRole(item.role)}
+                        aria-labelledby={`role-label-${item.role}`}
+                        aria-describedby="role-desc"
+                      />
+                      <Icon name={item.icon} className="icon lg-role-icon" />
+                      <span id={`role-label-${item.role}`}>{item.label}</span>
+                    </label>
+                  ))}
+                </div>
+                <p id="role-desc" className="lg-role-desc" aria-live="polite">{activeRole.copy}</p>
+              </fieldset>
+
+              <div className="lg-field">
+                <label className="lg-label" htmlFor="login-username">Tên đăng nhập</label>
+                <div className="lg-control">
+                  <Icon name="user" className="icon lg-control-icon" />
+                  <input
+                    ref={usernameInput}
+                    id="login-username"
+                    className="lg-input"
+                    autoComplete="username"
+                    autoCapitalize="none"
+                    spellCheck={false}
+                    placeholder="Nhập tên đăng nhập"
+                    value={username}
+                    aria-invalid={error?.field === 'username' || undefined}
+                    aria-describedby={error ? 'login-error' : undefined}
+                    onChange={(e) => { setUsername(e.target.value); setError(null); }}
+                  />
+                </div>
+              </div>
+
+              <div className="lg-field">
+                <label className="lg-label" htmlFor="login-password">Mật khẩu</label>
+                <div className="lg-control">
+                  <Icon name="lock" className="icon lg-control-icon" />
+                  <input
+                    ref={passwordInput}
+                    id="login-password"
+                    className="lg-input lg-input-password"
+                    type={visible ? 'text' : 'password'}
+                    autoComplete="current-password"
+                    placeholder="Nhập mật khẩu"
+                    value={password}
+                    aria-invalid={error?.field === 'password' || undefined}
+                    aria-describedby={error ? 'login-error' : undefined}
+                    onChange={(e) => { setPassword(e.target.value); setError(null); }}
+                  />
+                  <button
+                    type="button"
+                    className="lg-reveal"
+                    onClick={() => setVisible(!visible)}
+                    aria-label={visible ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'}
+                    aria-pressed={visible}
+                    aria-controls="login-password"
+                  >
+                    {visible ? <EyeOff /> : <Icon name="eye" />}
+                  </button>
+                </div>
+              </div>
+
+              <div className="lg-row">
+                <span className="lg-hint">Tài khoản thử nghiệm <code>admin / 123</code></span>
+                <button type="button" className="lg-link" onClick={loadSample}>Điền tài khoản mẫu</button>
+              </div>
+
+              {error && <p id="login-error" className="lg-error" role="alert">{error.message}</p>}
+
+              <div>
+                <button ref={submitButton} type="submit" id="btn-submit-login" className="lg-cta" aria-busy={busy || undefined} disabled={busy}>
+                  <span>{busy ? 'Đang mở lớp học…' : `Đăng nhập với vai trò ${activeRole.label.toLowerCase()}`}</span>
+                  <Icon name="next" />
                 </button>
               </div>
-            </div>
+            </form>
+          </details>
 
-            <div className="lg-row lg-rise" style={stagger(7)}>
-              <span className="lg-hint">Tài khoản thử nghiệm <code>admin / 123</code></span>
-              <button type="button" className="lg-link" onClick={loadSample}>Điền tài khoản mẫu</button>
-            </div>
-
-            {error && <p id="login-error" className="lg-error" role="alert">{error.message}</p>}
-
-            <div className="lg-rise" style={stagger(8)}>
-              <button ref={submitButton} type="submit" id="btn-submit-login" className="lg-cta" aria-busy={busy || undefined} disabled={busy}>
-                <span>{busy ? 'Đang mở lớp học…' : `Đăng nhập với vai trò ${activeRole.label.toLowerCase()}`}</span>
-                <Icon name="next" />
-              </button>
-            </div>
-          </form>
-
-          <div className="lg-or lg-rise" style={stagger(9)} role="separator"><span>hoặc</span></div>
-          <a className="lg-alt lg-rise" style={stagger(10)} href="./">
+          <div className="lg-or lg-rise" style={stagger(7)} role="separator"><span>hoặc</span></div>
+          <a className="lg-alt lg-rise" style={stagger(8)} href="./">
             <Icon name="layers" /> Xem triển lãm Ngàn năm sử Việt
           </a>
         </div>

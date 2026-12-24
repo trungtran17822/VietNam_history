@@ -27,7 +27,7 @@ describe('40-Minute Full-Bleed Cinema POV Standard & 3D Hybrid Rollout (All 31 L
     expect(lessonPageSrc).toContain("useState<'3d' | 'pov'>('3d')");
     expect(lessonPageSrc).toContain("setVisualMode('3d')");
     expect(lessonPageSrc).toContain('Sa bàn 3D');
-    expect(lessonPageSrc).toContain('Video Kể chuyện POV (40p)');
+    expect(lessonPageSrc).toContain('Video kể chuyện');
     expect(lessonPageSrc).toContain('LazyTimelinePlayer');
     expect(lessonPageSrc).toContain('initialPacingMode="class40m"');
     expect(lessonPageSrc).toContain('onJumpTo3DPhase={handleJumpTo3DPhase}');

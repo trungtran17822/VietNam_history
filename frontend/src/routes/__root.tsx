@@ -151,7 +151,7 @@ function Header() {
             <img src={LOGO} alt="" width={40} height={40} className="h-10 w-10 shrink-0 object-contain" />
             <span className="font-heading text-xl font-bold whitespace-nowrap text-[#e8c26b]">Chạm Sử</span>
           </Link>
-          <nav ref={navRef} className="hdr-nav ind-host ind-pill ml-2 hidden items-center gap-1 min-[78rem]:flex" aria-label="Điều hướng chính">
+          <nav ref={navRef} className="hdr-nav ind-host ind-pill ml-2 hidden items-center gap-1 min-[68rem]:flex" aria-label="Điều hướng chính">
             {desktopNav.map((item) => (
               <Link
                 key={item.to}
@@ -188,16 +188,16 @@ function Header() {
               </button>
             )}
             <div ref={toolsRef}>
-            {/* Below 78rem the main nav lives in this menu, so it must look like a menu (☰ "Menu"), not like settings. */}
+            {/* Below 68rem the main nav lives in this menu, so it must look like a menu (☰ "Menu"), not like settings. */}
             <button type="button" className="header-tool" aria-label="Menu và tuỳ chọn" title="Menu và tuỳ chọn" aria-expanded={menu === 'tools'} aria-haspopup="true" onClick={() => setMenu(menu === 'tools' ? null : 'tools')}>
-              <span className="inline-flex min-[78rem]:hidden"><Icon name="menu" /></span>
-              <span className="hidden min-[78rem]:inline-flex"><Icon name="sliders" /></span>
-              <span className="hidden sm:inline min-[78rem]:hidden">Menu</span>
-              <span className="hidden min-[78rem]:inline">Tuỳ chọn</span>
+              <span className="inline-flex min-[68rem]:hidden"><Icon name="menu" /></span>
+              <span className="hidden min-[68rem]:inline-flex"><Icon name="sliders" /></span>
+              <span className="hidden sm:inline min-[68rem]:hidden">Menu</span>
+              <span className="hidden min-[68rem]:inline">Tuỳ chọn</span>
             </button>
             {toolsMenu.present && (
               <div className="menu-popover" role="menu" data-state={toolsMenu.closing ? 'closing' : 'open'}>
-                <div className="min-[78rem]:hidden">
+                <div className="min-[68rem]:hidden">
                   {nav.map((item) => (
                     <Link
                       key={item.to}

@@ -234,3 +234,21 @@ test('Micrô cần xác nhận mỗi lần bật và chỉ điền câu hỏi, k
   await dialog.getByRole('button', { name: 'Hủy nhập giọng nói' }).click();
   expect(await page.evaluate(() => window.micStarts)).toBe(1);
 });
+
+test('Trang Bài giảng: một nút Bắt đầu dạy, thao tác phụ của thẻ nằm trong menu ⋯', async ({ page }) => {
+  await login(page);
+  const cards = page.locator('#teacher-lessons-grid article');
+  const before = await cards.count();
+  await cards.first().getByRole('button', { name: /^Thêm thao tác/ }).click();
+  const menu = page.getByRole('menu');
+  await expect(menu.getByRole('menuitem')).toHaveCount(6);
+  await expect(menu.getByRole('menuitem', { name: 'Dạy 6 bước' })).toBeFocused();
+  await page.keyboard.press('Escape');
+  await expect(menu).toHaveCount(0);
+  await cards.first().getByRole('button', { name: /^Thêm thao tác/ }).click();
+  await page.getByRole('menuitem', { name: 'Nhân bản' }).click();
+  await expect(cards).toHaveCount(before + 1);
+  await page.locator('[data-start-class]').click();
+  await expect(page).toHaveURL(/\/interactive$/);
+  await expect(page.locator('#screen-intro')).toBeVisible();
+});

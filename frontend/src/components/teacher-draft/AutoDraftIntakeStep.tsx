@@ -468,7 +468,7 @@ export function AutoDraftIntakeStep({
           className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-[#C8A96A]/70 bg-[#F7F3EA] px-3.5 py-2 text-xs font-semibold text-[#0A2920] no-underline hover:border-[#0A2920]"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-          Quản lý bài giảng
+          Bài giảng
         </Link>
 
         <ol

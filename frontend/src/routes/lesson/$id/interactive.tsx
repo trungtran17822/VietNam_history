@@ -1,6 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { lessonOr404, requireUser } from '../../../lib/guards';
 import { isVisibleForStudent } from '../../../lib/storage';
+import { getJoined } from '../../../lib/class-session';
 import { LessonHidden } from '../../../components/LessonPage';
 import { StageLoop } from '../../../components/StageLoop';
 
@@ -15,6 +16,7 @@ function InteractiveRoute() {
   const lesson = Route.useLoaderData();
   const { user } = Route.useRouteContext();
   const { step } = Route.useSearch();
-  if (!lesson || (user.role === 'student' && !isVisibleForStudent(lesson))) return <LessonHidden />;
+  // A student in a live class session for this lesson may open it before it is published.
+  if (!lesson || (user.role === 'student' && !isVisibleForStudent(lesson) && !getJoined(lesson.id))) return <LessonHidden />;
   return <StageLoop key={lesson.id} lesson={lesson} role={user.role} initialStep={step} />;
 }

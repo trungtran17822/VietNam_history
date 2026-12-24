@@ -4,10 +4,10 @@
 import { Link, useNavigate } from '@tanstack/react-router';
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { comparisonRows } from '../lib/comparison';
-import { isTimelineMode, usesOpinionSummary, type Section, type Source, type Status } from '../lib/lesson-schema';
+import { isTimelineMode, usesOpinionSummary, type Source } from '../lib/lesson-schema';
 import { chapterAt, sectionProgress } from '../lib/timeline';
 import { useDirection, useIndicator } from '../lib/use-motion';
-import { getAllLessons, getLessonProgress, getStudentRun, getVisibleForStudent, saveLesson, saveLessonProgress, type AppLesson } from '../lib/storage';
+import { getAllLessons, getLessonProgress, getStudentRun, getVisibleForStudent, rememberLastLesson, saveLessonProgress, type AppLesson } from '../lib/storage';
 import { loadCompiledAtlas } from '../data/contentLoader';
 import {
   buildUniqueFallbackSvgDataUri,
@@ -19,6 +19,7 @@ import {
 import { QuizQuestions } from './QuizQuestions';
 import { Player, type SceneHandle } from './Player';
 import { DongSonWatermark, Icon, Modal, StatusChip } from './ui';
+import { CardMenu } from './home/CardMenu';
 import {
   STUDY_HUB_TABS,
   clearRemediationReturnTab,
@@ -124,7 +125,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
   const scene = useRef<SceneHandle | null>(null);
   const teacher = mode === 'teacher';
   const studentView = mode !== 'teacher';
-  const [tab, setTab] = useState(teacher ? 'content' : 'keynotes');
+  const [tab, setTab] = useState(teacher ? 'questions' : 'keynotes');
   const [placeNames, setPlaceNames] = useState<Record<string, string>>({});
   const [activeAnchor, setActiveAnchor] = useState<string>('visual');
   const [showTextDrawer, setShowTextDrawer] = useState(false);
@@ -143,6 +144,10 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
     setVisualMode('3d');
     pendingSeekRef.current = null;
   }, [initial]);
+
+  useEffect(() => {
+    if (mode !== 'preview') rememberLastLesson(initial.id);
+  }, [initial.id, mode]);
 
   const heroPrimaryUrl = useMemo(() => getLessonCoverUrl(lesson), [lesson]);
   const heroFallbackUrl = useMemo(() => buildUniqueFallbackSvgDataUri(lesson), [lesson]);
@@ -191,22 +196,14 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
     saveLessonProgress(lesson.id, { progress, chapter: next });
   };
 
-  const save = (status: Status) => {
-    if (status === 'Đã dạy' && lesson.sourceReview?.claimStatus === 'pending') {
-      window.alert('Bài nháp đang có thông tin chờ đối chiếu. Hãy mở nguồn tham khảo và xác nhận đã kiểm tra trước khi phát hành.');
-      return;
-    }
-    setLesson(saveLesson({ ...lesson, status }));
-  };
-
   const jumpToSection = (key: string, elementId: string) => {
     setActiveAnchor(key);
     document.getElementById(elementId)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   };
 
   const tabs: [string, string][] = teacher
-    ? [['content', 'Nội dung & Mục tiêu'], ['questions', 'Câu hỏi & Tự luận'], ['simulation', timeline ? 'Mô phỏng' : 'Mô phỏng 3D'], ['notes', 'Ghi chú giảng dạy']]
-    : [['keynotes', 'Ghi chú chính'], ['questions', 'Luyện tập & Tự luận'], ['simulation', 'Mô phỏng của em']];
+    ? [['questions', 'Câu hỏi'], ['simulation', 'Thử cách khác'], ['notes', 'Ghi chú giảng dạy']]
+    : [['keynotes', 'Ý chính'], ['questions', 'Luyện tập'], ['simulation', 'Thử cách khác']];
 
   const tabDir = useDirection(tabs.findIndex(([id]) => id === tab));
   const hasAtlasLinks = Boolean(lesson.atlasPlaceIds?.length);
@@ -253,99 +250,63 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
         <div className="lesson-hero-scrim" aria-hidden="true" />
 
         <div className="min-w-0">
-          {/* Breadcrumb + Hub Back Link */}
-          <nav aria-label="Điều hướng phân cấp" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#E6DAC2]">
+          <nav aria-label="Điều hướng phân cấp" className="lesson-hero-crumbs">
             <Link to={hub} className="btn btn-quiet btn-sm -ml-2 !min-h-[36px] !px-2 btn-back-dash">
-              <Icon name="back" /> {mode === 'student' ? 'Bài đã học' : 'Quản lý bài giảng'}
+              <Icon name="back" /> {mode === 'student' ? 'Bài học' : 'Bài giảng'}
             </Link>
-            <span aria-hidden="true" className="text-[#C8A96A]/70">→</span>
-            <span>Lịch sử 9</span>
-            <span aria-hidden="true" className="text-[#C8A96A]/70">→</span>
+            <span aria-hidden="true">·</span>
             <span>{chapterMeta.shortLabel}</span>
-            <span aria-hidden="true" className="text-[#C8A96A]/70">→</span>
-            <span className="font-body font-semibold text-[#E6C77A]">{badgeCode}</span>
             {remediationReturnTab && remediationReturnLabel && (
               <Link
                 to="/review"
                 search={{ tab: remediationReturnTab }}
                 onClick={() => clearRemediationReturnTab()}
-                className="ml-auto inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#C8A96A]/75 bg-[#0A2920] px-3 py-1.5 text-xs font-semibold text-[#E6C77A] no-underline hover:bg-[#133b2e]"
+                className="lesson-hero-return"
               >
                 <Icon name="back" /> Quay lại {remediationReturnLabel}
               </Link>
             )}
           </nav>
 
-          {/* Era & Mode Pill Strip */}
-          <div className="mt-3 flex flex-wrap items-center gap-2">
+          <h1 className="mt-2 font-bold">{lesson.title}</h1>
+          <p className="lesson-hero-pills">
             {lesson.era && (
-              <span className="inline-flex items-center gap-1.5 rounded border border-[#C8A96A]/75 bg-[#0C0E12]/65 px-2.5 py-1 font-body text-xs font-semibold tracking-wider text-[#F7F3EA] tabular-nums">
-                <Icon name="clock" className="h-3.5 w-3.5 text-[#C8A96A]" />
-                {lesson.era}
+              <span className="lesson-hero-pill">
+                <Icon name="clock" className="h-3.5 w-3.5" /> {lesson.era}
               </span>
             )}
-            <span
-              className={`inline-flex items-center gap-1.5 rounded border px-2.5 py-1 text-xs font-semibold ${
-                modeKind === 'diorama_3d'
-                  ? 'border-[#C8A96A] bg-[#C8A96A] text-[#0A2920]'
-                  : 'border-[#F7F3EA]/30 bg-[#F7F3EA]/12 text-[#F7F3EA]'
-              }`}
-            >
+            <span className={`lesson-hero-pill${modeKind === 'diorama_3d' ? ' is-gold' : ''}`}>
               <Icon name={modeKind === 'diorama_3d' ? 'cube' : 'film'} className="h-3.5 w-3.5" />
-              {modeKind === 'diorama_3d' ? 'Sa bàn 3D tương tác' : 'Video kể chuyện & Tư liệu'}
+              {modeKind === 'diorama_3d' ? 'Sa bàn 3D' : 'Kể chuyện'}
             </span>
+            <span className="lesson-hero-pill">{badgeCode}</span>
             {teacher && <StatusChip status={lesson.status} />}
-          </div>
-
-          <h1 className="mt-3 font-bold">{lesson.title}</h1>
-          {lesson.subtitle && <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#EDE3CE]">{lesson.subtitle}</p>}
-
-          {/* Objectives & Textbook Citation Callout */}
-          {(lesson.objectives || lesson.sourceCitation) && (
-            <div className="mt-3.5 max-w-3xl space-y-1.5 border-l-2 border-[#C8A96A] pl-3.5 text-sm text-[#E8DEC9]">
-              {lesson.objectives && (
-                <p className="line-clamp-3 leading-relaxed">
-                  <span className="font-semibold text-[#E6C77A]">Mục tiêu cần đạt: </span>
-                  {lesson.objectives}
-                </p>
-              )}
-              {lesson.sourceCitation && (
-                <p className="text-xs text-[#D5C9B0]">
-                  <span className="font-semibold text-[#E6C77A]">Nguồn SGK: </span>
-                  {lesson.sourceCitation}
-                </p>
-              )}
-            </div>
-          )}
-
-          <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#D5C9B0]">
-            <span>{lesson.date}</span>
-            <span aria-hidden="true">·</span>
-            <span>{lesson.class}</span>
-            <span aria-hidden="true">·</span>
-            <span>{lesson.teacher}</span>
-            <span aria-hidden="true">·</span>
-            <span className="tabular-nums">{sections.length} giai đoạn · {lesson.questions.length} câu hỏi</span>
           </p>
+          {lesson.subtitle && <p className="lesson-hero-sub">{lesson.subtitle}</p>}
         </div>
 
         <div className="workspace-actions">
-          <Suspense fallback={null}>
-            <LazyOfflinePackControl lessonId={lesson.id} />
-          </Suspense>
-          {teacher && (
-            <>
-              <Link to="/lesson/$id/edit" params={{ id: lesson.id }} className="btn btn-secondary">
-                <Icon name="edit" /> Soạn thảo
-              </Link>
-              <Link to="/lesson/$id/preview" params={{ id: lesson.id }} className="btn btn-secondary">
-                <Icon name="eye" /> Xem như học sinh
-              </Link>
-            </>
-          )}
-          <Link to="/lesson/$id/interactive" params={{ id: lesson.id }} search={{}} className="btn btn-primary" data-start-interactive>
-            <Icon name="play" /> {modeKind === 'diorama_3d' ? 'Vào Sa bàn 3D (6 bước)' : 'Xem video kể chuyện (6 bước)'}
+          <Link to="/lesson/$id/interactive" params={{ id: lesson.id }} search={{}} className="btn btn-primary btn-lg" data-start-interactive>
+            <Icon name="play" /> {teacher ? 'Dạy 6 bước' : 'Bắt đầu học'}
           </Link>
+          {teacher && (
+            <Link to="/lesson/$id/edit" params={{ id: lesson.id }} className="btn btn-secondary">
+              <Icon name="edit" /> Soạn thảo
+            </Link>
+          )}
+          <CardMenu
+            label="Thêm thao tác cho bài"
+            className="lesson-hero-menu"
+            actions={[
+              { label: 'Xem như học sinh', icon: 'eye', hidden: !teacher, onSelect: () => navigate({ to: '/lesson/$id/preview', params: { id: lesson.id } }) }
+            ]}
+          >
+            <div className="card-menu-extra">
+              <Suspense fallback={null}>
+                <LazyOfflinePackControl lessonId={lesson.id} />
+              </Suspense>
+            </div>
+          </CardMenu>
         </div>
       </header>
 
@@ -357,7 +318,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           onClick={() => jumpToSection('visual', 'section-visual-stage')}
         >
           <Icon name={modeKind === 'diorama_3d' ? 'cube' : 'film'} className="h-4 w-4" />
-          <span>{modeKind === 'diorama_3d' ? 'Trải nghiệm 3D' : 'Trải nghiệm POV'}</span>
+          <span>{modeKind === 'diorama_3d' ? 'Sa bàn' : 'Kể chuyện'}</span>
         </button>
         <button
           type="button"
@@ -365,7 +326,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           onClick={() => jumpToSection('knowledge', 'section-knowledge-flow')}
         >
           <Icon name="book" className="h-4 w-4" />
-          <span>Mạch kiến thức &amp; Niên biểu</span>
+          <span>Diễn biến</span>
         </button>
         {hasAtlasLinks && (
           <button
@@ -374,7 +335,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
             onClick={() => jumpToSection('atlas', 'section-atlas-links')}
           >
             <Icon name="map" className="h-4 w-4" />
-            <span>Địa danh Atlas ({lesson.atlasPlaceIds!.length})</span>
+            <span>Địa danh ({lesson.atlasPlaceIds!.length})</span>
           </button>
         )}
         <button
@@ -383,7 +344,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           onClick={() => jumpToSection('practice', 'section-practice-tabs')}
         >
           <Icon name="check" className="h-4 w-4" />
-          <span>Luyện tập &amp; Tự luận</span>
+          <span>{teacher ? 'Câu hỏi' : 'Luyện tập'}</span>
         </button>
       </nav>
 
@@ -408,22 +369,14 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
         })}
       </nav>
 
-      {/* Dual-Mode Switcher for 3D Lessons: Default ALWAYS 'Sa bàn 3D' (preserves 59/59 E2E tests) */}
+      {/* 3D lessons can also play as a narrated story; the sand table stays the default. */}
       {!timeline && (
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#C8A96A]/65 bg-[#0A2920] px-3.5 py-2.5 text-[#F7F3EA] shadow-sm">
-          <div className="min-w-0">
-            <p className="font-body text-[10px] font-bold uppercase tracking-widest text-[#E5B869]">
-              Chế độ trải nghiệm sân khấu
-            </p>
-            <p className="text-xs text-[#E8DEC9]">
-              Kết hợp sa bàn chiến dịch 3D tương tác và Video Kể chuyện góc nhìn thứ nhất chuẩn tiết học 40 phút.
-            </p>
-          </div>
+        <div className="stage-mode-row">
           <div
             role="tablist"
-            aria-label="Chuyển đổi giữa Sa bàn 3D và Video Kể chuyện POV"
+            aria-label="Chuyển giữa Sa bàn 3D và Video kể chuyện"
             ref={modeSwitchRef}
-            className="seg-switch ind-host ind-pill inline-flex rounded-xl border border-[#C8A96A]/55 bg-[#071C16] p-1"
+            className="seg-switch ind-host ind-pill stage-mode-switch"
           >
             <button
               type="button"
@@ -431,11 +384,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
               aria-selected={visualMode === '3d'}
               data-stage-mode="3d"
               onClick={() => setVisualMode('3d')}
-              className={`seg-item inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors ${
-                visualMode === '3d'
-                  ? 'bg-[#C8A96A] text-[#0A2920] shadow-sm'
-                  : 'text-[#F7F3EA] hover:bg-white/10'
-              }`}
+              className="seg-item"
             >
               <Icon name="cube" className="h-4 w-4" />
               <span>Sa bàn 3D</span>
@@ -446,14 +395,10 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
               aria-selected={visualMode === 'pov'}
               data-stage-mode="pov"
               onClick={() => setVisualMode('pov')}
-              className={`seg-item inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors ${
-                visualMode === 'pov'
-                  ? 'bg-[#C8A96A] text-[#0A2920] shadow-sm'
-                  : 'text-[#F7F3EA] hover:bg-white/10'
-              }`}
+              className="seg-item"
             >
               <Icon name="film" className="h-4 w-4" />
-              <span>Video Kể chuyện POV (40p)</span>
+              <span>Video kể chuyện</span>
             </button>
           </div>
         </div>
@@ -598,20 +543,17 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
 
       {/* Section 2: Editorial Knowledge Flow & Textbook Timeline */}
       <section id="section-knowledge-flow" className="mt-10 scroll-mt-[calc(var(--header-height)+5rem)]">
-        <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#CDBF9F] pb-3">
-          <div>
-            <p className="font-body text-xs font-semibold uppercase tracking-widest text-[#7A5C3E]">
-              Mạch tri thức trọng tâm · SGK Lịch sử 9
-            </p>
-            <h2 className="mt-1 font-heading text-2xl font-bold text-[#0A2920]">
-              Niên biểu &amp; Các chặng diễn biến chính
-            </h2>
-          </div>
-          {lesson.focusQuestion && (
-            <p className="max-w-xl rounded-lg border border-[#C8A96A]/60 bg-[#F7F3EA] px-3.5 py-2 text-sm text-[#0A2920]">
-              <strong className="font-semibold">Câu hỏi dẫn dắt: </strong>
-              {lesson.focusQuestion}
-            </p>
+        <div className="knowledge-head">
+          <h2 className="font-heading text-2xl font-bold text-[#0A2920]">Diễn biến chính</h2>
+          {(lesson.focusQuestion || lesson.objectives) && (
+            <dl className="knowledge-callouts">
+              {lesson.focusQuestion && (
+                <div><dt>Câu hỏi dẫn dắt</dt><dd>{lesson.focusQuestion}</dd></div>
+              )}
+              {lesson.objectives && (
+                <div><dt>Mục tiêu</dt><dd>{lesson.objectives}</dd></div>
+              )}
+            </dl>
           )}
         </div>
 
@@ -666,7 +608,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
                         jumpToSection('visual', 'section-visual-stage');
                       }}
                     >
-                      <Icon name="play" className="h-3.5 w-3.5" /> Xem trên sân khấu
+                      <Icon name="play" className="h-3.5 w-3.5" /> Xem
                     </button>
                   </div>
                   <h3 className="mt-2.5 font-heading text-lg font-bold leading-snug text-[#0A2920]">{s.title}</h3>
@@ -685,7 +627,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
                         className="btn btn-secondary btn-sm"
                         onClick={() => setSource(s.source!)}
                       >
-                        <Icon name="book" /> Tư liệu trích dẫn: {s.source.book}
+                        <Icon name="book" /> {s.source.book}
                       </button>
                     </div>
                   )}
@@ -700,36 +642,20 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       {hasAtlasLinks && (
         <section
           id="section-atlas-links"
-          className="lesson-atlas-places mt-8 scroll-mt-[calc(var(--header-height)+5rem)] rounded-xl border border-[#C8A96A]/55 bg-[#FBF7EC] p-5"
-          aria-label="Địa danh liên quan trên Atlas Việt Nam"
+          className="lesson-atlas-places mt-8 scroll-mt-[calc(var(--header-height)+5rem)]"
+          aria-label="Địa danh trong bài trên Atlas Việt Nam"
         >
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex items-center gap-2.5">
-              <span className="grid h-9 w-9 flex-none place-items-center rounded-full bg-[#0A2920] text-[#E6C77A]">
-                <Icon name="map" className="h-4 w-4" />
-              </span>
-              <div>
-                <h2 className="font-heading text-lg font-bold text-[#0A2920]">Địa danh liên quan trên Atlas Việt Nam</h2>
-                <p className="t-xs muted">Chạm vào địa danh để định vị trực tiếp trên bản đồ địa lí – lịch sử (gồm Hoàng Sa, Trường Sa).</p>
-              </div>
-            </div>
-            <Link to="/atlas" className="btn btn-secondary btn-sm no-underline">
-              Mở toàn bộ Atlas <Icon name="next" />
-            </Link>
-          </div>
-          <div className="mt-3.5 flex flex-wrap gap-2">
+          <h2 className="lesson-atlas-title"><Icon name="map" /> Địa danh trong bài</h2>
+          <div className="lesson-atlas-chips">
             {lesson.atlasPlaceIds!.map((id) => (
-              <Link
-                key={id}
-                to="/atlas"
-                search={{ place: id }}
-                className="chip inline-flex items-center gap-1.5 text-ink no-underline hover:border-[#0A2920]"
-              >
-                <Icon name="map" className="h-3.5 w-3.5 text-[#0A2920]" />
-                <span>{placeName(id)}</span>
+              <Link key={id} to="/atlas" search={{ place: id }} className="chip">
+                {placeName(id)}
               </Link>
             ))}
           </div>
+          <Link to="/atlas" className="btn btn-quiet btn-sm lesson-atlas-open">
+            Mở Atlas <Icon name="next" />
+          </Link>
         </section>
       )}
 
@@ -743,16 +669,6 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           ))}
         </div>
         <div key={tab} className="panel-swap pt-5" data-dir={tabDir} role="tabpanel" id="lesson-tab-content">
-          {tab === 'content' && teacher && (
-            <div className="grid gap-4 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)]">
-              <div className="flex flex-col gap-3">
-                <label className="block"><span className="label">Đề bài</span><input className="field workspace-title-input" value={lesson.title} onChange={(e) => setLesson({ ...lesson, title: e.target.value })} /></label>
-                <label className="block"><span className="label">Mục tiêu bài học</span><textarea className="field" rows={4} value={lesson.objectives} onChange={(e) => setLesson({ ...lesson, objectives: e.target.value })} /></label>
-                <p className="t-sm muted">Sửa giai đoạn, câu hỏi và biến số trong trang Soạn thảo.</p>
-              </div>
-              <SectionCards sections={sections} />
-            </div>
-          )}
           {tab === 'keynotes' && <KeyNotes notes={lesson.keyNotes} />}
           {tab === 'questions' && (
             <>
@@ -765,47 +681,29 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           {tab === 'simulation' && (
             <div className="card max-w-3xl p-5">
               {studentView && <PreviousRun lesson={lesson} />}
-              <p className={studentView ? 'mt-3' : ''}>{hasVariables ? 'Ở bước 3, nhân vật lịch sử đặt câu hỏi. Em đổi phương án, chạy mô phỏng và so sánh với cách gốc.' : 'Bài học này không có phần thử cách khác. Ở bước 3 em trả lời các câu hỏi, rồi xem tổng kết ý kiến ở bước 5.'}</p>
+              <p className={studentView ? 'mt-3' : ''}>{hasVariables ? 'Đổi phương án ở bước 3, chạy mô phỏng, so với cách gốc.' : 'Bài này không có phần thử cách khác: trả lời câu hỏi ở bước 3, xem tổng kết ý kiến ở bước 5.'}</p>
               <button type="button" className="btn btn-primary mt-4" onClick={() => navigate({ to: '/lesson/$id/interactive', params: { id: lesson.id }, search: { step: 3 } })}>
-                Đến bước câu hỏi <Icon name="next" />
+                Đến bước 3 <Icon name="next" />
               </button>
             </div>
           )}
           {tab === 'notes' && teacher && (
-            <label className="block max-w-3xl">
-              <span className="label">Ghi chú giảng dạy (chỉ giáo viên thấy)</span>
-              <textarea className="field workspace-notes-input" rows={8} value={lesson.privateNotes} onChange={(e) => setLesson({ ...lesson, privateNotes: e.target.value })} />
-            </label>
+            <div className="card max-w-3xl p-5">
+              {lesson.privateNotes?.trim()
+                ? <p className="workspace-notes whitespace-pre-line leading-relaxed">{lesson.privateNotes}</p>
+                : <p className="muted">Chưa có ghi chú. Chỉ thầy cô thấy phần này.</p>}
+              <Link to="/lesson/$id/edit" params={{ id: lesson.id }} search={{ flow: 'advanced', tab: 'notes' }} className="btn btn-secondary btn-sm mt-4">
+                <Icon name="edit" /> Sửa ghi chú
+              </Link>
+            </div>
           )}
         </div>
-        {teacher && (
-          <div className="mt-6 flex flex-wrap items-center gap-2 border-t border-rule pt-4">
-            <span className="mr-auto t-sm muted">Lưu thay đổi ở trang này và đặt trạng thái:</span>
-            <button type="button" className="btn btn-secondary" data-save-status="Nháp" onClick={() => save('Nháp')}>Lưu nháp</button>
-            <button type="button" className="btn btn-secondary" data-save-status="Đã lên lịch" onClick={() => save('Đã lên lịch')}>Lên lịch</button>
-            <button type="button" className="btn btn-primary" data-save-status="Đã dạy" onClick={() => save('Đã dạy')}>Phát hành cho học sinh</button>
-          </div>
-        )}
       </section>
       <Suspense fallback={<SectionSkeleton label="Đang tải phần hỏi đáp sách giáo khoa…" />}>
         <LazyQaFunnelBox lessonId={lesson.id} />
       </Suspense>
       <SourceModal source={source} onClose={() => setSource(null)} />
     </main>
-  );
-}
-
-function SectionCards({ sections }: { sections: Section[] }) {
-  return (
-    <ol className="flex flex-col gap-3">
-      {sections.map((s, i) => (
-        <li key={s.id} className="card p-4">
-          <p className="chapter-time-tag">Giai đoạn {i + 1} · {s.timeLabel}</p>
-          <h3 className="t-lg font-semibold">{s.title}</h3>
-          <p className="mt-1 t-sm leading-relaxed"><EditorialText text={s.narration} /></p>
-        </li>
-      ))}
-    </ol>
   );
 }
 

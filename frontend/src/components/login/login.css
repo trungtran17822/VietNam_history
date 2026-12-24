@@ -168,6 +168,52 @@
 .lg-title { font: 700 clamp(2rem, 1.5rem + 1.4vw, 2.5rem)/1.15 var(--font-heading); letter-spacing: -.025em; color: var(--lg-lacquer); }
 .lg-sub { margin-top: 6px; font-size: 1rem; line-height: 1.55; color: var(--lg-muted); }
 
+/* One tap per role (demo accounts): the panel's main action. */
+.lg-quick { display: grid; gap: 10px; margin-top: 24px; }
+.lg-quick-role {
+  display: flex; align-items: center; gap: 14px; width: 100%; min-height: 76px; padding: 14px 16px;
+  text-align: left; color: var(--lg-ink); background: var(--lg-field);
+  border: 1px solid var(--lg-rule); border-radius: 12px;
+  box-shadow: 0 1px 2px rgb(42 38 34 / .05);
+  transition: border-color var(--dur-state, 160ms) ease, background-color var(--dur-state, 160ms) ease, box-shadow var(--dur-state, 160ms) ease, scale 120ms ease;
+}
+.lg-quick-role:hover:not(:disabled) { border-color: #b9ab8e; background: #fffaf0; box-shadow: 0 10px 24px rgb(23 49 41 / .08); }
+.lg-quick-role:active:not(:disabled) { scale: .985; }
+.lg-quick-role:focus-visible { outline: 3px solid var(--lg-action); outline-offset: 2px; }
+.lg-quick-role:disabled { cursor: progress; opacity: .85; }
+.lg-quick-icon { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 12px; color: var(--lg-gold); background: var(--lg-lacquer); }
+.lg-quick-icon .icon { width: 24px; height: 24px; }
+.lg-quick-text { display: grid; gap: 2px; min-width: 0; }
+.lg-quick-text strong { font: 650 1.2rem/1.2 var(--font-heading); color: var(--lg-lacquer); }
+.lg-quick-text span { font-size: .875rem; color: var(--lg-muted); }
+.lg-quick-go { flex: none; width: 20px; height: 20px; margin-left: auto; color: var(--lg-action); transition: translate 240ms var(--lg-ease-out); }
+.lg-quick-role:hover:not(:disabled) .lg-quick-go { translate: 3px 0; }
+
+/* The class code (students already in class), then the account form folded away. */
+.lg-join { margin-top: 22px; }
+.lg-divider { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; font-size: .875rem; font-weight: 600; color: var(--lg-muted); }
+.lg-divider::before, .lg-divider::after { content: ""; flex: 1; height: 1px; background: var(--lg-rule); }
+.lg-join .join-class-label { color: #3a352f; }
+.lg-join .join-class-input { background: var(--lg-field); border-color: #b9ab8e; color: var(--lg-ink); }
+.lg-join .join-class-submit { background: var(--lg-lacquer); color: #fff6e4; }
+.lg-join .join-class-submit:hover:not(:disabled) { background: var(--lg-lacquer-2); }
+
+.lg-account { margin-top: 22px; border-top: 1px solid var(--lg-rule); }
+.lg-account > summary {
+  display: flex; align-items: center; justify-content: space-between; min-height: 48px; cursor: pointer; list-style: none;
+  font-size: .875rem; font-weight: 600; color: var(--lg-muted); border-radius: 6px;
+}
+.lg-account > summary::-webkit-details-marker { display: none; }
+.lg-account > summary::after {
+  content: ""; width: 8px; height: 8px; margin-right: 4px;
+  border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor;
+  rotate: 45deg; translate: 0 -2px; transition: rotate var(--dur-state, 160ms) ease;
+}
+.lg-account[open] > summary::after { rotate: -135deg; translate: 0 2px; }
+.lg-account > summary:hover { color: var(--lg-ink); }
+.lg-account > summary:focus-visible { outline: 3px solid var(--lg-action); outline-offset: 2px; }
+.lg-account .lg-form { margin-top: 8px; padding-bottom: 4px; }
+
 .lg-form { display: grid; gap: 16px; margin-top: 24px; }
 .lg-roles { border: 0; margin: 0; padding: 0; min-width: 0; }
 .lg-segment {

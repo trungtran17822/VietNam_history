@@ -22,12 +22,14 @@ export const Route = createFileRoute('/')({
 });
 
 function LoginRoute() {
-  const { redirect: requested, role = 'teacher' } = Route.useSearch();
+  const { redirect: requested, role } = Route.useSearch();
   const navigate = Route.useNavigate();
   const router = useRouter();
   return (
     <LoginScreen
-      role={role}
+      role={role ?? 'teacher'}
+      // A link that names a role (`?role=student`) came for the account form: show it unfolded.
+      formOpen={role !== undefined}
       onRoleChange={(next) =>
         void navigate({ search: (prev) => ({ ...prev, role: next === 'teacher' ? undefined : next }), replace: true })
       }

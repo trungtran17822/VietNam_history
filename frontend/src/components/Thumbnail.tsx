@@ -1,5 +1,5 @@
 // Museum-grade 16:9 lesson cover artwork with shimmer loading skeleton, GPU hover zoom,
-// era/lesson badge, thin SVG mode label (Sa bàn 3D / Storytime POV), and unique per-lesson SVG fallback.
+// era/lesson badge, thin SVG mode label (Sa bàn 3D / Kể chuyện), and unique per-lesson SVG fallback.
 import { useEffect, useMemo, useState } from 'react';
 import {
   buildUniqueFallbackSvgDataUri,
@@ -93,7 +93,7 @@ export function Thumbnail({
               }`}
             >
               <Icon name={modeKind === 'diorama_3d' ? 'cube' : 'film'} className="h-3.5 w-3.5 flex-none" />
-              <span>{modeKind === 'diorama_3d' ? 'Sa bàn 3D' : 'Storytime POV'}</span>
+              <span>{modeKind === 'diorama_3d' ? 'Sa bàn 3D' : 'Kể chuyện'}</span>
             </span>
           )}
         </>

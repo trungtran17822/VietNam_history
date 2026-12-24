@@ -8,7 +8,6 @@ import { useEffect, useState } from 'react';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { listDeltaSyncQueue } from '@packages/offline-store/index';
 import { getClassWeaknessSummary, type ClassWeaknessSummary } from '@packages/adaptive-engine/index';
-import { Icon } from './ui';
 
 function parseNodeDeepLink(nodeId: string): { lessonId: string; label: string } {
   const [lessonId, questionId] = nodeId.split(':');
@@ -65,7 +64,8 @@ export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: st
     };
   }, [enabled, classCode]);
 
-  if (!enabled) return null;
+  // Only worth the space once the class has results: no loading line, no empty-state card.
+  if (!enabled || loading || !summary || summary.topWeaknesses.length === 0) return null;
 
   return (
     <section
@@ -86,19 +86,7 @@ export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: st
         </span>
       </div>
 
-      {loading ? (
-        <p className="mt-3 text-sm muted">Đang tổng hợp dữ liệu ẩn danh…</p>
-      ) : !summary || summary.topWeaknesses.length === 0 ? (
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-dashed border-[#0A2920]/25 bg-[#F7F2E7]/60 px-4 py-3 text-sm">
-          <p className="text-ink/85">
-            Chưa có lượt làm bài Ôn tập nhanh 5 phút nào được ghi nhận. Khi có kết quả, các nội dung cần ôn lại sẽ xuất hiện ở đây.
-          </p>
-          <Link to="/review" search={{ tab: 'quick' }} className="btn btn-primary btn-sm shrink-0 no-underline">
-            <Icon name="play" /> Mở thử Ôn tập nhanh 5 phút
-          </Link>
-        </div>
-      ) : (
-        <>
+      <>
           <p className="mt-2 text-xs muted">
             Tổng {summary.totalAttempts} lượt trả lời từ {summary.uniqueAnonymousStudents} phiên học sinh ẩn danh (không lưu tên hay IP).
           </p>
@@ -135,8 +123,7 @@ export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: st
               );
             })}
           </ol>
-        </>
-      )}
+      </>
     </section>
   );
 }

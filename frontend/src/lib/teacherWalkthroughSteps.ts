@@ -22,7 +22,7 @@ export interface WalkthroughStep {
 }
 
 export const WALKTHROUGH_AREA_LABELS: Record<WalkthroughArea, string> = {
-  dashboard: 'Quản lý bài giảng',
+  dashboard: 'Trang Bài giảng',
   intake: 'Bước 1 · Tạo bài giảng',
   review: 'Bước 2 · Duyệt & Xuất bản',
   lesson: 'Sa bàn 3D & Bài học',
@@ -38,7 +38,7 @@ function topicRef(id: string): string | undefined {
 }
 
 export const TEACHER_WALKTHROUGH_STEPS: readonly WalkthroughStep[] = [
-  // 1. Quản lý bài giảng (/teacher)
+  // 1. Bài giảng (/teacher)
   {
     id: 'dash-create',
     area: 'dashboard',
@@ -70,9 +70,9 @@ export const TEACHER_WALKTHROUGH_STEPS: readonly WalkthroughStep[] = [
     id: 'dash-review',
     area: 'dashboard',
     selectors: ['#main-header a[href*="review"]'],
-    title: 'Tổng hợp & Luyện đề',
+    title: 'Ôn luyện',
     purpose: 'Truy cập sổ tay kiến thức, bài ôn nhanh 5 phút và bộ đề mẫu chuẩn cấu trúc Lịch sử & Địa lí 9.',
-    howTo: 'Chọn "Tổng hợp & Luyện đề" trên thanh điều hướng để xem trước nội dung ôn tập của học sinh.'
+    howTo: 'Chọn "Ôn luyện" trên thanh điều hướng để xem trước nội dung ôn tập của học sinh.'
   },
   {
     id: 'dash-copilot',
@@ -188,7 +188,7 @@ export const TEACHER_WALKTHROUGH_STEPS: readonly WalkthroughStep[] = [
     selectors: ['[role="tablist"][aria-label*="Sa bàn 3D"]', '[data-stage-mode="3d"]'],
     title: 'Chuyển Sa bàn 3D / Video Kể chuyện',
     purpose: 'Chuyển đổi linh hoạt giữa sa bàn chiến dịch 3D tương tác và trình phát video kể chuyện chuẩn 40 phút.',
-    howTo: 'Bấm tab "Sa bàn 3D" hoặc "Video Kể chuyện POV (40p)" ngay phía trên sân khấu hiển thị.'
+    howTo: 'Bấm "Sa bàn 3D" hoặc "Video kể chuyện" ngay phía trên sân khấu.'
   },
   {
     id: 'lesson-rotate',
@@ -273,9 +273,9 @@ export const FALLBACK_HEADER_STEPS: readonly WalkthroughStep[] = [
     id: 'nav-teacher',
     area: 'dashboard',
     selectors: ['#main-header a[href*="teacher"]'],
-    title: 'Quản lý bài giảng',
+    title: 'Bài giảng',
     purpose: 'Quay về bảng điều khiển trung tâm để tạo, lọc và phát hành bài giảng cho lớp.',
-    howTo: 'Bấm "Quản lý bài giảng" trên thanh điều hướng chính.'
+    howTo: 'Bấm "Bài giảng" trên thanh điều hướng chính.'
   },
   {
     id: 'nav-atlas',

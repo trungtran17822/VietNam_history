@@ -5,6 +5,8 @@ const { login } = require('./helpers');
 test('sign-in: heroes reel, credits, and the role kept in the URL', async ({ page }) => {
   await page.goto('/classroom.html#/?role=student');
   await expect(page.getByRole('heading', { name: 'Vào lớp học' })).toBeVisible();
+  // a link that names a role opens the account form, on that role
+  await expect(page.locator('details.lg-account')).toHaveAttribute('open', '');
   await expect(page.getByRole('radio', { name: 'Học sinh', exact: true })).toBeChecked();
   await expect(page.getByRole('button', { name: 'Đăng nhập với vai trò học sinh' })).toBeVisible();
 
@@ -32,6 +34,9 @@ test('sign-in: heroes reel, credits, and the role kept in the URL', async ({ pag
 
 test('sign-in: an empty form says what is missing, in Vietnamese', async ({ page }) => {
   await page.goto('/classroom.html');
+  // The account form is folded under the one-tap role buttons.
+  await expect(page.locator('#btn-submit-login')).toBeHidden();
+  await page.getByText('Đăng nhập bằng tài khoản').click();
   await page.locator('#btn-submit-login').click();
   await expect(page.getByRole('alert')).toHaveText('Nhập tên đăng nhập.');
   await expect(page.locator('#login-username')).toBeFocused();
