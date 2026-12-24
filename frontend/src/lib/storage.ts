@@ -4,7 +4,8 @@ import {
   compareLessonIds,
   getBundledLessonIds,
   getBundledLessonRevision,
-  loadRuntimeLesson
+  loadRuntimeLesson,
+  getBundledLessonChecksum
 } from '../data/contentLoader';
 import { nfc, parseJsonNfc, today } from './text';
 import type { Lesson, Scene, Status } from './lesson-schema';
@@ -13,6 +14,8 @@ import type { LessonPovConfig } from './pov-script';
 
 export const STORAGE_KEY = 'history_sim_lessons_db_v2';
 const SEEN_KEY = 'history_sim_seed_ids';
+// Checksum of each bundled lesson's compiled file as last loaded into the store (`manifest-checksums.json`).
+const SHA_KEY = 'history_sim_seed_sha';
 const RUNS_KEY = 'history_sim_student_runs';
 const V1_SEEDS = ['ngoc-hoi-ha-hoi-1789', 'rach-gam-xoai-mut-1785', 'chi-lang-xuong-giang-1427', 'khang-chien-mong-nguyen-vuon-khong'];
 
@@ -100,18 +103,27 @@ function keepPlan(bundled: AppLesson, stored: Record<string, any>): AppLesson {
 /**
  * Seeds, migrates and updates stored lessons. Idempotent: run once at startup.
  * - v1 lessons are upgraded once (a bundled lesson with the same id replaces content, keeps plan fields).
- * - A bundled lesson with a higher `revision` replaces stored content, keeping plan fields.
+ * - A bundled lesson with a higher `revision`, or whose compiled file changed since this browser loaded it (checksum),
+ *   replaces stored content, keeping plan fields. Without the checksum a lesson edited without a revision bump kept its
+ *   old text here, and the narrator found no recording for the old wording.
  * - A bundled lesson this browser has never seen is added; one the teacher deleted stays deleted.
  */
 export async function initStorage(): Promise<void> {
   const stored = read<Record<string, any>[] | null>(STORAGE_KEY, null);
   const seen = new Set(read<string[]>(SEEN_KEY, []));
   const bundled = bundledIds();
+  const checksums = () => Object.fromEntries(bundled.map((id) => [id, getBundledLessonChecksum(id)]));
   if (!stored) {
     write(STORAGE_KEY, await Promise.all(bundled.map(loadBundled)));
     write(SEEN_KEY, bundled);
+    write(SHA_KEY, checksums());
     return;
   }
+  const loadedSha = read<Record<string, string | null>>(SHA_KEY, {});
+  const changed = (id: string) => {
+    const sha = getBundledLessonChecksum(id);
+    return sha !== null && loadedSha[id] !== sha;
+  };
   // A v1 store was seeded with these four without recording it; a missing one was deleted by the teacher.
   if (!localStorage.getItem(SEEN_KEY)) V1_SEEDS.forEach((id) => seen.add(id));
   const revisionOf = (id: string) => getBundledLessonRevision(id);
@@ -119,7 +131,9 @@ export async function initStorage(): Promise<void> {
     stored.map(async (lesson) => {
       const isBundled = bundled.includes(lesson.id);
       if (lesson.schemaVersion !== 2) return isBundled ? keepPlan(await loadBundled(lesson.id), lesson) : upgradeV1(lesson);
-      if (isBundled && revisionOf(lesson.id) > (lesson.revision ?? 1)) return keepPlan(await loadBundled(lesson.id), lesson);
+      if (isBundled && (revisionOf(lesson.id) > (lesson.revision ?? 1) || changed(lesson.id))) {
+        return keepPlan(await loadBundled(lesson.id), lesson);
+      }
       return lesson as AppLesson;
     })
   );
@@ -129,6 +143,7 @@ export async function initStorage(): Promise<void> {
   }
   write(STORAGE_KEY, next);
   write(SEEN_KEY, [...seen]);
+  write(SHA_KEY, checksums());
 }
 
 export function getAllLessons(): AppLesson[] {

@@ -1,16 +1,36 @@
-import { describe, expect, it } from 'vitest';
-import { NARRATOR_PRESET, NARRATOR_VOICE, recordedTrack, scoreVietnameseVoice, type TtsManifest } from '@packages/edge-ai/ttsEngine';
-
-const v = (name: string, lang = 'vi-VN', localService = false) => ({ name, lang, localService }) as SpeechSynthesisVoice;
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { NARRATOR_PRESET, NARRATOR_VOICE, OnDeviceTtsEngine, recordedTrack, textKey, type TtsManifest } from '@packages/edge-ai/ttsEngine';
+import { sha256 } from '@packages/edge-ai/sha256';
 
 describe('narrator voice', () => {
   it('recorded tracks use the VieNeu-TTS preset', () => expect(NARRATOR_VOICE).toBe(`vieneu-v3-turbo:${NARRATOR_PRESET}`));
-  it('the browser fallback ranks NamMinh above other Vietnamese voices', () => {
-    const nam = scoreVietnameseVoice(v('Microsoft NamMinh Online (Natural) - Vietnamese (Vietnam)'));
-    expect(nam).toBeGreaterThan(scoreVietnameseVoice(v('Microsoft HoaiMy Online (Natural) - Vietnamese (Vietnam)')));
-    expect(nam).toBeGreaterThan(scoreVietnameseVoice(v('Google Tiếng Việt', 'vi-VN', true)));
+  it('the app and the recorder agree on the preset', () => {
+    const [recorder] = Object.values(
+      import.meta.glob<string>('../../../tools/content-compiler/tts-texts.mjs', { query: '?raw', import: 'default', eager: true })
+    );
+    expect(recorder).toContain(`export const VIENEU_PRESET = '${NARRATOR_PRESET}';`);
   });
-  it('rejects non-Vietnamese voices', () => expect(scoreVietnameseVoice(v('Microsoft Aria', 'en-US'))).toBe(-1));
+});
+
+describe('sha256 (plain-http classrooms have no crypto.subtle)', () => {
+  const hex = (b: Uint8Array) => Array.from(b, (x) => x.toString(16).padStart(2, '0')).join('');
+  it.each(['', 'abc', 'a'.repeat(55), 'a'.repeat(56), 'a'.repeat(64), 'Mùa xuân năm 1789, quân Tây Sơn tiến ra Bắc. '.repeat(9)])(
+    'matches crypto.subtle for %#',
+    async (text) => {
+      const bytes = new TextEncoder().encode(text);
+      expect(hex(sha256(bytes))).toBe(hex(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))));
+    }
+  );
+  it('textKey gives the same key without crypto.subtle', async () => {
+    const line = 'Ngày 7 tháng 5 năm 1954, chiến dịch Điện Biên Phủ toàn thắng.';
+    const secure = await textKey(line);
+    vi.stubGlobal('crypto', undefined);
+    try {
+      expect(await textKey(line)).toBe(secure);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
 });
 
 describe('textKey', () => {
@@ -47,4 +67,82 @@ describe('recordedTrack', () => {
     expect(recordedTrack(manifest, null, where)).toBe('audio/tts/l/s1.opus'));
   it('skips a track that is not built yet', () =>
     expect(recordedTrack({ ...manifest, entries: [{ ...manifest.entries[0], available: false }] }, 'a'.repeat(16), where)).toBeNull());
+});
+
+describe('OnDeviceTtsEngine: one voice only', () => {
+  const said = 'Mùa xuân năm 1789, quân Tây Sơn tiến ra Bắc.';
+  const unsaid = 'Một câu giáo viên vừa viết lại, chưa có bản thu.';
+  const played: string[] = [];
+  let failFirst = 0;
+  class FakeAudio {
+    src: string;
+    playbackRate = 1;
+    currentTime = 0;
+    duration = 2;
+    onplay: (() => void) | null = null;
+    onended: (() => void) | null = null;
+    onerror: (() => void) | null = null;
+    constructor(src: string) {
+      this.src = src;
+    }
+    play() {
+      if (failFirst > 0) {
+        failFirst--;
+        queueMicrotask(() => this.onerror?.());
+        return new Promise<void>(() => {});
+      }
+      played.push(this.src);
+      queueMicrotask(() => {
+        this.onplay?.();
+        this.onended?.();
+      });
+      return Promise.resolve();
+    }
+    pause() {}
+  }
+  const browserVoice = vi.fn();
+
+  async function engineWith(key: string) {
+    const manifest: TtsManifest = { schemaVersion: '1', format: 'opus', bitrateKbps: 12, texts: { [key]: 'audio/tts/t/x.opus' }, entries: [] };
+    vi.stubGlobal('Audio', FakeAudio);
+    vi.stubGlobal('speechSynthesis', { speak: browserVoice, cancel: () => {}, getVoices: () => [] });
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, json: async () => manifest })));
+    const engine = new OnDeviceTtsEngine();
+    await engine.loadManifest();
+    return engine;
+  }
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    played.length = 0;
+    failFirst = 0;
+    browserVoice.mockClear();
+  });
+
+  it('says a recorded line from its VieNeu track', async () => {
+    const engine = await engineWith(await textKey(said));
+    const onEnd = vi.fn();
+    await engine.speak(said, { onEnd });
+    await vi.waitFor(() => expect(onEnd).toHaveBeenCalled());
+    expect(played).toEqual(['./audio/tts/t/x.opus']);
+  });
+
+  it('leaves a line without a track silent: no browser voice stands in', async () => {
+    const engine = await engineWith(await textKey(said));
+    const onError = vi.fn();
+    await engine.speak(unsaid, { onError });
+    expect(onError).toHaveBeenCalledWith('no_recorded_track');
+    expect(played).toEqual([]);
+    expect(browserVoice).not.toHaveBeenCalled();
+    expect(engine.getState()).toBe('idle');
+  });
+
+  it('tries a track that failed to load once more', async () => {
+    const engine = await engineWith(await textKey(said));
+    failFirst = 1;
+    const onEnd = vi.fn();
+    await engine.speak(said, { onEnd });
+    await vi.waitFor(() => expect(onEnd).toHaveBeenCalled());
+    expect(played).toEqual(['./audio/tts/t/x.opus']);
+    expect(browserVoice).not.toHaveBeenCalled();
+  });
 });

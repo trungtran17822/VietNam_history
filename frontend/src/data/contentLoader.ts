@@ -13,6 +13,12 @@ const compiledLessonRevisions = import.meta.glob<number | undefined>(
   { import: 'revision', eager: true }
 );
 
+// SHA-256 of every compiled file (`scripts/generate-checksums.mjs`, part of `verify:content`): a few KB, read eagerly so
+// storage can tell when a bundled lesson changed even if nobody bumped its `revision`.
+const compiledChecksums = Object.values(
+  import.meta.glob<Record<string, { sha256: string }>>('../../../content/compiled/manifest-checksums.json', { import: 'files', eager: true })
+)[0] ?? {};
+
 const idFromPath = (filePath: string): string =>
   filePath.split('/').pop()!.replace(/\.json$/, '');
 
@@ -74,6 +80,11 @@ export function getBundledLessonRevision(id: string): number {
   const match = pathForId(id);
   if (!match) return 1;
   return compiledLessonRevisions[match] ?? 1;
+}
+
+/** SHA-256 of a compiled lesson file, or null when the checksum list does not know it. */
+export function getBundledLessonChecksum(id: string): string | null {
+  return compiledChecksums[`lessons/${id}.json`]?.sha256 ?? null;
 }
 
 /** Lazily load a compiled lesson contract from `compiled/lessons/<id>.json`. */
