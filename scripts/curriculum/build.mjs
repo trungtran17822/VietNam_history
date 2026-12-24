@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { cached } from './fetch.mjs';
 import { parseTable, pdfPages, pdfWordPages, prose, slice, sliceLines, tableMarkdown } from './program.mjs';
 import { ACCESSED, HOC10_API, HOC10_BOOKS, NXBGD_READER, PROGRAM_FILES, SECONDARY_BOOKS } from './sources.mjs';
-import { crossCheckNote, fromHoc10, fromLoigiaihay, fromVietjack } from './toc.mjs';
+import { crossCheck, fromHoc10, fromLoigiaihay, fromThi247, fromVietjack } from './toc.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
@@ -183,12 +183,14 @@ async function textbooks(manual) {
     if (manualIds.has(id)) continue;
     const vj = read(await cached(`vj-${id}.html`, source.vj));
     const lg = read(await cached(`lg-${id}.html`, source.lg));
-    const lessons = fromVietjack(vj, grade, kind).map((l) => ({ ...l, title: fix(l.title), chapter: fix(l.chapter ?? '') }));
+    const th = source.th ? fromThi247(read(await cached(`th-${id}.html`, source.th))) : undefined;
+    const read1 = fromVietjack(vj, grade, kind).map((l) => ({ ...l, title: fix(l.title), chapter: fix(l.chapter ?? '') }));
+    const checked = crossCheck(read1, fromLoigiaihay(lg), th);
     books.push({
       series, grade, kind, verifiedBy: 'secondary', url: NXBGD_READER,
-      tocSources: [source.vj, source.lg],
-      note: [manual.notes[id], crossCheckNote(lessons, fromLoigiaihay(lg))].filter(Boolean).join(' '),
-      lessons
+      tocSources: [source.vj, source.lg, ...(source.th ? [source.th] : [])],
+      note: [manual.notes[id], checked.note].filter(Boolean).join(' '),
+      lessons: checked.lessons.map((l) => ({ ...l, title: fix(l.title) }))
     });
   }
   for (const book of manual.books) {

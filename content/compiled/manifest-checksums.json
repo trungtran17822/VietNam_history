@@ -2,15 +2,15 @@
   "schemaVersion": "1.0.0",
   "algorithm": "SHA-256",
   "fileCount": 38,
-  "totalBytes": 7167644,
+  "totalBytes": 7168960,
   "files": {
     "atlas.json": {
       "sha256": "af41e0ee020f506fa365480d76ed238d6ab3beeff1d851a09bc477cb5a79f2d4",
       "bytes": 190541
     },
     "curriculum.json": {
-      "sha256": "0ab68d957aeef853210e09f25e51dff3a243297713e22587f670add783c3328c",
-      "bytes": 321295
+      "sha256": "3aba0666e2a3fc7f0e62da635f331d93ffe51c08f085700c59a3db16cf731328",
+      "bytes": 322611
     },
     "knowledge-graph.json": {
       "sha256": "af5a6c6f4dac9e58358cf982a4181727545055d6cbdf3f89b4e0c205b5588bcf",
