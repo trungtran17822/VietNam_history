@@ -131,6 +131,11 @@ const INITIAL_STABILITY: Record<FsrsRating, number> = {
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 
+/** The FSRS node of a lesson question: shared by the review page and the lesson's own questions. */
+export function checkpointNodeId(lessonId: string, checkpointId: string): string {
+  return `${lessonId}:${checkpointId}`;
+}
+
 export function createInitialCard(nodeId: string, now: Date = new Date()): FsrsReviewState {
   const iso = now.toISOString();
   return {
@@ -273,7 +278,7 @@ export function generateQuickReviewSession(
     for (const lesson of lessons) {
       for (const cp of lesson.checkpoints ?? []) {
         if (cp.type !== 'multiple_choice' || !cp.options || cp.options.length < 2) continue;
-        const nodeId = `${lesson.id}:${cp.id}`;
+        const nodeId = checkpointNodeId(lesson.id, cp.id);
         const { r, lapses, urgency } = scoreNode(nodeId, lesson.id.startsWith('bai-') ? 6 : 0);
         const sceneId = cp.sectionId || (lesson.runtimeV2?.sections as Array<{ id?: string }> | undefined)?.[0]?.id;
 
