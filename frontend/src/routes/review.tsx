@@ -399,7 +399,7 @@ function QuickReviewPage() {
     return (
       <main className="mx-auto max-w-4xl px-4 py-10">
         <p className="rounded-xl border border-rule bg-card p-6 text-center muted">
-          Tính năng Tổng hợp &amp; Luyện đề đang tắt qua Feature Flag (`enableAdaptiveReview=0`).
+          Tính năng Ôn luyện đang tắt qua Feature Flag (`enableAdaptiveReview=0`).
         </p>
       </main>
     );
@@ -416,13 +416,11 @@ function QuickReviewPage() {
       >
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0">
-            <p className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-[#C8A96A]">
-              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              Trạm ôn thi Di sản · Dùng được cả khi không có mạng
+            <h1 className="font-heading text-2xl font-bold text-white sm:text-3xl">Ôn luyện</h1>
+            <p className="mt-1 inline-flex items-center gap-1.5 text-xs text-[#E6DAC2]">
+              <Sparkles className="h-3.5 w-3.5 text-[#C8A96A]" aria-hidden="true" />
+              Dùng được cả khi không có mạng
             </p>
-            <h1 className="mt-1 font-heading text-2xl font-bold text-white sm:text-3xl">
-              Tổng hợp &amp; Luyện đề
-            </h1>
           </div>
 
           <div className="flex flex-wrap items-center gap-2 text-xs">

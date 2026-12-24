@@ -24,7 +24,7 @@ export interface PrimaryNavFlags {
 
 /**
  * Resolve the primary top-bar navigation items for the signed-in role.
- * Students always see at most 3 consolidated items: Bài đã học, Atlas Việt Nam, Tổng hợp & Luyện đề (/review).
+ * Short labels so the bar fits beside the tools. Students see at most 3 items: Bài học, Atlas, Ôn luyện (/review).
  * The 5-minute adaptive review lives as a tab inside `/review` instead of a separate top-level nav link.
  */
 export function buildPrimaryNavItems(
@@ -33,12 +33,12 @@ export function buildPrimaryNavItems(
 ): PrimaryNavItem[] {
   const hub: PrimaryNavItem['to'] = role === 'teacher' ? '/teacher' : '/student';
   const items: PrimaryNavItem[] = [
-    { to: hub, label: role === 'teacher' ? 'Quản lý bài giảng' : 'Bài đã học' },
-    { to: '/atlas', label: 'Atlas Việt Nam' }
+    { to: hub, label: role === 'teacher' ? 'Bài giảng' : 'Bài học' },
+    { to: '/atlas', label: 'Atlas' }
   ];
 
   if (flags.enableAdaptiveReview || flags.enablePracticeHub) {
-    items.push({ to: '/review', label: 'Tổng hợp & Luyện đề' });
+    items.push({ to: '/review', label: 'Ôn luyện' });
   }
 
   if (role === 'teacher' && flags.enableTeacherCopilot) {

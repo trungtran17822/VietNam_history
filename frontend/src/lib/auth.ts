@@ -23,6 +23,9 @@ export function login(role: Role, username: string, password: string): { ok: tru
   return { ok: true, user };
 }
 
+/** One-click entry with the role's demo account: the prototype has no real accounts (PRODUCT.md). */
+export const quickLogin = (role: Role) => login(role, ACCOUNTS[role].username, ACCOUNTS[role].password);
+
 export function currentUser(): User | null {
   try {
     const raw = sessionStorage.getItem(KEY);

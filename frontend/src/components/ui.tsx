@@ -45,7 +45,10 @@ const PATHS = {
   cube: 'M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12L4 7.5',
   film: 'M4 6.5h16v11H4zM8 6.5v11M16 6.5v11M4 10h4M16 10h4M4 14h4M16 14h4',
   layers: 'M12 4l8 4.5-8 4.5-8-4.5L12 4zM4 13l8 4.5 8-4.5M4 17l8 4.5 8-4.5',
-  clock: 'M12 3.5a8.5 8.5 0 100 17 8.5 8.5 0 000-17zM12 7.5v5l3.5 2'
+  clock: 'M12 3.5a8.5 8.5 0 100 17 8.5 8.5 0 000-17zM12 7.5v5l3.5 2',
+  more: 'M5 12a1.5 1.5 0 103 0 1.5 1.5 0 00-3 0zM10.5 12a1.5 1.5 0 103 0 1.5 1.5 0 00-3 0zM16 12a1.5 1.5 0 103 0 1.5 1.5 0 00-3 0z',
+  spark: 'M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9zM18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z',
+  target: 'M12 20.5a8.5 8.5 0 100-17 8.5 8.5 0 000 17zM12 16a4 4 0 100-8 4 4 0 000 8zM12 12h.01'
 } as const;
 export type IconName = keyof typeof PATHS;
 
@@ -111,18 +114,32 @@ export function Field({ label, hint, children, className = '' }: { label: string
   );
 }
 
-/** Dashboard entry to the atlas (both roles). */
-export function AtlasCard() {
+/** A shortcut tile on the dashboards: icon, a two-word name and one short line. */
+export function HubTile({ to, search, icon, title, hint, badge, className = '' }: {
+  to: '/atlas' | '/copilot' | '/review' | '/guide';
+  search?: Record<string, string>;
+  icon: IconName;
+  title: string;
+  hint: string;
+  badge?: string;
+  className?: string;
+}) {
   return (
-    <Link to="/atlas" className="atlas-card card card-lift mt-6 flex items-center gap-4 p-4 text-ink no-underline hover:border-[var(--sepia)]">
-      <span className="grid h-11 w-11 flex-none place-items-center rounded-full bg-silk text-lacquer"><Icon name="map" /></span>
-      <span className="min-w-0">
-        <span className="block font-semibold">Atlas Việt Nam</span>
-        <span className="block t-sm muted">Tra cứu tỉnh thành, biển đảo và địa danh lịch sử. Xem ảnh tư liệu và mở bài học liên quan.</span>
+    <Link to={to} search={search as never} className={`hub-tile card-lift ${className}`}>
+      <span className="hub-tile-icon" aria-hidden="true"><Icon name={icon} /></span>
+      <span className="hub-tile-text">
+        <span className="hub-tile-title">{title}</span>
+        <span className="hub-tile-hint">{hint}</span>
       </span>
-      <Icon name="next" className="icon ml-auto flex-none muted" />
+      {badge && <span className="hub-tile-badge">{badge}</span>}
+      <Icon name="next" className="icon hub-tile-go" />
     </Link>
   );
+}
+
+/** Dashboard entry to the atlas (both roles). */
+export function AtlasCard() {
+  return <HubTile to="/atlas" icon="map" title="Atlas Việt Nam" hint="Tỉnh thành, biển đảo, địa danh" className="atlas-card" />;
 }
 
 export const SIMULATION_NOTICE = 'ĐÂY LÀ MÔ PHỎNG DỰA TRÊN Ý KIẾN CỦA HỌC SINH VÀ SỰ KIỆN THỰC TẾ, KHÔNG PHẢI SỰ THẬT LỊCH SỬ.';

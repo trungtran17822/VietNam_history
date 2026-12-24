@@ -171,12 +171,29 @@ export function getJoined(lessonId?: string): Joined | null {
   return joined;
 }
 
-export async function join(rawCode: string, lessonId: string): Promise<Joined> {
+type SessionInfo = { code: string; lessonId: string; expiresAt: number; open: boolean };
+
+async function lookup(rawCode: string): Promise<SessionInfo> {
   const code = normalizeCode(rawCode);
   if (!isValidCode(code)) throw new ClassSessionError('invalid_code');
-  const data = await (await request('GET', `/api/sessions/${code}`)).json();
+  const data = (await (await request('GET', `/api/sessions/${code}`)).json()) as SessionInfo;
   if (!data.open) throw new ClassSessionError('closed', null, 410);
+  return { ...data, code };
+}
+
+/** Join from inside a lesson: the code must belong to this lesson. */
+export async function join(rawCode: string, lessonId: string): Promise<Joined> {
+  const data = await lookup(rawCode);
   if (data.lessonId !== lessonId) throw new ClassSessionError('wrong_lesson');
+  return remember(data);
+}
+
+/** Join from anywhere (dashboard, login): the code alone says which lesson the class is on. */
+export async function joinByCode(rawCode: string): Promise<Joined> {
+  return remember(await lookup(rawCode));
+}
+
+function remember({ code, lessonId, expiresAt }: SessionInfo): Joined {
   const previous = getJoined(lessonId);
   const joined: Joined = {
     code,
@@ -185,7 +202,7 @@ export async function join(rawCode: string, lessonId: string): Promise<Joined> {
     // getRandomValues also works on plain-http LAN addresses, where randomUUID is missing.
     clientId: previous?.code === code ? previous.clientId : [...crypto.getRandomValues(new Uint8Array(16))].map((b) => b.toString(16).padStart(2, '0')).join(''),
     joinedAt: Date.now(),
-    expiresAt: data.expiresAt
+    expiresAt
   };
   writeJson(STUDENT_KEY, joined);
   return joined;

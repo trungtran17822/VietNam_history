@@ -41,7 +41,7 @@ function AtlasRoute() {
   const search = Route.useSearch();
   const returnTab = useMemo(() => readRemediationReturnTab(), [search.place]);
   const returnLabel = returnTab
-    ? STUDY_HUB_TABS.find((t) => t.id === returnTab)?.label ?? 'Tổng hợp & Luyện đề'
+    ? STUDY_HUB_TABS.find((t) => t.id === returnTab)?.label ?? 'Ôn luyện'
     : null;
   const onSearch = useCallback((nextSearch: AtlasSearch, replace?: boolean) => {
     void navigate({ search: nextSearch, replace, resetScroll: false, viewTransition: false });

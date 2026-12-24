@@ -114,3 +114,35 @@ test('US3: a code for another lesson is refused', async ({ page, request }) => {
   await page.click('.class-join-form button[type="submit"]');
   await expect(page.locator('#class-panel .class-panel-status')).toHaveText('Mã phiên này dành cho bài học khác.');
 });
+
+test('Vào lớp bằng mã từ trang đăng nhập: một mã đưa học sinh thẳng tới bước 3 của bài đang dạy', async ({ page, request }) => {
+  const res = await request.post('http://localhost:8787/api/sessions', { data: { lessonId: 'ngoc-hoi-ha-hoi-1789' } });
+  const { code } = await res.json();
+  await page.goto('/classroom.html');
+  const form = page.getByRole('form', { name: 'Vào lớp bằng mã' });
+  await form.getByRole('textbox').fill(code.toLowerCase().replace(/(...)/, '$1 '));
+  await form.getByRole('button', { name: 'Vào lớp' }).click();
+  await page.locator('#btn-skip-transition').click({ timeout: 2500 }).catch(() => {});
+  await expect(page).toHaveURL(/#\/lesson\/ngoc-hoi-ha-hoi-1789\/interactive\?step=3$/);
+  await expect(page.locator('.lesson-stepper .step-node.active')).toHaveAttribute('data-step', '3');
+  await expect(page.locator('[data-class-joined]')).toHaveText(`${code.slice(0, 3)} ${code.slice(3)}`);
+  await expect(page.getByRole('button', { name: 'Tài khoản học sinh' })).toBeVisible();
+});
+
+test('Vào lớp bằng mã từ trang Bài học: mã sai báo ngay tại chỗ, mã đúng mở cả bài chưa phát hành', async ({ page, request }) => {
+  const DRAFT = 'bai-8-cach-mang-thang-tam-1945';
+  await login(page, 'student');
+  await expect(page.locator(`#student-lessons-grid a[href$="/lesson/${DRAFT}"]`)).toHaveCount(0); // not published
+  const form = page.getByRole('form', { name: 'Vào lớp bằng mã' });
+  await form.getByRole('textbox').fill('ZZZZZZ');
+  await form.getByRole('button', { name: 'Vào lớp' }).click();
+  await expect(form.getByRole('alert')).toHaveText('Mã phiên không đúng hoặc đã hết hạn.');
+
+  const res = await request.post('http://localhost:8787/api/sessions', { data: { lessonId: DRAFT } });
+  const { code } = await res.json();
+  await form.getByRole('textbox').fill(code);
+  await form.getByRole('button', { name: 'Vào lớp' }).click();
+  await expect(page).toHaveURL(new RegExp(`#/lesson/${DRAFT}/interactive\\?step=3$`));
+  await expect(page.locator('#view-lesson-detail')).toBeVisible();
+  await expect(page.locator('[data-class-joined]')).toBeVisible();
+});

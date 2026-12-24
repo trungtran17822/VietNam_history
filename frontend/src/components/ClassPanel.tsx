@@ -147,7 +147,7 @@ function TeacherPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
         <strong className="class-code block" data-class-code={session.code} aria-label={`Mã vào lớp ${session.code.split('').join(' ')}`}>
           {api.formatCode(session.code)}
         </strong>
-        <span className="block t-xs muted">Học sinh mở bài này, đến bước 3 và nhập mã.</span>
+        <span className="block t-xs muted">Học sinh mở Chạm Sử và nhập mã này.</span>
       </div>
       <p className="mt-3">
         <strong className="t-xl font-body" data-class-count>{count}</strong> học sinh đã gửi lựa chọn

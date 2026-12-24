@@ -138,4 +138,4 @@ npm run test:e2e    # Playwright, 1280×720 và 360×800 (có tests/e2e/atlas.sp
 
 ## Điểm vào web
 
-Trang chủ `/` là triển lãm lịch sử công khai. Nút **Vào lớp học** mở `/classroom.html`, nơi người dùng chọn vai trò và điền thông tin đăng nhập bằng **Điền tài khoản mẫu**. Liên kết đã chia sẻ như `/#/lesson/<id>` và `/#/atlas?place=<id>` tự chuyển sang lớp học với cùng nội dung.
+Trang chủ `/` là triển lãm lịch sử công khai. Nút **Vào lớp học** mở `/classroom.html`, nơi người dùng bấm một lần vào **Giáo viên** hoặc **Học sinh** (tài khoản dùng thử), hoặc học sinh nhập **Mã lớp** để vào thẳng bước 3 của bài đang dạy. Biểu mẫu tài khoản (có nút **Điền tài khoản mẫu**) nằm dưới **Đăng nhập bằng tài khoản**. Liên kết đã chia sẻ như `/#/lesson/<id>` và `/#/atlas?place=<id>` tự chuyển sang lớp học với cùng nội dung.
