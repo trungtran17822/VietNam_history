@@ -337,7 +337,7 @@ export function ExamRunnerModal({
                         type="button"
                         aria-pressed={selected}
                         onClick={() => setMcAnswers((prev) => ({ ...prev, [current.id]: opt.id }))}
-                        className={`flex min-h-[50px] w-full items-start gap-3 rounded-xl border-2 px-4 py-3 text-left text-sm transition-colors ${
+                        className={`study-choice flex min-h-[50px] w-full items-start gap-3 rounded-xl border-2 px-4 py-3 text-left text-sm transition-colors ${
                           selected
                             ? 'border-[#0A2920] bg-[#0A2920] text-white'
                             : 'border-[#C8A96A]/50 bg-[#F7F3EA] text-[#2A2622] hover:border-[#0A2920]'

@@ -427,7 +427,7 @@ function ContentTab({ lesson, edit }: TabProps) {
                 <Field label="Lời dẫn" className="md:col-span-3"><textarea className="field" rows={3} value={section.narration} onChange={(e) => editSection(i, 'nar', (s) => void (s.narration = e.target.value))} /></Field>
                 <Field label="Chú thích" className="md:col-span-3"><input className="field" value={section.caption ?? ''} onChange={(e) => editSection(i, 'cap', (s) => void (s.caption = e.target.value))} /></Field>
               </div>
-              <details className="mt-3" open={Boolean(section.source)}>
+              <details className="disclosure mt-3" open={Boolean(section.source)}>
                 <summary className="cursor-pointer t-sm font-semibold">Nguồn tư liệu</summary>
                 <div className="mt-3 grid gap-3 md:grid-cols-2">
                   {(['book', 'chapter', 'publisher', 'url', 'quote', 'note'] as const).map((key) => (

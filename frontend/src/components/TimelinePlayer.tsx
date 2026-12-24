@@ -300,6 +300,16 @@ export function TimelinePlayer({
       .catch(finish); // no voice at all: the scene time alone moves the timeline
   }, [voiceActive, running, takeKey, line, rate, lesson.id, index, scene]);
 
+  // Fetch the next line's recording while this one plays, so the next scene's narrator starts without a gap.
+  const nextLine = index + 1 < count ? povScript.scenes[index + 1]?.firstPersonLine || steps[index + 1]?.text : '';
+  useEffect(() => {
+    if (!voiceActive || !running || !nextLine) return;
+    void ttsEngine
+      .loadManifest(`${import.meta.env.BASE_URL}compiled/tts-manifest.json`)
+      .then(() => ttsEngine.prefetch(nextLine))
+      .catch(() => {});
+  }, [voiceActive, running, nextLine]);
+
   // Intra-scene progress + auto-advance (with the 40m chapter discussion stop)
   useEffect(() => {
     if (!running) return;

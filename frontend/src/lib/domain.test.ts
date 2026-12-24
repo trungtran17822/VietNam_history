@@ -193,6 +193,30 @@ describe('storage', () => {
     const after = storage.getLesson('ngoc-hoi-ha-hoi-1789')!;
     expect([after.title, after.status]).toEqual([pilot.title, 'Nháp']);
   });
+
+  test('a compiled lesson that changed without a revision bump is refreshed, keeping the plan fields', async () => {
+    await storage.initStorage();
+    const id = 'ngoc-hoi-ha-hoi-1789';
+    storage.saveLesson({ ...storage.getLesson(id)!, title: 'lời cũ', status: 'Đã dạy' as const });
+    const loaded = JSON.parse(memory.get('history_sim_seed_sha')!);
+    memory.set('history_sim_seed_sha', JSON.stringify({ ...loaded, [id]: 'checksum-of-an-older-build' }));
+    await storage.initStorage();
+    const after = storage.getLesson(id)!;
+    expect([after.title, after.status]).toEqual([pilot.title, 'Đã dạy']);
+    expect(JSON.parse(memory.get('history_sim_seed_sha')!)[id]).toBe(loaded[id]);
+  });
+
+  test('a store from before the checksums is refreshed once, then left alone', async () => {
+    await storage.initStorage();
+    const id = 'ngoc-hoi-ha-hoi-1789';
+    storage.saveLesson({ ...storage.getLesson(id)!, title: 'lời cũ' });
+    memory.delete('history_sim_seed_sha');
+    await storage.initStorage();
+    expect(storage.getLesson(id)!.title).toBe(pilot.title);
+    storage.saveLesson({ ...storage.getLesson(id)!, title: 'giáo viên sửa' }); // same build: the teacher's edit stays
+    await storage.initStorage();
+    expect(storage.getLesson(id)!.title).toBe('giáo viên sửa');
+  });
 });
 
 // ---- Trung's SGK lessons, timeline mode, comparison metrics (S5) ----

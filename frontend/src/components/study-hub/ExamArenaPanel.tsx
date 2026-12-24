@@ -304,7 +304,7 @@ export function ExamArenaPanel({
                     type="button"
                     aria-pressed={checked}
                     onClick={() => toggleLesson(l.id)}
-                    className={`flex min-h-[44px] items-center gap-2 rounded-lg border px-2.5 py-1.5 text-left text-xs ${
+                    className={`study-choice flex min-h-[44px] items-center gap-2 rounded-lg border px-2.5 py-1.5 text-left text-xs ${
                       checked
                         ? 'border-[#0A2920] bg-white font-semibold text-[#0A2920]'
                         : 'border-transparent bg-white/50 text-[#5A5247]'
@@ -315,7 +315,7 @@ export function ExamArenaPanel({
                         checked ? 'border-[#0A2920] bg-[#0A2920] text-white' : 'border-[#C8A96A] bg-white'
                       }`}
                     >
-                      {checked && <Check className="h-3 w-3" aria-hidden="true" />}
+                      {checked && <Check className="choice-check h-3 w-3" aria-hidden="true" />}
                     </span>
                     <span className="truncate">{l.title}</span>
                   </button>
