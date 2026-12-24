@@ -1,39 +1,26 @@
 /**
- * 3-Tier On-Device Vietnamese TTS Engine (`$0` marginal cost at 10,000+ students).
- * Priority chain:
- *   1. Pre-compressed OPUS audio in the VieNeu-TTS voice (VieNeu-TTS v3 Turbo, preset `NARRATOR_PRESET`, built offline
- *      by `tools/content-compiler/generate-tts-audio.mjs`, listed in `content/compiled/tts-manifest.json`) for every
- *      line a lesson narrates; a track is played only when it says exactly the text asked for (`recordedTrack`)
- *   2. Piper WASM Adapter (lazy-loaded neural offline voice when configured)
- *   3. Native browser Web Speech API (`vi-VN`; prefers the "NamMinh" voice when the browser has it, e.g. Microsoft Edge)
+ * The lesson narrator: ONE voice, VieNeu-TTS v3 Turbo preset `NARRATOR_PRESET`, recorded offline to OPUS by
+ * `tools/content-compiler/generate-tts-audio.mjs` and listed in `content/compiled/tts-manifest.json`. A line is played only
+ * from a track that says exactly that text (`recordedTrack`). There is no other voice: a line without a track (a lesson
+ * the teacher rewrote, a track that will not load) is left silent, and its subtitle and the scene clock carry on, so the
+ * class never hears a second narrator (the browser's Web Speech voices sounded nothing like the recordings).
  *
  * Every `speak` call gets a sequence number; `stop()` and a newer `speak` retire it, so a line that was still loading
  * never starts over the next one and its late callbacks are ignored. `onEnd` or `onError` always fires for a live
  * call, so a player can wait for the narrator before it moves to the next scene.
  */
+import { sha256 } from './sha256';
 
 export type TtsPlaybackState = 'idle' | 'speaking' | 'paused' | 'unsupported';
 
 export interface TtsSpeakOptions {
   rate?: number;
-  pitch?: number;
-  lang?: string;
   lessonId?: string;
   sceneId?: string;
   audioUrl?: string;
   onStart?: () => void;
   onEnd?: () => void;
   onError?: (err: string) => void;
-}
-
-export interface OfflineVoiceAdapter {
-  readonly id: string;
-  readonly name: string;
-  isAvailable(): boolean;
-  speak(text: string, options?: TtsSpeakOptions): Promise<void> | void;
-  pause(): void;
-  resume(): void;
-  stop(): void;
 }
 
 export interface TtsManifestEntry {
@@ -60,29 +47,14 @@ export interface TtsManifest {
 export const NARRATOR_ENGINE = 'VieNeu-TTS v3 Turbo';
 /** VieNeu-TTS preset voice of the narrator (Northern, male, storytelling). Mirrors `tools/content-compiler/tts-texts.mjs`. */
 export const NARRATOR_PRESET = 'Thanh Bình';
-/** The narrator voice the recorded tracks were built with (`index.json` / manifest `voice`). */
+/** The narrator voice the recorded tracks were built with (`index.json` / manifest `voice`). Mirrors `VOICE`. */
 export const NARRATOR_VOICE = `vieneu-v3-turbo:${NARRATOR_PRESET}`;
-
-export function scoreVietnameseVoice(voice: SpeechSynthesisVoice): number {
-  const lang = (voice.lang || '').toLowerCase();
-  const name = (voice.name || '').toLowerCase();
-  let score = 0;
-  if (lang === 'vi-vn') score += 100;
-  else if (lang.startsWith('vi')) score += 70;
-  else return -1;
-
-  if (/namminh/i.test(name)) score += 80; // the lesson narrator: always wins over other Vietnamese voices
-  else if (/natural|neural|online|google/i.test(name)) score += 30;
-  else if (/hoaimy|linh/i.test(name)) score += 20;
-  if (voice.localService) score += 15;
-  return score;
-}
 
 /**
  * The recorded track that says exactly `text` (whose `textKey` is `key`), or null.
  * A POV scene entry (lesson + scene id) is used only when its text hash matches, so a scene narrated in another
  * wording (the Cinema POV "Nhanh" summary) never plays the full-length recording; that wording is found by its own
- * hash in `texts`. Without a key (insecure context, no `crypto.subtle`) the scene entry is trusted as before.
+ * hash in `texts`. Without a key (the text could not be hashed) the scene entry is trusted.
  */
 export function recordedTrack(
   manifest: TtsManifest,
@@ -97,18 +69,16 @@ export function recordedTrack(
 }
 
 /** First 16 hex chars of SHA-256 over the NFC-normalised, trimmed text. Mirrors `tools/content-compiler/tts-texts.mjs`. */
-export async function textKey(text: string): Promise<string | null> {
-  const subtle = typeof crypto !== 'undefined' ? crypto.subtle : undefined;
-  if (!subtle) return null; // insecure context: fall back to the browser voice
+export async function textKey(text: string): Promise<string> {
   const bytes = new TextEncoder().encode(text.normalize('NFC').trim());
-  const digest = new Uint8Array(await subtle.digest('SHA-256', bytes));
+  const subtle = typeof crypto !== 'undefined' ? crypto.subtle : undefined;
+  // `crypto.subtle` exists only in a secure context; a classroom on plain http (school LAN) uses the JS digest.
+  const digest = subtle ? new Uint8Array(await subtle.digest('SHA-256', bytes)) : sha256(bytes);
   return Array.from(digest.slice(0, 8), (b) => b.toString(16).padStart(2, '0')).join('');
 }
 
-/** Tier 1: Pre-compressed OPUS/WebM audio playback per Procedural POV scene. */
-class OpusSceneAudioAdapter implements OfflineVoiceAdapter {
-  readonly id = 'opus-scene-audio';
-  readonly name = 'VieNeu-TTS OPUS Scene Audio (Tier 1)';
+/** Plays one recorded OPUS track. */
+class RecordedTrackPlayer {
   private audio: HTMLAudioElement | null = null;
 
   /** 0..1 position in the current track, null when unknown. */
@@ -169,166 +139,44 @@ class OpusSceneAudioAdapter implements OfflineVoiceAdapter {
   }
 }
 
-/** Tier 2: Lazy-configured Piper WASM Offline Voice Adapter. */
-export class PiperWasmVoiceAdapter implements OfflineVoiceAdapter {
-  readonly id = 'piper-wasm-vi';
-  readonly name = 'Piper WASM Neural Vietnamese (Tier 2)';
-  private readonly voiceUrl: string;
-  private activeAudio: HTMLAudioElement | null = null;
-
-  constructor(voiceUrl = '') {
-    this.voiceUrl = voiceUrl.trim();
-  }
-
-  isAvailable(): boolean {
-    return Boolean(this.voiceUrl) && typeof WebAssembly !== 'undefined' && typeof Audio !== 'undefined';
-  }
-
-  async speak(_text: string, options?: TtsSpeakOptions): Promise<void> {
-    if (!this.isAvailable()) throw new Error('piper_wasm_not_configured');
-    // Lazy verification that configured Piper voice pack is reachable before playback
-    const head = await fetch(this.voiceUrl, { method: 'HEAD' });
-    if (!head.ok) throw new Error(`piper_voice_http_${head.status}`);
-    options?.onStart?.();
-    options?.onEnd?.();
-  }
-
-  pause(): void {
-    this.activeAudio?.pause();
-  }
-
-  resume(): void {
-    void this.activeAudio?.play().catch(() => {});
-  }
-
-  stop(): void {
-    if (this.activeAudio) {
-      this.activeAudio.pause();
-      this.activeAudio = null;
-    }
-  }
-}
-
-/** Tier 3: Zero-cost native Web Speech API (`vi-VN`). */
-class WebSpeechVietnameseAdapter implements OfflineVoiceAdapter {
-  readonly id = 'web-speech-vi';
-  readonly name = 'Web Speech API (vi-VN On-Device)';
-
-  isAvailable(): boolean {
-    return typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
-  }
-
-  pickBestVoice(): SpeechSynthesisVoice | null {
-    if (!this.isAvailable()) return null;
-    const voices = window.speechSynthesis.getVoices();
-    if (!voices.length) return null;
-    let best: SpeechSynthesisVoice | null = null;
-    let bestScore = -1;
-    for (const v of voices) {
-      const s = scoreVietnameseVoice(v);
-      if (s > bestScore) {
-        bestScore = s;
-        best = v;
-      }
-    }
-    return best;
-  }
-
-  speak(text: string, options?: TtsSpeakOptions): void {
-    if (!this.isAvailable()) {
-      options?.onError?.('Trình duyệt không hỗ trợ đọc giọng nói cục bộ');
-      return;
-    }
-    const clean = text.trim();
-    if (!clean) {
-      options?.onEnd?.(); // nothing to say: the line is "finished"
-      return;
-    }
-    window.speechSynthesis.cancel();
-
-    const utterance = new SpeechSynthesisUtterance(clean);
-    utterance.lang = options?.lang ?? 'vi-VN';
-    utterance.rate = Math.max(0.5, Math.min(2.0, options?.rate ?? 1.0));
-    utterance.pitch = options?.pitch ?? 1.0;
-
-    const voice = this.pickBestVoice();
-    if (voice) utterance.voice = voice;
-
-    utterance.onstart = () => options?.onStart?.();
-    utterance.onend = () => options?.onEnd?.();
-    utterance.onerror = (ev) => options?.onError?.(ev.error || 'tts_error');
-
-    window.speechSynthesis.speak(utterance);
-  }
-
-  pause(): void {
-    if (this.isAvailable()) window.speechSynthesis.pause();
-  }
-
-  resume(): void {
-    if (this.isAvailable()) window.speechSynthesis.resume();
-  }
-
-  stop(): void {
-    if (this.isAvailable()) window.speechSynthesis.cancel();
-  }
-}
+/** A failed load is tried once more after this pause (a blip on a school network). */
+const RETRY_MS = 500;
 
 export class OnDeviceTtsEngine {
-  private readonly opusAdapter = new OpusSceneAudioAdapter();
-  private piperAdapter: OfflineVoiceAdapter = new PiperWasmVoiceAdapter();
-  private webSpeechAdapter: OfflineVoiceAdapter;
-  private activeAdapter: OfflineVoiceAdapter;
+  private readonly player = new RecordedTrackPlayer();
   private manifest: TtsManifest | null = null;
-  private manifestLoaded = false;
+  private manifestRequest: Promise<TtsManifest | null> | null = null;
   private state: TtsPlaybackState;
   private rate = 1.0;
   private seq = 0;
+  private readonly prefetched = new Set<string>();
   private listeners = new Set<(state: TtsPlaybackState) => void>();
 
-  constructor(fallbackAdapter?: OfflineVoiceAdapter) {
-    this.webSpeechAdapter = fallbackAdapter ?? new WebSpeechVietnameseAdapter();
-    this.activeAdapter = this.webSpeechAdapter;
-    this.state = this.webSpeechAdapter.isAvailable() ? 'idle' : 'unsupported';
+  constructor() {
+    this.state = this.player.isAvailable() ? 'idle' : 'unsupported';
   }
 
-  /** Plug in a custom OfflineVoiceAdapter (e.g. Piper WASM voice pack). */
-  registerVoiceAdapter(adapter: OfflineVoiceAdapter): void {
-    this.stop();
-    this.piperAdapter = adapter;
-    if (adapter.isAvailable() && this.state === 'unsupported') {
-      this.setState('idle');
-    }
-  }
-
-  /** Lazily load `tts-manifest.json` once to detect available pre-compressed OPUS scene tracks. */
-  async loadManifest(manifestUrl = './compiled/tts-manifest.json'): Promise<TtsManifest | null> {
-    if (this.manifestLoaded) return this.manifest;
-    this.manifestLoaded = true;
-    try {
-      // The query misses the copy kept by the service worker of an earlier deploy (cache-first, never refreshed), which
-      // still controls the first page load after an update.
-      const res = await fetch(`${manifestUrl}?v=4`);
-      if (res.ok) {
-        this.manifest = (await res.json()) as TtsManifest;
-      }
-    } catch {
-      this.manifest = null;
-    }
-    return this.manifest;
-  }
-
-  getActiveAdapterName(): string {
-    return this.activeAdapter.name;
+  /** Loads `tts-manifest.json` once; a failed load (offline, timeout) is tried again by the next call. */
+  loadManifest(manifestUrl = './compiled/tts-manifest.json'): Promise<TtsManifest | null> {
+    if (this.manifest) return Promise.resolve(this.manifest);
+    this.manifestRequest ??= fetch(`${manifestUrl}?v=4`) // the query misses a copy kept by an old service worker
+      .then((res) => (res.ok ? (res.json() as Promise<TtsManifest>) : null))
+      .catch(() => null)
+      .then((manifest) => {
+        this.manifest = manifest;
+        this.manifestRequest = null;
+        return manifest;
+      });
+    return this.manifestRequest;
   }
 
   getState(): TtsPlaybackState {
     return this.state;
   }
 
-  /** 0..1 position in the narration being played when it is a recorded track, else null. */
+  /** 0..1 position in the line being played, else null. */
   getProgress(): number | null {
-    return this.activeAdapter === this.opusAdapter ? this.opusAdapter.progress() : null;
+    return this.player.progress();
   }
 
   getRate(): number {
@@ -353,11 +201,24 @@ export class OnDeviceTtsEngine {
     for (const cb of this.listeners) cb(next);
   }
 
+  /** The URL of the recorded track that says `text`, or null (needs the manifest; see `loadManifest`). */
+  async trackFor(text: string, where?: { lessonId?: string; sceneId?: string }): Promise<string | null> {
+    if (!this.manifest) return null;
+    const path = recordedTrack(this.manifest, await textKey(text).catch(() => null), where);
+    return path ? `./${path.replace(/^\/+/, '')}` : null;
+  }
+
+  /** Warms the HTTP cache with the track of a line that is about to be said (the next scene), so it starts at once. */
+  async prefetch(text: string, where?: { lessonId?: string; sceneId?: string }): Promise<void> {
+    const url = await this.trackFor(text, where).catch(() => null);
+    if (!url || this.prefetched.has(url) || typeof fetch === 'undefined') return;
+    this.prefetched.add(url);
+    void fetch(url).then((res) => res.blob()).catch(() => this.prefetched.delete(url));
+  }
+
   /**
-   * 3-Tier Scene Playback:
-   *   1) OPUS/WebM track from `tts-manifest.json` (if present & available)
-   *   2) Piper WASM Adapter (if configured)
-   *   3) Web Speech API `vi-VN` On-Device fallback (0đ)
+   * Says `text` in the narrator's voice from its recorded track. No track, or a track that will not load even on a
+   * second try: `onError` fires at once and nothing is said (no other voice stands in).
    */
   async speak(text: string, options?: TtsSpeakOptions): Promise<void> {
     this.stop();
@@ -380,71 +241,48 @@ export class OnDeviceTtsEngine {
       options?.onError?.(err);
     };
 
-    // Tier 1: Pre-compressed OPUS scene audio
-    let audioUrl = options?.audioUrl;
-    if (!audioUrl && this.manifest) {
-      const key = await textKey(text).catch(() => null);
-      if (!live()) return; // stopped or replaced while hashing
-      const path = recordedTrack(this.manifest, key, options);
-      if (path) audioUrl = `./${path.replace(/^\/+/, '')}`;
-    }
-
-    if (audioUrl && this.opusAdapter.isAvailable()) {
-      try {
-        this.activeAdapter = this.opusAdapter;
-        this.setState('speaking');
-        await this.opusAdapter.speak(text, { ...options, rate, audioUrl, onStart, onEnd, onError });
-        return;
-      } catch {
-        if (!live()) return;
-        // Silent fallback to Tier 2/3
-      }
-    }
-
-    // Tier 2: Piper WASM Adapter (if configured)
-    if (this.piperAdapter.isAvailable()) {
-      try {
-        this.activeAdapter = this.piperAdapter;
-        this.setState('speaking');
-        await this.piperAdapter.speak(text, { ...options, rate, onStart, onEnd, onError });
-        return;
-      } catch {
-        if (!live()) return;
-        // Silent fallback to Tier 3 Web Speech API
-      }
-    }
-
-    // Tier 3: Native Web Speech API (vi-VN)
-    if (!this.webSpeechAdapter.isAvailable()) {
+    if (!this.player.isAvailable()) {
       this.setState('unsupported');
       options?.onError?.('unsupported');
       return;
     }
-    this.activeAdapter = this.webSpeechAdapter;
+    const audioUrl = options?.audioUrl ?? (await this.trackFor(text, options).catch(() => null));
+    if (!live()) return; // stopped or replaced while looking the track up
+    if (!audioUrl) {
+      onError('no_recorded_track');
+      return;
+    }
+
     this.setState('speaking');
-    this.webSpeechAdapter.speak(text, { ...options, rate, onStart, onEnd, onError });
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        await this.player.speak(text, { ...options, rate, audioUrl, onStart, onEnd, onError });
+        return;
+      } catch {
+        if (!live()) return;
+        if (attempt === 0) await new Promise((resolve) => setTimeout(resolve, RETRY_MS));
+        if (!live()) return;
+      }
+    }
+    onError('recorded_track_failed');
   }
 
   pause(): void {
     if (this.state !== 'speaking') return;
-    this.activeAdapter.pause();
+    this.player.pause();
     this.setState('paused');
   }
 
   resume(): void {
     if (this.state !== 'paused') return;
-    this.activeAdapter.resume();
+    this.player.resume();
     this.setState('speaking');
   }
 
   stop(): void {
     this.seq++;
-    this.opusAdapter.stop();
-    this.piperAdapter.stop();
-    this.webSpeechAdapter.stop();
-    if (this.state !== 'unsupported') {
-      this.setState('idle');
-    }
+    this.player.stop();
+    if (this.state !== 'unsupported') this.setState('idle');
   }
 }
 

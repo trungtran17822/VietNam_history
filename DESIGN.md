@@ -252,6 +252,16 @@ Calm and quick: motion confirms what the teacher did, it never performs. Tokens 
 - **Press**: buttons, chips, pills, tabs, header tools, menu items, stepper nodes and rating dots shrink to 0.97 in 80 ms on press via the `scale` property (composes with any transform) and spring back with `--ease-spring` (a hair of overshoot, no bounce); choice tiles and chapter cards use 0.99. All of it is one rule in `motion.css`.
 - **Hover**: a tone or a rule changes (sepia border, silk fill). Cards you can open (`.card-lift`: dashboard lesson cards, the atlas card) also rise 2 px with a soft shadow on pointer devices. The focus ring grows in from the control instead of snapping on.
 
+- **Press ripple** grows from the pointer over 450 ms. Enabled controls share a passive listener and clip at most two ink circles each.
+- **Selection** confirms a checked choice with a 260 ms pop. The study-hub check scales in as it appears.
+- **Disclosure** fades and raises the opened content of account, editor and guide details by 6 px over 200 ms.
+- **Scroll reveal** uses a CSS view timeline for the lesson knowledge and atlas sections and dashboard library heading. The reveal finishes at 35% of entry.
+- **Lesson covers** fade in over 200 ms inside their reserved frame. Cached covers appear immediately.
+- **Stepper** fills the incoming connector from the left as a step becomes complete and pops the completed node once.
+- **Busy buttons** show a small rotating border while `aria-busy="true"`.
+
+These effects follow `enableMotionOptimization` and the reader's reduced-motion preference. Low graphics skips ripples, selection pops and scroll reveals.
+
 `motion.css` holds the whole system (unlayered, imported after `classroom.css`); the pure rules (direction, depth, stagger, exit timing, indicator vars) are in `lib/motion.ts` with Vitest tests.
 
 ### Named Rules

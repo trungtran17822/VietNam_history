@@ -3,7 +3,8 @@ import { RouterProvider, createHashHistory, createRouter } from '@tanstack/react
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { isFeatureEnabled } from './config/featureFlags';
-import { deviceProfile } from './lib/prefs';
+import { deviceProfile, subscribeQuality } from './lib/prefs';
+import { installRipple } from './lib/ripple';
 import { pageTransitionTypes } from './lib/route-transition';
 import { initStorage } from './lib/storage';
 import { routeTree } from './routeTree.gen';
@@ -35,6 +36,16 @@ function tolerateSkippedViewTransitions() {
   };
 }
 tolerateSkippedViewTransitions();
+
+const syncMotionQuality = () => {
+  document.documentElement.dataset.motion = deviceProfile().quality === 'low' ? 'lite' : 'full';
+};
+syncMotionQuality();
+subscribeQuality(syncMotionQuality);
+if (isFeatureEnabled('enableMotionOptimization')) {
+  document.documentElement.classList.add('interaction-motion');
+  installRipple();
+}
 
 // Page changes run inside document.startViewTransition (styles.css "Route transitions"); search-only
 // changes such as the atlas query do not, so the map never freezes behind a snapshot. Changes into or

@@ -25,7 +25,7 @@ export function Library({ lessons, role, title, renderCard, empty }: {
 
   return (
     <section className="library" aria-labelledby="library-title">
-      <div className="library-head">
+      <div className="library-head reveal">
         <h2 id="library-title" className="classroom-list-title">
           {title} <span className="library-count">{shown.length === lessons.length ? lessons.length : `${shown.length}/${lessons.length}`}</span>
         </h2>
