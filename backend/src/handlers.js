@@ -16,6 +16,13 @@ export const MAX_BODY_BYTES = 4096;
 // every 3 s is ~900 requests a minute from one IP.
 export const RATE_LIMIT = { windowMs: 60 * 1000, max: 1200 };
 export const MAX_DURATION_SEC = 7200;
+// Question answers for the teacher's "cần củng cố" card: a batch per request (it must fit MAX_BODY_BYTES), a cap
+// per device, and answer times clamped so a tab left open does not skew the mean.
+export const MAX_ATTEMPTS_PER_REQUEST = 20;
+export const MAX_ATTEMPTS_PER_DEVICE = 400;
+export const MAX_LATENCY_MS = 10 * 60 * 1000;
+// The card lists the questions with the highest share of wrong answers; this many at most.
+export const WEAKNESS_LIMIT = 50;
 const RATING_KEYS = ['interest', 'visualize', 'again'];
 
 const ID_RE = /^[A-Za-z0-9_-]{1,64}$/;
@@ -23,6 +30,8 @@ const LESSON_RE = /^[a-z0-9-]{1,64}$/;
 const CLIENT_RE = /^[A-Za-z0-9-]{8,64}$/;
 const CODE_RE = new RegExp(`^[${CODE_ALPHABET}]{6}$`);
 const KEY_RE = /^[0-9a-f]{32}$/;
+// `<lessonId>:<questionId>`, the node id the review schedule uses (adaptive-engine `checkpointNodeId`).
+const NODE_RE = /^[a-z0-9-]{1,64}:[A-Za-z0-9_-]{1,64}$/;
 
 const MESSAGES = {
   bad_request: 'Dữ liệu gửi lên không hợp lệ.',
@@ -125,6 +134,17 @@ function parseRatings(raw) {
   return out;
 }
 
+// Only these three fields per answer: anything else (a name, a free-text answer) is refused, not dropped.
+function parseAttempts(raw) {
+  if (!Array.isArray(raw) || raw.length === 0 || raw.length > MAX_ATTEMPTS_PER_REQUEST) throw new ApiError('bad_request');
+  return raw.map((a) => {
+    if (!isPlainObject(a) || Object.keys(a).some((k) => !['nodeId', 'correct', 'latencyMs'].includes(k))) throw new ApiError('bad_request');
+    if (typeof a.nodeId !== 'string' || !NODE_RE.test(a.nodeId) || typeof a.correct !== 'boolean') throw new ApiError('bad_request');
+    if (!Number.isInteger(a.latencyMs) || a.latencyMs < 0) throw new ApiError('bad_request');
+    return { nodeId: a.nodeId, correct: a.correct, latencyMs: Math.min(a.latencyMs, MAX_LATENCY_MS) };
+  });
+}
+
 function parseDuration(raw) {
   if (!Number.isInteger(raw) || raw < 0) throw new ApiError('bad_request');
   return Math.min(raw, MAX_DURATION_SEC);
@@ -176,6 +196,21 @@ function summarize(session, answers, now) {
     RATING_KEYS.map((k) => [k, { n: sums[k].n, avg: sums[k].n ? Math.round((sums[k].total / sums[k].n) * 10) / 10 : null }])
   );
   return { ...publicSession(session, now), count: answers.length, distribution, ratings, updatedAt };
+}
+
+// Questions ranked by their share of wrong answers (ties: more wrong answers first, then the slower one).
+export function weaknessReport(session, totals) {
+  const nodes = totals.nodes
+    .map((n) => ({ ...n, errorRate: Math.round((n.wrong / Math.max(1, n.attempts)) * 1000) / 10 }))
+    .sort((a, b) => b.errorRate - a.errorRate || b.wrong - a.wrong || b.avgLatencyMs - a.avgLatencyMs || a.nodeId.localeCompare(b.nodeId))
+    .slice(0, WEAKNESS_LIMIT);
+  return {
+    code: session.code,
+    lessonId: session.lessonId,
+    devices: totals.devices,
+    attempts: totals.nodes.reduce((sum, n) => sum + n.attempts, 0),
+    nodes
+  };
 }
 
 function csvCell(value) {
@@ -251,6 +286,18 @@ async function putAnswer(request, { store, now }, code, clientId) {
   return json(200, { ok: true });
 }
 
+async function postAttempts(request, { store, now }, code, clientId) {
+  if (!CLIENT_RE.test(clientId)) throw new ApiError('bad_request');
+  const body = await readJson(request);
+  const attempts = parseAttempts(body.attempts);
+  const session = await loadSession(store, code);
+  const t = now();
+  if (t >= session.expiresAt) throw new ApiError('closed');
+  // A device past a cap gets 200 with stored 0: it must not retry, and it learns nothing about the others.
+  const stored = await store.saveAttempts(code, clientId, attempts, t, MAX_ANSWERS, MAX_ATTEMPTS_PER_DEVICE);
+  return json(200, { ok: true, stored });
+}
+
 function json(status, body, headers = {}) {
   return new Response(JSON.stringify(body), {
     status,
@@ -305,6 +352,16 @@ async function route(request, ctx) {
   if (parts.length === 5 && parts[3] === 'answers') {
     if (method !== 'PUT') throw new ApiError('method_not_allowed');
     return putAnswer(request, ctx, code, parts[4]);
+  }
+  if (parts.length === 5 && parts[3] === 'attempts') {
+    if (method !== 'POST') throw new ApiError('method_not_allowed');
+    return postAttempts(request, ctx, code, parts[4]);
+  }
+  if (parts.length === 4 && parts[3] === 'weakness') {
+    if (method !== 'GET') throw new ApiError('method_not_allowed');
+    const session = await loadSession(ctx.store, code);
+    await requireTeacher(request, session);
+    return json(200, weaknessReport(session, await ctx.store.attemptTotals(code)));
   }
   if (parts.length === 4 && (parts[3] === 'summary' || parts[3] === 'export.csv')) {
     if (method !== 'GET') throw new ApiError('method_not_allowed');

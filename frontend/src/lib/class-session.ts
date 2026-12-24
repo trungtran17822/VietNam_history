@@ -15,6 +15,10 @@ export const API_CONFIG = {
 };
 
 const TEACHER_KEY_PREFIX = 'sv_class_teacher_';
+// The teacher's recent sessions (the per-lesson key keeps only the latest), for the "cần củng cố" card.
+const RECENT_KEY = 'sv_class_recent_sessions';
+export const RECENT_MAX = 8;
+export const RECENT_DAYS = 30;
 const STUDENT_KEY = 'sv_class_student';
 const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 
@@ -46,6 +50,11 @@ export type Summary = {
   ratings?: Record<string, { n: number; avg: number }>;
 };
 export type Answer = { choices?: Record<string, string>; durationSec?: number; ratings?: Record<string, number | null> };
+export type RecentSession = TeacherSession & { lessonId: string };
+/** One answer to one question; `nodeId` is `<lessonId>:<questionId>`. Nothing else is ever sent. */
+export type ClassAttempt = { nodeId: string; correct: boolean; latencyMs: number };
+export type WeaknessNode = { nodeId: string; attempts: number; wrong: number; errorRate: number; avgLatencyMs: number };
+export type WeaknessReport = { code: string; lessonId: string; devices: number; attempts: number; nodes: WeaknessNode[] };
 
 export const isConfigured = () => Boolean(API_CONFIG.apiBase);
 
@@ -68,10 +77,10 @@ function writeJson(key: string, value: unknown) {
 }
 
 export const normalizeCode = (input: string) => String(input || '').toUpperCase().replace(/[\s-]/g, '');
-const isValidCode = (code: string) => code.length === 6 && [...code].every((c) => CODE_ALPHABET.includes(c));
+export const isValidCode = (code: string) => code.length === 6 && [...code].every((c) => CODE_ALPHABET.includes(c));
 export const formatCode = (code: string) => `${code.slice(0, 3)} ${code.slice(3)}`;
 
-async function request(method: string, path: string, options: { body?: unknown; teacherKey?: string; etag?: string | null } = {}) {
+async function request(method: string, path: string, options: { body?: unknown; teacherKey?: string; etag?: string | null; keepalive?: boolean } = {}) {
   if (!isConfigured()) throw new ClassSessionError('not_configured');
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), API_CONFIG.requestTimeoutMs);
@@ -86,7 +95,8 @@ async function request(method: string, path: string, options: { body?: unknown; 
       headers,
       body: options.body === undefined ? undefined : JSON.stringify(options.body),
       signal: controller.signal,
-      cache: 'no-store'
+      cache: 'no-store',
+      keepalive: options.keepalive
     });
   } catch {
     throw new ClassSessionError('offline');
@@ -114,7 +124,47 @@ export async function openSession(lessonId: string): Promise<TeacherSession> {
   const data = await (await request('POST', '/api/sessions', { body: { lessonId } })).json();
   const saved = { code: data.code, teacherKey: data.teacherKey, expiresAt: data.expiresAt };
   writeJson(TEACHER_KEY_PREFIX + lessonId, saved);
+  writeJson(RECENT_KEY, [{ ...saved, lessonId }, ...readRecent()].slice(0, RECENT_MAX));
   return saved;
+}
+
+function readRecent(): RecentSession[] {
+  const list = readJson<RecentSession[]>(RECENT_KEY);
+  return Array.isArray(list) ? list.filter((s) => s && typeof s.code === 'string' && typeof s.teacherKey === 'string' && typeof s.lessonId === 'string') : [];
+}
+
+/** Forget a session on this device (deleted, purged, or the key no longer matches). */
+function forget(code: string, lessonId: string) {
+  writeJson(RECENT_KEY, readRecent().filter((s) => s.code !== code));
+  if (getTeacherSession(lessonId)?.code === code) writeJson(TEACHER_KEY_PREFIX + lessonId, null);
+}
+
+/**
+ * The teacher's sessions from the last RECENT_DAYS on this device, newest first. `lessonIds` also finds a
+ * session opened before the recent list existed, under its per-lesson key.
+ */
+export function listRecentSessions(lessonIds: readonly string[] = [], now = Date.now()): RecentSession[] {
+  const byCode = new Map<string, RecentSession>();
+  for (const s of readRecent()) byCode.set(s.code, s);
+  for (const lessonId of lessonIds) {
+    const s = getTeacherSession(lessonId);
+    if (s && !byCode.has(s.code)) byCode.set(s.code, { ...s, lessonId });
+  }
+  const since = now - RECENT_DAYS * 24 * 60 * 60 * 1000;
+  return [...byCode.values()]
+    .filter((s) => typeof s.expiresAt === 'number' && s.expiresAt >= since)
+    .sort((a, b) => b.expiresAt - a.expiresAt)
+    .slice(0, RECENT_MAX);
+}
+
+/** The class's answers to each question in one session, worst first (teacher key). */
+export async function fetchWeakness(session: RecentSession): Promise<WeaknessReport> {
+  try {
+    return (await (await request('GET', `/api/sessions/${session.code}/weakness`, { teacherKey: session.teacherKey })).json()) as WeaknessReport;
+  } catch (error) {
+    if (error instanceof ClassSessionError && (error.status === 404 || error.status === 403)) forget(session.code, session.lessonId);
+    throw error;
+  }
 }
 
 function requireTeacher(lessonId: string): TeacherSession {
@@ -138,7 +188,7 @@ export async function fetchSummary(lessonId: string): Promise<Summary> {
     return summary;
   } catch (error) {
     // Deleted elsewhere or purged: forget it on this device.
-    if (error instanceof ClassSessionError && (error.status === 404 || error.status === 403)) writeJson(TEACHER_KEY_PREFIX + lessonId, null);
+    if (error instanceof ClassSessionError && (error.status === 404 || error.status === 403)) forget(saved.code, lessonId);
     throw error;
   }
 }
@@ -156,7 +206,7 @@ export async function deleteSession(lessonId: string) {
   } catch (error) {
     if (!(error instanceof ClassSessionError) || error.status !== 404) throw error;
   }
-  writeJson(TEACHER_KEY_PREFIX + lessonId, null);
+  forget(saved.code, lessonId);
 }
 
 // ---- Student -------------------------------------------------------------------------------
@@ -218,5 +268,20 @@ export async function submit(lessonId: string, answer: Answer) {
   } catch (error) {
     if (error instanceof ClassSessionError && (error.status === 404 || error.status === 410)) leave();
     throw error;
+  }
+}
+
+/**
+ * Send one device's question answers to its class session. `sent`: stored (or past a cap, which the server
+ * also answers with 200); `drop`: the session is gone or the batch is invalid, so a retry can never succeed;
+ * `retry`: offline, rate-limited or a server error, keep them for later.
+ */
+export async function postAttempts(code: string, clientId: string, attempts: ClassAttempt[], keepalive = false): Promise<'sent' | 'drop' | 'retry'> {
+  try {
+    await request('POST', `/api/sessions/${code}/attempts/${clientId}`, { body: { attempts }, keepalive });
+    return 'sent';
+  } catch (error) {
+    if (error instanceof ClassSessionError && [400, 403, 404, 410, 413].includes(error.status)) return 'drop';
+    return 'retry';
   }
 }

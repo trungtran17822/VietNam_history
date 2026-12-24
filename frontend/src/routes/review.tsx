@@ -22,8 +22,6 @@ import {
   MAX_STUDENT_EXAMS,
   createAndSaveStudentExam,
   createEmptyStudyHubState,
-  enqueueTelemetryAttempt,
-  flushDeltaSyncQueue,
   getAllFsrsCards,
   loadStudyHubState,
   recordStudentExamAttempt,
@@ -75,22 +73,6 @@ export const Route = createFileRoute('/review')({
   validateSearch: validateStudyHubSearch,
   component: QuickReviewPage
 });
-
-const SESSION_HASH_KEY = 'cham_su_anon_session_hash_v1';
-
-function getAnonymousSessionHash(): string {
-  try {
-    const existing = localStorage.getItem(SESSION_HASH_KEY);
-    if (existing && /^[a-f0-9]{16,64}$/.test(existing)) return existing;
-    const bytes = new Uint8Array(16);
-    crypto.getRandomValues(bytes);
-    const hex = Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
-    localStorage.setItem(SESSION_HASH_KEY, hex);
-    return hex;
-  } catch {
-    return '0123456789abcdef0123456789abcdef';
-  }
-}
 
 function QuickReviewPage() {
   const navigate = useNavigate();
@@ -266,20 +248,10 @@ function QuickReviewPage() {
       // Offline / private storage safe fallback
     }
 
-    // Enqueue strict Zero-PII telemetry attempt & best-effort flush to LAN Relay
-    try {
-      await enqueueTelemetryAttempt({
-        classCode: '9A1-2026',
-        anonymousSessionHash: getAnonymousSessionHash(),
-        nodeId: currentQuestion.nodeId,
-        isCorrect,
-        latencyMs,
-        timestamp: new Date().toISOString()
-      });
-      void flushDeltaSyncQueue('/api/telemetry/batch');
-    } catch {
-      // Offline / validation safety: never interrupt student review
-    }
+    // The class's anonymous answers (a joined class session, or the LAN relay): lib/class-telemetry.ts.
+    void import('../lib/class-telemetry').then((m) =>
+      m.recordClassAttempt({ nodeId: currentQuestion.nodeId, isCorrect, latencyMs })
+    );
   };
 
   const handleNext = () => {

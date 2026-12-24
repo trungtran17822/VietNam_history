@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { ClassSessionError, getJoined, join, joinByCode, normalizeCode } from './class-session';
+import { ClassSessionError, fetchWeakness, getJoined, join, joinByCode, listRecentSessions, normalizeCode, openSession, postAttempts, RECENT_DAYS, RECENT_MAX } from './class-session';
 
 class MemoryStorage {
   private map = new Map<string, string>();
@@ -57,5 +57,60 @@ describe('class session: join by code', () => {
     serve(session({ lessonId: 'rach-gam-xoai-mut-1785' }));
     await expect(join('K7M2QX', 'ngoc-hoi-ha-hoi-1789')).rejects.toMatchObject({ code: 'wrong_lesson' });
     expect(normalizeCode('k7m 2qx')).toBe('K7M2QX');
+  });
+});
+
+describe("class session: the teacher's recent sessions for the dashboard card", () => {
+  beforeEach(() => vi.stubGlobal('localStorage', new MemoryStorage()));
+  afterEach(() => vi.unstubAllGlobals());
+
+  const created = (code: string, expiresAt = Date.now() + 3_600_000) => ({ code, teacherKey: 'a'.repeat(32), lessonId: 'x', expiresAt });
+
+  it('remembers each opened session, newest first, and finds one opened before the list existed', async () => {
+    serve(created('AAAAAA'));
+    await openSession('bai-1-lien-xo');
+    serve(created('BBBBBB', Date.now() + 7_200_000));
+    await openSession('bai-2-chau-au-my');
+    localStorage.setItem('sv_class_teacher_bai-3-chau-a', JSON.stringify({ code: 'CCCCCC', teacherKey: 'c'.repeat(32), expiresAt: Date.now() + 60_000 }));
+    expect(listRecentSessions().map((s) => s.code)).toEqual(['BBBBBB', 'AAAAAA']);
+    expect(listRecentSessions(['bai-3-chau-a']).map((s) => [s.code, s.lessonId])).toEqual([
+      ['BBBBBB', 'bai-2-chau-au-my'],
+      ['AAAAAA', 'bai-1-lien-xo'],
+      ['CCCCCC', 'bai-3-chau-a']
+    ]);
+  });
+
+  it(`keeps at most ${RECENT_MAX} sessions from the last ${RECENT_DAYS} days`, async () => {
+    for (let i = 0; i < RECENT_MAX + 2; i += 1) {
+      serve(created(`K${'ABCDEFGHJK'[i]}AAAA`));
+      await openSession(`bai-${i}`);
+    }
+    expect(listRecentSessions()).toHaveLength(RECENT_MAX);
+    const later = Date.now() + (RECENT_DAYS + 1) * 24 * 3_600_000;
+    expect(listRecentSessions([], later)).toEqual([]);
+  });
+
+  it('reads the card with the teacher key and forgets a session the server no longer has', async () => {
+    serve(created('AAAAAA'));
+    await openSession('bai-1-lien-xo');
+    const [recent] = listRecentSessions();
+    const fetchMock = serve({ code: 'AAAAAA', lessonId: 'bai-1-lien-xo', devices: 2, attempts: 3, nodes: [] });
+    expect((await fetchWeakness(recent)).devices).toBe(2);
+    const [, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit];
+    expect((init.headers as Record<string, string>)['X-Teacher-Key']).toBe('a'.repeat(32));
+    serve({ error: 'not_found', message: 'Mã phiên không đúng hoặc đã hết hạn.' }, 404);
+    await expect(fetchWeakness(recent)).rejects.toMatchObject({ status: 404 });
+    expect(listRecentSessions(['bai-1-lien-xo'])).toEqual([]);
+  });
+
+  it('posting answers: sent, dropped when the session is gone, kept for a retry when offline', async () => {
+    serve({ ok: true, stored: 1 });
+    expect(await postAttempts('AAAAAA', 'b'.repeat(32), [{ nodeId: 'bai-1-lien-xo:q1', correct: true, latencyMs: 10 }])).toBe('sent');
+    serve({ error: 'closed' }, 410);
+    expect(await postAttempts('AAAAAA', 'b'.repeat(32), [{ nodeId: 'bai-1-lien-xo:q1', correct: true, latencyMs: 10 }])).toBe('drop');
+    serve({ error: 'rate_limited' }, 429);
+    expect(await postAttempts('AAAAAA', 'b'.repeat(32), [{ nodeId: 'bai-1-lien-xo:q1', correct: true, latencyMs: 10 }])).toBe('retry');
+    vi.stubGlobal('fetch', vi.fn(async () => { throw new TypeError('offline'); }));
+    expect(await postAttempts('AAAAAA', 'b'.repeat(32), [{ nodeId: 'bai-1-lien-xo:q1', correct: true, latencyMs: 10 }])).toBe('retry');
   });
 });

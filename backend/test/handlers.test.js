@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { webcrypto } from 'node:crypto';
-import { handle, overBudget, purgeExpired, CODE_ALPHABET, MAX_ANSWERS, RATE_LIMIT, SESSION_TTL_MS, RETENTION_MS } from '../src/handlers.js';
+import { handle, overBudget, purgeExpired, CODE_ALPHABET, MAX_ANSWERS, MAX_ATTEMPTS_PER_REQUEST, RATE_LIMIT, SESSION_TTL_MS, RETENTION_MS } from '../src/handlers.js';
 import { MemoryStore } from '../src/store.js';
 
 globalThis.crypto ??= webcrypto;
@@ -227,7 +227,8 @@ test('teacher-only endpoints need the right key', async () => {
   for (const [method, path] of [
     ['GET', `/api/sessions/${s.code}/summary`],
     ['GET', `/api/sessions/${s.code}/export.csv`],
-    ['DELETE', `/api/sessions/${s.code}`]
+    ['DELETE', `/api/sessions/${s.code}`],
+    ['GET', `/api/sessions/${s.code}/weakness`]
   ]) {
     assert.equal((await call(method, path)).status, 403);
     assert.equal((await call(method, path, { key: other.teacherKey })).status, 403);
@@ -316,4 +317,50 @@ test('CS-04: a flood gets 429 with a Vietnamese message, and the CORS headers st
   assert.equal(last.data.error, 'rate_limited');
   assert.equal(last.data.message, 'Bạn thao tác quá nhanh. Chờ một lát rồi thử lại.');
   assert.equal(last.headers.get('Access-Control-Allow-Origin'), 'http://localhost:8080');
+});
+
+// ---- question answers for the teacher's "cần củng cố" card (store behaviour: store-contract.test.js) ----
+
+const attempt = (nodeId, correct, latencyMs = 5000) => ({ nodeId, correct, latencyMs });
+
+test('attempts: only nodeId, correct and latencyMs per answer; anything else is refused and nothing is stored', async () => {
+  const { ctx, call, open } = setup();
+  const s = await open();
+  const post = (body, client = CLIENT_A) => call('POST', `/api/sessions/${s.code}/attempts/${client}`, { body });
+  const bad = [
+    {},
+    { attempts: [] },
+    { attempts: 'b1-q1' },
+    { attempts: [{ ...attempt('bai-1-lien-xo:b1-q1', true), name: 'Nguyễn Văn A' }] },
+    { attempts: [{ ...attempt('bai-1-lien-xo:b1-q1', true), answerText: 'em nghĩ là…' }] },
+    { attempts: [attempt('bai-1-lien-xo', true)] },
+    { attempts: [attempt('Bai 1:q1', true)] },
+    { attempts: [attempt('bai-1-lien-xo:b1-q1', 'yes')] },
+    { attempts: [attempt('bai-1-lien-xo:b1-q1', true, -1)] },
+    { attempts: [attempt('bai-1-lien-xo:b1-q1', true, 1.5)] },
+    { attempts: Array.from({ length: MAX_ATTEMPTS_PER_REQUEST + 1 }, (_, i) => attempt(`bai-1-lien-xo:q${i}`, true)) }
+  ];
+  for (const body of bad) assert.equal((await post(body)).status, 400, JSON.stringify(body).slice(0, 80));
+  assert.equal((await post({ attempts: [attempt('bai-1-lien-xo:b1-q1', true)] }, 'short')).status, 400);
+  assert.deepEqual((await ctx.store.attemptTotals(s.code)).nodes, []);
+});
+
+test('attempts: unknown session 404, closed session 410; the teacher can still read the card after the class', async () => {
+  const { clock, call, open } = setup();
+  const s = await open();
+  const body = { attempts: [attempt('bai-1-lien-xo:b1-q1', false)] };
+  assert.equal((await call('POST', `/api/sessions/ABCDEF/attempts/${CLIENT_A}`, { body })).status, 404);
+  assert.equal((await call('POST', `/api/sessions/${s.code}/attempts/${CLIENT_A}`, { body })).status, 200);
+  clock.t += SESSION_TTL_MS;
+  assert.equal((await call('POST', `/api/sessions/${s.code}/attempts/${CLIENT_B}`, { body })).status, 410);
+  const w = await call('GET', `/api/sessions/${s.code}/weakness`, { key: s.teacherKey });
+  assert.equal(w.status, 200);
+  assert.equal(w.data.attempts, 1);
+});
+
+test('attempts: GET is not allowed on the answer route, POST is not allowed on the card', async () => {
+  const { call, open } = setup();
+  const s = await open();
+  assert.equal((await call('GET', `/api/sessions/${s.code}/attempts/${CLIENT_A}`)).status, 405);
+  assert.equal((await call('POST', `/api/sessions/${s.code}/weakness`, { key: s.teacherKey, body: {} })).status, 405);
 });

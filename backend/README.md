@@ -12,9 +12,11 @@ Hợp đồng HTTP: [specs/001-classroom-sim-demo/contracts/api.md](../specs/001
 | `dev-server.js` | Máy chủ Node dùng `MemoryStore`, cho chạy trên máy và cho E2E |
 | `migrations/0001_init.sql` | Bảng `sessions`, `answers` |
 | `migrations/0002_session_version.sql` | Cột `sessions.version` và trigger tăng nó mỗi khi có bài gửi (cho ETag/304) |
+| `migrations/0003_attempts.sql` | Bảng `attempts`: lần trả lời đầu của mỗi máy cho mỗi câu ôn luyện (đúng/sai, thời gian), cho thẻ "Nội dung lớp cần củng cố" |
 | `scripts/smoke.mjs` | Kiểm thử nhanh một API đang chạy (wrangler dev hoặc Worker thật): gửi dồn 70 máy cùng lúc, giới hạn 60, 304, CSV, xoá |
 | `wrangler.toml` | Cấu hình Worker, môi trường `staging` / `production`, liên kết D1 |
 | `test/handlers.test.js` | Unit test cho API (`node:test`, không cần phụ thuộc) |
+| `test/store-contract.test.js` | Chạy cùng một bộ kịch bản trên `MemoryStore` và `D1Store` (D1 giả lập bằng `node:sqlite`, áp mọi migration), để SQL thật của D1 cũng được kiểm thử |
 
 ## Chạy trên máy
 
@@ -49,6 +51,8 @@ Smoke test tạo một phiên thật rồi xoá nó khi xong.
 - Mã phiên 6 ký tự (bỏ `0 O 1 I L`), hết hạn sau 12 giờ; tối đa 60 bài mỗi phiên; thân request ≤ 4 KB.
 - Khoá giáo viên 32 ký tự hex chỉ trả về một lần khi mở phiên; máy chủ chỉ lưu SHA-256 của nó.
 - Học sinh ẩn danh: mỗi máy có một `clientId` ngẫu nhiên; gửi lại thì thay bài cũ. Không lưu tên, email hay IP; log của Worker tắt (`observability.enabled = false`).
+- Câu trả lời ôn luyện (`POST /api/sessions/:code/attempts/:clientId`): chỉ nhận đúng ba trường `nodeId`, `correct`, `latencyMs`; trường lạ (tên, câu trả lời tự do) bị từ chối. Chỉ giữ lần chọn đầu của mỗi máy cho mỗi câu. Tối đa 20 câu mỗi lần gửi, 400 câu mỗi máy, 60 máy mỗi phiên; vượt giới hạn thì trả `200` với `stored: 0` để máy không gửi lại.
+- Giáo viên xem tổng hợp câu sai (`GET /api/sessions/:code/weakness`, cần khoá giáo viên), cả sau khi phiên đóng, cho tới khi phiên bị xoá hoặc quá 180 ngày.
 - CSV dùng mã ẩn danh A01, A02…, có BOM cho Excel và chặn công thức (`=`, `+`, `-`, `@`).
 
 ## Triển khai

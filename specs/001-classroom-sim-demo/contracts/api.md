@@ -69,6 +69,37 @@ Response header `ETag: "v<version>-<open 1|0>"`. A request with a matching `If-N
 `304` with no body (the teacher key is still required). The version changes on every answer write,
 so a 304 means nothing changed; the client keeps showing its last summary.
 
+## POST /api/sessions/:code/attempts/:clientId — first answers to review questions (anyone in the session)
+
+Body: 1 to 20 items, each with exactly these three keys (any other key, such as a name, is refused with `400`):
+
+```json
+{ "attempts": [ { "nodeId": "bai-1-lien-xo:q1", "correct": false, "latencyMs": 8400 } ] }
+```
+
+- `nodeId` is `<lessonId>:<questionId>` (`^[a-z0-9-]{1,64}:[A-Za-z0-9_-]{1,64}$`), `correct` a boolean,
+  `latencyMs` an integer ≥ 0 (clamped to 600000).
+- Only the first answer of a device to a question is kept (`INSERT OR IGNORE`, primary key
+  `(session_code, client_id, node_id)`); later answers are ignored, so a student retrying a question
+  does not hide that the class got it wrong.
+- `200 { "ok": true, "stored": <rows added> }`. Past a cap (60 devices per session, 400 answers per
+  device) the answer is still `200` with `stored: 0`, so the client never retries and learns nothing
+  about the other devices. `404/410` if the session is unknown/expired.
+- Stored: session code, the device's random `clientId`, question id, right/wrong, latency, time. No
+  name, IP or free text (migration `0003_attempts.sql`).
+
+## GET /api/sessions/:code/weakness — questions the class gets wrong (teacher)
+
+```json
+{ "code": "K7M2QX", "lessonId": "bai-1-lien-xo", "devices": 3, "attempts": 7,
+  "nodes": [ { "nodeId": "bai-1-lien-xo:q1", "attempts": 3, "wrong": 2, "avgLatencyMs": 7300, "errorRate": 66.7 } ] }
+```
+
+At most 50 nodes, sorted by `errorRate` (percent, one decimal), then more wrong answers, then the
+slower average, then `nodeId`. Readable after the session closes, until it is deleted or purged.
+The teacher card (`TeacherWeaknessCard`) merges the reports of the teacher's recent sessions and
+shows questions with at least 3 answers and at least one wrong.
+
 ## GET /api/sessions/:code/export.csv — anonymous trial data (teacher)
 
 `200 text/csv; charset=utf-8`, UTF-8 BOM, `Content-Disposition: attachment; filename="phien-K7M2QX.csv"`.
@@ -77,10 +108,10 @@ rating_interest, rating_visualize, rating_again, updated_at_iso`. `anonymous_id`
 first-seen order (the stored `clientId` is not exported). Cells are CSV-escaped; a cell starting with
 `= + - @` is prefixed with `'` (spreadsheet formula injection).
 
-## DELETE /api/sessions/:code — delete session and answers (teacher)
+## DELETE /api/sessions/:code — delete session, answers and review attempts (teacher)
 
 `204`.
 
 ## Scheduled (cron `0 3 * * *`)
 
-Deletes sessions with `created_at < now − 180 days` and their answers.
+Deletes sessions with `created_at < now − 180 days`, their answers and their review attempts.

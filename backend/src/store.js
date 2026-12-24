@@ -97,8 +97,47 @@ export class D1Store {
     return results.map(rowToAnswer);
   }
 
+  // Stores one device's question answers in a single statement; an answer the device already gave to a
+  // question is kept (INSERT OR IGNORE: the first pick is the real recall). A new device is refused once the
+  // session has `maxDevices` of them, and a device stops at `maxPerDevice` answers. SQLite reads the cap
+  // subqueries before inserting, so one request can pass a cap by its own size at most (soft caps).
+  // Returns how many answers were stored.
+  async saveAttempts(code, clientId, attempts, createdAt, maxDevices, maxPerDevice) {
+    const rows = JSON.stringify(attempts.map((a) => ({ n: a.nodeId, c: a.correct ? 1 : 0, l: a.latencyMs })));
+    const res = await this.db
+      .prepare(
+        `INSERT OR IGNORE INTO attempts (session_code, client_id, node_id, correct, latency_ms, created_at)
+         SELECT ?1, ?2, json_extract(value, '$.n'), json_extract(value, '$.c'), json_extract(value, '$.l'), ?4
+         FROM json_each(?3)
+         WHERE (EXISTS (SELECT 1 FROM attempts WHERE session_code = ?1 AND client_id = ?2)
+                OR (SELECT COUNT(DISTINCT client_id) FROM attempts WHERE session_code = ?1) < ?5)
+           AND (SELECT COUNT(*) FROM attempts WHERE session_code = ?1 AND client_id = ?2) < ?6`
+      )
+      .bind(code, clientId, rows, createdAt, maxDevices, maxPerDevice)
+      .run();
+    return res.meta.changes;
+  }
+
+  // Per question: answers, wrong answers and the mean answer time; plus the number of devices.
+  async attemptTotals(code) {
+    const [nodes, devices] = await this.db.batch([
+      this.db
+        .prepare(
+          `SELECT node_id, COUNT(*) AS attempts, SUM(1 - correct) AS wrong, CAST(ROUND(AVG(latency_ms)) AS INTEGER) AS avg_latency_ms
+           FROM attempts WHERE session_code = ? GROUP BY node_id`
+        )
+        .bind(code),
+      this.db.prepare('SELECT COUNT(DISTINCT client_id) AS n FROM attempts WHERE session_code = ?').bind(code)
+    ]);
+    return {
+      devices: devices.results[0]?.n ?? 0,
+      nodes: nodes.results.map((r) => ({ nodeId: r.node_id, attempts: r.attempts, wrong: r.wrong, avgLatencyMs: r.avg_latency_ms }))
+    };
+  }
+
   async deleteSession(code) {
     await this.db.batch([
+      this.db.prepare('DELETE FROM attempts WHERE session_code = ?').bind(code),
       this.db.prepare('DELETE FROM answers WHERE session_code = ?').bind(code),
       this.db.prepare('DELETE FROM sessions WHERE code = ?').bind(code)
     ]);
@@ -106,10 +145,10 @@ export class D1Store {
 
   // Deletes sessions created before `ts` (and their answers). Returns the number removed.
   async purgeBefore(ts) {
-    const [, res] = await this.db.batch([
-      this.db
-        .prepare('DELETE FROM answers WHERE session_code IN (SELECT code FROM sessions WHERE created_at < ?)')
-        .bind(ts),
+    const old = 'SELECT code FROM sessions WHERE created_at < ?';
+    const [, , res] = await this.db.batch([
+      this.db.prepare(`DELETE FROM attempts WHERE session_code IN (${old})`).bind(ts),
+      this.db.prepare(`DELETE FROM answers WHERE session_code IN (${old})`).bind(ts),
       this.db.prepare('DELETE FROM sessions WHERE created_at < ?').bind(ts)
     ]);
     return res.meta.changes;
@@ -120,12 +159,14 @@ export class MemoryStore {
   constructor() {
     this.sessions = new Map();
     this.answers = new Map(); // code -> Map(clientId -> answer), insertion-ordered
+    this.attempts = new Map(); // code -> Map(clientId -> Map(nodeId -> { correct, latencyMs, createdAt }))
   }
 
   async createSession(s) {
     if (this.sessions.has(s.code)) return false;
     this.sessions.set(s.code, { ...s, version: 0 });
     this.answers.set(s.code, new Map());
+    this.attempts.set(s.code, new Map());
     return true;
   }
 
@@ -154,9 +195,44 @@ export class MemoryStore {
     return [...(this.answers.get(code)?.values() ?? [])].map((a) => structuredClone(a));
   }
 
+  async saveAttempts(code, clientId, attempts, createdAt, maxDevices, maxPerDevice) {
+    const byClient = this.attempts.get(code);
+    const mine = byClient.get(clientId);
+    if (!mine && byClient.size >= maxDevices) return 0;
+    if (mine && mine.size >= maxPerDevice) return 0;
+    const target = mine ?? new Map();
+    let stored = 0;
+    for (const a of attempts) {
+      if (target.has(a.nodeId)) continue;
+      target.set(a.nodeId, { correct: Boolean(a.correct), latencyMs: a.latencyMs, createdAt });
+      stored += 1;
+    }
+    if (!mine && stored) byClient.set(clientId, target);
+    return stored;
+  }
+
+  async attemptTotals(code) {
+    const byClient = this.attempts.get(code) ?? new Map();
+    const nodes = new Map();
+    for (const answers of byClient.values()) {
+      for (const [nodeId, a] of answers) {
+        const n = nodes.get(nodeId) ?? { nodeId, attempts: 0, wrong: 0, latency: 0 };
+        n.attempts += 1;
+        n.wrong += a.correct ? 0 : 1;
+        n.latency += a.latencyMs;
+        nodes.set(nodeId, n);
+      }
+    }
+    return {
+      devices: byClient.size,
+      nodes: [...nodes.values()].map(({ latency, ...n }) => ({ ...n, avgLatencyMs: Math.round(latency / n.attempts) }))
+    };
+  }
+
   async deleteSession(code) {
     this.sessions.delete(code);
     this.answers.delete(code);
+    this.attempts.delete(code);
   }
 
   async purgeBefore(ts) {

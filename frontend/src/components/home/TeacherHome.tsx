@@ -67,7 +67,7 @@ export function TeacherHome() {
         )}
       </nav>
 
-      <TeacherWeaknessCard />
+      <TeacherWeaknessCard lessons={lessons} />
 
       <Library
         lessons={lessons}
