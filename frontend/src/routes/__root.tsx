@@ -1,4 +1,4 @@
-import { Link, Outlet, createRootRoute, useNavigate, useRouterState } from '@tanstack/react-router';
+import { Link, Outlet, createRootRoute, useNavigate, useRouterState, type NotFoundRouteProps } from '@tanstack/react-router';
 import { HelpCircle } from 'lucide-react';
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { currentUser, logout } from '../lib/auth';
@@ -17,6 +17,8 @@ const LazyTeacherUiWalkthrough = lazy(() =>
 const LazyDevDebugHud = lazy(() =>
   import('../components/DevDebugHud').then((m) => ({ default: m.DevDebugHud }))
 );
+// The 404 page has its own chunk (and CSS): it never weighs on the first load.
+const LazyNotFoundPage = lazy(() => import('../components/not-found/NotFoundPage'));
 const LazyDeviceBenchmarkPanel = lazy(() =>
   import('../features/benchmark/DeviceBenchmarkPanel').then((m) => ({ default: m.DeviceBenchmarkPanel }))
 );
@@ -286,12 +288,11 @@ function CinematicTransition() {
   );
 }
 
-function NotFound() {
+/** Any unknown path, and `notFound()` thrown by a loader (a lesson id that does not exist). */
+function NotFound({ data }: NotFoundRouteProps) {
   return (
-    <main className="mx-auto max-w-xl px-4 py-16 text-center">
-      <h1 className="t-2xl font-semibold">Không tìm thấy trang</h1>
-      <p className="mt-2 muted">Đường dẫn này không còn hoặc chưa đúng.</p>
-      <Link to="/" className="btn btn-primary mt-6">Về trang đăng nhập</Link>
-    </main>
+    <Suspense fallback={<main id="view-not-found" className="app-view nf-loading" aria-busy="true" />}>
+      <LazyNotFoundPage data={data} />
+    </Suspense>
   );
 }

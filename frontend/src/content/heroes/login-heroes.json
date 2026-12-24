@@ -1,0 +1,148 @@
+{
+  "status": "draft_needs_hitl",
+  "verifiedByHitl": false,
+  "note": "Các mốc đối chiếu với phần mở đầu bài Wikipedia tiếng Việt (nguồn bậc C), chưa qua chuyên gia duyệt. Ảnh từ Wikimedia Commons, cắt khung 3:4 bằng scripts/login-heroes/photos.mjs.",
+  "heroes": [
+    {
+      "id": "ho-chi-minh",
+      "honorific": "Chủ tịch",
+      "name": "Hồ Chí Minh",
+      "life": "1890–1969",
+      "war": "chong-phap",
+      "year": 1946,
+      "deed": "Ra Lời kêu gọi toàn quốc kháng chiến chống thực dân Pháp",
+      "factSource": "https://vi.wikipedia.org/wiki/L%E1%BB%9Di_k%C3%AAu_g%E1%BB%8Di_to%C3%A0n_qu%E1%BB%91c_kh%C3%A1ng_chi%E1%BA%BFn",
+      "photo": {
+        "caption": "Chân dung Chủ tịch Hồ Chí Minh, khoảng năm 1946–1947",
+        "author": "Không rõ tác giả",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_-_1946_Portrait.jpg"
+      }
+    },
+    {
+      "id": "tran-van-on",
+      "name": "Trần Văn Ơn",
+      "life": "1931–1950",
+      "war": "chong-phap",
+      "year": 1950,
+      "deed": "Học sinh trường Pétrus Ký, hy sinh trong cuộc biểu tình ngày 9-1-1950 ở Sài Gòn",
+      "factSource": "https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_%C6%A0n",
+      "photo": {
+        "caption": "Tượng Trần Văn Ơn, công viên Bách Tùng Diệp, Thành phố Hồ Chí Minh",
+        "author": "Phương Huy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4ng_vi%C3%AAn_B%C3%A1ch_T%C3%B9ng_Di%E1%BB%87p,_th12n2021_(t%C6%B0%E1%BB%A3ng_Tr%E1%BA%A7n_V%C4%83n_%C6%A0n)_(3).jpg"
+      }
+    },
+    {
+      "id": "la-van-cau",
+      "name": "La Văn Cầu",
+      "life": "1931–2026",
+      "war": "chong-phap",
+      "year": 1950,
+      "deed": "Chỉ huy tổ bộc phá trong trận Đông Khê, Chiến dịch Biên giới 1950",
+      "factSource": "https://vi.wikipedia.org/wiki/La_V%C4%83n_C%E1%BA%A7u",
+      "photo": {
+        "caption": "Anh hùng La Văn Cầu năm 2009",
+        "author": "Lương Văn Phúc",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lavancau.jpg"
+      }
+    },
+    {
+      "id": "vo-thi-sau",
+      "name": "Võ Thị Sáu",
+      "life": "1933–1952",
+      "war": "chong-phap",
+      "year": 1952,
+      "deed": "Nữ du kích, bị thực dân Pháp xử bắn tại Côn Đảo ngày 23-1-1952",
+      "factSource": "https://vi.wikipedia.org/wiki/V%C3%B5_Th%E1%BB%8B_S%C3%A1u",
+      "photo": {
+        "caption": "Chân dung Võ Thị Sáu, trước năm 1952",
+        "author": "Không rõ tác giả",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_V%C3%B5_Th%E1%BB%8B_S%C3%A1u.jpg"
+      }
+    },
+    {
+      "id": "be-van-dan",
+      "name": "Bế Văn Đàn",
+      "life": "1931–1953",
+      "war": "chong-phap",
+      "year": 1953,
+      "deed": "Hy sinh khi cùng đơn vị chốt giữ Mường Pồn, mở đầu chiến dịch Đông Xuân 1953–1954",
+      "factSource": "https://vi.wikipedia.org/wiki/B%E1%BA%BF_V%C4%83n_%C4%90%C3%A0n",
+      "photo": {
+        "caption": "Bế Văn Đàn, ảnh tư liệu năm 1953",
+        "author": "Không rõ tác giả",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%BF_V%C4%83n_%C4%90%C3%A0n.jpg"
+      }
+    },
+    {
+      "id": "vo-nguyen-giap",
+      "honorific": "Đại tướng",
+      "name": "Võ Nguyên Giáp",
+      "life": "1911–2013",
+      "war": "chong-phap",
+      "year": 1954,
+      "deed": "Tổng Tư lệnh, chỉ huy chiến dịch Điện Biên Phủ năm 1954",
+      "factSource": "https://vi.wikipedia.org/wiki/V%C3%B5_Nguy%C3%AAn_Gi%C3%A1p",
+      "photo": {
+        "caption": "Đại tướng Võ Nguyên Giáp, năm 1957",
+        "author": "Không rõ tác giả",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Mr._Vo_Nguyen_Giap.jpg"
+      }
+    },
+    {
+      "id": "nguyen-thi-dinh",
+      "name": "Nguyễn Thị Định",
+      "life": "1920–1992",
+      "war": "chong-my",
+      "year": 1960,
+      "deed": "Chỉ đạo Đồng khởi Bến Tre; sau là Phó Tư lệnh Quân Giải phóng miền Nam",
+      "factSource": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_%C4%90%E1%BB%8Bnh",
+      "photo": {
+        "caption": "Nguyễn Thị Định, cắt từ một ảnh chụp chung in năm 1976",
+        "author": "Wojskowa Agencja Fotograficzna",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Nguyen_Thi_Dinh.jpg"
+      }
+    },
+    {
+      "id": "nguyen-van-troi",
+      "name": "Nguyễn Văn Trỗi",
+      "life": "1940–1964",
+      "war": "chong-my",
+      "year": 1964,
+      "deed": "Chiến sĩ biệt động Sài Gòn, hy sinh ngày 15-10-1964",
+      "factSource": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Tr%E1%BB%97i",
+      "photo": {
+        "caption": "Tượng đài Nguyễn Văn Trỗi, Quận 3, Thành phố Hồ Chí Minh",
+        "author": "Phương Huy",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_Nguy%E1%BB%85n_V%C4%83n_Tr%E1%BB%97i_t%E1%BA%A1i_qu%E1%BA%ADn_3.JPG"
+      }
+    },
+    {
+      "id": "dang-thuy-tram",
+      "honorific": "Bác sĩ",
+      "name": "Đặng Thùy Trâm",
+      "life": "1942–1970",
+      "war": "chong-my",
+      "year": 1970,
+      "deed": "Phụ trách bệnh xá Đức Phổ, Quảng Ngãi; nhật ký của chị được xuất bản năm 2005",
+      "factSource": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Th%C3%B9y_Tr%C3%A2m",
+      "photo": {
+        "caption": "Tượng Đặng Thùy Trâm",
+        "author": "Thái Nhi (Wikipedia tiếng Việt)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dang_Thuy_Tram.jpg"
+      }
+    }
+  ]
+}

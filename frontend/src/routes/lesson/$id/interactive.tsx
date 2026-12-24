@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { requireUser } from '../../../lib/guards';
-import { getLesson, isVisibleForStudent } from '../../../lib/storage';
+import { lessonOr404, requireUser } from '../../../lib/guards';
+import { isVisibleForStudent } from '../../../lib/storage';
 import { getJoined } from '../../../lib/class-session';
 import { LessonHidden } from '../../../components/LessonPage';
 import { StageLoop } from '../../../components/StageLoop';
@@ -8,7 +8,7 @@ import { StageLoop } from '../../../components/StageLoop';
 export const Route = createFileRoute('/lesson/$id/interactive')({
   validateSearch: (search: Record<string, unknown>): { step?: number } => (Number(search.step) >= 1 ? { step: Number(search.step) } : {}),
   beforeLoad: requireUser(),
-  loader: ({ params }) => getLesson(params.id),
+  loader: ({ params }) => lessonOr404(params.id),
   component: InteractiveRoute
 });
 
