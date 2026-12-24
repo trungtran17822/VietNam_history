@@ -16,13 +16,11 @@ test('public exhibition links to role-based classroom sign-in', async ({ page })
   if (page.viewportSize().width <= 800) await page.getByRole('button', { name: 'Mở menu' }).click();
   await page.getByRole('link', { name: 'Vào lớp học', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Vào lớp học' })).toBeVisible();
-  await page.getByRole('radio', { name: 'Học sinh', exact: true }).check();
-  await page.getByRole('button', { name: 'Điền tài khoản mẫu' }).click();
-  await page.getByRole('button', { name: 'Đăng nhập với vai trò học sinh' }).click();
+  await page.getByRole('button', { name: /^Học sinh/ }).click();
   await expect(page).toHaveURL(/\/classroom\.html#\/student$/);
   // The page heading, not the login curtain's title: on low graphics (SwiftShader here) pages swap without a
   // view transition, so the curtain is still up when the page heading appears.
-  await expect(page.getByRole('heading', { name: 'Bài đã học', level: 1 })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Bài học', level: 1 })).toBeVisible();
   await expect(page.locator('#cinematic-transition')).not.toHaveClass(/active/);
   await expect(page.getByRole('button', { name: 'Tài khoản học sinh' })).toBeVisible();
 });
@@ -32,8 +30,12 @@ test('old atlas URL stays usable when opened from the homepage', async ({ page }
   await expect(page.locator('.hero-title')).toBeVisible();
   await page.evaluate(() => { location.hash = '/atlas?place=truong-sa'; });
   await expect(page.getByRole('heading', { name: 'Vào lớp học' })).toBeVisible();
+  // The account form is folded under the one-tap buttons.
+  await page.getByText('Đăng nhập bằng tài khoản').click();
+  await page.getByRole('radio', { name: 'Học sinh', exact: true }).check();
+  await page.getByRole('radio', { name: 'Giáo viên', exact: true }).check();
   await page.getByRole('button', { name: 'Điền tài khoản mẫu' }).click();
-  await page.locator('#btn-submit-login').click();
+  await page.getByRole('button', { name: 'Đăng nhập với vai trò giáo viên' }).click();
   await expect(page).toHaveURL(/\/classroom\.html#\/atlas\?place=truong-sa$/);
 });
 

@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import teacherRouteSrc from '../routes/teacher.tsx?raw';
+import teacherRouteSrc from '../components/home/TeacherHome.tsx?raw';
 import editRouteSrc from '../routes/lesson/$id/edit.tsx?raw';
 import editorSrc from '../components/Editor.tsx?raw';
 import intakeStepSrc from '../components/teacher-draft/AutoDraftIntakeStep.tsx?raw';
@@ -299,7 +299,7 @@ Nguyễn Huệ chọn khúc sông từ Rạch Gầm đến Xoài Mút để bố
   it('unifies teacher dashboard to a single create button, locks Publish on blockers, lazy-loads 3-step HITL UI and enforces zero backdrop-blur & zero emojis', () => {
     // 1. Teacher dashboard has ONLY 1 create button (#btn-create-lesson) and NO duplicate dropdown/buttons
     expect(teacherRouteSrc).toContain('id="btn-create-lesson"');
-    expect(teacherRouteSrc).toContain('Tạo bài giảng mới');
+    expect(teacherRouteSrc).toContain('Tạo bài mới');
     expect(teacherRouteSrc).not.toMatch(/Tạo từ tư liệu|Tạo bài nháp từ tư liệu|Bài giảng trống|btn-open-content-intake/);
     expect(teacherRouteSrc).toContain('overflow-x-clip');
 

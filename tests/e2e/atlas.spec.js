@@ -118,8 +118,7 @@ test('atlas: any id opens a modal; unknown id does not crash', async ({ page }) 
 
 test('atlas: a shared link opens its place after signing in', async ({ page }) => {
   await page.goto('/#/atlas?place=truong-sa');
-  await page.getByRole('button', { name: 'Điền tài khoản mẫu' }).click();
-  await page.locator('#btn-submit-login').click();
+  await page.locator('#btn-quick-teacher').click();
   // A fast device can finish the transition before Playwright clicks Skip.
   await page.locator('#btn-skip-transition').click({ timeout: 2500 }).catch(() => {});
   await expect(page).toHaveURL(/#\/atlas\?place=truong-sa$/);

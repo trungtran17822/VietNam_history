@@ -188,6 +188,11 @@ export type LessonProgress = { progress: number; chapter: number };
 export const getLessonProgress = (lessonId: string) => read<LessonProgress>(`history_lesson_progress_${lessonId}`, { progress: 0, chapter: 0 });
 export const saveLessonProgress = (lessonId: string, value: LessonProgress) => write(`history_lesson_progress_${lessonId}`, value);
 
+// The lesson this device opened last: the dashboards offer it as "Học tiếp" / "Tiết tiếp theo".
+const LAST_LESSON_KEY = 'history_last_lesson';
+export const rememberLastLesson = (lessonId: string) => write(LAST_LESSON_KEY, lessonId);
+export const getLastLessonId = () => read<string | null>(LAST_LESSON_KEY, null);
+
 export type StudentRun = SimulationResult & { timestamp: string };
 
 export function saveStudentRun(lessonId: string, run: SimulationResult) {

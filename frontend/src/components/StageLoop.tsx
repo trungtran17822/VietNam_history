@@ -6,10 +6,12 @@ import { useDirection, useIndicator } from '../lib/use-motion';
 import type { Role } from '../lib/auth';
 import { calculate, generateExplanation, originalChoices, type Choices } from '../lib/engine';
 import { isConfigured } from '../lib/class-session';
+import { togglePresentation } from '../lib/prefs';
+import { stepKeyDelta } from '../lib/stage-keys';
 import { comparisonRows } from '../lib/comparison';
 import { isTimelineMode, usesOpinionSummary } from '../lib/lesson-schema';
 import { chapterAt, sectionProgress } from '../lib/timeline';
-import { getQuizAnswers, saveStudentRun, type AppLesson } from '../lib/storage';
+import { getQuizAnswers, rememberLastLesson, saveStudentRun, type AppLesson } from '../lib/storage';
 import { ClassPanel, Survey, submitChoices, submitQuizAnswers, surveyVisible } from './ClassPanel';
 import { OpinionSummary } from './OpinionSummary';
 import { QuizQuestions } from './QuizQuestions';
@@ -32,6 +34,7 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
   // class's own answers (OpinionSummary) instead of a comparison.
   const STEPS = stepNames(timeline).map((name, i) => (i === 4 && !hasVariables ? 'Tổng kết ý kiến' : name));
   const rows = comparisonRows(lesson);
+  useEffect(() => rememberLastLesson(lesson.id), [lesson.id]);
   const clampStep = (n: number) => {
     const step = Math.min(hasVariables ? 6 : 5, Math.max(1, Math.round(n) || 1));
     return !hasVariables && step === 4 ? 5 : step;
@@ -80,6 +83,25 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
   }, [toast]);
 
   const goTo = (n: number) => setStep(clampStep(n));
+
+  // A presentation clicker sends PageDown / PageUp: next / previous step (closed steps are skipped).
+  // Teachers only: for a student PageDown keeps scrolling the page.
+  useEffect(() => {
+    if (role !== 'teacher') return;
+    const onKey = (e: KeyboardEvent) => {
+      const delta = stepKeyDelta(e);
+      if (!delta) return;
+      e.preventDefault();
+      setStep((current) => {
+        let next = current + delta;
+        while (next >= 1 && next <= 6 && next > 3 && next !== 5 && !hasVariables) next += delta;
+        return next < 1 || next > 6 ? current : clampStep(next);
+      });
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hasVariables, role]);
   const goOpinion = async () => {
     const line = role === 'student' ? await submitQuizAnswers(lesson, getQuizAnswers(lesson.id), startedAt) : { text: '', tone: '' };
     goTo(5);
@@ -101,7 +123,14 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
     <main id="view-lesson-detail" className="app-view active mx-auto max-w-[90rem] px-4 pb-12 pt-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <Link to="/lesson/$id" params={{ id: lesson.id }} id="btn-back-from-6stages" className="btn btn-quiet btn-sm -ml-2"><Icon name="back" /> Về trang bài học</Link>
-        <p className="t-sm muted">{lesson.era}</p>
+        <div className="flex items-center gap-2">
+          <p className="t-sm muted">{lesson.era}</p>
+          {role === 'teacher' && (
+            <button type="button" id="btn-present-6stages" className="btn btn-secondary btn-sm" onClick={() => togglePresentation()} title="Chiếu toàn màn hình · PageDown/PageUp để chuyển bước · Esc để thoát">
+              <Icon name="screen" /> Chiếu
+            </button>
+          )}
+        </div>
       </div>
       <h1 className="classroom-stage-title">{lesson.title}</h1>
 

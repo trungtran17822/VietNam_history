@@ -153,3 +153,15 @@ test('lesson without variables explains it, blocks stages 4 and 6 and offers the
   await expect(page.locator('#screen-opinion-summary')).toContainText('ý kiến thảo luận minh họa');
   await expect(page.locator('body')).toContainText('Nội dung minh họa, chưa được chuyên gia duyệt');
 });
+
+test('a presentation clicker (PageDown / PageUp) moves between the six steps', async ({ page }) => {
+  await login(page, 'teacher');
+  await openLoop(page);
+  const active = page.locator('.lesson-stepper .step-node.active');
+  await page.keyboard.press('PageDown');
+  await expect(active).toHaveAttribute('data-step', '2');
+  await page.keyboard.press('PageDown');
+  await expect(active).toHaveAttribute('data-step', '3');
+  await page.keyboard.press('PageUp');
+  await expect(active).toHaveAttribute('data-step', '2');
+});

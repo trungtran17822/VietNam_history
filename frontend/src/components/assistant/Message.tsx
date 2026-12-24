@@ -8,8 +8,8 @@ import { MIN_THINKING_MS, pacedLength, safeCut } from '../../lib/stream-pacer';
 import { TEACHER_HELP_TOPICS } from '../../lib/teacher-help';
 
 const pageLabels: Record<string, string> = {
-  '/teacher': 'Quản lý bài giảng', '/guide': 'Hướng dẫn', '/atlas': 'Atlas Việt Nam',
-  '/copilot': 'Trợ lý soạn bài & ra đề', '/review': 'Tổng hợp & Luyện đề', '/practice': 'Luyện đề',
+  '/teacher': 'Bài giảng', '/guide': 'Hướng dẫn', '/atlas': 'Atlas Việt Nam',
+  '/copilot': 'Trợ lý soạn bài & ra đề', '/review': 'Ôn luyện', '/practice': 'Luyện đề',
   '/lesson/$id': 'Bài giảng', '/lesson/$id/edit': 'Soạn bài', '/lesson/$id/preview': 'Xem trước bài giảng',
   '/lesson/$id/interactive': 'Tiến trình trên lớp',
 };

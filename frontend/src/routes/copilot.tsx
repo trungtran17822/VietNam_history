@@ -241,7 +241,7 @@ function TeacherCopilotPage() {
       <div className="no-print flex flex-wrap items-start justify-between gap-4">
         <div>
           <Link to="/teacher" className="btn btn-quiet btn-sm -ml-2 no-underline">
-            <Icon name="back" /> Quay lại Quản lý bài giảng
+            <Icon name="back" /> Quay lại Bài giảng
           </Link>
           <h1 className="mt-1 font-heading text-3xl font-bold text-[#0A2920]">Trợ lý soạn bài &amp; ra đề</h1>
           <p className="mt-1 text-sm muted">

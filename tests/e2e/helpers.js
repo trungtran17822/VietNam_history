@@ -4,9 +4,8 @@ const PILOT = 'ngoc-hoi-ha-hoi-1789';
 
 async function login(page, role = 'teacher') {
   await page.goto('/classroom.html');
-  if (role === 'student') await page.click('#tab-login-student');
-  await page.getByRole('button', { name: 'Điền tài khoản mẫu' }).click();
-  await page.click('#btn-submit-login');
+  // One tap per role (demo accounts); the account form is tested in landing.spec.
+  await page.click(`#btn-quick-${role}`);
   // Skip the post-login animation if still active; ignore if it already finished/detached.
   try {
     await page.locator('#btn-skip-transition').click({ timeout: 2500 });

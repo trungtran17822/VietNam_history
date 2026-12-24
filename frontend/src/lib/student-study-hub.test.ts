@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import rootSrc from '../routes/__root.tsx?raw';
-import studentSrc from '../routes/student.tsx?raw';
+import studentSrc from '../components/home/StudentHome.tsx?raw';
 import reviewSrc from '../routes/review.tsx?raw';
 import {
   STUDY_HUB_TABS,
@@ -279,9 +279,9 @@ describe('Student Study Hub — 4-Milestone Exam Generator, 5-Exam Quota & Reten
     });
 
     expect(studentNav).toEqual([
-      { to: '/student', label: 'Bài đã học' },
-      { to: '/atlas', label: 'Atlas Việt Nam' },
-      { to: '/review', label: 'Tổng hợp & Luyện đề' }
+      { to: '/student', label: 'Bài học' },
+      { to: '/atlas', label: 'Atlas' },
+      { to: '/review', label: 'Ôn luyện' }
     ]);
     expect(studentNav.some((item) => /Ôn tập( nhanh)? 5 phút/i.test(item.label))).toBe(false);
 
@@ -291,9 +291,9 @@ describe('Student Study Hub — 4-Milestone Exam Generator, 5-Exam Quota & Reten
       enableTeacherCopilot: true
     });
     expect(teacherNav.map((item) => item.label)).toEqual([
-      'Quản lý bài giảng',
-      'Atlas Việt Nam',
-      'Tổng hợp & Luyện đề',
+      'Bài giảng',
+      'Atlas',
+      'Ôn luyện',
       'Trợ lý soạn bài',
       'Hướng dẫn'
     ]);

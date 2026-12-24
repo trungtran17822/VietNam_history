@@ -1,4 +1,4 @@
-import { Link, Outlet, createRootRoute, useNavigate, useRouterState } from '@tanstack/react-router';
+import { Link, Outlet, createRootRoute, useNavigate, useRouterState, type NotFoundRouteProps } from '@tanstack/react-router';
 import { HelpCircle } from 'lucide-react';
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { currentUser, logout } from '../lib/auth';
@@ -17,6 +17,8 @@ const LazyTeacherUiWalkthrough = lazy(() =>
 const LazyDevDebugHud = lazy(() =>
   import('../components/DevDebugHud').then((m) => ({ default: m.DevDebugHud }))
 );
+// The 404 page has its own chunk (and CSS): it never weighs on the first load.
+const LazyNotFoundPage = lazy(() => import('../components/not-found/NotFoundPage'));
 const LazyDeviceBenchmarkPanel = lazy(() =>
   import('../features/benchmark/DeviceBenchmarkPanel').then((m) => ({ default: m.DeviceBenchmarkPanel }))
 );
@@ -149,7 +151,7 @@ function Header() {
             <img src={LOGO} alt="" width={40} height={40} className="h-10 w-10 shrink-0 object-contain" />
             <span className="font-heading text-xl font-bold whitespace-nowrap text-[#e8c26b]">Chạm Sử</span>
           </Link>
-          <nav ref={navRef} className="hdr-nav ind-host ind-pill ml-2 hidden items-center gap-1 min-[78rem]:flex" aria-label="Điều hướng chính">
+          <nav ref={navRef} className="hdr-nav ind-host ind-pill ml-2 hidden items-center gap-1 min-[68rem]:flex" aria-label="Điều hướng chính">
             {desktopNav.map((item) => (
               <Link
                 key={item.to}
@@ -186,16 +188,16 @@ function Header() {
               </button>
             )}
             <div ref={toolsRef}>
-            {/* Below 78rem the main nav lives in this menu, so it must look like a menu (☰ "Menu"), not like settings. */}
+            {/* Below 68rem the main nav lives in this menu, so it must look like a menu (☰ "Menu"), not like settings. */}
             <button type="button" className="header-tool" aria-label="Menu và tuỳ chọn" title="Menu và tuỳ chọn" aria-expanded={menu === 'tools'} aria-haspopup="true" onClick={() => setMenu(menu === 'tools' ? null : 'tools')}>
-              <span className="inline-flex min-[78rem]:hidden"><Icon name="menu" /></span>
-              <span className="hidden min-[78rem]:inline-flex"><Icon name="sliders" /></span>
-              <span className="hidden sm:inline min-[78rem]:hidden">Menu</span>
-              <span className="hidden min-[78rem]:inline">Tuỳ chọn</span>
+              <span className="inline-flex min-[68rem]:hidden"><Icon name="menu" /></span>
+              <span className="hidden min-[68rem]:inline-flex"><Icon name="sliders" /></span>
+              <span className="hidden sm:inline min-[68rem]:hidden">Menu</span>
+              <span className="hidden min-[68rem]:inline">Tuỳ chọn</span>
             </button>
             {toolsMenu.present && (
               <div className="menu-popover" role="menu" data-state={toolsMenu.closing ? 'closing' : 'open'}>
-                <div className="min-[78rem]:hidden">
+                <div className="min-[68rem]:hidden">
                   {nav.map((item) => (
                     <Link
                       key={item.to}
@@ -286,12 +288,11 @@ function CinematicTransition() {
   );
 }
 
-function NotFound() {
+/** Any unknown path, and `notFound()` thrown by a loader (a lesson id that does not exist). */
+function NotFound({ data }: NotFoundRouteProps) {
   return (
-    <main className="mx-auto max-w-xl px-4 py-16 text-center">
-      <h1 className="t-2xl font-semibold">Không tìm thấy trang</h1>
-      <p className="mt-2 muted">Đường dẫn này không còn hoặc chưa đúng.</p>
-      <Link to="/" className="btn btn-primary mt-6">Về trang đăng nhập</Link>
-    </main>
+    <Suspense fallback={<main id="view-not-found" className="app-view nf-loading" aria-busy="true" />}>
+      <LazyNotFoundPage data={data} />
+    </Suspense>
   );
 }
