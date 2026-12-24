@@ -19,6 +19,7 @@
     "smoke": "node backend/scripts/smoke.mjs https://sv-class-api.suviet.workers.dev https://vietnam-history-eight.vercel.app",
     "deploy": "npm run check && npm run test:unit && npm run deploy:backend && npm run smoke && npm run deploy:frontend",
     "atlas:build": "node scripts/atlas/build-boundaries.mjs && node scripts/atlas/build-terrain.mjs && node scripts/atlas/build-relief.mjs && node scripts/atlas/build-landmarks.mjs",
+    "curriculum:build": "node scripts/curriculum/build.mjs",
     "audit:grounding": "node scripts/check-lesson-grounding.mjs",
     "audit:quotes": "node scripts/verify-all-quotes.mjs",
     "audit:mc": "node scripts/stats-mc-distribution.mjs",

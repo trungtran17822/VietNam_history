@@ -1,6 +1,7 @@
 import type {
   CompiledAtlas,
   CompiledLesson,
+  CurriculumMap,
   KnowledgeGraph,
   PracticeBank,
   RubricBank,
@@ -12,6 +13,12 @@ const compiledLessonRevisions = import.meta.glob<number | undefined>(
   '../../../content/compiled/lessons/*.json',
   { import: 'revision', eager: true }
 );
+
+// SHA-256 of every compiled file (`scripts/generate-checksums.mjs`, part of `verify:content`): a few KB, read eagerly so
+// storage can tell when a bundled lesson changed even if nobody bumped its `revision`.
+const compiledChecksums = Object.values(
+  import.meta.glob<Record<string, { sha256: string }>>('../../../content/compiled/manifest-checksums.json', { import: 'files', eager: true })
+)[0] ?? {};
 
 const idFromPath = (filePath: string): string =>
   filePath.split('/').pop()!.replace(/\.json$/, '');
@@ -30,6 +37,7 @@ let atlasCache: CompiledAtlas | null = null;
 let rubricsCache: RubricBank | null = null;
 let graphCache: KnowledgeGraph | null = null;
 let practiceBankCache: PracticeBank | null = null;
+let curriculumCache: CurriculumMap | null = null;
 
 async function fetchCompiledJson<T>(relPath: string): Promise<T> {
   const base = (import.meta.env.BASE_URL || './').replace(/\/?$/, '/');
@@ -74,6 +82,11 @@ export function getBundledLessonRevision(id: string): number {
   const match = pathForId(id);
   if (!match) return 1;
   return compiledLessonRevisions[match] ?? 1;
+}
+
+/** SHA-256 of a compiled lesson file, or null when the checksum list does not know it. */
+export function getBundledLessonChecksum(id: string): string | null {
+  return compiledChecksums[`lessons/${id}.json`]?.sha256 ?? null;
 }
 
 /** Lazily load a compiled lesson contract from `compiled/lessons/<id>.json`. */
@@ -154,4 +167,16 @@ export async function loadCompiledPracticeBank(): Promise<PracticeBank> {
     practiceBankCache = mod.default as unknown as PracticeBank;
   }
   return practiceBankCache;
+}
+
+/** Lazily load the curriculum map (Ministry programmes + textbook tables of contents, no lesson text). */
+export async function loadCompiledCurriculum(): Promise<CurriculumMap> {
+  if (curriculumCache) return curriculumCache;
+  if (import.meta.env.PROD) {
+    curriculumCache = await fetchCompiledJson<CurriculumMap>('curriculum.json');
+  } else {
+    const mod = await import('@content/compiled/curriculum.json');
+    curriculumCache = mod.default as unknown as CurriculumMap;
+  }
+  return curriculumCache;
 }

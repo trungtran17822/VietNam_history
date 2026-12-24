@@ -42,6 +42,7 @@ const REQUIRED_SCHEMA_FILES = [
   'rubric.schema.ts',
   'telemetry.schema.ts',
   'practice.schema.ts',
+  'curriculum.schema.ts',
   'index.ts'
 ];
 
@@ -439,6 +440,24 @@ if (fs.existsSync(practiceBankPath)) {
         if (!Array.isArray(q.options) || !q.options.some((o) => o.id === q.correctOptionId)) {
           fail(`practice-bank.json: question "${q.id}" correctOptionId not found in options[]`);
         }
+      }
+    }
+  }
+}
+
+// 1F. Validate compiled curriculum.json if present (full shape: frontend/src/lib/curriculum.test.ts)
+const curriculumPath = path.join(compiledDir, 'curriculum.json');
+if (fs.existsSync(curriculumPath)) {
+  const curriculum = readJson(curriculumPath, 'compiled curriculum');
+  if (curriculum) {
+    const topicIds = new Set((curriculum.grades ?? []).flatMap((g) => (g.topics ?? []).map((t) => t.id)));
+    if (!topicIds.size || !curriculum.books?.length) fail('curriculum.json: grades[] topics and books[] must be non-empty');
+    for (const lesson of (curriculum.books ?? []).flatMap((b) => b.lessons ?? [])) {
+      for (const id of lesson.appLessonIds ?? []) {
+        if (!compiledLessons.has(id)) fail(`curriculum.json: "${lesson.id}" references unknown lessonId "${id}"`);
+      }
+      for (const id of lesson.topicIds ?? []) {
+        if (!topicIds.has(id)) fail(`curriculum.json: "${lesson.id}" references unknown topic "${id}"`);
       }
     }
   }

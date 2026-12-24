@@ -145,8 +145,78 @@ html:active-view-transition-type(back)::view-transition-new(page) { animation: v
 /* Loading bar: a soft glow at its head so it reads on the lacquer header too. */
 .route-progress { box-shadow: 0 0 8px color-mix(in srgb, var(--color-action) 55%, transparent); }
 
+/* Interaction layers stay inside controls without clipping the control's outline or menu. */
+.ripple-layer {
+  position: absolute; inset: 0; border-radius: inherit; overflow: hidden; pointer-events: none;
+}
+.ripple {
+  position: absolute; border-radius: 50%; background: currentColor; opacity: 0;
+  animation: press-ripple 450ms ease-out backwards; will-change: transform, opacity;
+}
+@keyframes press-ripple {
+  from { transform: scale(0); opacity: .22; }
+  to { transform: scale(1); opacity: 0; }
+}
+
+@keyframes selection-pop {
+  from { transform: scale(.97); }
+  60% { transform: scale(1.02); }
+  to { transform: scale(1); }
+}
+html.interaction-motion:not([data-motion="lite"]) :is(
+  .variable-option:has(> input:checked), .rating-pill:has(> input:checked),
+  [role="radio"][aria-checked="true"], .study-choice[aria-pressed="true"],
+  .lg-role[data-selected="true"], .step-node.complete
+) { animation: selection-pop 260ms var(--ease-spring) backwards; }
+@keyframes check-in { from { transform: scale(.5); opacity: 0; } }
+html.interaction-motion:not([data-motion="lite"]) .choice-check {
+  animation: check-in 180ms var(--ease) backwards;
+}
+
+@keyframes content-rise { from { opacity: 0; translate: 0 6px; } }
+.interaction-motion :is(.lg-account, .disclosure)[open] > :not(summary) {
+  animation: content-rise 200ms var(--ease) backwards;
+}
+@supports (animation-timeline: view()) {
+  html.interaction-motion:not([data-motion="lite"]) .reveal {
+    animation: content-rise auto linear backwards;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+}
+
+.interaction-motion .lesson-cover { transition: opacity 200ms var(--ease), scale 500ms var(--ease); }
+.interaction-motion .lesson-cover[data-loaded="false"] { opacity: 0; }
+.interaction-motion .lesson-cover[data-cached] { transition-property: scale; }
+
+/* The incoming connector sits in the 6 px gap between steps (row layout only; below 641 px the steps are a grid),
+   outside their text and hit areas. */
+@media (min-width: 641px) {
+  .interaction-motion .step-node { position: relative; }
+  .interaction-motion .step-node + .step-node::before {
+    content: ""; position: absolute; right: 100%; top: 50%; width: 6px; height: 2px; margin-top: -1px;
+    pointer-events: none; background: var(--color-ok); transform-origin: left;
+    transform: scaleX(0); transition: transform 260ms var(--ease);
+  }
+  .interaction-motion .step-node + :is(.step-node.complete, .step-node.active)::before { transform: scaleX(1); }
+}
+
+@keyframes busy-turn { to { transform: rotate(1turn); } }
+.interaction-motion button[aria-busy="true"]::after {
+  content: ""; display: inline-block; flex: none; width: .85em; height: .85em;
+  border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%;
+  animation: busy-turn 750ms linear infinite;
+}
+
 /* ---------------------------------------------------------------- Reduced motion */
 @media (prefers-reduced-motion: reduce) {
+  .ripple, .interaction-motion button[aria-busy="true"]::after { display: none; }
+  :is(.ripple, .choice-check, .variable-option, .rating-pill, [role="radio"], .study-choice,
+      .lg-role, .step-node.complete, .reveal),
+  :is(.lg-account, .disclosure)[open] > :not(summary),
+  button[aria-busy="true"]::after { animation: none !important; }
+  .interaction-motion .lesson-cover { opacity: 1 !important; transition: none; }
+  .interaction-motion .step-node + .step-node::before { transition: none; }
   .card-lift:hover { translate: none; }
   .ind-pill::before, .ind-underline::after { transition: none !important; }
   .panel-swap, .stage-enter[data-dir], .stagger > * { animation: none !important; }

@@ -53,7 +53,7 @@ function TeacherGuide() {
             <>
               <h2 className="mt-5 mb-2 text-lg font-bold">Mục lục</h2>
               {sections.map(({ id, label, topics }) => (
-                <details key={id} className="border-t border-rule">
+                <details key={id} className="disclosure border-t border-rule">
                   <summary className="cursor-pointer py-3 font-semibold">{label}</summary>
                   {topics.map((topic) => (
                     <Link key={topic.id} to="/guide" hash={topic.id} className="block py-2.5 pl-3 text-sm">{topic.title}</Link>
