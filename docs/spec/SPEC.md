@@ -132,7 +132,7 @@ Status key: **Built** = works in the prototype; **Partial**; **Not built**. "Bui
 
 ## 8. Architecture (as built)
 
-Two folders. `frontend/`: single-page app built with Vite (React 19, TypeScript strict, TanStack Router with hash history, TanStack Query for the class API only, Tailwind v4, zod, three.js from npm) into `frontend/dist`, deployed as static files to Vercel ([vercel.json](../../vercel.json)). `backend/`: a small Cloudflare Worker + D1 (SQLite) API used only by the class session (F10/F11); the lesson runs fully without it. Full design: [docs/architecture/SYSTEM_DESIGN.md](../architecture/SYSTEM_DESIGN.md); SRS: [docs/srs/SRS.md](../srs/SRS.md); design system: [DESIGN.md](../../DESIGN.md) (including the decor: a Đông Sơn drum debossed into every page and the national flag as the login hero, both in `frontend/public/assets/decor/`).
+Two folders. `frontend/`: single-page app built with Vite (React 19, TypeScript strict, TanStack Router with hash history, TanStack Query for the class API only, Tailwind v4, zod, three.js from npm) into `frontend/dist`, deployed as static files to Vercel ([vercel.json](../../vercel.json)). `backend/`: a small Cloudflare Worker + D1 (SQLite) API used only by the class session (F10/F11); the lesson runs fully without it. Full design: [docs/architecture/SYSTEM_DESIGN.md](../architecture/SYSTEM_DESIGN.md); SRS: [docs/srs/SRS.md](../srs/SRS.md); design system: [DESIGN.md](../../DESIGN.md) (including the decor: a Đông Sơn drum debossed into every page, on the login's lacquer panel and in the 0 of the 404 page, in `frontend/public/assets/decor/`).
 
 ```
 frontend/
@@ -163,7 +163,7 @@ frontend/
 | `components/Editor.tsx`, `VariablesEditor.tsx` | Teacher editor with undo/redo; tab "Biến số & hệ số" edits baseline, character, variables and options (exactly one original, 3 coefficients, assumptions, stage-6 feedback) with a live try-out |
 | `components/ClassPanel.tsx` | Stage 3 teacher panel / student join card and stage 6 survey |
 
-**Routes** (hash history): `#/` (login), `#/teacher`, `#/student`, `#/lesson/<id>`, `#/lesson/<id>/edit`, `#/lesson/<id>/preview`, `#/lesson/<id>/interactive` (6-stage loop, both roles, `?step=n`), `#/atlas?place=&kind=&q=` (Atlas Việt Nam, §15; linked from the header nav and both dashboards), `#/fonttest` (Vietnamese glyph check, no login).
+**Routes** (hash history): `#/` (login, `?role=student` preselects the role), `#/teacher`, `#/student`, `#/lesson/<id>`, `#/lesson/<id>/edit`, `#/lesson/<id>/preview`, `#/lesson/<id>/interactive` (6-stage loop, both roles, `?step=n`), `#/atlas?place=&kind=&q=` (Atlas Việt Nam, §15; linked from the header nav and both dashboards), `#/fonttest` (Vietnamese glyph check, no login); anything else is the 404 page.
 
 **Scene lifecycle rule:** each surface (editor preview, lesson page, original/custom stage) mounts one `SilkMapScene` through `SceneView`/`Player`, which call `destroy()` on unmount so renderers do not accumulate.
 
@@ -411,6 +411,10 @@ the map. No analytics, no user geolocation, nothing taken from GeoGnos.
 ### Public homepage and classroom entry
 
 The public history exhibition is served at `/` and links to role-based demo sign-in at `/classroom.html`. The classroom shows the role permissions before sign-in and provides a button to fill the sample credentials. Existing lesson and atlas hash links keep their route and query when forwarded to the classroom.
+
+Since 2026-12-23 the sign-in is a split page adapted from the "Keylight" template ([LoginScreen.tsx](../../frontend/src/components/login/LoginScreen.tsx)): a lacquer panel with the headline and a scrolling reel of nine heroes of the resistance wars against France and the United States (Hồ Chí Minh, Trần Văn Ơn, La Văn Cầu, Võ Thị Sáu, Bế Văn Đàn, Võ Nguyên Giáp, Nguyễn Thị Định, Nguyễn Văn Trỗi, Đặng Thùy Trâm), and a paper form (role segment, fields with Vietnamese messages, sample account). Each card shows the year, the name, the lifespan and one deed; the data is [login-heroes.json](../../frontend/src/content/heroes/login-heroes.json) (`draft_needs_hitl`: facts checked against the Vietnamese Wikipedia intros, tier C), photos are Wikimedia Commons files (public domain or CC, credited in the "Nguồn ảnh và tư liệu" dialog; rebuilt by `scripts/login-heroes/photos.mjs`). The reel pauses on hover, focus or its button and is a still, swipeable row under reduced motion. TanStack Router: the role lives in the URL (`#/?role=student`, shareable), and the chosen role's dashboard chunk is preloaded (`router.loadRouteChunk`) while the form is filled.
+
+Not found: any unknown hash route renders the root `notFoundComponent` ([NotFoundPage.tsx](../../frontend/src/components/not-found/NotFoundPage.tsx), its own lazy chunk), adapted from the "fun 404" template (two tall 4s, the Đông Sơn drum turning in the 0). Lesson routes throw `notFound()` for an id that matches no lesson (`lessonOr404` in [guards.ts](../../frontend/src/lib/guards.ts)); the page then suggests similarly named lessons (`suggestLessons` in [not-found.ts](../../frontend/src/lib/not-found.ts), only lessons the reader may open), offers the way home and, when there is history, back. A lesson a student may not see yet still shows "Bài học chưa mở". Paths outside the app get the static [404.html](../../frontend/public/404.html), which Vercel serves for any missing file (absolute URLs, no JS bundle).
 
 ### Update 2026-12-17 (teacher UX, sa bàn orbit, NamMinh voice)
 - One font system: `--font-heading` (Lora), `--font-body` (Be Vietnam Pro), `--font-article`/`--font-content` (Source Serif 4); see DESIGN.md Typography.
