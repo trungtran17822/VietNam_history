@@ -1,6 +1,7 @@
 import type {
   CompiledAtlas,
   CompiledLesson,
+  CurriculumMap,
   KnowledgeGraph,
   PracticeBank,
   RubricBank,
@@ -36,6 +37,7 @@ let atlasCache: CompiledAtlas | null = null;
 let rubricsCache: RubricBank | null = null;
 let graphCache: KnowledgeGraph | null = null;
 let practiceBankCache: PracticeBank | null = null;
+let curriculumCache: CurriculumMap | null = null;
 
 async function fetchCompiledJson<T>(relPath: string): Promise<T> {
   const base = (import.meta.env.BASE_URL || './').replace(/\/?$/, '/');
@@ -165,4 +167,16 @@ export async function loadCompiledPracticeBank(): Promise<PracticeBank> {
     practiceBankCache = mod.default as unknown as PracticeBank;
   }
   return practiceBankCache;
+}
+
+/** Lazily load the curriculum map (Ministry programmes + textbook tables of contents, no lesson text). */
+export async function loadCompiledCurriculum(): Promise<CurriculumMap> {
+  if (curriculumCache) return curriculumCache;
+  if (import.meta.env.PROD) {
+    curriculumCache = await fetchCompiledJson<CurriculumMap>('curriculum.json');
+  } else {
+    const mod = await import('@content/compiled/curriculum.json');
+    curriculumCache = mod.default as unknown as CurriculumMap;
+  }
+  return curriculumCache;
 }
