@@ -443,3 +443,10 @@ Not found: any unknown hash route renders the root `notFoundComponent` ([NotFoun
 - Lesson page: a short hero (title, era, mode, status), one primary button ("Dạy 6 bước" / "Bắt đầu học"), "Soạn thảo" and a "⋯" menu (Xem như học sinh, Lưu học ngoại tuyến). It is read-only: the quick-edit tab and the Lưu nháp/Lên lịch/Phát hành bar are gone, all edits go through the editor (teacher notes link to the editor's notes tab). Fewer, shorter labels (Sa bàn, Diễn biến, Địa danh, Câu hỏi / Luyện tập, Thử cách khác).
 - 6-step loop (teacher): PageDown/PageUp (a presentation clicker) move to the next/previous open step; students keep PageDown for scrolling; the teacher's "Chiếu" button toggles projector mode.
 - Header: Bài giảng / Bài học, Atlas, Ôn luyện, Trợ lý soạn bài, Hướng dẫn. The guide and the offline assistant's help topics follow the new labels; the online assistant's route labels in `backend/src/agent.js` are unchanged (that needs a prompt-version bump and a Worker deploy).
+
+## Update 2026-12-24 (curriculum map)
+
+- New contract `schemas/curriculum.schema.ts` and data `content/compiled/curriculum.json`: the Ministry's history programmes for grades 6–12 (topics, contents, required outcomes) and the lesson catalogue of the three textbook series (series, grade, book, chapter, number, title; no lesson text). `loadCompiledCurriculum()` loads it lazily; no screen shows it yet.
+- Programme version: TT 32/2018 (THCS) and the History programme of TT 13/2022 (THPT), with the history amendments of TT 17/2025 applied. The THCS base text was read from a non-government copy of the Ministry's PDF.
+- Cánh diều (hoc10.vn) and Chân trời sáng tạo 9 (the book itself) are verified from official sources; Kết nối tri thức and the other Chân trời sáng tạo books are `secondary` and still need checking against the publisher.
+- App lessons are linked only to CTST Lịch sử và Địa lí 9. Rebuild: `npm run curriculum:build`.

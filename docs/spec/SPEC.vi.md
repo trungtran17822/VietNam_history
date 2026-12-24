@@ -443,3 +443,10 @@ Không tìm thấy trang: mọi route hash lạ hiện `notFoundComponent` của
 - Trang bài học: phần đầu gọn (tên bài, thời kỳ, loại bài, trạng thái), một nút chính ("Dạy 6 bước" / "Bắt đầu học"), "Soạn thảo" và menu "⋯" (Xem như học sinh, Lưu học ngoại tuyến). Trang chỉ để xem: bỏ thẻ sửa nhanh và thanh Lưu nháp/Lên lịch/Phát hành, mọi chỉnh sửa đi qua trình soạn thảo (ghi chú giảng dạy có liên kết tới thẻ ghi chú trong trình soạn thảo). Nhãn ít và ngắn hơn (Sa bàn, Diễn biến, Địa danh, Câu hỏi / Luyện tập, Thử cách khác).
 - 6 bước (giáo viên): PageDown/PageUp (bút trình chiếu) chuyển sang bước sau/trước đang mở, học sinh vẫn dùng PageDown để cuộn trang; nút "Chiếu" của giáo viên bật/tắt chế độ máy chiếu.
 - Thanh đầu trang: Bài giảng / Bài học, Atlas, Ôn luyện, Trợ lý soạn bài, Hướng dẫn. Trang Hướng dẫn và các chủ đề trợ giúp ngoại tuyến của trợ lý theo nhãn mới; nhãn trang trong `backend/src/agent.js` (trợ lý trực tuyến) giữ nguyên vì cần tăng promptVersion và deploy Worker.
+
+## Cập nhật 2026-12-24 (bản đồ chương trình)
+
+- Hợp đồng dữ liệu mới `schemas/curriculum.schema.ts` và tệp `content/compiled/curriculum.json`: chương trình môn Lịch sử lớp 6–12 của Bộ GD&ĐT (chủ đề, nội dung, yêu cầu cần đạt) và danh mục bài của ba bộ sách giáo khoa (bộ sách, lớp, sách, chương, số bài, tên bài; không lưu nội dung bài học). `loadCompiledCurriculum()` tải khi cần; chưa có màn hình nào hiển thị.
+- Phiên bản chương trình: Thông tư 32/2018 (THCS) và chương trình môn Lịch sử ban hành kèm Thông tư 13/2022 (THPT), đã áp dụng phần sửa đổi môn Lịch sử của Thông tư 17/2025. Văn bản gốc cấp THCS được đọc từ bản sao PDF của Bộ trên một trang không thuộc cơ quan nhà nước.
+- Cánh diều (hoc10.vn) và Chân trời sáng tạo lớp 9 (chính cuốn sách) đã lấy từ nguồn chính thức; Kết nối tri thức và các sách Chân trời sáng tạo còn lại được đánh dấu `secondary`, cần đối chiếu với nhà xuất bản.
+- Bài học trong ứng dụng chỉ được liên kết với Lịch sử và Địa lí 9 - Chân trời sáng tạo. Tạo lại dữ liệu: `npm run curriculum:build`.
