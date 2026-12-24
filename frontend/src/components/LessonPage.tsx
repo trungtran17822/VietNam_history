@@ -542,7 +542,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       </div>
 
       {/* Section 2: Editorial Knowledge Flow & Textbook Timeline */}
-      <section id="section-knowledge-flow" className="mt-10 scroll-mt-[calc(var(--header-height)+5rem)]">
+      <section id="section-knowledge-flow" className="reveal mt-10 scroll-mt-[calc(var(--header-height)+5rem)]">
         <div className="knowledge-head">
           <h2 className="font-heading text-2xl font-bold text-[#0A2920]">Diễn biến chính</h2>
           {(lesson.focusQuestion || lesson.objectives) && (
@@ -642,7 +642,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
       {hasAtlasLinks && (
         <section
           id="section-atlas-links"
-          className="lesson-atlas-places mt-8 scroll-mt-[calc(var(--header-height)+5rem)]"
+          className="reveal lesson-atlas-places mt-8 scroll-mt-[calc(var(--header-height)+5rem)]"
           aria-label="Địa danh trong bài trên Atlas Việt Nam"
         >
           <h2 className="lesson-atlas-title"><Icon name="map" /> Địa danh trong bài</h2>

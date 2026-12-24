@@ -27,9 +27,14 @@ export function setQuality(next: Quality) {
   listeners.forEach((l) => l());
 }
 
+export const subscribeQuality = (listener: () => void) => {
+  listeners.add(listener);
+  return () => { listeners.delete(listener); };
+};
+
 export const useQuality = () =>
   useSyncExternalStore(
-    (l) => (listeners.add(l), () => listeners.delete(l)),
+    subscribeQuality,
     () => quality
   );
 

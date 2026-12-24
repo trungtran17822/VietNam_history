@@ -1,6 +1,6 @@
 // Museum-grade 16:9 lesson cover artwork with shimmer loading skeleton, GPU hover zoom,
 // era/lesson badge, thin SVG mode label (Sa bàn 3D / Kể chuyện), and unique per-lesson SVG fallback.
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import {
   buildUniqueFallbackSvgDataUri,
   getLessonBadgeCode,
@@ -27,14 +27,6 @@ export function Thumbnail({
 }: ThumbnailProps) {
   const primarySrc = useMemo(() => getLessonCoverUrl(lesson), [lesson]);
   const uniqueFallback = useMemo(() => buildUniqueFallbackSvgDataUri(lesson), [lesson]);
-  const [src, setSrc] = useState<string>(primarySrc ?? uniqueFallback);
-  const [loaded, setLoaded] = useState(false);
-
-  useEffect(() => {
-    setSrc(primarySrc ?? uniqueFallback);
-    setLoaded(false);
-  }, [primarySrc, uniqueFallback]);
-
   const badgeCode = getLessonBadgeCode(lesson);
   const modeKind = getLessonModeKind(lesson);
   const eraText = lesson.era?.trim();
@@ -45,30 +37,7 @@ export function Thumbnail({
       className={`relative h-full w-full overflow-hidden bg-[#0A2920] ${className}`}
       aria-hidden="true"
     >
-      {/* Shimmer skeleton while cover WebP decodes (zero layout shift) */}
-      {!loaded && (
-        <div className="cover-skeleton pointer-events-none absolute inset-0 z-0" />
-      )}
-
-      <img
-        src={src}
-        alt=""
-        width={960}
-        height={540}
-        loading={priority ? 'eager' : 'lazy'}
-        decoding="async"
-        onLoad={() => setLoaded(true)}
-        onError={() => {
-          if (src !== uniqueFallback) {
-            setSrc(uniqueFallback);
-          } else {
-            setLoaded(true);
-          }
-        }}
-        className={`block h-full w-full object-cover will-change-transform transition-[transform,opacity] duration-500 ease-out group-hover:scale-[1.04] ${
-          loaded ? 'opacity-100' : 'opacity-0'
-        }`}
-      />
+      <CoverImage key={primarySrc ?? uniqueFallback} initialSrc={primarySrc ?? uniqueFallback} fallback={uniqueFallback} priority={priority} />
 
       {showOverlays && (
         <>
@@ -99,5 +68,39 @@ export function Thumbnail({
         </>
       )}
     </div>
+  );
+}
+
+function CoverImage({ initialSrc, fallback, priority }: { initialSrc: string; fallback: string; priority: boolean }) {
+  const [src, setSrc] = useState(initialSrc);
+  const [loaded, setLoaded] = useState(false);
+  const checkCache = useCallback((img: HTMLImageElement | null) => {
+    if (img?.complete && img.naturalWidth > 0) {
+      img.dataset.cached = 'true';
+      setLoaded(true);
+    }
+  }, []);
+
+  return (
+    <>
+      {!loaded && <div className="cover-skeleton pointer-events-none absolute inset-0 z-0" />}
+      <img
+        key={src}
+        ref={checkCache}
+        src={src}
+        alt=""
+        width={960}
+        height={540}
+        loading={priority ? 'eager' : 'lazy'}
+        decoding="async"
+        onLoad={() => setLoaded(true)}
+        onError={() => {
+          if (src === fallback) setLoaded(true);
+          else setSrc(fallback);
+        }}
+        data-loaded={loaded}
+        className="lesson-cover block h-full w-full object-cover group-hover:scale-[1.04]"
+      />
+    </>
   );
 }
