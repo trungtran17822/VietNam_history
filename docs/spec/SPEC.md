@@ -453,7 +453,7 @@ Not found: any unknown hash route renders the root `notFoundComponent` ([NotFoun
 - A student's answer to a lesson question (stage 3 of a lesson without a simulation, and the "Luyện tập" tab) now updates the same FSRS schedule as "Ôn luyện": the first pick only (later picks come after the right/wrong feedback), right = Good, wrong = Again (never Easy: the reading time is unknown). A missed question is due again after about 6 hours, a right one after about 3 days, and the quick review then puts the missed one first ("Từng sai 1 lần"); the mastery heatmap and the study streak count it too. Only multiple-choice checkpoints of bundled lessons are scheduled; teacher previews record nothing. Device only (IndexedDB), no identity; `enableAdaptiveReview` turns it off.
 - Not yet: the teacher's "Ba nội dung lớp cần củng cố" card reads only the device's own queue, because the class API has no telemetry endpoint; students' lesson answers do not reach it.
 
-## Update 2026-12-24 (curriculum map)
+### Update 2026-12-24 (curriculum map)
 
 - New contract `schemas/curriculum.schema.ts` and data `content/compiled/curriculum.json`: the Ministry's history programmes for grades 6–12 (topics, contents, required outcomes) and the lesson catalogue of the three textbook series (series, grade, book, chapter, number, title; no lesson text). `loadCompiledCurriculum()` loads it lazily; no screen shows it yet.
 - Programme version: TT 32/2018 (THCS) and the History programme of TT 13/2022 (THPT), with the history amendments of TT 17/2025 applied. The THCS base text was read from a non-government copy of the Ministry's PDF.

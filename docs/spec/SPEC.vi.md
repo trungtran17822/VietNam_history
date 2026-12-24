@@ -453,7 +453,7 @@ Không tìm thấy trang: mọi route hash lạ hiện `notFoundComponent` của
 - Câu trả lời của học sinh cho câu hỏi trong bài (bước 3 của bài không có mô phỏng, và tab "Luyện tập") nay cập nhật cùng lịch ôn FSRS với trang "Ôn luyện": chỉ tính lần chọn đầu (các lần sau đã thấy đúng/sai), đúng = Good, sai = Again (không có Easy vì không biết thời gian đọc). Câu sai đến hạn ôn sau khoảng 6 giờ, câu đúng sau khoảng 3 ngày; khi đó Ôn nhanh đưa câu sai lên đầu ("Từng sai 1 lần"), bản đồ mức nắm bài và chuỗi ngày học cũng tính. Chỉ các câu trắc nghiệm có trong checkpoint của bài đóng gói; chế độ xem thử của giáo viên không ghi gì. Lưu trên máy (IndexedDB), không có danh tính; cờ `enableAdaptiveReview` tắt được.
 - Chưa làm: thẻ "Ba nội dung lớp cần củng cố" của giáo viên chỉ đọc hàng đợi trên máy giáo viên, vì API lớp học chưa có endpoint telemetry; câu trả lời của học sinh chưa tới được thẻ này.
 
-## Cập nhật 2026-12-24 (bản đồ chương trình)
+### Cập nhật 2026-12-24 (bản đồ chương trình)
 
 - Hợp đồng dữ liệu mới `schemas/curriculum.schema.ts` và tệp `content/compiled/curriculum.json`: chương trình môn Lịch sử lớp 6–12 của Bộ GD&ĐT (chủ đề, nội dung, yêu cầu cần đạt) và danh mục bài của ba bộ sách giáo khoa (bộ sách, lớp, sách, chương, số bài, tên bài; không lưu nội dung bài học). `loadCompiledCurriculum()` tải khi cần; chưa có màn hình nào hiển thị.
 - Phiên bản chương trình: Thông tư 32/2018 (THCS) và chương trình môn Lịch sử ban hành kèm Thông tư 13/2022 (THPT), đã áp dụng phần sửa đổi môn Lịch sử của Thông tư 17/2025. Văn bản gốc cấp THCS được đọc từ bản sao PDF của Bộ trên một trang không thuộc cơ quan nhà nước.
