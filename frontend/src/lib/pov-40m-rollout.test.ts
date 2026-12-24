@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import lessonPageSrc from '../components/LessonPage.tsx?raw';
 import timelinePlayerSrc from '../components/TimelinePlayer.tsx?raw';
-import proceduralPovSrc from '../components/ProceduralPovPlayer.tsx?raw';
 import { getBundledLessonIds, loadCompiledLesson } from '../data/contentLoader';
 import { isTimelineMode } from './lesson-schema';
 import { resolveLessonPovScript, type PovLessonInput } from './pov-script';
@@ -17,8 +16,7 @@ describe('40-Minute Full-Bleed Cinema POV Standard & 3D Hybrid Rollout (All 31 L
     expect(timelinePlayerSrc).toContain('pov-checkpoint-dialog');
     expect(timelinePlayerSrc).toContain('Điểm dừng thảo luận 40 phút');
     expect(timelinePlayerSrc).toContain('Mở pha này trên Sa bàn 3D');
-    expect(proceduralPovSrc).toContain('Điểm dừng thảo luận');
-    expect(`${timelinePlayerSrc}\n${proceduralPovSrc}\n${lessonPageSrc}`).not.toMatch(
+    expect(`${timelinePlayerSrc}\n${lessonPageSrc}`).not.toMatch(
       /backdrop-blur|backdrop-filter/i
     );
   });
