@@ -294,7 +294,7 @@ export function TimelinePlayer({
       .loadManifest(`${import.meta.env.BASE_URL}compiled/tts-manifest.json`)
       .then(() =>
         narration.current === mine
-          ? ttsEngine.speak(line, { rate, lessonId: lesson.id, sceneId: `scene-${index + 1}`, onEnd: finish, onError: finish })
+          ? ttsEngine.speak(line, { rate, onEnd: finish, onError: finish })
           : undefined
       )
       .catch(finish); // no voice at all: the scene time alone moves the timeline

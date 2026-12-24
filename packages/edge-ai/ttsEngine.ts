@@ -15,21 +15,10 @@ export type TtsPlaybackState = 'idle' | 'speaking' | 'paused' | 'unsupported';
 
 export interface TtsSpeakOptions {
   rate?: number;
-  lessonId?: string;
-  sceneId?: string;
   audioUrl?: string;
   onStart?: () => void;
   onEnd?: () => void;
   onError?: (err: string) => void;
-}
-
-export interface TtsManifestEntry {
-  lessonId: string;
-  sceneId: string;
-  audioPath: string;
-  available: boolean;
-  durationSec: number;
-  textSha256: string;
 }
 
 export interface TtsManifest {
@@ -39,33 +28,21 @@ export interface TtsManifest {
   /** Narrator voice the tracks were built with. */
   voice?: string;
   /** Built tracks found by the first 16 hex chars of the SHA-256 of the exact spoken text (see `textKey`). */
-  texts?: Record<string, string>;
-  entries: TtsManifestEntry[];
+  texts: Record<string, string>;
 }
 
 /** The engine that records the narration offline (VieNeu-TTS v3 Turbo, Apache-2.0, by Phạm Nguyễn Ngọc Bảo). */
 export const NARRATOR_ENGINE = 'VieNeu-TTS v3 Turbo';
 /** VieNeu-TTS preset voice of the narrator (Northern, male, storytelling). Mirrors `tools/content-compiler/tts-texts.mjs`. */
 export const NARRATOR_PRESET = 'Thanh Bình';
-/** The narrator voice the recorded tracks were built with (`index.json` / manifest `voice`). Mirrors `VOICE`. */
-export const NARRATOR_VOICE = `vieneu-v3-turbo:${NARRATOR_PRESET}`;
+/** Sampling temperature of every recording: low, so the narrator sounds the same from line to line (`VIENEU_TEMPERATURE`). */
+export const NARRATOR_TEMPERATURE = 0.3;
+/** The narrator voice the recorded tracks were built with (`index.json` / manifest `voice`). */
+export const NARRATOR_VOICE = `vieneu-v3-turbo:${NARRATOR_PRESET}@t${NARRATOR_TEMPERATURE}`;
 
-/**
- * The recorded track that says exactly `text` (whose `textKey` is `key`), or null.
- * A POV scene entry (lesson + scene id) is used only when its text hash matches, so a scene narrated in another
- * wording (the Cinema POV "Nhanh" summary) never plays the full-length recording; that wording is found by its own
- * hash in `texts`. Without a key (the text could not be hashed) the scene entry is trusted.
- */
-export function recordedTrack(
-  manifest: TtsManifest,
-  key: string | null,
-  where?: { lessonId?: string; sceneId?: string }
-): string | null {
-  if (where?.lessonId && where.sceneId) {
-    const entry = manifest.entries.find((e) => e.lessonId === where.lessonId && e.sceneId === where.sceneId && e.available);
-    if (entry && (key === null || entry.textSha256.startsWith(key))) return entry.audioPath;
-  }
-  return (key && manifest.texts?.[key]) || null;
+/** The recorded track that says exactly the text whose `textKey` is `key`, or null. */
+export function recordedTrack(manifest: TtsManifest, key: string): string | null {
+  return manifest.texts?.[key] ?? null;
 }
 
 /** First 16 hex chars of SHA-256 over the NFC-normalised, trimmed text. Mirrors `tools/content-compiler/tts-texts.mjs`. */
@@ -202,15 +179,15 @@ export class OnDeviceTtsEngine {
   }
 
   /** The URL of the recorded track that says `text`, or null (needs the manifest; see `loadManifest`). */
-  async trackFor(text: string, where?: { lessonId?: string; sceneId?: string }): Promise<string | null> {
+  async trackFor(text: string): Promise<string | null> {
     if (!this.manifest) return null;
-    const path = recordedTrack(this.manifest, await textKey(text).catch(() => null), where);
+    const path = recordedTrack(this.manifest, await textKey(text));
     return path ? `./${path.replace(/^\/+/, '')}` : null;
   }
 
   /** Warms the HTTP cache with the track of a line that is about to be said (the next scene), so it starts at once. */
-  async prefetch(text: string, where?: { lessonId?: string; sceneId?: string }): Promise<void> {
-    const url = await this.trackFor(text, where).catch(() => null);
+  async prefetch(text: string): Promise<void> {
+    const url = await this.trackFor(text).catch(() => null);
     if (!url || this.prefetched.has(url) || typeof fetch === 'undefined') return;
     this.prefetched.add(url);
     void fetch(url).then((res) => res.blob()).catch(() => this.prefetched.delete(url));
@@ -246,7 +223,7 @@ export class OnDeviceTtsEngine {
       options?.onError?.('unsupported');
       return;
     }
-    const audioUrl = options?.audioUrl ?? (await this.trackFor(text, options).catch(() => null));
+    const audioUrl = options?.audioUrl ?? (await this.trackFor(text).catch(() => null));
     if (!live()) return; // stopped or replaced while looking the track up
     if (!audioUrl) {
       onError('no_recorded_track');

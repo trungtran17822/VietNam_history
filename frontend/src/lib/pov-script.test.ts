@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import playerSrc from '../components/Player.tsx?raw';
 import timelinePlayerSrc from '../components/TimelinePlayer.tsx?raw';
-import proceduralPovSrc from '../components/ProceduralPovPlayer.tsx?raw';
 import narratorAvatarSrc from '../components/PovNarratorAvatar.tsx?raw';
 import { loadCompiledLesson } from '../data/contentLoader';
 import { resolveLessonPovScript, type PovLessonInput } from './pov-script';
@@ -79,10 +78,9 @@ describe('Full-Bleed Cinema POV Stage, Illustrated Assets & E2E Contract', () =>
     expect(timelinePlayerSrc).not.toContain('PovSceneBackdrop');
     expect(narratorAvatarSrc).not.toContain('PovSceneBackdrop');
     expect(timelinePlayerSrc).not.toContain('player-slider');
-    expect(proceduralPovSrc).not.toContain('border-t border-white');
 
     // Zero backdrop-blur / backdrop-filter / <canvas> across all POV components
-    const combined = `${timelinePlayerSrc}\n${proceduralPovSrc}\n${narratorAvatarSrc}`;
+    const combined = `${timelinePlayerSrc}\n${narratorAvatarSrc}`;
     expect(combined).not.toMatch(/backdrop-blur|backdrop-filter|<canvas/i);
 
     // Zero redundant Storytime POV / Procedural POV bars in Player.tsx while preserving TimelinePlayer TTS & ResourceArbiter
