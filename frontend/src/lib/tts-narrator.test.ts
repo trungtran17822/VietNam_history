@@ -1,14 +1,18 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { NARRATOR_PRESET, NARRATOR_VOICE, OnDeviceTtsEngine, recordedTrack, textKey, type TtsManifest } from '@packages/edge-ai/ttsEngine';
+import { NARRATOR_PRESET, NARRATOR_TEMPERATURE, NARRATOR_VOICE, OnDeviceTtsEngine, recordedTrack, textKey, type TtsManifest } from '@packages/edge-ai/ttsEngine';
 import { sha256 } from '@packages/edge-ai/sha256';
 
 describe('narrator voice', () => {
-  it('recorded tracks use the VieNeu-TTS preset', () => expect(NARRATOR_VOICE).toBe(`vieneu-v3-turbo:${NARRATOR_PRESET}`));
-  it('the app and the recorder agree on the preset', () => {
+  it('recorded tracks use the VieNeu-TTS preset at a low temperature', () => {
+    expect(NARRATOR_VOICE).toBe(`vieneu-v3-turbo:${NARRATOR_PRESET}@t${NARRATOR_TEMPERATURE}`);
+    expect(NARRATOR_TEMPERATURE).toBeLessThanOrEqual(0.5);
+  });
+  it('the app and the recorder agree on the preset and the temperature', () => {
     const [recorder] = Object.values(
       import.meta.glob<string>('../../../tools/content-compiler/tts-texts.mjs', { query: '?raw', import: 'default', eager: true })
     );
     expect(recorder).toContain(`export const VIENEU_PRESET = '${NARRATOR_PRESET}';`);
+    expect(recorder).toContain(`export const VIENEU_TEMPERATURE = ${NARRATOR_TEMPERATURE};`);
   });
 });
 
@@ -45,28 +49,15 @@ describe('textKey', () => {
 });
 
 describe('recordedTrack', () => {
-  const full = 'a'.repeat(16) + 'b'.repeat(48); // SHA-256 of the full scene wording
   const manifest: TtsManifest = {
-    schemaVersion: '1.0.0',
+    schemaVersion: '2.0.0',
     format: 'opus',
     bitrateKbps: 12,
-    texts: { cccccccccccccccc: 'audio/tts/t/cccccccccccccccc.opus' },
-    entries: [{ lessonId: 'l', sceneId: 's1', audioPath: 'audio/tts/l/s1.opus', available: true, durationSec: 10, textSha256: full }]
+    texts: { cccccccccccccccc: 'audio/tts/t/cccccccccccccccc.opus' }
   };
-  const where = { lessonId: 'l', sceneId: 's1' };
-
-  it('plays the scene track when it says this exact text', () =>
-    expect(recordedTrack(manifest, 'a'.repeat(16), where)).toBe('audio/tts/l/s1.opus'));
-  it('never plays the full-length scene track for another wording; that wording is found by its own hash', () => {
-    expect(recordedTrack(manifest, 'cccccccccccccccc', where)).toBe('audio/tts/t/cccccccccccccccc.opus');
-    expect(recordedTrack(manifest, 'dddddddddddddddd', where)).toBeNull();
-  });
-  it('finds a timeline line by its text alone', () =>
+  it('finds a line by the hash of its exact text', () =>
     expect(recordedTrack(manifest, 'cccccccccccccccc')).toBe('audio/tts/t/cccccccccccccccc.opus'));
-  it('trusts the scene entry when the text cannot be hashed (insecure context)', () =>
-    expect(recordedTrack(manifest, null, where)).toBe('audio/tts/l/s1.opus'));
-  it('skips a track that is not built yet', () =>
-    expect(recordedTrack({ ...manifest, entries: [{ ...manifest.entries[0], available: false }] }, 'a'.repeat(16), where)).toBeNull());
+  it('has nothing for a line that was not recorded', () => expect(recordedTrack(manifest, 'dddddddddddddddd')).toBeNull());
 });
 
 describe('OnDeviceTtsEngine: one voice only', () => {
@@ -103,7 +94,7 @@ describe('OnDeviceTtsEngine: one voice only', () => {
   const browserVoice = vi.fn();
 
   async function engineWith(key: string) {
-    const manifest: TtsManifest = { schemaVersion: '1', format: 'opus', bitrateKbps: 12, texts: { [key]: 'audio/tts/t/x.opus' }, entries: [] };
+    const manifest: TtsManifest = { schemaVersion: '1', format: 'opus', bitrateKbps: 12, texts: { [key]: 'audio/tts/t/x.opus' } };
     vi.stubGlobal('Audio', FakeAudio);
     vi.stubGlobal('speechSynthesis', { speak: browserVoice, cancel: () => {}, getVoices: () => [] });
     vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, json: async () => manifest })));

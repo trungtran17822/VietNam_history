@@ -21,7 +21,7 @@ class ResourceArbiter {
     this.publishStatus();
   }
 
-  /** Called by SilkMapScene / ProceduralPovPlayer when mounted or playing. */
+  /** Called by SilkMapScene / TimelinePlayer when mounted or playing. */
   acquireMediaSlot(ownerId: string): void {
     this.activeMediaOwners.add(ownerId);
     // Enforce strict RAM time-multiplexing: terminate Edge-AI Worker to reclaim RAM immediately.
