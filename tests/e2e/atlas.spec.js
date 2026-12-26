@@ -116,6 +116,19 @@ test('atlas: any id opens a modal; unknown id does not crash', async ({ page }) 
   await expect(modal(page)).toHaveCount(0);
 });
 
+test('atlas relief: both archipelagos are on the map before the browser draws a frame', async ({ page }) => {
+  await login(page, 'teacher');
+  // A slow device can take seconds to draw the first frame, and ResizeObserver only reports with one. Here it never
+  // reports: the map must still know its size and place its pins.
+  await page.addInitScript(() => {
+    window.ResizeObserver = class { observe() {} unobserve() {} disconnect() {} };
+  });
+  await page.goto('/#/atlas?place=truong-sa');
+  await expect(modal(page).locator('#atlas-modal-title')).toHaveText('Quần đảo Trường Sa');
+  await expect(page.locator('.aw-arch[data-id="hoang-sa"]')).toBeVisible();
+  await expect(page.locator('.aw-arch[data-id="truong-sa"]')).toHaveAttribute('aria-current', 'location');
+});
+
 test('atlas: a shared link opens its place after signing in', async ({ page }) => {
   await page.goto('/#/atlas?place=truong-sa');
   await page.locator('#btn-quick-teacher').click();

@@ -496,3 +496,4 @@ Không tìm thấy trang: mọi route hash lạ hiện `notFoundComponent` của
 - Không hỏi câu của chính bài sắp dạy, vì lớp chưa học. Các lớp học cùng một bài được hỏi như nhau; sang bài khác thì đổi câu, câu đã dùng nghỉ 14 ngày, trừ khi không đủ câu.
 - Giới hạn: phiên lớp không lưu tên lớp, nên số liệu gộp mọi lớp mà giáo viên mở phiên trên máy đó trong 30 ngày, không tách từng lớp.
 - Cổng kiểm duyệt niên đại không còn hiểu một giai đoạn ghi sau tên sự kiện là năm của sự kiện: "thành lập Đảng Cộng sản Việt Nam (1918 – 1930)" từng chặn phát hành mọi bản sửa của Bài 6. Giai đoạn không chứa năm đúng vẫn bị chặn.
+- Bản đồ Atlas đo kích thước ngay khi mở, không đợi khung hình đầu tiên, nên các ghim, gồm cả Hoàng Sa và Trường Sa, hiện cùng lúc với khung thông tin địa danh trên máy vẽ chậm. Trước đây trên GPU giả lập, ghim có thể hiện trễ khoảng 10 giây.
