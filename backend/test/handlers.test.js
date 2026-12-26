@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { webcrypto } from 'node:crypto';
-import { handle, overBudget, purgeExpired, CODE_ALPHABET, MAX_ANSWERS, MAX_ATTEMPTS_PER_REQUEST, RATE_LIMIT, SESSION_TTL_MS, RETENTION_MS } from '../src/handlers.js';
+import { handle, overBudget, purgeExpired, CODE_ALPHABET, FEEDBACK_KINDS, MAX_ANSWERS, MAX_FEEDBACK_TEXT, MAX_LESSON_BYTES, MAX_ATTEMPTS_PER_REQUEST, RATE_LIMIT, SESSION_TTL_MS, RETENTION_MS } from '../src/handlers.js';
 import { MemoryStore } from '../src/store.js';
 
 globalThis.crypto ??= webcrypto;
@@ -65,7 +65,7 @@ test('public session read shows lesson and open state but no answers; code is ca
   const s = await open();
   const r = await call('GET', `/api/sessions/${s.code.toLowerCase()}`);
   assert.equal(r.status, 200);
-  assert.deepEqual(Object.keys(r.data).sort(), ['code', 'expiresAt', 'lessonId', 'open']);
+  assert.deepEqual(Object.keys(r.data).sort(), ['code', 'expiresAt', 'lessonId', 'lessonSentAt', 'open']);
   assert.equal(r.data.open, true);
   assert.equal((await call('GET', '/api/sessions/ZZZZZZ')).status, 404);
   assert.equal((await call('GET', '/api/sessions/0OIL11')).status, 404);
@@ -363,4 +363,97 @@ test('attempts: GET is not allowed on the answer route, POST is not allowed on t
   const s = await open();
   assert.equal((await call('GET', `/api/sessions/${s.code}/attempts/${CLIENT_A}`)).status, 405);
   assert.equal((await call('POST', `/api/sessions/${s.code}/weakness`, { key: s.teacherKey, body: {} })).status, 405);
+});
+
+// ---- the teacher's own lesson, sent with the code -----------------------------------------------
+
+const LESSON = {
+  schemaVersion: 2, id: 'ngoc-hoi-ha-hoi-1789', title: 'Ngọc Hồi, bản của lớp', teacher: '', class: '', privateNotes: '',
+  sections: [{ id: 's1', title: 'Giai đoạn 1', narration: 'Lời dẫn đã sửa' }], questions: []
+};
+
+test('lesson: only the teacher of the session can send it; anyone with the code can read it while the session is open', async () => {
+  const { clock, call, open } = setup();
+  const s = await open();
+  const url = `/api/sessions/${s.code}/lesson`;
+  assert.equal((await call('GET', `/api/sessions/${s.code}`)).data.lessonSentAt, null);
+  const none = await call('GET', url);
+  assert.deepEqual([none.status, none.data.error], [404, 'no_lesson']);
+  assert.equal((await call('PUT', url, { body: LESSON })).status, 403);
+  assert.equal((await call('PUT', url, { body: LESSON, key: 'f'.repeat(32) })).status, 403);
+  assert.equal((await call('PUT', url, { body: LESSON, key: s.teacherKey })).status, 200);
+  assert.equal((await call('GET', `/api/sessions/${s.code}`)).data.lessonSentAt, clock.t);
+  assert.deepEqual((await call('GET', url)).data, LESSON);
+  assert.equal((await call('POST', url, { body: LESSON, key: s.teacherKey })).status, 405);
+  clock.t += SESSION_TTL_MS;
+  assert.equal((await call('GET', url)).status, 410);
+  assert.equal((await call('PUT', url, { body: LESSON, key: s.teacherKey })).status, 410);
+});
+
+test('lesson: another lesson, a broken body, a private field or an oversized lesson is refused and the sent one stays', async () => {
+  const { call, open } = setup();
+  const s = await open();
+  const put = (body, raw) => call('PUT', `/api/sessions/${s.code}/lesson`, { body, raw, key: s.teacherKey });
+  await put(LESSON);
+  for (const bad of [{ ...LESSON, id: 'bai-1-lien-xo' }, { ...LESSON, schemaVersion: 1 }, { ...LESSON, sections: null }, [LESSON]]) {
+    assert.equal((await put(bad)).status, 400);
+  }
+  assert.equal((await put({}, '{"id":')).status, 400);
+  for (const field of ['teacher', 'class', 'privateNotes', 'sourceReview', 'aiEditPrompt']) {
+    assert.equal((await put({ ...LESSON, [field]: 'Cô Lan, 9A1' })).data.error, 'private_fields', field);
+  }
+  assert.equal((await put({ ...LESSON, objectives: 'a'.repeat(MAX_LESSON_BYTES) })).status, 413);
+  assert.deepEqual((await call('GET', `/api/sessions/${s.code}/lesson`)).data, LESSON);
+});
+
+// ---- teacher role lock ----------------------------------------------------------------------------
+
+test('teacher lock: without codes the role is open; with codes, opening a session needs one', async () => {
+  const { ctx, call } = setup();
+  const openWith = (code) => call('POST', '/api/sessions', { body: { lessonId: 'bai-1-lien-xo' }, headers: code ? { 'X-Teacher-Code': code } : {} });
+  assert.deepEqual((await call('GET', '/api/teacher/lock')).data, { locked: false });
+  assert.equal((await openWith()).status, 201);
+  ctx.teacherCodes = 'K7M2-QXAB, truongB2026';
+  assert.deepEqual((await call('GET', '/api/teacher/lock')).data, { locked: true });
+  const refused = await openWith();
+  assert.deepEqual([refused.status, refused.data.error], [403, 'teacher_code']);
+  assert.equal((await openWith('K7M2QXAC')).status, 403);
+  assert.equal((await openWith('k7m2 qxab')).status, 201);
+  assert.equal((await call('POST', '/api/teacher/unlock', { body: { code: 'TRUONGB2026' } })).status, 200);
+  assert.equal((await call('POST', '/api/teacher/unlock', { body: { code: 'sai-ma-nay' } })).status, 403);
+  assert.equal((await call('POST', '/api/teacher/unlock', { body: {} })).status, 400);
+  assert.ok(!JSON.stringify((await call('GET', '/api/teacher/lock')).data).includes('K7M2'));
+});
+
+test('teacher lock: a configured code that is too short never opens the role (and the role stays locked)', async () => {
+  const { ctx, call } = setup();
+  ctx.teacherCodes = '1234';
+  assert.deepEqual((await call('GET', '/api/teacher/lock')).data, { locked: true });
+  assert.equal((await call('POST', '/api/teacher/unlock', { body: { code: '1234' } })).status, 403);
+});
+
+// ---- feedback --------------------------------------------------------------------------------------
+
+test('feedback: kinds from both roles; free text only from a teacher, without contact details', async () => {
+  const { ctx, clock, call } = setup();
+  const send = (body) => call('POST', '/api/feedback', { body });
+  for (const kind of FEEDBACK_KINDS) assert.equal((await send({ role: 'student', kind, lessonId: 'bai-1-lien-xo' })).status, 201);
+  assert.equal((await send({ role: 'teacher', kind: 'wrong_fact', lessonId: 'bai-1-lien-xo', message: ' Năm 1921 ở đoạn 2 phải là 1922. ', detail: 'Bài học' })).status, 201);
+  assert.deepEqual(ctx.store.feedback.at(-1), { role: 'teacher', kind: 'wrong_fact', lessonId: 'bai-1-lien-xo', message: 'Năm 1921 ở đoạn 2 phải là 1922.', detail: 'Bài học', createdAt: clock.t });
+  const stored = ctx.store.feedback.length;
+  const bad = [
+    { role: 'student', kind: 'other', message: 'em là An' },
+    { role: 'admin', kind: 'other' },
+    { role: 'teacher', kind: 'spam' },
+    { role: 'teacher', kind: 'idea', name: 'Lan' },
+    { role: 'teacher', kind: 'idea', message: 'a'.repeat(MAX_FEEDBACK_TEXT + 1) },
+    { role: 'teacher', kind: 'idea', lessonId: 'Bài 1' }
+  ];
+  for (const body of bad) assert.equal((await send(body)).data.error, 'bad_request', JSON.stringify(body).slice(0, 60));
+  for (const message of ['gọi tôi số 0912 345 678', 'viết cho colan@truong.edu.vn', '+84 912.345.678']) {
+    assert.equal((await send({ role: 'teacher', kind: 'idea', message })).data.error, 'contact_info', message);
+  }
+  assert.equal(ctx.store.feedback.length, stored);
+  assert.equal((await send({ role: 'teacher', kind: 'idea', message: 'Đoạn 1945-1954 nói 13/3 đến 7/5/1954 hơi nhanh' })).status, 201, 'years and dates are not phone numbers');
+  assert.equal((await call('GET', '/api/feedback')).status, 405);
 });

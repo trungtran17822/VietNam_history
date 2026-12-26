@@ -1,6 +1,8 @@
 // Class session client (F10, F11). Contract: specs/001-classroom-sim-demo/contracts/api.md.
 // The lesson never depends on this module: every failure is a ClassSessionError whose message is
 // ready to show in Vietnamese.
+import { getBundledLessonIds } from '../data/contentLoader';
+import { getClassLesson, removeClassLesson, saveClassLesson, type AppLesson } from './storage';
 
 // Deployed API origin (docs/devops/DEPLOY.md). Empty string turns class features off.
 const DEPLOYED_API_BASE = 'https://sv-class-api.suviet.workers.dev';
@@ -11,7 +13,11 @@ export const API_CONFIG = {
   apiBase: (import.meta.env?.VITE_API_BASE as string | undefined) ?? (isLocal ? 'http://localhost:8787' : DEPLOYED_API_BASE),
   pollIntervalMs: 4000,
   backoffMs: 15000,
-  requestTimeoutMs: 6000
+  requestTimeoutMs: 6000,
+  /** A lesson is ~90-160 KB; a school line can need longer than a normal request gets. */
+  lessonTimeoutMs: 30000,
+  /** The sign-in waits for this answer, so it gives up early. */
+  lockTimeoutMs: 2500
 };
 
 const TEACHER_KEY_PREFIX = 'sv_class_teacher_';
@@ -20,6 +26,8 @@ const RECENT_KEY = 'sv_class_recent_sessions';
 export const RECENT_MAX = 8;
 export const RECENT_DAYS = 30;
 const STUDENT_KEY = 'sv_class_student';
+const TEACHER_CODE_KEY = 'sv_teacher_code';
+const TEACHER_LOCK_KEY = 'sv_teacher_locked';
 const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 
 export const MESSAGES = {
@@ -28,7 +36,9 @@ export const MESSAGES = {
   invalid_code: 'Mã phiên gồm 6 ký tự, ví dụ K7M2QX.',
   wrong_lesson: 'Mã phiên này dành cho bài học khác.',
   not_joined: 'Thiết bị này chưa vào phiên lớp.',
-  no_session: 'Chưa mở phiên lớp cho bài học này.'
+  no_session: 'Chưa mở phiên lớp cho bài học này.',
+  bad_lesson: 'Bản bài thầy cô gửi bị lỗi nên chưa mở được. Em báo thầy cô gửi lại nhé.',
+  code_changed: 'Mã giáo viên đã đổi. Thầy cô đăng xuất, vào lại vai Giáo viên và nhập mã mới.'
 } as const;
 
 export class ClassSessionError extends Error {
@@ -38,7 +48,8 @@ export class ClassSessionError extends Error {
   }
 }
 
-export type TeacherSession = { code: string; teacherKey: string; expiresAt: number };
+/** `lessonHash`: the content (`class-lesson.ts` contentHash) last sent to this session; absent when nothing was. */
+export type TeacherSession = { code: string; teacherKey: string; expiresAt: number; lessonHash?: string };
 export type Joined = { code: string; lessonId: string; clientId: string; joinedAt: number; expiresAt: number };
 export type Summary = {
   code: string;
@@ -80,13 +91,14 @@ export const normalizeCode = (input: string) => String(input || '').toUpperCase(
 export const isValidCode = (code: string) => code.length === 6 && [...code].every((c) => CODE_ALPHABET.includes(c));
 export const formatCode = (code: string) => `${code.slice(0, 3)} ${code.slice(3)}`;
 
-async function request(method: string, path: string, options: { body?: unknown; teacherKey?: string; etag?: string | null; keepalive?: boolean } = {}) {
+async function request(method: string, path: string, options: { body?: unknown; teacherKey?: string; teacherCode?: string | null; etag?: string | null; keepalive?: boolean; timeoutMs?: number } = {}) {
   if (!isConfigured()) throw new ClassSessionError('not_configured');
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), API_CONFIG.requestTimeoutMs);
+  const timer = setTimeout(() => controller.abort(), options.timeoutMs ?? API_CONFIG.requestTimeoutMs);
   const headers: Record<string, string> = {};
   if (options.body !== undefined) headers['Content-Type'] = 'application/json';
   if (options.teacherKey) headers['X-Teacher-Key'] = options.teacherKey;
+  if (options.teacherCode) headers['X-Teacher-Code'] = options.teacherCode;
   if (options.etag) headers['If-None-Match'] = options.etag;
   let response: Response;
   try {
@@ -113,6 +125,44 @@ async function request(method: string, path: string, options: { body?: unknown; 
   throw new ClassSessionError(data?.error || 'server_error', data?.message, response.status);
 }
 
+/** Sends one anonymous report (`lib/feedback.ts`); throws a ClassSessionError with the message to show. */
+export async function postFeedback(report: unknown): Promise<void> {
+  await request('POST', '/api/feedback', { body: report });
+}
+
+// ---- Teacher role ----------------------------------------------------------------------------
+// The server can lock the teacher role with codes (TEACHER_CODES). It keeps students from opening the answers with
+// one tap; it is not account security, because the lessons themselves are public files.
+
+let lockCheck: Promise<boolean> | null = null;
+
+/** Whether this site asks for a teacher code. Unreachable server: what this device last heard, else open. */
+export function teacherRoleLocked(): Promise<boolean> {
+  if (!isConfigured()) return Promise.resolve(false);
+  lockCheck ??= request('GET', '/api/teacher/lock', { timeoutMs: API_CONFIG.lockTimeoutMs })
+    .then((response) => response.json())
+    .then(({ locked }) => {
+      writeJson(TEACHER_LOCK_KEY, locked === true ? true : null);
+      return locked === true;
+    })
+    .catch(() => {
+      lockCheck = null; // ask again next time
+      return readJson<boolean>(TEACHER_LOCK_KEY) === true;
+    });
+  return lockCheck;
+}
+
+const teacherCode = () => readJson<string>(TEACHER_CODE_KEY);
+export const hasTeacherCode = () => Boolean(teacherCode());
+
+/** Checks the code with the server and keeps it on this device until the teacher signs out. */
+export async function unlockTeacherRole(code: string): Promise<void> {
+  await request('POST', '/api/teacher/unlock', { body: { code } });
+  writeJson(TEACHER_CODE_KEY, code.trim());
+}
+
+export const forgetTeacherCode = () => writeJson(TEACHER_CODE_KEY, null);
+
 // ---- Teacher -------------------------------------------------------------------------------
 
 export function getTeacherSession(lessonId: string): TeacherSession | null {
@@ -121,11 +171,27 @@ export function getTeacherSession(lessonId: string): TeacherSession | null {
 }
 
 export async function openSession(lessonId: string): Promise<TeacherSession> {
-  const data = await (await request('POST', '/api/sessions', { body: { lessonId } })).json();
+  let data;
+  try {
+    data = await (await request('POST', '/api/sessions', { body: { lessonId }, teacherCode: teacherCode() })).json();
+  } catch (error) {
+    if (!(error instanceof ClassSessionError) || error.code !== 'teacher_code') throw error;
+    forgetTeacherCode();
+    throw new ClassSessionError('code_changed', null, error.status);
+  }
   const saved = { code: data.code, teacherKey: data.teacherKey, expiresAt: data.expiresAt };
   writeJson(TEACHER_KEY_PREFIX + lessonId, saved);
   writeJson(RECENT_KEY, [{ ...saved, lessonId }, ...readRecent()].slice(0, RECENT_MAX));
   return saved;
+}
+
+/** Sends the teacher's version of the lesson to the open session; `hash` remembers what the class has. */
+export async function sendLesson(lessonId: string, lesson: AppLesson, hash: string): Promise<TeacherSession> {
+  const saved = requireTeacher(lessonId);
+  await request('PUT', `/api/sessions/${saved.code}/lesson`, { body: lesson, teacherKey: saved.teacherKey, timeoutMs: API_CONFIG.lessonTimeoutMs });
+  const next = { ...saved, lessonHash: hash };
+  writeJson(TEACHER_KEY_PREFIX + lessonId, next);
+  return next;
 }
 
 function readRecent(): RecentSession[] {
@@ -221,7 +287,7 @@ export function getJoined(lessonId?: string): Joined | null {
   return joined;
 }
 
-type SessionInfo = { code: string; lessonId: string; expiresAt: number; open: boolean };
+type SessionInfo = { code: string; lessonId: string; expiresAt: number; open: boolean; lessonSentAt?: number | null };
 
 async function lookup(rawCode: string): Promise<SessionInfo> {
   const code = normalizeCode(rawCode);
@@ -235,12 +301,30 @@ async function lookup(rawCode: string): Promise<SessionInfo> {
 export async function join(rawCode: string, lessonId: string): Promise<Joined> {
   const data = await lookup(rawCode);
   if (data.lessonId !== lessonId) throw new ClassSessionError('wrong_lesson');
+  await receiveLesson(data);
   return remember(data);
+}
+
+/** Before a join counts: fetch the version the teacher sent, or go back to the built-in one when they sent none. */
+async function receiveLesson({ code, lessonId, lessonSentAt }: SessionInfo) {
+  const have = getClassLesson(lessonId);
+  if (!lessonSentAt) {
+    if (have && getBundledLessonIds().includes(lessonId)) removeClassLesson(lessonId);
+    return;
+  }
+  if (have?.code === code && have.sentAt === lessonSentAt) return;
+  const response = await request('GET', `/api/sessions/${code}/lesson`, { timeoutMs: API_CONFIG.lessonTimeoutMs });
+  const { readSentLesson } = await import('./class-lesson');
+  const lesson = readSentLesson(await response.json().catch(() => null), lessonId);
+  if (!lesson) throw new ClassSessionError('bad_lesson');
+  saveClassLesson({ code, sentAt: lessonSentAt, lesson });
 }
 
 /** Join from anywhere (dashboard, login): the code alone says which lesson the class is on. */
 export async function joinByCode(rawCode: string): Promise<Joined> {
-  return remember(await lookup(rawCode));
+  const data = await lookup(rawCode);
+  await receiveLesson(data);
+  return remember(data);
 }
 
 function remember({ code, lessonId, expiresAt }: SessionInfo): Joined {

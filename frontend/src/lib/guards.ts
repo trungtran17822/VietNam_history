@@ -1,7 +1,7 @@
 // Route guards: every page except login and #/fonttest needs the demo login; some need a role.
 import { notFound, redirect } from '@tanstack/react-router';
 import { currentUser, type Role } from './auth';
-import { getLesson } from './storage';
+import { getLesson, studentLesson } from './storage';
 
 export const hubOf = (role: Role) => (role === 'teacher' ? '/teacher' : '/student');
 
@@ -16,11 +16,11 @@ export function requireUser(role?: Role) {
 }
 
 /**
- * Route loader helper: the lesson, or a 404 (root notFoundComponent, which suggests lessons with a similar name).
+ * Route loader helper: the lesson (for a student, the version their class was sent), or a 404 (root notFoundComponent, which suggests lessons with a similar name).
  * A lesson that exists but is not visible to a student yet is the route's own concern ("Bài học chưa mở").
  */
 export function lessonOr404(id: string) {
-  const lesson = getLesson(id);
+  const lesson = currentUser()?.role === 'student' ? studentLesson(id) : getLesson(id);
   if (!lesson) throw notFound({ data: { lessonId: id } });
   return lesson;
 }

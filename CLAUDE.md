@@ -98,7 +98,9 @@ Paths in this section are relative to `frontend/src/`.
   - The summary's ETag comes from `sessions.version`, bumped by triggers in migration 0002, so a poll where nothing changed is a 304.
   - Compare ETags weakly: Cloudflare adds `W/` when it compresses.
   - After a backend change, run `node backend/scripts/smoke.mjs <worker-url> <site-origin>` against the deployed Worker.
-- Class sessions store no names or IPs (Worker logs are off). Keep it that way: no identity fields in `backend/` or in the CSV.
+- Class sessions store no names or IPs (Worker logs are off). Keep it that way: no identity fields in `backend/` or in the CSV. The only free text is a teacher's sentence in `feedback` (students pick a kind; the handler refuses emails and phone numbers).
+- The lesson travels with the class code (`lib/class-lesson.ts`, `PUT|GET /api/sessions/:code/lesson`, migration 0004): `deliveryFor` sends only a lesson that differs from the bundled one and passes the publishing gates; `forClass` empties teacher, class and notes; the student's copy lives under `history_class_lessons`, never in the teacher's library, and is read through `studentLesson` / `getVisibleForStudent`. A new lesson field that names a person must be emptied in `forClass` and refused in `checkLesson` (`handlers.js`).
+- Teacher role lock: the Worker secret `TEACHER_CODES` (≥ 8 characters each; unset = open, as in dev and E2E). `npm run feedback` prints the production reports.
 - Adaptive review (`packages/adaptive-engine/index.ts`, `lib/lesson-mastery.ts`, `routes/review.tsx`; decisions and rejected options in `docs/design/ADAPTIVE_LEARNING.md`):
   - Every answer goes through `saveReview` (FSRS-5, published weights). Do not add an "Easy" for fast answers or a same-day bonus: both made guessing and cramming look like memory.
   - New questions come only from `studiedLessonIds`. An empty session is a valid result ("Hôm nay em ôn xong rồi"); do not pad it.

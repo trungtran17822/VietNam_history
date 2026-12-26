@@ -3,7 +3,7 @@
 import { useNavigate } from '@tanstack/react-router';
 import { useId, useState, type FormEvent } from 'react';
 import * as api from '../lib/class-session';
-import { getLesson } from '../lib/storage';
+import { studentLesson } from '../lib/storage';
 import { Icon } from './ui';
 
 export function JoinClassForm({ beforeOpen, className = '' }: { beforeOpen?: () => boolean; className?: string }) {
@@ -20,9 +20,9 @@ export function JoinClassForm({ beforeOpen, className = '' }: { beforeOpen?: () 
     setError('');
     try {
       const joined = await api.joinByCode(code);
-      if (!getLesson(joined.lessonId)) {
+      if (!studentLesson(joined.lessonId)) {
         api.leave();
-        setError('Bài của lớp này chưa có trên máy em. Hãy hỏi thầy cô.');
+        setError('Thầy cô chưa gửi bài này cho lớp. Em nhờ thầy cô bấm "Gửi bài cho lớp" rồi nhập lại mã nhé.');
         return;
       }
       if (beforeOpen && !beforeOpen()) return;

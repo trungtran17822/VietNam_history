@@ -5,13 +5,13 @@ with `/api`. JSON in and out (`Content-Type: application/json; charset=utf-8`) e
 
 Common rules
 
-- Request body ≤ 4096 bytes, else `413`.
+- Request body ≤ 4096 bytes (a sent lesson: ≤ 512 KB), else `413`.
 - Errors: `{ "error": "<code>", "message": "<Vietnamese text for the UI>" }`.
 - Teacher-only endpoints need header `X-Teacher-Key: <32 hex>`; wrong or missing → `403 forbidden`.
 - CORS: `Access-Control-Allow-Origin` echoes the request origin only if it is in `ALLOWED_ORIGINS`
   (comma-separated; `*` allowed in dev). Preflight `OPTIONS` → `204`.
 - `Cache-Control: no-store` on every response.
-- CORS allows request headers `Content-Type, X-Teacher-Key, If-None-Match` and exposes
+- CORS allows request headers `Content-Type, X-Teacher-Key, X-Teacher-Code, If-None-Match` and exposes
   `Content-Disposition, ETag`.
 
 | Error code | HTTP | Message |
@@ -23,21 +23,48 @@ Common rules
 | `full` | 409 | Phiên đã đủ số lượng. |
 | `too_large` | 413 | Dữ liệu gửi lên quá lớn. |
 | `server_error` | 500 | Máy chủ lớp học đang gặp sự cố. |
+| `rate_limited` | 429 | Bạn thao tác quá nhanh. Chờ một lát rồi thử lại. |
+| `no_lesson` | 404 | Lớp này dùng bài có sẵn trong ứng dụng. |
+| `private_fields` | 400 | Bài gửi cho lớp không được kèm tên giáo viên, tên lớp hay ghi chú riêng. |
+| `teacher_code` | 403 | Mã giáo viên không đúng hoặc đã đổi. |
+| `contact_info` | 400 | Bỏ email và số điện thoại ra khỏi góp ý rồi gửi lại. Góp ý là ẩn danh. |
 
 ## GET /api/health
 
 `200 { "ok": true }`
 
+## GET /api/teacher/lock, POST /api/teacher/unlock — the teacher role lock
+
+`GET /api/teacher/lock` → `200 { "locked": false }`. Locked when the Worker has the secret `TEACHER_CODES`
+(comma-separated codes; spaces, hyphens and case do not matter).
+`POST /api/teacher/unlock` with `{ "code": "K7M2-QXAB" }` → `200 { "ok": true }`, or `403 teacher_code`.
+A code shorter than 8 characters never matches (and the role stays locked), so guessing is hopeless at the
+general request budget. This keeps students out of the teacher screens; it is not account security.
+
 ## POST /api/sessions — open a class session (teacher)
 
-Body `{ "lessonId": "ngoc-hoi-ha-hoi-1789" }`
+Body `{ "lessonId": "ngoc-hoi-ha-hoi-1789" }`. While the role is locked, header `X-Teacher-Code` is required (`403 teacher_code`).
 
 `201 { "code": "K7M2QX", "teacherKey": "9f…(32 hex)", "lessonId": "…", "expiresAt": 1762200000000 }`
 
 ## GET /api/sessions/:code — check a code before joining (anyone)
 
-`200 { "code": "K7M2QX", "lessonId": "…", "expiresAt": 1762…, "open": true }`; `404` if unknown.
-Never returns answers or counts.
+`200 { "code": "K7M2QX", "lessonId": "…", "expiresAt": 1762…, "open": true, "lessonSentAt": null }`; `404` if unknown.
+Never returns answers or counts. `lessonSentAt` is `null` while the class uses the lesson built into the app, else
+the time the teacher last sent their own version.
+
+## PUT /api/sessions/:code/lesson — send the teacher's version of the lesson (teacher)
+
+Body: the lesson JSON (schema v2, ≤ 512 KB). `200 { "ok": true, "lessonSentAt": 1762… }`; sending again replaces it.
+Refused: another lesson's id or a broken shape (`400`), any of `teacher`, `class`, `privateNotes`, `sourceReview`,
+`aiEditPrompt` with a value (`400 private_fields`), an expired session (`410`), more than 60 sends in 10 minutes from
+one address (`429`). The client sends only lessons that pass the publishing gate and differ from the bundled one
+(`frontend/src/lib/class-lesson.ts`).
+
+## GET /api/sessions/:code/lesson — the sent lesson (anyone with the code)
+
+`200` with the JSON exactly as sent; `404 no_lesson` if none; `410` once the session has expired. The client
+validates it again (schema, sovereignty names) and drops every address outside the app except HTTPS source links.
 
 ## PUT /api/sessions/:code/answers/:clientId — submit or update an anonymous answer
 
@@ -114,4 +141,17 @@ first-seen order (the stored `clientId` is not exported). Cells are CSV-escaped;
 
 ## Scheduled (cron `0 3 * * *`)
 
-Deletes sessions with `created_at < now − 180 days`, their answers and their review attempts.
+Deletes the sent lessons of expired sessions; sessions with `created_at < now − 180 days`, their answers and their
+review attempts; and feedback older than 180 days.
+
+## POST /api/feedback — "Báo lỗi, góp ý" (anyone)
+
+```json
+{ "role": "teacher", "kind": "wrong_fact", "lessonId": "bai-1-lien-xo", "message": "Đoạn 2 ghi sai năm.", "detail": "/lesson/bai-1-lien-xo" }
+```
+
+- `role`: `teacher` or `student`. `kind`: `wrong_fact`, `typo`, `media`, `confusing`, `broken`, `idea`, `other`.
+- `message` (≤ 500 characters) only from a teacher: students pick a kind and never type. `detail` (≤ 400) is the
+  technical line shown to the sender before sending. Either one with an email address or a phone number → `400 contact_info`.
+- Any other key → `400`. `201 { "ok": true }`. At most 120 in 10 minutes per address. There is no endpoint that reads
+  feedback: the deployer runs `npm run feedback`.

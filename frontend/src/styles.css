@@ -412,6 +412,8 @@
   .metric-sm { font-size: 1.2rem; }
 
   .class-panel { border: 1px solid var(--color-rule); background: var(--color-card); border-radius: 12px; padding: 18px; }
+  .class-version-note { display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 92rem; margin: 0 auto; padding: 8px var(--studio-gutter, 16px) 0; font-size: 0.875rem; line-height: 1.45; }
+  .class-version-note .btn { flex: none; margin-right: -10px; }
   .class-panel-status { font-size: 0.875rem; min-height: 1.4em; }
   .class-panel-status[data-tone="warn"] { color: var(--color-warn); }
   .class-panel-status[data-tone="ok"] { color: var(--color-ok); }

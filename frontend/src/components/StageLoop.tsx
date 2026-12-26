@@ -78,8 +78,11 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
 
   useEffect(() => {
     if (!toast?.text) return;
-    const timer = setTimeout(() => setToast(null), 5000);
-    return () => clearTimeout(timer);
+    // Five seconds the reader can actually see: while stage 4 builds its table the page is frozen, and a plain
+    // 5 s timer ran out before the toast was ever painted on a slow device. Ticks missed in a freeze do not add up.
+    let left = 10;
+    const timer = setInterval(() => (left -= 1) <= 0 && setToast(null), 500);
+    return () => clearInterval(timer);
   }, [toast]);
 
   const goTo = (n: number) => setStep(clampStep(n));

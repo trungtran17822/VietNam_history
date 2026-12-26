@@ -26,7 +26,8 @@ function rowToSession(row) {
     teacherKeyHash: row.teacher_key_hash,
     createdAt: row.created_at,
     expiresAt: row.expires_at,
-    version: row.version ?? 0
+    version: row.version ?? 0,
+    lessonSentAt: row.lesson_sent_at ?? null
   };
 }
 
@@ -135,8 +136,45 @@ export class D1Store {
     };
   }
 
+  // The lesson the teacher sent with the code (JSON text). Sending again replaces it.
+  async saveLesson(code, body, sentAt) {
+    await this.db.batch([
+      this.db
+        .prepare('INSERT INTO session_lessons (session_code, body, updated_at) VALUES (?1, ?2, ?3) ON CONFLICT (session_code) DO UPDATE SET body = ?2, updated_at = ?3')
+        .bind(code, body, sentAt),
+      this.db.prepare('UPDATE sessions SET lesson_sent_at = ? WHERE code = ?').bind(sentAt, code)
+    ]);
+  }
+
+  async getLesson(code) {
+    const row = await this.db.prepare('SELECT body FROM session_lessons WHERE session_code = ?').bind(code).first();
+    return row ? row.body : null;
+  }
+
+  // Lessons are only served while their session is open, so they go as soon as it has expired.
+  async purgeLessons(now) {
+    const res = await this.db
+      .prepare('DELETE FROM session_lessons WHERE session_code IN (SELECT code FROM sessions WHERE expires_at <= ?)')
+      .bind(now)
+      .run();
+    return res.meta.changes;
+  }
+
+  async addFeedback(f) {
+    await this.db
+      .prepare('INSERT INTO feedback (created_at, role, kind, lesson_id, message, detail) VALUES (?, ?, ?, ?, ?, ?)')
+      .bind(f.createdAt, f.role, f.kind, f.lessonId, f.message, f.detail)
+      .run();
+  }
+
+  async purgeFeedback(ts) {
+    const res = await this.db.prepare('DELETE FROM feedback WHERE created_at < ?').bind(ts).run();
+    return res.meta.changes;
+  }
+
   async deleteSession(code) {
     await this.db.batch([
+      this.db.prepare('DELETE FROM session_lessons WHERE session_code = ?').bind(code),
       this.db.prepare('DELETE FROM attempts WHERE session_code = ?').bind(code),
       this.db.prepare('DELETE FROM answers WHERE session_code = ?').bind(code),
       this.db.prepare('DELETE FROM sessions WHERE code = ?').bind(code)
@@ -146,12 +184,13 @@ export class D1Store {
   // Deletes sessions created before `ts` (and their answers). Returns the number removed.
   async purgeBefore(ts) {
     const old = 'SELECT code FROM sessions WHERE created_at < ?';
-    const [, , res] = await this.db.batch([
+    const results = await this.db.batch([
+      this.db.prepare(`DELETE FROM session_lessons WHERE session_code IN (${old})`).bind(ts),
       this.db.prepare(`DELETE FROM attempts WHERE session_code IN (${old})`).bind(ts),
       this.db.prepare(`DELETE FROM answers WHERE session_code IN (${old})`).bind(ts),
       this.db.prepare('DELETE FROM sessions WHERE created_at < ?').bind(ts)
     ]);
-    return res.meta.changes;
+    return results.at(-1).meta.changes;
   }
 }
 
@@ -159,12 +198,14 @@ export class MemoryStore {
   constructor() {
     this.sessions = new Map();
     this.answers = new Map(); // code -> Map(clientId -> answer), insertion-ordered
+    this.lessons = new Map(); // code -> JSON text
+    this.feedback = [];
     this.attempts = new Map(); // code -> Map(clientId -> Map(nodeId -> { correct, latencyMs, createdAt }))
   }
 
   async createSession(s) {
     if (this.sessions.has(s.code)) return false;
-    this.sessions.set(s.code, { ...s, version: 0 });
+    this.sessions.set(s.code, { ...s, version: 0, lessonSentAt: null });
     this.answers.set(s.code, new Map());
     this.attempts.set(s.code, new Map());
     return true;
@@ -229,8 +270,36 @@ export class MemoryStore {
     };
   }
 
+  async saveLesson(code, body, sentAt) {
+    this.lessons.set(code, body);
+    this.sessions.get(code).lessonSentAt = sentAt;
+  }
+
+  async getLesson(code) {
+    return this.lessons.get(code) ?? null;
+  }
+
+  async purgeLessons(now) {
+    let n = 0;
+    for (const code of [...this.lessons.keys()]) {
+      if (this.sessions.get(code).expiresAt <= now && this.lessons.delete(code)) n += 1;
+    }
+    return n;
+  }
+
+  async addFeedback(f) {
+    this.feedback.push({ ...f });
+  }
+
+  async purgeFeedback(ts) {
+    const before = this.feedback.length;
+    this.feedback = this.feedback.filter((f) => f.createdAt >= ts);
+    return before - this.feedback.length;
+  }
+
   async deleteSession(code) {
     this.sessions.delete(code);
+    this.lessons.delete(code);
     this.answers.delete(code);
     this.attempts.delete(code);
   }

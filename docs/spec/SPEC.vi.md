@@ -481,3 +481,12 @@ Không tìm thấy trang: mọi route hash lạ hiện `notFoundComponent` của
 - Trong bài học, câu trả lời sai có nút mở đúng đoạn bài liên quan; làm hết câu trắc nghiệm thì hiện số câu đúng và các đoạn nên xem lại.
 - Kết quả luyện đề cập nhật lịch ôn (chỉ câu trắc nghiệm đã trả lời). "Vững" cần nhớ đúng ở ít nhất hai ngày khác nhau. Số câu đến hạn ở trang chủ và ở tab Ôn luyện nay dùng chung một cách đếm.
 - Các hướng đã cân nhắc, lý do loại, số đo và việc tiếp theo: `docs/design/ADAPTIVE_LEARNING.md`. Còn mở: 144/174 câu trắc nghiệm có đáp án đúng dài nhất, cần người có chuyên môn viết lại đáp án nhiễu.
+
+### Cập nhật 2026-12-26 (Đưa xuống lớp: gửi bài theo mã, báo lỗi, khóa vai giáo viên)
+- Bài giáo viên đã sửa hoặc tự soạn nay tới được máy học sinh: khi mở phiên lớp, ứng dụng gửi bản đó theo mã; học sinh nhập mã là mở đúng bản của lớp. Bài chưa sửa thì không gửi gì. Trước đây học sinh thấy bài gốc, hoặc báo "chưa có trên máy em".
+- Gửi cho lớp cũng là phát hành nên phải qua cùng cổng kiểm duyệt (nguồn, niên đại, chủ quyền Hoàng Sa và Trường Sa); bị chặn thì nói rõ lý do và có nút mở phần soạn thảo. Tên giáo viên, tên lớp và ghi chú riêng không rời máy.
+- Sửa bài sau khi mở phiên: bảng lớp báo lớp đang dùng bản cũ và có nút "Gửi bài cho lớp". Học sinh nhập lại mã để nhận bản mới.
+- Máy học sinh giữ tối đa 5 bản của lớp, tách khỏi thư viện bài (dùng chung máy với giáo viên không bị ghi đè), có dải ghi rõ "chưa được chuyên gia duyệt" và nút về bản gốc. Bản nhận về được kiểm tra lại và bỏ mọi hình, video, liên kết ngoài ứng dụng, trừ liên kết nguồn HTTPS.
+- "Báo lỗi, góp ý" ở cuối mọi trang và trong menu tài khoản: ẩn danh; học sinh chỉ chọn loại, giáo viên viết thêm được một câu (từ chối email và số điện thoại). Trang bị lỗi nay hiện thông báo tiếng Việt kèm nút báo lỗi.
+- Khóa vai giáo viên bằng mã (tùy chọn, secret `TEACHER_CODES`): máy hỏi mã một lần, quên khi đăng xuất. Mất mạng và chưa từng biết trang có khóa thì vẫn cho vào, để tiết học không dừng. Dữ liệu bài học là tệp công khai, nên khóa này chỉ chặn việc bấm vào xem đáp án.
+- Dòng "Đã gửi lựa chọn tới lớp" nay hiện đủ 5 giây mà học sinh nhìn thấy được, kể cả khi máy yếu đang dựng sa bàn.

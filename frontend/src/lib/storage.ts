@@ -55,11 +55,12 @@ function read<T>(key: string, fallback: T): T {
   }
 }
 
-function write(key: string, value: unknown) {
+function write(key: string, value: unknown): boolean {
   try {
     localStorage.setItem(key, JSON.stringify(value));
+    return true;
   } catch {
-    /* Storage full or blocked: the session keeps working, nothing persists. */
+    return false; // Storage full or blocked: the session keeps working, nothing persists.
   }
 }
 
@@ -189,8 +190,44 @@ export function isVisibleForStudent(lesson: Pick<Lesson, 'status' | 'date'> | nu
 }
 
 export function getVisibleForStudent(): AppLesson[] {
-  return getAllLessons().filter(isVisibleForStudent);
+  const sent = getClassLessons().map((c) => c.lesson);
+  const own = getAllLessons().filter((l) => isVisibleForStudent(l) && !sent.some((s) => s.id === l.id));
+  return [...own, ...sent].sort((a, b) => compareLessonIds(a.id, b.id));
 }
+
+/**
+ * Lessons this device received with a class code (`class-session.ts`), newest first. They are kept apart from the
+ * library above: on a machine the teacher and a student share, joining a class must not overwrite the teacher's
+ * lesson. Only the student role sees them (`studentLesson`).
+ */
+export type ClassLesson = { code: string; sentAt: number; lesson: AppLesson };
+const CLASS_LESSONS_KEY = 'history_class_lessons';
+const CLASS_LESSONS_MAX = 5;
+/** The last one received when the storage is full: it still opens, until the page is closed. */
+let unsaved: ClassLesson | null = null;
+
+function getClassLessons(): ClassLesson[] {
+  const stored = read<ClassLesson[]>(CLASS_LESSONS_KEY, []);
+  const list = Array.isArray(stored) ? stored.filter((c) => c?.lesson?.id) : [];
+  return unsaved ? [unsaved, ...list.filter((c) => c.lesson.id !== unsaved!.lesson.id)] : list;
+}
+
+export const getClassLesson = (id: string): ClassLesson | null => getClassLessons().find((c) => c.lesson.id === id) ?? null;
+
+export function saveClassLesson(entry: ClassLesson) {
+  const list = [entry, ...getClassLessons().filter((c) => c.lesson.id !== entry.lesson.id)].slice(0, CLASS_LESSONS_MAX);
+  while (list.length && !write(CLASS_LESSONS_KEY, list)) list.pop();
+  unsaved = list.length ? null : entry;
+}
+
+export function removeClassLesson(id: string) {
+  const list = getClassLessons().filter((c) => c.lesson.id !== id);
+  unsaved = null;
+  write(CLASS_LESSONS_KEY, list);
+}
+
+/** The version a student opens: the one their class was sent, else the one in the library. */
+export const studentLesson = (id: string): AppLesson | null => getClassLesson(id)?.lesson ?? getLesson(id);
 
 export async function resetToDefaults(): Promise<void> {
   localStorage.removeItem(STORAGE_KEY);
@@ -201,11 +238,11 @@ export async function resetToDefaults(): Promise<void> {
 /** Where the lesson page's player was left, per lesson (resume on next visit). */
 export type LessonProgress = { progress: number; chapter: number };
 export const getLessonProgress = (lessonId: string) => read<LessonProgress>(`history_lesson_progress_${lessonId}`, { progress: 0, chapter: 0 });
-export const saveLessonProgress = (lessonId: string, value: LessonProgress) => write(`history_lesson_progress_${lessonId}`, value);
+export const saveLessonProgress = (lessonId: string, value: LessonProgress): void => void write(`history_lesson_progress_${lessonId}`, value);
 
 // The lesson this device opened last: the dashboards offer it as "Học tiếp" / "Tiết tiếp theo".
 const LAST_LESSON_KEY = 'history_last_lesson';
-export const rememberLastLesson = (lessonId: string) => write(LAST_LESSON_KEY, lessonId);
+export const rememberLastLesson = (lessonId: string): void => void write(LAST_LESSON_KEY, lessonId);
 export const getLastLessonId = () => read<string | null>(LAST_LESSON_KEY, null);
 
 export type StudentRun = SimulationResult & { timestamp: string };

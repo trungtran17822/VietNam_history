@@ -36,6 +36,7 @@
     "verify:all": "npm run verify:content && npm run verify:adversarial && npm run verify:eval && npx tsc -p frontend/tsconfig.json && npx tsc -p tsconfig.json && npm run build && npm run budget && node scripts/validate-content.mjs --post-build && npm run verify:edge-contract",
     "bench:load": "node scripts/load-sim.mjs",
     "bench:classroom": "node scripts/load-sim.mjs --url=http://localhost:4173 --ccu=100 --profile=classroom",
+    "feedback": "cd backend && npx --yes wrangler@3 d1 execute sv-class-prod --remote --env production --command \"SELECT datetime(created_at/1000,'unixepoch','+7 hours') AS luc, role, kind, lesson_id, message, detail FROM feedback ORDER BY id DESC LIMIT 100\"",
     "relay:lan": "node tools/lan-relay/server.mjs"
   },
   "devDependencies": {

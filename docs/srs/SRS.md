@@ -179,7 +179,7 @@ HTTPS; CORS chỉ cho các origin trong `ALLOWED_ORIGINS`; header `X-Teacher-Key
 | SRS-Q-03 | Giọng khuyến khích | 0 lần xuất hiện các từ "sai", "sai lầm", "thất bại", "kém", "tệ", "dở", "ngu" trong lời giải thích và tóm tắt kết quả, trên cả 256 tổ hợp |
 | SRS-Q-04 | Hiệu năng | Màn đầu dùng được ≤3 giây trên mạng trường; giáo viên từ đăng nhập tới sa bàn đang chạy ≤60 giây; giáo viên thấy câu trả lời mới ≤5 giây với 40 thiết bị |
 | SRS-Q-05 | Khả dụng khi mất kết nối | Tắt máy chủ lớp học: cả 6 màn chạy hết, 0 lỗi chặn, có thông báo rõ |
-| SRS-Q-06 | Riêng tư | Không lưu tên, email, IP, user agent, văn bản tự do; mã ẩn danh mới cho mỗi phiên; log request của Worker tắt; lưu tối đa 180 ngày |
+| SRS-Q-06 | Riêng tư | Không lưu tên, email, IP, user agent, văn bản tự do (ngoại lệ duy nhất: câu góp ý giáo viên tự viết trong "Báo lỗi, góp ý", bị từ chối nếu có email hoặc số điện thoại; học sinh không có ô nhập chữ); mã ẩn danh mới cho mỗi phiên; log request của Worker tắt; lưu tối đa 180 ngày |
 | SRS-Q-07 | Bảo mật | Khoá giáo viên 128 bit, chỉ lưu SHA-256; thân request ≤4 KB; chỉ nhận id `[A-Za-z0-9_-]` và số nguyên; CSV chống chèn công thức |
 | SRS-Q-08 | Tương thích | Chạy trên máy chiếu 1280×720 và điện thoại 360 px; không cuộn ngang |
 | SRS-Q-09 | Tiếng Việt | Toàn bộ chữ giao diện có dấu đầy đủ, chuẩn NFC |

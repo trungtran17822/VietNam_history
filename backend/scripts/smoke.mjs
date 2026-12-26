@@ -27,11 +27,26 @@ const health = await call('GET', '/api/health');
 check('health', health.status === 200);
 check('CORS echoes allowed origin', health.headers.get('Access-Control-Allow-Origin') === origin);
 
-const opened = await call('POST', '/api/sessions', { body: { lessonId: 'ngoc-hoi-ha-hoi-1789' } });
+// With TEACHER_CODES set on the Worker, opening a session needs one of them: SMOKE_TEACHER_CODE=… node …/smoke.mjs
+const teacherCode = process.env.SMOKE_TEACHER_CODE;
+const lock = await call('GET', '/api/teacher/lock');
+check('teacher lock state', lock.status === 200, lock.data.locked ? 'locked' : 'open');
+if (lock.data.locked && !teacherCode) {
+  const refused = await call('POST', '/api/sessions', { body: { lessonId: 'ngoc-hoi-ha-hoi-1789' } });
+  check('a session without a teacher code is refused', refused.status === 403);
+  console.log('The teacher role is locked: set SMOKE_TEACHER_CODE to run the class session checks. They were SKIPPED.');
+  process.exit(failures ? 1 : 0);
+}
+const opened = await call('POST', '/api/sessions', { body: { lessonId: 'ngoc-hoi-ha-hoi-1789' }, headers: teacherCode ? { 'X-Teacher-Code': teacherCode } : {} });
 check('open session', opened.status === 201, opened.data && opened.data.code);
 const { code, teacherKey } = opened.data;
 const answer = (id) => `/api/sessions/${code}/answers/${id}`;
 const summaryUrl = `/api/sessions/${code}/summary`;
+
+const sent = { schemaVersion: 2, id: 'ngoc-hoi-ha-hoi-1789', title: 'Smoke', sections: [], questions: [] };
+const put = await call('PUT', `/api/sessions/${code}/lesson`, { body: sent, key: teacherKey });
+const got = await call('GET', `/api/sessions/${code}/lesson`);
+check('the sent lesson comes back', put.status === 200 && got.data.title === 'Smoke');
 
 const t0 = Date.now();
 const ids = Array.from({ length: MAX + 10 }, (_, i) => `smoke-${String(i).padStart(4, '0')}`);

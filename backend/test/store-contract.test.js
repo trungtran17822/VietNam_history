@@ -146,4 +146,38 @@ for (const [name, makeStore] of stores) {
     assert.deepEqual(await ctx.store.attemptTotals(old.code), { devices: 0, nodes: [] });
     assert.equal((await ctx.store.listAnswers(old.code)).length, 0);
   });
+
+  test(`${name}: a sent lesson can be replaced, leaves with its session, and goes when the session expires`, async () => {
+    const { ctx, clock, call, open } = setup(makeStore);
+    const lesson = (title) => ({ schemaVersion: 2, id: 'bai-1-lien-xo', title, sections: [], questions: [] });
+    const send = (s, title) => call('PUT', `/api/sessions/${s.code}/lesson`, { body: lesson(title), key: s.teacherKey });
+    const s = await open();
+    await send(s, 'Bản 1');
+    clock.t += 1000;
+    await send(s, 'Bản 2 “sửa”');
+    assert.equal((await call('GET', `/api/sessions/${s.code}/lesson`)).data.title, 'Bản 2 “sửa”');
+    assert.equal((await call('GET', `/api/sessions/${s.code}`)).data.lessonSentAt, clock.t);
+    await call('DELETE', `/api/sessions/${s.code}`, { key: s.teacherKey });
+    assert.equal(await ctx.store.getLesson(s.code), null);
+
+    const expired = await open();
+    await send(expired, 'Hết hạn');
+    clock.t = expired.expiresAt;
+    const running = await open();
+    await send(running, 'Đang mở');
+    assert.equal(await purgeExpired(ctx.store, clock.t), 0, 'the session row stays for the teacher');
+    assert.equal(await ctx.store.getLesson(expired.code), null);
+    assert.ok(await ctx.store.getLesson(running.code));
+    assert.equal((await call('GET', `/api/sessions/${expired.code}/summary`, { key: expired.teacherKey })).status, 200);
+  });
+
+  test(`${name}: feedback is kept for the retention window only`, async () => {
+    const { ctx, clock, call } = setup(makeStore);
+    const report = { role: 'teacher', kind: 'typo', lessonId: 'bai-1-lien-xo', message: 'Sai dấu ở đoạn 3', detail: null };
+    assert.equal((await call('POST', '/api/feedback', { body: report })).status, 201);
+    assert.equal(await ctx.store.purgeFeedback(clock.t), 0);
+    clock.t += RETENTION_MS + 1000;
+    assert.equal((await call('POST', '/api/feedback', { body: { role: 'student', kind: 'confusing' } })).status, 201);
+    assert.equal(await ctx.store.purgeFeedback(clock.t - RETENTION_MS), 1);
+  });
 }

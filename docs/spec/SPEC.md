@@ -477,3 +477,12 @@ Not found: any unknown hash route renders the root `notFoundComponent` ([NotFoun
 - In a lesson, a wrong answer has a button that opens the part of the lesson it is about; once every multiple-choice question is answered, the student sees the score and the parts to look at again.
 - Practice exams update the schedule (answered multiple-choice questions only). "Vững" needs right answers on at least two different days. The due count on the student home and on the review tab now comes from one function.
 - Options considered, why they were rejected, measurements and next steps: `docs/design/ADAPTIVE_LEARNING.md`. Open: in 144 of 174 multiple-choice questions the right answer is the longest one; the distractors need rewriting by someone who knows the subject.
+
+### Update 2026-12-26 (into classrooms: lessons travel with the code, error reports, teacher role lock)
+- A lesson the teacher edited or wrote now reaches the students: opening a class session sends that version with the code, and joining opens it. An unchanged lesson sends nothing. Before, students saw the original, or "chưa có trên máy em".
+- Sending to a class is publishing, so it passes the same gate (sources, chronology, Hoàng Sa and Trường Sa names); a refusal lists the reasons and links to the editor. The teacher's name, class name and private notes never leave the machine.
+- After an edit during a session the class panel says the class has the old version and offers "Gửi bài cho lớp". Students type the code again to get it.
+- A student's device keeps up to 5 class versions apart from the lesson library (a machine shared with the teacher is not overwritten), labelled "chưa được chuyên gia duyệt", with a way back to the built-in lesson. A received lesson is validated again and loses every address outside the app except HTTPS source links.
+- "Báo lỗi, góp ý" in the footer and the account menu: anonymous; students only pick a kind, teachers may add a sentence (email addresses and phone numbers are refused). A crashed screen now says so in Vietnamese and offers to report it.
+- The teacher role can be locked with codes (optional secret `TEACHER_CODES`): asked once per device, forgotten on sign-out. Offline, on a device that never heard of the lock, the role stays open so a lesson is not stopped. Lesson files are public, so the lock only keeps students from tapping their way to the answers.
+- "Đã gửi lựa chọn tới lớp" now stays for five seconds the student can see, even while a slow device builds the sand table.
