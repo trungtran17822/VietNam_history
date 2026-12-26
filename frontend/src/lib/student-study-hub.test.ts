@@ -318,34 +318,20 @@ describe('Student Study Hub — 4-Milestone Exam Generator, 5-Exam Quota & Reten
     expect(validateStudyHubSearch({ tab: 'summary' })).toEqual({ tab: 'summary' });
     expect(validateStudyHubSearch({ tab: 'unknown' })).toEqual({});
 
-    // Due badge count reflects FSRS due / decaying cards accurately
+    // The badge counts what the quick review can ask today: due questions, not the flashcard deck
     const now = new Date('2026-12-15T12:00:00Z');
     expect(countDueReviewCards({}, now)).toBe(0);
     expect(
       countDueReviewCards(
         {
-          fresh: {
-            reps: 2,
-            stability: 14,
-            lastReviewedAt: '2026-12-15T10:00:00Z',
-            dueAt: '2026-12-25T10:00:00Z'
-          },
-          overdue: {
-            reps: 1,
-            stability: 0.5,
-            lastReviewedAt: '2026-12-10T10:00:00Z',
-            dueAt: '2026-12-11T10:00:00Z'
-          },
-          decaying: {
-            reps: 2,
-            stability: 0.4,
-            lastReviewedAt: '2026-12-12T10:00:00Z',
-            dueAt: '2026-12-20T10:00:00Z'
-          }
+          fresh: { reps: 2, dueAt: '2026-12-25T10:00:00Z' },
+          overdue: { reps: 1, dueAt: '2026-12-11T10:00:00Z' },
+          unseen: { reps: 0, dueAt: '2026-12-11T10:00:00Z' },
+          'flash:kg:x': { reps: 1, dueAt: '2026-12-11T10:00:00Z' }
         },
         now
       )
-    ).toBe(2);
+    ).toBe(1);
 
     // Verify route sources keep navbar & student header deduplicated and zero backdrop-blur
     expect(rootSrc).not.toMatch(/Ôn tập 5 phút/);

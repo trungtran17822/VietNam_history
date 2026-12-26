@@ -99,6 +99,10 @@ Paths in this section are relative to `frontend/src/`.
   - Compare ETags weakly: Cloudflare adds `W/` when it compresses.
   - After a backend change, run `node backend/scripts/smoke.mjs <worker-url> <site-origin>` against the deployed Worker.
 - Class sessions store no names or IPs (Worker logs are off). Keep it that way: no identity fields in `backend/` or in the CSV.
+- Adaptive review (`packages/adaptive-engine/index.ts`, `lib/lesson-mastery.ts`, `routes/review.tsx`; decisions and rejected options in `docs/design/ADAPTIVE_LEARNING.md`):
+  - Every answer goes through `saveReview` (FSRS-5, published weights). Do not add an "Easy" for fast answers or a same-day bonus: both made guessing and cramming look like memory.
+  - New questions come only from `studiedLessonIds`. An empty session is a valid result ("Hôm nay em ôn xong rồi"); do not pad it.
+  - A retry at the end of a session is not scored and not sent to the class. Options are shuffled in the review and in exams, never in the lesson's own quiz (the class discusses it together).
 - Class weakness card ("Nội dung lớp cần củng cố" on the teacher home, `components/TeacherWeaknessCard.tsx`, `lib/class-weakness.ts`):
   - A joined student's first pick on a lesson question (`QuizQuestions`) or a review answer (`#/review`) goes through `lib/class-telemetry.ts` (`recordClassAttempt`, loaded lazily). It is queued in `packages/offline-store` and sent to `POST /api/sessions/:code/attempts/:clientId` 15 s later, or at once on `pagehide`/hidden/`online` (with `keepalive`).
   - The table is `attempts` (migration 0003): first answer per device and question only, 20 per request, 400 per device, 60 devices; past a cap the API answers 200 with `stored: 0` so the client drops it.

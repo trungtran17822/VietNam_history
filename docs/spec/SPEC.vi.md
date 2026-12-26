@@ -474,3 +474,10 @@ Không tìm thấy trang: mọi route hash lạ hiện `notFoundComponent` của
 
   Nguồn thứ ba xác nhận tên hiện dùng của KNTT 6 Bài 15, 19 và CTST 11 Bài 5, 10. Còn chưa thống nhất: CTST 12 Bài 13, KNTT 7 Bài 4–6, KNTT 10 Bài 8. Các sách này vẫn là `secondary` vì kho sách điện tử của nhà xuất bản cần đăng nhập.
 - Ghi công OpenStreetMap hiện ngay trên bản đồ atlas (bản đồ địa hình và tranh minh hoạ, máy tính và điện thoại), nên CLAUDE.md không còn ghi đây là vấn đề mở.
+
+### Cập nhật 2026-12-26 (Adaptive Learning: ôn đúng bài đã học, sai thì được hỗ trợ ngay)
+- Lịch ôn dùng công thức FSRS-5 với trọng số đã công bố, thay cho công thức rút gọn trước đây: trả lời đúng một câu nhiều lần trong ngày không còn kéo giãn lịch (trước: 10 lần trong 10 phút thành 268 ngày). Sai: hỏi lại sau khoảng 10 giờ; đúng: khoảng 3 ngày. Không còn mức Easy khi trả lời nhanh.
+- Ôn nhanh hỏi câu đến hạn trước, rồi câu mới chỉ từ bài học sinh đã học (tối đa một câu Atlas khi ôn cả hai môn), và báo "Hôm nay em ôn xong rồi" khi không còn câu đáng hỏi. Mỗi câu có một dòng cho biết vì sao được hỏi. Câu sai được hỏi lại một lần cuối phiên (không tính điểm, không gửi cho giáo viên); câu đúng có nút "Em đoán câu này" để được hỏi lại sớm. Thứ tự đáp án đổi mỗi lần ôn và trong đề luyện.
+- Trong bài học, câu trả lời sai có nút mở đúng đoạn bài liên quan; làm hết câu trắc nghiệm thì hiện số câu đúng và các đoạn nên xem lại.
+- Kết quả luyện đề cập nhật lịch ôn (chỉ câu trắc nghiệm đã trả lời). "Vững" cần nhớ đúng ở ít nhất hai ngày khác nhau. Số câu đến hạn ở trang chủ và ở tab Ôn luyện nay dùng chung một cách đếm.
+- Các hướng đã cân nhắc, lý do loại, số đo và việc tiếp theo: `docs/design/ADAPTIVE_LEARNING.md`. Còn mở: 144/174 câu trắc nghiệm có đáp án đúng dài nhất, cần người có chuyên môn viết lại đáp án nhiễu.
