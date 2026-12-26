@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { generateQuickReviewSession } from '@packages/adaptive-engine/index';
 import { getAllFsrsCards, getFsrsCard } from '@packages/offline-store/index';
 import { loadCompiledKnowledgeGraph, loadCompiledLesson } from '../data/contentLoader';
-import { ratingForLessonAnswer, recordLessonAnswer } from './lesson-mastery';
+import { ratingForAnswer, recordLessonAnswer } from './lesson-mastery';
 
 class MemoryStorage {
   private map = new Map<string, string>();
@@ -21,7 +21,7 @@ describe('lesson answers feed the review schedule', () => {
   });
 
   it('rates right as Good and wrong as Again, never Easy', () => {
-    expect([ratingForLessonAnswer(true), ratingForLessonAnswer(false)]).toEqual([3, 1]);
+    expect([ratingForAnswer(true), ratingForAnswer(false)]).toEqual([3, 1]);
   });
 
   it('a wrong answer is a lapse due within hours; a right one is due in days', async () => {

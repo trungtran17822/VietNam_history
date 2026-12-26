@@ -14,10 +14,10 @@
     "agent:eval:live": "node scripts/agent/eval.mjs --live --verbose",
     "test:e2e": "playwright test",
     "test": "npm run check && npm run test:unit && npm run atlas:test && npm run test:e2e",
-    "deploy:backend": "cd backend && npx --yes wrangler@3 d1 migrations apply sv-class-prod --remote --env production && npx --yes wrangler@3 deploy --env production",
+    "deploy:backend": "cd backend && npx --yes wrangler@3 d1 migrations apply sv-class-prod --remote --env production && npx --yes wrangler@3 deploy --env production --var BUILD:$(git rev-parse HEAD)",
     "deploy:frontend": "npx --yes vercel deploy --prod --yes",
     "smoke": "node backend/scripts/smoke.mjs https://sv-class-api.suviet.workers.dev https://vietnam-history-eight.vercel.app",
-    "deploy": "npm run check && npm run test:unit && npm run deploy:backend && npm run smoke && npm run deploy:frontend",
+    "deploy": "npm run check && npm run test:unit && npm run deploy:backend && SMOKE_BUILD=$(git rev-parse HEAD) npm run smoke && npm run deploy:frontend",
     "atlas:build": "node scripts/atlas/build-boundaries.mjs && node scripts/atlas/build-terrain.mjs && node scripts/atlas/build-relief.mjs && node scripts/atlas/build-landmarks.mjs",
     "curriculum:build": "node scripts/curriculum/build.mjs",
     "audit:grounding": "node scripts/check-lesson-grounding.mjs",
@@ -36,6 +36,7 @@
     "verify:all": "npm run verify:content && npm run verify:adversarial && npm run verify:eval && npx tsc -p frontend/tsconfig.json && npx tsc -p tsconfig.json && npm run build && npm run budget && node scripts/validate-content.mjs --post-build && npm run verify:edge-contract",
     "bench:load": "node scripts/load-sim.mjs",
     "bench:classroom": "node scripts/load-sim.mjs --url=http://localhost:4173 --ccu=100 --profile=classroom",
+    "feedback": "cd backend && npx --yes wrangler@3 d1 execute sv-class-prod --remote --env production --command \"SELECT datetime(created_at/1000,'unixepoch','+7 hours') AS luc, role, kind, lesson_id, message, detail FROM feedback ORDER BY id DESC LIMIT 100\"",
     "relay:lan": "node tools/lan-relay/server.mjs"
   },
   "devDependencies": {

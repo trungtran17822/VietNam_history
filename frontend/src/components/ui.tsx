@@ -116,7 +116,7 @@ export function Field({ label, hint, children, className = '' }: { label: string
 
 /** A shortcut tile on the dashboards: icon, a two-word name and one short line. */
 export function HubTile({ to, search, icon, title, hint, badge, className = '' }: {
-  to: '/atlas' | '/copilot' | '/review' | '/guide';
+  to: '/atlas' | '/copilot' | '/review' | '/guide' | '/curriculum';
   search?: Record<string, string>;
   icon: IconName;
   title: string;

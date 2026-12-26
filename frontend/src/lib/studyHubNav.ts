@@ -66,32 +66,18 @@ export function validateStudyHubSearch(search: Record<string, unknown>): { tab?:
 
 export interface DueCardInput {
   reps?: number;
-  stability?: number;
-  lastReviewedAt?: string;
   dueAt?: string;
   nextReviewAt?: string;
 }
 
-/** Count FSRS cards that are currently due or decaying (retrievability < 72%). */
-export function countDueReviewCards(
-  fsrsCards: Record<string, DueCardInput>,
-  now: Date = new Date()
-): number {
-  const nowMs = now.getTime();
-  let count = 0;
-  for (const card of Object.values(fsrsCards)) {
-    if ((card.reps ?? 0) <= 0) continue;
-    const dueRaw = card.dueAt ?? card.nextReviewAt;
-    const dueMs = dueRaw ? Date.parse(dueRaw) : Number.POSITIVE_INFINITY;
-    const stability = Math.max(0.1, card.stability ?? 0.5);
-    const lastMs = card.lastReviewedAt ? Date.parse(card.lastReviewedAt) : nowMs;
-    const elapsedDays = Number.isFinite(lastMs) ? Math.max(0, (nowMs - lastMs) / 86_400_000) : 0;
-    const retrievability = 1 / (1 + elapsedDays / (9 * stability));
-    if (dueMs <= nowMs || retrievability < 0.72) {
-      count++;
-    }
-  }
-  return count;
+/**
+ * Questions due in the quick review, the number shown on the dashboard and on the tab. Flashcards (`flash:`) have
+ * their own deck: counting them here would promise questions the quick review does not have.
+ */
+export function countDueReviewCards(fsrsCards: Record<string, DueCardInput>, now: Date = new Date()): number {
+  return Object.entries(fsrsCards).filter(
+    ([nodeId, card]) => (card.reps ?? 0) > 0 && !nodeId.startsWith('flash:') && Date.parse(card.dueAt ?? card.nextReviewAt ?? '') <= now.getTime()
+  ).length;
 }
 
 const REMEDIATION_RETURN_KEY = 'cham_su_review_return_tab_v1';

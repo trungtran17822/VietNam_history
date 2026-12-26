@@ -53,7 +53,7 @@ và bộ lọc. **Bản đồ 3D tạm hoãn** (`scene.ts`,
 
 ## Luồng 6 bước (`#/lesson/<id>/interactive`)
 
-1. **Khởi động** (5'): bối cảnh, câu hỏi trọng tâm, nút bắt đầu.
+1. **Khởi động** (5'): bối cảnh, câu hỏi trọng tâm, nút bắt đầu. Giáo viên có thêm nút "Khởi động 3 phút" khi các phiên lớp gần đây có câu nhiều em sai: hỏi lại tối đa ba câu của các bài trước, học sinh giơ tay.
 2. **Khám phá sa bàn gốc** (10'): sa bàn diễn biến gốc, phát/dừng/tua, 4 góc camera, các giai đoạn. Khi
    khung sa bàn hẹp (điện thoại), 4 nút góc camera nằm thành một hàng dưới sa bàn thay vì che lên trên.
 3. **Câu hỏi của nhân vật** (8'): nhân vật lịch sử đặt câu hỏi; học sinh chọn một phương án cho mỗi

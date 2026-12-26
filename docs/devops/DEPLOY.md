@@ -65,7 +65,8 @@ npx wrangler@3 d1 create sv-class-prod
 3. Put the account id (`npx wrangler@3 whoami`) into `account_id` in `wrangler.toml`, and add the repo secret `CLOUDFLARE_API_TOKEN`.
 4. Push to `Staging`. CI applies migrations (`wrangler d1 migrations apply … --remote`) and deploys the Worker. Check: `curl https://sv-class-api-staging.<subdomain>.workers.dev/api/health` → `{"ok":true}`, then `node backend/scripts/smoke.mjs <worker-url> <site-origin>` (opens a real session, bursts 70 devices, checks the cap, 304, CSV, then deletes it).
 5. Teacher assistant (AI): set the OpenAI key as a Worker secret once per environment, never in `wrangler.toml`, git or CI logs: `cd backend && npx wrangler@3 secret put OPENAI_API_KEY --env staging` (and `--env production`). Optional var `OPENAI_MODEL` (default `gpt-4.1-mini`). Without it `/api/agent/chat` answers 503 and the app uses its offline rules. Check: `curl <worker-url>/api/agent/health` → `{"enabled":true,…}`. Set a monthly spend limit on the OpenAI project; rotate the key if it was ever pasted into chat or a ticket. See `docs/AGENT_HARNESS.md`.
-6. A new Cloudflare account must register a `workers.dev` subdomain once (dashboard → Workers & Pages, or answer the prompt of the first `wrangler deploy`).
+6. Teacher role lock (optional): without it anyone can open the teacher screens with one tap. Make one random code per school, `node -e "const a='ABCDEFGHJKMNPQRSTUVWXYZ23456789';console.log([...crypto.getRandomValues(new Uint8Array(10))].map(b=>a[b%31]).join(''))"`, and store them comma-separated: `cd backend && npx wrangler@3 secret put TEACHER_CODES --env production`. Codes under 8 characters never work; use only A–Z and digits (the code travels in an HTTP header). To revoke a school's code, store the list without it. Check: `curl <worker-url>/api/teacher/lock` → `{"locked":true}`. The CI smoke test then only checks the lock, unless `SMOKE_TEACHER_CODE` is set. Turn it on only after the frontend that asks for the code is live: an older page cannot open sessions.
+7. A new Cloudflare account must register a `workers.dev` subdomain once (dashboard → Workers & Pages, or answer the prompt of the first `wrangler deploy`).
 
 Manual deploy from a laptop (same steps CI runs):
 
@@ -87,6 +88,7 @@ npx wrangler@3 deploy --env staging
 
 ## 5. Data
 
-- Sessions expire 12 h after opening; a daily cron (03:00 UTC) deletes sessions and answers older than 180 days.
+- Reports from "Báo lỗi, góp ý": `npm run feedback` prints the latest 100 from production (read-only, needs `wrangler login`).
+- Sessions expire 12 h after opening, and the lesson a teacher sent with the code is deleted by the next cron after that; a daily cron (03:00 UTC) deletes sessions and answers older than 180 days.
 - Teachers can delete a session at any time from the class panel.
 - Worker request logs are off (`observability.enabled = false`) because they include client IPs.

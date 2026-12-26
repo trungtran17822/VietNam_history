@@ -1,129 +1,60 @@
 /**
- * Teacher Dashboard Card: Ba nội dung lớp cần củng cố.
- * Fetches realtime from LAN Relay / API (`GET /api/teacher/weakness-summary`)
- * and seamlessly falls back to local Zero-PII `deltaSyncQueue` aggregation when standalone.
+ * Teacher dashboard card: the three questions the class got wrong most often.
+ * Data: `lib/use-class-weakness.ts`.
+ * Hidden until some question has enough answers (`lib/class-weakness.ts`).
  */
 import { Link } from '@tanstack/react-router';
-import { useEffect, useState } from 'react';
-import { isFeatureEnabled } from '../config/featureFlags';
-import { listDeltaSyncQueue } from '@packages/offline-store/index';
-import { getClassWeaknessSummary, type ClassWeaknessSummary } from '@packages/adaptive-engine/index';
+import { describeSpot, TOP_SPOTS } from '../lib/class-weakness';
+import type { AppLesson } from '../lib/storage';
+import { useClassWeakness } from '../lib/use-class-weakness';
 
-function parseNodeDeepLink(nodeId: string): { lessonId: string; label: string } {
-  const [lessonId, questionId] = nodeId.split(':');
-  return {
-    lessonId: lessonId || 'bai-1-lien-xo',
-    label: questionId ? `${lessonId} · Câu ${questionId}` : nodeId
-  };
-}
-
-export function TeacherWeaknessCard({ classCode = '9A1-2026' }: { classCode?: string }) {
-  const enabled = isFeatureEnabled('enableAdaptiveReview');
-  const [summary, setSummary] = useState<ClassWeaknessSummary | null>(null);
-  const [sourceLabel, setSourceLabel] = useState<'Dữ liệu từ mạng lớp học' | 'Dữ liệu trên máy này'>('Dữ liệu trên máy này');
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    if (!enabled) return;
-    let cancelled = false;
-
-    async function loadSummary() {
-      setLoading(true);
-      try {
-        const res = await fetch(`/api/teacher/weakness-summary?classCode=${encodeURIComponent(classCode)}`, {
-          cache: 'no-store'
-        });
-        if (res.ok) {
-          const data = (await res.json()) as ClassWeaknessSummary;
-          if (!cancelled && data && Array.isArray(data.topWeaknesses)) {
-            setSummary(data);
-            setSourceLabel('Dữ liệu từ mạng lớp học');
-            setLoading(false);
-            return;
-          }
-        }
-      } catch {
-        // Standalone mode (no LAN Relay on this origin): fall back cleanly to local Zero-PII queue
-      }
-
-      try {
-        const queued = await listDeltaSyncQueue();
-        const localSummary = getClassWeaknessSummary(queued.map((q) => q.payload));
-        if (!cancelled) {
-          setSummary(localSummary);
-          setSourceLabel('Dữ liệu trên máy này');
-        }
-      } finally {
-        if (!cancelled) setLoading(false);
-      }
-    }
-
-    void loadSummary();
-    return () => {
-      cancelled = true;
-    };
-  }, [enabled, classCode]);
+export function TeacherWeaknessCard({ lessons }: { lessons: readonly AppLesson[] }) {
+  const data = useClassWeakness(lessons, TOP_SPOTS);
 
   // Only worth the space once the class has results: no loading line, no empty-state card.
-  if (!enabled || loading || !summary || summary.topWeaknesses.length === 0) return null;
+  if (!data || data.spots.length === 0) return null;
 
+  const from = data.source === 'relay' ? 'Mạng lớp học (LAN)' : data.sessions === 1 ? '1 phiên lớp gần đây' : `${data.sessions} phiên lớp gần đây`;
   return (
     <section
-      aria-label="Ba nội dung lớp cần củng cố"
+      aria-label="Nội dung lớp cần củng cố"
       className="mt-6 rounded-xl border border-[#0A2920]/25 bg-white p-5 shadow-sm"
     >
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">
-            Kết quả ẩn danh của lớp
-          </p>
-          <h2 className="mt-0.5 font-heading text-xl font-bold text-[#0A2920]">
-            Ba nội dung lớp cần củng cố
-          </h2>
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">Kết quả ẩn danh của lớp</p>
+          <h2 className="mt-0.5 font-heading text-xl font-bold text-[#0A2920]">Nội dung lớp cần củng cố</h2>
         </div>
-        <span className="rounded-full border border-[#0A2920]/25 bg-[#0A2920]/8 px-3 py-1 text-xs font-semibold text-[#0A2920]">
-          {sourceLabel}
-        </span>
+        <span className="rounded-full border border-[#0A2920]/25 bg-[#0A2920]/8 px-3 py-1 text-xs font-semibold text-[#0A2920]">{from}</span>
       </div>
-
-      <>
-          <p className="mt-2 text-xs muted">
-            Tổng {summary.totalAttempts} lượt trả lời từ {summary.uniqueAnonymousStudents} phiên học sinh ẩn danh (không lưu tên hay IP).
-          </p>
-          <ol className="mt-3 grid gap-3 md:grid-cols-3">
-            {summary.topWeaknesses.map((item, idx) => {
-              const target = parseNodeDeepLink(item.nodeId);
-              return (
-                <li
-                  key={item.nodeId}
-                  className="flex flex-col justify-between gap-2 rounded-lg border border-[#0A2920]/20 bg-[#F7F2E7]/60 p-3.5"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="rounded bg-[#0A2920] px-2 py-0.5 text-xs font-bold text-white">
-                        #{idx + 1}
-                      </span>
-                      <span className="text-xs font-bold text-[#9E2A22]">
-                        Sai {item.errorRate}% ({item.wrongCount}/{item.totalAttempts})
-                      </span>
-                    </div>
-                    <p className="mt-2 text-sm font-semibold text-ink">{target.label}</p>
-                    <p className="mt-0.5 text-xs muted">
-                      Thời gian trả lời TB: {(item.avgLatencyMs / 1000).toFixed(1)}s · {item.uniqueStudents} phiên ẩn danh
-                    </p>
-                  </div>
-                  <Link
-                    to="/lesson/$id"
-                    params={{ id: target.lessonId }}
-                    className="btn btn-secondary btn-sm mt-1 justify-center no-underline"
-                  >
-                    Mở bài giảng để củng cố →
-                  </Link>
-                </li>
-              );
-            })}
-          </ol>
-      </>
+      <p className="mt-2 text-xs muted">
+        {data.attempts} lượt trả lời từ {data.devices} máy học sinh ẩn danh (không lưu tên hay IP). Chỉ tính lần chọn đầu của mỗi câu.
+      </p>
+      <ol className="mt-3 grid gap-3 md:grid-cols-3">
+        {data.spots.map((spot, idx) => {
+          const label = describeSpot(spot, lessons);
+          return (
+            <li key={spot.nodeId} className="flex flex-col justify-between gap-2 rounded-lg border border-[#0A2920]/20 bg-[#F7F2E7]/60 p-3.5">
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="rounded bg-[#0A2920] px-2 py-0.5 text-xs font-bold text-white">#{idx + 1}</span>
+                  <span className="text-xs font-bold text-[#9E2A22]">
+                    Sai {spot.errorRate}% ({spot.wrong}/{spot.attempts})
+                  </span>
+                </div>
+                <p className="mt-2 text-xs font-semibold muted">{label.lessonTitle}</p>
+                {label.question && <p className="mt-0.5 line-clamp-3 text-sm font-semibold text-ink">{label.question}</p>}
+                <p className="mt-1 text-xs muted">Thời gian trả lời trung bình: {(spot.avgLatencyMs / 1000).toFixed(1)} giây</p>
+              </div>
+              {label.found && (
+                <Link to="/lesson/$id" params={{ id: spot.lessonId }} className="btn btn-secondary btn-sm mt-1 justify-center no-underline">
+                  Mở bài giảng để củng cố →
+                </Link>
+              )}
+            </li>
+          );
+        })}
+      </ol>
     </section>
   );
 }

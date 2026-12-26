@@ -1,7 +1,8 @@
 import { Link, Outlet, createRootRoute, useNavigate, useRouterState, type NotFoundRouteProps } from '@tanstack/react-router';
 import { HelpCircle } from 'lucide-react';
-import { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { currentUser, logout } from '../lib/auth';
+import { forgetTeacherCode, isConfigured } from '../lib/class-session';
 import { isAudioOn, toggleAudio } from '../lib/audio';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { buildPrimaryNavItems } from '../lib/studyHubNav';
@@ -14,6 +15,7 @@ const TeacherAssistant = lazy(() => import('../components/TeacherAssistant'));
 const LazyTeacherUiWalkthrough = lazy(() =>
   import('../components/teacher-guide/TeacherUiWalkthrough').then((m) => ({ default: m.TeacherUiWalkthrough }))
 );
+const LazyFeedbackDialog = lazy(() => import('../components/FeedbackDialog'));
 const LazyDevDebugHud = lazy(() =>
   import('../components/DevDebugHud').then((m) => ({ default: m.DevDebugHud }))
 );
@@ -41,10 +43,13 @@ function RootLayout() {
   const showHeader = path !== '/' && path !== '/fonttest' && Boolean(currentUser());
   const showDebugHud = isQueryParamEnabled('debug');
   const showBenchmark = isQueryParamEnabled('bench');
+  const [feedback, setFeedback] = useState(false);
+  const openFeedback = useCallback(() => setFeedback(true), []);
+  const closeFeedback = useCallback(() => setFeedback(false), []);
   return (
     <>
       <aside className="global-notice-strip" aria-label="Lưu ý về nội dung">{PROTOTYPE_NOTICE}</aside>
-      {showHeader && <Header />}
+      {showHeader && <Header onFeedback={openFeedback} />}
       <Outlet />
       {showHeader && currentUser()?.role === 'teacher' && isFeatureEnabled('enableTeacherCopilot') && (
         <Suspense fallback={null}><TeacherAssistant /></Suspense>
@@ -52,7 +57,11 @@ function RootLayout() {
       <footer className="app-footer">
         <p>{PROTOTYPE_NOTICE}. Số liệu mô phỏng là giá trị minh họa từ các giả định của bài học, không phải sự thật lịch sử.</p>
         <p className="mt-1">Chạm Sử · bản thử nghiệm dành cho lớp học</p>
+        {isConfigured() && (
+          <button type="button" id="btn-feedback" className="btn btn-quiet btn-sm mt-1 underline" onClick={openFeedback}>Báo lỗi, góp ý</button>
+        )}
       </footer>
+      {feedback && <Suspense fallback={null}><LazyFeedbackDialog onClose={closeFeedback} /></Suspense>}
       <CinematicTransition />
       <RouteProgress />
       {showDebugHud && (
@@ -104,7 +113,7 @@ function useDismiss(open: boolean, close: () => void) {
   return ref;
 }
 
-function Header() {
+function Header({ onFeedback }: { onFeedback: () => void }) {
   const user = currentUser()!;
   const navigate = useNavigate();
   const quality = useQuality();
@@ -238,12 +247,19 @@ function Header() {
                   <p className="font-semibold">{user.displayName}</p>
                   <p className="t-sm muted">{user.roleLabel}</p>
                 </div>
+                {isConfigured() && (
+                  <button type="button" id="btn-menu-feedback" className="menu-item" role="menuitem" onClick={() => (close(), onFeedback())}>
+                    <span className="flex items-center gap-2"><Icon name="warning" /> Báo lỗi, góp ý</span>
+                  </button>
+                )}
                 <button
                   type="button"
                   id="btn-logout"
                   className="menu-item"
                   role="menuitem"
                   onClick={() => {
+                    // The next person at a shared computer must not get the teacher role with one tap.
+                    if (user.role === 'teacher') forgetTeacherCode();
                     logout();
                     navigate({ to: '/', search: {} });
                   }}

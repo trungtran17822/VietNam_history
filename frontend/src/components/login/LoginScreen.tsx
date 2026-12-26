@@ -2,15 +2,16 @@
 // action is a tap per role (demo accounts), then the class code, then the account form folded away. Below 740 px the
 // panels stack as headline → sign-in → reel, so the buttons are reached first on a phone.
 import { useRouter, useRouterState } from '@tanstack/react-router';
-import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react';
+import { useCallback, useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react';
 import { login, quickLogin, type Role } from '../../lib/auth';
-import { isConfigured } from '../../lib/class-session';
+import { hasTeacherCode, isConfigured, teacherRoleLocked } from '../../lib/class-session';
 import { hubOf } from '../../lib/guards';
 import { playTransition } from '../../lib/transition';
 import { useIndicator } from '../../lib/use-motion';
 import { Icon, Modal, type IconName } from '../ui';
 import { JoinClassForm } from '../JoinClassForm';
 import { HeroCredits, HeroReel } from './HeroReel';
+import { TeacherCodeDialog } from './TeacherCodeDialog';
 import './login.css';
 
 const ROLES: { role: Role; label: string; short: string; copy: string; icon: IconName }[] = [
@@ -53,6 +54,17 @@ export function LoginScreen({ role: roleFromUrl, formOpen: formOpenAtStart = fal
   const segmentRef = useIndicator<HTMLDivElement>(role);
   const activeRole = ROLES.find((item) => item.role === role)!;
   const busy = submitted && navigating;
+  // The sign-in waiting for a teacher code (locked sites only).
+  const [codeFor, setCodeFor] = useState<(() => void) | null>(null);
+  const closeCode = useCallback(() => setCodeFor(null), []);
+  // Ask the server early, so the tap on "Giáo viên" does not wait for it.
+  useEffect(() => void teacherRoleLocked(), []);
+
+  /** Runs `signIn` at once for a student or an unlocked device; otherwise asks for the teacher code first. */
+  const asRole = async (as: Role, signIn: () => void) => {
+    if (as === 'teacher' && !hasTeacherCode() && (await teacherRoleLocked())) setCodeFor(() => signIn);
+    else signIn();
+  };
 
   // While the reader fills the form, fetch the dashboard's code-split chunk (TanStack Router's loadRouteChunk), so
   // the page after the sign-in opens without a loading bar. Idle-time only; a failed fetch is retried on navigation.
@@ -82,12 +94,11 @@ export function LoginScreen({ role: roleFromUrl, formOpen: formOpenAtStart = fal
       passwordInput.current?.focus();
       return;
     }
-    const result = login(role, username, password);
-    if (!result.ok) {
-      setError({ message: result.message });
-      return;
-    }
-    enter(role);
+    void asRole(role, () => {
+      const result = login(role, username, password);
+      if (result.ok) enter(role);
+      else setError({ message: result.message });
+    });
   };
 
   const enter = (as: Role) => {
@@ -96,9 +107,10 @@ export function LoginScreen({ role: roleFromUrl, formOpen: formOpenAtStart = fal
     onSignedIn(as);
   };
 
-  const quick = (as: Role) => {
-    if (quickLogin(as).ok) enter(as);
-  };
+  const quick = (as: Role) =>
+    void asRole(as, () => {
+      if (quickLogin(as).ok) enter(as);
+    });
 
   const loadSample = () => {
     setUsername('admin');
@@ -262,6 +274,7 @@ export function LoginScreen({ role: roleFromUrl, formOpen: formOpenAtStart = fal
       <Modal id="lg-credits" open={creditsOpen} title="Nguồn ảnh và tư liệu" onClose={() => setCreditsOpen(false)}>
         <HeroCredits />
       </Modal>
+      <TeacherCodeDialog open={codeFor !== null} onClose={closeCode} onUnlocked={() => { codeFor?.(); setCodeFor(null); }} />
     </main>
   );
 }

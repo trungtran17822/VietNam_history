@@ -1619,14 +1619,17 @@ function detectChronologyConflict(
       if (!m) continue;
       // Inspect a tight window immediately following the event phrase (e.g. "Chiến thắng Điện Biên Phủ năm 1962"
       // or "Chiến thắng Điện Biên Phủ (1962)") so unrelated background dates in the same sentence never false-trigger.
-      const afterEvent = folded.slice(m.index + m[0].length, m.index + m[0].length + 32);
-      const directYearMatch = /^\s*(?:\(|nam\s+|dien ra\s+(?:vao\s+)?nam\s+|thang\s+\d{1,2}\s*[-/]\s*|ngay\s+\d{1,2}\s*[-/]\s*\d{1,2}\s*[-/]\s*)?(1[0-9]{3}|20[0-9]{2})(?!\d)/.exec(
+      const afterEvent = folded.slice(m.index + m[0].length, m.index + m[0].length + 40);
+      const directYearMatch = /^\s*(?:\(|nam\s+|dien ra\s+(?:vao\s+)?nam\s+|thang\s+\d{1,2}\s*[-/]\s*|ngay\s+\d{1,2}\s*[-/]\s*\d{1,2}\s*[-/]\s*)?(1[0-9]{3}|20[0-9]{2})(?!\d)(?:\s*[-–—]\s*(1[0-9]{3}|20[0-9]{2})(?!\d))?/.exec(
         afterEvent
       );
       if (!directYearMatch) continue;
       const citedYear = Number(directYearMatch[1]);
-      if (!rule.validYears.includes(citedYear)) {
-        return `Mâu thuẫn niên đại tại ${seg.locationLabel}: "${rule.label}" đang ghi năm ${citedYear} (mốc chuẩn SGK: ${rule.canonicalLabel}).`;
+      // "(1918 – 1930)" is the period a sentence is about, not the year of the event: it only has to contain that year.
+      const lastYear = Number(directYearMatch[2] ?? citedYear);
+      if (!rule.validYears.some((year) => year >= citedYear && year <= lastYear)) {
+        const cited = lastYear === citedYear ? `năm ${citedYear}` : `giai đoạn ${citedYear}–${lastYear}`;
+        return `Mâu thuẫn niên đại tại ${seg.locationLabel}: "${rule.label}" đang ghi ${cited} (mốc chuẩn SGK: ${rule.canonicalLabel}).`;
       }
     }
   }

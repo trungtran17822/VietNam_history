@@ -25,6 +25,7 @@ const agent = { apiKey: pick('OPENAI_API_KEY'), model: pick('OPENAI_MODEL'), bas
 const port = Number(process.argv[2] || process.env.PORT || 8787);
 const store = new MemoryStore();
 const allowedOrigins = process.env.ALLOWED_ORIGINS || '*';
+const teacherCodes = pick('TEACHER_CODES');
 
 http
   .createServer(async (req, res) => {
@@ -36,7 +37,7 @@ http
       headers: req.headers,
       body: req.method === 'GET' || req.method === 'HEAD' ? undefined : body
     });
-    const response = await handle(request, { store, allowedOrigins, agent });
+    const response = await handle(request, { store, allowedOrigins, teacherCodes, agent });
     res.writeHead(response.status, Object.fromEntries(response.headers));
     if (!response.body) return res.end();
     // Stream chunk by chunk: the assistant's answer is server-sent events and must not wait for the last byte.
@@ -49,4 +50,4 @@ http
     }
     res.end();
   })
-  .listen(port, () => console.log(`class API (memory) on http://localhost:${port}; teacher assistant ${agent.apiKey ? 'ON' : 'OFF (no OPENAI_API_KEY)'}`));
+  .listen(port, () => console.log(`class API (memory) on http://localhost:${port}; teacher assistant ${agent.apiKey ? 'ON' : 'OFF (no OPENAI_API_KEY)'}; teacher role ${teacherCodes ? 'LOCKED' : 'open'}`));

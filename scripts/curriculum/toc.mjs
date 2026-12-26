@@ -96,11 +96,51 @@ function similar(a, b) {
   return (2 * shared) / (x.size + y.size) >= 0.8;
 }
 
-export function crossCheckNote(lessons, other) {
+/** thi247.com book page (third source): the contents page copied from the book's PDF, history part only. number → titles. */
+export function fromThi247(html) {
+  const text = decodeHtml(stripScripts(html).replace(/<[^>]+>/g, '\n'));
+  const found = new Map();
+  let on = false;
+  for (const raw of text.split('\n')) {
+    const line = clean(raw);
+    if (/giới thiệu đến bạn đọc|sưu tầm và giới thiệu/u.test(line)) on = true;
+    else if (!on) continue;
+    else if (/^Phần Địa l[ií]/iu.test(line) || /^(TÀI LIỆU CÙNG CHUYÊN MỤC|\[ads\])$/u.test(line)) break;
+    const m = /^Bài\s*(\d+)\s*[.:]?\s+(.+?)\.?$/u.exec(line);
+    if (m && !found.has(Number(m[1]))) found.set(Number(m[1]), [m[2]]);
+  }
+  return found;
+}
+
+/**
+ * Check the vietjack titles against loigiaihay and, when given, thi247: two out of three.
+ * A title that neither other site shares is replaced by thi247's wording when those two agree with each other.
+ * Returns the lessons and a note that says what matched, what was replaced and what is still unsettled.
+ */
+export function crossCheck(lessons, lg, th) {
   const numbered = lessons.filter((l) => !l.type);
-  const shared = numbered.filter((l) => other.has(l.number));
-  if (!shared.length) return 'Chưa đối chiếu được tên bài với nguồn tham khảo thứ hai.';
-  const differ = shared.filter((l) => !other.get(l.number).some((t) => similar(t, l.title)));
-  const rest = differ.length ? ` Khác cách ghi ở bài: ${differ.map((l) => l.number).join(', ')}.` : '';
-  return `Đối chiếu nguồn thứ hai (loigiaihay.com): khớp ${shared.length - differ.length}/${numbered.length} tên bài.${rest}`;
+  const replaced = [];
+  const differ = [];
+  let seen = 0;
+  const out = lessons.map((l) => {
+    if (l.type) return l;
+    const [a, b] = [lg.get(l.number) ?? [], th?.get(l.number) ?? []];
+    if (!a.length && !b.length) return l;
+    seen++;
+    if ([...a, ...b].some((t) => similar(t, l.title))) return l;
+    if (b.length && a.some((t) => similar(t, b[0]))) {
+      replaced.push(l.number);
+      return { ...l, title: b[0] };
+    }
+    differ.push(l.number);
+    return l;
+  });
+  if (!seen) return { lessons, note: 'Chưa đối chiếu được tên bài với nguồn tham khảo khác.' };
+  const ok = seen - replaced.length - differ.length;
+  const head = th
+    ? `Đối chiếu ba nguồn (vietjack.com, loigiaihay.com, thi247.com): ${ok}/${numbered.length} tên bài khớp ít nhất một nguồn khác.`
+    : `Đối chiếu nguồn thứ hai (loigiaihay.com): khớp ${ok}/${numbered.length} tên bài.`;
+  const swap = replaced.length ? ` Tên bài ${replaced.join(', ')} lấy theo loigiaihay.com và thi247.com (hai nguồn trùng nhau).` : '';
+  const rest = differ.length ? ` ${th ? 'Chưa thống nhất' : 'Khác cách ghi'} ở bài: ${differ.join(', ')}.` : '';
+  return { lessons: out, note: head + swap + rest };
 }

@@ -65,9 +65,10 @@ export function TeacherHome() {
         {(isFeatureEnabled('enableAdaptiveReview') || isFeatureEnabled('enablePracticeHub')) && (
           <HubTile to="/review" icon="target" title="Ôn luyện" hint="Sổ tay, ôn nhanh, đề mẫu" />
         )}
+        <HubTile to="/curriculum" icon="book" title="Chương trình & SGK" hint="Yêu cầu cần đạt, mục lục ba bộ sách" />
       </nav>
 
-      <TeacherWeaknessCard />
+      <TeacherWeaknessCard lessons={lessons} />
 
       <Library
         lessons={lessons}

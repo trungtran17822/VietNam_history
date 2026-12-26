@@ -491,13 +491,15 @@ export const ReliefMap = memo(function ReliefMap({
 
   useLayoutEffect(() => {
     const node = host.current!;
+    const measure = (width: number, height: number) =>
+      setSize((old) => (old.width === width && old.height === height ? old : { width, height }));
+    // Measured at once: ResizeObserver reports only with a drawn frame, which a slow device can take seconds to
+    // produce, and until the size is known the map has no pins, not even Hoàng Sa and Trường Sa.
+    measure(node.clientWidth, node.clientHeight);
     const resize = new ResizeObserver(([entry]) => {
       // ponytail: a gesture in flight during a window resize is discarded.
       drop();
-      setSize({
-        width: entry.contentRect.width,
-        height: entry.contentRect.height,
-      });
+      measure(entry.contentRect.width, entry.contentRect.height);
     });
     resize.observe(node);
     const wheel = (e: WheelEvent) => {

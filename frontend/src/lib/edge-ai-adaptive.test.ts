@@ -72,7 +72,7 @@ describe('Phase 5: Knowledge Graph, Int8 Semantic Index, RAM Arbiter & FSRS Adap
       graphJson as unknown as KnowledgeGraph,
       5,
       [bai1Json as unknown as CompiledLesson, bai4Json as unknown as CompiledLesson],
-      now
+      new Date(now.getTime() + 86_400_000)
     );
 
     expect(session).toHaveLength(5);

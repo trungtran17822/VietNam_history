@@ -2,10 +2,12 @@
 // Stage 6: the optional anonymous survey. A failed request shows a Vietnamese message and the
 // lesson carries on.
 import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { Link, useNavigate, useRouter } from '@tanstack/react-router';
 import { useEffect, useState, type FormEvent } from 'react';
 import * as api from '../lib/class-session';
+import type { Delivery } from '../lib/class-lesson';
 import type { Lesson } from '../lib/lesson-schema';
-import { quizChoicesPayload } from '../lib/storage';
+import { getClassLesson, quizChoicesPayload, type AppLesson } from '../lib/storage';
 import type { Role } from '../lib/auth';
 import { Icon } from './ui';
 
@@ -34,7 +36,7 @@ function panelItems(lesson: PanelLesson, quiz: boolean) {
     .map((q) => ({ id: q.id, title: q.text, options: q.options!.map((o) => ({ id: o.id, name: o.text, shortName: o.text, isOriginal: false })) }));
 }
 
-export function ClassPanel({ lesson, role, quiz = false }: { lesson: PanelLesson; role: Role; quiz?: boolean }) {
+export function ClassPanel({ lesson, role, quiz = false }: { lesson: AppLesson; role: Role; quiz?: boolean }) {
   if (role === 'teacher') return <TeacherPanel lesson={lesson} quiz={quiz} />;
   if (!api.isConfigured()) return null;
   return <StudentPanel lesson={lesson} quiz={quiz} />;
@@ -53,12 +55,38 @@ export function useClassSummary(lessonId: string, code: string | undefined) {
   });
 }
 
-function TeacherPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) {
+/** Why the gate does not let this lesson go to the class yet, and where to fix it. */
+function NotSendable({ lessonId, reasons }: { lessonId: string; reasons: string[] }) {
+  return (
+    <div className="mt-3 rounded-xl border border-rule bg-page px-4 py-3 t-sm" role="alert" data-class-blocked>
+      <p className="font-semibold">Bản bài này chưa gửi cho lớp được:</p>
+      <ul className="mt-1 list-disc pl-5">
+        {reasons.slice(0, 4).map((r) => <li key={r}>{r}</li>)}
+        {reasons.length > 4 && <li>… và {reasons.length - 4} mục khác.</li>}
+      </ul>
+      <Link to="/lesson/$id/edit" params={{ id: lessonId }} className="mt-2 inline-block font-semibold">Mở phần soạn thảo để sửa</Link>
+    </div>
+  );
+}
+
+function TeacherPanel({ lesson, quiz }: { lesson: AppLesson; quiz: boolean }) {
   const [session, setSession] = useState(() => api.getTeacherSession(lesson.id));
   const [line, setLine] = useState<Line>({ text: '', tone: '' });
   const [busy, setBusy] = useState(false);
+  const [blocked, setBlocked] = useState<string[]>([]);
   const queryClient = useQueryClient();
   const summary = useClassSummary(lesson.id, session?.code);
+  // Does the class have the lesson on this screen? It may not: sending failed, or it was edited since.
+  const [plan, setPlan] = useState<Delivery | null>(null);
+  const hasSession = Boolean(session);
+  useEffect(() => {
+    if (!hasSession) return;
+    let alive = true;
+    void import('../lib/class-lesson').then((m) => m.deliveryFor(lesson)).then((d) => alive && setPlan(d), () => undefined);
+    return () => {
+      alive = false;
+    };
+  }, [lesson, hasSession]);
   // fetchSummary forgets a session the server no longer knows (deleted elsewhere, purged).
   useEffect(() => {
     if (session && summary.isError && !api.getTeacherSession(lesson.id)) {
@@ -69,10 +97,36 @@ function TeacherPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
 
   const open = async () => {
     setBusy(true);
+    setBlocked([]);
     setLine({ text: 'Đang mở phiên…', tone: '' });
     try {
+      // Check first: a code for a lesson the class cannot get would only confuse everyone.
+      const next = await (await import('../lib/class-lesson')).deliveryFor(lesson);
+      if (next.kind === 'blocked') {
+        setBlocked(next.reasons);
+        setLine({ text: '', tone: '' });
+        return;
+      }
       setSession(await api.openSession(lesson.id));
+      if (next.kind === 'send') {
+        setLine({ text: 'Đang gửi bài cho lớp…', tone: '' });
+        setSession(await api.sendLesson(lesson.id, next.lesson, next.hash));
+      }
       setLine({ text: '', tone: '' });
+    } catch (error) {
+      setLine({ text: errorText(error), tone: 'warn' });
+    } finally {
+      setBusy(false);
+    }
+  };
+  const send = async () => {
+    if (plan?.kind !== 'send') return;
+    const again = Boolean(session?.lessonHash);
+    setBusy(true);
+    setLine({ text: 'Đang gửi bài cho lớp…', tone: '' });
+    try {
+      setSession(await api.sendLesson(lesson.id, plan.lesson, plan.hash));
+      setLine({ text: again ? 'Đã gửi bản mới. Học sinh đã vào lớp cần nhập lại mã để nhận.' : 'Đã gửi bài. Học sinh nhập mã là thấy bản này.', tone: 'ok' });
     } catch (error) {
       setLine({ text: errorText(error), tone: 'warn' });
     } finally {
@@ -91,6 +145,7 @@ function TeacherPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
             <Icon name="people" /> Mở phiên lớp
           </button>
         )}
+        {blocked.length > 0 && <NotSendable lessonId={lesson.id} reasons={blocked} />}
         <div className="mt-2">
           <Status line={configured ? line : { text: api.MESSAGES.not_configured, tone: 'warn' }} />
         </div>
@@ -103,6 +158,10 @@ function TeacherPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
   const count = data?.count ?? 0;
   const pollLine: Line = summary.isError ? { text: errorText(summary.error), tone: 'warn' } : !data && summary.isFetching ? { text: 'Đang tải số liệu…', tone: '' } : line;
   const variables = panelItems(lesson, quiz);
+  // `bundled` with a hash: the class still holds an edit the teacher has since undone.
+  const classHasIt = !plan || (plan.kind === 'bundled' ? !session.lessonHash : plan.kind === 'send' && plan.hash === session.lessonHash);
+  // While a send is under way the status line speaks; the warning would only flicker.
+  const behind = isOpen && !busy && !classHasIt;
   const ratings = data?.ratings
     ? RATING_QUESTIONS.map((q) => ({ q, r: data.ratings![q.key] })).filter(({ r }) => r && r.n)
     : [];
@@ -149,6 +208,19 @@ function TeacherPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
         </strong>
         <span className="block t-xs muted">Học sinh mở Chạm Sử và nhập mã này.</span>
       </div>
+      {isOpen && plan?.kind === 'send' && classHasIt && (
+        <p className="mt-2 flex items-center gap-2 t-sm" data-class-delivery="sent"><Icon name="check" /> Lớp nhận đúng bản bài thầy cô đã sửa.</p>
+      )}
+      {behind && plan?.kind === 'blocked' && <NotSendable lessonId={lesson.id} reasons={plan.reasons} />}
+      {behind && plan?.kind === 'send' && (
+        <div className="mt-3 rounded-xl border border-rule bg-page px-4 py-3 t-sm" data-class-delivery="stale">
+          <p>{session.lessonHash ? 'Thầy cô đã sửa bài sau khi gửi. Lớp vẫn đang dùng bản cũ.' : 'Lớp chưa nhận được bản bài thầy cô đã sửa.'}</p>
+          <button type="button" className="btn btn-primary btn-sm mt-2" data-class-send onClick={send}><Icon name="upload" /> Gửi bài cho lớp</button>
+        </div>
+      )}
+      {behind && plan?.kind === 'bundled' && (
+        <p className="mt-2 t-sm" data-class-delivery="stale">Bài đã trở về bản có sẵn, nhưng lớp vẫn đang dùng bản đã gửi. Mở phiên mới để cả lớp dùng bản có sẵn.</p>
+      )}
       <p className="mt-3">
         <strong className="t-xl font-body" data-class-count>{count}</strong> học sinh đã gửi lựa chọn
       </p>
@@ -198,7 +270,7 @@ function TeacherPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
         <button type="button" className="btn btn-danger btn-sm" data-class-delete onClick={remove}>
           <Icon name="trash" /> Xoá phiên
         </button>
-        {!isOpen && (
+        {(!isOpen || (behind && plan?.kind === 'bundled')) && (
           <button type="button" className="btn btn-primary btn-sm" data-class-new disabled={busy} onClick={open}>
             Mở phiên mới
           </button>
@@ -207,12 +279,14 @@ function TeacherPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
       <div className="mt-2">
         <Status line={pollLine} />
       </div>
-      <p className="mt-1 t-xs muted">Dữ liệu ẩn danh: không lưu tên, email hay địa chỉ IP. Tự xoá sau 180 ngày.</p>
+      <p className="mt-1 t-xs muted">Dữ liệu ẩn danh: không lưu tên, email hay địa chỉ IP. Tự xoá sau 180 ngày. Bài gửi cho lớp không kèm tên thầy cô và ghi chú riêng, tự xoá khi phiên hết hạn.</p>
     </>
   );
 }
 
 function StudentPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) {
+  const router = useRouter();
+  const navigate = useNavigate();
   const [joined, setJoined] = useState(() => api.getJoined(lesson.id));
   const [line, setLine] = useState<Line>({ text: '', tone: '' });
   const [code, setCode] = useState('');
@@ -247,7 +321,14 @@ function StudentPanel({ lesson, quiz }: { lesson: PanelLesson; quiz: boolean }) 
     setBusy(true);
     setLine({ text: 'Đang kiểm tra mã…', tone: '' });
     try {
+      const before = getClassLesson(lesson.id)?.sentAt;
       setJoined(await api.join(code, lesson.id));
+      if (getClassLesson(lesson.id)?.sentAt !== before) {
+        // The class uses another version of this lesson: open it, on this same step.
+        await navigate({ to: '/lesson/$id/interactive', params: { id: lesson.id }, search: { step: 3 }, replace: true });
+        await router.invalidate();
+        return;
+      }
       setLine({ text: 'Đã vào lớp. Hãy chọn phương án rồi bấm "Chạy mô phỏng".', tone: 'ok' });
     } catch (error) {
       setLine({ text: errorText(error), tone: 'warn' });

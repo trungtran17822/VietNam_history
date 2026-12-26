@@ -1,4 +1,5 @@
 // Demo login, client-side only (not security): admin / 123 for both roles, kept in sessionStorage.
+// A site can ask for a teacher code before the teacher role (`teacherRoleLocked` in class-session.ts).
 export type Role = 'teacher' | 'student';
 export type User = { role: Role; roleLabel: string; displayName: string; username: string; loginTime: string };
 

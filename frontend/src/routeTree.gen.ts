@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AtlasRouteImport } from './routes/atlas'
 import { Route as CopilotRouteImport } from './routes/copilot'
+import { Route as CurriculumRouteImport } from './routes/curriculum'
 import { Route as FonttestRouteImport } from './routes/fonttest'
 import { Route as GuideRouteImport } from './routes/guide'
 import { Route as PracticeRouteImport } from './routes/practice'
@@ -36,6 +37,11 @@ const AtlasRoute = AtlasRouteImport.update({
 const CopilotRoute = CopilotRouteImport.update({
   id: '/copilot',
   path: '/copilot',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CurriculumRoute = CurriculumRouteImport.update({
+  id: '/curriculum',
+  path: '/curriculum',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FonttestRoute = FonttestRouteImport.update({
@@ -93,6 +99,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/atlas': typeof AtlasRoute
   '/copilot': typeof CopilotRoute
+  '/curriculum': typeof CurriculumRoute
   '/fonttest': typeof FonttestRoute
   '/guide': typeof GuideRoute
   '/practice': typeof PracticeRoute
@@ -108,6 +115,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/atlas': typeof AtlasRoute
   '/copilot': typeof CopilotRoute
+  '/curriculum': typeof CurriculumRoute
   '/fonttest': typeof FonttestRoute
   '/guide': typeof GuideRoute
   '/practice': typeof PracticeRoute
@@ -124,6 +132,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/atlas': typeof AtlasRoute
   '/copilot': typeof CopilotRoute
+  '/curriculum': typeof CurriculumRoute
   '/fonttest': typeof FonttestRoute
   '/guide': typeof GuideRoute
   '/practice': typeof PracticeRoute
@@ -141,6 +150,7 @@ export interface FileRouteTypes {
     | '/'
     | '/atlas'
     | '/copilot'
+    | '/curriculum'
     | '/fonttest'
     | '/guide'
     | '/practice'
@@ -156,6 +166,7 @@ export interface FileRouteTypes {
     | '/'
     | '/atlas'
     | '/copilot'
+    | '/curriculum'
     | '/fonttest'
     | '/guide'
     | '/practice'
@@ -171,6 +182,7 @@ export interface FileRouteTypes {
     | '/'
     | '/atlas'
     | '/copilot'
+    | '/curriculum'
     | '/fonttest'
     | '/guide'
     | '/practice'
@@ -187,6 +199,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AtlasRoute: typeof AtlasRoute
   CopilotRoute: typeof CopilotRoute
+  CurriculumRoute: typeof CurriculumRoute
   FonttestRoute: typeof FonttestRoute
   GuideRoute: typeof GuideRoute
   PracticeRoute: typeof PracticeRoute
@@ -220,6 +233,13 @@ declare module '@tanstack/react-router' {
       path: '/copilot'
       fullPath: '/copilot'
       preLoaderRoute: typeof CopilotRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/curriculum': {
+      id: '/curriculum'
+      path: '/curriculum'
+      fullPath: '/curriculum'
+      preLoaderRoute: typeof CurriculumRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fonttest': {
@@ -299,6 +319,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AtlasRoute: AtlasRoute,
   CopilotRoute: CopilotRoute,
+  CurriculumRoute: CurriculumRoute,
   FonttestRoute: FonttestRoute,
   GuideRoute: GuideRoute,
   PracticeRoute: PracticeRoute,
