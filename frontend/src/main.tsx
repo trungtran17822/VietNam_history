@@ -2,7 +2,9 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { RouterProvider, createHashHistory, createRouter } from '@tanstack/react-router';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
+import { ErrorPage } from './components/ErrorPage';
 import { isFeatureEnabled } from './config/featureFlags';
+import { installErrorCapture } from './lib/feedback';
 import { deviceProfile, subscribeQuality } from './lib/prefs';
 import { installRipple } from './lib/ripple';
 import { pageTransitionTypes } from './lib/route-transition';
@@ -37,6 +39,8 @@ function tolerateSkippedViewTransitions() {
 }
 tolerateSkippedViewTransitions();
 
+installErrorCapture();
+
 const syncMotionQuality = () => {
   document.documentElement.dataset.motion = deviceProfile().quality === 'low' ? 'lite' : 'full';
 };
@@ -55,6 +59,7 @@ const router = createRouter({
   routeTree,
   history: createHashHistory(),
   defaultPreload: 'intent',
+  defaultErrorComponent: ErrorPage,
   scrollRestoration: true,
   defaultViewTransition: { types: (change) => pageTransitionTypes(change, deviceProfile().quality === 'low') }
 });

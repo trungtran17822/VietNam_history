@@ -1,7 +1,7 @@
 // The 6-stage classroom loop (#/lesson/<id>/interactive): intro, original battle, the character's
 // question with the class panel, the student's version, the comparison, and the wrap-up.
 import { Link, useNavigate } from '@tanstack/react-router';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { useDirection, useIndicator } from '../lib/use-motion';
 import type { Role } from '../lib/auth';
 import { calculate, generateExplanation, originalChoices, type Choices } from '../lib/engine';
@@ -18,6 +18,8 @@ import { QuizQuestions } from './QuizQuestions';
 import { choicesKey, NO_CHANGE_NOTE, NO_VISIBLE_CHANGE_NOTE, VARIATION_NOTE, variationOf, type VariationLesson } from '../lib/variation';
 import { Player, type SceneHandle } from './Player';
 import { DongSonProgressIcon, DongSonWatermark, Icon, Modal, SIMULATION_NOTICE, SIMULATION_NOTICE_NOTE } from './ui';
+
+const WarmUp = lazy(() => import('./WarmUp'));
 
 const STEP_MINUTES = [5, 10, 8, 7, 8, 7];
 const stepNames = (timeline: boolean) => ['Khởi động', timeline ? 'Khám phá trục thời gian' : 'Khám phá sa bàn gốc', 'Câu hỏi của nhân vật', 'Thử cách khác', 'So sánh', 'Củng cố & Tổng kết'];
@@ -78,8 +80,11 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
 
   useEffect(() => {
     if (!toast?.text) return;
-    const timer = setTimeout(() => setToast(null), 5000);
-    return () => clearTimeout(timer);
+    // Five seconds the reader can actually see: while stage 4 builds its table the page is frozen, and a plain
+    // 5 s timer ran out before the toast was ever painted on a slow device. Ticks missed in a freeze do not add up.
+    let left = 10;
+    const timer = setInterval(() => (left -= 1) <= 0 && setToast(null), 500);
+    return () => clearInterval(timer);
   }, [toast]);
 
   const goTo = (n: number) => setStep(clampStep(n));
@@ -164,7 +169,10 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
       <div key={step} className="stage-enter mt-5" data-dir={stepDir}>
         {step === 1 && (
           <section id="screen-intro" className="screen-view active classroom-stage-intro">
-            <h2>Khởi động</h2>
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <h2>Khởi động</h2>
+              {role === 'teacher' && <Suspense fallback={null}><WarmUp lesson={lesson} /></Suspense>}
+            </div>
             <p className="stage-intro-lead">{lesson.introSummary || lesson.objectives}</p>
             {lesson.focusQuestion && (
               <p className="stage-focus-question">

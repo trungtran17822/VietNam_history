@@ -3,11 +3,11 @@
 import { Link } from '@tanstack/react-router';
 import { useEffect, useMemo, useState } from 'react';
 import { MAX_STUDENT_EXAMS, getAllFsrsCards, loadStudyHubState } from '@packages/offline-store/index';
-import { computeRetrievability } from '@packages/adaptive-engine/index';
 import { isFeatureEnabled } from '../../config/featureFlags';
 import { isConfigured } from '../../lib/class-session';
 import { continueLesson } from '../../lib/home';
 import { getLessonChapter, getLessonModeKind } from '../../lib/illustration';
+import { countDueReviewCards } from '../../lib/studyHubNav';
 import { getLastLessonId, getLessonProgress, getVisibleForStudent } from '../../lib/storage';
 import { JoinClassForm } from '../JoinClassForm';
 import { Thumbnail } from '../Thumbnail';
@@ -18,7 +18,7 @@ import { Library } from './Library';
 export function StudentHome() {
   const lessons = useMemo(getVisibleForStudent, []);
   const resume = useMemo(() => continueLesson(lessons, getLastLessonId()), [lessons]);
-  const [hub, setHub] = useState({ streak: 0, decaying: 0, usedExams: 0 });
+  const [hub, setHub] = useState({ streak: 0, due: 0, usedExams: 0 });
   const review = isFeatureEnabled('enableAdaptiveReview') || isFeatureEnabled('enablePracticeHub');
 
   useEffect(() => {
@@ -28,7 +28,7 @@ export function StudentHome() {
         if (!alive) return;
         setHub({
           streak: state.retention.streakDays,
-          decaying: cards.filter((c) => c.reps > 0 && computeRetrievability(c) < 0.72).length,
+          due: countDueReviewCards(Object.fromEntries(cards.map((c) => [c.nodeId, c]))),
           usedExams: Math.max(state.savedExams.length, state.totalExamsCreatedCount)
         });
       })
@@ -93,7 +93,7 @@ export function StudentHome() {
       <nav className="hub-tiles" aria-label="Lối tắt">
         {review && (
           <HubTile to="/review" search={{ tab: 'quick' }} icon="clock" title="Ôn nhanh 5 phút" hint="Câu hỏi đúng phần em hay quên"
-            badge={hub.decaying > 0 ? `${hub.decaying} cần ôn` : undefined} />
+            badge={hub.due > 0 ? `${hub.due} câu đến hạn` : undefined} />
         )}
         {review && (
           <HubTile to="/review" search={{ tab: 'exams' }} icon="target" title="Luyện đề" hint="15 phút, 1 tiết, giữa kỳ, cuối kỳ"

@@ -5,6 +5,7 @@
  */
 import type { CompiledAtlas, CompiledLesson } from '@schemas/index';
 import { buildGeographyQuestionsFromAtlas } from './geographyQuestions';
+import { seededShuffle } from './shuffle';
 
 export type ExamSubjectFilter = 'all' | 'history' | 'geography';
 
@@ -33,17 +34,6 @@ export interface GenerateExamParams {
   ratioUnderstand: number;
   ratioApply: number;
   variantCount: number;
-}
-
-function seededShuffle<T>(items: readonly T[], seed: number): T[] {
-  const arr = [...items];
-  let s = seed >>> 0;
-  for (let i = arr.length - 1; i > 0; i--) {
-    s = (Math.imul(1664525, s) + 1013904223) >>> 0;
-    const j = s % (i + 1);
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
 }
 
 interface PoolItem {

@@ -42,6 +42,18 @@ Two stores. **Browser** (unchanged): lessons, progress and the per-device class 
 
 No column holds a name, email, IP, user agent or free text (FR-018).
 
+### SentLesson (`session_lessons`, migration 0004)
+
+`session_code` (PK), `body` (the lesson JSON the teacher sent, ≤ 512 KB, without teacher, class or private notes),
+`updated_at`. `sessions.lesson_sent_at` is NULL while the class uses the built-in lesson. Deleted with the session,
+or by the cron once the session has expired.
+
+### Feedback (`feedback`, migration 0005)
+
+`id`, `created_at`, `role`, `kind`, `lesson_id`, `message` (teachers only, ≤ 500 characters, no email or phone number:
+the one free-text column), `detail` (screen and last error, ≤ 400 characters). Not linked to a session or a device.
+Deleted after 180 days.
+
 ### Rules and state
 
 ```

@@ -4,7 +4,7 @@
  */
 import type { CompiledAtlas, CompiledLesson, GraphDeepLink, KnowledgeGraph } from '@schemas/index';
 import type { FsrsReviewState } from './index';
-import { computeRetrievability } from './index';
+import { FIRM_STABILITY_DAYS, computeRetrievability } from './index';
 import type { CompetencyAxis, StudentExamMilestone, StudentExamQuestion } from './studentExamGenerator';
 
 export interface LessonHeatmapCell {
@@ -265,7 +265,8 @@ export function buildMasteryHeatmap(
           now
         );
         sumRReviewed += r;
-        sumRAll += r;
+        // Mastery = recall now × how well it is anchored: a question answered once is not mastered yet.
+        sumRAll += r * Math.min(1, (card.stability ?? 0.5) / FIRM_STABILITY_DAYS);
         if ((card.lapses ?? 0) > 0 && r < 0.8) hasLapse = true;
       }
     }
@@ -544,6 +545,7 @@ export function buildTrapRadarCards(
 
 /**
  * Build personalized 5-minute daily mission from Exam Countdown + decaying FSRS heatmap cells.
+ * `heatmap`: only the lessons the student has studied, so the mission never points at one they have not met.
  */
 export function buildDailyFiveMinMission(
   goal: ExamGoalConfig | null,
@@ -560,7 +562,7 @@ export function buildDailyFiveMinMission(
   const tasks: DailyMissionPlan['tasks'] = [];
   tasks.push({
     id: 'mission-flashcards',
-    label: `Lật ${Math.min(5, Math.max(3, dueFlashcardCount))} thẻ FSRS sắp quên`,
+    label: `Lật ${Math.min(5, Math.max(3, dueFlashcardCount))} thẻ ghi nhớ sắp quên`,
     detail: 'Đánh giá Đã nhớ / Còn lơ mơ để củng cố trí nhớ dài hạn trong 2 phút',
     actionTab: 'summary'
   });

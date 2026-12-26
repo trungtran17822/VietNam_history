@@ -19,7 +19,8 @@ import type {
   RubricItem
 } from '@schemas/index';
 import type { FsrsReviewState, SubjectFilter } from './index';
-import { computeRetrievability } from './index';
+import { FIRM_STABILITY_DAYS, computeRetrievability } from './index';
+import { seedFrom, seededShuffle } from './shuffle';
 import { buildGeographyQuestionsFromAtlas } from './geographyQuestions';
 
 export type StudentExamMilestone = 'quiz_15m' | 'test_45m' | 'midterm' | 'final';
@@ -138,17 +139,6 @@ export interface GenerateStudentExamParams {
   now?: Date;
 }
 
-function seededShuffle<T>(items: readonly T[], seed: number): T[] {
-  const arr = [...items];
-  let s = (seed >>> 0) || 1;
-  for (let i = arr.length - 1; i > 0; i--) {
-    s = (Math.imul(1664525, s) + 1013904223) >>> 0;
-    const j = s % (i + 1);
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
-
 function classifyHistoryAxis(prompt: string, bloomLevel: BloomLevel): CompetencyAxis {
   const p = prompt.toLowerCase();
   if (
@@ -180,8 +170,10 @@ function computeWeaknessUrgency(
   const lapses = card.lapses ?? 0;
   const dueMs = card.nextReviewAt || card.dueAt ? Date.parse(card.nextReviewAt ?? card.dueAt!) : 0;
   const isOverdue = dueMs > 0 && dueMs <= now.getTime();
-  const isWeak = lapses > 0 || r < 0.72 || isOverdue;
-  const urgency = (lapses * 28) + (isOverdue ? 32 : 0) + Math.round((1 - r) * 40);
+  // A past slip stops counting once the student has recalled the question over several days.
+  const struggling = lapses > 0 && (card.stability ?? 0.5) < FIRM_STABILITY_DAYS;
+  const isWeak = struggling || r < 0.72 || isOverdue;
+  const urgency = (struggling ? 28 : 0) + (isOverdue ? 32 : 0) + Math.round((1 - r) * 40);
   return { isWeak, urgency };
 }
 
@@ -503,7 +495,11 @@ export function generateStudentPracticeExam(params: GenerateStudentExamParams): 
   }
 
   // Final order: shuffled MCQs first, then Short-Answer Micro-Rubric questions
-  const finalQuestions = [...seededShuffle(picked, seed + 131), ...pickedShortAnswers];
+  // Options are reordered too: in the lessons the right answer sits first in half of the questions.
+  const finalQuestions = [...seededShuffle(picked, seed + 131), ...pickedShortAnswers].map((q) => ({
+    ...q,
+    options: q.options && seededShuffle(q.options, seed ^ seedFrom(q.id))
+  }));
   const weaknessQuestionCount = finalQuestions.filter((q) => q.targetedWeakness).length;
 
   const defaultTitle =

@@ -201,6 +201,12 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
     document.getElementById(elementId)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   };
 
+  const showSection = (i: number) => {
+    setChapter(i);
+    scene.current?.seek(i === 0 ? 0 : sectionProgress(sections[i], i, sections.length));
+    jumpToSection('visual', 'section-visual-stage');
+  };
+
   const tabs: [string, string][] = teacher
     ? [['questions', 'Câu hỏi'], ['simulation', 'Thử cách khác'], ['notes', 'Ghi chú giảng dạy']]
     : [['keynotes', 'Ý chính'], ['questions', 'Luyện tập'], ['simulation', 'Thử cách khác']];
@@ -602,11 +608,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
                     <button
                       type="button"
                       className="btn btn-quiet btn-sm !min-h-[34px] text-xs"
-                      onClick={() => {
-                        setChapter(i);
-                        scene.current?.seek(i === 0 ? 0 : sectionProgress(s, i, sections.length));
-                        jumpToSection('visual', 'section-visual-stage');
-                      }}
+                      onClick={() => showSection(i)}
                     >
                       <Icon name="play" className="h-3.5 w-3.5" /> Xem
                     </button>
@@ -672,7 +674,7 @@ export function LessonPage({ initial, mode }: { initial: AppLesson; mode: Mode }
           {tab === 'keynotes' && <KeyNotes notes={lesson.keyNotes} />}
           {tab === 'questions' && (
             <>
-              <QuizQuestions lesson={lesson} interactive={studentView} record={mode === 'student'} />
+              <QuizQuestions lesson={lesson} interactive={studentView} record={mode === 'student'} onReviewSection={showSection} />
               <Suspense fallback={<SectionSkeleton label="Đang tải khung chấm tự luận…" />}>
                 <LazyMicroRubricBox lessonId={lesson.id} citation={lesson.sourceCitation} />
               </Suspense>

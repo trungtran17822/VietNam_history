@@ -18,7 +18,9 @@ import {
   runDraftVerificationGate,
   type AutoDraftKnowledgeSources
 } from './autoLessonDraftEngine';
+import { getBundledLessonIds, loadRuntimeLesson } from '../data/contentLoader';
 import { validateLesson } from './lesson-schema';
+import type { AppLesson } from './storage';
 
 /** Build a valid minimal uncompressed (method 0) OOXML .docx ZIP buffer containing word/document.xml. */
 function buildMinimalDocxBuffer(paragraphs: string[]): ArrayBuffer {
@@ -255,6 +257,17 @@ Nguyễn Huệ chọn khúc sông từ Rạch Gầm đến Xoài Mút để bố
     expect(yearReport.canPublish).toBe(false);
     expect(yearReport.blockers.some((b) => b.id === 'chronology-glossary' && b.message.includes('1954'))).toBe(true);
 
+    // A period after the event's name is fine when it contains the year, and still wrong when it does not.
+    const period = (text: string) => {
+      const draft = structuredClone(base);
+      draft.sections[0].narration = text;
+      return runDraftVerificationGate(draft, sources.glossary ?? null);
+    };
+    expect(period('Quá trình thành lập Đảng Cộng sản Việt Nam (1918 – 1930).').canPublish).toBe(true);
+    const wrongPeriod = period('Quá trình thành lập Đảng Cộng sản Việt Nam (1931 – 1935).');
+    expect(wrongPeriod.blockers.find((b) => b.id === 'chronology-glossary')?.message).toContain('giai đoạn 1931–1935');
+    expect(period('Thành lập Đảng Cộng sản Việt Nam năm 1918.').canPublish).toBe(false);
+
     // 3. Missing stage source -> blocker points to exact stageIndex
     const badSrc = structuredClone(base);
     delete badSrc.sections[1].source;
@@ -269,6 +282,13 @@ Nguyễn Huệ chọn khúc sông từ Rạch Gầm đến Xoài Mút để bố
     const qReport = runDraftVerificationGate(noQ, sources.glossary ?? null);
     expect(qReport.canPublish).toBe(false);
     expect(qReport.blockers.some((b) => b.id === 'questions-missing')).toBe(true);
+  });
+
+  it('lets every bundled lesson through, so a teacher can publish their edit of any of them', async () => {
+    for (const id of getBundledLessonIds()) {
+      const report = runDraftVerificationGate(await loadRuntimeLesson<AppLesson>(id), sources.glossary ?? null);
+      expect(report.blockers.map((b) => b.message), id).toEqual([]);
+    }
   });
 
   it('regenerates a single section selectively without overwriting other teacher-edited sections', () => {

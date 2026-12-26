@@ -8,7 +8,7 @@ import { MIN_THINKING_MS, pacedLength, safeCut } from '../../lib/stream-pacer';
 import { TEACHER_HELP_TOPICS } from '../../lib/teacher-help';
 
 const pageLabels: Record<string, string> = {
-  '/teacher': 'Bài giảng', '/guide': 'Hướng dẫn', '/atlas': 'Atlas Việt Nam',
+  '/teacher': 'Bài giảng', '/guide': 'Hướng dẫn', '/atlas': 'Atlas Việt Nam', '/curriculum': 'Chương trình & SGK',
   '/copilot': 'Trợ lý soạn bài & ra đề', '/review': 'Ôn luyện', '/practice': 'Luyện đề',
   '/lesson/$id': 'Bài giảng', '/lesson/$id/edit': 'Soạn bài', '/lesson/$id/preview': 'Xem trước bài giảng',
   '/lesson/$id/interactive': 'Tiến trình trên lớp',

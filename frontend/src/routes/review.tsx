@@ -1,6 +1,7 @@
 /**
  * Quick Review 5 phút (`#/review`) — Client-side FSRS Adaptive Review + Edge-AI Worker Semantic Lookup.
- * - Selects 5 questions targeting forgotten / previously missed knowledge nodes via FSRS.
+ * - Up to 5 questions: due ones first, then new ones from the lessons the student has studied. May be none today.
+ * - A missed question is asked once more at the end of the session, after its explanation (not scored).
  * - Persists updated FSRS state in `packages/offline-store` and enqueues Zero-PII telemetry.
  * - On wrong answers, renders an instant Deep-Link Remediation button ("Xem lại trên Sa bàn / Atlas").
  * - Displays per-topic mastery progress & wakes Dedicated Edge-AI Worker lazily (auto-terminates after 90s idle).
@@ -17,18 +18,16 @@ import {
   loadCompiledLesson,
   loadCompiledRubrics
 } from '../data/contentLoader';
+import { ratingForAnswer, recordExamAnswers, saveReview, studiedLessonIds } from '../lib/lesson-mastery';
 import { saveLessonProgress } from '../lib/storage';
 import {
   MAX_STUDENT_EXAMS,
   createAndSaveStudentExam,
   createEmptyStudyHubState,
-  enqueueTelemetryAttempt,
-  flushDeltaSyncQueue,
   getAllFsrsCards,
   loadStudyHubState,
   recordStudentExamAttempt,
   recordStudyHubActivity,
-  saveFsrsCard,
   saveStudyHubExamGoal,
   type FsrsCardState,
   type SavedStudentExamEnvelope,
@@ -38,9 +37,8 @@ import {
   buildDailyFiveMinMission,
   buildMasteryHeatmap,
   buildStudyFlashcards,
-  computeRetrievability,
   generateQuickReviewSession,
-  reviewCard,
+  nextReviewAt,
   type ExamGoalConfig,
   type GeneratedStudentExam,
   type QuickReviewQuestion,
@@ -71,26 +69,29 @@ const LazyExamRunnerModal = lazy(() =>
   import('../components/study-hub/ExamRunnerModal').then((m) => ({ default: m.ExamRunnerModal }))
 );
 
+type SessionQuestion = QuickReviewQuestion & { retry?: boolean };
+
+const DAY_MS = 86_400_000;
+
+/** "hôm nay", "ngày mai", "sau 5 ngày": calendar days, as a student counts them. */
+function inDays(at: Date, now: Date = new Date()): string {
+  const midnight = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  const days = Math.round((midnight(at) - midnight(now)) / DAY_MS);
+  return days <= 0 ? 'hôm nay' : days === 1 ? 'ngày mai' : `sau ${days} ngày`;
+}
+
+/** One line that tells the student why this question is here. */
+function whyAsked(q: SessionQuestion): string {
+  if (q.retry) return 'Hỏi lại câu em vừa sai';
+  if (q.reason === 'new') return q.subject === 'geography' ? 'Câu mới từ Atlas' : 'Câu mới';
+  const when = q.reason === 'due' ? 'Đến hạn ôn' : 'Ôn sớm';
+  return q.lapses > 0 ? `${when} · Từng sai ${q.lapses} lần` : when;
+}
+
 export const Route = createFileRoute('/review')({
   validateSearch: validateStudyHubSearch,
   component: QuickReviewPage
 });
-
-const SESSION_HASH_KEY = 'cham_su_anon_session_hash_v1';
-
-function getAnonymousSessionHash(): string {
-  try {
-    const existing = localStorage.getItem(SESSION_HASH_KEY);
-    if (existing && /^[a-f0-9]{16,64}$/.test(existing)) return existing;
-    const bytes = new Uint8Array(16);
-    crypto.getRandomValues(bytes);
-    const hex = Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
-    localStorage.setItem(SESSION_HASH_KEY, hex);
-    return hex;
-  } catch {
-    return '0123456789abcdef0123456789abcdef';
-  }
-}
 
 function QuickReviewPage() {
   const navigate = useNavigate();
@@ -123,10 +124,15 @@ function QuickReviewPage() {
     runKey: number;
   } | null>(null);
   const [fsrsCards, setFsrsCards] = useState<Record<string, FsrsCardState>>({});
-  const [questions, setQuestions] = useState<QuickReviewQuestion[]>([]);
+  const [questions, setQuestions] = useState<SessionQuestion[]>([]);
   const [qIndex, setQIndex] = useState(0);
   const [pickedOptionId, setPickedOptionId] = useState<string | null>(null);
-  const [results, setResults] = useState<Array<{ nodeId: string; isCorrect: boolean }>>([]);
+  const [results, setResults] = useState<Array<{ question: SessionQuestion; isCorrect: boolean }>>([]);
+  // The card as it was before the current answer, so "Em đoán" can rate the answer again from there.
+  const cardBeforeRef = useRef<FsrsCardState | null>(null);
+  const [guessed, setGuessed] = useState(false);
+  // Read once per session: it parses the whole lesson store, too slow to repeat after every answer.
+  const [studied, setStudied] = useState<string[]>([]);
   const [searchQuery, setSearchQuery] = useState('');
   const [semanticHits, setSemanticHits] = useState<SemanticHit[]>([]);
   const [searchLatency, setSearchLatency] = useState<number | null>(null);
@@ -149,13 +155,15 @@ function QuickReviewPage() {
       ]);
       const cardMap: Record<string, FsrsCardState> = {};
       for (const c of storedCards) cardMap[c.nodeId] = c;
+      const studiedIds = studiedLessonIds(cardMap);
+      setStudied(studiedIds);
       const session = generateQuickReviewSession(
         { fsrsCards: cardMap },
         loadedGraph,
         5,
         loadedLessons,
         new Date(),
-        { subject: nextSubject, atlas: loadedAtlas }
+        { subject: nextSubject, atlas: loadedAtlas, studiedLessonIds: studiedIds }
       );
       setLessons(loadedLessons);
       setAtlas(loadedAtlas);
@@ -171,6 +179,7 @@ function QuickReviewPage() {
       setQuestions(session);
       setQIndex(0);
       setPickedOptionId(null);
+      setGuessed(false);
       setResults([]);
       questionStartRef.current = Date.now();
     } finally {
@@ -202,38 +211,14 @@ function QuickReviewPage() {
 
   const currentQuestion = questions[qIndex] ?? null;
   const finished = !loading && questions.length > 0 && qIndex >= questions.length;
+  const scored = results.filter((r) => !r.question.retry);
+  const missed = scored.filter((r) => !r.isCorrect);
+  const nextReview = useMemo(() => nextReviewAt(fsrsCards), [fsrsCards]);
 
   const pickedOption = useMemo(
     () => currentQuestion?.options.find((o) => o.id === pickedOptionId) ?? null,
     [currentQuestion, pickedOptionId]
   );
-
-  // Per-topic mastery computed strictly from stored FSRS retrievability
-  const topicMastery = useMemo(() => {
-    return lessons
-      .filter((l) => l.id.startsWith('bai-') || l.checkpoints.some((c) => c.type === 'multiple_choice'))
-      .slice(0, 6)
-      .map((lesson) => {
-        const mcNodes = lesson.checkpoints.filter((c) => c.type === 'multiple_choice').map((c) => `${lesson.id}:${c.id}`);
-        if (mcNodes.length === 0) return { id: lesson.id, title: lesson.title, percent: 0, reviewed: 0, total: 0 };
-        let sumR = 0;
-        let reviewed = 0;
-        for (const nid of mcNodes) {
-          const card = fsrsCards[nid];
-          if (card && card.reps > 0) {
-            reviewed++;
-            sumR += computeRetrievability(card);
-          }
-        }
-        return {
-          id: lesson.id,
-          title: lesson.title,
-          percent: Math.round((sumR / mcNodes.length) * 100),
-          reviewed,
-          total: mcNodes.length
-        };
-      });
-  }, [lessons, fsrsCards]);
 
   const handleChooseOption = async (optionId: string) => {
     if (!currentQuestion || pickedOptionId) return;
@@ -242,23 +227,15 @@ function QuickReviewPage() {
     const isCorrect = Boolean(chosen?.isCorrect);
     const latencyMs = Math.max(0, Math.min(3600000, Date.now() - questionStartRef.current));
 
-    // Update FSRS scheduling: 1=Again when wrong, 3=Good (or 4=Easy if quick) when right
-    const rating = isCorrect ? (latencyMs < 6000 ? 4 : 3) : 1;
-    const prev = fsrsCards[currentQuestion.nodeId];
-    const nextState = reviewCard({ ...(prev ?? {}), nodeId: currentQuestion.nodeId }, rating);
-    const storedCard: FsrsCardState = {
-      nodeId: nextState.nodeId,
-      stability: nextState.stability,
-      difficulty: nextState.difficulty,
-      reps: nextState.reps,
-      lapses: nextState.lapses,
-      dueAt: nextState.dueAt,
-      lastReviewedAt: nextState.lastReviewedAt
-    };
-
-    await saveFsrsCard(storedCard);
+    const question = currentQuestion;
+    cardBeforeRef.current = fsrsCards[question.nodeId] ?? null;
+    setResults((prevRes) => [...prevRes, { question, isCorrect }]);
+    if (!isCorrect && !question.retry) {
+      // Same knowledge, options in another order: the student has to recall it, not the position.
+      setQuestions((list) => [...list, { ...question, options: [...question.options].reverse(), retry: true }]);
+    }
+    const storedCard = await saveReview(question.nodeId, ratingForAnswer(isCorrect), new Date(), cardBeforeRef.current);
     setFsrsCards((prevMap) => ({ ...prevMap, [storedCard.nodeId]: storedCard }));
-    setResults((prevRes) => [...prevRes, { nodeId: currentQuestion.nodeId, isCorrect }]);
     try {
       const { state: updatedHub } = await recordStudyHubActivity();
       setHubState(updatedHub);
@@ -266,24 +243,25 @@ function QuickReviewPage() {
       // Offline / private storage safe fallback
     }
 
-    // Enqueue strict Zero-PII telemetry attempt & best-effort flush to LAN Relay
-    try {
-      await enqueueTelemetryAttempt({
-        classCode: '9A1-2026',
-        anonymousSessionHash: getAnonymousSessionHash(),
-        nodeId: currentQuestion.nodeId,
-        isCorrect,
-        latencyMs,
-        timestamp: new Date().toISOString()
-      });
-      void flushDeltaSyncQueue('/api/telemetry/batch');
-    } catch {
-      // Offline / validation safety: never interrupt student review
-    }
+    // The class's anonymous answers (a joined class session, or the LAN relay): lib/class-telemetry.ts.
+    // A retry comes right after the explanation, so it says nothing about what the class knows.
+    if (question.retry) return;
+    void import('../lib/class-telemetry').then((m) =>
+      m.recordClassAttempt({ nodeId: question.nodeId, isCorrect, latencyMs })
+    );
+  };
+
+  // A right answer by luck is not knowledge: rate it Hard, so the question comes back in a day, not in three.
+  const handleGuessed = async () => {
+    if (!currentQuestion || guessed) return;
+    setGuessed(true);
+    const card = await saveReview(currentQuestion.nodeId, 2, new Date(), cardBeforeRef.current);
+    setFsrsCards((prevMap) => ({ ...prevMap, [card.nodeId]: card }));
   };
 
   const handleNext = () => {
     setPickedOptionId(null);
+    setGuessed(false);
     setQIndex((i) => i + 1);
     questionStartRef.current = Date.now();
   };
@@ -309,14 +287,18 @@ function QuickReviewPage() {
   };
 
   const heatmap = useMemo(() => buildMasteryHeatmap(lessons, fsrsCards), [lessons, fsrsCards]);
+  const topicMastery = useMemo(
+    () => heatmap.filter((c) => c.reviewedCount > 0).sort((a, b) => a.masteryPercent - b.masteryPercent).slice(0, 6),
+    [heatmap]
+  );
   const dueCount = useMemo(() => countDueReviewCards(fsrsCards), [fsrsCards]);
   const dueFlashcardCount = useMemo(
     () => buildStudyFlashcards(lessons, graph, atlas, fsrsCards).filter((c) => c.isDue).length,
     [lessons, graph, atlas, fsrsCards]
   );
   const dailyMission = useMemo(
-    () => buildDailyFiveMinMission(hubState.examGoal, heatmap, dueFlashcardCount, hubState.savedExams.length),
-    [hubState.examGoal, heatmap, dueFlashcardCount, hubState.savedExams.length]
+    () => buildDailyFiveMinMission(hubState.examGoal, heatmap.filter((c) => studied.includes(c.lessonId)), dueFlashcardCount, hubState.savedExams.length),
+    [hubState.examGoal, heatmap, studied, dueFlashcardCount, hubState.savedExams.length]
   );
   const topStripMissions = useMemo(() => {
     const summaryTask =
@@ -329,8 +311,8 @@ function QuickReviewPage() {
         label: 'Ôn nhanh 5 phút hôm nay',
         detail:
           dueCount > 0
-            ? `${dueCount} câu FSRS đến hạn ôn — luyện ngay 5 câu kèm chữa lỗi Sa bàn & Atlas`
-            : '5 câu ôn đúng phần kiến thức sắp quên, kèm chữa lỗi trên Sa bàn & Atlas',
+            ? `${dueCount} câu đến hạn, sai thì xem lại đúng đoạn bài`
+            : 'Câu sắp quên và câu mới từ bài em đã học',
         actionTab: 'quick' as StudyHubTab
       },
       ...(summaryTask ? [summaryTask] : []),
@@ -339,19 +321,7 @@ function QuickReviewPage() {
   }, [dailyMission.tasks, dueCount]);
 
   const handleRateFlashcard = async (nodeId: string, remembered: boolean) => {
-    const rating = remembered ? 3 : 1;
-    const prev = fsrsCards[nodeId];
-    const nextState = reviewCard({ ...(prev ?? {}), nodeId }, rating);
-    const stored: FsrsCardState = {
-      nodeId: nextState.nodeId,
-      stability: nextState.stability,
-      difficulty: nextState.difficulty,
-      reps: nextState.reps,
-      lapses: nextState.lapses,
-      dueAt: nextState.dueAt,
-      lastReviewedAt: nextState.lastReviewedAt
-    };
-    await saveFsrsCard(stored);
+    const stored = await saveReview(nodeId, ratingForAnswer(remembered), new Date(), fsrsCards[nodeId] ?? null);
     setFsrsCards((m) => ({ ...m, [stored.nodeId]: stored }));
     const { state: updatedHub } = await recordStudyHubActivity();
     setHubState(updatedHub);
@@ -557,6 +527,10 @@ function QuickReviewPage() {
             onCompleteAttempt={async (res) => {
               const updated = await recordStudentExamAttempt(runningExam.envelope.id, res);
               setHubState(updated);
+              if (res.mode === 'full') {
+                const cards = await recordExamAnswers(runningExam.envelope.questions, res.mcAnswers);
+                setFsrsCards((m) => ({ ...m, ...Object.fromEntries(cards.map((c) => [c.nodeId, c])) }));
+              }
               const refreshedEnv = updated.savedExams.find((e) => e.id === runningExam.envelope.id);
               if (refreshedEnv) {
                 setRunningExam((prev) => (prev ? { ...prev, envelope: refreshedEnv } : null));
@@ -606,21 +580,11 @@ function QuickReviewPage() {
         <>
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">
-                Lặp lại giãn cách FSRS · 100% Client-Side Offline
-              </p>
-              <h2 className="mt-1 font-heading text-2xl font-bold text-[#0A2920]">Phiên ôn nhanh 5 câu</h2>
+              <h2 className="font-heading text-2xl font-bold text-[#0A2920]">Ôn nhanh 5 phút</h2>
               <p className="mt-1 text-sm muted">
-                Hệ thống tự chọn 5 câu hỏi đánh trúng nút kiến thức sắp quên hoặc từng làm sai, kèm liên kết chữa lỗi trực tiếp về Sa bàn &amp; Atlas.
+                Câu em sắp quên được hỏi trước, rồi đến câu mới từ bài em đã học. Câu sai được hỏi lại ngay cuối phiên.
               </p>
             </div>
-            <button
-              type="button"
-              className="min-h-[44px] rounded-lg border border-[#0A2920] bg-white px-4 py-2.5 text-xs font-semibold text-[#0A2920] hover:bg-[#0A2920] hover:text-white"
-              onClick={() => void loadSession(subject)}
-            >
-              Tạo phiên 5 câu mới
-            </button>
           </div>
 
       {/* Subject Filter: Tất cả / Lịch sử / Địa lý (44px touch targets) */}
@@ -713,20 +677,35 @@ function QuickReviewPage() {
           <p className="py-8 text-center text-sm muted">Đang tải phiên ôn tập…</p>
         ) : finished ? (
           <div className="py-4 text-center">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#0A2920]">Hoàn thành phiên 5 phút</p>
-            <h2 className="mt-1 font-heading text-2xl font-bold text-[#0A2920]">
-              Đúng {results.filter((r) => r.isCorrect).length} / {results.length} câu hỏi
+            <h2 className="font-heading text-2xl font-bold text-[#0A2920]">
+              Em nhớ đúng {scored.length - missed.length}/{scored.length} câu
             </h2>
-            <p className="mt-2 text-sm muted">
-              Trạng thái FSRS đã được lưu cục bộ (IndexedDB) và bản ghi ẩn danh Zero-PII đã xếp vào hàng đợi đồng bộ.
-            </p>
+            {missed.length > 0 && (
+              <div className="mx-auto mt-4 max-w-xl text-left">
+                <p className="text-sm font-semibold text-[#0A2920]">Nên xem lại:</p>
+                <ul className="mt-2 grid gap-2">
+                  {missed.map(({ question: q }) => (
+                    <li key={q.nodeId}>
+                      <button
+                        type="button"
+                        className="min-h-[44px] w-full rounded-lg border border-[#0A2920]/20 bg-[#F7F2E7]/50 px-4 py-2.5 text-left text-sm text-ink hover:border-[#0A2920]"
+                        onClick={() => openRemediationDeepLink(q)}
+                      >
+                        {q.prompt} <span className="font-semibold text-[#0A2920]">Mở {q.deepLink.targetType === 'atlas' ? 'Atlas' : 'đoạn bài'} →</span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {nextReview && <p className="mt-3 text-sm muted">Lần ôn tới: {inDays(nextReview)}. Kết quả được lưu trên máy này.</p>}
             <div className="mt-5 flex flex-wrap justify-center gap-3">
               <button
                 type="button"
                 className="rounded-lg bg-[#0A2920] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#144234]"
                 onClick={() => void loadSession()}
               >
-                Luyện thêm 5 câu tiếp theo
+                Ôn tiếp
               </button>
               <Link to="/atlas" className="btn btn-secondary no-underline">
                 Khám phá Atlas Việt Nam
@@ -744,13 +723,8 @@ function QuickReviewPage() {
                   {currentQuestion.subject === 'geography' ? 'Địa lí' : 'Lịch sử'}
                 </span>
               </div>
-              <span className="font-medium text-[#0A2920]">
-                {currentQuestion.lessonTitle} · Mức Bloom: <strong className="uppercase">{currentQuestion.bloomLevel}</strong>
-              </span>
-              <span className="muted">
-                Độ nhớ ước tính: {Math.round(currentQuestion.retrievability * 100)}%
-                {currentQuestion.lapses > 0 ? ` · Từng sai ${currentQuestion.lapses} lần` : ''}
-              </span>
+              <span className="font-medium text-[#0A2920]">{currentQuestion.lessonTitle}</span>
+              <span className="muted" data-review-reason>{whyAsked(currentQuestion)}</span>
             </div>
 
             <h2 className="mt-4 font-heading text-xl font-bold leading-snug text-ink">
@@ -772,6 +746,7 @@ function QuickReviewPage() {
                     key={opt.id}
                     type="button"
                     disabled={revealed}
+                    data-review-option={opt.id}
                     onClick={() => void handleChooseOption(opt.id)}
                     className={`min-h-[48px] w-full rounded-xl border-2 px-4 py-3 text-left text-sm transition-colors ${style}`}
                   >
@@ -791,8 +766,12 @@ function QuickReviewPage() {
               >
                 <p className="text-sm font-bold">
                   {pickedOption.isCorrect
-                    ? 'Chính xác! Lần ôn tới của phần kiến thức này sẽ được giãn ra.'
-                    : 'Chưa chính xác — Hệ thống đã đánh dấu ưu tiên ôn lại nút kiến thức này.'}
+                    ? guessed
+                      ? 'Đúng, nhưng em đoán: câu này sẽ được hỏi lại sớm.'
+                      : 'Chính xác!'
+                    : currentQuestion.retry
+                      ? 'Vẫn chưa đúng. Em xem lại đoạn bài, lần ôn tới sẽ có lại câu này.'
+                      : 'Chưa đúng. Cuối phiên em sẽ được hỏi lại câu này.'}
                 </p>
                 {pickedOption.explanation && <p className="mt-1 text-sm leading-relaxed">{pickedOption.explanation}</p>}
 
@@ -806,7 +785,7 @@ function QuickReviewPage() {
                     >
                       {currentQuestion.deepLink.targetType === 'atlas'
                         ? 'Xem lại trên Atlas Việt Nam →'
-                        : 'Xem lại trên Sa bàn / Bài học →'}
+                        : 'Xem lại đoạn bài này →'}
                     </button>
                     {currentQuestion.atlasLink && currentQuestion.deepLink.targetType !== 'atlas' && (
                       <Link
@@ -821,48 +800,69 @@ function QuickReviewPage() {
                   </div>
                 )}
 
-                <div className="mt-4 flex justify-end">
+                <div className="mt-4 flex flex-wrap items-center justify-end gap-2">
+                  {pickedOption.isCorrect && !currentQuestion.retry && !guessed && (
+                    <button
+                      type="button"
+                      className="min-h-[44px] rounded-lg border border-emerald-700/50 bg-white px-4 py-2.5 text-sm font-semibold text-emerald-950 hover:border-emerald-700"
+                      onClick={() => void handleGuessed()}
+                      data-review-guessed
+                    >
+                      Em đoán câu này
+                    </button>
+                  )}
                   <button
                     type="button"
                     className="min-h-[44px] rounded-lg bg-[#0A2920] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#144234]"
                     onClick={handleNext}
                   >
-                    {qIndex + 1 < questions.length ? 'Câu tiếp theo →' : 'Xem kết quả phiên ôn tập'}
+                    {qIndex + 1 < questions.length ? 'Câu tiếp theo →' : 'Xem kết quả'}
                   </button>
                 </div>
               </div>
             )}
           </div>
         ) : (
-          <p className="py-6 text-center text-sm muted">Chưa tìm thấy câu hỏi ôn tập trong gói bài học.</p>
+          <div className="py-6 text-center" data-review-done>
+            <h2 className="font-heading text-2xl font-bold text-[#0A2920]">Hôm nay em ôn xong rồi</h2>
+            <p className="mt-2 text-sm muted">
+              {nextReview ? `Câu tiếp theo đến hạn ${inDays(nextReview)}. ` : ''}Nghỉ giữa các lần ôn giúp em nhớ lâu hơn. Em có thể học bài mới hoặc làm thử một đề.
+            </p>
+            <div className="mt-5 flex flex-wrap justify-center gap-3">
+              <Link to="/student" className="inline-flex min-h-[44px] items-center rounded-lg bg-[#0A2920] px-4 py-2.5 text-sm font-semibold text-white no-underline hover:bg-[#144234]">
+                Chọn bài học
+              </Link>
+              <button type="button" className="btn btn-secondary" onClick={() => handleSelectTab('exams')}>
+                Luyện đề
+              </button>
+            </div>
+          </div>
         )}
       </section>
 
-      {/* Mastery by Topic */}
-      <section className="mt-6 rounded-xl border border-[#0A2920]/20 bg-white p-5 shadow-sm" aria-label="Độ thành thạo theo chuyên đề">
-        <div className="flex items-center justify-between gap-2">
-          <h2 className="font-heading text-lg font-bold text-[#0A2920]">Độ thành thạo theo chuyên đề</h2>
-          <span className="text-xs muted">{graph ? `${graph.nodes.length} nút tri thức · ${graph.edges.length} liên kết` : ''}</span>
-        </div>
-        <div className="mt-3 grid gap-3 sm:grid-cols-2">
-          {topicMastery.map((topic) => (
-            <div key={topic.id} className="rounded-lg border border-[#0A2920]/15 bg-[#F7F2E7]/50 p-3">
-              <div className="flex items-center justify-between gap-2 text-xs">
-                <Link to="/lesson/$id" params={{ id: topic.id }} className="truncate font-semibold text-[#0A2920] no-underline hover:underline">
-                  {topic.title}
-                </Link>
-                <span className="shrink-0 font-bold tabular-nums text-[#0A2920]">{topic.percent}%</span>
+      {/* Mastery of the lessons reviewed so far, weakest first */}
+      {topicMastery.length > 0 && (
+        <section className="mt-6 rounded-xl border border-[#0A2920]/20 bg-white p-5 shadow-sm" aria-label="Mức nắm bài">
+          <h2 className="font-heading text-lg font-bold text-[#0A2920]">Mức nắm bài</h2>
+          <p className="mt-1 text-xs muted">Một câu chỉ được tính là vững khi em nhớ đúng ở nhiều ngày khác nhau.</p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            {topicMastery.map((topic) => (
+              <div key={topic.lessonId} className="min-w-0 rounded-lg border border-[#0A2920]/15 bg-[#F7F2E7]/50 p-3">
+                <div className="flex items-center justify-between gap-2 text-xs">
+                  <Link to="/lesson/$id" params={{ id: topic.lessonId }} className="truncate font-semibold text-[#0A2920] no-underline hover:underline">
+                    {topic.title}
+                  </Link>
+                  <span className="shrink-0 font-bold text-[#0A2920]">{topic.statusLabel}</span>
+                </div>
+                <div className="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-[#0A2920]/15">
+                  <div className="h-full rounded-full bg-[#0A2920]" style={{ width: `${topic.masteryPercent}%` }} />
+                </div>
+                <p className="mt-1 text-[11px] muted">Đã ôn {topic.reviewedCount}/{topic.totalNodes} câu</p>
               </div>
-              <div className="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-[#0A2920]/15">
-                <div className="h-full rounded-full bg-[#0A2920]" style={{ width: `${topic.percent}%` }} />
-              </div>
-              <p className="mt-1 text-[11px] muted">
-                Đã ôn {topic.reviewed} / {topic.total} câu chốt ý
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
+            ))}
+          </div>
+        </section>
+      )}
         </>
       )}
     </main>

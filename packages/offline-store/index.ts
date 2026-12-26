@@ -297,6 +297,11 @@ export async function listDeltaSyncQueue(): Promise<QueuedTelemetryItem[]> {
   return idbGetAll<QueuedTelemetryItem>('deltaSyncQueue');
 }
 
+/** Remove queued items once they are delivered, or once they never can be. */
+export async function deleteDeltaSyncItems(ids: readonly string[]): Promise<void> {
+  for (const id of ids) await idbDelete('deltaSyncQueue', id);
+}
+
 /** Flush queued Zero-PII telemetry to LAN Relay or API endpoint; keeps items on network failure. */
 export async function flushDeltaSyncQueue(
   endpoint = '/api/telemetry/batch',

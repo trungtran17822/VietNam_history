@@ -1,10 +1,12 @@
 /**
  * 100% Client-Side FSRS Adaptive Review Engine & Zero-PII Weakness Aggregator.
- * Implements a compact Free Spaced Repetition Scheduler (FSRS):
+ * The scheduler is FSRS-5 with its published default weights
+ * (https://github.com/open-spaced-repetition/awesome-fsrs/wiki/The-Algorithm):
  *   - `stability` (days until retrievability drops to 90%)
  *   - `difficulty` (1..10)
- *   - `retrievability` (0..1 via power forgetting curve R(t, S) = (1 + t / (9 * S))^-1)
+ *   - `retrievability` (0..1, R(t, S) = (1 + 19/81 * t / S)^-0.5)
  *   - `nextReviewAt` / `dueAt` & `lapses`
+ * Design and the options we rejected: docs/design/ADAPTIVE_LEARNING.md.
  */
 import type {
   ClassAttemptTelemetry,
@@ -14,6 +16,7 @@ import type {
   KnowledgeGraph
 } from '@schemas/index';
 import { buildGeographyQuestionsFromAtlas } from './geographyQuestions';
+import { seedFrom, seededShuffle } from './shuffle';
 
 export { buildGeographyQuestionsFromAtlas, type GeographyQuestionSeed } from './geographyQuestions';
 export {
@@ -63,7 +66,12 @@ export type SubjectFilter = 'all' | 'history' | 'geography';
 export interface QuickReviewSessionOptions {
   subject?: SubjectFilter;
   atlas?: CompiledAtlas | null;
+  /** Lessons the student has met, the current one first. New history questions come only from these; absent = any lesson. */
+  studiedLessonIds?: readonly string[];
 }
+
+/** Why a question is in the session: `due` for review, `new` from a studied lesson, `ahead` of its date. */
+export type ReviewReason = 'due' | 'new' | 'ahead';
 
 export interface FsrsReviewState {
   nodeId: string;
@@ -79,7 +87,6 @@ export interface FsrsReviewState {
 
 export interface ReviewProgressInput {
   fsrsCards: Record<string, Partial<FsrsReviewState>>;
-  recentWrongNodeIds?: string[];
 }
 
 export interface QuickReviewOption {
@@ -101,7 +108,7 @@ export interface QuickReviewQuestion {
   atlasLink?: GraphDeepLink;
   retrievability: number;
   lapses: number;
-  urgencyScore: number;
+  reason: ReviewReason;
 }
 
 export interface ClassWeaknessItem {
@@ -122,12 +129,22 @@ export interface ClassWeaknessSummary {
 }
 
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
-const INITIAL_STABILITY: Record<FsrsRating, number> = {
-  1: 0.25, // ~6 hours relearn
-  2: 1.0,
-  3: 2.8,
-  4: 6.5
-};
+
+/** FSRS-5 default weights w0..w18 (w17, w18 are the same-day term, which we leave out: see `reviewCard`). */
+const W = [
+  0.40255, 1.18385, 3.173, 15.69105, 7.1949, 0.5345, 1.4604, 0.0046, 1.54575, 0.1192, 1.01925, 1.9395, 0.11, 0.29605,
+  2.2698, 0.2315, 2.9898, 0.51655, 0.6621
+] as const;
+const FORGETTING_FACTOR = 19 / 81;
+const MAX_STABILITY_DAYS = 365;
+/** The shortest interval, about 10 hours: a question missed twice in a row waits for the next study day, not for tonight. */
+const MIN_STABILITY_DAYS = W[0];
+
+/**
+ * A question counts as held in long-term memory from this stability on. One right answer gives about 3 days,
+ * so a student only gets here by recalling it again on a later day.
+ */
+export const FIRM_STABILITY_DAYS = 7;
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 
@@ -151,19 +168,22 @@ export function createInitialCard(nodeId: string, now: Date = new Date()): FsrsR
   };
 }
 
-/** FSRS power forgetting curve: R(t, S) = (1 + t / (9 * S))^-1 */
 export function computeRetrievability(
   state: Pick<FsrsReviewState, 'stability' | 'lastReviewedAt' | 'reps'>,
   now: Date = new Date()
 ): number {
   if (state.reps <= 0 || state.stability <= 0) return 0;
   const elapsedDays = Math.max(0, (now.getTime() - Date.parse(state.lastReviewedAt)) / MS_PER_DAY);
-  const r = Math.pow(1 + elapsedDays / (9 * Math.max(0.1, state.stability)), -1);
+  const r = Math.pow(1 + (FORGETTING_FACTOR * elapsedDays) / Math.max(0.1, state.stability), -0.5);
   return Number(clamp(r, 0, 1).toFixed(4));
 }
 
+const initialDifficulty = (rating: FsrsRating) => clamp(W[4] - Math.exp(W[5] * (rating - 1)) + 1, 1, 10);
+
 /**
- * Compact FSRS scheduling transition for a card given rating (1=Again, 2=Hard, 3=Good, 4=Easy).
+ * FSRS-5 transition for a card given rating (1=Again, 2=Hard, 3=Good, 4=Easy).
+ * No same-day bonus (w17, w18): the gain after a right answer grows with how much was forgotten (1 - R), so
+ * answering the same question again minutes later leaves the schedule almost where it was.
  */
 export function reviewCard(
   state: Partial<FsrsReviewState> & { nodeId: string },
@@ -171,49 +191,55 @@ export function reviewCard(
   now: Date = new Date()
 ): FsrsReviewState {
   const base = { ...createInitialCard(state.nodeId, now), ...state };
-  const currentR = base.reps > 0 ? computeRetrievability(base, now) : 0.9;
+  const first = base.reps <= 0;
 
-  // Update difficulty in [1, 10] with gentle mean reversion toward 5.0
-  const rawDiff = base.difficulty - 0.65 * (rating - 3);
-  const nextDifficulty = Number(clamp(0.85 * rawDiff + 0.15 * 5.0, 1.0, 10.0).toFixed(2));
-
-  let nextStability: number;
-  let nextLapses = base.lapses;
-
-  if (base.reps === 0) {
-    nextStability = INITIAL_STABILITY[rating];
-    if (rating === 1) nextLapses += 1;
-  } else if (rating === 1) {
-    // Lapse: sharply shorten stability so forgotten items resurface quickly
-    nextLapses += 1;
-    nextStability = Math.max(0.2, Number((base.stability * 0.35).toFixed(2)));
+  let stability: number;
+  let difficulty: number;
+  if (first) {
+    stability = W[rating - 1];
+    difficulty = initialDifficulty(rating);
   } else {
-    const ratingBonus = rating === 2 ? 0.85 : rating === 3 ? 1.0 : 1.3;
-    const difficultyFactor = Math.max(0.3, (11 - nextDifficulty) / 5);
-    const recallGain = 1 + 0.55 * difficultyFactor * (1 + (1 - currentR) * 1.4) * ratingBonus;
-    nextStability = Number(clamp(base.stability * recallGain, 0.25, 365).toFixed(2));
+    const r = computeRetrievability(base, now);
+    const s = clamp(base.stability, MIN_STABILITY_DAYS, MAX_STABILITY_DAYS);
+    const d = clamp(base.difficulty, 1, 10);
+    if (rating === 1) {
+      const forgotten = W[11] * Math.pow(d, -W[12]) * (Math.pow(s + 1, W[13]) - 1) * Math.exp(W[14] * (1 - r));
+      stability = Math.min(s, forgotten);
+    } else {
+      const bonus = rating === 2 ? W[15] : rating === 4 ? W[16] : 1;
+      stability = s * (1 + Math.exp(W[8]) * (11 - d) * Math.pow(s, -W[9]) * (Math.exp(W[10] * (1 - r)) - 1) * bonus);
+    }
+    const damped = d - (W[6] * (rating - 3) * (10 - d)) / 9;
+    difficulty = W[7] * initialDifficulty(4) + (1 - W[7]) * damped;
   }
+  stability = Number(clamp(stability, MIN_STABILITY_DAYS, MAX_STABILITY_DAYS).toFixed(2));
 
-  // Target 90% desired retention => interval ~= stability days (minimum 10 min on lapse)
-  const intervalMs = rating === 1 ? Math.max(10 * 60 * 1000, nextStability * MS_PER_DAY) : Math.max(MS_PER_DAY * 0.5, nextStability * MS_PER_DAY);
-  const nextReviewIso = new Date(now.getTime() + intervalMs).toISOString();
-
+  // Asked again when recall is expected to have dropped to 90%, which is `stability` days by definition.
+  const dueAt = new Date(now.getTime() + stability * MS_PER_DAY).toISOString();
   return {
     nodeId: base.nodeId,
-    stability: nextStability,
-    difficulty: nextDifficulty,
-    retrievability: rating === 1 ? 0.35 : 0.98,
-    nextReviewAt: nextReviewIso,
-    dueAt: nextReviewIso,
-    lapses: nextLapses,
+    stability,
+    difficulty: Number(clamp(difficulty, 1, 10).toFixed(2)),
+    retrievability: 1,
+    nextReviewAt: dueAt,
+    dueAt,
+    lapses: base.lapses + (rating === 1 ? 1 : 0),
     reps: base.reps + 1,
     lastReviewedAt: now.toISOString()
   };
 }
 
+/** A question reviewed this recently is not brought back early: the student still has the answer in mind. */
+const AHEAD_COOLDOWN_MS = MS_PER_DAY / 2;
+const MAX_PER_LESSON = 2;
+
 /**
- * Select `limit` (default 5) review questions targeting the weakest / most forgotten
- * knowledge nodes first, attaching valid lesson/atlas deep links for instant remediation.
+ * Build a review session of up to `limit` questions, in strict order of use to the student:
+ *   1. due questions, the most forgotten first;
+ *   2. new questions from the lessons they have studied (one Atlas question at most when both subjects are on);
+ *   3. questions ahead of their date, unless answered in the last 12 hours.
+ * Within each group at most two per lesson while others are available, so topics are interleaved.
+ * Returns fewer than `limit`, or none, when nothing is worth asking today.
  */
 export function generateQuickReviewSession(
   progress: ReviewProgressInput | Record<string, Partial<FsrsReviewState>>,
@@ -224,15 +250,10 @@ export function generateQuickReviewSession(
   options?: QuickReviewSessionOptions
 ): QuickReviewQuestion[] {
   const subject: SubjectFilter = options?.subject ?? 'all';
-  const fsrsMap: Record<string, Partial<FsrsReviewState>> =
+  const cards: Record<string, Partial<FsrsReviewState>> =
     'fsrsCards' in progress && progress.fsrsCards
       ? (progress as ReviewProgressInput).fsrsCards
       : (progress as Record<string, Partial<FsrsReviewState>>);
-  const recentWrong = new Set(
-    'recentWrongNodeIds' in progress && Array.isArray((progress as ReviewProgressInput).recentWrongNodeIds)
-      ? (progress as ReviewProgressInput).recentWrongNodeIds
-      : []
-  );
 
   // Map lessonId -> optional related atlas location node from the Knowledge Graph
   const atlasByLesson = new Map<string, GraphDeepLink>();
@@ -245,98 +266,102 @@ export function generateQuickReviewSession(
     }
   }
 
-  const scoreNode = (nodeId: string, baseBoost: number) => {
-    const saved = fsrsMap[nodeId];
-    const r =
-      saved && (saved.reps ?? 0) > 0
-        ? computeRetrievability(
-            {
-              stability: saved.stability ?? 0.5,
-              lastReviewedAt: saved.lastReviewedAt ?? now.toISOString(),
-              reps: saved.reps ?? 0
-            },
-            now
-          )
-        : 0;
-    const lapses = saved?.lapses ?? 0;
-    const dueMs = saved?.nextReviewAt || saved?.dueAt ? Date.parse(saved.nextReviewAt ?? saved.dueAt!) : 0;
-    const isOverdue = saved && (saved.reps ?? 0) > 0 && dueMs <= now.getTime();
-    const isUnseen = !saved || (saved.reps ?? 0) === 0;
+  const due: QuickReviewQuestion[] = [];
+  const ahead: QuickReviewQuestion[] = [];
+  const freshHistory: QuickReviewQuestion[] = [];
+  const freshGeography: QuickReviewQuestion[] = [];
 
-    let urgency = baseBoost;
-    if (recentWrong.has(nodeId)) urgency += 50;
-    urgency += lapses * 25;
-    if (isOverdue) urgency += 35 + (1 - r) * 30;
-    else if (isUnseen) urgency += 22;
-    else urgency += (1 - r) * 20;
-    return { r, lapses, urgency: Number(urgency.toFixed(2)) };
+  const consider = (
+    seed: Omit<QuickReviewQuestion, 'retrievability' | 'lapses' | 'reason'>,
+    fresh: QuickReviewQuestion[] | null
+  ) => {
+    const card = cards[seed.nodeId];
+    const reps = card?.reps ?? 0;
+    const lastReviewedAt = card?.lastReviewedAt ?? now.toISOString();
+    const retrievability = computeRetrievability({ stability: card?.stability ?? 0.5, lastReviewedAt, reps }, now);
+    const question = (reason: ReviewReason): QuickReviewQuestion => ({
+      ...seed,
+      // A new order each time, so the student recalls the answer and not its position.
+      options: seededShuffle(seed.options, seedFrom(`${seed.nodeId}#${reps}`)),
+      retrievability,
+      lapses: card?.lapses ?? 0,
+      reason
+    });
+    if (reps <= 0) fresh?.push(question('new'));
+    else if (Date.parse(card?.dueAt ?? card?.nextReviewAt ?? lastReviewedAt) <= now.getTime()) due.push(question('due'));
+    else if (now.getTime() - Date.parse(lastReviewedAt) >= AHEAD_COOLDOWN_MS) ahead.push(question('ahead'));
   };
 
-  const candidates: QuickReviewQuestion[] = [];
-
-  if (subject === 'all' || subject === 'history') {
-    for (const lesson of lessons) {
+  if (subject !== 'geography') {
+    const studied = options?.studiedLessonIds;
+    const rank = new Map((studied ?? lessons.map((l) => l.id)).map((id, i) => [id, i]));
+    const ordered = [...lessons].sort((a, b) => (rank.get(a.id) ?? Infinity) - (rank.get(b.id) ?? Infinity) || 0);
+    for (const lesson of ordered) {
       for (const cp of lesson.checkpoints ?? []) {
         if (cp.type !== 'multiple_choice' || !cp.options || cp.options.length < 2) continue;
-        const nodeId = checkpointNodeId(lesson.id, cp.id);
-        const { r, lapses, urgency } = scoreNode(nodeId, lesson.id.startsWith('bai-') ? 6 : 0);
         const sceneId = cp.sectionId || (lesson.runtimeV2?.sections as Array<{ id?: string }> | undefined)?.[0]?.id;
-
-        candidates.push({
-          nodeId,
-          lessonId: lesson.id,
-          lessonTitle: lesson.title,
-          subject: 'history',
-          prompt: cp.prompt,
-          bloomLevel: cp.bloomLevel,
-          options: cp.options,
-          deepLink: {
-            targetType: 'lesson',
-            id: lesson.id,
-            ...(sceneId ? { sceneId } : {})
+        consider(
+          {
+            nodeId: checkpointNodeId(lesson.id, cp.id),
+            lessonId: lesson.id,
+            lessonTitle: lesson.title,
+            subject: 'history',
+            prompt: cp.prompt,
+            bloomLevel: cp.bloomLevel,
+            options: cp.options,
+            deepLink: { targetType: 'lesson', id: lesson.id, ...(sceneId ? { sceneId } : {}) },
+            atlasLink: atlasByLesson.get(lesson.id)
           },
-          atlasLink: atlasByLesson.get(lesson.id),
-          retrievability: r,
-          lapses,
-          urgencyScore: urgency
-        });
+          rank.has(lesson.id) ? freshHistory : null
+        );
       }
     }
   }
+  if (subject !== 'history' && options?.atlas) {
+    for (const seed of buildGeographyQuestionsFromAtlas(options.atlas)) consider(seed, freshGeography);
+    // Hoàng Sa and Trường Sa lead the Atlas questions.
+    freshGeography.sort((a, b) => Number(b.nodeId.includes('sovereignty')) - Number(a.nodeId.includes('sovereignty')));
+  }
 
-  if ((subject === 'all' || subject === 'geography') && options?.atlas) {
-    const geoSeeds = buildGeographyQuestionsFromAtlas(options.atlas);
-    for (const seed of geoSeeds) {
-      const isSovereignty = seed.nodeId.includes('sovereignty');
-      const { r, lapses, urgency } = scoreNode(seed.nodeId, isSovereignty ? 7 : 5);
-      candidates.push({
-        ...seed,
-        retrievability: r,
-        lapses,
-        urgencyScore: urgency
-      });
+  const byForgotten = (a: QuickReviewQuestion, b: QuickReviewQuestion) =>
+    a.retrievability - b.retrievability || a.nodeId.localeCompare(b.nodeId);
+  due.sort(byForgotten);
+  ahead.sort(byForgotten);
+
+  const session: QuickReviewQuestion[] = [];
+  const perLesson = new Map<string, number>();
+  const take = (pool: readonly QuickReviewQuestion[], upTo: number) => {
+    for (const cap of [MAX_PER_LESSON, Infinity]) {
+      for (const q of pool) {
+        if (session.length >= upTo) return;
+        const used = perLesson.get(q.lessonId) ?? 0;
+        if (used >= cap || session.includes(q)) continue;
+        session.push(q);
+        perLesson.set(q.lessonId, used + 1);
+      }
     }
+  };
+
+  take(due, limit);
+  if (freshHistory.length && freshGeography.length && limit - session.length > 1) {
+    take(freshHistory, limit - 1);
+    take(freshGeography, session.length + 1);
   }
+  take(freshHistory, limit);
+  if (subject === 'geography') take(freshGeography, limit);
+  take(ahead, limit);
+  return session;
+}
 
-  candidates.sort((a, b) => b.urgencyScore - a.urgencyScore || a.nodeId.localeCompare(b.nodeId));
-
-  // Diversify across lessons/subjects when urgency ties so a 5-question quick review covers multiple topics
-  const selected: QuickReviewQuestion[] = [];
-  const perLessonCount = new Map<string, number>();
-
-  for (const item of candidates) {
-    if (selected.length >= limit) break;
-    const used = perLessonCount.get(item.lessonId) ?? 0;
-    if (used >= 2 && candidates.length > limit * 2 && item.lapses === 0) continue;
-    selected.push(item);
-    perLessonCount.set(item.lessonId, used + 1);
+/** When the next review falls due, or null when nothing is scheduled ahead. Flashcards have their own deck. */
+export function nextReviewAt(cards: Record<string, Partial<FsrsReviewState>>, now: Date = new Date()): Date | null {
+  let next = Infinity;
+  for (const [nodeId, card] of Object.entries(cards)) {
+    if ((card.reps ?? 0) <= 0 || nodeId.startsWith('flash:')) continue;
+    const at = Date.parse(card.dueAt ?? card.nextReviewAt ?? '');
+    if (at > now.getTime() && at < next) next = at;
   }
-  for (const item of candidates) {
-    if (selected.length >= limit) break;
-    if (!selected.includes(item)) selected.push(item);
-  }
-
-  return selected.slice(0, limit);
+  return Number.isFinite(next) ? new Date(next) : null;
 }
 
 /**

@@ -647,6 +647,13 @@ export const TEACHER_HELP_TOPICS: HelpTopic[] = [
     keywords: ['khởi động', 'bước 1', 'khoi dong', 'buoc 1'],
   },
   {
+    id: 'lesson-warm-up', area: 'lesson', route: '/lesson/$id/interactive',
+    title: 'Khởi động 3 phút',
+    purpose: 'Hỏi lại tối đa ba câu lớp hay sai ở các bài trước.',
+    steps: ['Ở bước 1, bấm Khởi động 3 phút. Nút chỉ hiện khi các phiên lớp gần đây có câu nhiều em sai.', 'Đọc câu hỏi cho lớp giơ tay, bấm Hiện đáp án rồi sang câu tiếp theo; bút trình chiếu cũng dùng được.'],
+    keywords: ['khởi động 3 phút', 'kiểm tra bài cũ', 'ôn bài cũ', 'khoi dong 3 phut', 'kiem tra bai cu', 'on bai cu'],
+  },
+  {
     id: 'lesson-start-map', area: 'lesson', route: '/lesson/$id/interactive',
     title: 'Bắt đầu xem sa bàn',
     purpose: 'Mở diễn biến gốc của bài có sa bàn.',
@@ -785,6 +792,13 @@ export const TEACHER_HELP_TOPICS: HelpTopic[] = [
     purpose: 'Tạo mã cho lớp đang học cùng một bài.',
     steps: ['Vào bước 3 rồi bấm Mở phiên lớp trong bảng Cả lớp cùng trả lời.', 'Chiếu Mã vào lớp. Học sinh mở Chạm Sử, nhập mã là vào thẳng bước 3 của bài.'],
     keywords: ['mở phiên lớp', 'mở lớp', 'tạo mã lớp', 'mo phien lop', 'mo lop', 'tao ma lop'],
+  },
+  {
+    id: 'class-send', area: 'class', route: '/lesson/$id/interactive',
+    title: 'Gửi bài cho lớp',
+    purpose: 'Cho học sinh học đúng bản bài thầy cô đã sửa hoặc tự soạn.',
+    steps: ['Khi mở phiên lớp, bài thầy cô đã sửa hoặc tự soạn được gửi theo mã. Tên thầy cô, tên lớp và ghi chú riêng không được gửi.', 'Nếu sửa tiếp sau khi mở phiên, về bước 3 bấm Gửi bài cho lớp, rồi nhắc học sinh nhập lại mã.', 'Bài còn lỗi ở cổng kiểm duyệt thì chưa gửi được: bấm Mở phần soạn thảo để sửa các mục đang báo.'],
+    keywords: ['gửi bài cho lớp', 'học sinh thấy bài cũ', 'bài tự soạn', 'gui bai cho lop', 'hoc sinh thay bai cu', 'bai tu soan'],
   },
   {
     id: 'class-join-code', area: 'class', route: '/lesson/$id/interactive',
@@ -2528,6 +2542,20 @@ export const TEACHER_HELP_TOPICS: HelpTopic[] = [
     purpose: 'Rút ngắn màn hình chuyển tiếp khi đăng nhập.',
     steps: ['Ngay sau khi đăng nhập, bấm Bỏ qua nếu nút còn hiện.', 'Chờ trang đã chọn mở ra.'],
     keywords: ['bỏ qua', 'bo qua'],
+  },
+  {
+    id: 'general-feedback', area: 'general', route: '/teacher',
+    title: 'Báo lỗi, góp ý',
+    purpose: 'Báo chỗ sai kiến thức, lỗi hiển thị hoặc điều thầy cô muốn đổi.',
+    steps: ['Bấm Báo lỗi, góp ý ở cuối trang hoặc trong menu tài khoản, ngay tại trang đang gặp lỗi.', 'Chọn loại lỗi, viết thêm một câu nếu cần rồi bấm Gửi. Báo cáo ẩn danh, đừng ghi tên học sinh hay số điện thoại.'],
+    keywords: ['báo lỗi', 'góp ý', 'sai kiến thức', 'bao loi', 'gop y', 'sai kien thuc'],
+  },
+  {
+    id: 'general-teacher-code', area: 'general', route: '/',
+    title: 'Mã giáo viên',
+    purpose: 'Giữ phần của giáo viên khỏi học sinh trên những trang có bật khóa.',
+    steps: ['Khi trang hỏi, nhập mã nhà trường hoặc nhóm Chạm Sử đã cấp. Máy nhớ mã cho tới khi đăng xuất.', 'Trên máy dùng chung ở lớp, bấm Đăng xuất khi dạy xong.'],
+    keywords: ['mã giáo viên', 'khóa giáo viên', 'đăng xuất', 'ma giao vien', 'khoa giao vien', 'dang xuat'],
   },
   {
     id: 'lesson-preview', area: 'lesson', route: '/lesson/$id/preview',
