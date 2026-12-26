@@ -210,6 +210,16 @@
   .modal-backdrop.active { animation: fade-in 200ms ease-out backwards; }
   .modal-panel { width: min(640px, 100%); max-height: calc(100dvh - 32px); overflow: auto; background: var(--color-card); border-radius: 12px; box-shadow: var(--shadow-overlay); border: 1px solid var(--color-rule); animation: modal-in var(--dur-enter) var(--ease) backwards; }
 
+  /* The warm-up is read from the back of the classroom. */
+  #modal-warm-up .modal-panel { width: min(960px, 100%); }
+  #modal-warm-up .modal-panel > :last-child { position: sticky; bottom: 0; background: var(--color-card); }
+  .warm-up-question { margin-top: 6px; font: 600 clamp(1.25rem, 2.4vw, 1.75rem)/1.4 var(--font-heading); text-wrap: pretty; }
+  .warm-up-option { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--color-rule); border-radius: 10px; font-size: clamp(1rem, 1.6vw, 1.25rem); line-height: 1.45; }
+  .warm-up-option.is-right { border-color: var(--color-ok); background: var(--color-ok-tint); font-weight: 600; }
+  .warm-up-letter { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--color-page); font-weight: 700; }
+  .warm-up-option.is-right .warm-up-letter { background: var(--color-ok); color: var(--color-card); }
+  .warm-up-explanation { font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.55; }
+
   /* Silk-map player: double bronze border (#C59B47) + clean canvas frame */
   .player-frame {
     position: relative;

@@ -486,3 +486,9 @@ Not found: any unknown hash route renders the root `notFoundComponent` ([NotFoun
 - "Báo lỗi, góp ý" in the footer and the account menu: anonymous; students only pick a kind, teachers may add a sentence (email addresses and phone numbers are refused). A crashed screen now says so in Vietnamese and offers to report it.
 - The teacher role can be locked with codes (optional secret `TEACHER_CODES`): asked once per device, forgotten on sign-out. Offline, on a device that never heard of the lock, the role stays open so a lesson is not stopped. Lesson files are public, so the lock only keeps students from tapping their way to the answers.
 - "Đã gửi lựa chọn tới lớp" now stays for five seconds the student can see, even while a slow device builds the sand table.
+
+### Update 2026-12-26 (3-minute warm-up from the class's most-missed questions)
+- Stage 1 of the 6-step loop shows the teacher a "Khởi động 3 phút" button when their recent class sessions hold questions the class often missed (at least 3 answers, 20% wrong). It asks up to three of them on the projector: the question, a moment to think, a show of hands, then the answer and its explanation. Students need no device, and nothing new is sent or stored on the server. A presentation clicker drives it (PageDown / PageUp).
+- Questions of the lesson about to be taught are never asked, because the class has not studied it. Every class that gets the same lesson gets the same warm-up; the next lesson brings other questions, and one used before rests for 14 days unless there are too few.
+- Limit: sessions carry no class name, so the numbers cover all the classes the teacher opened sessions for on that device in the last 30 days, not one class.
+- The chronology gate no longer reads a period after an event's name as its year: "thành lập Đảng Cộng sản Việt Nam (1918 – 1930)" blocked publishing any edit of Bài 6. A period that does not contain the right year is still refused.

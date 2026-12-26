@@ -11,6 +11,7 @@ import { nfc, parseJsonNfc, today } from './text';
 import type { Lesson, Scene, Status } from './lesson-schema';
 import type { SimulationResult } from './engine';
 import type { LessonPovConfig } from './pov-script';
+import type { WarmUpUses } from './warm-up';
 
 export const STORAGE_KEY = 'history_sim_lessons_db_v2';
 const SEEN_KEY = 'history_sim_seed_ids';
@@ -244,6 +245,14 @@ export const saveLessonProgress = (lessonId: string, value: LessonProgress): voi
 const LAST_LESSON_KEY = 'history_last_lesson';
 export const rememberLastLesson = (lessonId: string): void => void write(LAST_LESSON_KEY, lessonId);
 export const getLastLessonId = () => read<string | null>(LAST_LESSON_KEY, null);
+
+/** Questions the teacher already asked in a warm-up (`warm-up.ts`), so the next lesson brings other ones. */
+const WARM_UP_KEY = 'history_warm_up_uses';
+export const getWarmUpUses = (): WarmUpUses => {
+  const uses = read<WarmUpUses | null>(WARM_UP_KEY, null);
+  return uses && typeof uses === 'object' && !Array.isArray(uses) ? uses : {};
+};
+export const saveWarmUpUses = (uses: WarmUpUses): void => void write(WARM_UP_KEY, uses);
 
 export type StudentRun = SimulationResult & { timestamp: string };
 

@@ -49,6 +49,30 @@ test("the class's wrong answers reach the teacher's dashboard, worst question fi
   await expect(items.nth(1)).toContainText('Sai 33.3% (1/3)');
   await items.nth(0).getByRole('link', { name: /Mở bài giảng/ }).click();
   await expect(page).toHaveURL(new RegExp(`#/lesson/${LESSON}$`));
+
+  // Stage 1 of the next lesson asks the same questions again; the clicker drives the dialog, not the stages.
+  await page.goto('/#/lesson/bai-2-chau-au-my/interactive');
+  await page.locator('#btn-warm-up').click();
+  const warmUp = page.getByRole('dialog', { name: 'Khởi động · Câu 1/2' });
+  await expect(warmUp).toContainText('Chính sách cộng sản thời chiến');
+  await expect(warmUp.locator('.warm-up-option')).toHaveCount(4);
+  await expect(warmUp.locator('[data-correct]')).toHaveCount(0);
+  await page.keyboard.press('PageDown');
+  await expect(warmUp.locator('[data-correct]')).toHaveCount(1);
+  await expect(warmUp).toContainText('2/3 lượt trả lời đầu tiên chưa đúng');
+  await page.keyboard.press('PageDown');
+  const second = page.getByRole('dialog', { name: 'Khởi động · Câu 2/2' });
+  await expect(second.locator('[data-correct]')).toHaveCount(0);
+  await second.getByRole('button', { name: 'Hiện đáp án' }).click();
+  await second.getByRole('button', { name: 'Vào bài mới' }).click();
+  await expect(second).toBeHidden();
+  await expect(page.locator('.step-node.active')).toHaveAttribute('data-step', '1');
+
+  // Never the questions of the lesson about to be taught, and never for a student.
+  await page.goto(`/#/lesson/${LESSON}/interactive`);
+  await expect(page.locator('#btn-start-6stages')).toBeVisible();
+  await page.waitForLoadState('networkidle');
+  await expect(page.locator('#btn-warm-up')).toHaveCount(0);
 });
 
 test('the curriculum page: programme by grade, textbooks by series, links to the app lessons', async ({ page }) => {

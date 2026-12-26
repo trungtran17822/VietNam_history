@@ -1,7 +1,7 @@
 // The 6-stage classroom loop (#/lesson/<id>/interactive): intro, original battle, the character's
 // question with the class panel, the student's version, the comparison, and the wrap-up.
 import { Link, useNavigate } from '@tanstack/react-router';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { useDirection, useIndicator } from '../lib/use-motion';
 import type { Role } from '../lib/auth';
 import { calculate, generateExplanation, originalChoices, type Choices } from '../lib/engine';
@@ -18,6 +18,8 @@ import { QuizQuestions } from './QuizQuestions';
 import { choicesKey, NO_CHANGE_NOTE, NO_VISIBLE_CHANGE_NOTE, VARIATION_NOTE, variationOf, type VariationLesson } from '../lib/variation';
 import { Player, type SceneHandle } from './Player';
 import { DongSonProgressIcon, DongSonWatermark, Icon, Modal, SIMULATION_NOTICE, SIMULATION_NOTICE_NOTE } from './ui';
+
+const WarmUp = lazy(() => import('./WarmUp'));
 
 const STEP_MINUTES = [5, 10, 8, 7, 8, 7];
 const stepNames = (timeline: boolean) => ['Khởi động', timeline ? 'Khám phá trục thời gian' : 'Khám phá sa bàn gốc', 'Câu hỏi của nhân vật', 'Thử cách khác', 'So sánh', 'Củng cố & Tổng kết'];
@@ -167,7 +169,10 @@ export function StageLoop({ lesson, role, initialStep }: { lesson: AppLesson; ro
       <div key={step} className="stage-enter mt-5" data-dir={stepDir}>
         {step === 1 && (
           <section id="screen-intro" className="screen-view active classroom-stage-intro">
-            <h2>Khởi động</h2>
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <h2>Khởi động</h2>
+              {role === 'teacher' && <Suspense fallback={null}><WarmUp lesson={lesson} /></Suspense>}
+            </div>
             <p className="stage-intro-lead">{lesson.introSummary || lesson.objectives}</p>
             {lesson.focusQuestion && (
               <p className="stage-focus-question">

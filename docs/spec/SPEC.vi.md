@@ -490,3 +490,9 @@ Không tìm thấy trang: mọi route hash lạ hiện `notFoundComponent` của
 - "Báo lỗi, góp ý" ở cuối mọi trang và trong menu tài khoản: ẩn danh; học sinh chỉ chọn loại, giáo viên viết thêm được một câu (từ chối email và số điện thoại). Trang bị lỗi nay hiện thông báo tiếng Việt kèm nút báo lỗi.
 - Khóa vai giáo viên bằng mã (tùy chọn, secret `TEACHER_CODES`): máy hỏi mã một lần, quên khi đăng xuất. Mất mạng và chưa từng biết trang có khóa thì vẫn cho vào, để tiết học không dừng. Dữ liệu bài học là tệp công khai, nên khóa này chỉ chặn việc bấm vào xem đáp án.
 - Dòng "Đã gửi lựa chọn tới lớp" nay hiện đủ 5 giây mà học sinh nhìn thấy được, kể cả khi máy yếu đang dựng sa bàn.
+
+### Cập nhật 2026-12-26 (Khởi động 3 phút từ những câu lớp hay sai)
+- Bước 1 của tiến trình 6 bước hiện cho giáo viên nút "Khởi động 3 phút" khi các phiên lớp gần đây có câu nhiều em sai (ít nhất 3 lượt trả lời, sai từ 20%). Nút này chiếu tối đa ba câu: đọc câu hỏi, cho lớp nghĩ, giơ tay chọn, rồi hiện đáp án và giải thích. Học sinh không cần máy; không gửi hay lưu thêm gì trên máy chủ. Dùng được bút trình chiếu (PageDown / PageUp).
+- Không hỏi câu của chính bài sắp dạy, vì lớp chưa học. Các lớp học cùng một bài được hỏi như nhau; sang bài khác thì đổi câu, câu đã dùng nghỉ 14 ngày, trừ khi không đủ câu.
+- Giới hạn: phiên lớp không lưu tên lớp, nên số liệu gộp mọi lớp mà giáo viên mở phiên trên máy đó trong 30 ngày, không tách từng lớp.
+- Cổng kiểm duyệt niên đại không còn hiểu một giai đoạn ghi sau tên sự kiện là năm của sự kiện: "thành lập Đảng Cộng sản Việt Nam (1918 – 1930)" từng chặn phát hành mọi bản sửa của Bài 6. Giai đoạn không chứa năm đúng vẫn bị chặn.

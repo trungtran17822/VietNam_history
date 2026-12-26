@@ -647,6 +647,13 @@ export const TEACHER_HELP_TOPICS: HelpTopic[] = [
     keywords: ['khởi động', 'bước 1', 'khoi dong', 'buoc 1'],
   },
   {
+    id: 'lesson-warm-up', area: 'lesson', route: '/lesson/$id/interactive',
+    title: 'Khởi động 3 phút',
+    purpose: 'Hỏi lại tối đa ba câu lớp hay sai ở các bài trước.',
+    steps: ['Ở bước 1, bấm Khởi động 3 phút. Nút chỉ hiện khi các phiên lớp gần đây có câu nhiều em sai.', 'Đọc câu hỏi cho lớp giơ tay, bấm Hiện đáp án rồi sang câu tiếp theo; bút trình chiếu cũng dùng được.'],
+    keywords: ['khởi động 3 phút', 'kiểm tra bài cũ', 'ôn bài cũ', 'khoi dong 3 phut', 'kiem tra bai cu', 'on bai cu'],
+  },
+  {
     id: 'lesson-start-map', area: 'lesson', route: '/lesson/$id/interactive',
     title: 'Bắt đầu xem sa bàn',
     purpose: 'Mở diễn biến gốc của bài có sa bàn.',

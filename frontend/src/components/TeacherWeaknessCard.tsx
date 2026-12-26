@@ -1,57 +1,18 @@
 /**
  * Teacher dashboard card: the three questions the class got wrong most often.
- * Data: the class's anonymous answers in the teacher's recent class sessions (cloud API, read with each
- * session's teacher key), or the LAN relay's summary when the relay serves the app (`tools/lan-relay`).
+ * Data: `lib/use-class-weakness.ts`.
  * Hidden until some question has enough answers (`lib/class-weakness.ts`).
  */
 import { Link } from '@tanstack/react-router';
-import { useEffect, useState } from 'react';
-import { isFeatureEnabled } from '../config/featureFlags';
-import type { ClassWeaknessSummary } from '@packages/adaptive-engine/index';
-import { fetchWeakness, isConfigured, listRecentSessions } from '../lib/class-session';
-import { RELAY_CLASS_CODE, relayAvailable } from '../lib/class-telemetry';
-import { describeSpot, fromRelaySummary, mergeWeakness, type ClassWeakness } from '../lib/class-weakness';
+import { describeSpot, TOP_SPOTS } from '../lib/class-weakness';
 import type { AppLesson } from '../lib/storage';
-
-async function loadClassWeakness(lessonIds: string[]): Promise<ClassWeakness | null> {
-  if (await relayAvailable()) {
-    try {
-      const res = await fetch(`/api/teacher/weakness-summary?classCode=${encodeURIComponent(RELAY_CLASS_CODE)}`, { cache: 'no-store' });
-      if (res.ok) {
-        const data = (await res.json()) as ClassWeaknessSummary;
-        if (Array.isArray(data?.topWeaknesses)) return fromRelaySummary(data);
-      }
-    } catch {
-      /* relay went away: try the cloud sessions */
-    }
-  }
-  if (!isConfigured()) return null;
-  const sessions = listRecentSessions(lessonIds);
-  if (!sessions.length) return null;
-  const results = await Promise.allSettled(sessions.map(fetchWeakness));
-  const reports = results.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : []));
-  return reports.length ? mergeWeakness(reports) : null;
-}
+import { useClassWeakness } from '../lib/use-class-weakness';
 
 export function TeacherWeaknessCard({ lessons }: { lessons: readonly AppLesson[] }) {
-  const enabled = isFeatureEnabled('enableAdaptiveReview');
-  const [data, setData] = useState<ClassWeakness | null>(null);
-  const lessonKey = lessons.map((l) => l.id).join(',');
-
-  useEffect(() => {
-    if (!enabled) return;
-    let cancelled = false;
-    void loadClassWeakness(lessonKey ? lessonKey.split(',') : []).then(
-      (result) => !cancelled && setData(result),
-      () => !cancelled && setData(null)
-    );
-    return () => {
-      cancelled = true;
-    };
-  }, [enabled, lessonKey]);
+  const data = useClassWeakness(lessons, TOP_SPOTS);
 
   // Only worth the space once the class has results: no loading line, no empty-state card.
-  if (!enabled || !data || data.spots.length === 0) return null;
+  if (!data || data.spots.length === 0) return null;
 
   const from = data.source === 'relay' ? 'Mạng lớp học (LAN)' : data.sessions === 1 ? '1 phiên lớp gần đây' : `${data.sessions} phiên lớp gần đây`;
   return (
