@@ -31,7 +31,8 @@ Common rules
 
 ## GET /api/health
 
-`200 { "ok": true }`
+`200 { "ok": true }`; a deployed Worker adds `"build": "<commit>"` (`wrangler deploy --var BUILD:<commit>`), which the
+smoke test waits for.
 
 ## GET /api/teacher/lock, POST /api/teacher/unlock — the teacher role lock
 

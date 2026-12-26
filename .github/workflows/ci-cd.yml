@@ -125,7 +125,9 @@ jobs:
         run: npx --yes wrangler@3 d1 migrations apply "$DB_NAME" --remote --env "$CF_ENV"
       - name: Deploy Worker
         if: steps.secrets.outputs.ready == 'true'
-        run: npx --yes wrangler@3 deploy --env "$CF_ENV"
+        run: npx --yes wrangler@3 deploy --env "$CF_ENV" --var "BUILD:$GITHUB_SHA"
       - name: Smoke test the deployed API
         if: steps.secrets.outputs.ready == 'true'
+        env:
+          SMOKE_BUILD: ${{ github.sha }}  # wait for this version; the old one is served for a moment
         run: node scripts/smoke.mjs "$API_URL" https://vietnam-history-eight.vercel.app

@@ -97,7 +97,7 @@ Paths in this section are relative to `frontend/src/`.
   - `saveAnswer` is one atomic SQL statement that also enforces the 60-device cap; don't split it into read-then-write.
   - The summary's ETag comes from `sessions.version`, bumped by triggers in migration 0002, so a poll where nothing changed is a 304.
   - Compare ETags weakly: Cloudflare adds `W/` when it compresses.
-  - After a backend change, run `node backend/scripts/smoke.mjs <worker-url> <site-origin>` against the deployed Worker.
+  - After a backend change, run `node backend/scripts/smoke.mjs <worker-url> <site-origin>` against the deployed Worker. Right after a deploy set `SMOKE_BUILD=<commit>` (CI does): Cloudflare serves the old Worker for a moment, and `/api/health` names the build.
 - Class sessions store no names or IPs (Worker logs are off). Keep it that way: no identity fields in `backend/` or in the CSV. The only free text is a teacher's sentence in `feedback` (students pick a kind; the handler refuses emails and phone numbers).
 - The lesson travels with the class code (`lib/class-lesson.ts`, `PUT|GET /api/sessions/:code/lesson`, migration 0004): `deliveryFor` sends only a lesson that differs from the bundled one and passes the publishing gates; `forClass` empties teacher, class and notes; the student's copy lives under `history_class_lessons`, never in the teacher's library, and is read through `studentLesson` / `getVisibleForStudent`. A new lesson field that names a person must be emptied in `forClass` and refused in `checkLesson` (`handlers.js`).
 - Teacher role lock: the Worker secret `TEACHER_CODES` (≥ 8 characters each; unset = open, as in dev and E2E). `npm run feedback` prints the production reports.

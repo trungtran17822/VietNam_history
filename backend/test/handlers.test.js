@@ -35,6 +35,9 @@ test('health', async () => {
   assert.equal(r.status, 200);
   assert.deepEqual(r.data, { ok: true });
   assert.equal(r.headers.get('Cache-Control'), 'no-store');
+  // A deployed Worker also names its commit, so the smoke test can tell the new version from the old one.
+  const deployed = await handle(new Request('http://api.test/api/health'), { store: new MemoryStore(), build: 'abc123' });
+  assert.deepEqual(await deployed.json(), { ok: true, build: 'abc123' });
 });
 
 test('create session returns a readable code and a 32-hex teacher key; only the hash is stored', async () => {

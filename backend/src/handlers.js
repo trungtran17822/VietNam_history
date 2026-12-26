@@ -420,7 +420,7 @@ async function route(request, ctx) {
 
   if (parts.length === 2 && parts[1] === 'health') {
     if (method !== 'GET') throw new ApiError('method_not_allowed');
-    return json(200, { ok: true });
+    return json(200, { ok: true, ...(ctx.build && { build: ctx.build }) });
   }
   if (parts[1] === 'agent') {
     if (parts.length === 3 && parts[2] === 'health') {

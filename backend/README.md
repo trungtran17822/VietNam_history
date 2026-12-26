@@ -15,7 +15,7 @@ Hợp đồng HTTP: [specs/001-classroom-sim-demo/contracts/api.md](../specs/001
 | `migrations/0003_attempts.sql` | Bảng `attempts`: lần trả lời đầu của mỗi máy cho mỗi câu ôn luyện (đúng/sai, thời gian), cho thẻ "Nội dung lớp cần củng cố" |
 | `migrations/0004_session_lessons.sql` | Bảng `session_lessons`: bản bài giáo viên gửi theo mã lớp; cột `sessions.lesson_sent_at` |
 | `migrations/0005_feedback.sql` | Bảng `feedback`: báo lỗi, góp ý ẩn danh |
-| `scripts/smoke.mjs` | Kiểm thử nhanh một API đang chạy (wrangler dev hoặc Worker thật): gửi dồn 70 máy cùng lúc, giới hạn 60, 304, CSV, xoá |
+| `scripts/smoke.mjs` | Kiểm thử nhanh một API đang chạy (wrangler dev hoặc Worker thật): đợi đúng bản vừa deploy (`SMOKE_BUILD=<commit>`, tuỳ chọn), gửi dồn 70 máy cùng lúc, giới hạn 60, 304, CSV, xoá |
 | `wrangler.toml` | Cấu hình Worker, môi trường `staging` / `production`, liên kết D1 |
 | `test/handlers.test.js` | Unit test cho API (`node:test`, không cần phụ thuộc) |
 | `test/store-contract.test.js` | Chạy cùng một bộ kịch bản trên `MemoryStore` và `D1Store` (D1 giả lập bằng `node:sqlite`, áp mọi migration), để SQL thật của D1 cũng được kiểm thử |
