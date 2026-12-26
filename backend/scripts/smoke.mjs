@@ -3,6 +3,8 @@
 // Opens a session, sends a burst of MAX_ANSWERS + 10 new devices at once, checks the cap,
 // partial updates, the 304 summary path, review attempts and the weakness report, CSV and CORS,
 // then deletes the session.
+// SMOKE_BUILD=<commit>: first wait until the API answers with that build. Cloudflare keeps serving the previous
+// Worker for a moment after a deploy, and testing that one failed a good release.
 const base = (process.argv[2] || 'http://localhost:8787').replace(/\/$/, '');
 const origin = process.argv[3] || 'https://example.vercel.app';
 const MAX = 60;
@@ -21,6 +23,19 @@ async function call(method, path, { body, key, headers = {} } = {}) {
   const type = res.headers.get('Content-Type') || '';
   const data = res.status === 204 || res.status === 304 ? null : type.includes('json') ? await res.json() : await res.text();
   return { status: res.status, headers: res.headers, data };
+}
+
+const build = process.env.SMOKE_BUILD;
+if (build) {
+  const deadline = Date.now() + 60_000;
+  let hits = 0; // several in a row: right after a deploy, old and new answers can alternate
+  while (hits < 5 && Date.now() < deadline) {
+    const r = await call('GET', '/api/health').catch(() => null);
+    hits = r?.data?.build === build ? hits + 1 : 0;
+    await new Promise((resolve) => setTimeout(resolve, 500));
+  }
+  check('the new build is being served', hits >= 5, build.slice(0, 7));
+  if (failures) process.exit(1);
 }
 
 const health = await call('GET', '/api/health');

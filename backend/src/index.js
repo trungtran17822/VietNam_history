@@ -11,6 +11,7 @@ export default {
       store: new D1Store(env.DB),
       allowedOrigins: env.ALLOWED_ORIGINS,
       teacherCodes: env.TEACHER_CODES,
+      build: env.BUILD, // the commit, set by the deploy (`--var BUILD:<sha>`); the smoke test waits for it
       agent: { apiKey: env.OPENAI_API_KEY, model: env.OPENAI_MODEL }
     });
   },
