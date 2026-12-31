@@ -46,8 +46,8 @@ describe('featureFlags', () => {
     });
   });
 
-  it('defaults all 12 flags to true', () => {
-    expect(FEATURE_FLAG_KEYS).toHaveLength(12);
+  it('defaults all 13 flags to true', () => {
+    expect(FEATURE_FLAG_KEYS).toHaveLength(13);
     const flags = resolveFeatureFlags();
     expect(flags).toEqual(DEFAULT_FEATURE_FLAGS);
     for (const key of FEATURE_FLAG_KEYS) {

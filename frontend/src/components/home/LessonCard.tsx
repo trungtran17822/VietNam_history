@@ -4,6 +4,7 @@ import { Link, useNavigate } from '@tanstack/react-router';
 import { useState } from 'react';
 import { exportLessonDocx, exportLessonPdf } from '../../lib/docx-export';
 import { shortDate } from '../../lib/home';
+import { plainTitle, type KnttPlace } from '../../lib/grade-library';
 import { getLessonChapter } from '../../lib/illustration';
 import { usesOpinionSummary } from '../../lib/lesson-schema';
 import { duplicateLesson, getLessonProgress, getStudentRun, type AppLesson } from '../../lib/storage';
@@ -11,11 +12,13 @@ import { Thumbnail } from '../Thumbnail';
 import { Icon, StatusChip } from '../ui';
 import { CardMenu } from './CardMenu';
 
-export function LessonCard({ lesson, role, onChanged, onDelete }: {
+export function LessonCard({ lesson, role, onChanged, onDelete, place }: {
   lesson: AppLesson;
   role: 'teacher' | 'student';
   onChanged?: () => void;
   onDelete?: (lesson: AppLesson) => void;
+  /** Where the lesson sits in the KNTT book of the chosen grade: shown instead of the app's chapter and numbering. */
+  place?: KnttPlace;
 }) {
   const navigate = useNavigate();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -24,14 +27,16 @@ export function LessonCard({ lesson, role, onChanged, onDelete }: {
   const progress = teacher ? 0 : getLessonProgress(lesson.id).progress;
   const canTry = !usesOpinionSummary(lesson) && Boolean(lesson.question?.variables.length);
   const tried = !teacher && canTry && Boolean(getStudentRun(lesson.id));
+  const where = place ? place.chapterLabel : chapter.shortLabel;
+  const title = place ? plainTitle(lesson.title) : lesson.title;
   const meta = teacher
-    ? [chapter.shortLabel, lesson.class, shortDate(lesson.date)]
-    : [chapter.shortLabel, lesson.era];
+    ? [where, lesson.class, shortDate(lesson.date)]
+    : [where, lesson.era];
 
   return (
     <article className="lesson-card lesson-manage-card card-lift" data-menu-open={menuOpen || undefined}>
       <Link to="/lesson/$id" params={{ id: lesson.id }} className="lesson-card-art group" tabIndex={-1} aria-hidden="true">
-        <Thumbnail lesson={lesson} showModeBadge />
+        <Thumbnail lesson={lesson} showModeBadge badge={place?.label} />
         {progress > 0.02 && (
           <span className="lesson-card-progress" style={{ ['--p' as string]: `${Math.min(100, Math.round(progress * 100))}%` }} />
         )}
@@ -43,7 +48,7 @@ export function LessonCard({ lesson, role, onChanged, onDelete }: {
           {tried && <span className="lesson-card-done"><Icon name="check" /> Đã thử</span>}
         </p>
         <h3 className="lesson-card-title">
-          <Link to="/lesson/$id" params={{ id: lesson.id }}>{lesson.title}</Link>
+          <Link to="/lesson/$id" params={{ id: lesson.id }}>{title}</Link>
         </h3>
         <div className="lesson-card-actions">
           <Link to="/lesson/$id" params={{ id: lesson.id }} className="btn btn-primary btn-sm">

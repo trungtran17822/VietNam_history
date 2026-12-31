@@ -252,3 +252,45 @@ test('Trang Bài giảng: một nút Bắt đầu dạy, thao tác phụ của t
   await expect(page).toHaveURL(/\/interactive$/);
   await expect(page.locator('#screen-intro')).toBeVisible();
 });
+
+test('Chọn khối: thư viện hiện đủ bài và chủ đề Kết nối tri thức của khối, bài chưa soạn có nút Soạn bài', async ({ page }) => {
+  await login(page);
+  const picker = page.getByRole('combobox', { name: 'Chọn khối' });
+  const title = page.locator('#library-title');
+  const grid = page.locator('#teacher-lessons-grid');
+  await expect(title).toContainText('Thư viện 31');
+
+  // Grade 9: the 27 lessons in KNTT order under their chapters, plus the 2 chủ đề chung not written yet.
+  await picker.selectOption('9');
+  await expect(title).toContainText('Thư viện bài giảng · Khối 9 29');
+  await expect(page.locator('.hub-tiles')).toHaveCount(0);
+  await expect(grid.locator('.grade-section')).toHaveCount(8);
+  await expect(grid.locator('.grade-section').first()).toContainText('Thế giới từ năm 1918 đến năm 1945');
+  await expect(grid.locator('.lesson-card').first()).toContainText('Nước Nga và Liên Xô');
+  await expect(grid.locator('.lesson-planned-card')).toHaveCount(2);
+  await page.locator('#input-search-lessons').fill('Liên Xô');
+  await expect(title).toContainText('4/29');
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+
+  // Grade 6 has no lesson yet: all 20 textbook lessons, the old search cleared.
+  await picker.selectOption('6');
+  await expect(title).toContainText('Thư viện bài giảng · Khối 6 20');
+  await expect(page.locator('#input-search-lessons')).toHaveValue('');
+  await expect(grid.locator('.grade-section')).toHaveCount(5);
+  await expect(grid.locator('.lesson-planned-card')).toHaveCount(20);
+  await page.locator('[data-filter="planned"]').click();
+  await expect(title).toContainText('Thư viện bài giảng · Khối 6 20');
+
+  // "Soạn bài" starts a draft with the textbook title and grade; back on the page it takes that row's place.
+  await page.getByRole('button', { name: 'Soạn bài: Thời gian trong lịch sử' }).click();
+  await expect(page).toHaveURL(/#\/lesson\/[^/]+\/edit\?flow=advanced$/);
+  await page.goto('/classroom.html#/teacher');
+  await picker.selectOption('6');
+  await expect(grid.locator('.lesson-planned-card')).toHaveCount(19);
+  await expect(grid.locator('.grade-section').first().locator('.lesson-card').nth(2)).toContainText('Thời gian trong lịch sử');
+  await expect(grid.locator('.grade-section').first().locator('.lesson-card').nth(2)).toContainText('Nháp');
+
+  await picker.selectOption('');
+  await expect(title).toContainText('Thư viện 32');
+  await expect(page.locator('.hub-tiles')).toBeVisible();
+});
