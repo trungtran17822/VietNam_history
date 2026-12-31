@@ -222,8 +222,53 @@ function topicFor(lesson, book, grade) {
   return lesson.type ? match(lesson.title) : (match(lesson.chapter) ?? match(lesson.title));
 }
 
-/** Only CTST grade 9 has app lessons written from the same book. */
+/**
+ * Kết nối tri thức is the series the app teaches from (the teacher's grade picker reads it).
+ * Each app lesson sits under the KNTT lesson that covers the same events in the grade the lesson
+ * declares ("Khối 9", "Khối 11"). Keys: lesson number, or `chu-de-chung-<n>` for a chủ đề chung.
+ * KNTT 9 merges some CTST lessons: Bài 12 = CTST 12 + 13, Bài 18 = CTST 20 + 21, Bài 20 = CTST 19 + 23.
+ */
+const KNTT_APP_LESSONS = {
+  'kntt-lsdl-9': {
+    1: ['bai-1-lien-xo'],
+    2: ['bai-2-chau-au-my'],
+    3: ['bai-3-chau-a'],
+    4: ['bai-4-chien-tranh-the-gioi-2'],
+    5: ['bai-5-phong-trao-1918-1930'],
+    6: ['bai-6-nguyen-ai-quoc-thanh-lap-dang'],
+    7: ['bai-7-phong-trao-1930-1939'],
+    8: ['bai-8-cach-mang-thang-tam-1945'],
+    9: ['bai-9-chien-tranh-lanh'],
+    10: ['bai-10-lien-xo-dong-au-1945-1991'],
+    11: ['bai-11-my-tay-au-1945-1991'],
+    12: ['bai-12-my-la-tinh-1945-1991', 'bai-13-chau-a-1945-1991'],
+    13: ['bai-14-xay-dung-bao-ve-chinh-quyen-1945-1946'],
+    14: ['bai-15-khang-chien-chong-phap-1946-1950'],
+    15: ['bai-16-khang-chien-chong-phap-1951-1954', 'dien-bien-phu-1954'],
+    16: ['bai-17-viet-nam-1954-1965'],
+    17: ['bai-18-viet-nam-1965-1975', 'chien-dich-ho-chi-minh-1975'],
+    18: ['bai-20-trat-tu-the-gioi-moi-1991-nay', 'bai-21-nga-my-1991-nay'],
+    19: ['bai-22-chau-a-1991-nay'],
+    20: ['bai-19-viet-nam-1976-1991', 'bai-23-cong-cuoc-doi-moi-1991-nay'],
+    21: ['bai-24-cach-mang-khkt-toan-cau-hoa'],
+    'chu-de-chung-3': ['chu-de-3-chu-quyen-bien-dong']
+  },
+  'kntt-ls-11': {
+    // Bài 7 covers the wars against Song, Mông – Nguyên, Siam (Rạch Gầm – Xoài Mút) and Qing (Ngọc Hồi – Đống Đa).
+    7: ['khang-chien-mong-nguyen-vuon-khong', 'rach-gam-xoai-mut-1785', 'ngoc-hoi-ha-hoi-1789'],
+    // Bài 8 covers the Lam Sơn uprising, which Chi Lăng – Xương Giang ended.
+    8: ['chi-lang-xuong-giang-1427']
+  }
+};
+
+/** CTST grade 9 has the app lessons written from the same book; KNTT links come from KNTT_APP_LESSONS. */
 function appLessonsFor(book, lesson, appIds) {
+  const kntt = KNTT_APP_LESSONS[book];
+  if (kntt) {
+    const ids = kntt[lesson.type ? `${lesson.type}-${lesson.number}` : lesson.number] ?? [];
+    for (const id of ids) if (!appIds.includes(id)) throw new Error(`${book}: unknown app lesson ${id}`);
+    return ids;
+  }
   if (book !== 'ctst-lsdl-9') return undefined;
   if (lesson.type) return appIds.filter((id) => id.startsWith(`chu-de-${lesson.number}-`));
   const extra = { 16: 'dien-bien-phu-1954', 18: 'chien-dich-ho-chi-minh-1975' }[lesson.number];

@@ -16,6 +16,8 @@ type ThumbnailProps = {
   showOverlays?: boolean;
   showModeBadge?: boolean;
   priority?: boolean;
+  /** Replaces the badge code ("Bài 13"), e.g. with the lesson's number in the KNTT book of the chosen grade. */
+  badge?: string;
 };
 
 export function Thumbnail({
@@ -23,11 +25,12 @@ export function Thumbnail({
   className = '',
   showOverlays = true,
   showModeBadge = true,
-  priority = false
+  priority = false,
+  badge
 }: ThumbnailProps) {
   const primarySrc = useMemo(() => getLessonCoverUrl(lesson), [lesson]);
   const uniqueFallback = useMemo(() => buildUniqueFallbackSvgDataUri(lesson), [lesson]);
-  const badgeCode = getLessonBadgeCode(lesson);
+  const badgeCode = badge ?? getLessonBadgeCode(lesson);
   const modeKind = getLessonModeKind(lesson);
   const eraText = lesson.era?.trim();
   const topLeftLabel = eraText ? `${badgeCode} • ${eraText}` : badgeCode;

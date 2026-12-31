@@ -1,0 +1,83 @@
+.grade-trigger {
+  position: relative;
+  display: inline-flex;
+  border-radius: 999px;
+  background: #0a2920;
+  color: #fffdf5;
+  box-shadow: inset 0 0 0 1px #284c3d, 0 2px 4px #12312214;
+}
+.grade-trigger:focus-within { outline: 2px solid #91713d; outline-offset: 3px }
+.grade-trigger > svg { position: absolute; top: 50%; translate: 0 -50%; pointer-events: none }
+.grade-trigger-icon { width: 18px; height: 18px; left: 15px; color: #ecd296 }
+.grade-trigger-chevron { width: 14px; height: 14px; right: 14px }
+.grade-library-select {
+  appearance: none;
+  padding: 0 37px 0 42px;
+  min-height: 42px;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: .88rem;
+  font-weight: 600;
+  outline: none;
+  cursor: pointer;
+}
+.grade-library-select option { color: #0a2920; background: white }
+@supports (appearance: base-select) {
+  .grade-library-select, .grade-library-select::picker(select) { appearance: base-select }
+  .grade-library-select { align-items: center }
+  .grade-library-select::picker-icon { display: none }
+  .grade-trigger:has(select:open) .grade-trigger-chevron { rotate: 180deg }
+  .grade-library-select::picker(select) {
+    width: min(228px, calc(100vw - 24px));
+    margin-block: 6px;
+    padding: 6px;
+    border: 1px solid #ced9d1;
+    border-radius: 13px;
+    background: #fffef9;
+    box-shadow: 0 10px 26px #0a292024;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+    transform-origin: top left;
+  }
+  .grade-library-select:open::picker(select) { display: grid }
+  .grade-library-select option {
+    display: grid;
+    place-items: center;
+    padding: 10px 3px;
+    border-radius: 7px;
+    font-size: .84rem;
+    background: transparent;
+  }
+  .grade-library-select option:disabled, .grade-library-select option::checkmark { display: none }
+  .grade-library-select option:is(:focus-visible,:hover) { color: #fff; background: #194934 }
+}
+
+.hub-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px }
+
+/* The grade library: the KNTT book's chapters / chủ đề, each with its cards. */
+.grade-library-sub { margin-top: 4px; color: var(--studio-muted, #52695b); font-size: .875rem }
+.grade-section { margin-top: 26px; scroll-margin-top: 84px }
+.grade-section:first-child { margin-top: 18px }
+.grade-section:first-child .grade-section-title { padding-top: 0; border-top: 0 }
+.grade-section-title { padding-top: 12px; border-top: 1px solid #d9ddcf; color: #0a2920; font: 600 clamp(1.1rem, 1.8vw, 1.3rem)/1.3 "Source Serif 4", Georgia, serif; text-wrap: balance }
+.grade-section-title small { display: block; margin-bottom: 2px; color: #52695b; font: 600 .75rem/1.3 var(--font-body, inherit); letter-spacing: .02em }
+.grade-section .library-grid { margin-top: 12px }
+.grade-sections > .library-empty { margin-top: 18px }
+.lesson-planned-card { border-style: dashed; background: #fffef9 }
+.planned-art { display: grid; place-content: center; justify-items: center; gap: 6px; background: repeating-linear-gradient(135deg, #f4efe2 0 12px, #efe8d8 12px 24px); color: #31493d; border-bottom: 1px dashed #d8c9a4 }
+.planned-art-label { font: 600 clamp(1.6rem, 3vw, 2.1rem)/1 "Source Serif 4", Georgia, serif; color: #0a2920 }
+.planned-art-book { font-size: .75rem; font-weight: 600; letter-spacing: .03em; color: #6f5f3c }
+.lesson-planned-card .lesson-card-title { color: #31493d }
+.status-chip.planned { background: #f3eee2; color: #6f5f3c; box-shadow: inset 0 0 0 1px #d8c9a4 }
+.grade-library-source { margin-top: 22px; color: var(--studio-muted, #52695b); font-size: .8rem }
+.grade-library-source a { text-decoration: underline; text-underline-offset: 3px }
+
+@media(max-width:650px){ .hub-actions { width: 100% } .hub-actions > * { flex: 1 1 auto } .grade-trigger, .grade-library-select { width: 100% } }
+@media(prefers-reduced-motion:no-preference){
+  .grade-trigger-chevron { transition: rotate 180ms ease }
+  .grade-library-select:open::picker(select), .grade-sections { animation: grade-menu-in 160ms ease-out }
+}
+@keyframes grade-menu-in { from { opacity:0; transform:translateY(-4px) } to { opacity:1; transform:none } }
