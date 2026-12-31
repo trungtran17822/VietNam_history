@@ -18,7 +18,8 @@ export const FEATURE_FLAG_KEYS = [
   'enablePracticeHub',
   'enableTeacherCopilot',
   'enableQaFunnel',
-  'enableMicroRubric'
+  'enableMicroRubric',
+  'enableCurriculumPreview'
 ] as const;
 
 export type FeatureFlagKey = (typeof FEATURE_FLAG_KEYS)[number];
@@ -38,7 +39,8 @@ export const DEFAULT_FEATURE_FLAGS: Readonly<FeatureFlags> = Object.freeze({
   enablePracticeHub: true,
   enableTeacherCopilot: true,
   enableQaFunnel: true,
-  enableMicroRubric: true
+  enableMicroRubric: true,
+  enableCurriculumPreview: true
 });
 
 function parseFlagValue(raw: string | null | undefined): boolean | undefined {

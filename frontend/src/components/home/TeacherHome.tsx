@@ -1,17 +1,40 @@
 // Teacher dashboard: the next class with one "Bắt đầu dạy" button, three shortcuts, then the library.
 import { Link, useNavigate } from '@tanstack/react-router';
-import { useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import type { CurriculumMap } from '@schemas/curriculum.schema';
+import { loadCompiledCurriculum } from '../../data/contentLoader';
+import { draftForRow, type KnttPlace, type TocRow } from '../../lib/grade-library';
 import { currentUser } from '../../lib/auth';
 import { isFeatureEnabled } from '../../config/featureFlags';
 import { nextClassLesson, shortDate } from '../../lib/home';
 import { getLessonModeKind } from '../../lib/illustration';
-import { deleteLesson, getAllLessons, type AppLesson } from '../../lib/storage';
+import { deleteLesson, getAllLessons, saveLesson, type AppLesson } from '../../lib/storage';
 import { today } from '../../lib/text';
 import { Thumbnail } from '../Thumbnail';
 import { TeacherWeaknessCard } from '../TeacherWeaknessCard';
 import { AtlasCard, HubTile, Icon, Modal, StatusChip } from '../ui';
+import { GradeLibrary } from './GradeLibrary';
+import { GradePicker } from './GradePicker';
 import { LessonCard } from './LessonCard';
 import { Library } from './Library';
+
+/** The curriculum map, fetched the first time a grade is chosen (the loader caches it). */
+function useCurriculum(wanted: boolean) {
+  const [map, setMap] = useState<CurriculumMap>();
+  const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  useEffect(() => {
+    if (!wanted || map) return;
+    let active = true;
+    setFailed(false);
+    loadCompiledCurriculum()
+      .then((data) => { if (active) setMap(data); })
+      .catch(() => { if (active) setFailed(true); });
+    return () => { active = false; };
+  }, [wanted, map, attempt]);
+  const retry = useCallback(() => setAttempt((n) => n + 1), []);
+  return { map, failed, retry };
+}
 
 export function TeacherHome() {
   const navigate = useNavigate();
@@ -24,6 +47,16 @@ export function TeacherHome() {
   const name = currentUser()?.displayName;
   const createLesson = () => void navigate({ to: '/lesson/$id/edit', params: { id: 'new' } });
 
+  // Grade picker: the library becomes the chosen grade's Kết nối tri thức book, every lesson and chủ đề of it.
+  const gradePicker = isFeatureEnabled('enableCurriculumPreview');
+  const [grade, setGrade] = useState<number | null>(null);
+  const curriculum = useCurriculum(grade !== null);
+  const composeFromBook = (row: TocRow, place: KnttPlace) => {
+    if (grade === null) return;
+    const saved = saveLesson(draftForRow(row, place, grade, name ?? 'Giáo viên'));
+    void navigate({ to: '/lesson/$id/edit', params: { id: saved.id }, search: { flow: 'advanced' } });
+  };
+
   return (
     <main id="view-teacher-dashboard" className="app-view active hub-page overflow-x-clip">
       <header className="hub-head">
@@ -31,12 +64,15 @@ export function TeacherHome() {
           <h1>Bài giảng</h1>
           <p className="hub-sub">{name ? `Chào ${name.replace(/^Thầy |^Cô /, (m) => m.toLowerCase())} · ` : ''}{lessons.length} bài · {published} đã phát hành</p>
         </div>
-        <button id="btn-create-lesson" type="button" className="btn btn-primary" onClick={createLesson}>
-          <Icon name="plus" /> Tạo bài mới
-        </button>
+        <div className="hub-actions">
+          {gradePicker && <GradePicker grade={grade} onChange={setGrade} />}
+          <button id="btn-create-lesson" type="button" className="btn btn-primary" onClick={createLesson}>
+            <Icon name="plus" /> Tạo bài mới
+          </button>
+        </div>
       </header>
 
-      {next && (
+      {grade === null && next && (
         <section className="classroom-feature next-class" aria-label="Tiết tiếp theo">
           <div className="feature-copy">
             <p className="next-class-meta">
@@ -59,6 +95,7 @@ export function TeacherHome() {
         </section>
       )}
 
+      {grade === null && <>
       <nav className="hub-tiles" aria-label="Lối tắt">
         {isFeatureEnabled('enableTeacherCopilot') && <HubTile to="/copilot" icon="spark" title="Trợ lý soạn bài" hint="Soạn bài, ra đề kiểm tra" />}
         <AtlasCard />
@@ -69,19 +106,35 @@ export function TeacherHome() {
       </nav>
 
       <TeacherWeaknessCard lessons={lessons} />
+      </>}
 
-      <Library
-        lessons={lessons}
-        role="teacher"
-        title="Thư viện"
-        renderCard={(lesson) => <LessonCard lesson={lesson} role="teacher" onChanged={refresh} onDelete={setPendingDelete} />}
-        empty={
-          <>
-            <p>Chưa có bài giảng nào.</p>
-            <button type="button" className="btn btn-primary" onClick={createLesson}><Icon name="plus" /> Tạo bài đầu tiên</button>
-          </>
-        }
-      />
+      {grade === null ? (
+        <Library
+          lessons={lessons}
+          role="teacher"
+          title="Thư viện"
+          renderCard={(lesson) => <LessonCard lesson={lesson} role="teacher" onChanged={refresh} onDelete={setPendingDelete} />}
+          empty={
+            <>
+              <p>Chưa có bài giảng nào.</p>
+              <button type="button" className="btn btn-primary" onClick={createLesson}><Icon name="plus" /> Tạo bài đầu tiên</button>
+            </>
+          }
+        />
+      ) : (
+        // A new grade starts with a clean search and filters: the key remounts the library.
+        <GradeLibrary
+          key={grade}
+          grade={grade}
+          map={curriculum.map}
+          failed={curriculum.failed}
+          onRetry={curriculum.retry}
+          lessons={lessons}
+          onChanged={refresh}
+          onDelete={setPendingDelete}
+          onCompose={composeFromBook}
+        />
+      )}
 
       <Modal
         id="modal-confirm-delete"

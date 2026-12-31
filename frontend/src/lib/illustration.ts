@@ -225,7 +225,7 @@ export function buildUniqueFallbackSvgDataUri(lesson: LessonCoverInput): string 
   const theme = PALETTE_POOL[hash % PALETTE_POOL.length];
   const angle = 115 + (hash % 45);
   const badge = escapeXml(getLessonBadgeCode(lesson));
-  const era = escapeXml(lesson.era || 'Lịch sử 9');
+  const era = escapeXml(lesson.era || 'Lịch sử');
   const rawTitle = (lesson.title || 'Bài học Lịch sử').trim();
   const titleLine = escapeXml(rawTitle.length > 54 ? `${rawTitle.slice(0, 51)}…` : rawTitle);
   const motif = renderMotifPaths(theme.motif, theme.accent, hash);
